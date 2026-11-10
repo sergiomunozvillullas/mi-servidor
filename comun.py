@@ -18,6 +18,24 @@ PUERTO_WEB = int(os.environ.get("PORT", "10000"))
 SECRETOS = ("TERMINAL_PASSWORD", "SECRET_KEY", "GITHUB_TOKEN")
 
 
+def _bin_python_moderno():
+    """Carpeta con python3/pip apuntando al Python 3.13 de Render (el del sistema es 3.11 sin venv)."""
+    candidatos = sorted(glob.glob("/opt/render/project/python/Python-*/bin/python3.*[0-9]"))
+    if not candidatos:
+        return []
+    real = candidatos[-1]
+    version = os.path.basename(real)[len("python"):]
+    destino = "/tmp/mi-servidor-bin"
+    os.makedirs(destino, exist_ok=True)
+    enlaces = {"python": real, "python3": real,
+               "pip": f"{os.path.dirname(real)}/pip{version}", "pip3": f"{os.path.dirname(real)}/pip{version}"}
+    for nombre, objetivo in enlaces.items():
+        ruta = os.path.join(destino, nombre)
+        if os.path.exists(objetivo) and not os.path.lexists(ruta):
+            os.symlink(objetivo, ruta)
+    return [destino]
+
+
 def entorno_usuario(**extra):
     """Entorno para la terminal y tus programas, sin las claves del servidor."""
     entorno = {k: v for k, v in os.environ.items() if k not in SECRETOS and k != "VIRTUAL_ENV"}
@@ -25,9 +43,8 @@ def entorno_usuario(**extra):
     # el servidor. Usa entornos virtuales en tu carpeta o pip install --user (va a ~/.local).
     venv_app = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".venv")
     rutas = [r for r in entorno.get("PATH", "/usr/bin:/bin").split(":") if r and not r.startswith(venv_app)]
-    python_render = sorted(glob.glob("/opt/render/project/python/Python-*/bin"))
     local_bin = os.path.join(ESPACIO, ".local", "bin")
-    entorno.update(HOME=ESPACIO, PATH=":".join([local_bin, *python_render[-1:], *rutas]))
+    entorno.update(HOME=ESPACIO, PATH=":".join([local_bin, *_bin_python_moderno(), *rutas]))
     entorno.update(extra)
     return entorno
 

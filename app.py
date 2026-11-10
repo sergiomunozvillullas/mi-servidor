@@ -1,10 +1,12 @@
 from datetime import datetime, timezone
 from flask import Flask, jsonify
 
+import despertador
 import terminal
 
 app = Flask(__name__)
 terminal.init_app(app)
+despertador.arrancar()
 ARRANQUE = datetime.now(timezone.utc)
 
 

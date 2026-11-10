@@ -1,0 +1,15 @@
+name: Despertador (respaldo)
+
+# Respaldo por si la app llegara a dormirse: la visita cada hora y la despierta.
+# Lo principal lo hace despertador.py dentro de la propia app (cada 10 min).
+on:
+  schedule:
+    - cron: "23 * * * *"   # cada hora, en el minuto 23
+  workflow_dispatch:
+
+jobs:
+  visitar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: curl -fsS --retry 3 --retry-delay 20 -m 90 https://mi-servidor-clba.onrender.com/estado

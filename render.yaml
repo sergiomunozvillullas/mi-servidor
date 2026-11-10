@@ -4,8 +4,11 @@ services:
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --worker-class gthread --threads 8 --timeout 60 --log-level info
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --worker-class gthread --threads 8 --timeout 60 --graceful-timeout 25 --log-level info
     healthCheckPath: /estado
     envVars:
+      # Estas se ponen en Render > Environment (nunca en el código)
       - key: TERMINAL_PASSWORD
-        sync: false   # la pones tú en Render > Environment (nunca en el código)
+        sync: false
+      - key: GITHUB_TOKEN   # para guardar ~/mi-espacio en la rama "datos"
+        sync: false

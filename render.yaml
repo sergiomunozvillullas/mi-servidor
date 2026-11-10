@@ -4,5 +4,8 @@ services:
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 60 --log-level info
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --worker-class gthread --threads 8 --timeout 60 --log-level info
     healthCheckPath: /estado
+    envVars:
+      - key: TERMINAL_PASSWORD
+        sync: false   # la pones tú en Render > Environment (nunca en el código)

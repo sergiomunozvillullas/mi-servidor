@@ -1,5 +1,6 @@
 """Cosas compartidas: carpeta de trabajo, contraseña y estilos."""
 import functools
+import glob
 import hmac
 import os
 import threading
@@ -19,9 +20,15 @@ SECRETOS = ("TERMINAL_PASSWORD", "SECRET_KEY", "GITHUB_TOKEN")
 
 def entorno_usuario(**extra):
     """Entorno para la terminal y tus programas, sin las claves del servidor."""
-    entorno = {k: v for k, v in os.environ.items() if k not in SECRETOS}
+    entorno = {k: v for k, v in os.environ.items() if k not in SECRETOS and k != "VIRTUAL_ENV"}
+    # Quitamos el Python interno de la app del PATH: lo que instales con pip va a TU carpeta
+    # (~/.local, que se guarda) y no puede romper el servidor.
+    venv_app = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".venv")
+    rutas = [r for r in entorno.get("PATH", "/usr/bin:/bin").split(":") if r and not r.startswith(venv_app)]
+    python_render = sorted(glob.glob("/opt/render/project/python/Python-*/bin"))
     local_bin = os.path.join(ESPACIO, ".local", "bin")
-    entorno.update(HOME=ESPACIO, PATH=f"{local_bin}:{entorno.get('PATH', '/usr/bin:/bin')}")
+    entorno.update(HOME=ESPACIO, PATH=":".join([local_bin, *python_render[-1:], *rutas]),
+                   PIP_USER="1", PIP_BREAK_SYSTEM_PACKAGES="1")
     entorno.update(extra)
     return entorno
 

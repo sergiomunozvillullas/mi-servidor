@@ -13,7 +13,12 @@ def inicio():
 <style>body{font-family:system-ui;max-width:600px;margin:60px auto;padding:0 16px}</style></head>
 <body><h1>✅ Mi app funciona</h1>
 <p>Esta app está publicada en Render y se actualiza sola cada vez que cambias el código en GitHub.</p>
-<p>Prueba también <a href="/estado">/estado</a>.</p></body></html>"""
+<p>Prueba también <a href="/estado">/estado</a> y <a href="/fuchi">/fuchi</a>.</p></body></html>"""
+
+
+@app.route("/fuchi")
+def fuchi():
+    return app.send_static_file("fuchi.html")
 
 
 @app.route("/estado")

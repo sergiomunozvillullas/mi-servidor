@@ -33,6 +33,14 @@ def estado():
                    segundos_encendida=int((ahora - ARRANQUE).total_seconds()))
 
 
+# --- Página de la canción "me blokea y me desblokea" (pública) ------------------
+
+@app.route("/fuchi")
+def fuchi():
+    from flask import send_file
+    return send_file(os.path.join(os.path.dirname(os.path.abspath(__file__)), "paginas", "fuchi.html"))
+
+
 # --- Entrar / salir ----------------------------------------------------------
 
 @app.route("/entrar", methods=["GET", "POST"])

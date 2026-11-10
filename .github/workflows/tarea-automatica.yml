@@ -16,4 +16,4 @@ jobs:
       - run: pip install requests
       - run: python automatizaciones/tarea.py
         env:
-          URL_APP: ${{ vars.URL_APP }}
+          URL_APP: https://mi-servidor-clba.onrender.com

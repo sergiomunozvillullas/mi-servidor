@@ -79,7 +79,8 @@ def panel():
     if request.method == "POST":
         accion = request.form.get("accion")
         if accion == "guardar":
-            aviso = "✅ Guardado en GitHub." if almacen.guardar("manual") else "❌ No se pudo guardar (mira abajo)."
+            aviso = ("✅ Guardando en GitHub… recarga en unos segundos para ver la hora." if almacen.pedir_guardado()
+                     else "❌ El proceso de guardado no está funcionando.")
         elif accion == "principal":
             valor = request.form.get("puerto", "").strip()
             if valor.isdigit() and proxy.puerto_valido(int(valor)):
@@ -97,7 +98,7 @@ def panel():
         for p in proxy.puertos_abiertos()
     ) or "<tr><td class=muted>Ahora mismo no hay ninguna app escuchando.</td></tr>"
     principal = proxy.puerto_principal()
-    e = almacen.estado
+    e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
                        if e["activo"] else "<span class=err>En pausa</span>")
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">

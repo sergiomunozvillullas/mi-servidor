@@ -10,6 +10,9 @@ repositorio no crece sin parar. Archivos de más de 95 MB no se guardan
 """
 import atexit
 import base64
+import json
+import signal
+import sys
 import os
 import subprocess
 import threading
@@ -24,12 +27,26 @@ RAMA = os.environ.get("DATOS_RAMA", "datos")
 MINUTOS = int(os.environ.get("GUARDADO_MINUTOS", "5"))
 LIMITE_MB = 95
 GIT_DIR = os.path.join(os.path.dirname(comun.ESPACIO.rstrip("/")), ".mi-espacio-git")
-URL = f"https://github.com/{REPO}.git"
+URL = os.environ.get("DATOS_URL") or f"https://github.com/{REPO}.git"
 IGNORAR = [".cache/", "__pycache__/", "*.pyc", ".servidor/logs/"]
+
+ARCHIVO_ESTADO = "/tmp/mi-servidor-almacen.json"
+ARCHIVO_PID = "/tmp/mi-servidor-almacen.pid"
 
 estado = {"activo": False, "restaurado": False, "ultimo_guardado": None,
           "ultimo_error": None, "base": None, "mensaje": "Arrancando…"}
 _lock = threading.Lock()
+
+
+def _log(texto):
+    print(f"[almacen] {texto}", flush=True)
+
+
+def _publicar_estado():
+    tmp = ARCHIVO_ESTADO + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(estado, f)
+    os.replace(tmp, ARCHIVO_ESTADO)
 
 
 def _ahora():
@@ -74,6 +91,7 @@ def _escribir_exclusiones():
 
 def restaurar():
     os.makedirs(comun.ESPACIO, exist_ok=True)
+    _log("recuperando la carpeta…")
     if not TOKEN or not REPO:
         estado["mensaje"] = "Guardado desactivado: falta GITHUB_TOKEN en Render."
         return
@@ -94,6 +112,8 @@ def restaurar():
         # Si no pudimos leer lo guardado, NO guardamos: así nunca se pisa con una carpeta vacía.
         estado["ultimo_error"] = f"{_ahora()} al recuperar: {e}"
         estado["mensaje"] = "No se pudo recuperar la carpeta; el guardado queda en pausa."
+    _log(estado["mensaje"] + (f" ({estado['ultimo_error']})" if estado["ultimo_error"] else ""))
+    _publicar_estado()
 
 
 def guardar(motivo="automático"):
@@ -123,12 +143,14 @@ def guardar(motivo="automático"):
             estado["base"] = _git("rev-parse", "HEAD").stdout.strip()
             estado["ultimo_guardado"] = _ahora()
             estado["ultimo_error"] = None
-            print(f"[almacen] guardado ({motivo})", flush=True)
+            _log(f"guardado ({motivo})")
             return True
         except Exception as e:
             estado["ultimo_error"] = f"{_ahora()}: {e}"
-            print(f"[almacen] error al guardar: {e}", flush=True)
+            _log(f"error al guardar: {e}")
             return False
+        finally:
+            _publicar_estado()
 
 
 def _arranque_usuario():
@@ -154,20 +176,84 @@ def _arranque_usuario():
                      stdin=subprocess.DEVNULL, start_new_session=True, env=comun.entorno_usuario())
 
 
-def _bucle():
+# --- Proceso de guardado (va aparte del servidor web) --------------------------
+
+def servicio():
+    """Bucle principal. Se ejecuta como proceso propio: python almacen.py"""
+    with open(ARCHIVO_PID, "w") as f:
+        f.write(str(os.getpid()))
+    despertar = threading.Event()
+    apagando = threading.Event()
+    signal.signal(signal.SIGUSR1, lambda *_: despertar.set())
+    signal.signal(signal.SIGTERM, lambda *_: (apagando.set(), despertar.set()))
+
+    _publicar_estado()
     restaurar()
     try:
         _arranque_usuario()
     except Exception as e:
-        print(f"[almacen] error en arranque.sh: {e}", flush=True)
-    time.sleep(60)
-    while True:
+        _log(f"error en arranque.sh: {e}")
+    espera = 60
+    while not apagando.is_set():
+        despertar.wait(espera)
+        despertar.clear()
+        if apagando.is_set():
+            break
         if not estado["activo"] and TOKEN and REPO:
             restaurar()  # reintenta si la recuperación falló (p. ej. un corte de red)
         guardar()
-        time.sleep(MINUTOS * 60)
+        espera = MINUTOS * 60
+    _log("apagando: último guardado…")
+    guardar("al apagar")
+    sys.exit(0)
+
+
+def _pid_servicio():
+    try:
+        with open(ARCHIVO_PID) as f:
+            pid = int(f.read())
+        os.kill(pid, 0)
+        return pid
+    except (OSError, ValueError):
+        return None
+
+
+# --- Lo que usa el servidor web -------------------------------------------------
+
+def leer_estado():
+    try:
+        with open(ARCHIVO_ESTADO) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return dict(estado)
+
+
+def pedir_guardado():
+    pid = _pid_servicio()
+    if pid:
+        os.kill(pid, signal.SIGUSR1)
+    return bool(pid)
+
+
+def _parar_servicio():
+    pid = _pid_servicio()
+    if not pid:
+        return
+    os.kill(pid, signal.SIGTERM)
+    for _ in range(80):  # hasta 20 s para terminar de guardar
+        time.sleep(0.25)
+        try:
+            os.kill(pid, 0)
+        except OSError:
+            return
 
 
 def arrancar():
-    threading.Thread(target=_bucle, daemon=True, name="almacen").start()
-    atexit.register(lambda: guardar("al apagar"))
+    if not _pid_servicio():
+        subprocess.Popen([sys.executable, os.path.abspath(__file__)], start_new_session=True,
+                         stdin=subprocess.DEVNULL)
+    atexit.register(_parar_servicio)
+
+
+if __name__ == "__main__":
+    servicio()

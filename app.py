@@ -91,12 +91,26 @@ def panel():
                 aviso = "✅ Quitada la app principal."
             else:
                 aviso = "❌ Puerto no válido (usa 1024–65535)."
+        elif accion == "privado":
+            valor = request.form.get("puerto", "")
+            if valor.isdigit():
+                privado = request.form.get("privado") == "1"
+                proxy.fijar_privado(int(valor), privado)
+                aviso = f"✅ Puerto {valor}: ahora es {'privado (con contraseña)' if privado else 'público'}."
 
     base = request.host_url.rstrip("/")
-    filas = "".join(
-        f"<tr><td><b>{p}</b></td><td><a href='/p/{p}/' target=_blank>{base}/p/{p}/</a></td></tr>"
-        for p in proxy.puertos_abiertos()
-    ) or "<tr><td class=muted>Ahora mismo no hay ninguna app escuchando.</td></tr>"
+    privados = proxy.puertos_privados()
+
+    def fila(p):
+        es_privado = p in privados
+        boton = (f"<form method=post style='margin:0'><input type=hidden name=accion value=privado>"
+                 f"<input type=hidden name=puerto value={p}><input type=hidden name=privado value={'0' if es_privado else '1'}>"
+                 f"<button class='btn sec' style='padding:4px 10px'>{'Hacer público' if es_privado else 'Hacer privado'}</button></form>")
+        return (f"<tr><td><b>{p}</b></td><td><a href='/p/{p}/' target=_blank>{base}/p/{p}/</a><br>"
+                f"<span class=muted>{'🔒 Privado: solo tú, con contraseña' if es_privado else '🌐 Público'}</span></td>"
+                f"<td>{boton}</td></tr>")
+
+    filas = "".join(fila(p) for p in proxy.puertos_abiertos()) or "<tr><td class=muted>Ahora mismo no hay ninguna app escuchando.</td></tr>"
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
@@ -113,7 +127,7 @@ def panel():
 
 <div class="card"><h2>Tus apps</h2>
 <p class="muted">Arranca una app en la terminal en cualquier puerto (p. ej. 8000) y aparecerá aquí con su enlace.
-Estos enlaces son <b>públicos</b>: cualquiera con la URL puede verlos.</p>
+Las apps <b>públicas</b> las ve cualquiera con la URL; las <b>privadas</b> piden tu contraseña.</p>
 <table>{filas}</table>
 <form method="post" class="fila" style="margin-top:14px">
 <input type="hidden" name="accion" value="principal">
@@ -148,6 +162,8 @@ def app_puerto_sin_barra(puerto):
 @app.route("/p/<int:puerto>/", defaults={"ruta": ""}, methods=TODOS)
 @app.route("/p/<int:puerto>/<path:ruta>", methods=TODOS)
 def app_puerto(puerto, ruta):
+    if puerto in proxy.puertos_privados() and not comun.conectado():
+        return redirect(url_for("entrar", siguiente=f"/p/{puerto}/"))
     return proxy.reenviar(puerto, ruta, prefijo=f"/p/{puerto}")
 
 
@@ -156,6 +172,8 @@ def app_puerto(puerto, ruta):
 def portada(ruta):
     principal = proxy.puerto_principal()
     if principal:
+        if principal in proxy.puertos_privados() and not comun.conectado():
+            return redirect(url_for("entrar", siguiente="/"))
         return proxy.reenviar(principal, ruta)
     if ruta == "":
         return redirect(url_for("panel"))

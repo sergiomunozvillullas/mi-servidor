@@ -53,6 +53,26 @@ def fijar_puerto_principal(puerto):
         os.remove(ARCHIVO_PRINCIPAL)
 
 
+ARCHIVO_PRIVADOS = os.path.join(comun.CONFIG, "privados")
+
+
+def puertos_privados():
+    """Puertos que solo se pueden abrir tras poner la contraseña."""
+    try:
+        with open(ARCHIVO_PRIVADOS) as f:
+            return {int(x) for x in f.read().split() if x.isdigit()}
+    except OSError:
+        return set()
+
+
+def fijar_privado(puerto, privado):
+    actuales = puertos_privados()
+    actuales = actuales | {puerto} if privado else actuales - {puerto}
+    os.makedirs(comun.CONFIG, exist_ok=True)
+    with open(ARCHIVO_PRIVADOS, "w") as f:
+        f.write("\n".join(str(p) for p in sorted(actuales)) + "\n")
+
+
 def puerto_valido(puerto):
     return 1024 <= puerto <= 65535 and puerto != comun.PUERTO_WEB
 

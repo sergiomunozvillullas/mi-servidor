@@ -15,7 +15,7 @@ CONTRASENA = os.environ.get("TERMINAL_PASSWORD", "")
 PUERTO_WEB = int(os.environ.get("PORT", "10000"))
 
 # Variables que tus programas NUNCA deben ver.
-SECRETOS = ("TERMINAL_PASSWORD", "SECRET_KEY", "GITHUB_TOKEN")
+SECRETOS = ("TERMINAL_PASSWORD", "SECRET_KEY", "GITHUB_TOKEN", "TIKTOK_CLIENT_SECRET")
 
 
 def _bin_python_moderno():

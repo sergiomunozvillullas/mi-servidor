@@ -11,6 +11,7 @@ import comun
 import despertador
 import proxy
 import terminal
+import videoclip_web
 
 app = Flask(__name__, static_folder=None)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
@@ -18,6 +19,7 @@ app.config.update(SESSION_COOKIE_NAME="mi_servidor_sesion", SESSION_COOKIE_HTTPO
                   SESSION_COOKIE_SAMESITE="Lax", SESSION_COOKIE_SECURE=bool(os.environ.get("RENDER")),
                   MAX_CONTENT_LENGTH=200 * 1024 * 1024)
 terminal.init_app(app)
+app.register_blueprint(videoclip_web.bp)
 almacen.arrancar()
 despertador.arrancar()
 ARRANQUE = datetime.now(timezone.utc)
@@ -132,6 +134,10 @@ def panel():
 <div class="card"><h2>Terminal</h2>
 <p class="muted">Tu carpeta es <code>~</code> ({html.escape(comun.ESPACIO)}). Todo lo que pongas ahí se guarda.</p>
 <a class="btn" href="/terminal">Abrir terminal</a></div>
+
+<div class="card"><h2>🎬 Videoclips para TikTok</h2>
+<p class="muted">Sube un trozo de tu canción: se saca la letra, se crea un vídeo animado al ritmo y se sube a TikTok.</p>
+<a class="btn" href="/videoclip">Crear vídeo</a></div>
 
 <div class="card"><h2>Tus apps</h2>
 <p class="muted">Arranca una app en la terminal en cualquier puerto (p. ej. 8000) y aparecerá aquí con su enlace.

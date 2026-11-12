@@ -12,3 +12,7 @@ services:
         sync: false
       - key: GITHUB_TOKEN   # para guardar ~/mi-espacio en la rama "datos"
         sync: false
+      - key: TIKTOK_CLIENT_KEY      # app de developers.tiktok.com (para /videoclip)
+        sync: false
+      - key: TIKTOK_CLIENT_SECRET
+        sync: false

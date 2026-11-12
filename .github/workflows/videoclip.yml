@@ -1,0 +1,84 @@
+name: Videoclip para TikTok
+
+# Lo lanza la página /videoclip de tu servidor (o tú a mano desde la pestaña Actions).
+# Coge la canción de la rama "canciones", saca la letra, crea el vídeo y lo sube a TikTok.
+on:
+  workflow_dispatch:
+    inputs:
+      carpeta:
+        description: "Carpeta de la canción dentro de canciones/ (p. ej. 20261112-1200-mi-tema)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videoclip
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CARPETA: canciones/${{ inputs.carpeta }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          ref: canciones
+          path: datos
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: videoclip/requirements.txt
+
+      - name: Programas del sistema (ffmpeg y letra bonita)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get install -y -qq fonts-montserrat || true
+
+      - name: Librerías de Python
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r videoclip/requirements.txt
+
+      - name: Guardar modelos descargados entre ejecuciones
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: modelos-whisper-demucs-v1
+
+      - name: Crear el vídeo (y subirlo a TikTok si está activado)
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python videoclip/generar.py "datos/$CARPETA"
+
+      - name: Guardar el resultado en la rama canciones
+        if: always()
+        working-directory: datos
+        run: |
+          git config user.name "videoclip-bot"
+          git config user.email "videoclip-bot@users.noreply.github.com"
+          git add "$CARPETA"
+          git commit -m "Videoclip listo: ${{ inputs.carpeta }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q origin canciones && git push -q origin HEAD:canciones && break; sleep $((i * 5)); done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: videoclip-${{ inputs.carpeta }}
+          path: |
+            datos/${{ env.CARPETA }}/video.mp4
+            datos/${{ env.CARPETA }}/letra.srt
+            datos/${{ env.CARPETA }}/descripcion.txt
+            datos/${{ env.CARPETA }}/resultado.json
+          if-no-files-found: ignore

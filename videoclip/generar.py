@@ -1,0 +1,126 @@
+"""Canción -> letra con tiempos -> vídeo animado al ritmo -> (opcional) TikTok.
+
+Uso:  python videoclip/generar.py canciones/mi-cancion
+La carpeta tiene el audio (audio.mp3/.wav/.m4a…), opcionalmente portada.jpg y config.json:
+{
+  "titulo": "Sergio — Mi canción",          texto pequeño arriba del vídeo
+  "letra": "primera línea\\nsegunda…",       opcional: tu letra; si está, se usa tal cual (solo se sincroniza)
+  "descripcion": "Nuevo tema 🔥",            texto del post de TikTok
+  "hashtags": "#musica #cantante #parati",
+  "inicio": 0, "duracion": 0,                para recortar el trozo (0 = todo)
+  "paleta": "neon",                          neon, atardecer, oceano, fuego, verde, rosa
+  "idioma": "es", "modelo": "large-v3", "separar_voz": true,
+  "publicar": true, "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE"
+}
+Deja en la carpeta: video.mp4, letra.srt, letra.json, descripcion.txt y resultado.json.
+"""
+import glob
+import json
+import os
+import subprocess
+import sys
+import traceback
+from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import animacion  # noqa: E402
+import audio as analisis_audio  # noqa: E402
+import letra as mod_letra  # noqa: E402
+
+EXT_AUDIO = (".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac", ".opus", ".mp4", ".mov", ".webm")
+
+
+def buscar_audio(carpeta):
+    for r in sorted(glob.glob(os.path.join(carpeta, "*"))):
+        n = os.path.basename(r).lower()
+        if n.endswith(EXT_AUDIO) and not n.startswith("video") and not n.startswith("_"):
+            return r
+    raise SystemExit(f"No hay ningún audio en {carpeta}")
+
+
+def texto_post(cfg):
+    tags = []
+    for t in (cfg.get("hashtags") or "").replace(",", " ").split():
+        t = t if t.startswith("#") else f"#{t}"
+        if t.lower() not in (x.lower() for x in tags):
+            tags.append(t)
+    return " ".join(x for x in [(cfg.get("descripcion") or "").strip(), " ".join(tags)] if x)
+
+
+def main(carpeta):
+    cfg_ruta = os.path.join(carpeta, "config.json")
+    cfg = json.load(open(cfg_ruta, encoding="utf-8")) if os.path.exists(cfg_ruta) else {}
+    resultado = {"empezado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ok": False}
+
+    def guardar():
+        with open(os.path.join(carpeta, "resultado.json"), "w", encoding="utf-8") as f:
+            json.dump(resultado, f, ensure_ascii=False, indent=2)
+
+    try:
+        original = buscar_audio(carpeta)
+        clip = os.path.join(carpeta, "_clip.wav")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+        if float(cfg.get("inicio") or 0) > 0:
+            cmd += ["-ss", str(cfg["inicio"])]
+        cmd += ["-i", original]
+        if float(cfg.get("duracion") or 0) > 0:
+            cmd += ["-t", str(cfg["duracion"])]
+        subprocess.run(cmd + ["-vn", "-ac", "2", "-ar", "44100", clip], check=True)
+
+        print("[1/3] Analizando el ritmo…", flush=True)
+        a = analisis_audio.analizar(clip)
+        resultado.update(duracion=round(a.duracion, 2), bpm=round(a.bpm, 1))
+        print(f"      {a.duracion:.1f} s, {a.bpm:.0f} BPM, {len(a.beats)} beats", flush=True)
+
+        print("[2/3] Sacando la letra…", flush=True)
+        json_previo = os.path.join(carpeta, "letra.json")
+        if cfg.get("reusar_letra") and os.path.exists(json_previo):
+            lineas = mod_letra.desde_json(json.load(open(json_previo, encoding="utf-8")))
+        else:
+            lineas = mod_letra.obtener_lineas(clip, a.duracion, letra=cfg.get("letra"),
+                                              idioma=cfg.get("idioma", "es"), modelo=cfg.get("modelo", "large-v3"),
+                                              usar_demucs=cfg.get("separar_voz", True))
+        with open(os.path.join(carpeta, "letra.srt"), "w", encoding="utf-8") as f:
+            f.write(mod_letra.a_srt(lineas))
+        with open(json_previo, "w", encoding="utf-8") as f:
+            json.dump(mod_letra.a_json(lineas), f, ensure_ascii=False, indent=1)
+        resultado["letra"] = "\n".join(l.texto for l in lineas)
+
+        print("[3/3] Creando el vídeo…", flush=True)
+        portadas = [p for p in glob.glob(os.path.join(carpeta, "portada.*"))
+                    if p.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
+        video = os.path.join(carpeta, "video.mp4")
+        animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
+                             titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
+                             semilla=hash(carpeta) & 0xFFFF)
+        os.remove(clip)
+        texto = texto_post(cfg)
+        with open(os.path.join(carpeta, "descripcion.txt"), "w", encoding="utf-8") as f:
+            f.write(texto + "\n")
+        resultado.update(ok=True, video="video.mp4", texto=texto)
+
+        if cfg.get("publicar"):
+            if not all(os.environ.get(k) for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET",
+                                                     "TIKTOK_REFRESH_TOKEN")):
+                resultado["tiktok"] = {"error": "Faltan los secretos de TikTok en GitHub: no se ha subido."}
+            else:
+                import tiktok
+                try:
+                    resultado["tiktok"] = tiktok.subir(video, texto, cfg.get("modo", "directo"),
+                                                       cfg.get("privacidad", "PUBLIC_TO_EVERYONE"))
+                except Exception as e:  # noqa: BLE001 - el vídeo ya está hecho; apuntamos el fallo
+                    resultado["tiktok"] = {"error": str(e)}
+            print(f"[tiktok] {resultado['tiktok']}", flush=True)
+    except Exception as e:  # noqa: BLE001
+        resultado["error"] = f"{type(e).__name__}: {e}"
+        traceback.print_exc()
+    finally:
+        resultado["terminado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        guardar()
+    if not resultado["ok"]:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1].rstrip("/"))

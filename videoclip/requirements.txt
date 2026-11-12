@@ -1,0 +1,6 @@
+numpy
+librosa==1.0.0
+pillow>=11
+faster-whisper==1.2.1
+demucs==4.1.0
+requests>=2.32

@@ -28,8 +28,11 @@ AJUSTES = os.path.join(comun.CONFIG, "videoclip.json")
 TT_KEY = os.environ.get("TIKTOK_CLIENT_KEY", "")
 TT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "")
 PALETAS = ["neon", "atardecer", "oceano", "fuego", "verde", "rosa"]
+TEMATICAS = ["chica aesthetic", "noche y ciudad", "verano y playa", "romántico", "triste"]
+FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "Frío / noche", "bn": "Blanco y negro"}
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
-               "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": ""}
+               "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
+               "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido"}
 
 
 # --- GitHub ------------------------------------------------------------------
@@ -155,6 +158,10 @@ def inicio():
                 "hashtags": f.get("hashtags", "").strip(),
                 "inicio": float(f.get("inicio") or 0), "duracion": float(f.get("duracion") or 0),
                 "paleta": f.get("paleta") if f.get("paleta") in PALETAS else "neon",
+                "estilo": "musica" if f.get("estilo") == "musica" else "estetico",
+                "tematica": f.get("tematica_libre", "").strip() or (
+                    f.get("tematica") if f.get("tematica") in TEMATICAS else "chica aesthetic"),
+                "filtro": f.get("filtro") if f.get("filtro") in FILTROS else "calido",
                 "idioma": "es", "modelo": "large-v3", "separar_voz": True,
                 "publicar": f.get("publicar") == "1",
                 "modo": "borrador" if f.get("modo") == "borrador" else "directo",
@@ -162,7 +169,7 @@ def inicio():
                     "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY")
                 else "PUBLIC_TO_EVERYONE",
             }
-            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo")})
+            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo", "estilo", "tematica", "filtro")})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -175,6 +182,10 @@ def inicio():
                 pext = os.path.splitext(portada.filename)[1].lower()
                 if pext in (".jpg", ".jpeg", ".png", ".webp"):
                     _subir(f"{base}/portada{pext}", portada.read(), f"Portada: {nombre}")
+            for n, c in enumerate(request.files.getlist("clips")[:20]):
+                cext = os.path.splitext(c.filename or "")[1].lower()
+                if cext in (".mp4", ".mov", ".webm", ".m4v", ".jpg", ".jpeg", ".png", ".webp"):
+                    _subir(f"{base}/clips/{n:02d}{cext}", c.read(), f"Clip: {nombre}")
             _subir(f"{base}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
                    f"Ajustes: {nombre}")
             _lanzar(nombre)
@@ -199,17 +210,28 @@ def inicio():
 
     tt_ok = "✅ conectado" if TT_KEY else "⚠️ sin configurar"
     paletas = "".join(opc(p, p.capitalize(), aj["paleta"]) for p in PALETAS)
+    tematicas = "".join(opc(t, t.capitalize(), aj["tematica"]) for t in TEMATICAS)
+    filtros = "".join(opc(k, v, aj["filtro"]) for k, v in FILTROS.items())
+    libre = "" if aj["tematica"] in TEMATICAS else aj["tematica"]
     cuerpo = f"""<p class=ok>{html.escape(aviso)}</p><p class=err>{html.escape(error)}</p>
 <form method=post enctype=multipart/form-data class=card>
 <h2>Nueva canción</h2>
 <label>Trozo de la canción (mp3, wav, m4a…)<input type=file name=audio accept="audio/*,video/*" required></label>
-<label>Portada (opcional, sale girando en el centro)<input type=file name=portada accept="image/*"></label>
+<label>Estilo<select name=estilo>{opc('estetico', '✨ Aesthetic tipo Pinterest (clips de chicas, ambiente)', aj['estilo'])}
+{opc('musica', '🎵 Visualizador de música', aj['estilo'])}</select></label>
+<div class=dos><label>Temática de los clips<select name=tematica>{tematicas}</select></label>
+<label>Filtro<select name=filtro>{filtros}</select></label></div>
+<label>…o escribe tu temática en inglés (opcional)<input name=tematica_libre value="{html.escape(libre)}"
+placeholder="woman red dress, girl paris, couple car night"></label>
+<label>Tus propios clips o fotos (opcional; si subes, se usan en vez de los de Pexels)
+<input type=file name=clips accept="video/*,image/*" multiple></label>
+<label>Portada (solo estilo visualizador; sale girando en el centro)<input type=file name=portada accept="image/*"></label>
 <label>Texto de arriba del vídeo<input name=titulo value="{html.escape(aj['titulo'])}" placeholder="Tu nombre — Canción"></label>
 <label>Letra (opcional). Si la pegas, sale exactamente así, sin faltas; si no, se saca sola del audio.
 <textarea name=letra rows=6 placeholder="Una línea por frase, como quieras que salga"></textarea></label>
 <div class=dos><label>Empieza en (segundos)<input name=inicio inputmode=decimal placeholder="0"></label>
 <label>Duración (segundos, 0 = todo)<input name=duracion inputmode=decimal placeholder="0"></label></div>
-<label>Colores<select name=paleta>{paletas}</select></label>
+<label>Colores (solo estilo visualizador)<select name=paleta>{paletas}</select></label>
 <label>Texto del post<input name=descripcion placeholder="Nuevo tema 🔥 ¿qué os parece?"></label>
 <label>Hashtags<input name=hashtags value="{html.escape(aj['hashtags'])}"></label>
 <label><input type=checkbox name=publicar value=1 {'checked' if aj['publicar'] else ''}> Subir a TikTok automáticamente</label>
@@ -267,6 +289,8 @@ def tiktok():
 <div class=card><h2>3. Guarda los secretos en GitHub</h2><p>En GitHub → tu repositorio → Settings → Secrets and variables →
 Actions, crea <code>TIKTOK_CLIENT_KEY</code>, <code>TIKTOK_CLIENT_SECRET</code> y <code>TIKTOK_REFRESH_TOKEN</code>
 (este último te lo da el paso 2).</p>
+<p>Para los clips aesthetic: crea una clave gratis en <a href="https://www.pexels.com/api/" target=_blank>pexels.com/api</a>
+y guárdala también en GitHub como secreto <code>PEXELS_API_KEY</code>.</p>
 <p class=muted>Hasta que TikTok revise y apruebe tu app, los vídeos subidos en modo directo solo pueden ser
 <b>privados</b> (“Solo yo”). Puedes usar el modo “A borradores” y publicarlos tú con un toque.</p></div>""",
                    "Conectar TikTok")

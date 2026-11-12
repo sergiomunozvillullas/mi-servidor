@@ -1,0 +1,354 @@
+"""Estilo "Pinterest aesthetic": clips de chicas/ambiente que cambian al ritmo, filtro de película,
+grano, viñeta y la letra en tipografía fina y elegante.
+
+Los clips salen de:
+  1. La carpeta clips/ de la canción (tus vídeos o fotos), si la hay.
+  2. Pexels (vídeos gratis y libres de derechos), buscando la temática que elijas. Necesita PEXELS_API_KEY.
+"""
+import glob
+import math
+import os
+import random
+import subprocess
+
+import numpy as np
+import requests
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
+
+W, H = 1080, 1920
+MARGEN = 1.12                 # los clips se cargan un 12 % más grandes para poder hacer zoom
+GW, GH = int(W * MARGEN) // 2 * 2, int(H * MARGEN) // 2 * 2
+SUB_Y = 1330
+MAX_ANCHO_TEXTO = 900
+EXT_VIDEO = (".mp4", ".mov", ".webm", ".m4v")
+EXT_FOTO = (".jpg", ".jpeg", ".png", ".webp")
+
+TEMATICAS = {
+    "chica aesthetic": ["aesthetic woman", "woman golden hour", "girl sunset field", "woman hair wind",
+                        "woman flowers", "girl city night lights", "woman beach sunset", "woman coffee window",
+                        "woman mirror", "girl walking street", "woman dancing slow motion", "woman car window"],
+    "noche y ciudad": ["woman city night", "neon lights girl", "woman car night", "city lights bokeh",
+                       "girl rooftop night", "woman rain window night"],
+    "verano y playa": ["woman beach sunset", "girl ocean waves", "woman summer field", "woman swimming pool",
+                       "girl sunglasses summer", "woman sand beach walk"],
+    "romántico": ["couple sunset", "couple holding hands", "woman flowers bouquet", "couple city night",
+                  "woman candle light", "couple dancing"],
+    "triste": ["woman rain window", "girl alone sad", "woman looking out window", "rain drops glass",
+               "woman walking alone", "girl crying"],
+}
+
+FUENTES = [
+    "/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Italic.otf",
+    "/usr/share/fonts/opentype/ebgaramond/EBGaramond-Italic.otf",
+    "/usr/share/fonts/truetype/ebgaramond/EBGaramond12-Italic.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
+    "/usr/share/fonts/truetype/freefont/FreeSerifItalic.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+]
+
+
+def _fuente(tam):
+    for r in FUENTES + glob.glob("/usr/share/fonts/**/*Serif*Italic*.[ot]tf", recursive=True):
+        try:
+            return ImageFont.truetype(r, tam)
+        except OSError:
+            continue
+    return ImageFont.load_default(tam)
+
+
+# --- Filtros de color (tablas para Image.point, muy rápido) --------------------------
+
+def _curva(x, negro=0, blanco=255, contraste=1.0, gamma=1.0):
+    x = np.arange(256) / 255.0
+    x = x ** gamma
+    x = 0.5 + (x - 0.5) * contraste
+    return np.clip(negro + np.clip(x, 0, 1) * (blanco - negro), 0, 255)
+
+
+def tabla_filtro(nombre):
+    if nombre == "bn":
+        return None  # blanco y negro se trata aparte
+    ajustes = {  # (negro, blanco, contraste, gamma) por canal R, G, B
+        "calido": [(22, 255, 1.05, 0.95), (16, 242, 1.02, 1.0), (10, 222, 0.98, 1.08)],
+        "suave":  [(34, 255, 0.92, 0.9), (24, 240, 0.92, 0.95), (30, 238, 0.92, 0.95)],
+        "noche":  [(8, 228, 1.08, 1.05), (16, 240, 1.05, 1.0), (24, 255, 1.02, 0.95)],
+    }.get(nombre, [(22, 255, 1.05, 0.95), (16, 242, 1.02, 1.0), (10, 222, 0.98, 1.08)])
+    return [int(v) for canal in ajustes for v in _curva(None, *canal)]
+
+
+# --- Clips ----------------------------------------------------------------------
+
+def clips_propios(carpeta):
+    rutas = sorted(glob.glob(os.path.join(carpeta, "clips", "*")))
+    return [r for r in rutas if r.lower().endswith(EXT_VIDEO + EXT_FOTO)]
+
+
+def clips_pexels(tematica, cuantos, destino, semilla=0):
+    clave = os.environ.get("PEXELS_API_KEY")
+    if not clave:
+        raise RuntimeError("Falta PEXELS_API_KEY (o sube tus propios clips).")
+    rng = random.Random(semilla)
+    consultas = TEMATICAS.get(tematica) or [t.strip() for t in tematica.split(",") if t.strip()] \
+        or TEMATICAS["chica aesthetic"]
+    consultas = consultas[:]
+    rng.shuffle(consultas)
+    candidatos, vistos = [], set()
+    for q in consultas:
+        r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": clave}, timeout=30,
+                         params={"query": q, "orientation": "portrait", "per_page": 15,
+                                 "page": rng.randint(1, 3), "min_duration": 4})
+        if r.status_code != 200:
+            print(f"[pexels] '{q}': HTTP {r.status_code}", flush=True)
+            continue
+        for v in r.json().get("videos", []):
+            archivos = [f for f in v.get("video_files", [])
+                        if f.get("width") and f.get("height") and f["height"] > f["width"] and f["height"] >= 1280]
+            if not archivos or v["id"] in vistos:
+                continue
+            mejor = min(archivos, key=lambda f: abs(f["height"] - 1920))
+            vistos.add(v["id"])
+            candidatos.append((q, v["id"], mejor["link"], v.get("duration", 5)))
+    rng.shuffle(candidatos)
+    # intercalar temas para que no salgan seguidos dos clips iguales
+    elegidos, por_tema = [], {}
+    for c in candidatos:
+        por_tema.setdefault(c[0], []).append(c)
+    while len(elegidos) < cuantos and any(por_tema.values()):
+        for q in list(por_tema):
+            if por_tema[q] and len(elegidos) < cuantos:
+                elegidos.append(por_tema[q].pop())
+    os.makedirs(destino, exist_ok=True)
+    rutas = []
+    for q, vid, url, _ in elegidos:
+        ruta = os.path.join(destino, f"pexels-{vid}.mp4")
+        with requests.get(url, stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(ruta, "wb") as f:
+                for trozo in r.iter_content(1 << 20):
+                    f.write(trozo)
+        rutas.append(ruta)
+        print(f"[pexels] {q}: {url}", flush=True)
+    if not rutas:
+        raise RuntimeError("Pexels no devolvió ningún vídeo para esa temática.")
+    return rutas
+
+
+def _duracion(ruta):
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", ruta],
+                           capture_output=True, text=True, timeout=30)
+        return float(r.stdout.strip())
+    except (ValueError, subprocess.SubprocessError):
+        return 0.0
+
+
+# --- Montaje al ritmo -------------------------------------------------------------
+
+def cortes(analisis, objetivo=2.4):
+    """Tiempos de corte sobre los beats, con escenas de unos `objetivo` segundos."""
+    dur, beats = analisis.duracion, list(analisis.beats)
+    if len(beats) < 4:
+        n = max(1, round(dur / objetivo))
+        return [dur * k / n for k in range(n + 1)]
+    periodo = float(np.median(np.diff(beats)))
+    cada = max(1, round(objetivo / periodo))
+    if cada > 2:
+        cada = 2 ** round(math.log2(cada))  # 2, 4, 8 beats: queda más musical
+    puntos = [0.0] + [b for b in beats[cada::cada] if b < dur - 0.8] + [dur]
+    return puntos
+
+
+class Fuente:
+    """Da fotogramas de un clip (vídeo o foto) ya recortados a GWxGH."""
+
+    def __init__(self, ruta, inicio, duracion, fps):
+        self.foto = None
+        self.proc = None
+        self.ultimo = None
+        if ruta.lower().endswith(EXT_FOTO):
+            self.foto = ImageOps.fit(Image.open(ruta).convert("RGB"), (GW, GH))
+        else:
+            vf = (f"scale={GW}:{GH}:force_original_aspect_ratio=increase,crop={GW}:{GH},fps={fps}")
+            self.proc = subprocess.Popen(
+                ["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", f"{inicio:.2f}", "-i", ruta,
+                 "-t", f"{duracion + 0.5:.2f}", "-an", "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                stdout=subprocess.PIPE)
+
+    def siguiente(self):
+        if self.foto is not None:
+            return self.foto
+        datos = self.proc.stdout.read(GW * GH * 3)
+        if len(datos) == GW * GH * 3:
+            self.ultimo = Image.frombytes("RGB", (GW, GH), datos)
+        return self.ultimo or Image.new("RGB", (GW, GH), (20, 16, 14))
+
+    def cerrar(self):
+        if self.proc:
+            self.proc.kill()
+            self.proc.wait()
+
+
+class Estetico:
+    def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0):
+        self.a = analisis
+        self.lineas = lineas
+        self.titulo = titulo.lower() if minusculas else titulo
+        self.minusculas = minusculas
+        self.rng = random.Random(semilla)
+        self.f_sub = _fuente(78)
+        self.f_tit = _fuente(40)
+        self.filtro = filtro
+        self._sombra_k = None
+        self.tabla = tabla_filtro(filtro)
+        self.puntos = cortes(analisis)
+        # asignar un clip a cada escena (sin repetir seguidos)
+        orden = clips[:]
+        self.rng.shuffle(orden)
+        self.escenas = []
+        for k in range(len(self.puntos) - 1):
+            ruta = orden[k % len(orden)]
+            dur = self.puntos[k + 1] - self.puntos[k]
+            total = _duracion(ruta) if ruta.lower().endswith(EXT_VIDEO) else 0
+            ini = self.rng.uniform(0, max(0.0, total - dur - 0.5)) if total else 0
+            self.escenas.append((self.puntos[k], self.puntos[k + 1], ruta, ini))
+        # viñeta y grano precalculados
+        y, x = np.mgrid[0:H, 0:W]
+        d = np.sqrt(((x - W / 2) / (W * 0.62)) ** 2 + ((y - H / 2) / (H * 0.62)) ** 2)
+        vin = np.clip(1.08 - 0.55 * d ** 2.2, 0.35, 1) * 255
+        self.vineta = Image.fromarray(np.repeat(vin[:, :, None], 3, axis=2).astype(np.uint8))
+        rng = np.random.default_rng(semilla)
+        self.granos = [Image.fromarray(np.repeat(rng.integers(0, 22, (H, W, 1), dtype=np.uint8), 3, axis=2))
+                       for _ in range(6)]
+
+    # --- imagen ---------------------------------------------------------------------
+
+    def _encuadre(self, img, progreso, golpe, direccion):
+        """Zoom lento (Ken Burns) + pequeño empujón en cada beat."""
+        z = 1 + 0.07 * progreso + 0.025 * golpe
+        z = min(z, MARGEN - 0.001)
+        cw, ch = GW / z, GH / z
+        dx = (GW - cw) / 2 + direccion * (GW - cw) / 2 * (progreso - 0.5)
+        dy = (GH - ch) / 2
+        return img.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
+
+    def _color(self, img, i):
+        if self.filtro == "bn":
+            img = ImageOps.grayscale(img).point(lambda v: 18 + v * 0.9).convert("RGB")
+        else:
+            img = img.point(self.tabla)
+        img = ImageChops.multiply(img, self.vineta)
+        return ImageChops.add(img, self.granos[i % len(self.granos)], scale=1, offset=-11)
+
+    # --- letra ----------------------------------------------------------------------
+
+    def _texto(self, p):
+        return p.texto.lower() if self.minusculas else p.texto
+
+    def _filas(self, palabras):
+        f, esp = self.f_sub, self.f_sub.getlength(" ")
+        anchos = [f.getlength(self._texto(p)) for p in palabras]
+
+        def medir(r):
+            return sum(anchos[j] for j in r) + esp * (len(r) - 1)
+
+        n = len(palabras)
+        if n > 1 and medir(range(n)) > MAX_ANCHO_TEXTO:
+            c = min(range(1, n), key=lambda c: max(medir(range(c)), medir(range(c, n))))
+            rangos = [range(c), range(c, n)]
+        else:
+            rangos = [range(n)]
+        return [([(palabras[j], anchos[j]) for j in r], medir(r)) for r in rangos], esp
+
+    def _subtitulos(self, img, t):
+        k = None
+        for j, l in enumerate(self.lineas):
+            sig = self.lineas[j + 1].inicio if j + 1 < len(self.lineas) else 1e9
+            if l.inicio - 0.3 <= t < min(sig - 0.05, l.fin + 1.2):
+                k = j
+                break
+        if k is None:
+            return
+        linea = self.lineas[k]
+        a = min(1, (t - (linea.inicio - 0.3)) / 0.35)
+        sale = max(0.0, min(1, (min(self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9,
+                                    linea.fin + 1.2) - t) / 0.25))
+        a = min(a, sale)
+        filas, esp = self._filas(linea.palabras)
+        alto = 96
+        y0 = SUB_Y - (len(filas) - 1) * alto / 2 + 14 * (1 - a)
+        img.paste((0, 0, 0), (0, int(y0) - 150), self._sombra(k, filas, esp, alto, a))
+        d = ImageDraw.Draw(img, "RGBA")
+        y = y0
+        for fila, ancho in filas:
+            x = (W - ancho) / 2
+            for p, w in fila:
+                op = 1.0 if t >= p.inicio else 0.55
+                d.text((x, y), self._texto(p), font=self.f_sub, anchor="lm", fill=(255, 250, 244, int(255 * a * op)),
+                       stroke_width=1, stroke_fill=(40, 28, 24, int(90 * a * op)))
+                x += w + esp
+            y += alto
+
+    def _sombra(self, k, filas, esp, alto, a):
+        """Sombra difuminada detrás de la frase (se calcula una vez por frase)."""
+        if self._sombra_k != k:
+            capa = Image.new("L", (W, 300 + alto * len(filas)), 0)
+            d = ImageDraw.Draw(capa)
+            y = 150
+            for fila, ancho in filas:
+                x = (W - ancho) / 2
+                for p, w in fila:
+                    d.text((x, y + 4), self._texto(p), font=self.f_sub, anchor="lm", fill=200,
+                           stroke_width=10, stroke_fill=200)
+                    x += w + esp
+                y += alto
+            self._sombra_k, self._sombra_capa = k, capa.filter(ImageFilter.GaussianBlur(22))
+        return self._sombra_capa.point(lambda v: int(v * 0.8 * a))
+
+    def _titulo(self, img):
+        if not self.titulo:
+            return
+        d = ImageDraw.Draw(img, "RGBA")
+        texto = " ".join(self.titulo)  # letras espaciadas, muy "pinterest"
+        while self.f_tit.getlength(texto) > W - 120 and len(texto) > 3:
+            texto = texto[:-2]
+        d.text((W / 2, 230), texto, font=self.f_tit, anchor="mm", fill=(255, 250, 244, 210),
+               stroke_width=2, stroke_fill=(0, 0, 0, 70))
+
+
+def renderizar(analisis, lineas, audio, salida, clips, **opciones):
+    est = Estetico(analisis, lineas, clips, **opciones)
+    fps = analisis.fps
+    cmd = ["ffmpeg", "-y", "-loglevel", "error",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
+           "-i", audio, "-map", "0:v", "-map", "1:a",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-profile:v", "high",
+           "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", salida]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    total = analisis.frames
+    i = 0
+    for n, (ini, fin, ruta, offset) in enumerate(est.escenas):
+        fuente = Fuente(ruta, offset, fin - ini, fps)
+        direccion = 1 if n % 2 else -1
+        f_ini, f_fin = int(round(ini * fps)), min(total, int(round(fin * fps)))
+        try:
+            for i in range(f_ini, f_fin):
+                prog = (i - f_ini) / max(1, f_fin - f_ini)
+                img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion)
+                img = est._color(img, i)
+                desde_corte = i - f_ini
+                if n > 0 and desde_corte < 4:  # destello suave en cada corte
+                    img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
+                est._titulo(img)
+                est._subtitulos(img, i / fps)
+                if i < 8:
+                    img = Image.blend(Image.new("RGB", (W, H)), img, i / 8)
+                proc.stdin.write(img.tobytes())
+                if i % (fps * 5) == 0:
+                    print(f"[video] {i}/{total} fotogramas", flush=True)
+        finally:
+            fuente.cerrar()
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg falló al crear el vídeo")
+    print(f"[video] Listo: {salida}", flush=True)

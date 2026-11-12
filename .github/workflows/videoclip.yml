@@ -40,7 +40,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          sudo apt-get install -y -qq fonts-montserrat || true
+          sudo apt-get install -y -qq fonts-montserrat fonts-ebgaramond || true
 
       - name: Librerías de Python
         run: |
@@ -60,6 +60,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python videoclip/generar.py "datos/$CARPETA"
 
       - name: Guardar el resultado en la rama canciones
@@ -68,7 +69,7 @@ jobs:
         run: |
           git config user.name "videoclip-bot"
           git config user.email "videoclip-bot@users.noreply.github.com"
-          git add "$CARPETA"
+          git add "$CARPETA" ":!$CARPETA/_clips" ":!$CARPETA/_clip.wav"
           git commit -m "Videoclip listo: ${{ inputs.carpeta }}" || exit 0
           for i in 1 2 3 4; do git pull --rebase -q origin canciones && git push -q origin HEAD:canciones && break; sleep $((i * 5)); done
 

@@ -8,7 +8,10 @@ La carpeta tiene el audio (audio.mp3/.wav/.m4a…), opcionalmente portada.jpg y 
   "descripcion": "Nuevo tema 🔥",            texto del post de TikTok
   "hashtags": "#musica #cantante #parati",
   "inicio": 0, "duracion": 0,                para recortar el trozo (0 = todo)
-  "paleta": "neon",                          neon, atardecer, oceano, fuego, verde, rosa
+  "estilo": "estetico",                      estetico (clips tipo Pinterest) o musica (visualizador)
+  "tematica": "chica aesthetic",             temática de los clips (o tus clips en la carpeta clips/)
+  "filtro": "calido",                        calido, suave, noche, bn
+  "paleta": "neon",                          (estilo musica) neon, atardecer, oceano, fuego, verde, rosa
   "idioma": "es", "modelo": "large-v3", "separar_voz": true,
   "publicar": true, "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE"
 }
@@ -17,6 +20,7 @@ Deja en la carpeta: video.mp4, letra.srt, letra.json, descripcion.txt y resultad
 import glob
 import json
 import os
+import shutil
 import subprocess
 import sys
 import traceback
@@ -91,9 +95,22 @@ def main(carpeta):
         portadas = [p for p in glob.glob(os.path.join(carpeta, "portada.*"))
                     if p.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
         video = os.path.join(carpeta, "video.mp4")
-        animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
-                             titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
-                             semilla=hash(carpeta) & 0xFFFF)
+        semilla = sum(map(ord, carpeta))
+        if cfg.get("estilo", "estetico") == "musica":
+            animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
+                                 titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
+                                 semilla=semilla)
+        else:
+            import estetico
+            clips = estetico.clips_propios(carpeta)
+            if not clips:
+                n = len(estetico.cortes(a)) - 1
+                clips = estetico.clips_pexels(cfg.get("tematica") or "chica aesthetic", min(n, 14),
+                                              os.path.join(carpeta, "_clips"), semilla)
+            estetico.renderizar(a, lineas, clip, video, clips, titulo=cfg.get("titulo", ""),
+                                filtro=cfg.get("filtro", "calido"), minusculas=cfg.get("minusculas", True),
+                                semilla=semilla)
+            shutil.rmtree(os.path.join(carpeta, "_clips"), ignore_errors=True)
         os.remove(clip)
         texto = texto_post(cfg)
         with open(os.path.join(carpeta, "descripcion.txt"), "w", encoding="utf-8") as f:

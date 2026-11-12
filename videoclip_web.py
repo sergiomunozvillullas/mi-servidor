@@ -80,13 +80,9 @@ def _subir(ruta, contenido, mensaje):
 
 
 def _lanzar(carpeta):
-    r = _gh("POST", f"/actions/workflows/{WORKFLOW}/dispatches",
-            json={"ref": _rama_principal(), "inputs": {"carpeta": carpeta}})
-    if r.status_code != 204:
-        raise RuntimeError(
-            f"La canción está guardada, pero no pude lanzar el workflow ({r.status_code}). Tu GITHUB_TOKEN "
-            f"necesita el permiso 'Actions: Read and write'. Mientras tanto lánzalo a mano en GitHub > Actions > "
-            f"'Videoclip para TikTok' con la carpeta {carpeta}.")
+    """No hace falta hacer nada: al guardar config.json en la rama "canciones", GitHub Actions
+    arranca solo (.github/workflows/videoclip.yml). Así el token no necesita permiso de Actions."""
+    return carpeta
 
 
 def _canciones(limite=12):

@@ -1,8 +1,12 @@
 name: Videoclip para TikTok
 
-# Lo lanza la página /videoclip de tu servidor (o tú a mano desde la pestaña Actions).
-# Coge la canción de la rama "canciones", saca la letra, crea el vídeo y lo sube a TikTok.
+# Se lanza solo cuando la página /videoclip guarda una canción en la rama "canciones"
+# (o a mano desde la pestaña Actions indicando la carpeta).
+# Coge la canción, saca la letra, crea el vídeo y lo sube a TikTok si está activado.
 on:
+  push:
+    branches: [canciones]
+    paths: ["canciones/*/config.json"]
   workflow_dispatch:
     inputs:
       carpeta:
@@ -13,22 +17,38 @@ permissions:
   contents: write
 
 concurrency:
-  group: videoclip
+  group: videoclip-${{ github.sha }}-${{ inputs.carpeta }}
   cancel-in-progress: false
 
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    env:
-      CARPETA: canciones/${{ inputs.carpeta }}
+    timeout-minutes: 90
     steps:
+      # El código siempre se coge de la rama principal (aunque lo lance un push a "canciones")
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - uses: actions/checkout@v4
         with:
           ref: canciones
           path: datos
+          fetch-depth: 2
+
+      - name: ¿Qué canciones hay que hacer?
+        id: cuales
+        working-directory: datos
+        run: |
+          if [ -n "${{ inputs.carpeta }}" ]; then
+            lista="canciones/${{ inputs.carpeta }}"
+          else
+            lista=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null \
+                    || git diff --name-only HEAD~1 HEAD)
+            lista=$(echo "$lista" | grep -E '^canciones/[^/]+/config\.json$' | xargs -r -n1 dirname | sort -u)
+          fi
+          echo "$lista"
+          { echo "lista<<FIN"; echo "$lista"; echo "FIN"; } >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
         with:
@@ -36,7 +56,7 @@ jobs:
           cache: pip
           cache-dependency-path: videoclip/requirements.txt
 
-      - name: Programas del sistema (ffmpeg y letra bonita)
+      - name: Programas del sistema (ffmpeg y tipografías)
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
@@ -57,31 +77,33 @@ jobs:
             ~/.cache/torch
           key: modelos-whisper-demucs-v1
 
-      - name: Crear el vídeo (y subirlo a TikTok si está activado)
+      - name: Crear los vídeos (y subirlos a TikTok si está activado)
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python videoclip/generar.py "datos/$CARPETA"
+          LISTA: ${{ steps.cuales.outputs.lista }}
+        run: |
+          fallos=0
+          for c in $LISTA; do
+            echo "::group::$c"
+            python videoclip/generar.py "datos/$c" || fallos=$((fallos + 1))
+            echo "::endgroup::"
+          done
+          exit $fallos
 
       - name: Guardar el resultado en la rama canciones
         if: always()
         working-directory: datos
+        env:
+          LISTA: ${{ steps.cuales.outputs.lista }}
         run: |
           git config user.name "videoclip-bot"
           git config user.email "videoclip-bot@users.noreply.github.com"
-          git add "$CARPETA" ":!$CARPETA/_clips" ":!$CARPETA/_clip.wav"
-          git commit -m "Videoclip listo: ${{ inputs.carpeta }}" || exit 0
+          for c in $LISTA; do
+            rm -rf "$c/_clips" "$c/_clip.wav"
+            git add "$c"
+          done
+          git commit -m "Videoclip listo: $(echo $LISTA | tr ' ' ',')" || exit 0
           for i in 1 2 3 4; do git pull --rebase -q origin canciones && git push -q origin HEAD:canciones && break; sleep $((i * 5)); done
-
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: videoclip-${{ inputs.carpeta }}
-          path: |
-            datos/${{ env.CARPETA }}/video.mp4
-            datos/${{ env.CARPETA }}/letra.srt
-            datos/${{ env.CARPETA }}/descripcion.txt
-            datos/${{ env.CARPETA }}/resultado.json
-          if-no-files-found: ignore

@@ -341,6 +341,20 @@ font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
 font-weight:700;display:grid;place-items:center;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .h1-carpeta{font-size:28px!important;overflow-wrap:anywhere}
 .rejilla.sin-caja{padding-bottom:calc(40px + var(--abajo))}
+/* pantalla de un vídeo en el ordenador: letra | vídeo | botones */
+.editar-mini{float:right;text-transform:none;letter-spacing:0;font-size:13px}
+@media(min-width:960px){
+  .detalle:has(.tres){max-width:1280px;padding:10px 28px 40px}
+  .tres{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,400px) minmax(0,1fr);gap:0 36px;
+  grid-template-areas:"letra video acciones" "letra video archivos";grid-template-rows:auto 1fr;align-items:start}
+  .c-video{grid-area:video;position:sticky;top:70px}
+  .c-acciones{grid-area:acciones}.c-archivos{grid-area:archivos}
+  .c-letra{grid-area:letra;position:sticky;top:70px}
+  .c-letra .texto-letra{max-height:calc(100vh - 150px);overflow-y:auto}
+  .c-video video{max-height:calc(100vh - 230px);width:auto;max-width:100%}
+  .c-acciones .seccion:first-of-type,.c-letra .seccion{margin-top:14px}
+  .c-acciones .acciones{margin-top:14px}
+}
 .mas-version{margin-top:12px;max-width:200px}.mas-version .accion{flex-direction:row;gap:8px;padding:11px 16px}
 .mas-version .accion span{font-size:18px}
 </style>"""
@@ -516,8 +530,18 @@ def ver(carpeta):
     if not re.fullmatch(r"[\w.-]+", carpeta):
         return "No", 404
     res = _resultado(carpeta)
-    p = _vigente(res, _progresos().get(carpeta))
+    progresos = _progresos()
+    p = _vigente(res, progresos.get(carpeta))
     nombre, tipo = _nombre_bonito(carpeta, res, p)
+    volver, texto_volver = "/videoclip", "‹ Videoclips"
+    try:  # si está en una carpeta: «atrás» vuelve a ella y se usa el nombre de la canción
+        for clave, nom_g, items in _agrupar(_canciones(60), progresos):
+            if any(c == carpeta for c, _ in items):
+                nombre = nom_g
+                if len(items) > 1:
+                    volver, texto_volver = f"/videoclip/c/{clave}", f"‹ {nom_g}"
+    except Exception:  # noqa: BLE001
+        pass
     aviso, error = session.pop("vc_aviso", ""), session.pop("vc_error", "")
     toast = f"<div class='toast{' mal' if error else ''}' id=toast>{html.escape(error or aviso)}</div>" if (aviso or error) else ""
 
@@ -565,9 +589,13 @@ setInterval(async () => {{
         subir = "" if tt.get("publish_id") else (
             f"<form method=post action='/videoclip/publicar/{carpeta}'>"
             f"<button class=accion><span>📤</span>Subir a TikTok</button></form>")
-        cuerpo = f"""<video controls playsinline preload=metadata poster='/videoclip/archivo/{de}/miniatura.jpg'
+        cuerpo = f"""<div class=tres>
+<section class=c-video>
+<video controls playsinline preload=metadata poster='/videoclip/archivo/{de}/miniatura.jpg'
 src='/videoclip/archivo/{de}/video.mp4'></video>
 <h2>{html.escape(nombre)}</h2><p class=meta>{html.escape(detalles)}<br>{estado_tt}</p>
+</section>
+<section class=c-acciones>
 <div class=acciones>
   <a class='accion azul' href='/videoclip/archivo/{de}/video.mp4?descargar=1'><span>⬇️</span>Descargar</a>
   <a class=accion href='/videoclip/editar/{carpeta}'><span>✏️</span>Editar letra</a>
@@ -582,20 +610,19 @@ src='/videoclip/archivo/{de}/video.mp4'></video>
   <label class=fila><span>Letra animada</span><select name=letra_animada>{letras}</select></label>
   <button class=boton>Crear otra versión así</button>
 </form>
-<p class=seccion>Letra</p><pre class=texto-letra>{html.escape(res.get('letra') or '—')}</pre>
+</section>
+<section class=c-letra>
+<p class=seccion>Letra <a class=editar-mini href='/videoclip/editar/{carpeta}'>Editar</a></p>
+<pre class=texto-letra>{html.escape(res.get('letra') or '—')}</pre>
+</section>
+<section class=c-archivos>
 <p class=seccion>Archivos</p>
 <div class=grupo>
   <a class=fila href='/videoclip/archivo/{de}/letra.srt?descargar=1'><span>Subtítulos (.srt)</span><span class=t3>›</span></a>
   <a class=fila href='/videoclip/archivo/{carpeta}/descripcion.txt'><span>Texto del post</span><span class=t3>›</span></a>
+</div>
+</section>
 </div>"""
-    volver, texto_volver = "/videoclip", "‹ Videoclips"
-    try:
-        progresos = _progresos()
-        for clave, nom_g, items in _agrupar(_canciones(60), progresos):
-            if len(items) > 1 and any(c == carpeta for c, _ in items):
-                volver, texto_volver = f"/videoclip/c/{clave}", f"‹ {nom_g}"
-    except Exception:  # noqa: BLE001
-        pass
     return _pagina_ios(f"""{toast}<nav class=nav><a href="{volver}" class=atras>{html.escape(texto_volver[:28])}</a>
 <span></span></nav>
 <main class=detalle>{cuerpo}</main>

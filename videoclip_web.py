@@ -143,7 +143,7 @@ def _preparar_progreso(cfg, nombre):
     cfg["clave_progreso"] = clave
     cfg["url_progreso"] = f"{base}/videoclip/progreso/{nombre}"
     _apuntar_progreso(nombre, pct=2, texto="En cola: esperando a que GitHub empiece…", fin=False, ok=None,
-                      archivo=cfg.get("archivo") or cfg.get("titulo") or "")
+                      archivo=cfg.get("archivo") or "", origen=cfg.get("origen") or "")
 
 
 def _resultado(c):
@@ -152,6 +152,11 @@ def _resultado(c):
     rr = _gh("GET", f"/contents/canciones/{c}/resultado.json?ref={RAMA}",
              headers={"Accept": "application/vnd.github.raw"})
     res = rr.json() if rr.status_code == 200 else None
+    if res and res.get("ok") and "origen" not in res and c.endswith(tuple(s for s, _ in SUFIJOS)):
+        try:  # vídeos de antes: de qué canción salen (para meterlos en su carpeta)
+            res["origen"] = _leer_config(c).get("origen", "")
+        except Exception:  # noqa: BLE001
+            pass
     if res and res.get("ok"):
         _resultados[c] = res
     return res
@@ -313,6 +318,31 @@ background:var(--s1);color:var(--t1);font-size:14px;font-weight:600;border:0;fon
 .grupo .boton{width:100%;border:0;background:transparent;color:var(--acc);font:inherit;font-size:15px;padding:12px;cursor:pointer;
 border-top:.5px solid var(--sep)}
 .rojo{color:var(--rojo)}.verde{color:var(--verde)}
+/* cerrar las opciones */
+.asa{display:block;width:44px;height:5px;border-radius:99px;background:var(--s3);border:0;margin:0 auto 9px;padding:0;
+cursor:pointer}
+.asa::before{content:"";display:block;margin:-12px -20px;height:29px}
+.opciones summary{position:sticky;top:-10px;z-index:2;background:rgba(28,28,30,.97);margin:0 -10px;padding:10px 16px 6px}
+.flecha{display:inline-block;transition:transform .2s;font-weight:700}
+.opciones[open] .flecha{transform:rotate(180deg)}
+.listo{display:block;width:100%;margin:6px 0 2px;border:0;border-radius:14px;padding:13px;background:var(--s2);color:var(--acc);
+font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
+.compositor.abierto{border-color:rgba(255,255,255,.22)}
+.velo{position:fixed;inset:0;z-index:5;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s}
+.velo.visible{opacity:1;pointer-events:auto}
+/* carpetas por canción */
+.mosaico{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;padding:3px;background:var(--s2)}
+.mosaico img,.mosaico .mini{width:100%;height:100%;object-fit:cover;border-radius:12px;display:block;min-height:0}
+.mosaico .mini{display:grid;place-items:center;background:linear-gradient(160deg,#2a2342,#12101c)}
+.mosaico .mini .anillo{width:60%}.mosaico .mini .anillo::before{background:#17151f}
+.mosaico .mini.mal{background:#1c1416;font-size:18px}
+.tile.carpeta{position:relative}
+.cuenta{position:absolute;top:6px;right:6px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;font-size:12px;
+font-weight:700;display:grid;place-items:center;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.h1-carpeta{font-size:28px!important;overflow-wrap:anywhere}
+.rejilla.sin-caja{padding-bottom:calc(40px + var(--abajo))}
+.mas-version{margin-top:12px;max-width:200px}.mas-version .accion{flex-direction:row;gap:8px;padding:11px 16px}
+.mas-version .accion span{font-size:18px}
 </style>"""
 
 
@@ -349,9 +379,12 @@ def _vigente(res, p):
     return p if p.get("hora", 0) > terminado else None
 
 
-def _tile(c, res, p):
+def _tile(c, res, p, en_carpeta=False):
     p = _vigente(res, p)
     nombre, tipo = _nombre_bonito(c, res, p)
+    if en_carpeta:  # dentro de la carpeta todos son la misma canción: se nombran por versión y hora
+        m = re.match(r"\d{8}-(\d{2})(\d{2})", c)
+        nombre = f"{(tipo or 'original').capitalize()}" + (f" · {m.group(1)}:{m.group(2)}" if m else "")
     enlace = f"/videoclip/v/{c}"
     nom = f"<div class=tname>{html.escape(nombre)}</div>"
     if p and not p.get("fin"):
@@ -378,6 +411,102 @@ def _tile(c, res, p):
     sub = ESCENARIOS.get(res.get("escena"), "").split(" ", 1)[-1] or "Listo"
     return (f"<a class=tile href='{enlace}'><div class=thumb><img loading=lazy alt='' "
             f"src='/videoclip/archivo/{de}/miniatura.jpg'>{marca}</div>{nom}<div class=tsub>{html.escape(sub)}</div></a>")
+
+
+def _agrupar(lista, progresos):
+    """Junta los vídeos que salen del mismo audio. Devuelve [(clave, nombre, [(carpeta, res), ...]), ...]
+    en orden del más reciente al más antiguo."""
+    info = {c: (res or {}) for c, res in lista}
+
+    def raiz(c, vueltas=0):
+        origen = info.get(c, {}).get("origen") or (progresos.get(c) or {}).get("origen")
+        if origen and origen in info and origen != c and vueltas < 6:
+            return raiz(origen, vueltas + 1)
+        return c
+
+    grupos = {}
+    for c, res in lista:
+        r = raiz(c)
+        nombre, _ = _nombre_bonito(r, info.get(r), progresos.get(r))
+        clave = _slug(os.path.splitext(nombre)[0])
+        grupos.setdefault(clave, [nombre, []])[1].append((c, res))
+    return [(k, v[0], v[1]) for k, v in grupos.items()]
+
+
+def _mini(c, res, p):
+    """Una de las fotitos del mosaico de una carpeta."""
+    p = _vigente(res, p)
+    if p and not p.get("fin") or (res is None and not (p and p.get("fin"))):
+        return f"<div class=mini style='--p:{float((p or {}).get('pct', 3)):.0f}'><div class=anillo></div></div>"
+    if not (res and res.get("ok")):
+        return "<div class='mini mal'>⚠️</div>"
+    return f"<img loading=lazy alt='' src='/videoclip/archivo/{res.get('video_de') or c}/miniatura.jpg'>"
+
+
+def _tile_carpeta(clave, nombre, items, progresos):
+    haciendo = [(c, _vigente(r, progresos.get(c))) for c, r in items]
+    haciendo = [(c, p) for c, p in haciendo if p and not p.get("fin")]
+    fotos = "".join(_mini(c, r, progresos.get(c)) for c, r in items[:4])
+    n = len(items)
+    if haciendo:
+        c, p = haciendo[0]
+        pct = float(p.get("pct", 0))
+        return (f"<a class='tile carpeta haciendo' href='/videoclip/c/{clave}' data-c='{c}' style='--p:{pct:.0f}'>"
+                f"<div class='thumb mosaico'>{fotos}</div><span class=cuenta>{n}</span>"
+                f"<div class=tname>📁 {html.escape(nombre)}</div>"
+                f"<div class=tsub>Creando una versión… <span class=pct>{pct:.0f}%</span></div></a>")
+    return (f"<a class='tile carpeta' href='/videoclip/c/{clave}'><div class='thumb mosaico'>{fotos}</div>"
+            f"<span class=cuenta>{n}</span><div class=tname>📁 {html.escape(nombre)}</div>"
+            f"<div class=tsub>{n} vídeos</div></a>")
+
+
+def _js_progreso():
+    """Hace que los cuadrados que se están creando se actualicen solos."""
+    return """<script>
+const enCurso = [...document.querySelectorAll(".tile.haciendo")];
+if (enCurso.length) setInterval(async () => {
+  try {
+    const d = await (await fetch("/videoclip/estado.json", {cache: "no-store"})).json();
+    let recargar = false;
+    for (const t of enCurso) {
+      const p = d[t.dataset.c];
+      if (!p) continue;
+      t.style.setProperty("--p", p.pct);
+      t.querySelectorAll(".pct").forEach(e => e.textContent = Math.round(p.pct) + "%");
+      const sub = t.querySelector(".tsub");
+      if (!t.classList.contains("carpeta")) sub.textContent = p.texto;
+      if (p.fin) recargar = true;
+    }
+    if (recargar) setTimeout(() => location.reload(), 4000);
+  } catch (_) {}
+}, 3000);
+if (document.querySelector(".tile.guardando")) setTimeout(() => location.reload(), 12000);
+setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);
+</script>"""
+
+
+@bp.route("/videoclip/c/<clave>")
+@comun.requiere_login
+def carpeta_audio(clave):
+    """Carpeta con todos los vídeos de la misma canción."""
+    if not re.fullmatch(r"[\w.-]+", clave):
+        return "No", 404
+    progresos = _progresos()
+    grupo = next((g for g in _agrupar(_canciones(60), progresos) if g[0] == clave), None)
+    if not grupo:
+        return redirect("/videoclip")
+    _, nombre, items = grupo
+    tiles = "".join(_tile(c, res, progresos.get(c), en_carpeta=True) for c, res in items)
+    base = next((c for c, r in items if r and r.get("ok")), None)
+    otra = (f"<form method=post action='/videoclip/otro/{base}' class=mas-version>"
+            f"<input type=hidden name=escena value=sorpresa><input type=hidden name=letra_animada value=sorpresa>"
+            f"<button class=accion><span>🎲</span>Otra versión</button></form>") if base else ""
+    aviso, error = session.pop("vc_aviso", ""), session.pop("vc_error", "")
+    toast = f"<div class='toast{' mal' if error else ''}' id=toast>{html.escape(error or aviso)}</div>" if (aviso or error) else ""
+    return _pagina_ios(f"""{toast}<nav class=nav><a href="/videoclip" class=atras>‹ Videoclips</a><span></span></nav>
+<header class=cabecera><h1 class=h1-carpeta>📁 {html.escape(nombre)}</h1>
+<p class=t2>{len(items)} {'versión' if len(items) == 1 else 'versiones'} de esta canción</p>{otra}</header>
+<main class='rejilla sin-caja'>{tiles}</main>{_js_progreso()}""", nombre)
 
 
 @bp.route("/videoclip/v/<carpeta>")
@@ -459,7 +588,15 @@ src='/videoclip/archivo/{de}/video.mp4'></video>
   <a class=fila href='/videoclip/archivo/{de}/letra.srt?descargar=1'><span>Subtítulos (.srt)</span><span class=t3>›</span></a>
   <a class=fila href='/videoclip/archivo/{carpeta}/descripcion.txt'><span>Texto del post</span><span class=t3>›</span></a>
 </div>"""
-    return _pagina_ios(f"""{toast}<nav class=nav><a href="/videoclip" class=atras>‹ Videoclips</a>
+    volver, texto_volver = "/videoclip", "‹ Videoclips"
+    try:
+        progresos = _progresos()
+        for clave, nom_g, items in _agrupar(_canciones(60), progresos):
+            if len(items) > 1 and any(c == carpeta for c, _ in items):
+                volver, texto_volver = f"/videoclip/c/{clave}", f"‹ {nom_g}"
+    except Exception:  # noqa: BLE001
+        pass
+    return _pagina_ios(f"""{toast}<nav class=nav><a href="{volver}" class=atras>{html.escape(texto_volver[:28])}</a>
 <span></span></nav>
 <main class=detalle>{cuerpo}</main>
 <script>setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);</script>""", nombre)
@@ -542,7 +679,9 @@ def inicio():
     except Exception as e:  # noqa: BLE001
         lista, error = [], f"No pude leer tus vídeos: {e}"
 
-    tiles = "".join(_tile(c, res, progresos.get(c)) for c, res in lista)
+    tiles = "".join(_tile(items[0][0], items[0][1], progresos.get(items[0][0])) if len(items) == 1
+                    else _tile_carpeta(clave, nombre, items, progresos)
+                    for clave, nombre, items in _agrupar(lista, progresos))
     if not tiles:
         tiles = ("<div class=vacio><div class=vacio-icono>♪</div><p>Aún no tienes vídeos.</p>"
                  "<p class=t2>Elige una canción abajo y dale a <b>Crear</b>.</p></div>")
@@ -554,7 +693,7 @@ def inicio():
     privacidades = "".join(opc(k, v, aj["privacidad"]) for k, v in (
         ("PUBLIC_TO_EVERYONE", "Todo el mundo"), ("FOLLOWER_OF_CREATOR", "Seguidores"),
         ("MUTUAL_FOLLOW_FRIENDS", "Amigos"), ("SELF_ONLY", "Solo yo")))
-    n = len(lista)
+    n = len(lista)  # vídeos en total
     toast = ""
     if aviso or error:
         toast = f"<div class='toast{' mal' if error else ''}' id=toast>{html.escape(error or aviso)}</div>"
@@ -567,7 +706,9 @@ def inicio():
 
 <main class=rejilla id=rejilla>{tiles}</main>
 
+<div class=velo id=velo></div>
 <form class=compositor id=compositor method=post enctype=multipart/form-data>
+  <button type=button class=asa id=asa aria-label="Abrir o cerrar opciones"></button>
   <div class=principal>
     <label class=elegir>
       <input type=file name=audio id=audio accept="audio/*,video/*" required>
@@ -578,7 +719,7 @@ def inicio():
   </div>
   <div class=subiendo id=subiendo hidden><div class=pbar><div id=pbar></div></div><small id=ptxt>Subiendo…</small></div>
   <details class=opciones id=opciones>
-    <summary>Opciones <small class=t3>(ya vienen puestas, no hace falta tocarlas)</small></summary>
+    <summary><span class=flecha>⌃</span> Opciones <small class=t3>(ya vienen puestas)</small></summary>
     <div class=grupo>
       <label class=fila><span>Escenario</span><select name=escena>{escenarios}</select></label>
       <label class=fila><span>Letra animada</span><select name=letra_animada>{animaciones}</select></label>
@@ -606,6 +747,7 @@ def inicio():
       <label class=fila><span>Temática</span><select name=tematica>{tematicas}</select></label>
       <label class=fila><span>Filtro</span><select name=filtro>{filtros}</select></label>
     </div>
+    <button type=button class=listo id=listo>Listo</button>
   </details>
 </form>
 
@@ -643,26 +785,19 @@ $("compositor").addEventListener("submit", (e) => {{
   xhr.onerror = () => {{ alert("Se cortó la conexión. Inténtalo otra vez."); $("crear").disabled = false; $("crear").textContent = "Crear"; $("subiendo").hidden = true; }};
   xhr.send(new FormData($("compositor")));
 }});
-// los que se están haciendo se actualizan solos
-const enCurso = [...document.querySelectorAll(".tile.haciendo")];
-if (enCurso.length) setInterval(async () => {{
-  try {{
-    const d = await (await fetch("/videoclip/estado.json", {{cache: "no-store"}})).json();
-    let recargar = false;
-    for (const t of enCurso) {{
-      const p = d[t.dataset.c];
-      if (!p) continue;
-      t.style.setProperty("--p", p.pct);
-      t.querySelector(".pct").textContent = Math.round(p.pct) + "%";
-      t.querySelector(".tsub").textContent = p.texto;
-      if (p.fin) recargar = true;
-    }}
-    if (recargar) setTimeout(() => location.reload(), 4000);
-  }} catch (_) {{}}
-}}, 3000);
-if (document.querySelector(".tile.guardando")) setTimeout(() => location.reload(), 12000);
-setTimeout(() => $("toast")?.classList.add("fuera"), 4000);
-</script>"""
+// cerrar las opciones: con «Listo», con el asa de arriba, tocando fuera o con Esc
+const opc = $("opciones");
+const cerrar = () => {{ opc.open = false; }};
+$("listo").onclick = cerrar;
+$("asa").onclick = () => {{ opc.open = !opc.open; }};
+$("velo").onclick = cerrar;
+document.addEventListener("keydown", (e) => {{ if (e.key === "Escape") cerrar(); }});
+opc.addEventListener("toggle", () => {{
+  $("compositor").classList.toggle("abierto", opc.open);
+  $("velo").classList.toggle("visible", opc.open);
+  if (!opc.open) $("compositor").scrollTop = 0;
+}});
+</script>""" + _js_progreso()
     return _pagina_ios(cuerpo, "Videoclips")
 
 

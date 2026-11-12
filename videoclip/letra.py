@@ -60,8 +60,12 @@ def transcribir(ruta_audio, idioma="es", modelo="large-v3", pista=None, usar_dem
         fuente = (separar_voz(ruta_audio, tmp) if usar_demucs else None) or ruta_audio
         print(f"[letra] Transcribiendo con Whisper ({modelo})…", flush=True)
         m = WhisperModel(modelo, device="cpu", compute_type="int8")
+        # El audio se carga aquí (16 kHz mono) y se le pasa ya decodificado: así no dependemos del
+        # lector de audio de faster-whisper (PyAV), que cambia entre versiones.
+        import librosa
+        voz, _ = librosa.load(fuente, sr=16000, mono=True)
         segmentos, _ = m.transcribe(
-            fuente, language=idioma or None, word_timestamps=True, vad_filter=True,
+            voz, language=idioma or None, word_timestamps=True, vad_filter=True,
             vad_parameters={"min_silence_duration_ms": 400}, beam_size=5,
             initial_prompt=(pista[:800] if pista else None), condition_on_previous_text=False)
         palabras = []

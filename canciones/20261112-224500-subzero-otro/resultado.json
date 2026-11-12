@@ -1,0 +1,69 @@
+{
+  "empezado": "2026-11-12T22:45:17+00:00",
+  "ok": true,
+  "archivo": "subzero.wav",
+  "origen": "20261112-210102-subzero",
+  "duracion": 50.0,
+  "bpm": 117.5,
+  "letra": "Te cuidaría más que a mi\ntamagotchi Y si preguntas si te\nquiero? pues dile que si\nSaltando encima mío parece\nYoshi Que yo soy\ndiferente, no ha conocido a\nnadie asi Me dejaste congelado\nsubzero, tú cero\nEn mi hombro, un hada y un\ncuervo Si me buscas estoy\nen el subsuelo\ntus chromehearts me las paso por los huevos\nme dejaste congelado subzero en mi hombro un hada y un cuervo\nSi me buscas estoy en el\nsubsuelo tus chromehearts me las paso por los huevos\ntiene el pelo rosa como Sakura\nYo una cicatriz que no se\ncura De pensarte me lleva\na la locura\nSi vas a jugar conmigo\nprocura Que no me enteres\nde tus aventuras\nTengo otra shawty que la\nuso de armadura\nY no te enfades",
+  "semilla": 3645,
+  "escena": "historia",
+  "letra_animada": "mezcla",
+  "escenas": [
+    {
+      "texto": "Te cuidaría más que a mi / tamagotchi Y si preguntas si te",
+      "prompt": "music video scene that illustrates the Spanish lyric «Te cuidaría más que a mi / tamagotchi Y si preguntas si te», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "quiero? pues dile que si / Saltando encima mío parece",
+      "prompt": "music video scene that illustrates the Spanish lyric «quiero? pues dile que si / Saltando encima mío parece», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "Yoshi Que yo soy / diferente, no ha conocido a",
+      "prompt": "music video scene that illustrates the Spanish lyric «Yoshi Que yo soy / diferente, no ha conocido a», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "nadie asi Me dejaste congelado / subzero, tú cero",
+      "prompt": "music video scene that illustrates the Spanish lyric «nadie asi Me dejaste congelado / subzero, tú cero», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "En mi hombro, un hada y un / cuervo Si me buscas estoy",
+      "prompt": "music video scene that illustrates the Spanish lyric «En mi hombro, un hada y un / cuervo Si me buscas estoy», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "en el subsuelo / tus chromehearts me las paso por los huevos",
+      "prompt": "music video scene that illustrates the Spanish lyric «en el subsuelo / tus chromehearts me las paso por los huevos», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "me dejaste congelado subzero en mi hombro un hada y un cuervo",
+      "prompt": "music video scene that illustrates the Spanish lyric «me dejaste congelado subzero en mi hombro un hada y un cuervo», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "Si me buscas estoy en el / subsuelo tus chromehearts me las paso por los huevos",
+      "prompt": "music video scene that illustrates the Spanish lyric «Si me buscas estoy en el / subsuelo tus chromehearts me las paso por los huevos», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "tiene el pelo rosa como Sakura / Yo una cicatriz que no se",
+      "prompt": "music video scene that illustrates the Spanish lyric «tiene el pelo rosa como Sakura / Yo una cicatriz que no se», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "cura De pensarte me lleva / a la locura",
+      "prompt": "music video scene that illustrates the Spanish lyric «cura De pensarte me lleva / a la locura», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "Si vas a jugar conmigo / procura Que no me enteres",
+      "prompt": "music video scene that illustrates the Spanish lyric «Si vas a jugar conmigo / procura Que no me enteres», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "de tus aventuras / Tengo otra shawty que la",
+      "prompt": "music video scene that illustrates the Spanish lyric «de tus aventuras / Tengo otra shawty que la», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "uso de armadura / Y no te enfades",
+      "prompt": "music video scene that illustrates the Spanish lyric «uso de armadura / Y no te enfades», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-12T23:05:41+00:00"
+}

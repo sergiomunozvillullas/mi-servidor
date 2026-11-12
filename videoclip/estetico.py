@@ -12,6 +12,8 @@ import random
 import subprocess
 
 import numpy as np
+
+import progreso
 import requests
 import escenas as mod_escenas
 import letras
@@ -232,14 +234,14 @@ class Estetico:
         vin = np.clip(1.08 - 0.55 * d ** 2.2, 0.35, 1) * 255
         self.vineta = Image.fromarray(np.repeat(vin[:, :, None], 3, axis=2).astype(np.uint8))
         rng = np.random.default_rng(semilla)
-        self.granos = [Image.fromarray(np.repeat(rng.integers(0, 22, (H, W, 1), dtype=np.uint8), 3, axis=2))
+        self.granos = [Image.fromarray(np.repeat(rng.integers(0, 15, (H, W, 1), dtype=np.uint8), 3, axis=2))
                        for _ in range(6)]
 
     # --- imagen ---------------------------------------------------------------------
 
-    def _encuadre(self, img, progreso, golpe, direccion, extra=None):
+    def _encuadre(self, img, avance, golpe, direccion, extra=None):
         """Zoom lento (Ken Burns) + empujón en cada beat; en modo cámara, el fondo sigue a la cámara."""
-        z = 1 + 0.07 * progreso + 0.025 * golpe
+        z = 1 + 0.07 * avance + 0.025 * golpe
         if extra:
             z *= max(0.9, min(1.25, extra[2]))
         z = max(1.0, min(z, MARGEN - 0.001))
@@ -249,7 +251,7 @@ class Estetico:
             dx = libre_x + max(-libre_x, min(libre_x, extra[0]))
             dy = libre_y + max(-libre_y, min(libre_y, extra[1]))
         else:
-            dx = libre_x + direccion * libre_x * (progreso - 0.5)
+            dx = libre_x + direccion * libre_x * (avance - 0.5)
             dy = libre_y
         return img.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
 
@@ -259,7 +261,7 @@ class Estetico:
         else:
             img = img.point(self.tabla)
         img = ImageChops.multiply(img, self.vineta)
-        return ImageChops.add(img, self.granos[i % len(self.granos)], scale=1, offset=-11)
+        return ImageChops.add(img, self.granos[i % len(self.granos)], scale=1, offset=-7)
 
     # --- letra ----------------------------------------------------------------------
 
@@ -351,7 +353,8 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-i", audio, "-map", "0:v", "-map", "1:a",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-profile:v", "high",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M",
+           "-pix_fmt", "yuv420p", "-profile:v", "high",
            "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", salida]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     total = analisis.frames
@@ -366,7 +369,7 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
                 if est.escena:  # escenario dibujado (lago, paisaje…)
                     img = est.escena.fotograma(i, i / fps, analisis.golpe[i])
                     img = ImageChops.add(ImageChops.multiply(img, est.vineta), est.granos[i % len(est.granos)],
-                                         scale=1, offset=-11)
+                                         scale=1, offset=-7)
                 else:
                     extra = est.anim.fondo(i / fps, ini) if est.anim else None
                     img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
@@ -388,6 +391,8 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
                 proc.stdin.write(img.tobytes())
                 if i % (fps * 5) == 0:
                     print(f"[video] {i}/{total} fotogramas", flush=True)
+                if i % 10 == 0:
+                    progreso.tramo(56, 95, i / total, f"Creando el vídeo… {100 * i // total} %")
         finally:
             fuente.cerrar()
     proc.stdin.close()

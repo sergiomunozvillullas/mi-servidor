@@ -33,6 +33,7 @@ from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import animacion  # noqa: E402
+import progreso  # noqa: E402
 import audio as analisis_audio  # noqa: E402
 import letra as mod_letra  # noqa: E402
 
@@ -56,6 +57,21 @@ def texto_post(cfg):
     return " ".join(x for x in [(cfg.get("descripcion") or "").strip(), " ".join(tags)] if x)
 
 
+def asegurar_tamano(video, duracion, max_mb=90):
+    """GitHub no admite archivos de más de 100 MB: si el vídeo pasa de max_mb, se recomprime para que quepa."""
+    mb = os.path.getsize(video) / 1e6
+    if mb <= max_mb:
+        return
+    kbps = int((max_mb * 8000 * 0.92) / max(duracion, 1)) - 192
+    print(f"[video] Pesa {mb:.0f} MB: lo recomprimo a {kbps} kbps para que quepa en GitHub", flush=True)
+    progreso.informar(95, "Comprimiendo el vídeo…", forzar=True)
+    tmp = video + ".tmp.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-preset", "medium",
+                    "-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-pix_fmt", "yuv420p",
+                    "-c:a", "copy", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, video)
+
+
 def subir_tiktok(video, texto, cfg, resultado):
     if not all(os.environ.get(k) for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN")):
         resultado["tiktok"] = {"error": "Faltan los secretos de TikTok en GitHub: no se ha subido."}
@@ -73,6 +89,8 @@ def main(carpeta):
     cfg_ruta = os.path.join(carpeta, "config.json")
     cfg = json.load(open(cfg_ruta, encoding="utf-8")) if os.path.exists(cfg_ruta) else {}
     resultado = {"empezado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ok": False}
+    progreso.configurar(carpeta)
+    progreso.informar(13, "Empezando…", forzar=True)
 
     def guardar():
         with open(os.path.join(carpeta, "resultado.json"), "w", encoding="utf-8") as f:
@@ -99,9 +117,11 @@ def main(carpeta):
         resultado.update(ok=True, video_de=previo.get("video_de") or os.path.basename(hecho), texto=texto,
                          escena=previo.get("escena"), letra_animada=previo.get("letra_animada"),
                          letra=previo.get("letra"))
+        progreso.informar(50, "Subiendo a TikTok…", forzar=True)
         subir_tiktok(os.path.join(os.path.dirname(carpeta), resultado["video_de"], "video.mp4"), texto, cfg, resultado)
         resultado["terminado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         guardar()
+        progreso.informar(100, "¡Listo!", forzar=True, fin=True, ok=True)
         return
 
     try:
@@ -116,6 +136,7 @@ def main(carpeta):
         subprocess.run(cmd + ["-vn", "-ac", "2", "-ar", "44100", clip], check=True)
 
         print("[1/3] Analizando el ritmo…", flush=True)
+        progreso.informar(14, "Analizando el ritmo…", forzar=True)
         a = analisis_audio.analizar(clip)
         resultado.update(duracion=round(a.duracion, 2), bpm=round(a.bpm, 1))
         print(f"      {a.duracion:.1f} s, {a.bpm:.0f} BPM, {len(a.beats)} beats", flush=True)
@@ -135,6 +156,7 @@ def main(carpeta):
         resultado["letra"] = "\n".join(l.texto for l in lineas)
 
         print("[3/3] Creando el vídeo…", flush=True)
+        progreso.informar(55, "Preparando la animación…", forzar=True)
         portadas = [p for p in glob.glob(os.path.join(fuente_dir, "portada.*"))
                     if p.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
         video = os.path.join(carpeta, "video.mp4")
@@ -162,6 +184,7 @@ def main(carpeta):
         else:
             clips = estetico.clips_propios(fuente_dir)
             if not clips:
+                progreso.informar(55, "Buscando clips aesthetic…", forzar=True)
                 n = len(estetico.cortes(a)) - 1
                 clips = estetico.clips_pexels(cfg.get("tematica") or "chica aesthetic", min(n, 14),
                                               os.path.join(carpeta, "_clips"), semilla)
@@ -172,12 +195,17 @@ def main(carpeta):
                                 semilla=semilla)
             shutil.rmtree(os.path.join(carpeta, "_clips"), ignore_errors=True)
         os.remove(clip)
+        asegurar_tamano(video, a.duracion)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a.duracion * 0.35:.2f}", "-i", video,
+                        "-frames:v", "1", "-vf", "scale=360:-2", "-q:v", "4",
+                        os.path.join(carpeta, "miniatura.jpg")], check=False)
         texto = texto_post(cfg)
         with open(os.path.join(carpeta, "descripcion.txt"), "w", encoding="utf-8") as f:
             f.write(texto + "\n")
         resultado.update(ok=True, video="video.mp4", texto=texto)
 
         if cfg.get("publicar"):
+            progreso.informar(96, "Subiendo a TikTok…", forzar=True)
             subir_tiktok(video, texto, cfg, resultado)
     except Exception as e:  # noqa: BLE001
         resultado["error"] = f"{type(e).__name__}: {e}"
@@ -185,6 +213,9 @@ def main(carpeta):
     finally:
         resultado["terminado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         guardar()
+        progreso.informar(100 if resultado["ok"] else progreso.actual(),
+                          "¡Listo!" if resultado["ok"] else f"Falló: {resultado.get('error', '')[:200]}",
+                          forzar=True, fin=True, ok=resultado["ok"])
     if not resultado["ok"]:
         sys.exit(1)
 

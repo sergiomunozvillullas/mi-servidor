@@ -6,6 +6,8 @@ import random
 import subprocess
 
 import numpy as np
+
+import progreso
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 
@@ -270,7 +272,8 @@ def renderizar(analisis, lineas, audio, salida, **opciones):
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(analisis.fps), "-i", "-",
            "-i", audio, "-map", "0:v", "-map", "1:a",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-profile:v", "high",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M",
+           "-pix_fmt", "yuv420p", "-profile:v", "high",
            "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", salida]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     total = analisis.frames
@@ -278,6 +281,8 @@ def renderizar(analisis, lineas, audio, salida, **opciones):
         proc.stdin.write(anim.fotograma(i).tobytes())
         if i % (analisis.fps * 5) == 0:
             print(f"[video] {i}/{total} fotogramas", flush=True)
+        if i % 10 == 0:
+            progreso.tramo(56, 95, i / total, f"Creando el vídeo… {100 * i // total} %")
     proc.stdin.close()
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg falló al crear el vídeo")

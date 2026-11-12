@@ -50,6 +50,11 @@ jobs:
           echo "$lista"
           { echo "lista<<FIN"; echo "$lista"; echo "FIN"; } >> "$GITHUB_OUTPUT"
 
+      - name: Avisar a la barra de progreso
+        env:
+          LISTA: ${{ steps.cuales.outputs.lista }}
+        run: for c in $LISTA; do python3 videoclip/progreso.py "datos/$c" 5 "Preparando el ordenador (instalando programas)…"; done
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -68,6 +73,11 @@ jobs:
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install -r videoclip/requirements.txt
+
+      - name: Avisar a la barra de progreso
+        env:
+          LISTA: ${{ steps.cuales.outputs.lista }}
+        run: for c in $LISTA; do python videoclip/progreso.py "datos/$c" 11 "Programas listos, empezando…"; done
 
       - name: Guardar modelos descargados entre ejecuciones
         uses: actions/cache@v4
@@ -105,5 +115,18 @@ jobs:
             rm -rf "$c/_clips" "$c/_clip.wav"
             git add "$c"
           done
+          for c in $LISTA; do
+            [ -f "$c/resultado.json" ] || python3 "$GITHUB_WORKSPACE/videoclip/progreso.py" "$c" 0 "Falló antes de empezar: mira la pestaña Actions de GitHub" fin
+          done
           git commit -m "Videoclip listo: $(echo $LISTA | tr ' ' ',')" || exit 0
-          for i in 1 2 3 4; do git pull --rebase -q origin canciones && git push -q origin HEAD:canciones && break; sleep $((i * 5)); done
+          guardado=0
+          for i in 1 2 3 4; do
+            git pull --rebase -q origin canciones && git push -q origin HEAD:canciones && { guardado=1; break; }
+            sleep $((i * 5))
+          done
+          if [ $guardado = 0 ]; then
+            for c in $LISTA; do
+              python3 "$GITHUB_WORKSPACE/videoclip/progreso.py" "$c" 0 "El vídeo se hizo pero GitHub no dejó guardarlo (mira la pestaña Actions)" fin
+            done
+            exit 1
+          fi

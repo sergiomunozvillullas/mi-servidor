@@ -11,6 +11,8 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
+
+import progreso
 from dataclasses import dataclass, field
 
 MAX_CARACTERES_LINEA = 26
@@ -57,7 +59,10 @@ def transcribir(ruta_audio, idioma="es", modelo="large-v3", pista=None, usar_dem
     from faster_whisper import WhisperModel
 
     with tempfile.TemporaryDirectory() as tmp:
+        if usar_demucs:
+            progreso.informar(18, "Separando tu voz de la música…", forzar=True)
         fuente = (separar_voz(ruta_audio, tmp) if usar_demucs else None) or ruta_audio
+        progreso.informar(34, "Preparando el oído (cargando Whisper)…", forzar=True)
         print(f"[letra] Transcribiendo con Whisper ({modelo})…", flush=True)
         m = WhisperModel(modelo, device="cpu", compute_type="int8")
         # El audio se carga aquí (16 kHz mono) y se le pasa ya decodificado: así no dependemos del
@@ -70,7 +75,9 @@ def transcribir(ruta_audio, idioma="es", modelo="large-v3", pista=None, usar_dem
             initial_prompt=(pista[:800] if pista else None), condition_on_previous_text=False)
         palabras = []
         cortes = set()
+        dur = max(1.0, len(voz) / 16000)
         for s in segmentos:
+            progreso.tramo(38, 54, s.end / dur, f"Escuchando la letra… «{s.text.strip()[:40]}»")
             for w in s.words or []:
                 t = w.word.strip()
                 if t:

@@ -5,17 +5,23 @@
 - /videoclip/tiktok sirve para conectar tu cuenta de TikTok una vez (te da el TIKTOK_REFRESH_TOKEN).
 """
 import base64
+import hmac
 import html
 import json
 import os
 import re
 import secrets
+import shutil
+import threading
+import time
 import unicodedata
+import uuid
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from urllib.parse import urlencode
 
 import requests
-from flask import Blueprint, Response, request, session
+from flask import Blueprint, jsonify, redirect, request, send_file, session
 
 import almacen
 import comun
@@ -85,17 +91,78 @@ def _lanzar(carpeta):
     return carpeta
 
 
-def _canciones(limite=12):
+# --- Barra de progreso -----------------------------------------------------------
+# GitHub Actions avisa de cómo va (videoclip/progreso.py) a /videoclip/progreso/<carpeta> con una clave
+# distinta para cada vídeo. Las claves se guardan en tu carpeta; el progreso, en /tmp (es temporal).
+
+CLAVES = os.path.join(comun.CONFIG, "videoclip_claves.json")
+PROGRESO = "/tmp/videoclip-progreso.json"
+CACHE = "/tmp/videoclip-cache"
+_lock = threading.Lock()
+_resultados = {}  # resultados ya terminados bien (no cambian): así la lista carga rápido
+
+
+def _leer_json(ruta):
+    try:
+        return json.load(open(ruta, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _escribir_json(ruta, datos):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    tmp = f"{ruta}.{uuid.uuid4().hex}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False)
+    os.replace(tmp, ruta)
+
+
+def _apuntar_progreso(carpeta, **datos):
+    with _lock:
+        todo = _leer_json(PROGRESO)
+        todo[carpeta] = {**todo.get(carpeta, {}), **datos, "hora": time.time()}
+        todo = {k: v for k, v in todo.items() if time.time() - v.get("hora", 0) < 3 * 86400}
+        _escribir_json(PROGRESO, todo)
+
+
+def _progresos():
+    with _lock:
+        return _leer_json(PROGRESO)
+
+
+def _preparar_progreso(cfg, nombre):
+    """Da al vídeo su clave y la dirección a la que GitHub tiene que avisar."""
+    clave = secrets.token_urlsafe(18)
+    with _lock:
+        claves = _leer_json(CLAVES)
+        claves[nombre] = clave
+        _escribir_json(CLAVES, dict(sorted(claves.items())[-80:]))
+    base = request.host_url.rstrip("/")
+    if os.environ.get("RENDER"):
+        base = base.replace("http://", "https://")
+    cfg["clave_progreso"] = clave
+    cfg["url_progreso"] = f"{base}/videoclip/progreso/{nombre}"
+    _apuntar_progreso(nombre, pct=2, texto="En cola: esperando a que GitHub empiece…", fin=False, ok=None)
+
+
+def _resultado(c):
+    if c in _resultados:
+        return _resultados[c]
+    rr = _gh("GET", f"/contents/canciones/{c}/resultado.json?ref={RAMA}",
+             headers={"Accept": "application/vnd.github.raw"})
+    res = rr.json() if rr.status_code == 200 else None
+    if res and res.get("ok"):
+        _resultados[c] = res
+    return res
+
+
+def _canciones(limite=20):
     r = _gh("GET", f"/contents/canciones?ref={RAMA}")
     if r.status_code != 200:
         return []
     carpetas = sorted((x["name"] for x in r.json() if x["type"] == "dir"), reverse=True)[:limite]
-    lista = []
-    for c in carpetas:
-        rr = _gh("GET", f"/contents/canciones/{c}/resultado.json?ref={RAMA}",
-                 headers={"Accept": "application/vnd.github.raw"})
-        lista.append((c, rr.json() if rr.status_code == 200 else None))
-    return lista
+    with ThreadPoolExecutor(8) as ex:
+        return list(zip(carpetas, ex.map(_resultado, carpetas)))
 
 
 def _ajustes():
@@ -124,7 +191,15 @@ def _pagina(cuerpo, titulo="Videoclips"):
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>{titulo}</title>{comun.ESTILO}
 <style>textarea,select{{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:#000;
 color:var(--fg);width:100%}}label{{display:block;margin-top:12px}}label input:not([type=checkbox]){{width:100%}}
-.dos{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}</style></head>
+.dos{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.barra{{height:14px;background:#000;border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:8px 0 4px}}
+.relleno{{height:100%;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:99px;transition:width 1s ease}}
+.prog.atascado .relleno{{background:#a16207}}.prog.mal .relleno{{background:var(--err)}}
+video.clip{{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:12px;background:#000;display:block;margin:10px 0}}
+#videos table{{table-layout:fixed}}#videos td{{overflow-wrap:anywhere;padding:14px 0}}
+#videos select{{width:100%;max-width:100%}}#videos form.fila>*{{flex:1 1 100%}}
+.titulo-v{{font-weight:600}}.det{{font-size:13px}}
+</style></head>
 <body><main><div class="fila" style="justify-content:space-between"><h1>🎬 {titulo}</h1>
 <a href="/panel" class="muted">← Panel</a></div>{cuerpo}</main></body></html>"""
 
@@ -151,7 +226,7 @@ def _estado_html(res):
 def inicio():
     if not (almacen.TOKEN and almacen.REPO):
         return _pagina("<p class=err>Falta GITHUB_TOKEN en Render (Environment).</p>")
-    aviso, error = "", ""
+    aviso, error = session.pop("vc_aviso", ""), session.pop("vc_error", "")
     aj = _ajustes()
     if request.method == "POST":
         try:
@@ -200,12 +275,14 @@ def inicio():
                 cext = os.path.splitext(c.filename or "")[1].lower()
                 if cext in (".mp4", ".mov", ".webm", ".m4v", ".jpg", ".jpeg", ".png", ".webp"):
                     _subir(f"{base}/clips/{n:02d}{cext}", c.read(), f"Clip: {nombre}")
+            _preparar_progreso(cfg, nombre)
             _subir(f"{base}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
                    f"Ajustes: {nombre}")
             _lanzar(nombre)
-            aviso = "✅ ¡Recibido! Se está creando el vídeo. Recarga esta página en unos minutos."
+            session["vc_aviso"] = "✅ ¡Recibido! Mira abajo la barra: se está creando tu vídeo."
         except Exception as e:  # noqa: BLE001 - lo enseñamos en la página
-            error = str(e)
+            session["vc_error"] = str(e)
+        return redirect("/videoclip")  # así recargar la página no vuelve a enviar el formulario
 
     def opc(valor, texto, actual):
         return f"<option value='{valor}'{' selected' if valor == actual else ''}>{texto}</option>"
@@ -214,7 +291,29 @@ def inicio():
     otra_letra = opc("sorpresa", "🎲 Letra sorpresa", "sorpresa") + "".join(
         opc(k, v, "") for k, v in LETRAS.items() if k != "aleatorio")
 
+    progresos = _progresos()
+    ahora = time.time()
+
+    def barra(c, p, clase=""):
+        pct = float(p.get("pct", 0))
+        return (f"<div class='prog {clase}' data-c='{c}'><div class=barra><div class=relleno style='width:{pct:.0f}%'>"
+                f"</div></div><div class=fila style='justify-content:space-between'>"
+                f"<span class='ptexto muted'>{html.escape(p.get('texto', ''))}</span>"
+                f"<b class=ppct>{pct:.0f}%</b></div></div>")
+
     def fila(c, res):
+        p = progresos.get(c)
+        if p and not p.get("fin"):  # todavía se está haciendo
+            parado = ahora - p.get("hora", ahora) > 20 * 60
+            aviso_p = ("<span class=err>No da señales desde hace más de 20 min: mira la pestaña Actions de GitHub."
+                       "</span>" if parado else "")
+            return (f"<tr><td><b>{html.escape(c)}</b>{barra(c, p, 'atascado' if parado else '')}{aviso_p}"
+                    "</td></tr>")
+        if res is None and p and p.get("fin"):
+            if p.get("ok"):  # terminado, falta que GitHub guarde el resultado
+                return f"<tr><td><b>{html.escape(c)}</b>{barra(c, {**p, 'texto': '¡Listo! Guardando el vídeo…'}, 'esperando')}</td></tr>"
+            return (f"<tr><td><b>{html.escape(c)}</b>{barra(c, p, 'mal')}"
+                    f"<span class=err>❌ {html.escape(p.get('texto', ''))}</span></td></tr>")
         ok = bool(res and res.get("ok"))
         de = res.get("video_de", c) if ok else c
         detalle = (f" <span class=muted>· {html.escape(ESCENARIOS.get(res.get('escena'), res.get('escena', '')))}"
@@ -222,12 +321,14 @@ def inicio():
                    if ok and res.get("escena") else "")
         h = f"<tr><td><b>{html.escape(c)}</b>{detalle}<br>{_estado_html(res)}"
         if ok:
-            h += (f"<br><a href='/videoclip/archivo/{de}/video.mp4'>⬇️ Vídeo</a> · "
-                  f"<a href='/videoclip/archivo/{de}/letra.srt'>Subtítulos</a> · "
-                  f"<a href='/videoclip/archivo/{c}/descripcion.txt'>Texto del post</a>"
+            h += (f"<video class=clip controls playsinline preload=none src='/videoclip/archivo/{de}/video.mp4'"
+                  f" poster='/videoclip/archivo/{de}/miniatura.jpg'></video>"
+                  f"<div class=fila><a class=btn href='/videoclip/archivo/{de}/video.mp4?descargar=1'>⬇️ Descargar</a>"
+                  f"<a class='btn sec' href='/videoclip/archivo/{de}/letra.srt?descargar=1'>Subtítulos</a>"
+                  f"<a class='btn sec' href='/videoclip/archivo/{c}/descripcion.txt'>Texto del post</a></div>"
                   f"<form method=post action='/videoclip/otro/{c}' class=fila style='margin-top:8px'>"
-                  f"<select name=escena style='width:auto'>{otro_esc}</select>"
-                  f"<select name=letra_animada style='width:auto'>{otra_letra}</select>"
+                  f"<select name=escena>{otro_esc}</select>"
+                  f"<select name=letra_animada>{otra_letra}</select>"
                   f"<button class='btn sec'>🎲 Generar otro estilo</button></form>")
             if not (res.get("tiktok") or {}).get("publish_id"):
                 h += (f"<form method=post action='/videoclip/publicar/{c}' style='margin-top:6px'>"
@@ -254,6 +355,7 @@ def inicio():
                        f"{' checked' if k in marcados else ''}> {v}</label>" for k, v in ESTILOS_LETRA.items())
     libre = "" if aj["tematica"] in TEMATICAS else aj["tematica"]
     cuerpo = f"""<p class=ok>{html.escape(aviso)}</p><p class=err>{html.escape(error)}</p>
+<div class=card id=videos><h2>Tus vídeos</h2><table>{filas}</table></div>
 <form method=post enctype=multipart/form-data class=card>
 <h2>Nueva canción</h2>
 <label>Trozo de la canción (mp3, wav, m4a…)<input type=file name=audio accept="audio/*,video/*" required></label>
@@ -283,7 +385,25 @@ placeholder="woman red dress, girl paris, couple car night"></label>
 {opc('SELF_ONLY', 'Solo yo', aj['privacidad'])}</select></label></div>
 <button style="margin-top:16px;width:100%">🎬 Crear vídeo</button>
 <p class=muted>TikTok: {tt_ok} · <a href="/videoclip/tiktok">Conectar / instrucciones</a></p></form>
-<div class=card><h2>Tus vídeos</h2><table>{filas}</table></div>"""
+<script>
+const enCurso = [...document.querySelectorAll('.prog:not(.mal)')];
+if (document.querySelector('.prog.esperando')) setTimeout(() => location.reload(), 12000);
+if (enCurso.length) setInterval(async () => {{
+  try {{
+    const d = await (await fetch('/videoclip/estado.json', {{cache: 'no-store'}})).json();
+    let recargar = false;
+    for (const el of enCurso) {{
+      const p = d[el.dataset.c];
+      if (!p) continue;
+      el.querySelector('.relleno').style.width = p.pct + '%';
+      el.querySelector('.ppct').textContent = Math.round(p.pct) + '%';
+      el.querySelector('.ptexto').textContent = p.texto;
+      if (p.fin && !el.classList.contains('esperando')) recargar = true;
+    }}
+    if (recargar) setTimeout(() => location.reload(), 4000);
+  }} catch (e) {{}}
+}}, 3000);
+</script>"""
     return _pagina(cuerpo)
 
 
@@ -302,6 +422,7 @@ def _variante(carpeta, cambios, sufijo):
     cfg.update(origen=origen, reusar_letra=True, **cambios)
     ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     nombre = f"{ahora}-{_slug(cfg.get('titulo') or 'cancion')}-{sufijo}"
+    _preparar_progreso(cfg, nombre)
     _subir(f"canciones/{nombre}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
            f"{sufijo}: {nombre}")
     _lanzar(nombre)
@@ -320,10 +441,10 @@ def otro_estilo(carpeta):
     try:
         _variante(carpeta, {"escena": escena, "estilo": "musica" if escena == "visualizador" else "estetico",
                             "letra_animada": letra_anim, "publicar": False, "solo_publicar": False}, "otro")
-        aviso = "✅ Generando otra versión con otro estilo. Aparecerá arriba en unos minutos."
+        session["vc_aviso"] = "✅ Generando otra versión con otro estilo: mira la barra en «Tus vídeos»."
     except Exception as e:  # noqa: BLE001
-        aviso = f"❌ {e}"
-    return _pagina(f"<p>{html.escape(aviso)}</p><a class=btn href='/videoclip'>Volver</a>")
+        session["vc_error"] = str(e)
+    return redirect("/videoclip")
 
 
 @bp.route("/videoclip/publicar/<carpeta>", methods=["POST"])
@@ -333,24 +454,74 @@ def publicar(carpeta):
         return "No", 404
     try:
         _variante(carpeta, {"solo_publicar": carpeta, "publicar": True}, "tiktok")
-        aviso = "✅ Subiendo este vídeo a TikTok. Recarga la lista en un par de minutos."
+        session["vc_aviso"] = "✅ Subiendo este vídeo a TikTok: mira la barra en «Tus vídeos»."
     except Exception as e:  # noqa: BLE001
-        aviso = f"❌ {e}"
-    return _pagina(f"<p>{html.escape(aviso)}</p><a class=btn href='/videoclip'>Volver</a>")
+        session["vc_error"] = str(e)
+    return redirect("/videoclip")
+
+
+@bp.route("/videoclip/progreso/<carpeta>", methods=["POST"])
+def recibir_progreso(carpeta):
+    """GitHub Actions avisa aquí de cómo va (sin contraseña, pero con la clave de ese vídeo)."""
+    datos = request.get_json(silent=True) or {}
+    clave = _leer_json(CLAVES).get(carpeta)
+    if not clave or not hmac.compare_digest(str(datos.get("clave", "")), clave):
+        return jsonify(ok=False), 403
+    fin = bool(datos.get("fin"))
+    _apuntar_progreso(carpeta, pct=max(0.0, min(100.0, float(datos.get("pct") or 0))),
+                      texto=str(datos.get("texto", ""))[:300], fin=fin, ok=datos.get("ok"))
+    if fin:  # el vídeo ha cambiado: olvidar lo que tuviéramos guardado de él
+        _resultados.pop(carpeta, None)
+        shutil.rmtree(os.path.join(CACHE, carpeta), ignore_errors=True)
+    return jsonify(ok=True)
+
+
+@bp.route("/videoclip/estado.json")
+@comun.requiere_login
+def estado_json():
+    return jsonify(_progresos())
+
+
+ARCHIVOS = {"video.mp4": "video/mp4", "miniatura.jpg": "image/jpeg",
+            "letra.srt": "text/plain; charset=utf-8", "descripcion.txt": "text/plain; charset=utf-8"}
+
+
+def _limpiar_cache(max_mb=600):
+    """Borra los vídeos más antiguos de la caché si ocupa demasiado."""
+    try:
+        carpetas = [os.path.join(CACHE, d) for d in os.listdir(CACHE)]
+    except OSError:
+        return
+    tam = {d: sum(os.path.getsize(os.path.join(d, f)) for f in os.listdir(d)) for d in carpetas}
+    total = sum(tam.values())
+    for d in sorted(carpetas, key=os.path.getmtime):
+        if total < max_mb * 1024 * 1024:
+            break
+        total -= tam[d]
+        shutil.rmtree(d, ignore_errors=True)
 
 
 @bp.route("/videoclip/archivo/<carpeta>/<nombre>")
 @comun.requiere_login
 def archivo(carpeta, nombre):
-    if not re.fullmatch(r"[\w.-]+", carpeta) or nombre not in ("video.mp4", "letra.srt", "descripcion.txt"):
+    """Sirve el vídeo (se guarda una copia en el servidor para poder verlo y avanzar/retroceder)."""
+    if not re.fullmatch(r"[\w.-]+", carpeta) or nombre not in ARCHIVOS:
         return "No", 404
-    r = _gh("GET", f"/contents/canciones/{carpeta}/{nombre}?ref={RAMA}",
-            headers={"Accept": "application/vnd.github.raw"}, stream=True, timeout=120)
-    if r.status_code != 200:
-        return "Aún no está", 404
-    tipo = {"video.mp4": "video/mp4", "letra.srt": "text/plain; charset=utf-8"}.get(nombre, "text/plain; charset=utf-8")
-    return Response(r.iter_content(256 * 1024), mimetype=tipo,
-                    headers={"Content-Disposition": f'inline; filename="{carpeta}-{nombre}"'})
+    ruta = os.path.join(CACHE, carpeta, nombre)
+    if not os.path.exists(ruta):
+        r = _gh("GET", f"/contents/canciones/{carpeta}/{nombre}?ref={RAMA}",
+                headers={"Accept": "application/vnd.github.raw"}, stream=True, timeout=180)
+        if r.status_code != 200:
+            return "Aún no está", 404
+        os.makedirs(os.path.dirname(ruta), exist_ok=True)
+        tmp = f"{ruta}.{uuid.uuid4().hex}.part"
+        with open(tmp, "wb") as f:
+            for trozo in r.iter_content(1 << 20):
+                f.write(trozo)
+        os.replace(tmp, ruta)
+        _limpiar_cache()
+    return send_file(ruta, mimetype=ARCHIVOS[nombre], conditional=True, max_age=600,
+                     as_attachment=bool(request.args.get("descargar")), download_name=f"{carpeta}-{nombre}")
 
 
 # --- Conectar TikTok (una sola vez) ----------------------------------------------

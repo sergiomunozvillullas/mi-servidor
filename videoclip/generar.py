@@ -88,7 +88,8 @@ def subir_tiktok(video, texto, cfg, resultado):
 def main(carpeta):
     cfg_ruta = os.path.join(carpeta, "config.json")
     cfg = json.load(open(cfg_ruta, encoding="utf-8")) if os.path.exists(cfg_ruta) else {}
-    resultado = {"empezado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ok": False}
+    resultado = {"empezado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ok": False,
+                 "archivo": cfg.get("archivo") or ""}
     progreso.configurar(carpeta)
     progreso.informar(13, "Empezando…", forzar=True)
 

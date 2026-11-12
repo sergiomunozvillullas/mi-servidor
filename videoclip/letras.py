@@ -1002,7 +1002,8 @@ class Pantalla(Base):
             tipo = "cursiva" if cortas else "negra"
             textos = [(p.texto.lower() if cortas else p.texto.upper()) for p in fila]
             ancho100 = fuente(tipo, 100).getlength(" ".join(textos))
-            tam = _lim(100 * self.ANCHO / max(ancho100, 1), 80, 250 if not cortas else 180)
+            cabe = 100 * self.ANCHO / max(ancho100, 1)  # tamaño con el que la fila ocupa justo el ancho
+            tam = min(_lim(cabe, 80, 250 if not cortas else 180), cabe)
             bloque.append({"tipo": tipo, "tam": tam, "palabras": list(zip(fila, textos))})
         alto = sum(b["tam"] * 1.06 for b in bloque)
         if alto > 1150:
@@ -1043,14 +1044,15 @@ class Pantalla(Base):
             color = (*self.acento, 255) if p.inicio <= t < p.fin + 0.05 else (255, 255, 255, 255)
             x, y = c["x"] + ox, c["y"] + oy - 30 * salida
             if prog < 1:
-                esc = 1 + 0.9 * (1 - rebote(prog))
+                esc = 1 + 0.45 * (1 - rebote(prog))
                 f = c["f"]
                 tmp = Image.new("RGBA", (int(c["w"] + 40), int(f.size * 1.4)))
                 ImageDraw.Draw(tmp).text((20, tmp.height / 2), c["tx"], font=f, fill=color, anchor="lm",
                                          stroke_width=3, stroke_fill=(0, 0, 0, 120))
                 tmp = tmp.resize((int(tmp.width * esc), int(tmp.height * esc)), Image.BILINEAR)
                 tmp = alfa(tmp.rotate(c["giro"] * (1 - prog), Image.BILINEAR, expand=True), _lim(prog * 2.5))
-                capa.alpha_composite(tmp, (int(x + c["w"] / 2 - tmp.width / 2), int(y - tmp.height / 2)))
+                px = int(min(max(x + c["w"] / 2 - tmp.width / 2, 0), W - tmp.width)) if tmp.width < W else 0
+                capa.alpha_composite(tmp, (px, int(y - tmp.height / 2)))
             else:
                 d.text((x + 5, y + 7), c["tx"], font=c["f"], fill=(0, 0, 0, 110), anchor="lm")
                 d.text((x, y), c["tx"], font=c["f"], fill=color, anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0, 120))

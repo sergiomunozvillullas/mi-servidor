@@ -142,7 +142,8 @@ def _preparar_progreso(cfg, nombre):
         base = base.replace("http://", "https://")
     cfg["clave_progreso"] = clave
     cfg["url_progreso"] = f"{base}/videoclip/progreso/{nombre}"
-    _apuntar_progreso(nombre, pct=2, texto="En cola: esperando a que GitHub empiece…", fin=False, ok=None)
+    _apuntar_progreso(nombre, pct=2, texto="En cola: esperando a que GitHub empiece…", fin=False, ok=None,
+                      archivo=cfg.get("archivo") or cfg.get("titulo") or "")
 
 
 def _resultado(c):
@@ -204,21 +205,264 @@ video.clip{{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:12px;back
 <a href="/panel" class="muted">← Panel</a></div>{cuerpo}</main></body></html>"""
 
 
-def _estado_html(res):
+# --- Estilo tipo Apple (la página de vídeos y la de cada vídeo) -------------------------------
+
+ESTILO_IOS = """<style>
+:root{--bg:#000;--s1:#1c1c1e;--s2:#2c2c2e;--s3:#3a3a3c;--sep:rgba(84,84,88,.6);--t1:#fff;--t2:rgba(235,235,245,.62);
+--t3:rgba(235,235,245,.32);--acc:#0a84ff;--rojo:#ff453a;--verde:#30d158;--naranja:#ff9f0a;
+--abajo:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--t1);
+font:17px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.t2{color:var(--t2)}.t3{color:var(--t3)}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;
+padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;background:rgba(0,0,0,.72);
+backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}
+.nav .titulo{font-weight:600;font-size:17px;position:absolute;left:50%;transform:translateX(-50%);max-width:55%;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.atras{font-size:17px}.navbtn{font-size:15px;padding:6px 12px;border-radius:99px;background:var(--s1)}
+.cabecera{padding:4px 16px 14px;max-width:980px;margin:0 auto}
+.cabecera h1{font-size:34px;font-weight:700;letter-spacing:.2px;margin:0}
+.cabecera p{margin:2px 0 0;font-size:15px}
+/* rejilla de vídeos */
+.rejilla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px;padding:4px 16px;max-width:980px;
+margin:0 auto;padding-bottom:calc(150px + var(--abajo))}
+@media(min-width:700px){.rejilla{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 18px}}
+.tile{color:var(--t1);display:block;min-width:0}
+.thumb{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--s1);
+box-shadow:0 1px 0 rgba(255,255,255,.06) inset;transition:transform .15s}
+.tile:active .thumb{transform:scale(.96)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .marca{position:absolute;left:6px;bottom:6px;font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;
+background:rgba(0,0,0,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.tname{font-size:13px;font-weight:600;margin-top:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tsub{font-size:12px;color:var(--t2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tile.haciendo .thumb,.tile.guardando .thumb{background:linear-gradient(160deg,#2a2342,#12101c 60%,#1b2a3a);
+display:grid;place-items:center}
+.anillo{width:58%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
+background:conic-gradient(var(--acc) calc(var(--p,0)*1%),rgba(255,255,255,.12) 0)}
+.anillo::before{content:"";grid-area:1/1;width:84%;aspect-ratio:1;border-radius:50%;background:#16141f}
+.anillo .pct{grid-area:1/1;position:relative;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+.tile.mal .thumb{display:grid;place-items:center;font-size:30px;background:#1c1416}
+.vacio{grid-column:1/-1;text-align:center;padding:60px 20px}
+.vacio-icono{font-size:44px;width:84px;height:84px;margin:0 auto 10px;border-radius:24px;display:grid;place-items:center;
+background:var(--s1)}
+.vacio p{margin:4px 0}
+/* caja de abajo para crear */
+.compositor{position:fixed;left:12px;right:12px;bottom:calc(12px + var(--abajo));z-index:6;max-width:640px;margin:0 auto;
+background:rgba(28,28,30,.82);backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);
+border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:10px;box-shadow:0 18px 50px rgba(0,0,0,.6);
+max-height:calc(100vh - 90px);overflow-y:auto}
+.principal{display:flex;gap:10px;align-items:center}
+.elegir{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:18px;background:var(--s2);
+cursor:pointer}
+.elegir input{position:absolute;width:1px;height:1px;opacity:0}
+.elegir .icono{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;
+background:linear-gradient(135deg,#ff375f,#bf5af2)}
+.elegir-txt{display:flex;flex-direction:column;min-width:0}
+.elegir-txt b{font-size:16px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.elegir-txt small{font-size:13px;color:var(--t2)}
+.crear{flex:none;border:0;border-radius:18px;padding:0 22px;height:60px;font:600 17px/1 inherit;font-family:inherit;
+background:var(--acc);color:#fff;cursor:pointer}
+.crear:disabled{background:var(--s3);color:var(--t3)}
+.subiendo{padding:10px 4px 2px}.subiendo small{color:var(--t2);font-size:13px}
+.pbar{height:6px;border-radius:99px;background:var(--s3);overflow:hidden;margin-bottom:6px}
+.pbar div{height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .3s}
+.opciones summary{list-style:none;cursor:pointer;color:var(--acc);font-size:15px;padding:10px 6px 2px}
+.opciones summary::-webkit-details-marker{display:none}
+.opciones summary small{font-size:12px}
+.grupo{background:var(--s2);border-radius:14px;margin:10px 0;overflow:hidden}
+.grupo>.fila,.grupo>.bloque{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;
+border-top:.5px solid var(--sep);font-size:15px}
+.grupo>:first-child{border-top:0}
+.grupo>.bloque{flex-direction:column;align-items:stretch;gap:6px}
+.grupo select,.grupo input:not([type=checkbox]):not([type=file]),.grupo textarea{font:inherit;font-size:15px;color:var(--t1);
+background:transparent;border:0;text-align:right;min-width:0;max-width:60%;outline:none}
+.grupo .bloque input:not([type=file]),.grupo textarea{text-align:left;max-width:100%;background:var(--s3);border-radius:10px;
+padding:9px 11px}
+.grupo select{color:var(--t2);appearance:none;-webkit-appearance:none;padding-right:2px}
+.grupo input[type=file]{font-size:13px;color:var(--t2)}
+.doble{display:flex;gap:8px}.doble input{width:84px;text-align:right}
+.interruptor{appearance:none;-webkit-appearance:none;width:51px;height:31px;border-radius:99px;background:var(--s3);position:relative;
+cursor:pointer;transition:background .2s;flex:none;margin:0}
+.interruptor::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;
+transition:transform .2s;box-shadow:0 2px 4px rgba(0,0,0,.3)}
+.interruptor:checked{background:var(--verde)}.interruptor:checked::after{transform:translateX(20px)}
+.toast{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:9;
+background:rgba(44,44,46,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:10px 18px;
+border-radius:99px;font-size:15px;max-width:92vw;transition:opacity .4s,transform .4s}
+.toast.mal{color:var(--rojo)}.toast.fuera{opacity:0;transform:translate(-50%,-20px);pointer-events:none}
+/* pantalla de cada vídeo */
+.detalle{max-width:560px;margin:0 auto;padding:6px 16px calc(40px + var(--abajo))}
+.detalle video,.detalle .espera{display:block;width:100%;max-height:68vh;aspect-ratio:9/16;object-fit:contain;
+background:#000;border-radius:22px;margin:0 auto}
+.detalle .espera{display:grid;place-items:center;align-content:center;gap:14px;
+background:linear-gradient(160deg,#2a2342,#12101c 60%,#1b2a3a);max-width:330px}
+.detalle .espera .anillo{width:120px}.detalle .espera .anillo .pct{font-size:24px}
+.detalle .espera p{margin:0;color:var(--t2);font-size:15px;text-align:center;padding:0 20px}
+.detalle h2{font-size:24px;margin:16px 0 2px}
+.detalle .meta{color:var(--t2);font-size:15px;margin:0 0 14px}
+.acciones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.accion{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:14px 8px;border-radius:16px;
+background:var(--s1);color:var(--t1);font-size:14px;font-weight:600;border:0;font-family:inherit;cursor:pointer;width:100%}
+.accion span{font-size:24px}.accion.azul{background:var(--acc)}
+.acciones form{margin:0}
+.seccion{color:var(--t2);font-size:13px;text-transform:uppercase;letter-spacing:.3px;margin:22px 4px 6px}
+.texto-letra{background:var(--s1);border-radius:14px;padding:14px;white-space:pre-wrap;font:15px/1.5 inherit;font-family:inherit;margin:0}
+.grupo .boton{width:100%;border:0;background:transparent;color:var(--acc);font:inherit;font-size:15px;padding:12px;cursor:pointer;
+border-top:.5px solid var(--sep)}
+.rojo{color:var(--rojo)}.verde{color:var(--verde)}
+</style>"""
+
+
+def _pagina_ios(cuerpo, titulo):
+    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>{html.escape(titulo)}</title>{ESTILO_IOS}</head><body>{cuerpo}</body></html>"""
+
+
+SUFIJOS = (("-editado", "editado"), ("-otro", "otro estilo"), ("-tiktok", "subida a TikTok"))
+
+
+def _nombre_bonito(c, res=None, prog=None):
+    """(nombre del archivo que subiste, de qué tipo es esta versión)."""
+    base = re.sub(r"^\d{8}-\d{6}-", "", c)
+    tipo = ""
+    for suf, txt in SUFIJOS:
+        if base.endswith(suf):
+            base, tipo = base[: -len(suf)], txt
+            break
+    nombre = (res or {}).get("archivo") or (prog or {}).get("archivo") or base
+    return nombre, tipo
+
+
+def _vigente(res, p):
+    """El progreso solo cuenta si es más nuevo que el último resultado (por si quedó uno viejo a medias)."""
+    if not p or not res or not res.get("terminado"):
+        return p
+    try:
+        terminado = datetime.fromisoformat(res["terminado"]).timestamp()
+    except ValueError:
+        return p
+    return p if p.get("hora", 0) > terminado else None
+
+
+def _tile(c, res, p):
+    p = _vigente(res, p)
+    nombre, tipo = _nombre_bonito(c, res, p)
+    enlace = f"/videoclip/v/{c}"
+    nom = f"<div class=tname>{html.escape(nombre)}</div>"
+    if p and not p.get("fin"):
+        pct = float(p.get("pct", 0))
+        return (f"<a class='tile haciendo' href='{enlace}' data-c='{c}' style='--p:{pct:.0f}'>"
+                f"<div class=thumb><div class=anillo><span class=pct>{pct:.0f}%</span></div></div>{nom}"
+                f"<div class=tsub>{html.escape(p.get('texto', ''))}</div></a>")
+    if res is None and p and p.get("fin") and p.get("ok"):
+        return (f"<a class='tile guardando' href='{enlace}' style='--p:100'><div class=thumb><div class=anillo>"
+                f"<span class=pct>✓</span></div></div>{nom}<div class=tsub>Guardando…</div></a>")
+    if res is None and p and p.get("fin"):
+        return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️</div>{nom}"
+                f"<div class='tsub rojo'>{html.escape(p.get('texto', 'Falló'))}</div></a>")
     if res is None:
-        return "<span class=muted>⏳ Creando el vídeo… (tarda unos minutos)</span>"
+        return (f"<a class='tile haciendo' href='{enlace}' data-c='{c}' style='--p:3'><div class=thumb><div class=anillo>"
+                f"<span class=pct>…</span></div></div>{nom}<div class=tsub>Creándose…</div></a>")
     if not res.get("ok"):
-        return f"<span class=err>❌ {html.escape(res.get('error', 'Falló'))}</span>"
-    tt = res.get("tiktok")
-    if not tt:
-        t = "✅ Vídeo listo (sin subir a TikTok)"
-    elif tt.get("error"):
-        t = f"✅ Vídeo listo · <span class=err>TikTok: {html.escape(tt['error'])}</span>"
-    elif tt.get("modo") == "borrador":
-        t = "✅ Vídeo listo · 📥 En tus borradores de TikTok: ábrelo y publícalo"
+        return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️</div>{nom}"
+                f"<div class='tsub rojo'>No se pudo crear</div></a>")
+    de = res.get("video_de") or c
+    tt = res.get("tiktok") or {}
+    marca = "<span class=marca>TikTok ✓</span>" if tt.get("publish_id") else (
+        f"<span class=marca>{html.escape(tipo)}</span>" if tipo else "")
+    sub = ESCENARIOS.get(res.get("escena"), "").split(" ", 1)[-1] or "Listo"
+    return (f"<a class=tile href='{enlace}'><div class=thumb><img loading=lazy alt='' "
+            f"src='/videoclip/archivo/{de}/miniatura.jpg'>{marca}</div>{nom}<div class=tsub>{html.escape(sub)}</div></a>")
+
+
+@bp.route("/videoclip/v/<carpeta>")
+@comun.requiere_login
+def ver(carpeta):
+    """La «app» de cada vídeo: verlo, descargarlo, editar la letra, otro estilo o subirlo a TikTok."""
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return "No", 404
+    res = _resultado(carpeta)
+    p = _vigente(res, _progresos().get(carpeta))
+    nombre, tipo = _nombre_bonito(carpeta, res, p)
+    aviso, error = session.pop("vc_aviso", ""), session.pop("vc_error", "")
+    toast = f"<div class='toast{' mal' if error else ''}' id=toast>{html.escape(error or aviso)}</div>" if (aviso or error) else ""
+
+    def opc(valor, texto, actual=""):
+        return f"<option value='{valor}'{' selected' if valor == actual else ''}>{texto}</option>"
+
+    en_marcha = (p and not p.get("fin")) or (res is None and not (p and p.get("fin") and not p.get("ok")))
+    if en_marcha:
+        pct = float((p or {}).get("pct", 3))
+        texto = (p or {}).get("texto", "Creándose…")
+        cuerpo = f"""<div class=espera style='--p:{pct:.0f}'><div class=anillo><span class=pct id=pct>{pct:.0f}%</span></div>
+<p id=ptexto>{html.escape(texto)}</p></div>
+<h2>{html.escape(nombre)}</h2><p class=meta>Se está creando. Puedes salir de aquí: seguirá solo.</p>
+<script>
+setInterval(async () => {{
+  try {{
+    const d = (await (await fetch("/videoclip/estado.json", {{cache: "no-store"}})).json())["{carpeta}"];
+    if (!d) return;
+    document.querySelector(".espera").style.setProperty("--p", d.pct);
+    document.getElementById("pct").textContent = Math.round(d.pct) + "%";
+    document.getElementById("ptexto").textContent = d.texto;
+    if (d.fin) setTimeout(() => location.reload(), 6000);
+  }} catch (_) {{}}
+}}, 3000);
+</script>"""
+    elif not (res and res.get("ok")):
+        motivo = (res or {}).get("error") or (p or {}).get("texto") or "Falló"
+        cuerpo = (f"<div class=espera><div style='font-size:48px'>⚠️</div><p>No se pudo crear este vídeo.</p></div>"
+                  f"<h2>{html.escape(nombre)}</h2><p class='meta rojo'>{html.escape(motivo)}</p>"
+                  f"<p class=meta>Puedes subir la canción otra vez desde la pantalla de vídeos.</p>")
     else:
-        t = f"✅ Vídeo listo · 📤 Subido a TikTok ({html.escape(str(tt.get('privacidad')))})"
-    return f"<span class=ok>{t}</span>"
+        de = res.get("video_de") or carpeta
+        tt = res.get("tiktok") or {}
+        if tt.get("publish_id"):
+            estado_tt = f"<span class=verde>Subido a TikTok ({html.escape(str(tt.get('privacidad') or 'borradores'))})</span>"
+        elif tt.get("error"):
+            estado_tt = f"<span class=rojo>TikTok: {html.escape(tt['error'])}</span>"
+        else:
+            estado_tt = "Sin subir a TikTok"
+        detalles = " · ".join(x for x in (tipo.capitalize(), ESCENARIOS.get(res.get("escena"), ""),
+                                           LETRAS.get(res.get("letra_animada"), "")) if x)
+        escenas = "".join(opc(k, v, "sorpresa") for k, v in ESCENARIOS.items())
+        letras = opc("sorpresa", "🎲 Sorpresa", "sorpresa") + "".join(
+            opc(k, v) for k, v in LETRAS.items() if k != "aleatorio")
+        subir = "" if tt.get("publish_id") else (
+            f"<form method=post action='/videoclip/publicar/{carpeta}'>"
+            f"<button class=accion><span>📤</span>Subir a TikTok</button></form>")
+        cuerpo = f"""<video controls playsinline preload=metadata poster='/videoclip/archivo/{de}/miniatura.jpg'
+src='/videoclip/archivo/{de}/video.mp4'></video>
+<h2>{html.escape(nombre)}</h2><p class=meta>{html.escape(detalles)}<br>{estado_tt}</p>
+<div class=acciones>
+  <a class='accion azul' href='/videoclip/archivo/{de}/video.mp4?descargar=1'><span>⬇️</span>Descargar</a>
+  <a class=accion href='/videoclip/editar/{carpeta}'><span>✏️</span>Editar letra</a>
+  <form method=post action='/videoclip/otro/{carpeta}'><input type=hidden name=escena value=sorpresa>
+    <input type=hidden name=letra_animada value=sorpresa>
+    <button class=accion><span>🎲</span>Otro estilo</button></form>
+  {subir or "<a class=accion href='/videoclip/tiktok'><span>✓</span>Ya en TikTok</a>"}
+</div>
+<p class=seccion>Elegir el estilo</p>
+<form class=grupo method=post action='/videoclip/otro/{carpeta}'>
+  <label class=fila><span>Escenario</span><select name=escena>{escenas}</select></label>
+  <label class=fila><span>Letra animada</span><select name=letra_animada>{letras}</select></label>
+  <button class=boton>Crear otra versión así</button>
+</form>
+<p class=seccion>Letra</p><pre class=texto-letra>{html.escape(res.get('letra') or '—')}</pre>
+<p class=seccion>Archivos</p>
+<div class=grupo>
+  <a class=fila href='/videoclip/archivo/{de}/letra.srt?descargar=1'><span>Subtítulos (.srt)</span><span class=t3>›</span></a>
+  <a class=fila href='/videoclip/archivo/{carpeta}/descripcion.txt'><span>Texto del post</span><span class=t3>›</span></a>
+</div>"""
+    return _pagina_ios(f"""{toast}<nav class=nav><a href="/videoclip" class=atras>‹ Videoclips</a>
+<span></span></nav>
+<main class=detalle>{cuerpo}</main>
+<script>setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);</script>""", nombre)
 
 
 @bp.route("/videoclip", methods=["GET", "POST"])
@@ -238,7 +482,8 @@ def inicio():
                 raise RuntimeError("El audio pesa más de 50 MB: sube solo el trozo que quieras.")
             f = request.form
             cfg = {
-                "titulo": f.get("titulo", "").strip(),
+                "archivo": audio.filename,
+                "titulo": f.get("titulo", "").strip() or os.path.splitext(audio.filename)[0],
                 "letra": f.get("letra", "").strip(),
                 "descripcion": f.get("descripcion", "").strip(),
                 "hashtags": f.get("hashtags", "").strip(),
@@ -258,7 +503,7 @@ def inicio():
                     "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY")
                 else "PUBLIC_TO_EVERYONE",
             }
-            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")})
+            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -279,134 +524,146 @@ def inicio():
             _subir(f"{base}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
                    f"Ajustes: {nombre}")
             _lanzar(nombre)
-            session["vc_aviso"] = "✅ ¡Recibido! Mira abajo la barra: se está creando tu vídeo."
+            session["vc_aviso"] = "¡Recibido! Tu vídeo se está creando ✨"
         except Exception as e:  # noqa: BLE001 - lo enseñamos en la página
+            if request.headers.get("X-Requested-With") == "fetch":
+                return jsonify(ok=False, error=str(e))
             session["vc_error"] = str(e)
+        if request.headers.get("X-Requested-With") == "fetch":
+            return jsonify(ok=True)
         return redirect("/videoclip")  # así recargar la página no vuelve a enviar el formulario
 
     def opc(valor, texto, actual):
         return f"<option value='{valor}'{' selected' if valor == actual else ''}>{texto}</option>"
 
-    otro_esc = "".join(opc(k, v, "sorpresa") for k, v in ESCENARIOS.items())
-    otra_letra = opc("sorpresa", "🎲 Letra sorpresa", "sorpresa") + "".join(
-        opc(k, v, "") for k, v in LETRAS.items() if k != "aleatorio")
-
     progresos = _progresos()
-    ahora = time.time()
-
-    def barra(c, p, clase=""):
-        pct = float(p.get("pct", 0))
-        return (f"<div class='prog {clase}' data-c='{c}'><div class=barra><div class=relleno style='width:{pct:.0f}%'>"
-                f"</div></div><div class=fila style='justify-content:space-between'>"
-                f"<span class='ptexto muted'>{html.escape(p.get('texto', ''))}</span>"
-                f"<b class=ppct>{pct:.0f}%</b></div></div>")
-
-    def fila(c, res):
-        p = progresos.get(c)
-        if p and not p.get("fin"):  # todavía se está haciendo
-            parado = ahora - p.get("hora", ahora) > 20 * 60
-            aviso_p = ("<span class=err>No da señales desde hace más de 20 min: mira la pestaña Actions de GitHub."
-                       "</span>" if parado else "")
-            return (f"<tr><td><b>{html.escape(c)}</b>{barra(c, p, 'atascado' if parado else '')}{aviso_p}"
-                    "</td></tr>")
-        if res is None and p and p.get("fin"):
-            if p.get("ok"):  # terminado, falta que GitHub guarde el resultado
-                return f"<tr><td><b>{html.escape(c)}</b>{barra(c, {**p, 'texto': '¡Listo! Guardando el vídeo…'}, 'esperando')}</td></tr>"
-            return (f"<tr><td><b>{html.escape(c)}</b>{barra(c, p, 'mal')}"
-                    f"<span class=err>❌ {html.escape(p.get('texto', ''))}</span></td></tr>")
-        ok = bool(res and res.get("ok"))
-        de = res.get("video_de", c) if ok else c
-        detalle = (f" <span class=muted>· {html.escape(ESCENARIOS.get(res.get('escena'), res.get('escena', '')))}"
-                   f" · {html.escape(LETRAS.get(res.get('letra_animada'), ''))}</span>"
-                   if ok and res.get("escena") else "")
-        h = f"<tr><td><b>{html.escape(c)}</b>{detalle}<br>{_estado_html(res)}"
-        if ok:
-            h += (f"<video class=clip controls playsinline preload=none src='/videoclip/archivo/{de}/video.mp4'"
-                  f" poster='/videoclip/archivo/{de}/miniatura.jpg'></video>"
-                  f"<div class=fila><a class=btn href='/videoclip/archivo/{de}/video.mp4?descargar=1'>⬇️ Descargar</a>"
-                  f"<a class='btn sec' href='/videoclip/archivo/{de}/letra.srt?descargar=1'>Subtítulos</a>"
-                  f"<a class='btn sec' href='/videoclip/archivo/{c}/descripcion.txt'>Texto del post</a></div>"
-                  f"<form method=post action='/videoclip/otro/{c}' class=fila style='margin-top:8px'>"
-                  f"<select name=escena>{otro_esc}</select>"
-                  f"<select name=letra_animada>{otra_letra}</select>"
-                  f"<button class='btn sec'>🎲 Generar otro estilo</button></form>"
-                  f"<a class='btn sec' style='display:block;text-align:center;margin-top:6px' "
-                  f"href='/videoclip/editar/{c}'>✏️ Editar subtítulos</a>")
-            if not (res.get("tiktok") or {}).get("publish_id"):
-                h += (f"<form method=post action='/videoclip/publicar/{c}' style='margin-top:6px'>"
-                      f"<button>📤 Subir este a TikTok</button></form>")
-        if res and res.get("letra"):
-            h += (f"<details><summary class=muted>Letra</summary><pre style='white-space:pre-wrap'>"
-                  f"{html.escape(res['letra'])}</pre></details>")
-        return h + "</td></tr>"
-
     try:
-        filas = "".join(fila(c, res) for c, res in _canciones()) or \
-            "<tr><td class=muted>Aún no hay ninguna.</td></tr>"
+        lista = _canciones(40)
     except Exception as e:  # noqa: BLE001
-        filas = f"<tr><td class=err>No pude leer la lista: {html.escape(str(e))}</td></tr>"
+        lista, error = [], f"No pude leer tus vídeos: {e}"
 
-    tt_ok = "✅ conectado" if TT_KEY else "⚠️ sin configurar"
-    paletas = "".join(opc(p, p.capitalize(), aj["paleta"]) for p in PALETAS)
+    tiles = "".join(_tile(c, res, progresos.get(c)) for c, res in lista)
+    if not tiles:
+        tiles = ("<div class=vacio><div class=vacio-icono>♪</div><p>Aún no tienes vídeos.</p>"
+                 "<p class=t2>Elige una canción abajo y dale a <b>Crear</b>.</p></div>")
+
+    escenarios = "".join(opc(k, v, aj.get("escena", "sorpresa")) for k, v in ESCENARIOS.items())
+    animaciones = "".join(opc(k, v, aj["letra_animada"]) for k, v in LETRAS.items())
     tematicas = "".join(opc(t, t.capitalize(), aj["tematica"]) for t in TEMATICAS)
     filtros = "".join(opc(k, v, aj["filtro"]) for k, v in FILTROS.items())
-    animaciones = "".join(opc(k, v, aj["letra_animada"]) for k, v in LETRAS.items())
-    escenarios = "".join(opc(k, v, aj.get("escena", "sorpresa")) for k, v in ESCENARIOS.items())
-    marcados = aj.get("modos_mezcla") or list(ESTILOS_LETRA)
-    casillas = "".join(f"<label style='margin:4px 0'><input type=checkbox name=modos_mezcla value={k}"
-                       f"{' checked' if k in marcados else ''}> {v}</label>" for k, v in ESTILOS_LETRA.items())
-    libre = "" if aj["tematica"] in TEMATICAS else aj["tematica"]
-    cuerpo = f"""<p class=ok>{html.escape(aviso)}</p><p class=err>{html.escape(error)}</p>
-<div class=card id=videos><h2>Tus vídeos</h2><table>{filas}</table></div>
-<form method=post enctype=multipart/form-data class=card>
-<h2>Nueva canción</h2>
-<label>Trozo de la canción (mp3, wav, m4a…)<input type=file name=audio accept="audio/*,video/*" required></label>
-<label>Escenario<select name=escena>{escenarios}</select></label>
-<label>Cómo se mueve la letra<select name=letra_animada>{animaciones}</select></label>
-<details style="margin-top:8px"><summary class=muted>Qué estilos entran en la mezcla</summary>{casillas}</details>
-<div class=dos><label>Temática (escenario de clips)<select name=tematica>{tematicas}</select></label>
-<label>Filtro<select name=filtro>{filtros}</select></label></div>
-<label>…o escribe tu temática en inglés (opcional)<input name=tematica_libre value="{html.escape(libre)}"
-placeholder="woman red dress, girl paris, couple car night"></label>
-<label>Tus propios clips o fotos (opcional; si subes, se usan en vez de los de Pexels)
-<input type=file name=clips accept="video/*,image/*" multiple></label>
-<label>Portada (solo visualizador; sale girando en el centro)<input type=file name=portada accept="image/*"></label>
-<label>Texto de arriba del vídeo<input name=titulo value="{html.escape(aj['titulo'])}" placeholder="Tu nombre — Canción"></label>
-<label>Letra (opcional). Si la pegas, sale exactamente así, sin faltas; si no, se saca sola del audio.
-<textarea name=letra rows=6 placeholder="Una línea por frase, como quieras que salga"></textarea></label>
-<div class=dos><label>Empieza en (segundos)<input name=inicio inputmode=decimal placeholder="0"></label>
-<label>Duración (segundos, 0 = todo)<input name=duracion inputmode=decimal placeholder="0"></label></div>
-<label>Colores (solo visualizador)<select name=paleta>{paletas}</select></label>
-<label>Texto del post<input name=descripcion placeholder="Nuevo tema 🔥 ¿qué os parece?"></label>
-<label>Hashtags<input name=hashtags value="{html.escape(aj['hashtags'])}"></label>
-<label><input type=checkbox name=publicar value=1 {'checked' if aj['publicar'] else ''}> Subir a TikTok automáticamente</label>
-<div class=dos><label>Cómo<select name=modo>{opc('directo', 'Publicar directamente', aj['modo'])}
-{opc('borrador', 'A borradores (publico yo)', aj['modo'])}</select></label>
-<label>Quién lo ve<select name=privacidad>{opc('PUBLIC_TO_EVERYONE', 'Todo el mundo', aj['privacidad'])}
-{opc('FOLLOWER_OF_CREATOR', 'Seguidores', aj['privacidad'])}{opc('MUTUAL_FOLLOW_FRIENDS', 'Amigos', aj['privacidad'])}
-{opc('SELF_ONLY', 'Solo yo', aj['privacidad'])}</select></label></div>
-<button style="margin-top:16px;width:100%">🎬 Crear vídeo</button>
-<p class=muted>TikTok: {tt_ok} · <a href="/videoclip/tiktok">Conectar / instrucciones</a></p></form>
+    privacidades = "".join(opc(k, v, aj["privacidad"]) for k, v in (
+        ("PUBLIC_TO_EVERYONE", "Todo el mundo"), ("FOLLOWER_OF_CREATOR", "Seguidores"),
+        ("MUTUAL_FOLLOW_FRIENDS", "Amigos"), ("SELF_ONLY", "Solo yo")))
+    n = len(lista)
+    toast = ""
+    if aviso or error:
+        toast = f"<div class='toast{' mal' if error else ''}' id=toast>{html.escape(error or aviso)}</div>"
+
+    cuerpo = f"""{toast}
+<nav class=nav><a href="/panel" class=atras>‹ Panel</a>
+<a href="/videoclip/tiktok" class=navbtn>TikTok {'✓' if TT_KEY else ''}</a></nav>
+<header class=cabecera><h1>Videoclips</h1>
+<p class=t2>{n} vídeo{'s' if n != 1 else ''} · toca uno para abrirlo</p></header>
+
+<main class=rejilla id=rejilla>{tiles}</main>
+
+<form class=compositor id=compositor method=post enctype=multipart/form-data>
+  <div class=principal>
+    <label class=elegir>
+      <input type=file name=audio id=audio accept="audio/*,video/*" required>
+      <span class=icono>♪</span>
+      <span class=elegir-txt><b id=nombre-audio>Elige tu canción</b><small id=sub-audio>mp3, wav, m4a…</small></span>
+    </label>
+    <button class=crear id=crear type=submit disabled>Crear</button>
+  </div>
+  <div class=subiendo id=subiendo hidden><div class=pbar><div id=pbar></div></div><small id=ptxt>Subiendo…</small></div>
+  <details class=opciones id=opciones>
+    <summary>Opciones <small class=t3>(ya vienen puestas, no hace falta tocarlas)</small></summary>
+    <div class=grupo>
+      <label class=fila><span>Escenario</span><select name=escena>{escenarios}</select></label>
+      <label class=fila><span>Letra animada</span><select name=letra_animada>{animaciones}</select></label>
+    </div>
+    <div class=grupo>
+      <label class=bloque><span>Tu letra <small class=t3>(opcional · si la pegas sale sin faltas)</small></span>
+        <textarea name=letra rows=4 placeholder="Una frase por línea"></textarea></label>
+      <div class=fila><span>Trozo de la canción</span>
+        <span class=doble><input name=inicio inputmode=decimal placeholder="desde 0 s">
+        <input name=duracion inputmode=decimal placeholder="toda"></span></div>
+      <label class=fila><span>Texto de arriba</span><input name=titulo placeholder="el nombre del archivo"></label>
+    </div>
+    <div class=grupo>
+      <label class=fila><span>Subir a TikTok al terminar</span>
+        <input type=checkbox class=interruptor name=publicar value=1 {'checked' if aj['publicar'] else ''}></label>
+      <label class=fila><span>Quién lo ve</span><select name=privacidad>{privacidades}</select></label>
+      <label class=fila><span>Cómo</span><select name=modo>{opc('directo', 'Publicar directamente', aj['modo'])}
+        {opc('borrador', 'A borradores', aj['modo'])}</select></label>
+      <label class=bloque><span>Texto del post</span><input name=descripcion placeholder="Nuevo tema 🔥"></label>
+      <label class=bloque><span>Hashtags</span><input name=hashtags value="{html.escape(aj['hashtags'])}"></label>
+    </div>
+    <div class=grupo>
+      <label class=bloque><span>Tus clips o fotos <small class=t3>(escenario de clips)</small></span>
+        <input type=file name=clips accept="video/*,image/*" multiple></label>
+      <label class=fila><span>Temática</span><select name=tematica>{tematicas}</select></label>
+      <label class=fila><span>Filtro</span><select name=filtro>{filtros}</select></label>
+    </div>
+  </details>
+</form>
+
 <script>
-const enCurso = [...document.querySelectorAll('.prog:not(.mal)')];
-if (document.querySelector('.prog.esperando')) setTimeout(() => location.reload(), 12000);
+const $ = (id) => document.getElementById(id);
+const audio = $("audio");
+audio.addEventListener("change", () => {{
+  const f = audio.files[0];
+  $("nombre-audio").textContent = f ? f.name : "Elige tu canción";
+  $("sub-audio").textContent = f ? (f.size / 1048576).toFixed(1) + " MB · listo para crear" : "mp3, wav, m4a…";
+  $("crear").disabled = !f;
+}});
+$("compositor").addEventListener("submit", (e) => {{
+  e.preventDefault();
+  const f = audio.files[0];
+  if (!f) return;
+  if (f.size > 50 * 1048576) {{ alert("El audio pesa más de 50 MB: sube solo el trozo que quieras."); return; }}
+  $("crear").disabled = true; $("crear").textContent = "…";
+  $("subiendo").hidden = false; $("opciones").open = false;
+  const xhr = new XMLHttpRequest();
+  xhr.open("POST", "/videoclip");
+  xhr.setRequestHeader("X-Requested-With", "fetch");
+  xhr.upload.onprogress = (ev) => {{
+    if (!ev.lengthComputable) return;
+    const p = Math.round(100 * ev.loaded / ev.total);
+    $("pbar").style.width = p + "%";
+    $("ptxt").textContent = p < 100 ? `Subiendo tu canción… ${{p}} %` : "Guardando en GitHub…";
+  }};
+  xhr.onload = () => {{
+    let d = {{}};
+    try {{ d = JSON.parse(xhr.responseText); }} catch (_) {{}}
+    if (d.ok) location.reload();
+    else {{ alert(d.error || "No se pudo subir"); $("crear").disabled = false; $("crear").textContent = "Crear"; $("subiendo").hidden = true; }}
+  }};
+  xhr.onerror = () => {{ alert("Se cortó la conexión. Inténtalo otra vez."); $("crear").disabled = false; $("crear").textContent = "Crear"; $("subiendo").hidden = true; }};
+  xhr.send(new FormData($("compositor")));
+}});
+// los que se están haciendo se actualizan solos
+const enCurso = [...document.querySelectorAll(".tile.haciendo")];
 if (enCurso.length) setInterval(async () => {{
   try {{
-    const d = await (await fetch('/videoclip/estado.json', {{cache: 'no-store'}})).json();
+    const d = await (await fetch("/videoclip/estado.json", {{cache: "no-store"}})).json();
     let recargar = false;
-    for (const el of enCurso) {{
-      const p = d[el.dataset.c];
+    for (const t of enCurso) {{
+      const p = d[t.dataset.c];
       if (!p) continue;
-      el.querySelector('.relleno').style.width = p.pct + '%';
-      el.querySelector('.ppct').textContent = Math.round(p.pct) + '%';
-      el.querySelector('.ptexto').textContent = p.texto;
-      if (p.fin && !el.classList.contains('esperando')) recargar = true;
+      t.style.setProperty("--p", p.pct);
+      t.querySelector(".pct").textContent = Math.round(p.pct) + "%";
+      t.querySelector(".tsub").textContent = p.texto;
+      if (p.fin) recargar = true;
     }}
     if (recargar) setTimeout(() => location.reload(), 4000);
-  }} catch (e) {{}}
+  }} catch (_) {{}}
 }}, 3000);
+if (document.querySelector(".tile.guardando")) setTimeout(() => location.reload(), 12000);
+setTimeout(() => $("toast")?.classList.add("fuera"), 4000);
 </script>"""
-    return _pagina(cuerpo)
+    return _pagina_ios(cuerpo, "Videoclips")
 
 
 def _leer_config(carpeta):

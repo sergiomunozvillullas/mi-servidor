@@ -168,7 +168,7 @@ def main(carpeta):
         import estetico
         escena = cfg.get("escena") or "clips"
         if escena == "sorpresa":  # un escenario al azar
-            opciones = list(escenas.ESCENAS)
+            opciones = list(escenas.ESCENAS) + ["historia", "historia", "historia"]  # imágenes de la letra: lo más probable
             if estetico.clips_propios(fuente_dir) or os.environ.get("PEXELS_API_KEY"):
                 opciones += ["clips", "clips"]
             escena = __import__("random").Random(semilla).choice(opciones)
@@ -179,6 +179,34 @@ def main(carpeta):
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
                                  semilla=semilla)
+        elif escena == "historia":  # imágenes hechas por IA de lo que dice la letra
+            import imagenes
+            dir_img = os.path.join(carpeta, "imagenes")
+            lista = None
+            if fuente_dir != carpeta and not cfg.get("nuevas_imagenes"):
+                lista = imagenes.reutilizar(fuente_dir, dir_img)
+                if not lista:  # quizá la versión anterior (no el original) ya las tenía
+                    for otra in sorted(glob.glob(os.path.join(os.path.dirname(carpeta), "*", "imagenes", "escenas.json"))):
+                        cfg_otra = os.path.join(os.path.dirname(os.path.dirname(otra)), "config.json")
+                        try:
+                            o = json.load(open(cfg_otra, encoding="utf-8")).get("origen")
+                        except (OSError, ValueError):
+                            continue
+                        if o == os.path.basename(fuente_dir):
+                            lista = imagenes.reutilizar(os.path.dirname(os.path.dirname(otra)), dir_img)
+                            if lista:
+                                break
+            if not lista:
+                lista = imagenes.crear(lineas, a.duracion, dir_img, cfg.get("titulo", ""), semilla)
+            if not lista:
+                raise RuntimeError("No se pudo crear ninguna imagen de la letra.")
+            resultado["escenas"] = [{"texto": e["texto"], "prompt": e["prompt"]} for e in lista]
+            estetico.renderizar(a, lineas, clip, video, [os.path.join(dir_img, e["imagen"]) for e in lista],
+                                titulo=cfg.get("titulo", ""), filtro=cfg.get("filtro", "calido"),
+                                minusculas=cfg.get("minusculas", True),
+                                modo_letra=cfg.get("letra_animada", "mezcla"),
+                                modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
+                                puntos=[e["inicio"] for e in lista])
         elif escena in escenas.ESCENAS:
             estetico.renderizar(a, lineas, clip, video, [], titulo=cfg.get("titulo", ""),
                                 minusculas=cfg.get("minusculas", True), escena=escena,

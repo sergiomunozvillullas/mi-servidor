@@ -195,7 +195,7 @@ class Fuente:
 
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
-                 modo_letra="clasica", modos_mezcla=None, escena=None):
+                 modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -217,10 +217,12 @@ class Estetico:
                                  semilla=semilla, duracion=analisis.duracion,
                                  modos=modos_mezcla)
         self.tabla = tabla_filtro(filtro)
-        self.puntos = cortes(analisis)
-        # asignar un clip a cada escena (sin repetir seguidos)
+        # puntos fijos = una imagen por frase (escenario «historia»), en orden; si no, cortes al ritmo
+        self.fundido = puntos is not None
+        self.puntos = list(puntos) + [analisis.duracion] if puntos else cortes(analisis)
         orden = clips[:] or [None]
-        self.rng.shuffle(orden)
+        if not puntos:
+            self.rng.shuffle(orden)  # clips al azar (sin repetir seguidos)
         self.escenas = []
         for k in range(len(self.puntos) - 1):
             ruta = orden[k % len(orden)]
@@ -339,6 +341,11 @@ class Estetico:
                stroke_width=2, stroke_fill=(0, 0, 0, 70))
 
 
+def suave_fundido(x):
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
 class _SinClip:
     def siguiente(self):
         return None
@@ -359,6 +366,7 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     total = analisis.frames
     i = 0
+    anterior = None
     for n, (ini, fin, ruta, offset) in enumerate(est.escenas):
         fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
         direccion = 1 if n % 2 else -1
@@ -375,8 +383,12 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
                     img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
                     img = est._color(img, i)
                 desde_corte = i - f_ini
-                if n > 0 and desde_corte < 4 and not est.escena:  # destello suave en cada corte
+                if est.fundido and n > 0 and desde_corte < 12 and anterior is not None:  # fundido entre imágenes
+                    img = Image.blend(anterior, img, suave_fundido(desde_corte / 12))
+                elif n > 0 and desde_corte < 4 and not est.escena:  # destello suave en cada corte
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
+                if est.fundido and f_fin - i <= 1:
+                    anterior = img.copy()  # último fotograma (sin letra) para fundirlo con la siguiente imagen
                 if est.anim:
                     img = est.anim.dibujar(img, i / fps, analisis.golpe[i])
                     if est.anim.titulo(i / fps):

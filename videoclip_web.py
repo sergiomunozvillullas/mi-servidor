@@ -44,7 +44,8 @@ ESTILOS_LETRA = {
     "pantalla": "🔠 Pantalla completa palabra a palabra", "camara": "🎥 La cámara viaja entre frases"}
 LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_LETRA,
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
-ESCENARIOS = {"sorpresa": "🎲 Sorpresa (uno distinto cada vez)",
+ESCENARIOS = {"historia": "🎨 Imágenes de tu letra (IA)",
+              "sorpresa": "🎲 Sorpresa (uno distinto cada vez)",
               "clips": "👩 Clips aesthetic de chicas (Pexels o tus clips)",
               "lago": "🌙 Lago: la letra se refleja en el agua", "paisaje": "🏔️ Paisaje al atardecer",
               "lluvia": "🌧️ Lluvia en la ventana y luces de ciudad", "galaxia": "🌌 Viaje por la galaxia",
@@ -53,7 +54,7 @@ FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "F
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
                "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido",
-               "letra_animada": "mezcla", "modos_mezcla": [], "escena": "sorpresa"}
+               "letra_animada": "mezcla", "modos_mezcla": [], "escena": "historia", "version": 2}
 
 
 # --- GitHub ------------------------------------------------------------------
@@ -229,9 +230,12 @@ def _borrar(carpetas):
 
 def _ajustes():
     try:
-        return {**POR_DEFECTO, **json.load(open(AJUSTES, encoding="utf-8"))}
+        a = {**POR_DEFECTO, **json.load(open(AJUSTES, encoding="utf-8"))}
     except (OSError, ValueError):
         return dict(POR_DEFECTO)
+    if a.get("version", 1) < 2:  # novedad: las imágenes de la letra pasan a ser lo normal
+        a.update(escena="historia", version=2)
+    return a
 
 
 def _guardar_ajustes(a):
@@ -351,6 +355,9 @@ background:linear-gradient(135deg,#ff375f,#bf5af2)}
 .crear{flex:none;border:0;border-radius:18px;padding:0 22px;height:60px;font:600 17px/1 inherit;font-family:inherit;
 background:var(--acc);color:#fff;cursor:pointer}
 .crear:disabled{background:var(--s3);color:var(--t3)}
+.quitar{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--s3);color:var(--t2);font-size:17px;
+cursor:pointer;transition:background .15s,color .15s}
+.quitar:hover{background:rgba(255,69,58,.2);color:var(--rojo)}
 .subiendo{padding:10px 4px 2px}.subiendo small{color:var(--t2);font-size:13px}
 .pbar{height:6px;border-radius:99px;background:var(--s3);overflow:hidden;margin-bottom:6px}
 .pbar div{height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .3s}
@@ -872,7 +879,8 @@ def inicio():
                     "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY")
                 else "PUBLIC_TO_EVERYONE",
             }
-            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")})
+            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")}
+                             | {"version": 2})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -947,6 +955,7 @@ def inicio():
       <span class=icono>♪</span>
       <span class=elegir-txt><b id=nombre-audio>Elige tu canción</b><small id=sub-audio>mp3, wav, m4a…</small></span>
     </label>
+    <button type=button class=quitar id=quitar hidden aria-label="Quitar la canción" title="Quitar la canción">✕</button>
     <button class=crear id=crear type=submit disabled>Crear</button>
   </div>
   <div class=subiendo id=subiendo hidden><div class=pbar><div id=pbar></div></div><small id=ptxt>Subiendo…</small></div>
@@ -999,7 +1008,14 @@ audio.addEventListener("change", () => {{
   $("nombre-audio").textContent = f ? f.name : "Elige tu canción";
   $("sub-audio").textContent = f ? (f.size / 1048576).toFixed(1) + " MB · listo para crear" : "mp3, wav, m4a…";
   $("crear").disabled = !f;
+  $("quitar").hidden = !f;
+  $("compositor").classList.toggle("con-cancion", !!f);
+  if (!f && !tituloTocado) $("titulo").value = "";
   if (f && !tituloTocado) $("titulo").value = f.name.replace(/\\.[^.]+$/, "");  // sin .mp3 / .wav
+}});
+$("quitar").addEventListener("click", () => {{
+  audio.value = "";
+  audio.dispatchEvent(new Event("change"));
 }});
 $("publicar").addEventListener("change", (e) => {{ $("tt-extra").hidden = !e.target.checked; }});
 $("escribir-letra").addEventListener("click", () => {{

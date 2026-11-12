@@ -107,23 +107,40 @@ def panel():
                 privado = request.form.get("privado") == "1"
                 proxy.fijar_privado(int(valor), privado)
                 aviso = f"✅ Puerto {valor}: ahora es {'privado (con contraseña)' if privado else 'público'}."
+        elif accion == "borrar_app":
+            valor = request.form.get("puerto", "")
+            if valor.isdigit():
+                aviso = "✅ " + proxy.borrar_app(int(valor))
 
     base = request.host_url.rstrip("/")
     privados = proxy.puertos_privados()
 
-    def fila(p):
-        es_privado = p in privados
-        boton = (f"<form method=post style='margin:0'><input type=hidden name=accion value=privado>"
-                 f"<input type=hidden name=puerto value={p}><input type=hidden name=privado value={'0' if es_privado else '1'}>"
-                 f"<button class='btn sec' style='padding:4px 10px'>{'Hacer público' if es_privado else 'Hacer privado'}</button></form>")
-        return (f"<tr><td><b>{p}</b></td><td><a href='/p/{p}/' target=_blank>{base}/p/{p}/</a><br>"
-                f"<span class=muted>{'🔒 Privado: solo tú, con contraseña' if es_privado else '🌐 Público'}</span></td>"
-                f"<td>{boton}</td></tr>")
+    def copiar(url):
+        return (f"<button type=button class='btn sec copiar' data-url='{html.escape(url, quote=True)}' "
+                f"title='Copiar el enlace' aria-label='Copiar el enlace'>📋</button>")
 
-    videoclips = (f"<tr><td><b>🎬</b></td><td><a href='/videoclip'>{base}/videoclip</a><br>"
-                  "<span class=muted>🔒 Videoclips para TikTok: subes un audio y te hace el vídeo con la letra</span></td>"
-                  "<td><a class='btn' style='padding:4px 10px' href='/videoclip'>Abrir</a></td></tr>")
-    filas = videoclips + "".join(fila(p) for p in proxy.puertos_abiertos())
+    def fila(a):
+        p = a["puerto"]
+        es_privado = p in privados
+        url = f"{base}/p/{p}/"
+        cambiar = (f"<form method=post><input type=hidden name=accion value=privado>"
+                   f"<input type=hidden name=puerto value={p}><input type=hidden name=privado value={'0' if es_privado else '1'}>"
+                   f"<button class='btn sec' title='{'Hacer pública' if es_privado else 'Hacer privada'}'>"
+                   f"{'🔓' if es_privado else '🔒'}</button></form>")
+        borrar = (f"<form method=post onsubmit=\"return confirm('¿Borrar la app «{html.escape(a['nombre'])}»? "
+                  f"Se parará, no volverá a arrancar sola y se borrará su carpeta.')\">"
+                  f"<input type=hidden name=accion value=borrar_app><input type=hidden name=puerto value={p}>"
+                  f"<button class='btn sec borrar' title='Borrar la app'>🗑</button></form>")
+        return (f"<tr><td class=ico>🧩</td><td><b>{html.escape(a['nombre'])}</b><br>"
+                f"<span class=muted>{'🔒 Privada' if es_privado else '🌐 Pública'} · puerto {p}</span></td>"
+                f"<td><div class=acciones-app><a class=btn href='/p/{p}/' target=_blank>Abrir</a>{copiar(url)}"
+                f"{cambiar}{borrar}</div></td></tr>")
+
+    videoclips = ("<tr><td class=ico>🎬</td><td><b>Editor TikTok de subtítulos</b><br>"
+                  "<span class=muted>🔒 Sube un audio y te crea el videoclip con la letra</span></td>"
+                  f"<td><div class=acciones-app><a class=btn href='/videoclip'>Abrir</a>{copiar(base + '/videoclip')}"
+                  "</div></td></tr>")
+    filas = videoclips + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
@@ -138,6 +155,23 @@ def panel():
 <p class="muted">Tu carpeta es <code>~</code> ({html.escape(comun.ESPACIO)}). Todo lo que pongas ahí se guarda.</p>
 <a class="btn" href="/terminal">Abrir terminal</a></div>
 
+<style>
+.ico{{font-size:22px;width:40px}}td{{vertical-align:middle}}
+.acciones-app{{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}}.acciones-app form{{margin:0}}
+.acciones-app .btn{{padding:7px 12px}}.borrar:hover{{border-color:var(--err)!important}}
+#copiado{{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#22c55e;color:#04130a;font-weight:600;
+padding:9px 16px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none}}#copiado.si{{opacity:1}}
+</style>
+<div id=copiado>✓ Enlace copiado</div>
+<script>
+document.addEventListener("click", async (e) => {{
+  const b = e.target.closest(".copiar"); if (!b) return;
+  try {{ await navigator.clipboard.writeText(b.dataset.url); }}
+  catch (_) {{ const t = document.createElement("textarea"); t.value = b.dataset.url; document.body.appendChild(t);
+    t.select(); document.execCommand("copy"); t.remove(); }}
+  const c = document.getElementById("copiado"); c.classList.add("si"); setTimeout(() => c.classList.remove("si"), 1600);
+}});
+</script>
 <div class="card"><h2>Tus apps</h2>
 <p class="muted">Arranca una app en la terminal en cualquier puerto (p. ej. 8000) y aparecerá aquí con su enlace.
 Las apps <b>públicas</b> las ve cualquiera con la URL; las <b>privadas</b> piden tu contraseña.</p>

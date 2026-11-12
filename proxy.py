@@ -8,6 +8,9 @@ Además puedes elegir una "app principal" en el panel, que se verá
 directamente en https://<tu-web>/
 """
 import os
+import shutil
+import signal
+import time
 
 import requests
 from flask import Response, request
@@ -20,9 +23,9 @@ ARCHIVO_PRINCIPAL = os.path.join(comun.CONFIG, "app_principal")
 _http = requests.Session()
 
 
-def puertos_abiertos():
-    """Puertos en los que hay algo escuchando dentro del servidor."""
-    puertos = set()
+def _escuchando():
+    """{inodo del socket: puerto} de todo lo que escucha dentro del servidor."""
+    inodos = {}
     for fichero in ("/proc/net/tcp", "/proc/net/tcp6"):
         try:
             with open(fichero) as f:
@@ -30,10 +33,113 @@ def puertos_abiertos():
                 for linea in f:
                     partes = linea.split()
                     if partes[3] == "0A":  # LISTEN
-                        puertos.add(int(partes[1].rsplit(":", 1)[1], 16))
-        except OSError:
+                        inodos[partes[9]] = int(partes[1].rsplit(":", 1)[1], 16)
+        except (OSError, IndexError, StopIteration):
             pass
-    return sorted(p for p in puertos if p != comun.PUERTO_WEB and p >= 1024)
+    return inodos
+
+
+def _leer(ruta, binario=False):
+    try:
+        with open(ruta, "rb") as f:
+            datos = f.read()
+        return datos if binario else datos.decode(errors="replace")
+    except OSError:
+        return b"" if binario else ""
+
+
+def _es_tuyo(pid):
+    """Tus programas (los de la terminal y arranque.sh) tienen tu carpeta como HOME; los de Render, no."""
+    return f"HOME={comun.ESPACIO}".encode() in _leer(f"/proc/{pid}/environ", True).split(b"\0")
+
+
+def _cwd(pid):
+    try:
+        return os.readlink(f"/proc/{pid}/cwd")
+    except OSError:
+        return ""
+
+
+def _padre(pid):
+    try:
+        return int(_leer(f"/proc/{pid}/stat").rsplit(")", 1)[1].split()[1])
+    except (IndexError, ValueError):
+        return 0
+
+
+def apps():
+    """Solo TUS apps: [{puerto, pid, carpeta, nombre}] (se ocultan los procesos internos de Render)."""
+    inodos = _escuchando()
+    duenos = {}
+    for pid in filter(str.isdigit, os.listdir("/proc")):
+        try:
+            fds = os.listdir(f"/proc/{pid}/fd")
+        except OSError:
+            continue
+        for fd in fds:
+            try:
+                destino = os.readlink(f"/proc/{pid}/fd/{fd}")
+            except OSError:
+                continue
+            if destino.startswith("socket:["):
+                inodo = destino[8:-1]
+                if inodo in inodos:
+                    duenos.setdefault(inodos[inodo], int(pid))
+    lista = []
+    for puerto, pid in sorted(duenos.items()):
+        if puerto == comun.PUERTO_WEB or puerto < 1024 or not _es_tuyo(pid):
+            continue
+        carpeta = _cwd(pid)
+        if carpeta.startswith(comun.ESPACIO + "/"):
+            nombre = os.path.relpath(carpeta, comun.ESPACIO).split("/")[0]
+        else:
+            nombre = os.path.basename(_leer(f"/proc/{pid}/cmdline").split("\0")[0]) or f"app {puerto}"
+        lista.append({"puerto": puerto, "pid": pid, "carpeta": carpeta, "nombre": nombre})
+    return lista
+
+
+def puertos_abiertos():
+    """Puertos de tus apps (sin los internos de Render)."""
+    return [a["puerto"] for a in apps()]
+
+
+def borrar_app(puerto):
+    """Para la app del puerto, la quita de ~/arranque.sh y borra su carpeta. Devuelve un texto para el panel."""
+    app = next((a for a in apps() if a["puerto"] == puerto), None)
+    if not app:
+        return f"No hay ninguna app tuya en el puerto {puerto}."
+    # parar el proceso y los que lo vuelven a lanzar (p. ej. un iniciar.sh con un bucle), si son de la misma carpeta
+    victimas, pid = [app["pid"]], _padre(app["pid"])
+    for _ in range(4):
+        if pid <= 1 or not _es_tuyo(pid) or _cwd(pid) != app["carpeta"] or app["carpeta"] == comun.ESPACIO:
+            break
+        victimas.append(pid)
+        pid = _padre(pid)
+    for sen in (signal.SIGTERM, signal.SIGKILL):
+        for v in reversed(victimas):  # primero el que lo relanza
+            try:
+                os.kill(v, sen)
+            except OSError:
+                pass
+        time.sleep(1)
+    texto = f"Parada la app «{app['nombre']}» del puerto {puerto}"
+    # quitarla del arranque y borrar su carpeta (solo si es una carpeta propia dentro de la tuya)
+    if app["carpeta"].startswith(comun.ESPACIO + "/"):
+        raiz = os.path.join(comun.ESPACIO, app["nombre"])
+        arranque = os.path.join(comun.ESPACIO, "arranque.sh")
+        if os.path.exists(arranque):
+            lineas = open(arranque).read().splitlines(keepends=True)
+            quedan = [l for l in lineas if f"~/{app['nombre']}" not in l and raiz not in l]
+            if len(quedan) != len(lineas):
+                with open(arranque, "w") as f:
+                    f.writelines(quedan)
+                texto += ", quitada del arranque"
+        shutil.rmtree(raiz, ignore_errors=True)
+        texto += f" y borrada su carpeta {app['nombre']}"
+    fijar_privado(puerto, False)
+    if puerto_principal() == puerto:
+        fijar_puerto_principal(None)
+    return texto + "."
 
 
 def puerto_principal():

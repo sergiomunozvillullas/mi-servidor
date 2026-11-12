@@ -1,0 +1,72 @@
+{
+  "empezado": "2026-11-12T23:21:41+00:00",
+  "ok": true,
+  "archivo": "subzero.wav",
+  "origen": "20261112-210102-subzero",
+  "duracion": 50.0,
+  "bpm": 117.5,
+  "letra": "Te cuidaría más que a mi\ntamagotchi Y si preguntas si te\nquiero? pues dile que si\nSaltando encima mío parece\nYoshi Que yo soy\ndiferente, no ha conocido a\nnadie asi Me dejaste congelado\nsubzero, tú cero\nEn mi hombro, un hada y un\ncuervo Si me buscas estoy\nen el subsuelo\ntus chromehearts me las paso por los huevos\nme dejaste congelado subzero en mi hombro un hada y un cuervo\nSi me buscas estoy en el\nsubsuelo tus chromehearts me las paso por los huevos\ntiene el pelo rosa como Sakura\nYo una cicatriz que no se\ncura De pensarte me lleva\na la locura\nSi vas a jugar conmigo\nprocura Que no me enteres\nde tus aventuras\nTengo otra shawty que la\nuso de armadura\nY no te enfades",
+  "semilla": 3639,
+  "escena": "historia",
+  "letra_animada": "mezcla",
+  "escenas": [
+    {
+      "texto": "Te cuidaría más que a mi / tamagotchi Y si preguntas si te",
+      "prompt": "A young singer standing alone, wearing headphones, her face partially obscured by a hooded scarf, she looks at a small screen with a Tamagotchi-like interface, the word \"si\" flashing on it, surrounded by a soft, warm glow, reminiscent of a digital screen under dim lighting.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "quiero? pues dile que si / Saltando encima mío parece / Yoshi Que yo soy",
+      "prompt": "A young singer standing with her back to the camera, holding a microphone, surrounded by a halo of stars, she jumps up into the air, looking down at the audience, the lyrics \"quiere\" and \"saltando\" suggest jumping, \"dile que si\" implies a direct interaction, \"Yoshi Que yo soy\" suggests a playful",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "diferente, no ha conocido a / nadie asi Me dejaste congelado / subzero, tú cero",
+      "prompt": "A dark silhouette of a young singer standing alone against a snowy backdrop, a frosty figure with ice crystals forming around him, his eyes reflecting the cold, a single spotlight casting a harsh glow onto his face, he looks like he's frozen in time, surrounded by an icy silence, \"SubZero\" title above him, \"You Zero\" below",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "En mi hombro, un hada y un / cuervo Si me buscas estoy",
+      "prompt": "A dark silhouette of a young singer standing with her back to the camera, a small glowing fairy sitting on one shoulder and a black crow perched on the other, misty night cityscape, neon lights casting soft shadows, she looks lost but determined, searching for someone",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "en el subsuelo / tus chromehearts me las paso por los huevos",
+      "prompt": "A dark silhouette of a young singer standing in a dimly lit underground tunnel, their hands reaching out to grab something, with chrome hearts symbolizing love scattered around them, surrounded by neon lights, reflecting off the walls, creating an abstract yet romantic atmosphere.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "me dejaste congelado subzero en mi hombro un hada y un cuervo",
+      "prompt": "A dark silhouette of a young singer standing with arms crossed, a small icy figure resembling SubZero hovering between his shoulders, surrounded by a cold mist, neon lights casting eerie shadows.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Si me buscas estoy en el / subsuelo tus chromehearts me las paso por los huevos",
+      "prompt": "A dark silhouette of a young singer standing in front of an abandoned subway station, neon lights casting shadows, chrome hearts scattered around, the singer reaching into the darkness to take something out of one of the heart-shaped items, surrounded by graffiti and debris.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "tiene el pelo rosa como Sakura / Yo una cicatriz que no se",
+      "prompt": "A mysterious young singer with long pink hair like Sakura's, standing alone by a tree, her face partially obscured by shadows, a deep gash across her forehead, moonlight casting eerie silhouettes around them.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "cura De pensarte me lleva / a la locura / Si vas a jugar conmigo",
+      "prompt": "A mysterious young singer standing alone against a dimly lit wall, their face partially obscured by shadows, with a pair of glasses reflecting the flickering light, a hand reaching out towards an unseen object, a sense of anticipation and uncertainty in the air, a hint of madness in the background, a playful yet uncertain gesture, a touch of danger and intrigue",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "procura Que no me enteres / de tus aventuras",
+      "prompt": "A mysterious young singer standing alone against a dimly lit wall, their face partially obscured by shadows, with a faint glow emanating from them, hinting at an inner light, surrounded by a soft, ethereal aura, a sense of mystery and solitude envelops the scene.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Tengo otra shawty que la / uso de armadura / Y no te enfades",
+      "prompt": "A dark silhouette of a young singer standing with two other figures, one wearing armor and another dressed casually, surrounded by a dimly lit room, shadows cast by a spotlight",
+      "ia": "pollinations"
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-12T23:43:32+00:00"
+}

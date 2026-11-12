@@ -57,6 +57,13 @@ jobs:
           LISTA: ${{ steps.cuales.outputs.lista }}
         run: for c in $LISTA; do python3 videoclip/progreso.py "datos/$c" 5 "Preparando el ordenador (instalando programas)…"; done
 
+      - name: Hacer sitio en el disco (los modelos de IA ocupan mucho)
+        if: steps.cuales.outputs.lista != ''
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL \
+            /usr/local/share/boost /usr/share/swift /usr/local/julia* /opt/microsoft || true
+          df -h / | tail -1
+
       - uses: actions/setup-python@v5
         if: steps.cuales.outputs.lista != ''
         with:
@@ -92,7 +99,7 @@ jobs:
           path: |
             ~/.cache/huggingface
             ~/.cache/torch
-          key: modelos-whisper-demucs-v2
+          key: modelos-ia-v3
           restore-keys: modelos-whisper-demucs-
 
       - name: Crear los vídeos (y subirlos a TikTok si está activado)
@@ -102,6 +109,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
           LISTA: ${{ steps.cuales.outputs.lista }}
         run: |
           fallos=0

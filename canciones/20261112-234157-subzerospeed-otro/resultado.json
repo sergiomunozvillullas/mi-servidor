@@ -1,0 +1,52 @@
+{
+  "empezado": "2026-11-12T23:45:07+00:00",
+  "ok": true,
+  "archivo": "subzerospeed.wav",
+  "origen": "20261112-225510-subzerospeed",
+  "duracion": 64.48,
+  "bpm": 117.5,
+  "letra": "Tu tu tus, ChromeHearts me las\npaso por los huevos\ntiene- tiene pelo rosa como sakura\nYo una cicatriz que no se cura\nDe pensarte me lleva la locura\nSi vas a jugar conmigo procura...\nQue no entere de tus aventuras\nTengo otra shawty que la uso de\narmadura\nY-y no-no te enfades, no seas\ninsegura\nEstoy haciendo lo que tanto juras",
+  "semilla": 4183,
+  "escena": "historia",
+  "letra_animada": "reproductor",
+  "escenas": [
+    {
+      "texto": "Tu tu tus, ChromeHearts me las / paso por los huevos",
+      "prompt": "music video scene that illustrates the Spanish lyric «Tu tu tus, ChromeHearts me las / paso por los huevos», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    },
+    {
+      "texto": "tiene- tiene pelo rosa como sakura / Yo una cicatriz que no se cura",
+      "prompt": "music video scene that illustrates the Spanish lyric «tiene- tiene pelo rosa como sakura / Yo una cicatriz que no se cura», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    },
+    {
+      "texto": "De pensarte me lleva la locura",
+      "prompt": "music video scene that illustrates the Spanish lyric «De pensarte me lleva la locura», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    },
+    {
+      "texto": "Si vas a jugar conmigo procura...",
+      "prompt": "music video scene that illustrates the Spanish lyric «Si vas a jugar conmigo procura...», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    },
+    {
+      "texto": "Que no entere de tus aventuras / Tengo otra shawty que la uso de",
+      "prompt": "music video scene that illustrates the Spanish lyric «Que no entere de tus aventuras / Tengo otra shawty que la uso de», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    },
+    {
+      "texto": "armadura / Y-y no-no te enfades, no seas / insegura",
+      "prompt": "music video scene that illustrates the Spanish lyric «armadura / Y-y no-no te enfades, no seas / insegura», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    },
+    {
+      "texto": "Estoy haciendo lo que tanto juras",
+      "prompt": "music video scene that illustrates the Spanish lyric «Estoy haciendo lo que tanto juras», the same mysterious young singer, often seen as a dark silhouette or from behind",
+      "ia": ""
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-12T23:49:21+00:00"
+}

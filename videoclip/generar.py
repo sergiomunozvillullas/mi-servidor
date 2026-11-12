@@ -101,8 +101,9 @@ def main(carpeta):
     if cfg.get("origen"):
         fuente_dir = os.path.join(os.path.dirname(carpeta), os.path.basename(cfg["origen"]))
         previo = os.path.join(fuente_dir, "letra.json")
-        if os.path.exists(previo):
-            shutil.copy(previo, os.path.join(carpeta, "letra.json"))
+        propia = os.path.join(carpeta, "letra.json")  # si la has editado, se usa la tuya
+        if os.path.exists(previo) and not os.path.exists(propia):
+            shutil.copy(previo, propia)
             cfg["reusar_letra"] = True
 
     if cfg.get("solo_publicar"):  # subir a TikTok un vídeo ya hecho, sin volver a crearlo
@@ -160,7 +161,8 @@ def main(carpeta):
         portadas = [p for p in glob.glob(os.path.join(fuente_dir, "portada.*"))
                     if p.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
         video = os.path.join(carpeta, "video.mp4")
-        semilla = sum(map(ord, carpeta))
+        semilla = int(cfg.get("semilla") or sum(map(ord, carpeta)))
+        resultado["semilla"] = semilla
         import escenas
         import estetico
         escena = cfg.get("escena") or "clips"

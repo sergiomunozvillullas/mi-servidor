@@ -329,7 +329,9 @@ def inicio():
                   f"<form method=post action='/videoclip/otro/{c}' class=fila style='margin-top:8px'>"
                   f"<select name=escena>{otro_esc}</select>"
                   f"<select name=letra_animada>{otra_letra}</select>"
-                  f"<button class='btn sec'>🎲 Generar otro estilo</button></form>")
+                  f"<button class='btn sec'>🎲 Generar otro estilo</button></form>"
+                  f"<a class='btn sec' style='display:block;text-align:center;margin-top:6px' "
+                  f"href='/videoclip/editar/{c}'>✏️ Editar subtítulos</a>")
             if not (res.get("tiktok") or {}).get("publish_id"):
                 h += (f"<form method=post action='/videoclip/publicar/{c}' style='margin-top:6px'>"
                       f"<button>📤 Subir este a TikTok</button></form>")
@@ -415,17 +417,21 @@ def _leer_config(carpeta):
     return json.loads(r.content)
 
 
-def _variante(carpeta, cambios, sufijo):
-    """Crea una carpeta nueva que reutiliza el audio/letra/clips de otra y lanza el workflow."""
+def _variante(carpeta, cambios, sufijo, archivos=None):
+    """Crea una carpeta nueva que reutiliza el audio/letra/clips de otra y lanza el workflow.
+    archivos: {nombre: bytes} que se guardan en la carpeta nueva antes que config.json."""
     cfg = _leer_config(carpeta)
     origen = cfg.get("origen") or carpeta
-    cfg.update(origen=origen, reusar_letra=True, **cambios)
+    cfg.update({"origen": origen, "reusar_letra": True, **cambios})
     ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     nombre = f"{ahora}-{_slug(cfg.get('titulo') or 'cancion')}-{sufijo}"
     _preparar_progreso(cfg, nombre)
+    for archivo_n, contenido in (archivos or {}).items():
+        _subir(f"canciones/{nombre}/{archivo_n}", contenido, f"{sufijo}: {nombre}")
     _subir(f"canciones/{nombre}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
            f"{sufijo}: {nombre}")
     _lanzar(nombre)
+    return nombre
 
 
 @bp.route("/videoclip/otro/<carpeta>", methods=["POST"])
@@ -439,8 +445,13 @@ def otro_estilo(carpeta):
     if letra_anim not in LETRAS:
         letra_anim = _r.choice(["mezcla", "mezcla", *ESTILOS_LETRA])
     try:
+        try:  # la letra de ESTE vídeo (por si la habías editado)
+            archivos = {"letra.json": json.dumps(_letra_de(carpeta), ensure_ascii=False).encode()}
+        except Exception:  # noqa: BLE001
+            archivos = None
         _variante(carpeta, {"escena": escena, "estilo": "musica" if escena == "visualizador" else "estetico",
-                            "letra_animada": letra_anim, "publicar": False, "solo_publicar": False}, "otro")
+                            "letra_animada": letra_anim, "publicar": False, "solo_publicar": False,
+                            "semilla": None}, "otro", archivos)
         session["vc_aviso"] = "✅ Generando otra versión con otro estilo: mira la barra en «Tus vídeos»."
     except Exception as e:  # noqa: BLE001
         session["vc_error"] = str(e)
@@ -458,6 +469,96 @@ def publicar(carpeta):
     except Exception as e:  # noqa: BLE001
         session["vc_error"] = str(e)
     return redirect("/videoclip")
+
+
+# --- Mini editor de subtítulos -------------------------------------------------------
+
+EDITOR_HTML = os.path.join(os.path.dirname(os.path.abspath(__file__)), "paginas", "editor_subtitulos.html")
+
+
+def _letra_de(carpeta):
+    r = _gh("GET", f"/contents/canciones/{carpeta}/letra.json?ref={RAMA}",
+            headers={"Accept": "application/vnd.github.raw"})
+    if r.status_code != 200:
+        raise RuntimeError("Este vídeo todavía no tiene la letra guardada.")
+    return json.loads(r.content)
+
+
+def _palabras_linea(linea):
+    """Tiempos de cada palabra de una línea editada. Si el texto no cambió, se conservan los de Whisper
+    (estirados al nuevo inicio/fin); si cambió, se reparten según lo larga que es cada palabra."""
+    ini, fin = float(linea["inicio"]), float(linea["fin"])
+    textos = str(linea.get("texto", "")).split()
+    orig = linea.get("palabras") or []
+    if orig and [str(w.get("texto")) for w in orig] == textos:
+        o0, o1 = float(orig[0]["inicio"]), float(orig[-1]["fin"])
+        k = (fin - ini) / max(o1 - o0, 1e-3)
+        return [{"texto": w["texto"], "inicio": round(ini + (float(w["inicio"]) - o0) * k, 3),
+                 "fin": round(ini + (float(w["fin"]) - o0) * k, 3)} for w in orig]
+    total = sum(len(w) + 1 for w in textos) or 1
+    t, salida = ini, []
+    for w in textos:
+        d = (fin - ini) * (len(w) + 1) / total
+        salida.append({"texto": w, "inicio": round(t, 3), "fin": round(t + d * 0.92, 3)})
+        t += d
+    return salida
+
+
+@bp.route("/videoclip/editar/<carpeta>")
+@comun.requiere_login
+def editor(carpeta):
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return "No", 404
+    try:
+        res = _resultado(carpeta) or {}
+        de = res.get("video_de") or carpeta
+        lineas = [{"inicio": l[0]["inicio"], "fin": l[-1]["fin"], "texto": " ".join(w["texto"] for w in l),
+                   "palabras": l} for l in _letra_de(de) if l]
+    except Exception as e:  # noqa: BLE001
+        session["vc_error"] = f"No pude abrir el editor: {e}"
+        return redirect("/videoclip")
+    datos = {"carpeta": carpeta, "video": f"/videoclip/archivo/{de}/video.mp4",
+             "poster": f"/videoclip/archivo/{de}/miniatura.jpg", "lineas": lineas,
+             "duracion": res.get("duracion") or (max((l["fin"] for l in lineas), default=10) + 2),
+             "escena": res.get("escena", ""), "letra_animada": res.get("letra_animada", ""),
+             "escenarios": ESCENARIOS, "letras": {k: v for k, v in LETRAS.items() if k != "aleatorio"}}
+    pagina = open(EDITOR_HTML, encoding="utf-8").read()
+    return pagina.replace("__DATOS__", json.dumps(datos, ensure_ascii=False).replace("</", "<\\/"))
+
+
+@bp.route("/videoclip/editar/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def guardar_edicion(carpeta):
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return jsonify(ok=False, error="Carpeta no válida"), 400
+    datos = request.get_json(silent=True) or {}
+    try:
+        limpias = []
+        for l in (datos.get("lineas") or [])[:600]:
+            ini, fin, texto = float(l.get("inicio", 0)), float(l.get("fin", 0)), str(l.get("texto", "")).strip()
+            if not texto:
+                continue
+            if fin <= ini:
+                fin = ini + 0.5
+            limpias.append({**l, "inicio": max(0.0, ini), "fin": fin, "texto": texto[:300]})
+        if not limpias:
+            raise ValueError("No hay ninguna línea con texto.")
+        limpias.sort(key=lambda l: l["inicio"])
+        letra_json = [_palabras_linea(l) for l in limpias]
+        res = _resultado(carpeta) or {}
+        escena = datos.get("escena") if datos.get("escena") in ESCENARIOS else (res.get("escena") or "sorpresa")
+        letra_anim = datos.get("letra_animada") if datos.get("letra_animada") in LETRAS else (
+            res.get("letra_animada") or "mezcla")
+        semilla = res.get("semilla") or sum(map(ord, f"datos/canciones/{carpeta}"))
+        cambios = {"escena": escena, "estilo": "musica" if escena == "visualizador" else "estetico",
+                   "letra_animada": letra_anim, "semilla": semilla, "reusar_letra": True,
+                   "letra": "\n".join(l["texto"] for l in limpias), "publicar": False, "solo_publicar": False}
+        nombre = _variante(carpeta, cambios, "editado",
+                           {"letra.json": json.dumps(letra_json, ensure_ascii=False, indent=1).encode()})
+    except Exception as e:  # noqa: BLE001
+        return jsonify(ok=False, error=str(e)), 400
+    session["vc_aviso"] = "✅ Guardado. Se está creando el vídeo con tus subtítulos: mira la barra."
+    return jsonify(ok=True, carpeta=nombre)
 
 
 @bp.route("/videoclip/progreso/<carpeta>", methods=["POST"])

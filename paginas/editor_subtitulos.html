@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de subtítulos</title>
+<style>
+  :root {
+    --bg: #0e0e11; --panel: #17171c; --panel2: #1f1f26; --line: #2c2c35; --fg: #ececf1; --muted: #9a9aa6;
+    --acc: #7c5cff; --acc2: #a78bfa; --amarillo: #facc15; --err: #f87171; --ok: #4ade80;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  button, input, select, textarea { font: inherit; color: var(--fg); }
+  button { cursor: pointer; border: 1px solid var(--line); background: var(--panel2); border-radius: 9px; padding: 8px 12px; }
+  button:hover { border-color: #44444f; }
+  button.primario { background: var(--acc); border-color: var(--acc); color: #fff; font-weight: 600; }
+  button.primario:disabled { opacity: .6; cursor: wait; }
+  input, select, textarea { background: #0b0b0e; border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; }
+  input:focus, textarea:focus, select:focus { outline: 2px solid var(--acc); outline-offset: -1px; }
+
+  .app { display: grid; grid-template-rows: auto 1fr auto; grid-template-columns: minmax(0, 1fr); height: 100%; }
+  .linea-tiempo, .cuerpo, header { min-width: 0; }
+  header { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel); flex-wrap: wrap; }
+  header a { color: var(--muted); text-decoration: none; }
+  header h1 { font-size: 15px; margin: 0; }
+  header .nombre { color: var(--muted); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 40vw; }
+  header .esp { flex: 1; }
+  .estado { color: var(--muted); font-size: 13px; }
+  .estado.mal { color: var(--err); }
+
+  .cuerpo { display: grid; grid-template-columns: 380px minmax(0, 1fr); min-height: 0; }
+  .lista { border-right: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; min-height: 0; }
+  .lista .cab { padding: 14px; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid var(--line); }
+  .lista .cab h2 { margin: 0; font-size: 18px; }
+  .lista .cab h2 span { color: var(--muted); font-size: 14px; font-weight: 400; }
+  .items { overflow-y: auto; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+  .item { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 9px; }
+  .item.sel { border-color: var(--acc); box-shadow: 0 0 0 1px var(--acc); }
+  .item.sonando { background: #262036; }
+  .item .tiempos { display: flex; gap: 6px; align-items: center; margin-bottom: 7px; }
+  .item .tiempos input { width: 82px; font-variant-numeric: tabular-nums; }
+  .item .tiempos .x { margin-left: auto; background: none; border: 0; color: var(--muted); font-size: 18px; padding: 2px 8px; }
+  .item .tiempos .x:hover { color: var(--err); }
+  .item textarea { width: 100%; resize: vertical; min-height: 40px; }
+
+  .centro { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; gap: 10px; min-height: 0; }
+  .pantalla { position: relative; height: min(62vh, 640px); aspect-ratio: 9 / 16; background: #000; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .pantalla video { width: 100%; height: 100%; object-fit: cover; filter: blur(14px) brightness(.45) saturate(1.2); transform: scale(1.1); }
+  .pantalla.original video { filter: none; transform: none; }
+  .sub { position: absolute; left: 6%; right: 6%; top: 64%; transform: translateY(-50%); text-align: center; font-weight: 800;
+         font-size: clamp(16px, 3.1vh, 30px); line-height: 1.25; color: #fff; text-shadow: 0 2px 0 #000, 0 0 6px #000, 0 0 2px #000; pointer-events: none; }
+  .sub .w { opacity: .55; transition: opacity .1s; }
+  .sub .w.si { opacity: 1; }
+  .sub .w.ahora { color: var(--amarillo); opacity: 1; }
+  .herr { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+  .herr label { display: flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; }
+
+  .linea-tiempo { border-top: 1px solid var(--line); background: var(--panel); }
+  .controles { display: flex; align-items: center; gap: 8px; padding: 8px 12px; flex-wrap: wrap; }
+  .controles .reloj { font-variant-numeric: tabular-nums; font-weight: 600; min-width: 120px; text-align: center; }
+  .controles .reloj span { color: var(--muted); font-weight: 400; }
+  .controles .esp { flex: 1; }
+  .play { width: 42px; height: 42px; border-radius: 50%; background: #fff; color: #000; border: 0; font-size: 16px; }
+  .pista { overflow-x: auto; overflow-y: hidden; position: relative; padding-bottom: 6px; }
+  .pista-dentro { position: relative; height: 92px; }
+  .regla { position: absolute; top: 0; left: 0; right: 0; height: 20px; border-bottom: 1px solid var(--line); }
+  .marca { position: absolute; top: 0; height: 20px; border-left: 1px solid #3a3a45; font-size: 11px; color: var(--muted); padding-left: 3px; }
+  .bloques { position: absolute; top: 28px; left: 0; right: 0; height: 52px; }
+  .bloque { position: absolute; top: 0; height: 52px; background: var(--acc); border-radius: 9px; color: #fff; font-size: 12px; font-weight: 600;
+            padding: 6px 10px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; cursor: grab; user-select: none; touch-action: none;
+            border: 1px solid rgba(255,255,255,.18); }
+  .bloque.sel { background: var(--acc2); color: #160f33; outline: 2px solid #fff; }
+  .bloque .asa { position: absolute; top: 0; bottom: 0; width: 10px; cursor: ew-resize; }
+  .bloque .asa.i { left: 0; } .bloque .asa.d { right: 0; }
+  .cabezal { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; pointer-events: none; box-shadow: 0 0 6px #fff; }
+  .cabezal::before { content: ""; position: absolute; top: -2px; left: -6px; border: 7px solid transparent; border-top-color: #fff; }
+
+  .aviso { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #111; border: 1px solid var(--line); padding: 10px 16px; border-radius: 10px; display: none; z-index: 9; }
+
+  .herr label { flex-wrap: wrap; max-width: 100%; }
+  .herr select { max-width: 100%; min-width: 0; }
+  @media (max-width: 860px) {
+    html, body { height: auto; }
+    .app { display: block; min-height: 100vh; }
+    .cuerpo { display: flex; flex-direction: column; }
+    .centro { order: -1; padding: 10px; }
+    .pantalla { height: auto; width: min(62vw, 300px); }
+    .herr { width: 100%; }
+    .herr label { width: 100%; }
+    .herr select { flex: 1; }
+    .lista { border-right: 0; border-top: 1px solid var(--line); }
+    .items { overflow: visible; }
+    header .nombre { max-width: 30vw; }
+    .linea-tiempo { position: sticky; bottom: 0; z-index: 5; box-shadow: 0 -8px 24px #000a; }
+    .controles { padding: 6px 8px; gap: 6px; }
+    .controles .reloj { min-width: 0; font-size: 13px; }
+    .pista-dentro { height: 80px; }
+    .bloques { height: 44px; } .bloque { height: 44px; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <a href="/videoclip">← Vídeos</a>
+    <h1>✏️ Editor de subtítulos</h1>
+    <span class="nombre" id="nombre"></span>
+    <span class="esp"></span>
+    <span class="estado" id="estado">Sin cambios</span>
+    <button id="srt" title="Descargar los subtítulos como .srt">⬇️ .srt</button>
+    <button class="primario" id="guardar">💾 Guardar y crear el vídeo</button>
+  </header>
+
+  <div class="cuerpo">
+    <section class="lista">
+      <div class="cab">
+        <h2>Subtítulos <span id="cuantos"></span></h2>
+        <div class="herr" style="justify-content:flex-start">
+          <button class="primario" id="anadir">＋ Añadir en el cursor</button>
+          <button id="inicio-aqui" title="Pone el inicio de la línea seleccionada donde está el cursor">⇤ Inicio aquí</button>
+          <button id="fin-aqui" title="Pone el final de la línea seleccionada donde está el cursor">Fin aquí ⇥</button>
+        </div>
+      </div>
+      <div class="items" id="items"></div>
+    </section>
+
+    <section class="centro">
+      <div class="pantalla" id="pantalla">
+        <video id="video" playsinline preload="auto"></video>
+        <div class="sub" id="sub"></div>
+      </div>
+      <div class="herr">
+        <label><input type="checkbox" id="ver-original"> Ver el vídeo tal como está ahora</label>
+      </div>
+      <div class="herr">
+        <label>Escenario <select id="escena"></select></label>
+        <label>Letra <select id="letra"></select></label>
+      </div>
+    </section>
+  </div>
+
+  <section class="linea-tiempo">
+    <div class="controles">
+      <button id="deshacer" title="Deshacer (Ctrl+Z)">↶</button>
+      <button id="atras" title="Atrás 5 s">⏪ 5s</button>
+      <button class="play" id="play" title="Reproducir / pausa (espacio)">▶</button>
+      <button id="adelante" title="Adelante 5 s">5s ⏩</button>
+      <span class="reloj" id="reloj">0:00.0 <span>/ 0:00.0</span></span>
+      <span class="esp"></span>
+      <button id="menos" title="Alejar">－</button>
+      <button id="mas" title="Acercar">＋</button>
+    </div>
+    <div class="pista" id="pista">
+      <div class="pista-dentro" id="pista-dentro">
+        <div class="regla" id="regla"></div>
+        <div class="bloques" id="bloques"></div>
+        <div class="cabezal" id="cabezal"></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="aviso" id="aviso"></div>
+
+<script>
+const D = __DATOS__;
+const $ = (id) => document.getElementById(id);
+const video = $("video");
+let lineas = D.lineas.map(l => ({...l}));
+let sel = -1;
+let px = 70;               // píxeles por segundo en la línea de tiempo
+let cambios = false;
+const historial = [];
+
+// --- utilidades ---------------------------------------------------------------
+const dur = () => (isFinite(video.duration) && video.duration > 0) ? video.duration : D.duracion;
+const r2 = (x) => Math.round(x * 100) / 100;
+function reloj(t) { const m = Math.floor(t / 60), s = (t - m * 60); return `${m}:${s.toFixed(1).padStart(4, "0")}`; }
+function srtT(t) { const ms = Math.round(t * 1000), h = Math.floor(ms / 3600000), m = Math.floor(ms / 60000) % 60, s = Math.floor(ms / 1000) % 60;
+  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")},${String(ms % 1000).padStart(3, "0")}`; }
+function aviso(txt, ms = 2500) { const a = $("aviso"); a.textContent = txt; a.style.display = "block"; clearTimeout(aviso.t); aviso.t = setTimeout(() => a.style.display = "none", ms); }
+function marcar() { cambios = true; $("estado").textContent = "Cambios sin guardar"; $("estado").classList.remove("mal"); }
+function guardarHistorial() { historial.push(JSON.stringify(lineas)); if (historial.length > 80) historial.shift(); }
+function ordenar() { const s = lineas[sel]; lineas.sort((a, b) => a.inicio - b.inicio); sel = s ? lineas.indexOf(s) : -1; }
+
+// palabras con sus tiempos (las de Whisper si el texto no cambió; si no, repartidas)
+function palabrasDe(l) {
+  const textos = l.texto.trim().split(/\s+/).filter(Boolean);
+  const o = l.palabras || [];
+  if (o.length && o.map(w => w.texto).join(" ") === textos.join(" ")) {
+    const o0 = o[0].inicio, o1 = o[o.length - 1].fin, k = (l.fin - l.inicio) / Math.max(o1 - o0, 1e-3);
+    return o.map(w => ({texto: w.texto, inicio: l.inicio + (w.inicio - o0) * k, fin: l.inicio + (w.fin - o0) * k}));
+  }
+  const total = textos.reduce((s, w) => s + w.length + 1, 0) || 1;
+  let t = l.inicio;
+  return textos.map(w => { const d = (l.fin - l.inicio) * (w.length + 1) / total; const p = {texto: w, inicio: t, fin: t + d * .92}; t += d; return p; });
+}
+
+// --- lista de la izquierda -------------------------------------------------------------
+function pintarLista() {
+  $("cuantos").textContent = `(${lineas.length})`;
+  const cont = $("items");
+  cont.innerHTML = "";
+  lineas.forEach((l, i) => {
+    const el = document.createElement("div");
+    el.className = "item" + (i === sel ? " sel" : "");
+    el.dataset.i = i;
+    el.innerHTML = `<div class="tiempos">
+        <input type="number" step="0.01" min="0" class="ini" value="${r2(l.inicio)}" aria-label="Inicio">
+        <input type="number" step="0.01" min="0" class="fin" value="${r2(l.fin)}" aria-label="Fin">
+        <button class="x" title="Borrar línea" aria-label="Borrar línea">×</button></div>
+      <textarea rows="2" aria-label="Texto"></textarea>`;
+    el.querySelector("textarea").value = l.texto;
+    el.addEventListener("pointerdown", (e) => { if (e.target.closest(".x")) return; seleccionar(i, !e.target.matches("input,textarea")); });
+    el.querySelector(".ini").addEventListener("focus", guardarHistorial);
+    el.querySelector(".fin").addEventListener("focus", guardarHistorial);
+    el.querySelector("textarea").addEventListener("focus", guardarHistorial);
+    el.querySelector(".ini").addEventListener("input", (e) => { l.inicio = Math.max(0, +e.target.value || 0); marcar(); pintarBloques(); });
+    el.querySelector(".fin").addEventListener("input", (e) => { l.fin = Math.max(l.inicio + .1, +e.target.value || 0); marcar(); pintarBloques(); });
+    el.querySelector(".ini").addEventListener("change", () => { ordenar(); pintarTodo(); });
+    el.querySelector(".fin").addEventListener("change", () => { pintarTodo(); });
+    el.querySelector("textarea").addEventListener("input", (e) => { l.texto = e.target.value; marcar(); pintarBloques(); pintarSub(); });
+    el.querySelector(".x").addEventListener("click", () => { guardarHistorial(); lineas.splice(i, 1); if (sel >= lineas.length) sel = lineas.length - 1; marcar(); pintarTodo(); });
+    cont.appendChild(el);
+  });
+}
+
+function seleccionar(i, ir = true) {
+  sel = i;
+  document.querySelectorAll(".item").forEach(e => e.classList.toggle("sel", +e.dataset.i === i));
+  document.querySelectorAll(".bloque").forEach(e => e.classList.toggle("sel", +e.dataset.i === i));
+  if (ir && lineas[i]) { video.currentTime = lineas[i].inicio + 0.001; actualizar(); }
+}
+
+// --- línea de tiempo --------------------------------------------------------------------
+function pintarRegla() {
+  const ancho = Math.max(dur() * px + 60, $("pista").clientWidth);
+  $("pista-dentro").style.width = ancho + "px";
+  const regla = $("regla");
+  regla.innerHTML = "";
+  const paso = px >= 120 ? 1 : px >= 50 ? 5 : 10;
+  for (let t = 0; t <= dur(); t += paso) {
+    const m = document.createElement("div");
+    m.className = "marca"; m.style.left = (t * px) + "px"; m.textContent = reloj(t).replace(/\.\d$/, "");
+    regla.appendChild(m);
+  }
+}
+
+function pintarBloques() {
+  const cont = $("bloques");
+  cont.innerHTML = "";
+  lineas.forEach((l, i) => {
+    const b = document.createElement("div");
+    b.className = "bloque" + (i === sel ? " sel" : "");
+    b.dataset.i = i;
+    b.style.left = (l.inicio * px) + "px";
+    b.style.width = Math.max(8, (l.fin - l.inicio) * px - 2) + "px";
+    b.title = l.texto;
+    b.innerHTML = `<span class="asa i"></span>T ${l.texto.replace(/</g, "&lt;")}<span class="asa d"></span>`;
+    b.addEventListener("pointerdown", (e) => arrastrar(e, i));
+    cont.appendChild(b);
+  });
+}
+
+function arrastrar(e, i) {
+  e.preventDefault(); e.stopPropagation();
+  guardarHistorial();
+  seleccionar(i, false);
+  const l = lineas[i], x0 = e.clientX, ini0 = l.inicio, fin0 = l.fin;
+  const modo = e.target.classList.contains("i") ? "ini" : e.target.classList.contains("d") ? "fin" : "mover";
+  let movido = false;
+  const b = e.currentTarget;
+  b.setPointerCapture(e.pointerId);
+  const mover = (ev) => {
+    const dt = (ev.clientX - x0) / px;
+    if (Math.abs(ev.clientX - x0) > 3) movido = true;
+    if (modo === "mover") { const d = Math.max(-ini0, dt); l.inicio = r2(ini0 + d); l.fin = r2(fin0 + d); }
+    else if (modo === "ini") l.inicio = r2(Math.min(Math.max(0, ini0 + dt), l.fin - .1));
+    else l.fin = r2(Math.max(fin0 + dt, l.inicio + .1));
+    b.style.left = (l.inicio * px) + "px";
+    b.style.width = Math.max(8, (l.fin - l.inicio) * px - 2) + "px";
+    const it = document.querySelector(`.item[data-i="${i}"]`);
+    if (it) { it.querySelector(".ini").value = l.inicio; it.querySelector(".fin").value = l.fin; }
+    pintarSub();
+  };
+  const soltar = () => {
+    b.removeEventListener("pointermove", mover); b.removeEventListener("pointerup", soltar); b.removeEventListener("pointercancel", soltar);
+    if (movido) { marcar(); ordenar(); pintarTodo(); }
+    else { historial.pop(); seleccionar(i, true); document.querySelector(`.item[data-i="${i}"]`)?.scrollIntoView({block: "nearest", behavior: "smooth"}); }
+  };
+  b.addEventListener("pointermove", mover); b.addEventListener("pointerup", soltar); b.addEventListener("pointercancel", soltar);
+}
+
+$("pista-dentro").addEventListener("pointerdown", (e) => {
+  if (e.target.closest(".bloque")) return;
+  const r = $("pista-dentro").getBoundingClientRect();
+  video.currentTime = Math.min(dur(), Math.max(0, (e.clientX - r.left) / px));
+  actualizar();
+});
+
+// --- vista previa -----------------------------------------------------------------------
+function lineaEn(t) { return lineas.findIndex(l => t >= l.inicio && t < l.fin); }
+let ultimaSub = "";
+function pintarSub() {
+  const t = video.currentTime, k = lineaEn(t);
+  if (k < 0) { if (ultimaSub) { $("sub").innerHTML = ""; ultimaSub = ""; } return; }
+  const ps = palabrasDe(lineas[k]);
+  const html = ps.map(p => `<span class="w${t >= p.inicio ? " si" : ""}${t >= p.inicio && t < p.fin ? " ahora" : ""}">${p.texto.replace(/</g, "&lt;")}</span>`).join(" ");
+  if (html !== ultimaSub) { $("sub").innerHTML = html; ultimaSub = html; }
+}
+
+function actualizar() {
+  const t = video.currentTime;
+  $("reloj").innerHTML = `${reloj(t)} <span>/ ${reloj(dur())}</span>`;
+  $("cabezal").style.left = (t * px) + "px";
+  pintarSub();
+  const k = lineaEn(t);
+  document.querySelectorAll(".item").forEach(e => e.classList.toggle("sonando", +e.dataset.i === k));
+  if (!video.paused) {  // que el cabezal no se salga de la vista
+    const p = $("pista"), x = t * px;
+    if (x < p.scrollLeft || x > p.scrollLeft + p.clientWidth - 40) p.scrollLeft = x - 80;
+  }
+}
+
+function bucle() { actualizar(); if (!video.paused) requestAnimationFrame(bucle); }
+video.addEventListener("play", () => { $("play").textContent = "❚❚"; requestAnimationFrame(bucle); });
+video.addEventListener("pause", () => { $("play").textContent = "▶"; actualizar(); });
+video.addEventListener("seeked", actualizar);
+video.addEventListener("loadedmetadata", () => { pintarRegla(); actualizar(); });
+
+function pintarTodo() { pintarLista(); pintarRegla(); pintarBloques(); actualizar(); }
+
+// --- botones ------------------------------------------------------------------------------
+$("play").onclick = () => video.paused ? video.play() : video.pause();
+$("atras").onclick = () => { video.currentTime = Math.max(0, video.currentTime - 5); };
+$("adelante").onclick = () => { video.currentTime = Math.min(dur(), video.currentTime + 5); };
+$("mas").onclick = () => { px = Math.min(300, px * 1.4); pintarRegla(); pintarBloques(); actualizar(); };
+$("menos").onclick = () => { px = Math.max(15, px / 1.4); pintarRegla(); pintarBloques(); actualizar(); };
+$("ver-original").onchange = (e) => { $("pantalla").classList.toggle("original", e.target.checked); $("sub").style.display = e.target.checked ? "none" : ""; };
+$("deshacer").onclick = deshacer;
+function deshacer() { if (!historial.length) return aviso("No hay nada que deshacer"); lineas = JSON.parse(historial.pop()); sel = -1; marcar(); pintarTodo(); }
+
+$("anadir").onclick = () => {
+  guardarHistorial();
+  const t = r2(video.currentTime);
+  const sig = lineas.filter(l => l.inicio > t).map(l => l.inicio);
+  const fin = r2(Math.min(t + 2.5, sig.length ? Math.max(t + 0.5, Math.min(...sig)) : dur()));
+  lineas.push({inicio: t, fin, texto: "Nuevo texto", palabras: []});
+  ordenar(); sel = lineas.findIndex(l => l.inicio === t && l.texto === "Nuevo texto");
+  marcar(); pintarTodo();
+  const it = document.querySelector(`.item[data-i="${sel}"] textarea`);
+  if (it) { it.scrollIntoView({block: "center"}); it.focus(); it.select(); }
+};
+$("inicio-aqui").onclick = () => {
+  if (!lineas[sel]) return aviso("Primero toca una línea");
+  guardarHistorial(); const l = lineas[sel]; l.inicio = r2(Math.min(video.currentTime, l.fin - .1)); ordenar(); marcar(); pintarTodo();
+};
+$("fin-aqui").onclick = () => {
+  if (!lineas[sel]) return aviso("Primero toca una línea");
+  guardarHistorial(); const l = lineas[sel]; l.fin = r2(Math.max(video.currentTime, l.inicio + .1)); marcar(); pintarTodo();
+};
+$("srt").onclick = () => {
+  const txt = lineas.map((l, i) => `${i + 1}\n${srtT(l.inicio)} --> ${srtT(l.fin)}\n${l.texto}\n`).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([txt], {type: "text/plain"}));
+  a.download = `${D.carpeta}.srt`; a.click();
+};
+$("guardar").onclick = async () => {
+  const b = $("guardar");
+  b.disabled = true; b.textContent = "Guardando…";
+  try {
+    const r = await fetch(location.pathname, {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({lineas, escena: $("escena").value, letra_animada: $("letra").value})});
+    const d = await r.json();
+    if (!d.ok) throw new Error(d.error || "Error");
+    cambios = false;
+    location.href = "/videoclip#videos";
+  } catch (e) {
+    $("estado").textContent = "No se pudo guardar: " + e.message; $("estado").classList.add("mal");
+    b.disabled = false; b.textContent = "💾 Guardar y crear el vídeo";
+  }
+};
+
+document.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && !e.target.matches("input,textarea")) { e.preventDefault(); deshacer(); }
+  if (e.target.matches("input,textarea,select")) return;
+  if (e.code === "Space") { e.preventDefault(); $("play").click(); }
+  if (e.key === "ArrowLeft") video.currentTime = Math.max(0, video.currentTime - 1);
+  if (e.key === "ArrowRight") video.currentTime = Math.min(dur(), video.currentTime + 1);
+});
+window.addEventListener("beforeunload", (e) => { if (cambios) { e.preventDefault(); e.returnValue = ""; } });
+window.addEventListener("resize", () => { pintarRegla(); });
+
+// --- arranque -------------------------------------------------------------------------------
+$("nombre").textContent = D.carpeta;
+for (const [k, v] of Object.entries(D.escenarios)) $("escena").add(new Option(v, k, false, k === D.escena));
+for (const [k, v] of Object.entries(D.letras)) $("letra").add(new Option(v, k, false, k === D.letra_animada));
+if (D.escena && !D.escenarios[D.escena]) $("escena").add(new Option(D.escena, D.escena, true, true));
+video.src = D.video;
+video.poster = D.poster;
+pintarTodo();
+</script>
+</body>
+</html>

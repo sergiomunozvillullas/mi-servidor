@@ -1,0 +1,53 @@
+{
+  "empezado": "2026-11-12T23:11:35+00:00",
+  "ok": true,
+  "archivo": "OtraVez_3.wav",
+  "origen": "",
+  "duracion": 30.0,
+  "bpm": 95.7,
+  "letra": "Para terminar volviendo\na caer otra vez, otra vez,\notra vez, otra vez, otra vez,\notra vez, otra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez,\notra vez, otra vez",
+  "semilla": 3247,
+  "escena": "historia",
+  "letra_animada": "mezcla",
+  "escenas": [
+    {
+      "texto": "Para terminar volviendo / a caer otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «Para terminar volviendo / a caer otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, / otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, / otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, / otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, / otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, / otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, / otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez,",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez,», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    },
+    {
+      "texto": "otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez",
+      "prompt": "music video scene that illustrates the Spanish lyric «otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez, / otra vez, otra vez», the same mysterious young singer, often seen as a dark silhouette or from behind"
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-12T23:35:38+00:00"
+}

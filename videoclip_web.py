@@ -294,8 +294,9 @@ video.clip{{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:12px;back
 # --- Estilo tipo Apple (la página de vídeos y la de cada vídeo) -------------------------------
 
 ESTILO_IOS = """<style>
-:root{--bg:#000;--s1:#1c1c1e;--s2:#2c2c2e;--s3:#3a3a3c;--sep:rgba(84,84,88,.6);--t1:#fff;--t2:rgba(235,235,245,.62);
---t3:rgba(235,235,245,.32);--acc:#0a84ff;--rojo:#ff453a;--verde:#30d158;--naranja:#ff9f0a;
+:root{--bg:#05040a;--s1:#16151c;--s2:#24232b;--s3:#34333c;--sep:rgba(84,84,88,.6);--t1:#fff;--t2:rgba(235,235,245,.62);
+--t3:rgba(235,235,245,.32);--acc:#8b5cf6;--rosa:#ff2d78;--rojo:#ff453a;--verde:#30d158;--naranja:#ff9f0a;
+--grad:linear-gradient(110deg,#a78bfa 0%,#ff2d78 45%,#fb923c 70%,#a78bfa 100%);
 --abajo:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{color-scheme:dark}
@@ -352,7 +353,7 @@ background:linear-gradient(135deg,#ff375f,#bf5af2)}
 .elegir-txt{display:flex;flex-direction:column;min-width:0}
 .elegir-txt b{font-size:16px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .elegir-txt small{font-size:13px;color:var(--t2)}
-.crear{flex:none;border:0;border-radius:18px;padding:0 22px;height:60px;font:600 17px/1 inherit;font-family:inherit;
+.crear{flex:none;border:0;border-radius:18px;padding:0 22px;height:60px;font-weight:700;font-size:17px;font-family:inherit;
 background:var(--acc);color:#fff;cursor:pointer}
 .crear:disabled{background:var(--s3);color:var(--t3)}
 .quitar{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--s3);color:var(--t2);font-size:17px;
@@ -361,7 +362,7 @@ cursor:pointer;transition:background .15s,color .15s}
 .subiendo{padding:10px 4px 2px}.subiendo small{color:var(--t2);font-size:13px}
 .pbar{height:6px;border-radius:99px;background:var(--s3);overflow:hidden;margin-bottom:6px}
 .pbar div{height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .3s}
-.opciones summary{list-style:none;cursor:pointer;color:var(--acc);font-size:15px;padding:10px 6px 2px}
+.opciones summary{list-style:none;cursor:pointer;color:#b9a2ff;font-size:15px;padding:10px 6px 2px}
 .opciones summary::-webkit-details-marker{display:none}
 .opciones summary small{font-size:12px}
 .grupo{background:var(--s2);border-radius:14px;margin:10px 0;overflow:hidden}
@@ -405,15 +406,104 @@ background:var(--s1);color:var(--t1);font-size:14px;font-weight:600;border:0;fon
 .grupo .boton{width:100%;border:0;background:transparent;color:var(--acc);font:inherit;font-size:15px;padding:12px;cursor:pointer;
 border-top:.5px solid var(--sep)}
 .rojo{color:var(--rojo)}.verde{color:var(--verde)}
+a{color:#b9a2ff}
+/* ===== fondo vivo ===== */
+.aurora{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:var(--bg)}
+.aurora i{position:absolute;width:62vmax;height:62vmax;border-radius:50%;filter:blur(100px);opacity:.4;
+animation:flota 26s ease-in-out infinite alternate;will-change:transform}
+.aurora i:nth-child(1){background:#7c3aed;top:-28vmax;left:-18vmax}
+.aurora i:nth-child(2){background:#ff2d78;top:6vmax;right:-30vmax;animation-duration:32s;animation-delay:-8s;opacity:.3}
+.aurora i:nth-child(3){background:#0891b2;bottom:-34vmax;left:6vmax;animation-duration:38s;animation-delay:-14s;opacity:.28}
+@keyframes flota{0%{transform:translate(0,0) scale(1)}50%{transform:translate(9vmax,7vmax) scale(1.18)}
+100%{transform:translate(-7vmax,11vmax) scale(.9)}}
+.grano{position:fixed;inset:-100%;z-index:-2;pointer-events:none;opacity:.07;animation:grano 1.2s steps(4) infinite;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes grano{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+.foco{position:fixed;inset:0;z-index:-1;pointer-events:none;
+background:radial-gradient(650px circle at var(--mx,50%) var(--my,20%),rgba(139,92,246,.13),transparent 60%)}
+.revela{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);
+transition-delay:calc(var(--i,0)*60ms)}
+.revela.visto{opacity:1;transform:none}
+/* ===== portada ===== */
+.nav.marca-nav{background:rgba(5,4,10,.55)}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:17px;color:var(--t1);display:flex;align-items:center;gap:8px}
+.logo b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--grad);
+background-size:200% 100%;animation:brilla 6s linear infinite;font-size:14px}
+.nav-links{display:flex;gap:8px;align-items:center}
+.hero{max-width:1000px;margin:0 auto;padding:clamp(36px,9vh,110px) 20px clamp(30px,6vh,70px);text-align:center}
+.pildora{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:99px;font-size:13px;font-weight:600;
+color:#e9e3ff;background:rgba(139,92,246,.14);border:1px solid rgba(167,139,250,.35);backdrop-filter:blur(10px)}
+.pildora .punto{width:7px;height:7px;border-radius:50%;background:#a78bfa;box-shadow:0 0 0 0 rgba(167,139,250,.7);
+animation:late 2s infinite}
+@keyframes late{70%{box-shadow:0 0 0 9px rgba(167,139,250,0)}100%{box-shadow:0 0 0 0 rgba(167,139,250,0)}}
+.hero h1{font-size:clamp(42px,8.4vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:20px 0 18px}
+.degradado{background:var(--grad);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+animation:brilla 7s linear infinite}
+@keyframes brilla{to{background-position:200% 0}}
+.hero-sub{font-size:clamp(16px,2.1vw,20px);color:var(--t2);max-width:620px;margin:0 auto 30px;line-height:1.5}
+.hero-botones{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-brillo{position:relative;overflow:hidden;border:0;border-radius:99px;padding:16px 28px;font-weight:700;font-size:16px;
+line-height:1;font-family:inherit;color:#fff;cursor:pointer;background:var(--grad);background-size:200% 100%;animation:brilla 6s linear infinite;
+box-shadow:0 12px 40px -8px rgba(255,45,120,.55),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .2s,box-shadow .2s}
+.btn-brillo::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);
+transform:translateX(-120%);transition:transform .8s}
+.btn-brillo:hover{transform:translateY(-2px);box-shadow:0 18px 50px -8px rgba(255,45,120,.7)}
+.btn-brillo:hover::after{transform:translateX(120%)}
+.btn-cristal{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:15px 24px;font-weight:600;font-size:16px;
+color:var(--t1);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(12px);
+transition:background .2s,transform .2s}
+.btn-cristal:hover{background:rgba(255,255,255,.11);transform:translateY(-2px)}
+.hero-datos{display:flex;gap:clamp(18px,5vw,48px);justify-content:center;margin-top:38px;color:var(--t2);font-size:14px;flex-wrap:wrap}
+.hero-datos b{display:block;font-size:28px;color:var(--t1);letter-spacing:-.03em}
+/* cinta que no para */
+.cinta{overflow:hidden;border-block:1px solid rgba(255,255,255,.07);padding:16px 0;
+-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.cinta-dentro{display:flex;gap:42px;width:max-content;animation:cinta 38s linear infinite;
+font-size:clamp(26px,4.6vw,56px);font-weight:800;letter-spacing:-.03em;text-transform:uppercase;white-space:nowrap}
+.cinta-dentro span{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.28)}
+.cinta-dentro span:nth-child(3n+1){color:transparent;-webkit-text-stroke:0;background:var(--grad);-webkit-background-clip:text;background-clip:text}
+.cinta-dentro i{font-style:normal;color:#a78bfa}
+@keyframes cinta{to{transform:translateX(-50%)}}
+.cinta:hover .cinta-dentro{animation-play-state:paused}
+/* secciones */
+.seccion-titulo{max-width:980px;margin:56px auto 16px;padding:0 16px;display:flex;align-items:end;justify-content:space-between;gap:12px}
+.seccion-titulo h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;margin:0}
+.seccion-titulo p{margin:0;font-size:14px}
+.tile .thumb{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.tile .thumb img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.tile:hover .thumb{transform:translateY(-5px);box-shadow:0 24px 44px -14px rgba(139,92,246,.6),
+0 0 0 1px rgba(167,139,250,.35)}.tile:hover .thumb img{transform:scale(1.06)}}
+.como{max-width:980px;margin:30px auto 0;padding:0 16px calc(170px + var(--abajo))}
+.tarjetas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.tarjetas{grid-template-columns:1fr}}
+.tarjeta{position:relative;overflow:hidden;border-radius:24px;padding:26px 22px;background:rgba(255,255,255,.035);
+border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(14px);transition:transform .35s,border-color .35s}
+.tarjeta::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+background:radial-gradient(360px circle at var(--x,50%) var(--y,0%),rgba(167,139,250,.18),transparent 60%)}
+.tarjeta:hover{transform:translateY(-4px);border-color:rgba(167,139,250,.4)}.tarjeta:hover::before{opacity:1}
+.tarjeta .num{font-size:13px;font-weight:700;color:#a78bfa;letter-spacing:.08em}
+.tarjeta h3{font-size:22px;letter-spacing:-.02em;margin:10px 0 8px}
+.tarjeta p{margin:0;color:var(--t2);font-size:15px;line-height:1.5}
+.tarjeta .emoji{font-size:30px;display:block;margin-bottom:6px}
+/* la caja de crear con borde de colores que gira */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.compositor{border:1px solid transparent!important;background:linear-gradient(rgba(22,21,28,.86),rgba(22,21,28,.86)) padding-box,
+conic-gradient(from var(--ang),rgba(167,139,250,.7),rgba(255,45,120,.6),rgba(34,211,238,.5),rgba(167,139,250,.7)) border-box!important;
+animation:gira 7s linear infinite}
+@keyframes gira{to{--ang:360deg}}
+.crear{background:var(--grad);background-size:200% 100%;animation:brilla 6s linear infinite;box-shadow:0 8px 26px -8px rgba(255,45,120,.6)}
+.crear:disabled{animation:none;box-shadow:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
+.revela{opacity:1;transform:none}}
 /* cerrar las opciones */
 .asa{display:block;width:44px;height:5px;border-radius:99px;background:var(--s3);border:0;margin:0 auto 9px;padding:0;
 cursor:pointer}
 .asa::before{content:"";display:block;margin:-12px -20px;height:29px}
-.opciones summary{position:sticky;top:-10px;z-index:2;background:rgba(28,28,30,.97);margin:0 -10px;padding:10px 16px 6px}
+.opciones summary{position:sticky;top:-10px;z-index:2;background:rgba(22,21,28,.97);margin:0 -10px;padding:10px 16px 6px}
 .flecha{display:inline-block;transition:transform .2s;font-weight:700}
 .opciones[open] .flecha{transform:rotate(180deg)}
-.listo{display:block;width:100%;margin:6px 0 2px;border:0;border-radius:14px;padding:13px;background:var(--s2);color:var(--acc);
-font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
+.listo{display:block;width:100%;margin:6px 0 2px;border:0;border-radius:14px;padding:13px;background:var(--s2);color:#b9a2ff;
+font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
 .compositor.abierto{border-color:rgba(255,255,255,.22)}
 .velo{position:fixed;inset:0;z-index:5;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s}
 .velo.visible{opacity:1;pointer-events:auto}
@@ -525,11 +615,35 @@ document.addEventListener("keydown", (e) => {
 </script>"""
 
 
+JS_VIDA = """<script>
+// aparecer al hacer scroll
+const vigia = new IntersectionObserver((es) => es.forEach((e) => {
+  if (e.isIntersecting) { e.target.classList.add("visto"); vigia.unobserve(e.target); }
+}), {threshold: 0.12, rootMargin: "0px 0px -6% 0px"});
+document.querySelectorAll(".revela").forEach((el) => vigia.observe(el));
+document.querySelectorAll(".rejilla .tile").forEach((el, i) => {
+  el.classList.add("revela"); el.style.setProperty("--i", i % 12); vigia.observe(el);
+});
+// luz que sigue al ratón (y dentro de las tarjetas)
+if (matchMedia("(hover: hover)").matches) {
+  addEventListener("pointermove", (e) => {
+    document.body.style.setProperty("--mx", e.clientX + "px");
+    document.body.style.setProperty("--my", e.clientY + "px");
+    const t = e.target.closest && e.target.closest(".tarjeta");
+    if (t) { const r = t.getBoundingClientRect();
+      t.style.setProperty("--x", (e.clientX - r.left) + "px"); t.style.setProperty("--y", (e.clientY - r.top) + "px"); }
+  }, {passive: true});
+}
+</script>"""
+
+
 def _pagina_ios(cuerpo, titulo):
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>{html.escape(titulo)}</title>{ESTILO_IOS}</head><body>{cuerpo}{JS_BORRAR}</body></html>"""
+<title>{html.escape(titulo)}</title>{ESTILO_IOS}</head><body>
+<div class=aurora aria-hidden=true><i></i><i></i><i></i></div><div class=grano aria-hidden=true></div><div class=foco aria-hidden=true></div>
+{cuerpo}{JS_BORRAR}{JS_VIDA}</body></html>"""
 
 
 PAPELERA_SVG = ("<svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2'"
@@ -938,13 +1052,43 @@ def inicio():
     if aviso or error:
         toast = f"<div class='toast{' mal' if error else ''}' id=toast>{html.escape(error or aviso)}</div>"
 
+    CINTA = "".join(f"<span>{t}</span><i>✦</i>" for t in (
+        "Letra automática", "Imágenes de tu letra", "Al ritmo de tu música", "12 estilos animados",
+        "Listo para TikTok", "Edita los subtítulos"))
     cuerpo = f"""{toast}
-<nav class=nav><a href="/panel" class=atras>‹ Panel</a>
-<a href="/videoclip/tiktok" class=navbtn>TikTok {'✓' if TT_KEY else ''}</a></nav>
-<header class=cabecera><h1>Videoclips</h1>
-<p class=t2>{n} vídeo{'s' if n != 1 else ''} · toca uno para abrirlo</p></header>
+<nav class="nav marca-nav"><a href="/panel" class=logo><b>✦</b>Editor TikTok</a>
+<span class=nav-links><a href="#mis-videos" class=navbtn>Mis vídeos</a>
+<a href="/videoclip/tiktok" class=navbtn>TikTok {'✓' if TT_KEY else ''}</a></span></nav>
 
-<main class=rejilla id=rejilla>{tiles}</main>
+<section class=hero>
+  <div class="pildora revela"><span class=punto></span>Videoclips con IA para TikTok</div>
+  <h1 class=revela style="--i:1">Tu canción,<br><span class=degradado>hecha videoclip.</span></h1>
+  <p class="hero-sub revela" style="--i:2">Sube un audio. La IA escucha tu letra, pinta lo que cantas
+  y lo anima todo al ritmo de la música.</p>
+  <div class="hero-botones revela" style="--i:3">
+    <button type=button class=btn-brillo id=hero-crear>Crear un vídeo</button>
+    <a class=btn-cristal href="#mis-videos">Ver mis vídeos ↓</a></div>
+  <div class="hero-datos revela" style="--i:4"><span><b>{n}</b>vídeos tuyos</span><span><b>12</b>estilos de letra</span>
+  <span><b>8</b>escenarios</span><span><b>IA</b>letra e imágenes</span></div>
+</section>
+
+<div class=cinta aria-hidden=true><div class=cinta-dentro>{CINTA}{CINTA}</div></div>
+
+<div class="seccion-titulo revela" id=mis-videos><h2>Tus vídeos</h2>
+<p class=t2>{n} vídeo{'s' if n != 1 else ''} · toca uno para abrirlo</p></div>
+<main class=rejilla id=rejilla style="padding-bottom:20px">{tiles}</main>
+
+<section class=como>
+  <div class="seccion-titulo revela" style="margin-top:40px;padding:0"><h2>Cómo funciona</h2></div>
+  <div class=tarjetas>
+    <div class="tarjeta revela"><span class=emoji>🎧</span><span class=num>01 · ESCUCHA</span><h3>Tu letra, sola</h3>
+    <p>Separa tu voz de la música y escribe la letra con el tiempo exacto de cada palabra. O sube tu .txt y sale perfecta.</p></div>
+    <div class="tarjeta revela" style="--i:1"><span class=emoji>🎨</span><span class=num>02 · IMAGINA</span><h3>Lo que cantas, en imágenes</h3>
+    <p>Cada frase se convierte en una imagen: si cantas «un hada y un cuervo en mi hombro», los verás en el vídeo.</p></div>
+    <div class="tarjeta revela" style="--i:2"><span class=emoji>⚡</span><span class=num>03 · ANIMA</span><h3>Al ritmo, listo para subir</h3>
+    <p>12 estilos de letra animada, cortes en cada golpe y formato vertical. Descárgalo o súbelo directo a TikTok.</p></div>
+  </div>
+</section>
 
 <div class=velo id=velo></div>
 <form class=compositor id=compositor method=post enctype=multipart/form-data>
@@ -1012,6 +1156,9 @@ audio.addEventListener("change", () => {{
   $("compositor").classList.toggle("con-cancion", !!f);
   if (!f && !tituloTocado) $("titulo").value = "";
   if (f && !tituloTocado) $("titulo").value = f.name.replace(/\\.[^.]+$/, "");  // sin .mp3 / .wav
+}});
+$("hero-crear").addEventListener("click", () => {{
+  if (audio.files[0]) $("crear").click(); else audio.click();
 }});
 $("quitar").addEventListener("click", () => {{
   audio.value = "";

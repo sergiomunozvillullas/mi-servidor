@@ -1,1 +1,717 @@
-[[{"texto": "Te", "inicio": 0.0, "fin": 0.183}, {"texto": "cuidaría", "inicio": 0.199, "fin": 0.749}, {"texto": "más", "inicio": 0.797, "fin": 1.041}, {"texto": "que", "inicio": 1.062, "fin": 1.307}, {"texto": "a", "inicio": 1.328, "fin": 1.45}, {"texto": "mi", "inicio": 1.461, "fin": 1.644}], [{"texto": "tamagotchi", "inicio": 1.66, "fin": 2.4}, {"texto": "Y", "inicio": 2.464, "fin": 2.599}, {"texto": "si", "inicio": 2.611, "fin": 2.812}, {"texto": "preguntas", "inicio": 2.83, "fin": 3.503}, {"texto": "si", "inicio": 3.561, "fin": 3.763}, {"texto": "te", "inicio": 3.781, "fin": 3.982}], [{"texto": "quiero?", "inicio": 4.0, "fin": 4.377}, {"texto": "pues", "inicio": 4.41, "fin": 4.645}, {"texto": "dile", "inicio": 4.666, "fin": 4.901}, {"texto": "que", "inicio": 4.922, "fin": 5.11}, {"texto": "si", "inicio": 5.126, "fin": 5.268}], [{"texto": "Saltando", "inicio": 5.3, "fin": 5.98}, {"texto": "encima", "inicio": 5.98, "fin": 6.28}, {"texto": "mío", "inicio": 6.28, "fin": 6.68}, {"texto": "parece", "inicio": 6.68, "fin": 7.08}], [{"texto": "Yoshi", "inicio": 7.08, "fin": 7.632}, {"texto": "Que", "inicio": 7.68, "fin": 8.048}, {"texto": "yo", "inicio": 8.08, "fin": 8.356}, {"texto": "soy", "inicio": 8.38, "fin": 8.748}], [{"texto": "diferente,", "inicio": 8.78, "fin": 9.394}, {"texto": "no", "inicio": 9.448, "fin": 9.615}, {"texto": "ha", "inicio": 9.63, "fin": 9.798}, {"texto": "conocido", "inicio": 9.812, "fin": 10.315}, {"texto": "a", "inicio": 10.359, "fin": 10.47}], [{"texto": "nadie", "inicio": 10.48, "fin": 10.758}, {"texto": "asi", "inicio": 10.782, "fin": 10.967}, {"texto": "Me", "inicio": 10.983, "fin": 11.122}, {"texto": "dejaste", "inicio": 11.134, "fin": 11.505}, {"texto": "congelado", "inicio": 11.537, "fin": 12.0}], [{"texto": "subzero,", "inicio": 12.04, "fin": 12.566}, {"texto": "tú", "inicio": 12.612, "fin": 12.787}, {"texto": "cero", "inicio": 12.802, "fin": 13.095}], [{"texto": "En", "inicio": 13.12, "fin": 13.359}, {"texto": "mi", "inicio": 13.38, "fin": 13.619}, {"texto": "hombro,", "inicio": 13.64, "fin": 14.278}, {"texto": "un", "inicio": 14.333, "fin": 14.573}, {"texto": "hada", "inicio": 14.593, "fin": 14.992}, {"texto": "y", "inicio": 15.027, "fin": 15.186}, {"texto": "un", "inicio": 15.2, "fin": 15.439}], [{"texto": "cuervo", "inicio": 15.46, "fin": 15.99}, {"texto": "Si", "inicio": 16.036, "fin": 16.263}, {"texto": "me", "inicio": 16.283, "fin": 16.51}, {"texto": "buscas", "inicio": 16.53, "fin": 17.06}, {"texto": "estoy", "inicio": 17.106, "fin": 17.56}], [{"texto": "en", "inicio": 17.6, "fin": 17.82}, {"texto": "el", "inicio": 17.82, "fin": 17.98}, {"texto": "subsuelo", "inicio": 17.98, "fin": 18.72}], [{"texto": "tus", "inicio": 18.72, "fin": 19.017}, {"texto": "chromehearts", "inicio": 19.043, "fin": 20.008}, {"texto": "me", "inicio": 20.092, "fin": 20.314}, {"texto": "las", "inicio": 20.334, "fin": 20.631}, {"texto": "paso", "inicio": 20.656, "fin": 21.028}, {"texto": "por", "inicio": 21.06, "fin": 21.357}, {"texto": "los", "inicio": 21.383, "fin": 21.679}, {"texto": "huevos", "inicio": 21.705, "fin": 22.225}], [{"texto": "me", "inicio": 22.24, "fin": 22.469}, {"texto": "dejaste", "inicio": 22.489, "fin": 23.099}, {"texto": "congelado", "inicio": 23.152, "fin": 23.915}, {"texto": "subzero", "inicio": 23.981, "fin": 24.591}, {"texto": "en", "inicio": 24.644, "fin": 24.873}, {"texto": "mi", "inicio": 24.893, "fin": 25.122}, {"texto": "hombro", "inicio": 25.142, "fin": 25.676}, {"texto": "un", "inicio": 25.722, "fin": 25.951}, {"texto": "hada", "inicio": 25.971, "fin": 26.352}, {"texto": "y", "inicio": 26.385, "fin": 26.538}, {"texto": "un", "inicio": 26.551, "fin": 26.78}, {"texto": "cuervo", "inicio": 26.8, "fin": 27.334}], [{"texto": "Si", "inicio": 27.42, "fin": 27.884}, {"texto": "me", "inicio": 27.967, "fin": 28.083}, {"texto": "buscas", "inicio": 28.083, "fin": 28.328}, {"texto": "estoy", "inicio": 28.328, "fin": 28.547}, {"texto": "en", "inicio": 28.547, "fin": 28.663}, {"texto": "el", "inicio": 28.663, "fin": 28.74}], [{"texto": "subsuelo", "inicio": 28.74, "fin": 29.463}, {"texto": "tus", "inicio": 29.526, "fin": 29.848}, {"texto": "chromehearts", "inicio": 29.876, "fin": 30.92}, {"texto": "me", "inicio": 31.011, "fin": 31.252}, {"texto": "las", "inicio": 31.273, "fin": 31.595}, {"texto": "paso", "inicio": 31.623, "fin": 32.025}, {"texto": "por", "inicio": 32.06, "fin": 32.381}, {"texto": "los", "inicio": 32.409, "fin": 32.731}, {"texto": "huevos", "inicio": 32.758, "fin": 33.321}], [{"texto": "tiene", "inicio": 33.19, "fin": 33.516}, {"texto": "el", "inicio": 33.544, "fin": 33.707}, {"texto": "pelo", "inicio": 33.721, "fin": 33.993}, {"texto": "rosa", "inicio": 34.016, "fin": 34.288}, {"texto": "como", "inicio": 34.312, "fin": 34.583}, {"texto": "Sakura", "inicio": 34.607, "fin": 34.987}], [{"texto": "Yo", "inicio": 35.07, "fin": 35.272}, {"texto": "una", "inicio": 35.289, "fin": 35.558}, {"texto": "cicatriz", "inicio": 35.582, "fin": 36.187}, {"texto": "que", "inicio": 36.239, "fin": 36.508}, {"texto": "no", "inicio": 36.532, "fin": 36.733}, {"texto": "se", "inicio": 36.751, "fin": 36.952}], [{"texto": "cura", "inicio": 36.97, "fin": 37.67}, {"texto": "De", "inicio": 37.67, "fin": 38.31}, {"texto": "pensarte", "inicio": 38.31, "fin": 38.83}, {"texto": "me", "inicio": 38.83, "fin": 39.03}, {"texto": "lleva", "inicio": 39.03, "fin": 39.39}], [{"texto": "a", "inicio": 39.39, "fin": 39.45}, {"texto": "la", "inicio": 39.45, "fin": 39.57}, {"texto": "locura", "inicio": 39.57, "fin": 40.15}], [{"texto": "Si", "inicio": 40.15, "fin": 41.05}, {"texto": "vas", "inicio": 41.05, "fin": 41.27}, {"texto": "a", "inicio": 41.27, "fin": 41.45}, {"texto": "jugar", "inicio": 41.45, "fin": 41.67}, {"texto": "conmigo", "inicio": 41.67, "fin": 42.29}], [{"texto": "procura", "inicio": 42.29, "fin": 42.99}, {"texto": "Que", "inicio": 42.99, "fin": 43.63}, {"texto": "no", "inicio": 43.63, "fin": 43.75}, {"texto": "me", "inicio": 43.75, "fin": 43.89}, {"texto": "enteres", "inicio": 43.89, "fin": 44.57}], [{"texto": "de", "inicio": 44.57, "fin": 44.67}, {"texto": "tus", "inicio": 44.67, "fin": 44.95}, {"texto": "aventuras", "inicio": 44.95, "fin": 45.71}], [{"texto": "Tengo", "inicio": 45.71, "fin": 46.072}, {"texto": "otra", "inicio": 46.104, "fin": 46.405}, {"texto": "shawty", "inicio": 46.432, "fin": 46.854}, {"texto": "que", "inicio": 46.891, "fin": 47.132}, {"texto": "la", "inicio": 47.153, "fin": 47.334}], [{"texto": "uso", "inicio": 47.35, "fin": 47.598}, {"texto": "de", "inicio": 47.62, "fin": 47.806}, {"texto": "armadura", "inicio": 47.823, "fin": 48.381}], [{"texto": "Y", "inicio": 48.43, "fin": 48.71}, {"texto": "no", "inicio": 48.71, "fin": 49.03}, {"texto": "te", "inicio": 49.03, "fin": 49.31}, {"texto": "enfades", "inicio": 49.31, "fin": 49.85}]]
+[
+ [
+  {
+   "texto": "Te",
+   "inicio": 0.0,
+   "fin": 0.183
+  },
+  {
+   "texto": "cuidaría",
+   "inicio": 0.199,
+   "fin": 0.749
+  },
+  {
+   "texto": "más",
+   "inicio": 0.797,
+   "fin": 1.041
+  },
+  {
+   "texto": "que",
+   "inicio": 1.062,
+   "fin": 1.307
+  },
+  {
+   "texto": "a",
+   "inicio": 1.328,
+   "fin": 1.45
+  },
+  {
+   "texto": "mi",
+   "inicio": 1.461,
+   "fin": 1.644
+  }
+ ],
+ [
+  {
+   "texto": "tamagotchi",
+   "inicio": 1.66,
+   "fin": 2.4
+  },
+  {
+   "texto": "Y",
+   "inicio": 2.464,
+   "fin": 2.599
+  },
+  {
+   "texto": "si",
+   "inicio": 2.611,
+   "fin": 2.812
+  },
+  {
+   "texto": "preguntas",
+   "inicio": 2.83,
+   "fin": 3.503
+  },
+  {
+   "texto": "si",
+   "inicio": 3.561,
+   "fin": 3.763
+  },
+  {
+   "texto": "te",
+   "inicio": 3.781,
+   "fin": 3.982
+  }
+ ],
+ [
+  {
+   "texto": "quiero?",
+   "inicio": 4.0,
+   "fin": 4.377
+  },
+  {
+   "texto": "pues",
+   "inicio": 4.41,
+   "fin": 4.645
+  },
+  {
+   "texto": "dile",
+   "inicio": 4.666,
+   "fin": 4.901
+  },
+  {
+   "texto": "que",
+   "inicio": 4.922,
+   "fin": 5.11
+  },
+  {
+   "texto": "si",
+   "inicio": 5.126,
+   "fin": 5.268
+  }
+ ],
+ [
+  {
+   "texto": "Saltando",
+   "inicio": 5.3,
+   "fin": 5.98
+  },
+  {
+   "texto": "encima",
+   "inicio": 5.98,
+   "fin": 6.28
+  },
+  {
+   "texto": "mío",
+   "inicio": 6.28,
+   "fin": 6.68
+  },
+  {
+   "texto": "parece",
+   "inicio": 6.68,
+   "fin": 7.08
+  }
+ ],
+ [
+  {
+   "texto": "Yoshi",
+   "inicio": 7.08,
+   "fin": 7.632
+  },
+  {
+   "texto": "Que",
+   "inicio": 7.68,
+   "fin": 8.048
+  },
+  {
+   "texto": "yo",
+   "inicio": 8.08,
+   "fin": 8.356
+  },
+  {
+   "texto": "soy",
+   "inicio": 8.38,
+   "fin": 8.748
+  }
+ ],
+ [
+  {
+   "texto": "diferente,",
+   "inicio": 8.78,
+   "fin": 9.394
+  },
+  {
+   "texto": "no",
+   "inicio": 9.448,
+   "fin": 9.615
+  },
+  {
+   "texto": "ha",
+   "inicio": 9.63,
+   "fin": 9.798
+  },
+  {
+   "texto": "conocido",
+   "inicio": 9.812,
+   "fin": 10.315
+  },
+  {
+   "texto": "a",
+   "inicio": 10.359,
+   "fin": 10.47
+  }
+ ],
+ [
+  {
+   "texto": "nadie",
+   "inicio": 10.48,
+   "fin": 10.758
+  },
+  {
+   "texto": "asi",
+   "inicio": 10.782,
+   "fin": 10.967
+  },
+  {
+   "texto": "Me",
+   "inicio": 10.983,
+   "fin": 11.122
+  },
+  {
+   "texto": "dejaste",
+   "inicio": 11.134,
+   "fin": 11.505
+  },
+  {
+   "texto": "congelado",
+   "inicio": 11.537,
+   "fin": 12.0
+  }
+ ],
+ [
+  {
+   "texto": "subzero,",
+   "inicio": 12.04,
+   "fin": 12.566
+  },
+  {
+   "texto": "tú",
+   "inicio": 12.612,
+   "fin": 12.787
+  },
+  {
+   "texto": "cero",
+   "inicio": 12.802,
+   "fin": 13.095
+  }
+ ],
+ [
+  {
+   "texto": "En",
+   "inicio": 13.12,
+   "fin": 13.359
+  },
+  {
+   "texto": "mi",
+   "inicio": 13.38,
+   "fin": 13.619
+  },
+  {
+   "texto": "hombro,",
+   "inicio": 13.64,
+   "fin": 14.278
+  },
+  {
+   "texto": "un",
+   "inicio": 14.333,
+   "fin": 14.573
+  },
+  {
+   "texto": "hada",
+   "inicio": 14.593,
+   "fin": 14.992
+  },
+  {
+   "texto": "y",
+   "inicio": 15.027,
+   "fin": 15.186
+  },
+  {
+   "texto": "un",
+   "inicio": 15.2,
+   "fin": 15.439
+  }
+ ],
+ [
+  {
+   "texto": "cuervo",
+   "inicio": 15.46,
+   "fin": 15.99
+  },
+  {
+   "texto": "Si",
+   "inicio": 16.036,
+   "fin": 16.263
+  },
+  {
+   "texto": "me",
+   "inicio": 16.283,
+   "fin": 16.51
+  },
+  {
+   "texto": "buscas",
+   "inicio": 16.53,
+   "fin": 17.06
+  },
+  {
+   "texto": "estoy",
+   "inicio": 17.106,
+   "fin": 17.56
+  }
+ ],
+ [
+  {
+   "texto": "en",
+   "inicio": 17.6,
+   "fin": 17.82
+  },
+  {
+   "texto": "el",
+   "inicio": 17.82,
+   "fin": 17.98
+  },
+  {
+   "texto": "subsuelo",
+   "inicio": 17.98,
+   "fin": 18.72
+  }
+ ],
+ [
+  {
+   "texto": "tus",
+   "inicio": 18.72,
+   "fin": 19.017
+  },
+  {
+   "texto": "chromehearts",
+   "inicio": 19.043,
+   "fin": 20.008
+  },
+  {
+   "texto": "me",
+   "inicio": 20.092,
+   "fin": 20.314
+  },
+  {
+   "texto": "las",
+   "inicio": 20.334,
+   "fin": 20.631
+  },
+  {
+   "texto": "paso",
+   "inicio": 20.656,
+   "fin": 21.028
+  },
+  {
+   "texto": "por",
+   "inicio": 21.06,
+   "fin": 21.357
+  },
+  {
+   "texto": "los",
+   "inicio": 21.383,
+   "fin": 21.679
+  },
+  {
+   "texto": "huevos",
+   "inicio": 21.705,
+   "fin": 22.225
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 22.24,
+   "fin": 22.469
+  },
+  {
+   "texto": "dejaste",
+   "inicio": 22.489,
+   "fin": 23.099
+  },
+  {
+   "texto": "congelado",
+   "inicio": 23.152,
+   "fin": 23.915
+  },
+  {
+   "texto": "subzero",
+   "inicio": 23.981,
+   "fin": 24.591
+  },
+  {
+   "texto": "en",
+   "inicio": 24.644,
+   "fin": 24.873
+  },
+  {
+   "texto": "mi",
+   "inicio": 24.893,
+   "fin": 25.122
+  },
+  {
+   "texto": "hombro",
+   "inicio": 25.142,
+   "fin": 25.676
+  },
+  {
+   "texto": "un",
+   "inicio": 25.722,
+   "fin": 25.951
+  },
+  {
+   "texto": "hada",
+   "inicio": 25.971,
+   "fin": 26.352
+  },
+  {
+   "texto": "y",
+   "inicio": 26.385,
+   "fin": 26.538
+  },
+  {
+   "texto": "un",
+   "inicio": 26.551,
+   "fin": 26.78
+  },
+  {
+   "texto": "cuervo",
+   "inicio": 26.8,
+   "fin": 27.334
+  }
+ ],
+ [
+  {
+   "texto": "Si",
+   "inicio": 27.42,
+   "fin": 27.884
+  },
+  {
+   "texto": "me",
+   "inicio": 27.967,
+   "fin": 28.083
+  },
+  {
+   "texto": "buscas",
+   "inicio": 28.083,
+   "fin": 28.328
+  },
+  {
+   "texto": "estoy",
+   "inicio": 28.328,
+   "fin": 28.547
+  },
+  {
+   "texto": "en",
+   "inicio": 28.547,
+   "fin": 28.663
+  },
+  {
+   "texto": "el",
+   "inicio": 28.663,
+   "fin": 28.74
+  }
+ ],
+ [
+  {
+   "texto": "subsuelo",
+   "inicio": 28.74,
+   "fin": 29.463
+  },
+  {
+   "texto": "tus",
+   "inicio": 29.526,
+   "fin": 29.848
+  },
+  {
+   "texto": "chromehearts",
+   "inicio": 29.876,
+   "fin": 30.92
+  },
+  {
+   "texto": "me",
+   "inicio": 31.011,
+   "fin": 31.252
+  },
+  {
+   "texto": "las",
+   "inicio": 31.273,
+   "fin": 31.595
+  },
+  {
+   "texto": "paso",
+   "inicio": 31.623,
+   "fin": 32.025
+  },
+  {
+   "texto": "por",
+   "inicio": 32.06,
+   "fin": 32.381
+  },
+  {
+   "texto": "los",
+   "inicio": 32.409,
+   "fin": 32.731
+  },
+  {
+   "texto": "huevos",
+   "inicio": 32.758,
+   "fin": 33.321
+  }
+ ],
+ [
+  {
+   "texto": "tiene",
+   "inicio": 33.19,
+   "fin": 33.516
+  },
+  {
+   "texto": "el",
+   "inicio": 33.544,
+   "fin": 33.707
+  },
+  {
+   "texto": "pelo",
+   "inicio": 33.721,
+   "fin": 33.993
+  },
+  {
+   "texto": "rosa",
+   "inicio": 34.016,
+   "fin": 34.288
+  },
+  {
+   "texto": "como",
+   "inicio": 34.312,
+   "fin": 34.583
+  },
+  {
+   "texto": "Sakura",
+   "inicio": 34.607,
+   "fin": 34.987
+  }
+ ],
+ [
+  {
+   "texto": "Yo",
+   "inicio": 35.07,
+   "fin": 35.272
+  },
+  {
+   "texto": "una",
+   "inicio": 35.289,
+   "fin": 35.558
+  },
+  {
+   "texto": "cicatriz",
+   "inicio": 35.582,
+   "fin": 36.187
+  },
+  {
+   "texto": "que",
+   "inicio": 36.239,
+   "fin": 36.508
+  },
+  {
+   "texto": "no",
+   "inicio": 36.532,
+   "fin": 36.733
+  },
+  {
+   "texto": "se",
+   "inicio": 36.751,
+   "fin": 36.952
+  }
+ ],
+ [
+  {
+   "texto": "cura",
+   "inicio": 36.97,
+   "fin": 37.67
+  },
+  {
+   "texto": "De",
+   "inicio": 37.67,
+   "fin": 38.31
+  },
+  {
+   "texto": "pensarte",
+   "inicio": 38.31,
+   "fin": 38.83
+  },
+  {
+   "texto": "me",
+   "inicio": 38.83,
+   "fin": 39.03
+  },
+  {
+   "texto": "lleva",
+   "inicio": 39.03,
+   "fin": 39.39
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 39.39,
+   "fin": 39.45
+  },
+  {
+   "texto": "la",
+   "inicio": 39.45,
+   "fin": 39.57
+  },
+  {
+   "texto": "locura",
+   "inicio": 39.57,
+   "fin": 40.15
+  }
+ ],
+ [
+  {
+   "texto": "Si",
+   "inicio": 40.15,
+   "fin": 41.05
+  },
+  {
+   "texto": "vas",
+   "inicio": 41.05,
+   "fin": 41.27
+  },
+  {
+   "texto": "a",
+   "inicio": 41.27,
+   "fin": 41.45
+  },
+  {
+   "texto": "jugar",
+   "inicio": 41.45,
+   "fin": 41.67
+  },
+  {
+   "texto": "conmigo",
+   "inicio": 41.67,
+   "fin": 42.29
+  }
+ ],
+ [
+  {
+   "texto": "procura",
+   "inicio": 42.29,
+   "fin": 42.99
+  },
+  {
+   "texto": "Que",
+   "inicio": 42.99,
+   "fin": 43.63
+  },
+  {
+   "texto": "no",
+   "inicio": 43.63,
+   "fin": 43.75
+  },
+  {
+   "texto": "me",
+   "inicio": 43.75,
+   "fin": 43.89
+  },
+  {
+   "texto": "enteres",
+   "inicio": 43.89,
+   "fin": 44.57
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 44.57,
+   "fin": 44.67
+  },
+  {
+   "texto": "tus",
+   "inicio": 44.67,
+   "fin": 44.95
+  },
+  {
+   "texto": "aventuras",
+   "inicio": 44.95,
+   "fin": 45.71
+  }
+ ],
+ [
+  {
+   "texto": "Tengo",
+   "inicio": 45.71,
+   "fin": 46.072
+  },
+  {
+   "texto": "otra",
+   "inicio": 46.104,
+   "fin": 46.405
+  },
+  {
+   "texto": "shawty",
+   "inicio": 46.432,
+   "fin": 46.854
+  },
+  {
+   "texto": "que",
+   "inicio": 46.891,
+   "fin": 47.132
+  },
+  {
+   "texto": "la",
+   "inicio": 47.153,
+   "fin": 47.334
+  }
+ ],
+ [
+  {
+   "texto": "uso",
+   "inicio": 47.35,
+   "fin": 47.598
+  },
+  {
+   "texto": "de",
+   "inicio": 47.62,
+   "fin": 47.806
+  },
+  {
+   "texto": "armadura",
+   "inicio": 47.823,
+   "fin": 48.381
+  }
+ ],
+ [
+  {
+   "texto": "Y",
+   "inicio": 48.43,
+   "fin": 48.71
+  },
+  {
+   "texto": "no",
+   "inicio": 48.71,
+   "fin": 49.03
+  },
+  {
+   "texto": "te",
+   "inicio": 49.03,
+   "fin": 49.31
+  },
+  {
+   "texto": "enfades",
+   "inicio": 49.31,
+   "fin": 49.85
+  }
+ ]
+]

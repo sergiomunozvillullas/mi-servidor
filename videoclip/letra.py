@@ -140,20 +140,80 @@ def alinear_con_letra(texto_letra, palabras_whisper, duracion):
     return lineas
 
 
+CONECTORES = {"y", "que", "si", "pero", "porque", "cuando", "como", "me", "te", "en", "de", "a", "con", "sin",
+              "no", "ni", "o", "para", "por", "mi", "tu", "la", "el", "lo", "los", "las", "yo", "tú", "se", "ya",
+              "and", "but", "i", "you"}
+MAX_LINEA = 34
+
+
+def _largo(ps):
+    return sum(len(p.texto) for p in ps) + max(0, len(ps) - 1)
+
+
+def _partir_frase(ps):
+    """Parte una frase larga por el sitio más natural (comas, mayúsculas, conectores, silencios) y equilibrado."""
+    if _largo(ps) <= MAX_LINEA or len(ps) < 2:
+        return [ps]
+    mejor = None
+    for k in range(1, len(ps)):
+        a, b = ps[:k], ps[k:]
+        nota = abs(_largo(a) - _largo(b))
+        if ps[k - 1].texto[-1:] in ",.;:?!":
+            nota -= 14
+        if ps[k].texto[:1].isupper():
+            nota -= 10
+        if ps[k].texto.lower().strip(",.¿?¡!") in CONECTORES:
+            nota -= 5
+        if len(a) == 1 or len(b) == 1:
+            nota += 15  # nada de palabras sueltas
+        nota -= 25 * max(0.0, ps[k].inicio - ps[k - 1].fin)
+        if mejor is None or nota < mejor[0]:
+            mejor = (nota, k)
+    k = mejor[1]
+    return _partir_frase(ps[:k]) + _partir_frase(ps[k:])
+
+
 def agrupar_en_lineas(palabras, cortes=()):
-    """Junta las palabras en líneas cortas y legibles para el móvil."""
-    lineas, actual = [], Linea()
+    """Junta las palabras en líneas cortas y legibles para el móvil, sin dejar palabras sueltas."""
+    frases, actual = [], []
     for i, p in enumerate(palabras):
-        if actual.palabras:
-            hueco = p.inicio - actual.fin
-            larga = len(actual.texto) + len(p.texto) + 1 > MAX_CARACTERES_LINEA
-            if hueco > 0.7 or larga or (i in cortes and len(actual.texto) > 10):
-                lineas.append(actual)
-                actual = Linea()
-        actual.palabras.append(p)
-    if actual.palabras:
-        lineas.append(actual)
-    return lineas
+        if actual:
+            hueco = p.inicio - actual[-1].fin
+            fin_frase = actual[-1].texto[-1:] in ".?!"
+            # Whisper pone mayúscula al empezar frase (pero no a los nombres propios: «Sakura»)
+            empieza = (p.texto[:1].isupper() and p.texto not in ("I", "I'm") and len(actual) >= 2
+                       and (p.texto.lower().strip(",.¿?¡!") in CONECTORES or hueco > 0.25))
+            if hueco > 0.6 or fin_frase or empieza or (i in cortes and _largo(actual) > 12):
+                frases.append(actual)
+                actual = []
+        actual.append(p)
+    if actual:
+        frases.append(actual)
+    trozos = [t for f in frases for t in _partir_frase(f)]
+    # juntar líneas de 1-2 palabras cortitas con la vecina más cercana
+    cambiado = True
+    while cambiado:
+        cambiado = False
+        for n, t in enumerate(trozos):
+            if len(t) > 2 or _largo(t) >= 12 or len(trozos) == 1:
+                continue
+            ant = trozos[n - 1] if n > 0 else None
+            sig = trozos[n + 1] if n + 1 < len(trozos) else None
+            h_ant = t[0].inicio - ant[-1].fin if ant else 99
+            h_sig = sig[0].inicio - t[-1].fin if sig else 99
+            inicio_frase = t[0].texto[:1].isupper()  # «En», «La»… empiezan la frase siguiente
+            if inicio_frase and sig and h_sig < 4.0 and _largo(sig) + _largo(t) <= MAX_LINEA + 8:
+                trozos[n + 1] = t + sig
+            elif ant and h_ant <= h_sig and h_ant < 1.2 and _largo(ant) + _largo(t) <= MAX_LINEA + 8:
+                trozos[n - 1] = ant + t
+            elif sig and h_sig < 1.2 and _largo(sig) + _largo(t) <= MAX_LINEA + 8:
+                trozos[n + 1] = t + sig
+            else:
+                continue
+            del trozos[n]
+            cambiado = True
+            break
+    return [Linea(list(t)) for t in trozos]
 
 
 def obtener_lineas(ruta_audio, duracion, letra=None, idioma="es", modelo="large-v3", usar_demucs=True):

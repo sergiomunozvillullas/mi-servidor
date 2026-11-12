@@ -42,47 +42,72 @@ class Linea:
         return " ".join(p.texto for p in self.palabras)
 
 
+MODELO_VOZ = "htdemucs_ft"  # versión afinada de Demucs: separa la voz mejor que «htdemucs» (algo más lenta)
+PISTA_ES = "Letra de una canción en español, con mayúsculas y comas."
+
+
 def separar_voz(ruta_audio, carpeta):
     """Devuelve la ruta de la voz sola, o None si Demucs no está o falla."""
-    try:
-        subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs",
-                        "-o", carpeta, ruta_audio], check=True, timeout=1800)
-    except Exception as e:  # noqa: BLE001 - si falla seguimos con el audio original
-        print(f"[letra] No se pudo separar la voz ({e}); uso el audio completo.", flush=True)
-        return None
-    nombre = os.path.splitext(os.path.basename(ruta_audio))[0]
-    voz = os.path.join(carpeta, "htdemucs", nombre, "vocals.wav")
-    return voz if os.path.exists(voz) else None
+    for modelo in (MODELO_VOZ, "htdemucs"):
+        try:
+            subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", modelo,
+                            "-o", carpeta, ruta_audio], check=True, timeout=2400)
+        except Exception as e:  # noqa: BLE001 - si falla probamos el otro modelo o seguimos sin separar
+            print(f"[letra] No se pudo separar la voz con {modelo} ({e}).", flush=True)
+            continue
+        nombre = os.path.splitext(os.path.basename(ruta_audio))[0]
+        voz = os.path.join(carpeta, modelo, nombre, "vocals.wav")
+        if os.path.exists(voz):
+            return voz
+    print("[letra] Uso el audio completo.", flush=True)
+    return None
+
+
+def _pasada(m, audio, idioma, pista, con_vad, tramo):
+    """Una transcripción completa con tiempos por palabra."""
+    segmentos, _ = m.transcribe(
+        audio, language=idioma or None, word_timestamps=True,
+        beam_size=5, best_of=5, patience=1.2,
+        temperature=(0.0, 0.2, 0.4, 0.6, 0.8),  # si duda, vuelve a intentarlo con más libertad
+        vad_filter=con_vad,
+        vad_parameters={"threshold": 0.3, "min_silence_duration_ms": 500, "speech_pad_ms": 300},
+        initial_prompt=(pista[:800] if pista else (PISTA_ES if (idioma or "es") == "es" else None)),
+        condition_on_previous_text=False, no_speech_threshold=0.5, compression_ratio_threshold=2.2)
+    palabras, cortes = [], set()
+    dur = max(1.0, len(audio) / 16000)
+    for s in segmentos:
+        progreso.tramo(tramo[0], tramo[1], s.end / dur, f"Escuchando la letra… «{s.text.strip()[:40]}»")
+        for w in s.words or []:
+            t = w.word.strip()
+            if t:
+                palabras.append(Palabra(t, float(w.start), float(w.end)))
+        cortes.add(len(palabras))  # fin de frase de Whisper = buen sitio para cortar línea
+    return palabras, cortes
 
 
 def transcribir(ruta_audio, idioma="es", modelo="large-v3", pista=None, usar_demucs=True):
     from faster_whisper import WhisperModel
+    import librosa
 
     with tempfile.TemporaryDirectory() as tmp:
         if usar_demucs:
             progreso.informar(18, "Separando tu voz de la música…", forzar=True)
-        fuente = (separar_voz(ruta_audio, tmp) if usar_demucs else None) or ruta_audio
+        voz_sola = separar_voz(ruta_audio, tmp) if usar_demucs else None
         progreso.informar(34, "Preparando el oído (cargando Whisper)…", forzar=True)
         print(f"[letra] Transcribiendo con Whisper ({modelo})…", flush=True)
         m = WhisperModel(modelo, device="cpu", compute_type="int8")
         # El audio se carga aquí (16 kHz mono) y se le pasa ya decodificado: así no dependemos del
         # lector de audio de faster-whisper (PyAV), que cambia entre versiones.
-        import librosa
-        voz, _ = librosa.load(fuente, sr=16000, mono=True)
-        segmentos, _ = m.transcribe(
-            voz, language=idioma or None, word_timestamps=True, vad_filter=True,
-            vad_parameters={"min_silence_duration_ms": 400}, beam_size=5,
-            initial_prompt=(pista[:800] if pista else None), condition_on_previous_text=False)
-        palabras = []
-        cortes = set()
-        dur = max(1.0, len(voz) / 16000)
-        for s in segmentos:
-            progreso.tramo(38, 54, s.end / dur, f"Escuchando la letra… «{s.text.strip()[:40]}»")
-            for w in s.words or []:
-                t = w.word.strip()
-                if t:
-                    palabras.append(Palabra(t, float(w.start), float(w.end)))
-            cortes.add(len(palabras))  # fin de frase de Whisper = buen sitio para cortar línea
+        audio = librosa.load(voz_sola or ruta_audio, sr=16000, mono=True)[0]
+        palabras, cortes = _pasada(m, audio, idioma, pista, True, (38, 50 if voz_sola else 54))
+        dur = len(audio) / 16000
+        if voz_sola and len(palabras) < dur * 0.6:
+            # Muy pocas palabras para una canción: segunda oportunidad con la canción completa y sin filtro
+            print(f"[letra] Solo {len(palabras)} palabras; pruebo con la canción completa.", flush=True)
+            completa = librosa.load(ruta_audio, sr=16000, mono=True)[0]
+            otra, otros_cortes = _pasada(m, completa, idioma, pista, False, (50, 54))
+            if len(otra) > len(palabras):
+                palabras, cortes = otra, otros_cortes
     print(f"[letra] {len(palabras)} palabras: {' '.join(p.texto for p in palabras)[:300]}", flush=True)
     return palabras, cortes
 

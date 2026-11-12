@@ -162,13 +162,69 @@ def _resultado(c):
     return res
 
 
-def _canciones(limite=20):
-    r = _gh("GET", f"/contents/canciones?ref={RAMA}")
+def _archivos_rama():
+    """Todas las rutas de archivos de la rama «canciones» (una sola petición)."""
+    r = _gh("GET", f"/git/trees/{RAMA}?recursive=1")
     if r.status_code != 200:
         return []
-    carpetas = sorted((x["name"] for x in r.json() if x["type"] == "dir"), reverse=True)[:limite]
+    return [x["path"] for x in r.json().get("tree", []) if x.get("type") == "blob"]
+
+
+def _canciones(limite=20):
+    rutas = _archivos_rama()
+    carpetas, ocultas = set(), set()
+    for ruta in rutas:
+        partes = ruta.split("/")
+        if len(partes) >= 3 and partes[0] == "canciones":
+            carpetas.add(partes[1])
+            if partes[2] == "oculto":
+                ocultas.add(partes[1])
+    carpetas = sorted(carpetas - ocultas, reverse=True)[:limite]
     with ThreadPoolExecutor(8) as ex:
         return list(zip(carpetas, ex.map(_resultado, carpetas)))
+
+
+def _borrar(carpetas):
+    """Borra carpetas de la rama «canciones» en un solo cambio. Si otra versión usa el audio de una de ellas,
+    de esa se borra solo el vídeo y se oculta (el audio sigue ahí para las demás versiones)."""
+    carpetas = set(carpetas)
+    progresos = _progresos()
+    lista = _canciones(400)
+    usadas = {((res or {}).get("origen") or (progresos.get(c) or {}).get("origen")) for c, res in lista
+              if c not in carpetas}
+    for intento in range(3):
+        ref = _gh("GET", f"/git/ref/heads/{RAMA}").json()["object"]["sha"]
+        arbol_base = _gh("GET", f"/git/commits/{ref}").json()["tree"]["sha"]
+        rutas = _archivos_rama()
+        cambios = []
+        for c in carpetas:
+            suyos = [r for r in rutas if r.startswith(f"canciones/{c}/")]
+            if c in usadas:
+                suyos = [r for r in suyos if r.rsplit("/", 1)[-1] in ("video.mp4", "miniatura.jpg")]
+                cambios.append({"path": f"canciones/{c}/oculto", "mode": "100644", "type": "blob",
+                                "content": "Borrado desde la web (el audio lo usan otras versiones)\n"})
+            cambios += [{"path": r, "mode": "100644", "type": "blob", "sha": None} for r in suyos]
+        if not cambios:
+            return
+        arbol = _gh("POST", "/git/trees", json={"base_tree": arbol_base, "tree": cambios})
+        if arbol.status_code != 201:
+            raise RuntimeError(f"GitHub no dejó borrar: {arbol.text[:200]}")
+        commit = _gh("POST", "/git/commits", json={"message": "Borrar: " + ", ".join(sorted(carpetas)),
+                                                   "tree": arbol.json()["sha"], "parents": [ref]})
+        r = _gh("PATCH", f"/git/refs/heads/{RAMA}", json={"sha": commit.json()["sha"]})
+        if r.status_code == 200:
+            break
+        time.sleep(1.5)  # alguien guardó a la vez: se reintenta
+    else:
+        raise RuntimeError("GitHub estaba ocupado; inténtalo otra vez.")
+    with _lock:
+        todo = _leer_json(PROGRESO)
+        for c in carpetas:
+            todo.pop(c, None)
+        _escribir_json(PROGRESO, todo)
+    for c in carpetas:
+        _resultados.pop(c, None)
+        shutil.rmtree(os.path.join(CACHE, c), ignore_errors=True)
 
 
 def _ajustes():
@@ -182,6 +238,27 @@ def _guardar_ajustes(a):
     os.makedirs(comun.CONFIG, exist_ok=True)
     with open(AJUSTES, "w", encoding="utf-8") as f:
         json.dump(a, f, ensure_ascii=False, indent=1)
+
+
+def _leer_letra(datos, nombre=""):
+    """Saca solo el texto de una letra subida (.txt, .srt, .vtt, .lrc): sin números, tiempos ni etiquetas."""
+    if datos[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        texto = datos.decode("utf-16", errors="replace")
+    else:
+        try:
+            texto = datos.decode("utf-8-sig")
+        except UnicodeDecodeError:
+            texto = datos.decode("cp1252", errors="replace")  # .txt guardado con el Bloc de notas antiguo
+    lineas = []
+    for l in texto.replace("\r", "").split("\n"):
+        l = re.sub(r"<[^>]+>", "", l)                       # <i>…</i> de los .srt
+        l = re.sub(r"\[\d{1,2}:\d{2}(?:[.:]\d{1,3})?\]", "", l)  # [00:12.34] de los .lrc
+        l = l.strip()
+        if (not l or l.isdigit() or "-->" in l or l.upper().startswith("WEBVTT")
+                or re.fullmatch(r"\[[a-z]+:.*\]", l, re.I)):  # [ar:artista] de los .lrc
+            continue
+        lineas.append(l)
+    return "\n".join(lineas)[:20000]
 
 
 def _slug(texto):
@@ -217,6 +294,9 @@ ESTILO_IOS = """<style>
 --t3:rgba(235,235,245,.32);--acc:#0a84ff;--rojo:#ff453a;--verde:#30d158;--naranja:#ff9f0a;
 --abajo:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:dark}
+[hidden]{display:none!important}
+select option{background:#2c2c2e;color:#fff}
 html,body{margin:0;background:var(--bg);color:var(--t1);
 font:17px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-decoration:none}
@@ -355,16 +435,104 @@ font-weight:700;display:grid;place-items:center;background:rgba(0,0,0,.6);backdr
   .c-acciones .seccion:first-of-type,.c-letra .seccion{margin-top:14px}
   .c-acciones .acciones{margin-top:14px}
 }
+/* papelera y aviso de borrar */
+.papelera{position:absolute;right:6px;bottom:6px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+color:#fff;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;
+transition:background .15s,transform .15s}
+.papelera:hover{background:var(--rojo)}.papelera:active{transform:scale(.9)}
+@media(hover:hover){.tile .papelera{opacity:0}.tile:hover .papelera,.papelera:focus{opacity:1}}
+.tile.borrando{opacity:.35;pointer-events:none}
+.borrar-fila{cursor:pointer}
+.alerta-fondo{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:rgba(0,0,0,.45);opacity:0;
+transition:opacity .18s;padding:20px}
+.alerta-fondo.visible{opacity:1}
+.alerta{width:min(290px,100%);border-radius:16px;overflow:hidden;background:rgba(44,44,46,.96);
+backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);text-align:center;transform:scale(1.08);transition:transform .18s}
+.alerta-fondo.visible .alerta{transform:scale(1)}
+.alerta-txt{padding:18px 16px 14px}.alerta-txt b{font-size:17px;display:block}
+.alerta-txt p{margin:4px 0 0;font-size:13px;color:var(--t2)}
+.alerta button{display:block;width:100%;border:0;border-top:.5px solid var(--sep);background:transparent;font:inherit;
+font-size:17px;padding:12px;cursor:pointer}
+.alerta-si{color:var(--rojo);font-weight:600}.alerta-no{color:var(--acc)}
+.boton-archivo{position:relative;flex:none;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;
+background:rgba(10,132,255,.16);color:var(--acc);font-size:15px;font-weight:600;cursor:pointer;max-width:58%;
+transition:background .15s}
+.boton-archivo:hover{background:rgba(10,132,255,.26)}
+.boton-archivo input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.boton-archivo span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.boton-archivo.lleno{background:rgba(48,209,88,.16);color:var(--verde)}
+.ba-icono{font-size:15px}
+.grupo>.fila-mini{padding:0 14px 10px;border-top:0;text-align:right}
+.enlace{background:none;border:0;color:var(--acc);font:inherit;font-size:13px;cursor:pointer;padding:0}
+#tt-extra>.fila,#tt-extra>.bloque{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;
+border-top:.5px solid var(--sep);font-size:15px}
+#tt-extra>.bloque{flex-direction:column;align-items:stretch;gap:6px}
+#tt-extra input:not([type=checkbox]){font:inherit;font-size:15px;color:var(--t1);border:0;outline:none;background:var(--s3);
+border-radius:10px;padding:9px 11px}
+#tt-extra select{font:inherit;font-size:15px;color:var(--t2);background:transparent;border:0;appearance:none;-webkit-appearance:none;
+text-align:right;max-width:60%}
 .mas-version{margin-top:12px;max-width:200px}.mas-version .accion{flex-direction:row;gap:8px;padding:11px 16px}
 .mas-version .accion span{font-size:18px}
 </style>"""
+
+
+JS_BORRAR = """<div class=alerta-fondo id=alerta hidden><div class=alerta role=alertdialog aria-modal=true>
+<div class=alerta-txt><b id=alerta-titulo></b><p id=alerta-msg></p></div>
+<button class=alerta-si id=alerta-si>Borrar</button><button class=alerta-no id=alerta-no>Cancelar</button></div></div>
+<script>
+function preguntar(titulo, msg) {
+  const a = document.getElementById("alerta");
+  document.getElementById("alerta-titulo").textContent = titulo;
+  document.getElementById("alerta-msg").textContent = msg;
+  a.hidden = false;
+  requestAnimationFrame(() => a.classList.add("visible"));
+  return new Promise((ok) => {
+    const fin = (v) => { a.classList.remove("visible"); setTimeout(() => a.hidden = true, 180); ok(v); };
+    document.getElementById("alerta-si").onclick = () => fin(true);
+    document.getElementById("alerta-no").onclick = () => fin(false);
+    a.onclick = (e) => { if (e.target === a) fin(false); };
+    document.getElementById("alerta-no").focus();
+  });
+}
+async function pedirBorrar(el) {
+  const que = el.dataset.que || "esto";
+  if (!await preguntar(`¿Seguro que quieres borrar ${que}?`, "Se borrará para siempre. No se puede deshacer.")) return;
+  const tile = el.closest(".tile");
+  if (tile) tile.classList.add("borrando");
+  try {
+    const d = await (await fetch(el.dataset.borrar, {method: "POST"})).json();
+    if (!d.ok) throw new Error(d.error || "No se pudo borrar");
+    if (el.dataset.ir) location.href = el.dataset.ir; else location.reload();
+  } catch (e) { if (tile) tile.classList.remove("borrando"); alert(e.message); }
+}
+document.addEventListener("click", (e) => {
+  const el = e.target.closest("[data-borrar]");
+  if (!el) return;
+  e.preventDefault(); e.stopPropagation();
+  pedirBorrar(el);
+}, true);
+document.addEventListener("keydown", (e) => {
+  const el = e.target.closest && e.target.closest("[data-borrar]");
+  if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pedirBorrar(el); }
+});
+</script>"""
 
 
 def _pagina_ios(cuerpo, titulo):
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>{html.escape(titulo)}</title>{ESTILO_IOS}</head><body>{cuerpo}</body></html>"""
+<title>{html.escape(titulo)}</title>{ESTILO_IOS}</head><body>{cuerpo}{JS_BORRAR}</body></html>"""
+
+
+PAPELERA_SVG = ("<svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2'"
+                " stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M3 6h18M8 6V4h8v2"
+                "M19 6l-1 14H6L5 6M10 11v6M14 11v6'/></svg>")
+
+
+def _papelera(url, que, ir=""):
+    return (f"<span class=papelera role=button tabindex=0 aria-label='Borrar' title='Borrar' data-borrar='{url}' "
+            f"data-que='{html.escape(que, quote=True)}' data-ir='{ir}'>{PAPELERA_SVG}</span>")
 
 
 SUFIJOS = (("-editado", "editado"), ("-otro", "otro estilo"), ("-tiktok", "subida a TikTok"))
@@ -409,14 +577,15 @@ def _tile(c, res, p, en_carpeta=False):
     if res is None and p and p.get("fin") and p.get("ok"):
         return (f"<a class='tile guardando' href='{enlace}' style='--p:100'><div class=thumb><div class=anillo>"
                 f"<span class=pct>✓</span></div></div>{nom}<div class=tsub>Guardando…</div></a>")
+    borrar = _papelera(f"/videoclip/borrar/{c}", "este vídeo")
     if res is None and p and p.get("fin"):
-        return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️</div>{nom}"
+        return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️{borrar}</div>{nom}"
                 f"<div class='tsub rojo'>{html.escape(p.get('texto', 'Falló'))}</div></a>")
     if res is None:
         return (f"<a class='tile haciendo' href='{enlace}' data-c='{c}' style='--p:3'><div class=thumb><div class=anillo>"
                 f"<span class=pct>…</span></div></div>{nom}<div class=tsub>Creándose…</div></a>")
     if not res.get("ok"):
-        return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️</div>{nom}"
+        return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️{borrar}</div>{nom}"
                 f"<div class='tsub rojo'>No se pudo crear</div></a>")
     de = res.get("video_de") or c
     tt = res.get("tiktok") or {}
@@ -424,7 +593,8 @@ def _tile(c, res, p, en_carpeta=False):
         f"<span class=marca>{html.escape(tipo)}</span>" if tipo else "")
     sub = ESCENARIOS.get(res.get("escena"), "").split(" ", 1)[-1] or "Listo"
     return (f"<a class=tile href='{enlace}'><div class=thumb><img loading=lazy alt='' "
-            f"src='/videoclip/archivo/{de}/miniatura.jpg'>{marca}</div>{nom}<div class=tsub>{html.escape(sub)}</div></a>")
+            f"src='/videoclip/archivo/{de}/miniatura.jpg'>{marca}{borrar}</div>{nom}"
+            f"<div class=tsub>{html.escape(sub)}</div></a>")
 
 
 def _agrupar(lista, progresos):
@@ -469,7 +639,8 @@ def _tile_carpeta(clave, nombre, items, progresos):
                 f"<div class='thumb mosaico'>{fotos}</div><span class=cuenta>{n}</span>"
                 f"<div class=tname>📁 {html.escape(nombre)}</div>"
                 f"<div class=tsub>Creando una versión… <span class=pct>{pct:.0f}%</span></div></a>")
-    return (f"<a class='tile carpeta' href='/videoclip/c/{clave}'><div class='thumb mosaico'>{fotos}</div>"
+    borrar = _papelera(f"/videoclip/borrar-carpeta/{clave}", f"la carpeta «{nombre}» y sus {n} vídeos")
+    return (f"<a class='tile carpeta' href='/videoclip/c/{clave}'><div class='thumb mosaico'>{fotos}{borrar}</div>"
             f"<span class=cuenta>{n}</span><div class=tname>📁 {html.escape(nombre)}</div>"
             f"<div class=tsub>{n} vídeos</div></a>")
 
@@ -497,6 +668,34 @@ if (enCurso.length) setInterval(async () => {
 if (document.querySelector(".tile.guardando")) setTimeout(() => location.reload(), 12000);
 setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);
 </script>"""
+
+
+@bp.route("/videoclip/borrar/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def borrar(carpeta):
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return jsonify(ok=False, error="No válido"), 400
+    try:
+        _borrar([carpeta])
+    except Exception as e:  # noqa: BLE001
+        return jsonify(ok=False, error=str(e))
+    return jsonify(ok=True)
+
+
+@bp.route("/videoclip/borrar-carpeta/<clave>", methods=["POST"])
+@comun.requiere_login
+def borrar_carpeta(clave):
+    if not re.fullmatch(r"[\w.-]+", clave):
+        return jsonify(ok=False, error="No válido"), 400
+    try:
+        progresos = _progresos()
+        grupo = next((g for g in _agrupar(_canciones(200), progresos) if g[0] == clave), None)
+        if not grupo:
+            return jsonify(ok=False, error="No encuentro esa carpeta")
+        _borrar([c for c, _ in grupo[2]])
+    except Exception as e:  # noqa: BLE001
+        return jsonify(ok=False, error=str(e))
+    return jsonify(ok=True)
 
 
 @bp.route("/videoclip/c/<clave>")
@@ -621,6 +820,8 @@ src='/videoclip/archivo/{de}/video.mp4'></video>
   <a class=fila href='/videoclip/archivo/{de}/letra.srt?descargar=1'><span>Subtítulos (.srt)</span><span class=t3>›</span></a>
   <a class=fila href='/videoclip/archivo/{carpeta}/descripcion.txt'><span>Texto del post</span><span class=t3>›</span></a>
 </div>
+<div class=grupo><span class='fila rojo borrar-fila' role=button tabindex=0 data-borrar='/videoclip/borrar/{carpeta}'
+  data-que='este vídeo' data-ir='{volver}'><span>Borrar vídeo</span>{PAPELERA_SVG}</span></div>
 </section>
 </div>"""
     return _pagina_ios(f"""{toast}<nav class=nav><a href="{volver}" class=atras>{html.escape(texto_volver[:28])}</a>
@@ -645,10 +846,14 @@ def inicio():
             if len(datos_audio) > 50 * 1024 * 1024:
                 raise RuntimeError("El audio pesa más de 50 MB: sube solo el trozo que quieras.")
             f = request.form
+            letra_txt = f.get("letra", "").strip()
+            archivo_letra = request.files.get("letra_archivo")
+            if archivo_letra and archivo_letra.filename:
+                letra_txt = _leer_letra(archivo_letra.read(), archivo_letra.filename) or letra_txt
             cfg = {
                 "archivo": audio.filename,
                 "titulo": f.get("titulo", "").strip() or os.path.splitext(audio.filename)[0],
-                "letra": f.get("letra", "").strip(),
+                "letra": letra_txt,
                 "descripcion": f.get("descripcion", "").strip(),
                 "hashtags": f.get("hashtags", "").strip(),
                 "inicio": float(f.get("inicio") or 0), "duracion": float(f.get("duracion") or 0),
@@ -752,25 +957,31 @@ def inicio():
       <label class=fila><span>Letra animada</span><select name=letra_animada>{animaciones}</select></label>
     </div>
     <div class=grupo>
-      <label class=bloque><span>Tu letra <small class=t3>(opcional · si la pegas sale sin faltas)</small></span>
-        <textarea name=letra rows=4 placeholder="Una frase por línea"></textarea></label>
-      <div class=fila><span>Trozo de la canción</span>
-        <span class=doble><input name=inicio inputmode=decimal placeholder="desde 0 s">
+      <div class=fila><span>Trozo de la canción <small class=t3>(segundos)</small></span>
+        <span class=doble><input name=inicio inputmode=decimal placeholder="desde 0">
         <input name=duracion inputmode=decimal placeholder="toda"></span></div>
-      <label class=fila><span>Texto de arriba</span><input name=titulo placeholder="el nombre del archivo"></label>
+      <label class=fila><span>Texto de arriba</span><input name=titulo id=titulo placeholder="nombre de la canción"></label>
+      <div class=fila><span>Letra <small class=t3>(si la subes, sale exacta)</small></span>
+        <label class=boton-archivo><input type=file name=letra_archivo id=letra-archivo accept=".txt,.srt,.lrc,.vtt,text/plain">
+          <span class=ba-icono>📄</span><span id=letra-nombre>Subir letra</span></label></div>
+      <div class=fila-mini><button type=button class=enlace id=escribir-letra>o escríbela aquí</button></div>
+      <label class=bloque id=caja-letra hidden><textarea name=letra rows=4 placeholder="Una frase por línea"></textarea></label>
     </div>
     <div class=grupo>
       <label class=fila><span>Subir a TikTok al terminar</span>
-        <input type=checkbox class=interruptor name=publicar value=1 {'checked' if aj['publicar'] else ''}></label>
-      <label class=fila><span>Quién lo ve</span><select name=privacidad>{privacidades}</select></label>
-      <label class=fila><span>Cómo</span><select name=modo>{opc('directo', 'Publicar directamente', aj['modo'])}
-        {opc('borrador', 'A borradores', aj['modo'])}</select></label>
-      <label class=bloque><span>Texto del post</span><input name=descripcion placeholder="Nuevo tema 🔥"></label>
-      <label class=bloque><span>Hashtags</span><input name=hashtags value="{html.escape(aj['hashtags'])}"></label>
+        <input type=checkbox class=interruptor name=publicar value=1 id=publicar {'checked' if aj['publicar'] else ''}></label>
+      <div id=tt-extra {'' if aj['publicar'] else 'hidden'}>
+        <label class=fila><span>Quién lo ve</span><select name=privacidad>{privacidades}</select></label>
+        <label class=fila><span>Cómo</span><select name=modo>{opc('directo', 'Publicar directamente', aj['modo'])}
+          {opc('borrador', 'A borradores', aj['modo'])}</select></label>
+        <label class=bloque><span>Texto del post</span><input name=descripcion placeholder="Nuevo tema 🔥"></label>
+        <label class=bloque><span>Hashtags</span><input name=hashtags value="{html.escape(aj['hashtags'])}"></label>
+      </div>
     </div>
     <div class=grupo>
-      <label class=bloque><span>Tus clips o fotos <small class=t3>(escenario de clips)</small></span>
-        <input type=file name=clips accept="video/*,image/*" multiple></label>
+      <div class=fila><span>Tus clips o fotos <small class=t3>(opcional)</small></span>
+        <label class=boton-archivo><input type=file name=clips id=clips accept="video/*,image/*" multiple>
+          <span class=ba-icono>🎞️</span><span id=clips-nombre>Elegir</span></label></div>
       <label class=fila><span>Temática</span><select name=tematica>{tematicas}</select></label>
       <label class=fila><span>Filtro</span><select name=filtro>{filtros}</select></label>
     </div>
@@ -781,11 +992,30 @@ def inicio():
 <script>
 const $ = (id) => document.getElementById(id);
 const audio = $("audio");
+let tituloTocado = false;
+$("titulo").addEventListener("input", () => {{ tituloTocado = true; }});
 audio.addEventListener("change", () => {{
   const f = audio.files[0];
   $("nombre-audio").textContent = f ? f.name : "Elige tu canción";
   $("sub-audio").textContent = f ? (f.size / 1048576).toFixed(1) + " MB · listo para crear" : "mp3, wav, m4a…";
   $("crear").disabled = !f;
+  if (f && !tituloTocado) $("titulo").value = f.name.replace(/\\.[^.]+$/, "");  // sin .mp3 / .wav
+}});
+$("publicar").addEventListener("change", (e) => {{ $("tt-extra").hidden = !e.target.checked; }});
+$("escribir-letra").addEventListener("click", () => {{
+  const c = $("caja-letra"); c.hidden = !c.hidden;
+  $("escribir-letra").textContent = c.hidden ? "o escríbela aquí" : "ocultar";
+  if (!c.hidden) c.querySelector("textarea").focus();
+}});
+$("letra-archivo").addEventListener("change", (e) => {{
+  const f = e.target.files[0];
+  $("letra-nombre").textContent = f ? f.name : "Subir letra";
+  e.target.closest(".boton-archivo").classList.toggle("lleno", !!f);
+}});
+$("clips").addEventListener("change", (e) => {{
+  const n = e.target.files.length;
+  $("clips-nombre").textContent = n ? `${{n}} archivo${{n > 1 ? "s" : ""}}` : "Elegir";
+  e.target.closest(".boton-archivo").classList.toggle("lleno", n > 0);
 }});
 $("compositor").addEventListener("submit", (e) => {{
   e.preventDefault();

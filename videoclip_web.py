@@ -402,7 +402,8 @@ background:var(--s1);color:var(--t1);font-size:14px;font-weight:600;border:0;fon
 .accion span{font-size:24px}.accion.azul{background:var(--acc)}
 .acciones form{margin:0}
 .seccion{color:var(--t2);font-size:13px;text-transform:uppercase;letter-spacing:.3px;margin:22px 4px 6px}
-.texto-letra{background:var(--s1);border-radius:14px;padding:14px;white-space:pre-wrap;font:15px/1.5 inherit;font-family:inherit;margin:0}
+.texto-letra{background:var(--s1);border-radius:14px;padding:14px;white-space:pre-wrap;font-family:inherit;font-size:15px;
+line-height:1.6;margin:0}
 .grupo .boton{width:100%;border:0;background:transparent;color:var(--acc);font:inherit;font-size:15px;padding:12px;cursor:pointer;
 border-top:.5px solid var(--sep)}
 .rojo{color:var(--rojo)}.verde{color:var(--verde)}
@@ -551,6 +552,15 @@ backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);text-align:center;
 .alerta button{display:block;width:100%;border:0;border-top:.5px solid var(--sep);background:transparent;font:inherit;
 font-size:17px;padding:12px;cursor:pointer}
 .alerta-si{color:var(--rojo);font-weight:600}.alerta-no{color:var(--acc)}
+.editor-letra{display:block;width:100%;min-height:200px;resize:none;border:1px solid transparent;color:var(--t1);
+outline:none;transition:border-color .2s;overflow:hidden}
+.editor-letra:focus{border-color:rgba(167,139,250,.55)}
+.ayuda-letra{font-size:13px;color:var(--t2);margin:8px 4px 0;line-height:1.45}
+.dos-botones{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.dos-botones .boton-archivo{max-width:none;padding:7px 12px;font-size:14px;color:#b9a2ff;background:rgba(139,92,246,.16)}
+.sincronizar{width:100%;border:0;background:transparent;color:#b9a2ff;font:inherit;font-size:15px;cursor:pointer;text-align:left}
+.sincronizar.activo{background:rgba(139,92,246,.18);color:#fff;font-weight:600}
+.sincronizar.activo .t3{color:#d8cbff}
 .boton-archivo{position:relative;flex:none;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;
 background:rgba(10,132,255,.16);color:var(--acc);font-size:15px;font-weight:600;cursor:pointer;max-width:58%;
 transition:background .15s}
@@ -634,6 +644,48 @@ if (matchMedia("(hover: hover)").matches) {
       t.style.setProperty("--x", (e.clientX - r.left) + "px"); t.style.setProperty("--y", (e.clientY - r.top) + "px"); }
   }, {passive: true});
 }
+</script>"""
+
+
+JS_LETRA = """<script>
+(() => {
+  const ed = document.getElementById("editor-letra");
+  if (!ed) return;
+  const limpio = (t) => t.split("\\n").map((l) => l.trim().replace(/\\s+/g, " ")).filter(Boolean).join("\\n");
+  const original = limpio(ed.value);
+  const crecer = () => { ed.style.height = "auto"; ed.style.height = ed.scrollHeight + 4 + "px"; };
+  const marcar = () => {
+    const cambiado = limpio(ed.value) !== original;
+    document.getElementById("sinc-estado").textContent = cambiado ? "cambios sin sincronizar" : "sin cambios";
+    document.getElementById("sincronizar").classList.toggle("activo", cambiado);
+    document.getElementById("estado-letra").textContent = cambiado ? "● cambios sin sincronizar" : "una frase por línea";
+    return cambiado;
+  };
+  ed.addEventListener("input", () => { crecer(); marcar(); });
+  crecer();
+  // subir un .srt / .txt / .lrc: se queda solo el texto y se pone en el editor
+  document.getElementById("subir-srt").addEventListener("change", async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    const texto = (await f.text()).replace(/\\r/g, "").split("\\n")
+      .map((l) => l.replace(/<[^>]+>/g, "").replace(/\\[\\d{1,2}:\\d{2}(?:[.:]\\d{1,3})?\\]/g, "").trim())
+      .filter((l) => l && !/^\\d+$/.test(l) && !l.includes("-->") && !/^WEBVTT/i.test(l) && !/^\\[[a-z]+:.*\\]$/i.test(l))
+      .join("\\n");
+    if (!texto) { alert("No he encontrado texto en ese archivo."); return; }
+    ed.value = texto; crecer(); marcar();
+    ed.scrollIntoView({behavior: "smooth", block: "center"});
+    e.target.value = "";
+  });
+  document.getElementById("form-letra").addEventListener("submit", (e) => {
+    if (!marcar()) {
+      e.preventDefault();
+      const s = document.getElementById("sinc-estado");
+      s.textContent = "no hay cambios: no hago nada"; setTimeout(marcar, 2500);
+      return;
+    }
+    const b = document.getElementById("sincronizar"); b.disabled = true;
+    document.getElementById("sinc-estado").textContent = "sincronizando…";
+  });
+})();
 </script>"""
 
 
@@ -918,7 +970,7 @@ src='/videoclip/archivo/{de}/video.mp4'></video>
 <section class=c-acciones>
 <div class=acciones>
   <a class='accion azul' href='/videoclip/archivo/{de}/video.mp4?descargar=1'><span>⬇️</span>Descargar</a>
-  <a class=accion href='/videoclip/editar/{carpeta}'><span>✏️</span>Editar letra</a>
+  <a class=accion href='/videoclip/editar/{carpeta}'><span>✏️</span>Editor de vídeo</a>
   <form method=post action='/videoclip/otro/{carpeta}'><input type=hidden name=escena value=sorpresa>
     <input type=hidden name=letra_animada value=sorpresa>
     <button class=accion><span>🎲</span>Otro estilo</button></form>
@@ -932,15 +984,25 @@ src='/videoclip/archivo/{de}/video.mp4'></video>
 </form>
 </section>
 <section class=c-letra>
-<p class=seccion>Letra <a class=editar-mini href='/videoclip/editar/{carpeta}'>Editar</a></p>
-<pre class=texto-letra>{html.escape(res.get('letra') or '—')}</pre>
+<p class=seccion>Letra <span class=editar-mini id=estado-letra>una frase por línea</span></p>
+<form id=form-letra method=post action='/videoclip/sincronizar/{carpeta}'>
+<textarea name=letra id=editor-letra class='texto-letra editor-letra' spellcheck=false
+  aria-label="Letra de la canción">{html.escape(res.get('letra') or '')}</textarea>
+</form>
+<p class=ayuda-letra>Corrige lo que quieras aquí y pulsa <b>🔄 Sincronizar letra</b>: se ajusta a tu voz y se crea
+el vídeo otra vez con el mismo estilo.</p>
 </section>
 <section class=c-archivos>
 <p class=seccion>Archivos</p>
 <div class=grupo>
-  <a class=fila href='/videoclip/archivo/{de}/letra.srt?descargar=1'><span>Subtítulos (.srt)</span><span class=t3>›</span></a>
+  <div class=fila><span>Subtítulos (.srt)</span><span class=dos-botones>
+    <a class=boton-archivo href='/videoclip/archivo/{de}/letra.srt?descargar=1'><span>⬇️</span><span>Descargar</span></a>
+    <label class=boton-archivo><input type=file id=subir-srt accept=".srt,.txt,.lrc,.vtt,text/plain">
+      <span>⬆️</span><span>Subir</span></label></span></div>
   <a class=fila href='/videoclip/archivo/{carpeta}/descripcion.txt'><span>Texto del post</span><span class=t3>›</span></a>
 </div>
+<div class=grupo><button type=submit form=form-letra class='fila sincronizar' id=sincronizar>
+  <span>🔄 Sincronizar letra</span><span class=t3 id=sinc-estado>sin cambios</span></button></div>
 <div class=grupo><span class='fila rojo borrar-fila' role=button tabindex=0 data-borrar='/videoclip/borrar/{carpeta}'
   data-que='este vídeo' data-ir='{volver}'><span>Borrar vídeo</span>{PAPELERA_SVG}</span></div>
 </section>
@@ -948,7 +1010,7 @@ src='/videoclip/archivo/{de}/video.mp4'></video>
     return _pagina_ios(f"""{toast}<nav class=nav><a href="{volver}" class=atras>{html.escape(texto_volver[:28])}</a>
 <span></span></nav>
 <main class=detalle>{cuerpo}</main>
-<script>setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);</script>""", nombre)
+<script>setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);</script>{JS_LETRA}""", nombre)
 
 
 @bp.route("/videoclip", methods=["GET", "POST"])
@@ -1336,6 +1398,56 @@ def editor(carpeta):
              "escenarios": ESCENARIOS, "letras": {k: v for k, v in LETRAS.items() if k != "aleatorio"}}
     pagina = open(EDITOR_HTML, encoding="utf-8").read()
     return pagina.replace("__DATOS__", json.dumps(datos, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def _mod_letra():
+    """El mismo código que usa GitHub para alinear la letra con la voz (videoclip/letra.py)."""
+    import sys
+    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "videoclip")
+    if ruta not in sys.path:
+        sys.path.insert(0, ruta)
+    import letra as mod_letra
+    return mod_letra
+
+
+def _texto_limpio(t):
+    return "\n".join(re.sub(r"\s+", " ", l).strip() for l in str(t).splitlines() if l.strip())
+
+
+@bp.route("/videoclip/sincronizar/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def sincronizar(carpeta):
+    """Ajusta la letra escrita a mano a los tiempos de la voz y vuelve a crear el vídeo (si hay cambios)."""
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return "No", 404
+    nueva = _texto_limpio(request.form.get("letra", ""))[:20000]
+    volver = f"/videoclip/v/{carpeta}"
+    try:
+        res = _resultado(carpeta) or {}
+        de = res.get("video_de") or carpeta
+        actual = _letra_de(de)
+        antes = _texto_limpio("\n".join(" ".join(w["texto"] for w in l) for l in actual))
+        if not nueva:
+            raise ValueError("La letra está vacía.")
+        if nueva == antes or nueva == _texto_limpio(res.get("letra", "")):
+            session["vc_aviso"] = "No hay cambios en la letra: no he hecho nada."
+            return redirect(volver)
+        mod = _mod_letra()
+        palabras = [mod.Palabra(w["texto"], float(w["inicio"]), float(w["fin"])) for l in actual for w in l]
+        duracion = float(res.get("duracion") or (palabras[-1].fin + 1 if palabras else 30))
+        lineas = mod.alinear_con_letra(nueva, palabras, duracion)
+        semilla = res.get("semilla") or sum(map(ord, f"datos/canciones/{carpeta}"))
+        escena = res.get("escena") or "sorpresa"
+        nombre = _variante(carpeta, {
+            "escena": escena, "estilo": "musica" if escena == "visualizador" else "estetico",
+            "letra_animada": res.get("letra_animada") or "mezcla", "semilla": semilla, "reusar_letra": True,
+            "letra": nueva, "publicar": False, "solo_publicar": False},
+            "editado", {"letra.json": json.dumps(mod.a_json(lineas), ensure_ascii=False, indent=1).encode()})
+        session["vc_aviso"] = "🔄 Letra sincronizada: se está creando el vídeo nuevo."
+        return redirect(f"/videoclip/v/{nombre}")
+    except Exception as e:  # noqa: BLE001
+        session["vc_error"] = f"No pude sincronizar: {e}"
+        return redirect(volver)
 
 
 @bp.route("/videoclip/editar/<carpeta>", methods=["POST"])

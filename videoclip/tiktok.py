@@ -10,7 +10,6 @@ Modos:
   "borrador" -> lo manda a tu bandeja de TikTok y tú le das a publicar desde el móvil (permiso video.upload).
                En este modo TikTok no deja poner el texto: pégalo tú (se guarda en descripcion.txt).
 """
-import math
 import os
 import time
 

@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlencode
 
 import requests
-from flask import Blueprint, Response, redirect, request, session, url_for
+from flask import Blueprint, Response, request, session
 
 import almacen
 import comun
@@ -29,10 +29,14 @@ TT_KEY = os.environ.get("TIKTOK_CLIENT_KEY", "")
 TT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "")
 PALETAS = ["neon", "atardecer", "oceano", "fuego", "verde", "rosa"]
 TEMATICAS = ["chica aesthetic", "noche y ciudad", "verano y playa", "romántico", "triste"]
+LETRAS = {"chat": "💬 Chat de móvil (mensajes)", "pantalla": "🔠 Pantalla completa (palabra a palabra)",
+          "camara": "🎥 La cámara viaja entre frases", "aleatorio": "🎲 Una distinta cada vez",
+          "clasica": "Subtítulos normales"}
 FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "Frío / noche", "bn": "Blanco y negro"}
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
-               "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido"}
+               "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido",
+               "letra_animada": "chat"}
 
 
 # --- GitHub ------------------------------------------------------------------
@@ -162,6 +166,7 @@ def inicio():
                 "tematica": f.get("tematica_libre", "").strip() or (
                     f.get("tematica") if f.get("tematica") in TEMATICAS else "chica aesthetic"),
                 "filtro": f.get("filtro") if f.get("filtro") in FILTROS else "calido",
+                "letra_animada": f.get("letra_animada") if f.get("letra_animada") in LETRAS else "chat",
                 "idioma": "es", "modelo": "large-v3", "separar_voz": True,
                 "publicar": f.get("publicar") == "1",
                 "modo": "borrador" if f.get("modo") == "borrador" else "directo",
@@ -169,7 +174,7 @@ def inicio():
                     "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY")
                 else "PUBLIC_TO_EVERYONE",
             }
-            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo", "estilo", "tematica", "filtro")})
+            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo", "estilo", "tematica", "filtro", "letra_animada")})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -212,6 +217,7 @@ def inicio():
     paletas = "".join(opc(p, p.capitalize(), aj["paleta"]) for p in PALETAS)
     tematicas = "".join(opc(t, t.capitalize(), aj["tematica"]) for t in TEMATICAS)
     filtros = "".join(opc(k, v, aj["filtro"]) for k, v in FILTROS.items())
+    animaciones = "".join(opc(k, v, aj["letra_animada"]) for k, v in LETRAS.items())
     libre = "" if aj["tematica"] in TEMATICAS else aj["tematica"]
     cuerpo = f"""<p class=ok>{html.escape(aviso)}</p><p class=err>{html.escape(error)}</p>
 <form method=post enctype=multipart/form-data class=card>
@@ -219,6 +225,7 @@ def inicio():
 <label>Trozo de la canción (mp3, wav, m4a…)<input type=file name=audio accept="audio/*,video/*" required></label>
 <label>Estilo<select name=estilo>{opc('estetico', '✨ Aesthetic tipo Pinterest (clips de chicas, ambiente)', aj['estilo'])}
 {opc('musica', '🎵 Visualizador de música', aj['estilo'])}</select></label>
+<label>Cómo se mueve la letra<select name=letra_animada>{animaciones}</select></label>
 <div class=dos><label>Temática de los clips<select name=tematica>{tematicas}</select></label>
 <label>Filtro<select name=filtro>{filtros}</select></label></div>
 <label>…o escribe tu temática en inglés (opcional)<input name=tematica_libre value="{html.escape(libre)}"

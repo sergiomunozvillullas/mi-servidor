@@ -13,10 +13,11 @@ import subprocess
 
 import numpy as np
 import requests
+import letras
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 W, H = 1080, 1920
-MARGEN = 1.12                 # los clips se cargan un 12 % más grandes para poder hacer zoom
+MARGEN = 1.2                  # los clips se cargan un 20 % más grandes para poder hacer zoom y mover la cámara
 GW, GH = int(W * MARGEN) // 2 * 2, int(H * MARGEN) // 2 * 2
 SUB_Y = 1330
 MAX_ANCHO_TEXTO = 900
@@ -190,7 +191,8 @@ class Fuente:
 
 
 class Estetico:
-    def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0):
+    def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
+                 modo_letra="clasica"):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -200,6 +202,10 @@ class Estetico:
         self.f_tit = _fuente(40)
         self.filtro = filtro
         self._sombra_k = None
+        acento = {"calido": (232, 112, 140), "suave": (214, 120, 190), "noche": (90, 150, 255),
+                  "bn": (150, 150, 150)}.get(filtro, (232, 112, 140))
+        self.anim = letras.crear(modo_letra, lineas, titulo=titulo, acento=acento, minusculas=minusculas,
+                                 semilla=semilla)
         self.tabla = tabla_filtro(filtro)
         self.puntos = cortes(analisis)
         # asignar un clip a cada escena (sin repetir seguidos)
@@ -223,13 +229,20 @@ class Estetico:
 
     # --- imagen ---------------------------------------------------------------------
 
-    def _encuadre(self, img, progreso, golpe, direccion):
-        """Zoom lento (Ken Burns) + pequeño empujón en cada beat."""
+    def _encuadre(self, img, progreso, golpe, direccion, extra=None):
+        """Zoom lento (Ken Burns) + empujón en cada beat; en modo cámara, el fondo sigue a la cámara."""
         z = 1 + 0.07 * progreso + 0.025 * golpe
-        z = min(z, MARGEN - 0.001)
+        if extra:
+            z *= max(0.9, min(1.25, extra[2]))
+        z = max(1.0, min(z, MARGEN - 0.001))
         cw, ch = GW / z, GH / z
-        dx = (GW - cw) / 2 + direccion * (GW - cw) / 2 * (progreso - 0.5)
-        dy = (GH - ch) / 2
+        libre_x, libre_y = (GW - cw) / 2, (GH - ch) / 2
+        if extra:
+            dx = libre_x + max(-libre_x, min(libre_x, extra[0]))
+            dy = libre_y + max(-libre_y, min(libre_y, extra[1]))
+        else:
+            dx = libre_x + direccion * libre_x * (progreso - 0.5)
+            dy = libre_y
         return img.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
 
     def _color(self, img, i):
@@ -334,13 +347,19 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
         try:
             for i in range(f_ini, f_fin):
                 prog = (i - f_ini) / max(1, f_fin - f_ini)
-                img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion)
+                extra = est.anim.fondo(i / fps, ini) if est.anim else None
+                img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
                 img = est._color(img, i)
                 desde_corte = i - f_ini
                 if n > 0 and desde_corte < 4:  # destello suave en cada corte
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
-                est._titulo(img)
-                est._subtitulos(img, i / fps)
+                if est.anim:
+                    img = est.anim.dibujar(img, i / fps, analisis.golpe[i])
+                    if not isinstance(est.anim, letras.Chat):
+                        est._titulo(img)
+                else:
+                    est._titulo(img)
+                    est._subtitulos(img, i / fps)
                 if i < 8:
                     img = Image.blend(Image.new("RGB", (W, H)), img, i / 8)
                 proc.stdin.write(img.tobytes())

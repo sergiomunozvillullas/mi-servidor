@@ -8,7 +8,6 @@ import subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-from audio import BANDAS
 
 W, H = 1080, 1920
 CX, CY = W // 2, 780          # centro del círculo

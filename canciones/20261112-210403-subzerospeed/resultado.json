@@ -1,0 +1,8 @@
+{
+  "empezado": "2026-11-12T21:05:49+00:00",
+  "ok": false,
+  "duracion": 50.0,
+  "bpm": 117.5,
+  "error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+  "terminado": "2026-11-12T21:07:22+00:00"
+}

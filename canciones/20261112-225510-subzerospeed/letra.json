@@ -1,0 +1,336 @@
+[
+ [
+  {
+   "texto": "Tu",
+   "inicio": 0.0,
+   "fin": 0.05
+  },
+  {
+   "texto": "tu",
+   "inicio": 0.05,
+   "fin": 0.1
+  },
+  {
+   "texto": "tus,",
+   "inicio": 0.0,
+   "fin": 0.14
+  },
+  {
+   "texto": "ChromeHearts",
+   "inicio": 0.26,
+   "fin": 1.78
+  },
+  {
+   "texto": "me",
+   "inicio": 1.78,
+   "fin": 2.0
+  },
+  {
+   "texto": "las",
+   "inicio": 2.0,
+   "fin": 2.12
+  }
+ ],
+ [
+  {
+   "texto": "paso",
+   "inicio": 2.12,
+   "fin": 2.56
+  },
+  {
+   "texto": "por",
+   "inicio": 2.56,
+   "fin": 2.94
+  },
+  {
+   "texto": "los",
+   "inicio": 2.94,
+   "fin": 3.14
+  },
+  {
+   "texto": "huevos",
+   "inicio": 3.14,
+   "fin": 3.46
+  }
+ ],
+ [
+  {
+   "texto": "tiene-",
+   "inicio": 3.46,
+   "fin": 3.78
+  },
+  {
+   "texto": "tiene",
+   "inicio": 3.78,
+   "fin": 4.06
+  },
+  {
+   "texto": "pelo",
+   "inicio": 4.06,
+   "fin": 4.36
+  },
+  {
+   "texto": "rosa",
+   "inicio": 4.36,
+   "fin": 4.82
+  },
+  {
+   "texto": "como",
+   "inicio": 4.82,
+   "fin": 5.02
+  },
+  {
+   "texto": "sakura",
+   "inicio": 5.02,
+   "fin": 5.87
+  }
+ ],
+ [
+  {
+   "texto": "Yo",
+   "inicio": 5.87,
+   "fin": 6.72
+  },
+  {
+   "texto": "una",
+   "inicio": 6.72,
+   "fin": 6.74
+  },
+  {
+   "texto": "cicatriz",
+   "inicio": 6.74,
+   "fin": 7.4
+  },
+  {
+   "texto": "que",
+   "inicio": 7.4,
+   "fin": 7.66
+  },
+  {
+   "texto": "no",
+   "inicio": 7.66,
+   "fin": 7.84
+  },
+  {
+   "texto": "se",
+   "inicio": 7.84,
+   "fin": 8.0
+  },
+  {
+   "texto": "cura",
+   "inicio": 8.0,
+   "fin": 8.92
+  }
+ ],
+ [
+  {
+   "texto": "De",
+   "inicio": 8.92,
+   "fin": 9.32
+  },
+  {
+   "texto": "pensarte",
+   "inicio": 9.32,
+   "fin": 9.82
+  },
+  {
+   "texto": "me",
+   "inicio": 9.82,
+   "fin": 10.04
+  },
+  {
+   "texto": "lleva",
+   "inicio": 10.04,
+   "fin": 10.34
+  },
+  {
+   "texto": "la",
+   "inicio": 10.34,
+   "fin": 10.54
+  },
+  {
+   "texto": "locura",
+   "inicio": 10.54,
+   "fin": 11.6
+  }
+ ],
+ [
+  {
+   "texto": "Si",
+   "inicio": 11.6,
+   "fin": 12.06
+  },
+  {
+   "texto": "vas",
+   "inicio": 12.06,
+   "fin": 12.28
+  },
+  {
+   "texto": "a",
+   "inicio": 12.28,
+   "fin": 12.46
+  },
+  {
+   "texto": "jugar",
+   "inicio": 12.46,
+   "fin": 12.72
+  },
+  {
+   "texto": "conmigo",
+   "inicio": 12.72,
+   "fin": 13.24
+  },
+  {
+   "texto": "procura...",
+   "inicio": 13.24,
+   "fin": 13.84
+  }
+ ],
+ [
+  {
+   "texto": "Que",
+   "inicio": 14.44,
+   "fin": 14.6
+  },
+  {
+   "texto": "no",
+   "inicio": 14.6,
+   "fin": 14.78
+  },
+  {
+   "texto": "entere",
+   "inicio": 14.78,
+   "fin": 15.48
+  },
+  {
+   "texto": "de",
+   "inicio": 15.48,
+   "fin": 15.68
+  },
+  {
+   "texto": "tus",
+   "inicio": 15.68,
+   "fin": 16.0
+  },
+  {
+   "texto": "aventuras",
+   "inicio": 16.0,
+   "fin": 16.74
+  }
+ ],
+ [
+  {
+   "texto": "Tengo",
+   "inicio": 16.86,
+   "fin": 17.26
+  },
+  {
+   "texto": "otra",
+   "inicio": 17.26,
+   "fin": 17.62
+  },
+  {
+   "texto": "shawty",
+   "inicio": 17.62,
+   "fin": 18.02
+  },
+  {
+   "texto": "que",
+   "inicio": 18.02,
+   "fin": 18.16
+  },
+  {
+   "texto": "la",
+   "inicio": 18.16,
+   "fin": 18.36
+  },
+  {
+   "texto": "uso",
+   "inicio": 18.36,
+   "fin": 18.6
+  },
+  {
+   "texto": "de",
+   "inicio": 18.6,
+   "fin": 18.86
+  }
+ ],
+ [
+  {
+   "texto": "armadura",
+   "inicio": 18.86,
+   "fin": 19.32
+  }
+ ],
+ [
+  {
+   "texto": "Y-y",
+   "inicio": 19.32,
+   "fin": 19.78
+  },
+  {
+   "texto": "no-no",
+   "inicio": 19.78,
+   "fin": 20.24
+  },
+  {
+   "texto": "te",
+   "inicio": 20.24,
+   "fin": 20.36
+  },
+  {
+   "texto": "enfades,",
+   "inicio": 20.36,
+   "fin": 20.78
+  },
+  {
+   "texto": "no",
+   "inicio": 20.84,
+   "fin": 21.06
+  },
+  {
+   "texto": "seas",
+   "inicio": 21.06,
+   "fin": 21.4
+  }
+ ],
+ [
+  {
+   "texto": "insegura",
+   "inicio": 21.4,
+   "fin": 22.44
+  }
+ ],
+ [
+  {
+   "texto": "Estoy",
+   "inicio": 22.44,
+   "fin": 22.86
+  },
+  {
+   "texto": "haciendo",
+   "inicio": 22.86,
+   "fin": 23.4
+  },
+  {
+   "texto": "lo",
+   "inicio": 23.4,
+   "fin": 23.76
+  },
+  {
+   "texto": "que",
+   "inicio": 23.76,
+   "fin": 24.02
+  },
+  {
+   "texto": "tanto",
+   "inicio": 24.02,
+   "fin": 24.36
+  },
+  {
+   "texto": "juras",
+   "inicio": 24.36,
+   "fin": 25.76
+  }
+ ]
+]

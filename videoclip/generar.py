@@ -200,7 +200,7 @@ def main(carpeta):
                 lista = imagenes.crear(lineas, a.duracion, dir_img, cfg.get("titulo", ""), semilla)
             if not lista:
                 raise RuntimeError("No se pudo crear ninguna imagen de la letra.")
-            resultado["escenas"] = [{"texto": e["texto"], "prompt": e["prompt"]} for e in lista]
+            resultado["escenas"] = [{"texto": e["texto"], "prompt": e["prompt"], "ia": e.get("ia", "")} for e in lista]
             estetico.renderizar(a, lineas, clip, video, [os.path.join(dir_img, e["imagen"]) for e in lista],
                                 titulo=cfg.get("titulo", ""), filtro=cfg.get("filtro", "calido"),
                                 minusculas=cfg.get("minusculas", True),

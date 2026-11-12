@@ -2,12 +2,17 @@
 
 1. Junta la letra en escenas de unos segundos.
 2. Una IA de texto convierte cada frase en la descripción de una imagen (en inglés, que las IAs de imagen
-   entienden mejor): «En mi hombro un hada y un cuervo» → «silhouette of a person with a fairy on one shoulder
-   and a crow on the other…».
-3. Una IA de imagen la dibuja (Pollinations/Flux: gratis y sin clave). Si no responde, se usa SD-Turbo en el
-   propio ordenador de GitHub (más lento y algo peor, pero nunca falla por internet).
+   entienden mejor): «En mi hombro un hada y un cuervo» → «a dark silhouette of a singer with a glowing fairy
+   on one shoulder and a black crow on the other…».
+      · Con HF_TOKEN (Hugging Face, gratis): una IA grande (Qwen 72B) por internet.
+      · Sin clave: una IA pequeña (Qwen 2.5 1.5B) que corre en el propio ordenador de GitHub.
+3. Una IA de imagen la pinta:
+      · Con HF_TOKEN: FLUX.1-schnell (muy buena calidad, sin marca de agua, rápida).
+      · Sin clave: Pollinations (gratis, con esperas entre imagen e imagen; se recorta su marca de agua).
+      · Si nada responde: SD-Turbo en el propio ordenador de GitHub (más lento, pero nunca falla).
 Guarda las imágenes en <carpeta>/imagenes/ y la lista en escenas.json para reutilizarlas en otras versiones.
 """
+import importlib.util
 import json
 import os
 import re
@@ -21,19 +26,22 @@ import requests
 import progreso
 
 ESTILO = ("cinematic music video still, moody dreamy atmosphere, dramatic soft lighting, film grain, "
-          "rich colors, highly detailed, vertical 9:16 composition, no text, no letters, no watermark")
-PERSONAJE = "the same mysterious young singer, often seen as a dark silhouette or from behind"
-INSTRUCCIONES = (
-    "Eres director de arte de videoclips. Te paso la letra de una canción en español, frase a frase. "
-    "Para CADA frase escribe en INGLÉS la descripción de UNA imagen (máx. 35 palabras) que muestre de forma "
-    "literal y visual lo que dice la frase, como un plano de videoclip: quién aparece, qué objetos, dónde y "
-    f"con qué luz. El protagonista es siempre {PERSONAJE}. Si la frase es abstracta o emocional, usa una "
-    "metáfora visual clara. Nada de texto escrito en la imagen. Responde SOLO con un array JSON de strings, "
-    "uno por frase y en el mismo orden, sin explicaciones.")
+          "rich colors, highly detailed, vertical composition, no text, no letters, no watermark")
+PERSONAJE = "a mysterious young singer, often seen as a dark silhouette or from behind"
+SISTEMA = (
+    "You are the art director of a music video. You receive lines of a Spanish song. For each line, write ONE "
+    "image description in English (max 35 words) that shows LITERALLY and visually what the line says: who "
+    f"appears, which objects, where, and the light. The protagonist is always {PERSONAJE}. If the line is "
+    "slang, vulgar or abstract, use a tasteful, clear visual metaphor instead. Never put written text in the "
+    "image. Write only the description, nothing else.")
+EJEMPLO = ("En mi hombro un hada y un cuervo",
+           "a dark silhouette of a young singer seen from behind, a tiny glowing fairy sitting on the left shoulder "
+           "and a black crow perched on the right shoulder, misty night street, neon backlight")
+HF = "https://router.huggingface.co"
 CABECERAS = {"User-Agent": "mi-servidor-videoclip/1.0"}
 
 
-def escenas_de_letra(lineas, duracion, min_dur=2.6, max_escenas=14):
+def escenas_de_letra(lineas, duracion, min_dur=3.4, max_escenas=11):
     """Junta frases para que cada imagen dure al menos unos segundos."""
     escenas = []
     for l in lineas:
@@ -51,74 +59,153 @@ def escenas_de_letra(lineas, duracion, min_dur=2.6, max_escenas=14):
     return escenas
 
 
-def _json_lista(texto, n):
-    m = re.search(r"\[.*\]", texto or "", re.S)
-    if not m:
+# --------------------------------------------------------------------------------------------
+# 1) Descripciones
+# --------------------------------------------------------------------------------------------
+
+def _limpiar(texto):
+    texto = re.sub(r"^\s*(\d+[.)]|[-*•])\s*", "", (texto or "").strip().split("\n")[0])
+    return texto.strip(" \"'«»")[:400]
+
+
+def _desc_hf(escenas):
+    token = os.environ.get("HF_TOKEN")
+    if not token:
         return None
-    try:
-        lista = json.loads(m.group(0))
-    except ValueError:
-        return None
-    lista = [str(x).strip() for x in lista if str(x).strip()]
-    return lista if len(lista) >= n else None
+    lista = "\n".join(f"{i + 1}. {e['texto']}" for i, e in enumerate(escenas))
+    r = requests.post(f"{HF}/v1/chat/completions", timeout=120, headers={"Authorization": f"Bearer {token}"}, json={
+        "model": "Qwen/Qwen2.5-72B-Instruct", "max_tokens": 2000, "temperature": 0.4,
+        "messages": [{"role": "system", "content": SISTEMA + " Answer ONLY with a JSON array of strings, one per line."},
+                     {"role": "user", "content": f"1. {EJEMPLO[0]}"},
+                     {"role": "assistant", "content": json.dumps([EJEMPLO[1]])},
+                     {"role": "user", "content": lista}]})
+    contenido = r.json()["choices"][0]["message"]["content"]
+    m = re.search(r"\[.*\]", contenido, re.S)
+    lista = [_limpiar(x) for x in json.loads(m.group(0))] if m else []
+    return lista if len(lista) >= len(escenas) else None
+
+
+def _asegurar(*paquetes):
+    faltan = [p for p in paquetes if importlib.util.find_spec(p) is None]
+    if faltan:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", *faltan], check=True)
+
+
+def _desc_local(escenas):
+    """IA pequeña (Qwen 2.5, 1.5B) en el propio ordenador: tarda ~1-2 min, sin internet ni claves."""
+    _asegurar("transformers", "accelerate")
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+    torch.set_num_threads(os.cpu_count() or 4)
+    nombre = "Qwen/Qwen2.5-1.5B-Instruct"
+    tok = AutoTokenizer.from_pretrained(nombre)
+    modelo = AutoModelForCausalLM.from_pretrained(nombre, dtype=torch.float32)
+    salida = []
+    for i, e in enumerate(escenas):
+        progreso.informar(56 + 3 * i / len(escenas), f"Imaginando la escena {i + 1}…")
+        mensajes = [{"role": "system", "content": SISTEMA},
+                    {"role": "user", "content": EJEMPLO[0]}, {"role": "assistant", "content": EJEMPLO[1]},
+                    {"role": "user", "content": e["texto"].replace(" / ", ". ")}]
+        entrada = tok.apply_chat_template(mensajes, add_generation_prompt=True, return_tensors="pt",
+                                          return_dict=True)
+        largo = entrada["input_ids"].shape[1]
+        with torch.no_grad():
+            gen = modelo.generate(**entrada, max_new_tokens=70, do_sample=False, repetition_penalty=1.1,
+                                  pad_token_id=tok.eos_token_id)
+        salida.append(_limpiar(tok.decode(gen[0][largo:], skip_special_tokens=True)))
+    del modelo
+    return salida
 
 
 def pedir_descripciones(escenas, titulo=""):
-    """Pide a una IA de texto la descripción visual de cada escena. Si no hay IA, usa la frase tal cual."""
-    contenido = INSTRUCCIONES + (f"\n\nTítulo: {titulo}" if titulo else "") + "\n\nLetra:\n" + "\n".join(
-        f"{i + 1}. {e['texto']}" for i, e in enumerate(escenas))
-    intentos = [
-        lambda: requests.post("https://text.pollinations.ai/openai", timeout=120, headers=CABECERAS,
-                              json={"model": "openai", "messages": [{"role": "user", "content": contenido}],
-                                    "seed": 7}).json()["choices"][0]["message"]["content"],
-        lambda: requests.post("https://text.pollinations.ai/", timeout=120, headers=CABECERAS,
-                              json={"messages": [{"role": "user", "content": contenido}], "seed": 7}).text,
-        lambda: requests.get("https://text.pollinations.ai/" + urllib.parse.quote(contenido[:3500]),
-                             timeout=120, headers=CABECERAS).text,
-    ]
-    for n, pedir in enumerate(intentos, 1):
+    """Descripción visual de cada escena. Si ninguna IA responde, se usa la propia frase."""
+    for nombre, pedir in (("Hugging Face (Qwen 72B)", _desc_hf), ("Qwen 2.5 en local", _desc_local)):
         try:
-            lista = _json_lista(pedir(), len(escenas))
-            if lista:
-                print(f"[imagenes] Descripciones de la IA (intento {n}).", flush=True)
+            lista = pedir(escenas)
+            if lista and all(lista[:len(escenas)]):
+                print(f"[imagenes] Descripciones hechas con {nombre}.", flush=True)
                 return lista[:len(escenas)]
         except Exception as e:  # noqa: BLE001
-            print(f"[imagenes] La IA de texto no respondió (intento {n}): {e}", flush=True)
-        time.sleep(3)
+            print(f"[imagenes] {nombre} no pudo: {e}", flush=True)
     print("[imagenes] Uso la propia letra como descripción.", flush=True)
     return [f"music video scene that illustrates the Spanish lyric «{e['texto']}», {PERSONAJE}" for e in escenas]
 
 
-def _pollinations(prompt, ruta, semilla, ancho=864, alto=1536):
-    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(f"{prompt}, {ESTILO}")
-           + f"?width={ancho}&height={alto}&seed={semilla}&nologo=true&model=flux&enhance=false")
+# --------------------------------------------------------------------------------------------
+# 2) Imágenes
+# --------------------------------------------------------------------------------------------
+
+def _es_imagen(r):
+    return r.status_code == 200 and r.headers.get("content-type", "").startswith("image") and len(r.content) > 15000
+
+
+def _flux_hf(prompt, ruta, semilla):
+    token = os.environ.get("HF_TOKEN")
+    if not token:
+        return False
     for intento in range(3):
         try:
-            r = requests.get(url, timeout=180, headers=CABECERAS)
-            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image") and len(r.content) > 15000:
+            r = requests.post(f"{HF}/hf-inference/models/black-forest-labs/FLUX.1-schnell", timeout=180,
+                              headers={"Authorization": f"Bearer {token}", "Accept": "image/jpeg"},
+                              json={"inputs": f"{prompt}, {ESTILO}",
+                                    "parameters": {"width": 768, "height": 1344, "num_inference_steps": 4,
+                                                   "seed": int(semilla)}})
+            if _es_imagen(r):
                 with open(ruta, "wb") as f:
                     f.write(r.content)
                 return True
-            print(f"[imagenes] Pollinations respondió {r.status_code} ({len(r.content)} bytes)", flush=True)
+            print(f"[imagenes] FLUX (Hugging Face) respondió {r.status_code}: {r.text[:160]}", flush=True)
+            if r.status_code in (401, 402, 403):
+                return False
+        except Exception as e:  # noqa: BLE001
+            print(f"[imagenes] FLUX falló: {e}", flush=True)
+        time.sleep(10 * (intento + 1))
+    return False
+
+
+_ultima_pollinations = [0.0]
+
+
+def _pollinations(prompt, ruta, semilla, ancho=720, alto=1280):
+    """Gratis y sin clave, pero sin cuenta solo deja una imagen cada cierto tiempo: se espera lo necesario."""
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(f"{prompt}, {ESTILO}")
+           + f"?width={ancho}&height={alto}&seed={semilla}&nologo=true&model=flux&referrer=mi-servidor")
+    for espera in (0, 35, 55, 75):
+        hueco = 18 - (time.time() - _ultima_pollinations[0])  # pausa mínima entre peticiones
+        time.sleep(max(espera, hueco, 0))
+        try:
+            r = requests.get(url, timeout=180, headers=CABECERAS)
+            _ultima_pollinations[0] = time.time()
+            if _es_imagen(r):
+                with open(ruta, "wb") as f:
+                    f.write(r.content)
+                _quitar_marca(ruta)
+                return True
+            print(f"[imagenes] Pollinations respondió {r.status_code}; espero y repito", flush=True)
         except Exception as e:  # noqa: BLE001
             print(f"[imagenes] Pollinations falló: {e}", flush=True)
-        time.sleep(6 * (intento + 1))
     return False
+
+
+def _quitar_marca(ruta):
+    """Pollinations pone «pollinations.ai» abajo a la derecha: se recorta esa franja."""
+    from PIL import Image
+    img = Image.open(ruta).convert("RGB")
+    w, h = img.size
+    img.crop((0, 0, w, int(h * 0.94))).save(ruta, quality=92)
 
 
 _sd = {}
 
 
 def _sd_turbo(prompt, ruta, semilla):
-    """Plan B: SD-Turbo en el propio ordenador (CPU). Se instala solo la primera vez que hace falta."""
+    """Plan B: SD-Turbo en el propio ordenador (CPU). Lento, pero no depende de internet."""
     try:
         if "pipe" not in _sd:
-            import importlib.util
-            if importlib.util.find_spec("diffusers") is None:
-                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "diffusers", "transformers",
-                                "accelerate"], check=True)
+            _asegurar("diffusers", "transformers", "accelerate")
             import torch
             from diffusers import AutoPipelineForText2Image
+            torch.set_num_threads(os.cpu_count() or 4)
             pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sd-turbo", torch_dtype=torch.float32)
             pipe.set_progress_bar_config(disable=True)
             _sd["pipe"], _sd["torch"] = pipe, torch
@@ -133,19 +220,21 @@ def _sd_turbo(prompt, ruta, semilla):
 
 
 def crear(lineas, duracion, carpeta_destino, titulo="", semilla=0):
-    """Crea las imágenes. Devuelve la lista de escenas [{inicio, texto, prompt, imagen}] (solo las que salieron)."""
+    """Crea las imágenes. Devuelve la lista de escenas [{inicio, texto, prompt, imagen, ia}] (solo las que salieron)."""
     os.makedirs(carpeta_destino, exist_ok=True)
     escenas = escenas_de_letra(lineas, duracion)
     progreso.informar(56, f"Imaginando {len(escenas)} escenas para tu letra…", forzar=True)
     prompts = pedir_descripciones(escenas, titulo)
     hechas = []
     for i, (e, prompt) in enumerate(zip(escenas, prompts)):
-        progreso.informar(57 + 13 * i / len(escenas), f"Pintando la escena {i + 1} de {len(escenas)}…", forzar=True)
+        progreso.informar(59 + 11 * i / len(escenas), f"Pintando la escena {i + 1} de {len(escenas)}…", forzar=True)
         ruta = os.path.join(carpeta_destino, f"{i + 1:02d}.jpg")
-        print(f"[imagenes] {i + 1:02d} «{e['texto'][:50]}» → {prompt[:110]}", flush=True)
-        ok = _pollinations(prompt, ruta, semilla + i) or _sd_turbo(prompt, ruta, semilla + i)
-        if ok:
-            hechas.append({**e, "prompt": prompt, "imagen": os.path.basename(ruta)})
+        print(f"[imagenes] {i + 1:02d} «{e['texto'][:50]}» → {prompt[:140]}", flush=True)
+        for ia, pintar in (("flux", _flux_hf), ("pollinations", _pollinations), ("sd-turbo", _sd_turbo)):
+            if pintar(prompt, ruta, semilla + i):
+                hechas.append({**e, "prompt": prompt, "imagen": os.path.basename(ruta), "ia": ia})
+                print(f"[imagenes]    pintada con {ia}", flush=True)
+                break
     if hechas:
         hechas[0]["inicio"] = 0.0
     with open(os.path.join(carpeta_destino, "escenas.json"), "w", encoding="utf-8") as f:

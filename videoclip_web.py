@@ -1716,6 +1716,12 @@ def tiktok():
 <div class=card><h2>3. Guarda los secretos en GitHub</h2><p>En GitHub → tu repositorio → Settings → Secrets and variables →
 Actions, crea <code>TIKTOK_CLIENT_KEY</code>, <code>TIKTOK_CLIENT_SECRET</code> y <code>TIKTOK_REFRESH_TOKEN</code>
 (este último te lo da el paso 2).</p>
+<p><b>Imágenes de tu letra con más calidad (opcional, gratis):</b> crea una cuenta en
+<a href="https://huggingface.co/join" target=_blank>huggingface.co</a>, ve a
+<a href="https://huggingface.co/settings/tokens" target=_blank>Settings → Access Tokens</a>, crea un token
+«Fine-grained» con el permiso <i>Make calls to Inference Providers</i> y guárdalo en GitHub como secreto
+<code>HF_TOKEN</code>. Con él, las imágenes salen con FLUX (sin marca de agua y más rápidas) y una IA más
+grande entiende mejor tu letra. Sin él también funciona, con IAs gratuitas más sencillas.</p>
 <p>Para los clips aesthetic: crea una clave gratis en <a href="https://www.pexels.com/api/" target=_blank>pexels.com/api</a>
 y guárdala también en GitHub como secreto <code>PEXELS_API_KEY</code>.</p>
 <p class=muted>Hasta que TikTok revise y apruebe tu app, los vídeos subidos en modo directo solo pueden ser

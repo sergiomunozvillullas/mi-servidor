@@ -192,7 +192,7 @@ class Fuente:
 
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
-                 modo_letra="clasica"):
+                 modo_letra="clasica", modos_mezcla=None):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -205,7 +205,8 @@ class Estetico:
         acento = {"calido": (232, 112, 140), "suave": (214, 120, 190), "noche": (90, 150, 255),
                   "bn": (150, 150, 150)}.get(filtro, (232, 112, 140))
         self.anim = letras.crear(modo_letra, lineas, titulo=titulo, acento=acento, minusculas=minusculas,
-                                 semilla=semilla)
+                                 semilla=semilla, duracion=analisis.duracion,
+                                 modos=modos_mezcla)
         self.tabla = tabla_filtro(filtro)
         self.puntos = cortes(analisis)
         # asignar un clip a cada escena (sin repetir seguidos)
@@ -355,7 +356,7 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
                 if est.anim:
                     img = est.anim.dibujar(img, i / fps, analisis.golpe[i])
-                    if not isinstance(est.anim, letras.Chat):
+                    if est.anim.titulo(i / fps):
                         est._titulo(img)
                 else:
                     est._titulo(img)

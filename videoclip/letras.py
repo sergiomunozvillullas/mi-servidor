@@ -1,39 +1,60 @@
 """Letras animadas (videolyrics) que se dibujan encima del fondo.
 
-- Chat:     la letra son mensajes en un móvil: "escribiendo…", burbujas que aparecen y suben, visto ✓✓.
-- Pantalla: tipografía gigante palabra a palabra, ocupando toda la pantalla y golpeando con el ritmo.
-- Camara:   cada frase está colocada en un "mundo" y la cámara viaja de una a otra (gira, se acerca);
-            el fondo se desplaza con ella.
+Cada modo convierte la letra en "algo" que pasa en pantalla:
+  chat           mensajes en un móvil ("escribiendo…", visto ✓✓)
+  notificaciones la pantalla de bloqueo se llena de notificaciones con tu letra
+  notas          la letra se va tecleando en una nota del móvil
+  buscador       cada frase se escribe en un buscador, con sugerencias
+  reproductor    vista de letra de un reproductor de música (frase actual iluminada)
+  postits        cada frase en un pósit que se pega encima del anterior
+  polaroid       fotos instantáneas del vídeo con la frase escrita debajo
+  ventanas       ventanas emergentes retro (Y2K) con cada frase
+  neon           letrero de neón que se enciende palabra a palabra
+  maquina        máquina de escribir sobre papel
+  pantalla       tipografía gigante palabra a palabra
+  camara         la cámara viaja de frase en frase
+  mezcla         va cambiando de modo cada 2-3 frases
 """
 import glob
 import math
 import random
+from datetime import datetime
 from functools import lru_cache
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1080, 1920
 
 _FUENTES = {
     "negra": ["/usr/share/fonts/truetype/montserrat/Montserrat-Black.ttf",
-              "/usr/share/fonts/opentype/inter/Inter-Black.otf",
-              "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
+              "/usr/share/fonts/opentype/inter/Inter-Black.otf", "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
               "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
     "seminegrita": ["/usr/share/fonts/truetype/montserrat/Montserrat-SemiBold.ttf",
                     "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf",
                     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
     "normal": ["/usr/share/fonts/truetype/montserrat/Montserrat-Medium.ttf",
-               "/usr/share/fonts/opentype/inter/Inter-Medium.otf",
-               "/usr/share/fonts/opentype/inter/Inter-Regular.otf",
+               "/usr/share/fonts/opentype/inter/Inter-Medium.otf", "/usr/share/fonts/opentype/inter/Inter-Regular.otf",
                "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"],
+    "fina": ["/usr/share/fonts/truetype/montserrat/Montserrat-Light.ttf",
+             "/usr/share/fonts/opentype/inter/Inter-Light.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-ExtraLight.ttf",
+             "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"],
     "cursiva": ["/usr/share/fonts/opentype/ebgaramond/EBGaramond12-Italic.otf",
                 "/usr/share/fonts/opentype/ebgaramond/EBGaramond-Italic.otf",
                 "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
                 "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf"],
+    "mano": ["/usr/share/fonts/opentype/comic-neue/ComicNeue-Bold.otf",
+             "/usr/share/fonts/truetype/comic-neue/ComicNeue-Bold.ttf",
+             *glob.glob("/usr/share/fonts/**/ComicNeue*Bold.[ot]tf", recursive=True),
+             "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf"],
+    "maquina": ["/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
+                "/usr/share/fonts/truetype/freefont/FreeMono.ttf",
+                "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"],
+    "retro": ["/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+              "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf"],
 }
 
 
-@lru_cache(maxsize=256)
+@lru_cache(maxsize=512)
 def fuente(tipo, tam):
     for r in _FUENTES[tipo] + glob.glob("/usr/share/fonts/**/*Bold*.[ot]tf", recursive=True):
         try:
@@ -42,6 +63,8 @@ def fuente(tipo, tam):
             continue
     return ImageFont.load_default(tam)
 
+
+# --- utilidades ----------------------------------------------------------------------
 
 def _lim(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -67,101 +90,196 @@ def linea_activa(lineas, t, antes=0.3, despues=1.2):
     return None
 
 
+def ultima_empezada(lineas, t, antes=0.0):
+    k = -1
+    for j, l in enumerate(lineas):
+        if t >= l.inicio - antes:
+            k = j
+    return k
+
+
+def tecleado(linea, t, minus=True):
+    """Texto de la frase tal y como va "escrito" en el instante t (letra a letra al ritmo de la voz)."""
+    trozos = []
+    for p in linea.palabras:
+        tx = p.texto.lower() if minus else p.texto
+        if t >= p.fin:
+            trozos.append(tx)
+        elif t >= p.inicio:
+            n = int(len(tx) * _lim((t - p.inicio) / max(0.08, p.fin - p.inicio)))
+            trozos.append(tx[:max(1, n)])
+            break
+        else:
+            break
+    return " ".join(trozos)
+
+
+def partir(textos, f, maxw):
+    """Reparte textos (palabras) en filas que quepan en maxw. Devuelve [[(indice, texto, ancho)], ...]."""
+    esp = f.getlength(" ")
+    filas, fila, ancho = [], [], 0
+    for j, tx in enumerate(textos):
+        w = f.getlength(tx)
+        if fila and ancho + esp + w > maxw:
+            filas.append(fila)
+            fila, ancho = [], 0
+        ancho += (esp if fila else 0) + w
+        fila.append((j, tx, w))
+    return filas + ([fila] if fila else [])
+
+
+def ancho_fila(fila, f):
+    return sum(w for _, _, w in fila) + f.getlength(" ") * (len(fila) - 1)
+
+
+def alfa(capa, a):
+    if a < 0.999:
+        capa = capa.copy()
+        capa.putalpha(capa.getchannel("A").point(lambda v: int(v * a)))
+    return capa
+
+
+def oscurecer(img, k):
+    return img.point(lambda v: int(v * k))
+
+
+def vidrio(img, caja, radio, tinte=(255, 255, 255, 70)):
+    """Rectángulo de cristal esmerilado (desenfoca lo que hay detrás)."""
+    x0, y0, x1, y1 = [int(v) for v in caja]
+    x0, y0, x1, y1 = max(0, x0), max(0, y0), min(W, x1), min(H, y1)
+    if x1 - x0 < 4 or y1 - y0 < 4:
+        return
+    trozo = img.crop((x0, y0, x1, y1))
+    peq = trozo.resize((max(1, (x1 - x0) // 8), max(1, (y1 - y0) // 8)), Image.BILINEAR)
+    trozo = peq.filter(ImageFilter.GaussianBlur(2)).resize(trozo.size, Image.BILINEAR).convert("RGBA")
+    trozo.alpha_composite(Image.new("RGBA", trozo.size, tinte))
+    mascara = Image.new("L", trozo.size)
+    ImageDraw.Draw(mascara).rounded_rectangle((0, 0, trozo.width - 1, trozo.height - 1), radio, fill=255)
+    img.paste(trozo.convert(img.mode), (x0, y0), mascara)
+
+
+@lru_cache(maxsize=8)
+def _sombra_redonda(w, h, radio, blur=30, fuerza=140):
+    s = Image.new("L", (w + 4 * blur, h + 4 * blur))
+    ImageDraw.Draw(s).rounded_rectangle((2 * blur, 2 * blur, 2 * blur + w, 2 * blur + h), radio, fill=fuerza)
+    return s.filter(ImageFilter.GaussianBlur(blur))
+
+
+def pegar_con_sombra(img, capa, x, y, radio=20, blur=24, fuerza=120, dy=18):
+    """Pega una capa RGBA en (x, y) con sombra suave debajo. img debe ser RGBA."""
+    s = _sombra_redonda(capa.width, capa.height, radio, blur, fuerza)
+    img.paste((0, 0, 0, 255), (int(x - 2 * blur), int(y - 2 * blur + dy)), s)
+    img.alpha_composite(capa, (int(x), int(y)))
+
+
 class Base:
-    """Interfaz: dibujar(img, t, golpe) -> img; fondo(t, t_escena) -> (dx, dy, zoom) para mover el fondo."""
+    """dibujar(img, t, golpe) -> img; fondo(t, t_escena) -> mueve el fondo; titulo(t) -> ¿pintar título?"""
+    con_titulo = True
+
+    def __init__(self, lineas, titulo="", acento=(232, 112, 140), minusculas=True, semilla=0, **_):
+        self.lineas = lineas
+        self.titulo_txt = titulo
+        self.nombre = (titulo or "❤").split("—")[-1].strip() or "❤"
+        self.acento = tuple(acento)
+        self.min = minusculas
+        self.semilla = semilla
+        self.rng = random.Random(semilla)
+
+    def tx(self, p):
+        return p.texto.lower() if self.min else p.texto
 
     def fondo(self, t, t_escena):
         return None
+
+    def titulo(self, t):
+        return self.con_titulo
 
     def dibujar(self, img, t, golpe):
         return img
 
 
-# ---------------------------------------------------------------------------------------
-# 1. CHAT DE MÓVIL
-# ---------------------------------------------------------------------------------------
+# --- el móvil que flota (lo usan chat y notas) ------------------------------------------
 
-class Chat(Base):
-    PW, PH = 800, 1360          # móvil (con marco)
-    BORDE = 20
-    CABECERA = 150
-    BARRA = 112
+class Movil:
+    PW, PH, BORDE = 800, 1360, 20
 
-    def __init__(self, lineas, titulo="", acento=(236, 120, 170), minusculas=True, semilla=0):
-        self.lineas = lineas
-        self.nombre = (titulo or "❤").split("—")[-1].strip() or "❤"
-        self.min = minusculas
-        self.acento = acento
+    def __init__(self):
         self.SW, self.SH = self.PW - 2 * self.BORDE, self.PH - 2 * self.BORDE
-        self.f = fuente("normal", 44)
-        self.f_hora = fuente("normal", 20)
-        self.f_nombre = fuente("seminegrita", 32)
-        self.f_estado = fuente("normal", 22)
-        self.max_txt = int(self.SW * 0.66)
-        rng = random.Random(semilla)
-        hora, minuto = rng.randint(20, 23), rng.randint(0, 40)
-        self.msgs = []
-        prev = -1e9
-        for k, l in enumerate(lineas):
-            propio = k % 2 == 1  # alterna: recibido / enviado
-            filas = self._partir(l.palabras)
-            w = int(max(max(self._ancho(f) for f in filas) + 56, 190 if propio else 130))
-            h = len(filas) * 54 + 74
-            aparece = l.inicio - 0.05
-            escribe = max(prev + 0.35, aparece - 1.0)
-            self.msgs.append({"k": k, "propio": propio, "filas": filas, "w": w, "h": h, "aparece": aparece,
-                              "escribe": escribe if aparece - escribe > 0.3 else None,
-                              "hora": f"{hora}:{(minuto + k // 3) % 60:02d}"})
-            prev = aparece
-        # marco del móvil (precalculado)
         self.marco = Image.new("RGBA", (self.PW, self.PH))
         d = ImageDraw.Draw(self.marco)
         d.rounded_rectangle((0, 0, self.PW - 1, self.PH - 1), 92, fill=(16, 16, 20, 255))
         d.rounded_rectangle((3, 3, self.PW - 4, self.PH - 4), 89, outline=(70, 70, 78, 255), width=3)
         self.mascara = Image.new("L", (self.SW, self.SH))
         ImageDraw.Draw(self.mascara).rounded_rectangle((0, 0, self.SW - 1, self.SH - 1), 74, fill=255)
-        self.sombra = Image.new("L", (self.PW + 160, self.PH + 160))
-        ImageDraw.Draw(self.sombra).rounded_rectangle((80, 100, self.PW + 80, self.PH + 80), 92, fill=150)
-        from PIL import ImageFilter
-        self.sombra = self.sombra.filter(ImageFilter.GaussianBlur(36))
+        s = Image.new("L", (self.PW + 160, self.PH + 160))
+        ImageDraw.Draw(s).rounded_rectangle((80, 100, self.PW + 80, self.PH + 80), 92, fill=150)
+        self.sombra = s.filter(ImageFilter.GaussianBlur(36))
 
-    def _t(self, p):
-        return p.texto.lower() if self.min else p.texto
+    def colocar(self, img, pantalla, t, golpe, entrada=1.0):
+        movil = self.marco.copy()
+        movil.paste(pantalla, (self.BORDE, self.BORDE), self.mascara)
+        ang = 2.2 * math.sin(t * 0.55)
+        esc = 1 + 0.012 * golpe
+        if esc != 1:
+            movil = movil.resize((int(self.PW * esc), int(self.PH * esc)), Image.BILINEAR)
+        movil = movil.rotate(ang, Image.BICUBIC, expand=True)
+        cx = W / 2 - 10
+        cy = 930 + 12 * math.sin(t * 0.8) + (1 - suave(entrada)) * 1200
+        img = img.convert("RGBA")
+        sombra = self.sombra.rotate(ang, Image.BICUBIC, expand=True)
+        img.paste((0, 0, 0, 255), (int(cx - sombra.width / 2 + 10), int(cy - sombra.height / 2 + 20)), sombra)
+        img.alpha_composite(movil, (int(cx - movil.width / 2), int(cy - movil.height / 2)))
+        return img.convert("RGB")
 
-    def _ancho(self, fila):
-        return self.f.getlength(" ".join(self._t(p) for p in fila))
 
-    def _partir(self, palabras):
-        filas, fila = [], []
-        for p in palabras:
-            if fila and self._ancho(fila + [p]) > self.max_txt:
-                filas.append(fila)
-                fila = []
-            fila.append(p)
-        return filas + ([fila] if fila else [])
+# =========================================================================================
+# CHAT
+# =========================================================================================
+
+class Chat(Base):
+    con_titulo = False
+    CABECERA, BARRA = 150, 112
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.movil = Movil()
+        self.SW, self.SH = self.movil.SW, self.movil.SH
+        self.f = fuente("normal", 44)
+        self.f_hora = fuente("normal", 20)
+        self.f_nombre = fuente("seminegrita", 32)
+        self.f_estado = fuente("normal", 22)
+        self.max_txt = int(self.SW * 0.66)
+        hora, minuto = self.rng.randint(20, 23), self.rng.randint(0, 40)
+        self.msgs = []
+        prev = -1e9
+        for k, l in enumerate(lineas):
+            propio = k % 2 == 1
+            filas = partir([self.tx(p) for p in l.palabras], self.f, self.max_txt)
+            w = int(max(max(ancho_fila(f, self.f) for f in filas) + 56, 190 if propio else 130))
+            h = len(filas) * 54 + 74
+            aparece = l.inicio - 0.05
+            escribe = max(prev + 0.35, aparece - 1.0)
+            self.msgs.append({"l": l, "propio": propio, "filas": filas, "w": w, "h": h, "aparece": aparece,
+                              "escribe": escribe if aparece - escribe > 0.3 else None,
+                              "hora": f"{hora}:{(minuto + k // 3) % 60:02d}"})
+            prev = aparece
 
     def _burbuja(self, m, t, visto):
-        """Dibuja un mensaje en su propia imagen (para poder animarlo)."""
         img = Image.new("RGBA", (m["w"] + 10, m["h"] + 10))
         d = ImageDraw.Draw(img)
-        if m["propio"]:
-            fondo, tinta = (*self.acento, 255), (255, 255, 255)
-        else:
-            fondo, tinta = (255, 255, 255, 255), (28, 28, 34)
+        fondo, tinta = ((*self.acento, 255), (255, 255, 255)) if m["propio"] else ((255, 255, 255, 255), (28, 28, 34))
         d.rounded_rectangle((2, 4, m["w"] + 2, m["h"] + 4), 34, fill=(0, 0, 0, 25))
         d.rounded_rectangle((0, 0, m["w"], m["h"]), 34, fill=fondo)
         y = 26
         for fila in m["filas"]:
             x = 28
-            for p in fila:
-                alfa = 255 if t >= p.inicio else 95
-                d.text((x, y), self._t(p), font=self.f, fill=(*tinta, alfa))
-                x += self.f.getlength(self._t(p) + " ")
+            for j, tx, w in fila:
+                d.text((x, y), tx, font=self.f, fill=(*tinta, 255 if t >= m["l"].palabras[j].inicio else 95))
+                x += w + self.f.getlength(" ")
             y += 54
         gris = (255, 255, 255, 200) if m["propio"] else (140, 140, 150, 255)
-        hx = m["w"] - (78 if m["propio"] else 26)
-        d.text((hx, m["h"] - 32), m["hora"], font=self.f_hora, fill=gris, anchor="ra")
-        if m["propio"]:  # ✓✓ (azul cuando lo "ven")
+        d.text((m["w"] - (78 if m["propio"] else 26), m["h"] - 32), m["hora"], font=self.f_hora, fill=gris, anchor="ra")
+        if m["propio"]:
             c = (120, 200, 255, 255) if visto else gris
             for dx in (0, 11):
                 x0, y0 = m["w"] - 66 + dx, m["h"] - 18
@@ -173,25 +291,22 @@ class Chat(Base):
         d = ImageDraw.Draw(img)
         d.rounded_rectangle((0, 0, 126, 72), 34, fill=(255, 255, 255, 255))
         for j in range(3):
-            fase = math.sin(t * 9 - j * 0.9)
-            y = 36 - 6 * max(0, fase)
-            c = int(150 + 60 * max(0, fase))
-            d.ellipse((30 + j * 26 - 8, y - 8, 30 + j * 26 + 8, y + 8), fill=(c - 40, c - 40, c - 30, 255))
+            fase = max(0, math.sin(t * 9 - j * 0.9))
+            c = int(110 + 60 * fase)
+            d.ellipse((22 + j * 26, 28 - 6 * fase, 38 + j * 26, 44 - 6 * fase), fill=(c, c, c + 10, 255))
         return img
 
     def _pantalla(self, t):
         scr = Image.new("RGBA", (self.SW, self.SH), (246, 240, 236, 255))
         d = ImageDraw.Draw(scr)
-        # mensajes visibles (de abajo arriba)
-        items = []
-        escribiendo_otro, texto_barra = False, ""
+        items, escribiendo_otro, barra = [], False, ""
         for j, m in enumerate(self.msgs):
             if t >= m["aparece"]:
                 items.append(("msg", j, suave((t - m["aparece"]) / 0.22)))
             elif m["escribe"] is not None and t >= m["escribe"]:
-                if m["propio"]:  # lo vas escribiendo tú en la barra de abajo
-                    total = " ".join(self._t(p) for f in m["filas"] for p in f)
-                    texto_barra = total[:int(len(total) * _lim((t - m["escribe"]) / (m["aparece"] - m["escribe"])))]
+                if m["propio"]:
+                    total = " ".join(tx for f in m["filas"] for _, tx, _ in f)
+                    barra = total[:int(len(total) * _lim((t - m["escribe"]) / (m["aparece"] - m["escribe"])))]
                 else:
                     escribiendo_otro = True
                     items.append(("esc", j, suave((t - m["escribe"]) / 0.18)))
@@ -200,7 +315,7 @@ class Chat(Base):
                 break
         y = self.SH - self.BARRA - 22
         for tipo, j, p in reversed(items):
-            if y < self.CABECERA - 400:
+            if y < -200:
                 break
             m = self.msgs[j]
             if tipo == "msg":
@@ -208,36 +323,30 @@ class Chat(Base):
                 b = self._burbuja(m, t, visto)
             else:
                 b = self._escribiendo(t)
-            alto = b.height * p + 18 * p
-            y -= alto
+            y -= (b.height + 18) * p
             esc = 0.6 + 0.4 * rebote(p)
             if esc < 0.999:
                 b = b.resize((max(1, int(b.width * esc)), max(1, int(b.height * esc))), Image.BILINEAR)
             x = self.SW - 26 - b.width if m["propio"] and tipo == "msg" else 26
-            scr.alpha_composite(b, (int(x), int(y + (b.height * (1 - esc)) * 0.5)))
-        # cabecera
+            scr.alpha_composite(b, (int(x), int(y)))
         d.rectangle((0, 0, self.SW, self.CABECERA), fill=(255, 255, 255, 250))
         d.line((0, self.CABECERA, self.SW, self.CABECERA), fill=(225, 220, 218, 255), width=2)
         d.text((40, 100), "‹", font=fuente("normal", 64), fill=(*self.acento, 255), anchor="mm")
         d.ellipse((76, 66, 144, 134), fill=(*self.acento, 255))
         d.text((110, 100), self.nombre[:1].upper(), font=self.f_nombre, fill=(255, 255, 255), anchor="mm")
         d.text((162, 78), self.nombre[:18], font=self.f_nombre, fill=(25, 25, 30))
-        estado = "escribiendo…" if escribiendo_otro else "en línea"
-        d.text((162, 116), estado, font=self.f_estado,
+        d.text((162, 116), "escribiendo…" if escribiendo_otro else "en línea", font=self.f_estado,
                fill=(*self.acento, 255) if escribiendo_otro else (130, 130, 140))
-        # barra de escribir
         yb = self.SH - self.BARRA
         d.rectangle((0, yb, self.SW, self.SH), fill=(255, 255, 255, 250))
         d.rounded_rectangle((26, yb + 22, self.SW - 110, yb + 86), 32, fill=(240, 238, 238, 255))
-        if texto_barra:
-            txt = texto_barra
-            while self.f.getlength(txt) > self.SW - 190:
-                txt = txt[1:]
-            d.text((50, yb + 54), txt + ("|" if int(t * 3) % 2 else ""), font=self.f_estado.font_variant(size=32),
-                   fill=(30, 30, 35), anchor="lm")
+        if barra:
+            f = fuente("normal", 32)
+            while f.getlength(barra) > self.SW - 190:
+                barra = barra[1:]
+            d.text((50, yb + 54), barra + ("|" if int(t * 3) % 2 else ""), font=f, fill=(30, 30, 35), anchor="lm")
         else:
-            d.text((50, yb + 54), "Mensaje", font=self.f_estado.font_variant(size=30), fill=(160, 160, 165),
-                   anchor="lm")
+            d.text((50, yb + 54), "Mensaje", font=fuente("normal", 30), fill=(160, 160, 165), anchor="lm")
         d.ellipse((self.SW - 90, yb + 18, self.SW - 22, yb + 86), fill=(*self.acento, 255))
         d.polygon([(self.SW - 70, yb + 36), (self.SW - 36, yb + 52), (self.SW - 70, yb + 68)], fill=(255, 255, 255))
         return scr
@@ -245,39 +354,639 @@ class Chat(Base):
     def dibujar(self, img, t, golpe):
         if not self.msgs or t < self.msgs[0]["aparece"] - 2.0:
             return img
-        entrada = suave((t - (self.msgs[0]["aparece"] - 2.0)) / 0.6)
-        movil = self.marco.copy()
-        movil.paste(self._pantalla(t), (self.BORDE, self.BORDE), self.mascara)
-        ang = 2.2 * math.sin(t * 0.55)
-        esc = 1 + 0.012 * golpe
-        if esc != 1:
-            movil = movil.resize((int(self.PW * esc), int(self.PH * esc)), Image.BILINEAR)
-        movil = movil.rotate(ang, Image.BICUBIC, expand=True)
-        cx = W / 2 - 10
-        cy = 930 + 12 * math.sin(t * 0.8) + (1 - entrada) * 900
+        return self.movil.colocar(img, self._pantalla(t), t, golpe, (t - (self.msgs[0]["aparece"] - 2.0)) / 0.6)
+
+
+# =========================================================================================
+# NOTIFICACIONES en la pantalla de bloqueo
+# =========================================================================================
+
+class Notificaciones(Base):
+    con_titulo = False
+    ANCHO = 960
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.f = fuente("normal", 40)
+        self.f_app = fuente("normal", 26)
+        self.f_hora = fuente("fina", 230)
+        self.f_fecha = fuente("normal", 40)
+        hoy = datetime.now()
+        dias = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+        meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+                 "octubre", "noviembre", "diciembre"]
+        self.fecha = f"{dias[hoy.weekday()]}, {hoy.day} de {meses[hoy.month - 1]}"
+        self.hora0 = (self.rng.randint(0, 3), self.rng.randint(0, 59))  # de madrugada, claro
+        self.tarjetas = []
+        for l in lineas:
+            filas = partir([self.tx(p) for p in l.palabras], self.f, self.ANCHO - 90)
+            self.tarjetas.append({"l": l, "filas": filas, "h": 128 + 52 * len(filas)})
+
+    def _tarjeta(self, img, k, y, t, entrada, nueva):
+        c = self.tarjetas[k]
+        h = c["h"]
+        esc = 0.92 + 0.08 * rebote(entrada)
+        w = int(self.ANCHO * esc)
+        x = (W - w) / 2
+        vidrio(img, (x, y, x + w, y + h * esc), 38, (255, 255, 255, 120 if nueva else 85))
+        d = ImageDraw.Draw(img, "RGBA")
+        d.rounded_rectangle((x + 30, y + 28, x + 76, y + 74), 12, fill=(*self.acento, 255))
+        d.ellipse((x + 42, y + 40, x + 64, y + 62), outline=(255, 255, 255, 255), width=4)
+        d.text((x + 92, y + 51), self.nombre.upper()[:20], font=self.f_app, fill=(40, 40, 46, 230), anchor="lm")
+        d.text((x + w - 30, y + 51), "ahora" if nueva else f"hace {len(self.tarjetas) - k} min",
+               font=self.f_app, fill=(60, 60, 66, 180), anchor="rm")
+        yy = y + 100
+        for fila in c["filas"]:
+            xx = x + 32
+            for j, tx, ww in fila:
+                p = c["l"].palabras[j]
+                d.text((xx, yy), tx, font=self.f, fill=(20, 20, 24, 255 if t >= p.inicio else 90))
+                xx += ww + self.f.getlength(" ")
+            yy += 52
+
+    def dibujar(self, img, t, golpe):
+        if not self.lineas:
+            return img
+        img = oscurecer(img, 0.78)
+        k = ultima_empezada(self.lineas, t, antes=0.15)
+        llegada = (t - (self.lineas[k].inicio - 0.15)) if k >= 0 else 9
+        temblor = 10 * math.sin(t * 90) * (1 - _lim(llegada / 0.25)) if k >= 0 else 0  # vibra al llegar
+        d = ImageDraw.Draw(img, "RGBA")
+        hh, mm = self.hora0
+        mm += int(t // 20)
+        d.text((W / 2 + temblor, 380), f"{hh}:{mm % 60:02d}", font=self.f_hora, fill=(255, 255, 255, 235), anchor="mm")
+        d.text((W / 2 + temblor, 220), self.fecha, font=self.f_fecha, fill=(255, 255, 255, 220), anchor="mm")
+        y = 590.0
+        for n, j in enumerate(range(k, max(-1, k - 5), -1)):
+            entrada = _lim((t - (self.lineas[j].inicio - 0.15)) / 0.3)
+            h = self.tarjetas[j]["h"]
+            if n == 0:
+                self._tarjeta(img, j, y - (1 - suave(entrada)) * (h + 30), t, entrada, True)
+                y += (h + 22) * suave(entrada)
+            else:
+                self._tarjeta(img, j, y, t, 1, False)
+                y += h + 22
+            if y > 1560:
+                break
+        return img
+
+
+# =========================================================================================
+# NOTAS: se escribe en una nota del móvil
+# =========================================================================================
+
+class Notas(Base):
+    con_titulo = False
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.movil = Movil()
+        self.SW, self.SH = self.movil.SW, self.movil.SH
+        self.f = fuente("normal", 46)
+        self.f_tit = fuente("negra", 60)
+        self.alto_linea = 64
+        self.bloques = [partir([self.tx(p) for p in l.palabras], self.f, self.SW - 110) for l in lineas]
+
+    def _pantalla(self, t):
+        scr = Image.new("RGBA", (self.SW, self.SH), (252, 250, 244, 255))
+        d = ImageDraw.Draw(scr)
+        filas_txt, cursor = [], None
+        for k, l in enumerate(self.lineas):
+            if t < l.inicio:
+                break
+            restante = len(tecleado(l, t, self.min))
+            for fila in self.bloques[k]:
+                completa = " ".join(tx for _, tx, _ in fila)
+                trozo = completa[:max(0, restante)]
+                restante -= len(completa) + 1
+                if trozo:
+                    filas_txt.append(trozo)
+            cursor = len(filas_txt) - 1
+            filas_txt.append("")
+        cuerpo_y = 330
+        scroll = max(0, cuerpo_y + len(filas_txt) * self.alto_linea - (self.SH - 260))
+        y = cuerpo_y - scroll
+        for n, txt in enumerate(filas_txt):
+            if -80 < y < self.SH:
+                d.text((52, y), txt, font=self.f, fill=(34, 32, 30))
+                if n == cursor and int(t * 2.5) % 2 == 0:
+                    x = 52 + self.f.getlength(txt) + 4
+                    d.line((x, y + 6, x, y + 54), fill=(232, 176, 40), width=4)
+            y += self.alto_linea
+        d.rectangle((0, 0, self.SW, max(150, cuerpo_y - 20 - scroll)), fill=(252, 250, 244, 255))
+        d.text((44, 96), "‹ Notas", font=fuente("normal", 36), fill=(232, 176, 40), anchor="lm")
+        d.text((self.SW - 50, 96), "OK", font=fuente("seminegrita", 36), fill=(232, 176, 40), anchor="rm")
+        if scroll < 150:
+            yt = 190 - scroll
+            d.text((52, yt), (self.titulo_txt or "sin título").lower()[:20], font=self.f_tit, fill=(20, 20, 20))
+            d.text((52, yt + 84), "hoy, 3:07 a. m.", font=fuente("normal", 28), fill=(150, 146, 140))
+        # teclado (la tecla de la última letra escrita se pulsa)
+        yk = self.SH - 240
+        d.rectangle((0, yk, self.SW, self.SH), fill=(212, 214, 220, 255))
+        tecla = filas_txt[cursor][-1:] if cursor is not None and filas_txt[cursor] else ""
+        for r, letras in enumerate(["qwertyuiop", "asdfghjklñ", "zxcvbnm"]):
+            ancho_t = (self.SW - 40) / 10
+            x0 = 20 + (10 - len(letras)) * ancho_t / 2
+            for c, letra in enumerate(letras):
+                x, yy = x0 + c * ancho_t, yk + 16 + r * 70
+                pulsada = letra == tecla and int(t * 10) % 2 == 0
+                d.rounded_rectangle((x + 4, yy, x + ancho_t - 4, yy + 58), 10,
+                                    fill=(170, 172, 180) if pulsada else (255, 255, 255))
+                d.text((x + ancho_t / 2, yy + 29), letra, font=fuente("normal", 30), fill=(20, 20, 20), anchor="mm")
+        return scr
+
+    def dibujar(self, img, t, golpe):
+        if not self.lineas or t < self.lineas[0].inicio - 2.0:
+            return img
+        return self.movil.colocar(img, self._pantalla(t), t, golpe, (t - (self.lineas[0].inicio - 2.0)) / 0.6)
+
+
+# =========================================================================================
+# BUSCADOR
+# =========================================================================================
+
+class Buscador(Base):
+    con_titulo = False
+    EXTRAS = ["letra", "significado", "canción", "qué significa", "frases"]
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.f = fuente("normal", 46)
+        self.f_sug = fuente("normal", 40)
+        self.f_sug_b = fuente("seminegrita", 40)
+        self.extras = [self.rng.sample(self.EXTRAS, 2) for _ in lineas]
+
+    @staticmethod
+    def _lupa(d, x, y, r, c):
+        d.ellipse((x - r, y - r, x + r, y + r), outline=c, width=5)
+        d.line((x + r * 0.7, y + r * 0.7, x + r * 1.5, y + r * 1.5), fill=c, width=6)
+
+    def dibujar(self, img, t, golpe):
+        k = linea_activa(self.lineas, t, antes=0.4, despues=0.9)
+        img = oscurecer(img, 0.6)
+        if k is None:
+            return img
+        l = self.lineas[k]
+        escrito = tecleado(l, t, self.min)
+        enviado = t > l.fin + 0.25
+        y0 = 640
         img = img.convert("RGBA")
-        sombra = self.sombra.rotate(ang, Image.BICUBIC, expand=True)
-        img.paste((0, 0, 0, 255), (int(cx - sombra.width / 2 + 10), int(cy - sombra.height / 2 + 20)), sombra)
-        img.alpha_composite(movil, (int(cx - movil.width / 2), int(cy - movil.height / 2)))
+        sombra = Image.new("RGBA", (W, 240))
+        ImageDraw.Draw(sombra).rounded_rectangle((70, 40, W - 70, 160), 60, fill=(0, 0, 0, 90))
+        img.alpha_composite(sombra.filter(ImageFilter.GaussianBlur(20)), (0, y0 - 30))
+        d = ImageDraw.Draw(img, "RGBA")
+        d.text((W / 2, y0 - 150), "buscar", font=fuente("negra", 84), fill=(255, 255, 255, 230), anchor="mm")
+        d.rounded_rectangle((70, y0, W - 70, y0 + 120), 60, fill=(255, 255, 255, 255))
+        self._lupa(d, 140, y0 + 56, 18, (120, 120, 128))
+        texto = escrito
+        while self.f.getlength(texto) > W - 330:
+            texto = texto[1:]
+        d.text((190, y0 + 60), texto, font=self.f, fill=(25, 25, 30), anchor="lm")
+        if not enviado and int(t * 2.5) % 2 == 0:
+            x = 190 + self.f.getlength(texto) + 4
+            d.line((x, y0 + 28, x, y0 + 92), fill=(*self.acento, 255), width=4)
+        d.ellipse((W - 150, y0 + 26, W - 82, y0 + 94), fill=(*self.acento, 255))
+        d.rounded_rectangle((W - 124, y0 + 40, W - 108, y0 + 68), 8, fill=(255, 255, 255))
+        d.arc((W - 132, y0 + 48, W - 100, y0 + 80), 0, 180, fill=(255, 255, 255), width=4)
+        if escrito and not enviado:
+            sig = self.lineas[k + 1] if k + 1 < len(self.lineas) else None
+            sugerencias = [" ".join(self.tx(p) for p in l.palabras)] + [f"{escrito} {e}" for e in self.extras[k]]
+            if sig:
+                sugerencias.append(" ".join(self.tx(p) for p in sig.palabras))
+            yy = y0 + 150
+            d.rounded_rectangle((70, yy, W - 70, yy + 96 * len(sugerencias) + 30), 40, fill=(255, 255, 255, 245))
+            for n, s in enumerate(sugerencias):
+                cy = yy + 62 + n * 96
+                self._lupa(d, 132, cy, 14, (150, 150, 158))
+                while self.f_sug.getlength(s) > W - 300:
+                    s = s[:-2] + "…"
+                pre = escrito if s.startswith(escrito) else ""
+                d.text((180, cy), pre, font=self.f_sug, fill=(30, 30, 34), anchor="lm")
+                d.text((180 + self.f_sug.getlength(pre), cy), s[len(pre):], font=self.f_sug_b, fill=(30, 30, 34),
+                       anchor="lm")
+        elif enviado:
+            prog = _lim((t - (l.fin + 0.25)) / 0.3)
+            d.text((W / 2, y0 + 230), "aproximadamente 1 resultado (0,37 segundos)", font=fuente("normal", 30),
+                   fill=(255, 255, 255, int(200 * prog)), anchor="mm")
+            d.text((W / 2, y0 + 330), "no hay nada que hacer.", font=fuente("cursiva", 64),
+                   fill=(255, 255, 255, int(255 * prog)), anchor="mm")
         return img.convert("RGB")
 
 
-# ---------------------------------------------------------------------------------------
-# 2. PANTALLA COMPLETA (tipografía cinética)
-# ---------------------------------------------------------------------------------------
+# =========================================================================================
+# REPRODUCTOR (vista de letra)
+# =========================================================================================
+
+class Reproductor(Base):
+    con_titulo = False
+    X, ANCHO, Y_ACTUAL = 80, 900, 820
+
+    def __init__(self, lineas, duracion=0, **op):
+        super().__init__(lineas, **op)
+        self.duracion = duracion or (lineas[-1].fin + 2 if lineas else 1)
+        self.f = fuente("negra", 70)
+        self.maq = []
+        y = 0
+        for l in lineas:
+            filas = partir([self.tx(p) for p in l.palabras], self.f, self.ANCHO)
+            self.maq.append((filas, y))
+            y += len(filas) * 84 + 46
+        self.tapa = None
+
+    def dibujar(self, img, t, golpe):
+        if not self.lineas:
+            return img
+        peq = img.resize((W // 16, H // 16), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3))
+        fondo = Image.blend(peq.resize((W, H), Image.BILINEAR),
+                            Image.new("RGB", (W, H), tuple(int(c * 0.35) for c in self.acento)), 0.45)
+        if self.tapa is None:
+            self.tapa = img.crop((0, (H - W) // 2, W, (H + W) // 2)).resize((150, 150), Image.BILINEAR)
+        img = fondo.convert("RGBA")
+        d = ImageDraw.Draw(img, "RGBA")
+        k = max(0, ultima_empezada(self.lineas, t, antes=0.25))
+        y_obj = self.maq[k][1]
+        y_ant = self.maq[k - 1][1] if k > 0 else y_obj
+        desp = y_ant + (y_obj - y_ant) * suave((t - (self.lineas[k].inicio - 0.25)) / 0.45)
+        base = self.Y_ACTUAL - desp
+        for j, (filas, yj) in enumerate(self.maq):
+            y = base + yj
+            if y < 250 or y > 1500:
+                continue
+            l = self.lineas[j]
+            for fila in filas:
+                x = self.X
+                for i, tx, w in fila:
+                    if j == k:
+                        a = 255 if t >= l.palabras[i].inicio else 150
+                    else:
+                        a = 70 if j > k else 95
+                    d.text((x, y), tx, font=self.f, fill=(255, 255, 255, a))
+                    x += w + self.f.getlength(" ")
+                y += 84
+        mascara = Image.new("L", (150, 150))
+        ImageDraw.Draw(mascara).rounded_rectangle((0, 0, 149, 149), 18, fill=255)
+        img.paste(self.tapa, (80, 120), mascara)
+        nombre = self.titulo_txt or "sin título"
+        d.text((260, 160), nombre.split("—")[-1].strip()[:22], font=fuente("seminegrita", 44), fill=(255, 255, 255))
+        d.text((260, 218), (nombre.split("—")[0].strip() if "—" in nombre else "nuevo single")[:30],
+               font=fuente("normal", 34), fill=(255, 255, 255, 170))
+        yb = 1560
+        prog = _lim(t / self.duracion)
+        xp = 80 + (W - 160) * prog
+        d.rounded_rectangle((80, yb, W - 80, yb + 10), 5, fill=(255, 255, 255, 70))
+        d.rounded_rectangle((80, yb, xp, yb + 10), 5, fill=(255, 255, 255, 230))
+        d.ellipse((xp - 12, yb - 7, xp + 12, yb + 17), fill=(255, 255, 255))
+        f_t = fuente("normal", 28)
+        d.text((80, yb + 40), f"{int(t) // 60}:{int(t) % 60:02d}", font=f_t, fill=(255, 255, 255, 170))
+        resto = max(0, int(self.duracion - t))
+        d.text((W - 80, yb + 40), f"-{resto // 60}:{resto % 60:02d}", font=f_t, fill=(255, 255, 255, 170), anchor="ra")
+        cx, cy, s = W / 2, yb + 170, 1 + 0.06 * golpe
+        d.rectangle((cx - 24 * s, cy - 34 * s, cx - 8 * s, cy + 34 * s), fill=(255, 255, 255))
+        d.rectangle((cx + 8 * s, cy - 34 * s, cx + 24 * s, cy + 34 * s), fill=(255, 255, 255))
+        for sx in (-1, 1):
+            x0 = cx + sx * 230
+            for o in (0, 30):
+                d.polygon([(x0 + sx * (o - 15), cy - 26), (x0 + sx * (o + 15), cy), (x0 + sx * (o - 15), cy + 26)],
+                          fill=(255, 255, 255, 230))
+        return img.convert("RGB")
+
+
+# =========================================================================================
+# PÓSITS
+# =========================================================================================
+
+class Postits(Base):
+    con_titulo = False
+    COLORES = [(255, 236, 130), (255, 182, 200), (170, 225, 255), (190, 240, 170), (255, 205, 150), (220, 200, 255)]
+    LADO = 640
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.notas = []
+        for k, l in enumerate(lineas):
+            textos = [self.tx(p) for p in l.palabras]
+            tam = 96
+            while True:
+                f = fuente("mano", tam)
+                filas = partir(textos, f, self.LADO - 110)
+                if len(filas) * tam * 1.15 < self.LADO - 140 or tam <= 50:
+                    break
+                tam -= 6
+            self.notas.append({"l": l, "f": f, "filas": filas, "color": self.COLORES[(k + self.rng.randint(0, 5)) % 6],
+                               "giro": self.rng.uniform(-9, 9), "x": W / 2 + self.rng.uniform(-110, 110),
+                               "y": 900 + self.rng.uniform(-150, 150)})
+        self._cache = {}
+
+    def _capa(self, k, t):
+        n = self.notas[k]
+        cantadas = sum(t >= p.inicio for p in n["l"].palabras)
+        clave = (k, cantadas)
+        if clave not in self._cache:
+            L = self.LADO
+            img = Image.new("RGBA", (L + 80, L + 100))
+            sombra = Image.new("L", img.size)
+            ImageDraw.Draw(sombra).polygon([(46, 60), (L + 30, 52), (L + 40, L + 70), (36, L + 62)], fill=120)
+            img.paste((0, 0, 0, 255), (0, 0), sombra.filter(ImageFilter.GaussianBlur(18)))
+            d = ImageDraw.Draw(img)
+            d.rectangle((40, 40, L + 40, L + 40), fill=(*n["color"], 255))
+            d.rectangle((40, 40, L + 40, 110), fill=tuple(int(c * 0.93) for c in n["color"]) + (255,))
+            f, filas = n["f"], n["filas"]
+            y = 40 + (L - len(filas) * f.size * 1.15) / 2 + f.size * 0.6 + 20
+            for fila in filas:
+                x = 40 + (L - ancho_fila(fila, f)) / 2
+                for j, tx, w in fila:
+                    d.text((x, y), tx, font=f, fill=(40, 34, 40, 255 if j < cantadas else 60), anchor="lm")
+                    x += w + f.getlength(" ")
+                y += f.size * 1.15
+            if len(self._cache) > 30:
+                self._cache.clear()
+            self._cache[clave] = img
+        return self._cache[clave]
+
+    def dibujar(self, img, t, golpe):
+        k = ultima_empezada(self.lineas, t, antes=0.2)
+        if k < 0:
+            return img
+        img = img.convert("RGBA")
+        for j in range(max(0, k - 3), k + 1):
+            n = self.notas[j]
+            capa = self._capa(j, t)
+            p = _lim((t - (self.lineas[j].inicio - 0.2)) / 0.28)
+            esc = 1 + 0.5 * (1 - suave(p))
+            if esc > 1.001:
+                capa = capa.resize((int(capa.width * esc), int(capa.height * esc)), Image.BILINEAR)
+            capa = alfa(capa.rotate(n["giro"] + (1 - p) * 14, Image.BICUBIC, expand=True), _lim(p * 6))
+            img.alpha_composite(capa, (int(n["x"] - capa.width / 2), int(n["y"] - capa.height / 2)))
+        return img.convert("RGB")
+
+
+# =========================================================================================
+# POLAROIDS (fotos del propio vídeo)
+# =========================================================================================
+
+class Polaroid(Base):
+    con_titulo = False
+    FOTO = 600
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.fotos = {}
+        self.giros = [self.rng.uniform(-10, 10) for _ in lineas]
+        self.pos = [(W / 2 + self.rng.uniform(-90, 90), 880 + self.rng.uniform(-110, 110)) for _ in lineas]
+        self._cache = {}
+
+    def _capa(self, k, t):
+        l = self.lineas[k]
+        cantadas = sum(t >= p.inicio for p in l.palabras)
+        clave = (k, cantadas)
+        if clave in self._cache:
+            return self._cache[clave]
+        F = self.FOTO
+        img = Image.new("RGBA", (F + 140, F + 330))
+        sombra = Image.new("L", img.size)
+        ImageDraw.Draw(sombra).rectangle((40, 50, F + 100, F + 290), fill=130)
+        img.paste((0, 0, 0, 255), (0, 0), sombra.filter(ImageFilter.GaussianBlur(20)))
+        d = ImageDraw.Draw(img)
+        d.rectangle((30, 30, F + 110, F + 280), fill=(250, 248, 242, 255))
+        img.paste(self.fotos[k], (70, 70))
+        textos = [self.tx(p) for p in l.palabras]
+        tam = 64
+        while True:
+            f = fuente("mano", tam)
+            filas = partir(textos, f, F - 20)
+            if len(filas) <= 2 or tam <= 34:
+                break
+            tam -= 4
+        y = F + 70 + (210 - len(filas) * tam * 1.1) / 2 + tam * 0.55
+        for fila in filas[:3]:
+            x = 70 + (F - ancho_fila(fila, f)) / 2
+            for j, tx, w in fila:
+                d.text((x, y), tx, font=f, fill=(30, 30, 60, 255 if j < cantadas else 0), anchor="lm")
+                x += w + f.getlength(" ")
+            y += tam * 1.1
+        if len(self._cache) > 30:
+            self._cache.clear()
+        self._cache[clave] = img
+        return img
+
+    def dibujar(self, img, t, golpe):
+        k = ultima_empezada(self.lineas, t, antes=0.3)
+        if k < 0:
+            return img
+        if k not in self.fotos:  # "hace la foto" de lo que se ve en ese momento
+            lado = W - 160
+            caja = ((W - lado) // 2, (H - lado) // 2, (W + lado) // 2, (H + lado) // 2)
+            self.fotos[k] = img.crop(caja).resize((self.FOTO, self.FOTO), Image.BILINEAR).point(
+                lambda v: int(14 + v * 0.92))
+        lienzo = oscurecer(img, 0.85).convert("RGBA")
+        for j in range(max(0, k - 2), k + 1):
+            if j not in self.fotos:
+                continue
+            p = _lim((t - (self.lineas[j].inicio - 0.3)) / 0.35)
+            capa = self._capa(j, t)
+            esc = 1 + 0.35 * (1 - suave(p))
+            if esc > 1.001:
+                capa = capa.resize((int(capa.width * esc), int(capa.height * esc)), Image.BILINEAR)
+            capa = alfa(capa.rotate(self.giros[j] * suave(p), Image.BICUBIC, expand=True), _lim(p * 2.5))
+            x, y = self.pos[j]
+            lienzo.alpha_composite(capa, (int(x - capa.width / 2), int(y - capa.height / 2)))
+        flash = _lim(1 - (t - (self.lineas[k].inicio - 0.3)) / 0.18)
+        if flash > 0:
+            lienzo = Image.blend(lienzo, Image.new("RGBA", (W, H), (255, 255, 255, 255)), 0.7 * flash)
+        return lienzo.convert("RGB")
+
+
+# =========================================================================================
+# VENTANAS RETRO (Y2K)
+# =========================================================================================
+
+class Ventanas(Base):
+    con_titulo = False
+    ANCHO = 820
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.f = fuente("retro", 44)
+        self.f_bar = fuente("retro", 28)
+        nombres = ["mensaje.exe", "error.txt", "aviso", "nueva_notificacion", "corazon.exe", "alerta!!"]
+        self.vent = []
+        for k, l in enumerate(lineas):
+            filas = partir([self.tx(p) for p in l.palabras], self.f, self.ANCHO - 230)
+            self.vent.append({"l": l, "filas": filas, "h": 260 + len(filas) * 58, "nombre": self.rng.choice(nombres),
+                              "x": self.rng.uniform(40, W - self.ANCHO - 40),
+                              "y": 520 + (k % 4) * 110 + self.rng.uniform(-60, 60)})
+
+    def _capa(self, k, t, activa):
+        v = self.vent[k]
+        w, h = self.ANCHO, v["h"]
+        img = Image.new("RGBA", (w + 16, h + 16))
+        d = ImageDraw.Draw(img)
+        d.rectangle((12, 12, w + 12, h + 12), fill=(0, 0, 0, 110))
+        d.rectangle((0, 0, w, h), fill=(236, 230, 240, 255), outline=(40, 30, 50, 255), width=3)
+        d.line((3, 3, w - 3, 3), fill=(255, 255, 255, 255), width=3)
+        a1, a2 = ((255, 120, 190), (140, 110, 255)) if activa else ((160, 150, 170), (190, 180, 200))
+        for x in range(4, w - 4, 4):  # barra de título degradada
+            c = tuple(int(a1[i] + (a2[i] - a1[i]) * x / w) for i in range(3))
+            d.line((x, 6, x, 58), fill=(*c, 255), width=4)
+        d.text((22, 32), v["nombre"], font=self.f_bar, fill=(255, 255, 255), anchor="lm")
+        for n, s in enumerate(("_", "□", "x")):
+            bx = w - 150 + n * 46
+            d.rectangle((bx, 14, bx + 38, 50), fill=(236, 230, 240), outline=(40, 30, 50), width=2)
+            d.text((bx + 19, 31), s, font=self.f_bar, fill=(30, 20, 40), anchor="mm")
+        d.polygon([(70, 110), (120, 196), (20, 196)], fill=(255, 210, 60), outline=(40, 30, 50))
+        d.text((70, 168), "!", font=fuente("negra", 56), fill=(40, 30, 50), anchor="mm")
+        y = 110
+        for fila in v["filas"]:
+            x = 170
+            for j, tx, ww in fila:
+                d.text((x, y), tx, font=self.f, fill=(30, 20, 40, 255 if t >= v["l"].palabras[j].inicio else 70))
+                x += ww + self.f.getlength(" ")
+            y += 58
+        bx, by = w / 2 - 110, h - 100
+        d.rectangle((bx, by, bx + 220, by + 66), fill=(236, 230, 240), outline=(40, 30, 50), width=3)
+        d.rectangle((bx + 6, by + 6, bx + 214, by + 60), outline=(120, 110, 130), width=1)
+        d.text((bx + 110, by + 33), "aceptar", font=self.f_bar, fill=(30, 20, 40), anchor="mm")
+        return img
+
+    def dibujar(self, img, t, golpe):
+        k = ultima_empezada(self.lineas, t, antes=0.1)
+        if k < 0:
+            return img
+        img = img.convert("RGBA")
+        for j in range(max(0, k - 4), k + 1):
+            v = self.vent[j]
+            p = _lim((t - (self.lineas[j].inicio - 0.1)) / 0.12)
+            capa = self._capa(j, t, j == k)
+            if p < 1:
+                e = 0.4 + 0.6 * p
+                capa = capa.resize((max(1, int(capa.width * e)), max(1, int(capa.height * e))), Image.NEAREST)
+            img.alpha_composite(capa, (int(v["x"] + (self.ANCHO - capa.width) / 2),
+                                       int(v["y"] + (v["h"] - capa.height) / 2)))
+        return img.convert("RGB")
+
+
+# =========================================================================================
+# NEÓN
+# =========================================================================================
+
+class Neon(Base):
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self._cache = {}
+        self.colores = [self.acento, (80, 220, 255), (255, 90, 200), (255, 200, 80)]
+
+    def _capa(self, k, encendidas, parpadeo):
+        clave = (k, encendidas, parpadeo)
+        if clave in self._cache:
+            return self._cache[clave]
+        l = self.lineas[k]
+        color = self.colores[k % len(self.colores)]
+        tipo = "cursiva" if k % 2 else "negra"
+        f = fuente(tipo, 128 if tipo == "cursiva" else 104)
+        filas = partir([self.tx(p) if tipo == "cursiva" else p.texto.upper() for p in l.palabras], f, 900)
+        nitido = Image.new("RGBA", (W, int(len(filas) * f.size * 1.15 + 300)))
+        d = ImageDraw.Draw(nitido)
+        y = 150 + f.size * 0.55
+        for fila in filas:
+            x = (W - ancho_fila(fila, f)) / 2
+            for j, tx, w in fila:
+                if j < encendidas and not (j == encendidas - 1 and parpadeo):
+                    d.text((x, y), tx, font=f, fill=(*color, 255), anchor="lm", stroke_width=5, stroke_fill=(*color, 255))
+                    d.text((x, y), tx, font=f, fill=(255, 255, 255, 255), anchor="lm")
+                else:  # tubo apagado
+                    d.text((x, y), tx, font=f, fill=(0, 0, 0, 0), anchor="lm", stroke_width=3,
+                           stroke_fill=(*[int(c * 0.35) for c in color], 160))
+                x += w + f.getlength(" ")
+            y += f.size * 1.15
+        brillo = nitido.resize((W // 4, nitido.height // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(9))
+        brillo = brillo.resize(nitido.size, Image.BILINEAR)
+        capa = Image.new("RGBA", nitido.size)
+        capa.alpha_composite(brillo)
+        capa.alpha_composite(brillo)
+        capa.alpha_composite(nitido)
+        if len(self._cache) > 30:
+            self._cache.clear()
+        self._cache[clave] = capa
+        return capa
+
+    def dibujar(self, img, t, golpe):
+        k = linea_activa(self.lineas, t, antes=0.2, despues=1.0)
+        img = oscurecer(img, 0.4)
+        if k is None:
+            return img
+        l = self.lineas[k]
+        encendidas = sum(t >= p.inicio for p in l.palabras)
+        ultima = l.palabras[encendidas - 1] if encendidas else None
+        parpadeo = bool(ultima and t - ultima.inicio < 0.14 and int(t * 30) % 3 == 0)
+        capa = self._capa(k, encendidas, parpadeo)
+        img = img.convert("RGBA")
+        img.alpha_composite(alfa(capa, 0.85 + 0.15 * golpe), (0, int(880 - capa.height / 2)))
+        return img.convert("RGB")
+
+
+# =========================================================================================
+# MÁQUINA DE ESCRIBIR
+# =========================================================================================
+
+class Maquina(Base):
+    con_titulo = False
+    PAPEL_W = 900
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.f = fuente("maquina", 56)
+        self.alto = 80
+        self.filas_de = [partir([self.tx(p) for p in l.palabras], self.f, self.PAPEL_W - 180) for l in lineas]
+        self.giro = self.rng.uniform(-3, 3)
+
+    def dibujar(self, img, t, golpe):
+        if not self.lineas or t < self.lineas[0].inicio - 1.2:
+            return img
+        filas_txt, cursor_x = [], 140
+        for k, l in enumerate(self.lineas):
+            if t < l.inicio:
+                break
+            restante = len(tecleado(l, t, self.min))
+            for fila in self.filas_de[k]:
+                completa = " ".join(tx for _, tx, _ in fila)
+                trozo = completa[:max(0, restante)]
+                restante -= len(completa) + 1
+                if trozo:
+                    filas_txt.append(trozo)
+            filas_txt.append("")
+        papel = Image.new("RGBA", (self.PAPEL_W, 1500), (248, 244, 232, 255))
+        d = ImageDraw.Draw(papel)
+        for yy in range(200, 1500, self.alto):
+            d.line((50, yy + 14, self.PAPEL_W - 50, yy + 14), fill=(200, 210, 230, 120), width=2)
+        d.line((110, 0, 110, 1500), fill=(240, 160, 170, 160), width=3)
+        y = 150
+        for n, txt in enumerate(filas_txt):
+            d.text((140, y), txt, font=self.f, fill=(34, 30, 40, 235), anchor="ls")
+            if txt:
+                cursor_x = 140 + self.f.getlength(txt)
+            y += self.alto
+        papel = papel.rotate(self.giro, Image.BICUBIC, expand=True)
+        subir = max(0, len(filas_txt) - 6) * self.alto  # el papel sube como el carro de la máquina
+        entrada = suave((t - (self.lineas[0].inicio - 1.2)) / 0.8)
+        y_papel = 260 - subir - (1 - entrada) * 1500 + 3 * golpe
+        x_papel = (W - papel.width) / 2 + (self.PAPEL_W / 2 - cursor_x) * 0.25
+        img = oscurecer(img, 0.75).convert("RGBA")
+        pegar_con_sombra(img, papel, x_papel, y_papel, radio=4, blur=26, fuerza=150)
+        return img.convert("RGB")
+
+
+# =========================================================================================
+# PANTALLA COMPLETA (tipografía cinética)
+# =========================================================================================
 
 class Pantalla(Base):
-    ANCHO = 930
-    CENTRO_Y = 860
+    ANCHO, CENTRO_Y = 930, 860
 
-    def __init__(self, lineas, acento=(255, 120, 170), semilla=0, **_):
-        self.lineas = lineas
-        self.acento = acento
-        self.rng = random.Random(semilla)
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
         self.bloques = [self._maquetar(l) for l in lineas]
 
     def _maquetar(self, linea):
-        """Parte la frase en filas de 1-3 palabras y estira cada fila al ancho de la pantalla."""
         filas, fila = [], []
         for p in linea.palabras:
             largo = sum(len(x.texto) for x in fila) + len(p.texto)
@@ -292,15 +1001,13 @@ class Pantalla(Base):
             cortas = all(len(p.texto) <= 3 for p in fila)
             tipo = "cursiva" if cortas else "negra"
             textos = [(p.texto.lower() if cortas else p.texto.upper()) for p in fila]
-            f100 = fuente(tipo, 100)
-            ancho100 = f100.getlength(" ".join(textos))
+            ancho100 = fuente(tipo, 100).getlength(" ".join(textos))
             tam = _lim(100 * self.ANCHO / max(ancho100, 1), 80, 250 if not cortas else 180)
             bloque.append({"tipo": tipo, "tam": tam, "palabras": list(zip(fila, textos))})
         alto = sum(b["tam"] * 1.06 for b in bloque)
-        if alto > 1150:  # demasiado alto: reducir todo
-            k = 1150 / alto
+        if alto > 1150:
             for b in bloque:
-                b["tam"] *= k
+                b["tam"] *= 1150 / alto
         y = self.CENTRO_Y - sum(b["tam"] * 1.06 for b in bloque) / 2
         colocadas = []
         for b in bloque:
@@ -318,17 +1025,14 @@ class Pantalla(Base):
 
     def dibujar(self, img, t, golpe):
         k = linea_activa(self.lineas, t, antes=0.08, despues=0.7)
-        oscuro = 0.62 if k is not None else 0.85
-        img = img.point(lambda v: int(v * oscuro))
+        img = oscurecer(img, 0.62 if k is not None else 0.85)
         if k is None:
             return img
         linea = self.lineas[k]
         sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
         fin_vis = min(sig - 0.02, linea.fin + 0.7)
         salida = _lim((t - (fin_vis - 0.15)) / 0.15)
-        temblor = golpe * 7
-        ox = math.sin(t * 53) * temblor
-        oy = math.cos(t * 41) * temblor
+        ox, oy = math.sin(t * 53) * golpe * 7, math.cos(t * 41) * golpe * 7
         capa = Image.new("RGBA", (W, H))
         d = ImageDraw.Draw(capa)
         for c in self.bloques[k]:
@@ -336,56 +1040,45 @@ class Pantalla(Base):
             if t < p.inicio - 0.04:
                 continue
             prog = (t - (p.inicio - 0.04)) / 0.16
-            activa = p.inicio <= t < p.fin + 0.05
-            color = (*self.acento, 255) if activa else (255, 255, 255, 255)
+            color = (*self.acento, 255) if p.inicio <= t < p.fin + 0.05 else (255, 255, 255, 255)
             x, y = c["x"] + ox, c["y"] + oy - 30 * salida
-            if prog < 1:  # la palabra entra grande y girada y se asienta
+            if prog < 1:
                 esc = 1 + 0.9 * (1 - rebote(prog))
                 f = c["f"]
                 tmp = Image.new("RGBA", (int(c["w"] + 40), int(f.size * 1.4)))
                 ImageDraw.Draw(tmp).text((20, tmp.height / 2), c["tx"], font=f, fill=color, anchor="lm",
                                          stroke_width=3, stroke_fill=(0, 0, 0, 120))
                 tmp = tmp.resize((int(tmp.width * esc), int(tmp.height * esc)), Image.BILINEAR)
-                tmp = tmp.rotate(c["giro"] * (1 - prog), Image.BILINEAR, expand=True)
-                a = _lim(prog * 2.5)
-                if a < 1:
-                    tmp.putalpha(tmp.getchannel("A").point(lambda v: int(v * a)))
+                tmp = alfa(tmp.rotate(c["giro"] * (1 - prog), Image.BILINEAR, expand=True), _lim(prog * 2.5))
                 capa.alpha_composite(tmp, (int(x + c["w"] / 2 - tmp.width / 2), int(y - tmp.height / 2)))
             else:
                 d.text((x + 5, y + 7), c["tx"], font=c["f"], fill=(0, 0, 0, 110), anchor="lm")
-                d.text((x, y), c["tx"], font=c["f"], fill=color, anchor="lm", stroke_width=3,
-                       stroke_fill=(0, 0, 0, 120))
-        if salida > 0:
-            capa.putalpha(capa.getchannel("A").point(lambda v: int(v * (1 - salida))))
+                d.text((x, y), c["tx"], font=c["f"], fill=color, anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0, 120))
         img = img.convert("RGBA")
-        img.alpha_composite(capa)
+        img.alpha_composite(alfa(capa, 1 - salida))
         return img.convert("RGB")
 
 
-# ---------------------------------------------------------------------------------------
-# 3. CÁMARA QUE VIAJA ENTRE FRASES
-# ---------------------------------------------------------------------------------------
+# =========================================================================================
+# CÁMARA QUE VIAJA ENTRE FRASES
+# =========================================================================================
 
 class Camara(Base):
     CENTRO = (W / 2, 900)
 
-    def __init__(self, lineas, acento=(255, 120, 170), minusculas=True, semilla=0, **_):
-        self.lineas = lineas
-        self.acento = acento
-        self.min = minusculas
-        rng = random.Random(semilla)
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
         self.puntos = []
         x = y = 0.0
         for k in range(len(lineas)):
             if k:
-                x += rng.choice((-1, 1)) * rng.uniform(380, 620)
-                y += rng.uniform(520, 760)
-            self.puntos.append((x, y, rng.uniform(-11, 11), rng.uniform(0.9, 1.15),
+                x += self.rng.choice((-1, 1)) * self.rng.uniform(380, 620)
+                y += self.rng.uniform(520, 760)
+            self.puntos.append((x, y, self.rng.uniform(-11, 11), self.rng.uniform(0.9, 1.15),
                                 "cursiva" if k % 2 else "negra"))
         self._cache = {}
 
     def _capa(self, k, t):
-        """Imagen de la frase k (se rehace solo cuando cambia la palabra que suena)."""
         l = self.lineas[k]
         cantadas = sum(t >= p.inicio for p in l.palabras)
         activa = next((j for j, p in enumerate(l.palabras) if p.inicio <= t < p.fin + 0.05), -1)
@@ -394,35 +1087,19 @@ class Camara(Base):
             return self._cache[clave]
         tipo = self.puntos[k][4]
         f = fuente(tipo, 104 if tipo == "negra" else 118)
-        txt = [(p.texto.upper() if tipo == "negra" else (p.texto.lower() if self.min else p.texto))
-               for p in l.palabras]
-        esp = f.getlength(" ")
-        filas, fila, ancho = [], [], 0
-        for j, tx in enumerate(txt):
-            w = f.getlength(tx)
-            if fila and ancho + esp + w > 860:
-                filas.append((fila, ancho))
-                fila, ancho = [], 0
-            ancho += (esp if fila else 0) + w
-            fila.append((j, tx, w))
-        filas.append((fila, ancho))
+        filas = partir([p.texto.upper() if tipo == "negra" else self.tx(p) for p in l.palabras], f, 860)
         alto_f = f.size * 1.12
-        img = Image.new("RGBA", (int(max(a for _, a in filas) + 80), int(alto_f * len(filas) + 60)))
+        img = Image.new("RGBA", (int(max(ancho_fila(fl, f) for fl in filas) + 80), int(alto_f * len(filas) + 60)))
         d = ImageDraw.Draw(img)
         y = 30 + alto_f / 2
-        for fila, ancho in filas:
-            x = (img.width - ancho) / 2
+        for fila in filas:
+            x = (img.width - ancho_fila(fila, f)) / 2
             for j, tx, w in fila:
                 p = l.palabras[j]
-                if j == activa:
-                    c = (*self.acento, 255)
-                elif t >= p.inicio:
-                    c = (255, 255, 255, 255)
-                else:
-                    c = (255, 255, 255, 80)
+                c = (*self.acento, 255) if j == activa else ((255, 255, 255, 255) if t >= p.inicio else (255, 255, 255, 80))
                 d.text((x + 4, y + 6), tx, font=f, fill=(0, 0, 0, 90 if t >= p.inicio else 30), anchor="lm")
                 d.text((x, y), tx, font=f, fill=c, anchor="lm", stroke_width=2, stroke_fill=(0, 0, 0, c[3] // 3))
-                x += w + esp
+                x += w + f.getlength(" ")
             y += alto_f
         if len(self._cache) > 40:
             self._cache.clear()
@@ -430,7 +1107,6 @@ class Camara(Base):
         return img
 
     def camara(self, t):
-        """Posición (x, y), giro y zoom de la cámara en el instante t."""
         L = self.lineas
         if not L:
             return 0, 0, 0, 1
@@ -446,13 +1122,10 @@ class Camara(Base):
             s = suave((t - ini) / (fin - ini))
             x2, y2, g2, e2, _ = self.puntos[k + 1]
             x, y, giro, esc = x + (x2 - x) * s, y + (y2 - y) * s, giro + (g2 - giro) * s, esc + (e2 - esc) * s
-            esc *= 1 - 0.18 * math.sin(math.pi * s)  # se aleja un poco a mitad del viaje
-        if t < L[0].inicio:  # al principio, la cámara llega desde abajo
-            s = suave((t - (L[0].inicio - 1.2)) / 1.2)
-            y -= (1 - s) * 500
-        x += 18 * math.sin(t * 0.7)
-        y += 14 * math.cos(t * 0.5)
-        return x, y, giro * 0.75, esc
+            esc *= 1 - 0.18 * math.sin(math.pi * s)
+        if t < L[0].inicio:
+            y -= (1 - suave((t - (L[0].inicio - 1.2)) / 1.2)) * 500
+        return x + 18 * math.sin(t * 0.7), y + 14 * math.cos(t * 0.5), giro * 0.75, esc
 
     def fondo(self, t, t_escena):
         x, y, _, esc = self.camara(t)
@@ -465,14 +1138,11 @@ class Camara(Base):
         cx, cy, giro_cam, esc_cam = self.camara(t)
         zoom = esc_cam * (1 + 0.035 * golpe)
         rad = math.radians(giro_cam)
-        img = img.point(lambda v: int(v * 0.8)).convert("RGBA")
+        img = oscurecer(img, 0.8).convert("RGBA")
         k_act = linea_activa(self.lineas, t, antes=0.6, despues=99)
         for k, (px, py, giro, esc, _) in enumerate(self.puntos):
-            if k_act is not None and not (k_act - 2 <= k <= k_act + 1):
+            if (k_act is not None and not (k_act - 2 <= k <= k_act + 1)) or t < self.lineas[k].inicio - 1.5:
                 continue
-            if t < self.lineas[k].inicio - 1.5:
-                continue
-            # del "mundo" a la pantalla
             dx, dy = (px - cx) * zoom, (py - cy) * zoom
             sx = self.CENTRO[0] + dx * math.cos(rad) + dy * math.sin(rad)
             sy = self.CENTRO[1] - dx * math.sin(rad) + dy * math.cos(rad)
@@ -482,18 +1152,70 @@ class Camara(Base):
             e = zoom * esc
             capa = capa.resize((max(1, int(capa.width * e)), max(1, int(capa.height * e))), Image.BILINEAR)
             capa = capa.rotate(giro - giro_cam, Image.BICUBIC, expand=True)
-            vieja = k_act is not None and k < k_act
-            if vieja:
-                capa.putalpha(capa.getchannel("A").point(lambda v: int(v * 0.35)))
+            if k_act is not None and k < k_act:
+                capa = alfa(capa, 0.35)
             img.alpha_composite(capa, (int(sx - capa.width / 2), int(sy - capa.height / 2)))
         return img.convert("RGB")
 
 
-MODOS = {"chat": Chat, "pantalla": Pantalla, "camara": Camara}
+# =========================================================================================
+# MEZCLA: cambia de modo cada 2-3 frases
+# =========================================================================================
+
+class Mezcla(Base):
+    def __init__(self, lineas, modos=None, **op):
+        super().__init__(lineas, **op)
+        disponibles = [m for m in (modos or MODOS) if m in MODOS and m != "mezcla"]
+        self.rng.shuffle(disponibles)
+        cola = []
+        self.bloques = []
+        i = n = 0
+        while i < len(lineas):
+            tam = self.rng.choice((2, 2, 3))
+            if len(lineas) - (i + tam) == 1:
+                tam += 1  # que no quede una frase suelta al final
+            trozo = lineas[i:i + tam]
+            if not cola:
+                cola = disponibles[:]
+                self.rng.shuffle(cola)
+                if self.bloques and cola[0] == self.bloques[-1][2]:
+                    cola.append(cola.pop(0))
+            modo = cola.pop(0)
+            inst = MODOS[modo](trozo, **{**op, "semilla": op.get("semilla", 0) + n})
+            desde = 0.0 if not self.bloques else trozo[0].inicio - 0.6
+            self.bloques.append((desde, inst, modo))
+            print(f"[letra] {trozo[0].inicio:6.1f}s  {modo}", flush=True)
+            i += tam
+            n += 1
+
+    def _activo(self, t):
+        actual = (self.bloques[0][0], self.bloques[0][1]) if self.bloques else (0, None)
+        for desde, inst, _ in self.bloques:
+            if t >= desde:
+                actual = (desde, inst)
+        return actual
+
+    def fondo(self, t, t_escena):
+        desde, a = self._activo(t)
+        return a.fondo(t, max(t_escena, desde)) if a else None
+
+    def titulo(self, t):
+        _, a = self._activo(t)
+        return a.titulo(t) if a else True
+
+    def dibujar(self, img, t, golpe):
+        _, a = self._activo(t)
+        return a.dibujar(img, t, golpe) if a else img
+
+
+MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
+         "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
+         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "mezcla": Mezcla}
 
 
 def crear(modo, lineas, **opciones):
+    if not lineas or modo in (None, "", "clasica"):
+        return None
     if modo == "aleatorio":
-        modo = random.Random(opciones.get("semilla", 0)).choice(list(MODOS))
-    clase = MODOS.get(modo)
-    return clase(lineas, **opciones) if clase else None
+        modo = random.Random(opciones.get("semilla", 0)).choice([m for m in MODOS if m != "mezcla"])
+    return MODOS.get(modo, Mezcla)(lineas, **opciones)

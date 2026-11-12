@@ -24,8 +24,10 @@ Subes un trozo de tu canción desde `/videoclip` y, sin hacer nada más:
    - **Aesthetic tipo Pinterest** (por defecto): clips de chicas/ambiente de Pexels (o tus propios clips y fotos)
      que cambian en los golpes de la canción, con zoom lento, filtro de película, grano y letra fina en cursiva.
      Necesita el secreto `PEXELS_API_KEY` en GitHub (gratis en pexels.com/api).
-   - La letra puede ir **animada (videolyrics)**: como **chat de móvil** (mensajes, "escribiendo…", visto ✓✓),
-     a **pantalla completa** palabra a palabra, o con una **cámara que viaja** de frase en frase.
+   - La letra va **animada (videolyrics)** con 12 estilos: chat de móvil, notificaciones en la pantalla de
+     bloqueo, nota del móvil, buscador, reproductor de música, pósits, polaroids, ventanas retro Y2K, neón,
+     máquina de escribir, pantalla completa y cámara que viaja. Por defecto, **mezcla**: cambia de estilo
+     cada 2-3 frases (en la web eliges qué estilos entran).
    - **Visualizador de música**: espectro circular, pulsos en cada beat y partículas.
 3. Se **sube a TikTok** con tu texto y hashtags (o a tus borradores).
 

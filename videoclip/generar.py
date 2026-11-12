@@ -11,7 +11,8 @@ La carpeta tiene el audio (audio.mp3/.wav/.m4a…), opcionalmente portada.jpg y 
   "estilo": "estetico",                      estetico (clips tipo Pinterest) o musica (visualizador)
   "tematica": "chica aesthetic",             temática de los clips (o tus clips en la carpeta clips/)
   "filtro": "calido",                        calido, suave, noche, bn
-  "letra_animada": "chat",                   chat, pantalla, camara, aleatorio o clasica (subtítulos)
+  "letra_animada": "mezcla",                 mezcla, chat, notificaciones, notas, buscador, reproductor, postits,
+                                             polaroid, ventanas, neon, maquina, pantalla, camara, aleatorio, clasica
   "paleta": "neon",                          (estilo musica) neon, atardecer, oceano, fuego, verde, rosa
   "idioma": "es", "modelo": "large-v3", "separar_voz": true,
   "publicar": true, "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE"
@@ -110,7 +111,8 @@ def main(carpeta):
                                               os.path.join(carpeta, "_clips"), semilla)
             estetico.renderizar(a, lineas, clip, video, clips, titulo=cfg.get("titulo", ""),
                                 filtro=cfg.get("filtro", "calido"), minusculas=cfg.get("minusculas", True),
-                                modo_letra=cfg.get("letra_animada", "chat"),
+                                modo_letra=cfg.get("letra_animada", "mezcla"),
+                                modos_mezcla=cfg.get("modos_mezcla") or None,
                                 semilla=semilla)
             shutil.rmtree(os.path.join(carpeta, "_clips"), ignore_errors=True)
         os.remove(clip)

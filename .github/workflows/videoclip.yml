@@ -40,7 +40,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          sudo apt-get install -y -qq fonts-montserrat fonts-ebgaramond || true
+          for f in fonts-montserrat fonts-ebgaramond fonts-inter fonts-comic-neue fonts-liberation fonts-dejavu; do
+            sudo apt-get install -y -qq $f || true
+          done
 
       - name: Librerías de Python
         run: |

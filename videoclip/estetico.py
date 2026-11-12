@@ -13,6 +13,7 @@ import subprocess
 
 import numpy as np
 import requests
+import escenas as mod_escenas
 import letras
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -192,7 +193,7 @@ class Fuente:
 
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
-                 modo_letra="clasica", modos_mezcla=None):
+                 modo_letra="clasica", modos_mezcla=None, escena=None):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -204,19 +205,25 @@ class Estetico:
         self._sombra_k = None
         acento = {"calido": (232, 112, 140), "suave": (214, 120, 190), "noche": (90, 150, 255),
                   "bn": (150, 150, 150)}.get(filtro, (232, 112, 140))
+        self.escena = mod_escenas.crear(escena, semilla, analisis) if escena else None
+        if self.escena:
+            acento = self.escena.acento
+            if self.escena.modos and modo_letra in ("mezcla", "aleatorio"):
+                modos_mezcla = [m for m in (modos_mezcla or self.escena.modos) if m in self.escena.modos] \
+                    or self.escena.modos
         self.anim = letras.crear(modo_letra, lineas, titulo=titulo, acento=acento, minusculas=minusculas,
                                  semilla=semilla, duracion=analisis.duracion,
                                  modos=modos_mezcla)
         self.tabla = tabla_filtro(filtro)
         self.puntos = cortes(analisis)
         # asignar un clip a cada escena (sin repetir seguidos)
-        orden = clips[:]
+        orden = clips[:] or [None]
         self.rng.shuffle(orden)
         self.escenas = []
         for k in range(len(self.puntos) - 1):
             ruta = orden[k % len(orden)]
             dur = self.puntos[k + 1] - self.puntos[k]
-            total = _duracion(ruta) if ruta.lower().endswith(EXT_VIDEO) else 0
+            total = _duracion(ruta) if ruta and ruta.lower().endswith(EXT_VIDEO) else 0
             ini = self.rng.uniform(0, max(0.0, total - dur - 0.5)) if total else 0
             self.escenas.append((self.puntos[k], self.puntos[k + 1], ruta, ini))
         # viñeta y grano precalculados
@@ -330,6 +337,14 @@ class Estetico:
                stroke_width=2, stroke_fill=(0, 0, 0, 70))
 
 
+class _SinClip:
+    def siguiente(self):
+        return None
+
+    def cerrar(self):
+        pass
+
+
 def renderizar(analisis, lineas, audio, salida, clips, **opciones):
     est = Estetico(analisis, lineas, clips, **opciones)
     fps = analisis.fps
@@ -342,17 +357,22 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
     total = analisis.frames
     i = 0
     for n, (ini, fin, ruta, offset) in enumerate(est.escenas):
-        fuente = Fuente(ruta, offset, fin - ini, fps)
+        fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
         direccion = 1 if n % 2 else -1
         f_ini, f_fin = int(round(ini * fps)), min(total, int(round(fin * fps)))
         try:
             for i in range(f_ini, f_fin):
                 prog = (i - f_ini) / max(1, f_fin - f_ini)
-                extra = est.anim.fondo(i / fps, ini) if est.anim else None
-                img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
-                img = est._color(img, i)
+                if est.escena:  # escenario dibujado (lago, paisaje…)
+                    img = est.escena.fotograma(i, i / fps, analisis.golpe[i])
+                    img = ImageChops.add(ImageChops.multiply(img, est.vineta), est.granos[i % len(est.granos)],
+                                         scale=1, offset=-11)
+                else:
+                    extra = est.anim.fondo(i / fps, ini) if est.anim else None
+                    img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
+                    img = est._color(img, i)
                 desde_corte = i - f_ini
-                if n > 0 and desde_corte < 4:  # destello suave en cada corte
+                if n > 0 and desde_corte < 4 and not est.escena:  # destello suave en cada corte
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
                 if est.anim:
                     img = est.anim.dibujar(img, i / fps, analisis.golpe[i])
@@ -361,6 +381,8 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
                 else:
                     est._titulo(img)
                     est._subtitulos(img, i / fps)
+                if est.escena:
+                    img = est.escena.despues(img, i, i / fps, analisis.golpe[i])
                 if i < 8:
                     img = Image.blend(Image.new("RGB", (W, H)), img, i / 8)
                 proc.stdin.write(img.tobytes())

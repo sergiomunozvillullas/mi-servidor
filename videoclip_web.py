@@ -38,11 +38,16 @@ ESTILOS_LETRA = {
     "pantalla": "🔠 Pantalla completa palabra a palabra", "camara": "🎥 La cámara viaja entre frases"}
 LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_LETRA,
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
+ESCENARIOS = {"sorpresa": "🎲 Sorpresa (uno distinto cada vez)",
+              "clips": "👩 Clips aesthetic de chicas (Pexels o tus clips)",
+              "lago": "🌙 Lago: la letra se refleja en el agua", "paisaje": "🏔️ Paisaje al atardecer",
+              "lluvia": "🌧️ Lluvia en la ventana y luces de ciudad", "galaxia": "🌌 Viaje por la galaxia",
+              "visualizador": "🎵 Visualizador de música"}
 FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "Frío / noche", "bn": "Blanco y negro"}
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
                "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido",
-               "letra_animada": "mezcla", "modos_mezcla": []}
+               "letra_animada": "mezcla", "modos_mezcla": [], "escena": "sorpresa"}
 
 
 # --- GitHub ------------------------------------------------------------------
@@ -168,7 +173,8 @@ def inicio():
                 "hashtags": f.get("hashtags", "").strip(),
                 "inicio": float(f.get("inicio") or 0), "duracion": float(f.get("duracion") or 0),
                 "paleta": f.get("paleta") if f.get("paleta") in PALETAS else "neon",
-                "estilo": "musica" if f.get("estilo") == "musica" else "estetico",
+                "escena": f.get("escena") if f.get("escena") in ESCENARIOS else "sorpresa",
+                "estilo": "musica" if f.get("escena") == "visualizador" else "estetico",
                 "tematica": f.get("tematica_libre", "").strip() or (
                     f.get("tematica") if f.get("tematica") in TEMATICAS else "chica aesthetic"),
                 "filtro": f.get("filtro") if f.get("filtro") in FILTROS else "calido",
@@ -181,7 +187,7 @@ def inicio():
                     "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY")
                 else "PUBLIC_TO_EVERYONE",
             }
-            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla")})
+            _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "titulo", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -208,15 +214,36 @@ def inicio():
     def opc(valor, texto, actual):
         return f"<option value='{valor}'{' selected' if valor == actual else ''}>{texto}</option>"
 
+    otro_esc = "".join(opc(k, v, "sorpresa") for k, v in ESCENARIOS.items())
+    otra_letra = opc("sorpresa", "🎲 Letra sorpresa", "sorpresa") + "".join(
+        opc(k, v, "") for k, v in LETRAS.items() if k != "aleatorio")
+
+    def fila(c, res):
+        ok = bool(res and res.get("ok"))
+        de = res.get("video_de", c) if ok else c
+        detalle = (f" <span class=muted>· {html.escape(ESCENARIOS.get(res.get('escena'), res.get('escena', '')))}"
+                   f" · {html.escape(LETRAS.get(res.get('letra_animada'), ''))}</span>"
+                   if ok and res.get("escena") else "")
+        h = f"<tr><td><b>{html.escape(c)}</b>{detalle}<br>{_estado_html(res)}"
+        if ok:
+            h += (f"<br><a href='/videoclip/archivo/{de}/video.mp4'>⬇️ Vídeo</a> · "
+                  f"<a href='/videoclip/archivo/{de}/letra.srt'>Subtítulos</a> · "
+                  f"<a href='/videoclip/archivo/{c}/descripcion.txt'>Texto del post</a>"
+                  f"<form method=post action='/videoclip/otro/{c}' class=fila style='margin-top:8px'>"
+                  f"<select name=escena style='width:auto'>{otro_esc}</select>"
+                  f"<select name=letra_animada style='width:auto'>{otra_letra}</select>"
+                  f"<button class='btn sec'>🎲 Generar otro estilo</button></form>")
+            if not (res.get("tiktok") or {}).get("publish_id"):
+                h += (f"<form method=post action='/videoclip/publicar/{c}' style='margin-top:6px'>"
+                      f"<button>📤 Subir este a TikTok</button></form>")
+        if res and res.get("letra"):
+            h += (f"<details><summary class=muted>Letra</summary><pre style='white-space:pre-wrap'>"
+                  f"{html.escape(res['letra'])}</pre></details>")
+        return h + "</td></tr>"
+
     try:
-        filas = "".join(
-            f"<tr><td><b>{html.escape(c)}</b><br>{_estado_html(res)}"
-            + (f"<br><a href='/videoclip/archivo/{c}/video.mp4'>⬇️ Vídeo</a> · "
-               f"<a href='/videoclip/archivo/{c}/letra.srt'>Subtítulos</a> · "
-               f"<a href='/videoclip/archivo/{c}/descripcion.txt'>Texto del post</a>" if res and res.get("ok") else "")
-            + (f"<details><summary class=muted>Letra</summary><pre style='white-space:pre-wrap'>"
-               f"{html.escape(res.get('letra', ''))}</pre></details>" if res and res.get("letra") else "")
-            + "</td></tr>" for c, res in _canciones()) or "<tr><td class=muted>Aún no hay ninguna.</td></tr>"
+        filas = "".join(fila(c, res) for c, res in _canciones()) or \
+            "<tr><td class=muted>Aún no hay ninguna.</td></tr>"
     except Exception as e:  # noqa: BLE001
         filas = f"<tr><td class=err>No pude leer la lista: {html.escape(str(e))}</td></tr>"
 
@@ -225,6 +252,7 @@ def inicio():
     tematicas = "".join(opc(t, t.capitalize(), aj["tematica"]) for t in TEMATICAS)
     filtros = "".join(opc(k, v, aj["filtro"]) for k, v in FILTROS.items())
     animaciones = "".join(opc(k, v, aj["letra_animada"]) for k, v in LETRAS.items())
+    escenarios = "".join(opc(k, v, aj.get("escena", "sorpresa")) for k, v in ESCENARIOS.items())
     marcados = aj.get("modos_mezcla") or list(ESTILOS_LETRA)
     casillas = "".join(f"<label style='margin:4px 0'><input type=checkbox name=modos_mezcla value={k}"
                        f"{' checked' if k in marcados else ''}> {v}</label>" for k, v in ESTILOS_LETRA.items())
@@ -233,23 +261,22 @@ def inicio():
 <form method=post enctype=multipart/form-data class=card>
 <h2>Nueva canción</h2>
 <label>Trozo de la canción (mp3, wav, m4a…)<input type=file name=audio accept="audio/*,video/*" required></label>
-<label>Estilo<select name=estilo>{opc('estetico', '✨ Aesthetic tipo Pinterest (clips de chicas, ambiente)', aj['estilo'])}
-{opc('musica', '🎵 Visualizador de música', aj['estilo'])}</select></label>
+<label>Escenario<select name=escena>{escenarios}</select></label>
 <label>Cómo se mueve la letra<select name=letra_animada>{animaciones}</select></label>
 <details style="margin-top:8px"><summary class=muted>Qué estilos entran en la mezcla</summary>{casillas}</details>
-<div class=dos><label>Temática de los clips<select name=tematica>{tematicas}</select></label>
+<div class=dos><label>Temática (escenario de clips)<select name=tematica>{tematicas}</select></label>
 <label>Filtro<select name=filtro>{filtros}</select></label></div>
 <label>…o escribe tu temática en inglés (opcional)<input name=tematica_libre value="{html.escape(libre)}"
 placeholder="woman red dress, girl paris, couple car night"></label>
 <label>Tus propios clips o fotos (opcional; si subes, se usan en vez de los de Pexels)
 <input type=file name=clips accept="video/*,image/*" multiple></label>
-<label>Portada (solo estilo visualizador; sale girando en el centro)<input type=file name=portada accept="image/*"></label>
+<label>Portada (solo visualizador; sale girando en el centro)<input type=file name=portada accept="image/*"></label>
 <label>Texto de arriba del vídeo<input name=titulo value="{html.escape(aj['titulo'])}" placeholder="Tu nombre — Canción"></label>
 <label>Letra (opcional). Si la pegas, sale exactamente así, sin faltas; si no, se saca sola del audio.
 <textarea name=letra rows=6 placeholder="Una línea por frase, como quieras que salga"></textarea></label>
 <div class=dos><label>Empieza en (segundos)<input name=inicio inputmode=decimal placeholder="0"></label>
 <label>Duración (segundos, 0 = todo)<input name=duracion inputmode=decimal placeholder="0"></label></div>
-<label>Colores (solo estilo visualizador)<select name=paleta>{paletas}</select></label>
+<label>Colores (solo visualizador)<select name=paleta>{paletas}</select></label>
 <label>Texto del post<input name=descripcion placeholder="Nuevo tema 🔥 ¿qué os parece?"></label>
 <label>Hashtags<input name=hashtags value="{html.escape(aj['hashtags'])}"></label>
 <label><input type=checkbox name=publicar value=1 {'checked' if aj['publicar'] else ''}> Subir a TikTok automáticamente</label>
@@ -262,6 +289,58 @@ placeholder="woman red dress, girl paris, couple car night"></label>
 <p class=muted>TikTok: {tt_ok} · <a href="/videoclip/tiktok">Conectar / instrucciones</a></p></form>
 <div class=card><h2>Tus vídeos</h2><table>{filas}</table></div>"""
     return _pagina(cuerpo)
+
+
+def _leer_config(carpeta):
+    r = _gh("GET", f"/contents/canciones/{carpeta}/config.json?ref={RAMA}",
+            headers={"Accept": "application/vnd.github.raw"})
+    if r.status_code != 200:
+        raise RuntimeError("No encuentro esa canción.")
+    return json.loads(r.content)
+
+
+def _variante(carpeta, cambios, sufijo):
+    """Crea una carpeta nueva que reutiliza el audio/letra/clips de otra y lanza el workflow."""
+    cfg = _leer_config(carpeta)
+    origen = cfg.get("origen") or carpeta
+    cfg.update(origen=origen, reusar_letra=True, **cambios)
+    ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
+    nombre = f"{ahora}-{_slug(cfg.get('titulo') or 'cancion')}-{sufijo}"
+    _subir(f"canciones/{nombre}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
+           f"{sufijo}: {nombre}")
+    _lanzar(nombre)
+
+
+@bp.route("/videoclip/otro/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def otro_estilo(carpeta):
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return "No", 404
+    import random as _r
+    escena = request.form.get("escena") if request.form.get("escena") in ESCENARIOS else "sorpresa"
+    letra_anim = request.form.get("letra_animada")
+    if letra_anim not in LETRAS:
+        letra_anim = _r.choice(["mezcla", "mezcla", *ESTILOS_LETRA])
+    try:
+        _variante(carpeta, {"escena": escena, "estilo": "musica" if escena == "visualizador" else "estetico",
+                            "letra_animada": letra_anim, "publicar": False, "solo_publicar": False}, "otro")
+        aviso = "✅ Generando otra versión con otro estilo. Aparecerá arriba en unos minutos."
+    except Exception as e:  # noqa: BLE001
+        aviso = f"❌ {e}"
+    return _pagina(f"<p>{html.escape(aviso)}</p><a class=btn href='/videoclip'>Volver</a>")
+
+
+@bp.route("/videoclip/publicar/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def publicar(carpeta):
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return "No", 404
+    try:
+        _variante(carpeta, {"solo_publicar": carpeta, "publicar": True}, "tiktok")
+        aviso = "✅ Subiendo este vídeo a TikTok. Recarga la lista en un par de minutos."
+    except Exception as e:  # noqa: BLE001
+        aviso = f"❌ {e}"
+    return _pagina(f"<p>{html.escape(aviso)}</p><a class=btn href='/videoclip'>Volver</a>")
 
 
 @bp.route("/videoclip/archivo/<carpeta>/<nombre>")

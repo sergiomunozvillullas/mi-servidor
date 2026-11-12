@@ -1217,5 +1217,6 @@ def crear(modo, lineas, **opciones):
     if not lineas or modo in (None, "", "clasica"):
         return None
     if modo == "aleatorio":
-        modo = random.Random(opciones.get("semilla", 0)).choice([m for m in MODOS if m != "mezcla"])
+        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m != "mezcla"]
+        modo = random.Random(opciones.get("semilla", 0)).choice(posibles)
     return MODOS.get(modo, Mezcla)(lineas, **opciones)

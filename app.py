@@ -120,7 +120,10 @@ def panel():
                 f"<span class=muted>{'🔒 Privado: solo tú, con contraseña' if es_privado else '🌐 Público'}</span></td>"
                 f"<td>{boton}</td></tr>")
 
-    filas = "".join(fila(p) for p in proxy.puertos_abiertos()) or "<tr><td class=muted>Ahora mismo no hay ninguna app escuchando.</td></tr>"
+    videoclips = (f"<tr><td><b>🎬</b></td><td><a href='/videoclip'>{base}/videoclip</a><br>"
+                  "<span class=muted>🔒 Videoclips para TikTok: subes un audio y te hace el vídeo con la letra</span></td>"
+                  "<td><a class='btn' style='padding:4px 10px' href='/videoclip'>Abrir</a></td></tr>")
+    filas = videoclips + "".join(fila(p) for p in proxy.puertos_abiertos())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
@@ -134,10 +137,6 @@ def panel():
 <div class="card"><h2>Terminal</h2>
 <p class="muted">Tu carpeta es <code>~</code> ({html.escape(comun.ESPACIO)}). Todo lo que pongas ahí se guarda.</p>
 <a class="btn" href="/terminal">Abrir terminal</a></div>
-
-<div class="card"><h2>🎬 Videoclips para TikTok</h2>
-<p class="muted">Sube un trozo de tu canción: se saca la letra, se crea un vídeo animado al ritmo y se sube a TikTok.</p>
-<a class="btn" href="/videoclip">Crear vídeo</a></div>
 
 <div class="card"><h2>Tus apps</h2>
 <p class="muted">Arranca una app en la terminal en cualquier puerto (p. ej. 8000) y aparecerá aquí con su enlace.

@@ -10,6 +10,8 @@ La carpeta tiene el audio (audio.mp3/.wav/.m4a…), opcionalmente portada.jpg y 
   "inicio": 0, "duracion": 0,                para recortar el trozo (0 = todo)
   "estilo": "estetico",                      estetico (clips tipo Pinterest) o musica (visualizador)
   "tematica": "chica aesthetic",             temática de los clips (o tus clips en la carpeta clips/)
+  "escena": "clips",                         clips (Pexels/tuyos), lago, paisaje, lluvia, galaxia o sorpresa
+  "origen": "",                              carpeta de otra canción: reusa su audio, letra y clips
   "filtro": "calido",                        calido, suave, noche, bn
   "letra_animada": "mezcla",                 mezcla, chat, notificaciones, notas, buscador, reproductor, postits,
                                              polaroid, ventanas, neon, maquina, pantalla, camara, aleatorio, clasica
@@ -54,6 +56,19 @@ def texto_post(cfg):
     return " ".join(x for x in [(cfg.get("descripcion") or "").strip(), " ".join(tags)] if x)
 
 
+def subir_tiktok(video, texto, cfg, resultado):
+    if not all(os.environ.get(k) for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN")):
+        resultado["tiktok"] = {"error": "Faltan los secretos de TikTok en GitHub: no se ha subido."}
+    else:
+        import tiktok
+        try:
+            resultado["tiktok"] = tiktok.subir(video, texto, cfg.get("modo", "directo"),
+                                               cfg.get("privacidad", "PUBLIC_TO_EVERYONE"))
+        except Exception as e:  # noqa: BLE001 - el vídeo ya está hecho; apuntamos el fallo
+            resultado["tiktok"] = {"error": str(e)}
+    print(f"[tiktok] {resultado['tiktok']}", flush=True)
+
+
 def main(carpeta):
     cfg_ruta = os.path.join(carpeta, "config.json")
     cfg = json.load(open(cfg_ruta, encoding="utf-8")) if os.path.exists(cfg_ruta) else {}
@@ -63,8 +78,34 @@ def main(carpeta):
         with open(os.path.join(carpeta, "resultado.json"), "w", encoding="utf-8") as f:
             json.dump(resultado, f, ensure_ascii=False, indent=2)
 
+    # "Generar otro estilo": usa el audio, la letra y los clips de otra carpeta (no repite Whisper)
+    fuente_dir = carpeta
+    if cfg.get("origen"):
+        fuente_dir = os.path.join(os.path.dirname(carpeta), os.path.basename(cfg["origen"]))
+        previo = os.path.join(fuente_dir, "letra.json")
+        if os.path.exists(previo):
+            shutil.copy(previo, os.path.join(carpeta, "letra.json"))
+            cfg["reusar_letra"] = True
+
+    if cfg.get("solo_publicar"):  # subir a TikTok un vídeo ya hecho, sin volver a crearlo
+        hecho = os.path.join(os.path.dirname(carpeta), os.path.basename(cfg["solo_publicar"]))
+        try:
+            previo = json.load(open(os.path.join(hecho, "resultado.json"), encoding="utf-8"))
+        except (OSError, ValueError):
+            previo = {}
+        texto = texto_post(cfg)
+        with open(os.path.join(carpeta, "descripcion.txt"), "w", encoding="utf-8") as f:
+            f.write(texto + "\n")
+        resultado.update(ok=True, video_de=previo.get("video_de") or os.path.basename(hecho), texto=texto,
+                         escena=previo.get("escena"), letra_animada=previo.get("letra_animada"),
+                         letra=previo.get("letra"))
+        subir_tiktok(os.path.join(os.path.dirname(carpeta), resultado["video_de"], "video.mp4"), texto, cfg, resultado)
+        resultado["terminado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        guardar()
+        return
+
     try:
-        original = buscar_audio(carpeta)
+        original = buscar_audio(fuente_dir)
         clip = os.path.join(carpeta, "_clip.wav")
         cmd = ["ffmpeg", "-y", "-loglevel", "error"]
         if float(cfg.get("inicio") or 0) > 0:
@@ -94,17 +135,32 @@ def main(carpeta):
         resultado["letra"] = "\n".join(l.texto for l in lineas)
 
         print("[3/3] Creando el vídeo…", flush=True)
-        portadas = [p for p in glob.glob(os.path.join(carpeta, "portada.*"))
+        portadas = [p for p in glob.glob(os.path.join(fuente_dir, "portada.*"))
                     if p.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
         video = os.path.join(carpeta, "video.mp4")
         semilla = sum(map(ord, carpeta))
+        import escenas
+        import estetico
+        escena = cfg.get("escena") or "clips"
+        if escena == "sorpresa":  # un escenario al azar
+            opciones = list(escenas.ESCENAS)
+            if estetico.clips_propios(fuente_dir) or os.environ.get("PEXELS_API_KEY"):
+                opciones += ["clips", "clips"]
+            escena = __import__("random").Random(semilla).choice(opciones)
+        resultado["escena"] = escena
+        resultado["letra_animada"] = cfg.get("letra_animada", "mezcla")
+        print(f"      Escenario: {escena} · letra: {resultado['letra_animada']}", flush=True)
         if cfg.get("estilo", "estetico") == "musica":
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
                                  semilla=semilla)
+        elif escena in escenas.ESCENAS:
+            estetico.renderizar(a, lineas, clip, video, [], titulo=cfg.get("titulo", ""),
+                                minusculas=cfg.get("minusculas", True), escena=escena,
+                                modo_letra=cfg.get("letra_animada", "mezcla"),
+                                modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla)
         else:
-            import estetico
-            clips = estetico.clips_propios(carpeta)
+            clips = estetico.clips_propios(fuente_dir)
             if not clips:
                 n = len(estetico.cortes(a)) - 1
                 clips = estetico.clips_pexels(cfg.get("tematica") or "chica aesthetic", min(n, 14),
@@ -122,17 +178,7 @@ def main(carpeta):
         resultado.update(ok=True, video="video.mp4", texto=texto)
 
         if cfg.get("publicar"):
-            if not all(os.environ.get(k) for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET",
-                                                     "TIKTOK_REFRESH_TOKEN")):
-                resultado["tiktok"] = {"error": "Faltan los secretos de TikTok en GitHub: no se ha subido."}
-            else:
-                import tiktok
-                try:
-                    resultado["tiktok"] = tiktok.subir(video, texto, cfg.get("modo", "directo"),
-                                                       cfg.get("privacidad", "PUBLIC_TO_EVERYONE"))
-                except Exception as e:  # noqa: BLE001 - el vídeo ya está hecho; apuntamos el fallo
-                    resultado["tiktok"] = {"error": str(e)}
-            print(f"[tiktok] {resultado['tiktok']}", flush=True)
+            subir_tiktok(video, texto, cfg, resultado)
     except Exception as e:  # noqa: BLE001
         resultado["error"] = f"{type(e).__name__}: {e}"
         traceback.print_exc()

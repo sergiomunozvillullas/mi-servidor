@@ -28,6 +28,10 @@ Subes un trozo de tu canción desde `/videoclip` y, sin hacer nada más:
      bloqueo, nota del móvil, buscador, reproductor de música, pósits, polaroids, ventanas retro Y2K, neón,
      máquina de escribir, pantalla completa y cámara que viaja. Por defecto, **mezcla**: cambia de estilo
      cada 2-3 frases (en la web eliges qué estilos entran).
+   - **Escenarios dibujados** (sin clips): lago donde la letra se refleja en el agua, paisaje al atardecer,
+     lluvia en la ventana con luces de ciudad y viaje por la galaxia. "Sorpresa" elige uno al azar.
+   - En cada vídeo hecho hay un botón **🎲 Generar otro estilo** (reutiliza el audio y la letra, no repite
+     Whisper) y **📤 Subir este a TikTok** para publicar la versión que más te guste.
    - **Visualizador de música**: espectro circular, pulsos en cada beat y partículas.
 3. Se **sube a TikTok** con tu texto y hashtags (o a tus borradores).
 

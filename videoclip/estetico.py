@@ -218,6 +218,9 @@ class Estetico:
                                  semilla=semilla, duracion=analisis.duracion,
                                  modos=modos_mezcla)
         self.tabla = tabla_filtro(filtro)
+        import tresde
+        self.efectos = tresde.Efectos(lineas, semilla, acento)  # objetos 3D según lo que dice la letra
+        self.color_letra = (255, 250, 244)
         # puntos fijos = una imagen por frase (escenario «historia»), en orden; si no, cortes al ritmo
         self.fundido = puntos is not None
         self.mov3d = mov3d  # imágenes convertidas en planos animados (cámara 3D + atmósfera)
@@ -314,7 +317,7 @@ class Estetico:
             x = (W - ancho) / 2
             for p, w in fila:
                 op = 1.0 if t >= p.inicio else 0.55
-                d.text((x, y), self._texto(p), font=self.f_sub, anchor="lm", fill=(255, 250, 244, int(255 * a * op)),
+                d.text((x, y), self._texto(p), font=self.f_sub, anchor="lm", fill=(*self.color_letra, int(255 * a * op)),
                        stroke_width=1, stroke_fill=(40, 28, 24, int(90 * a * op)))
                 x += w + esp
             y += alto
@@ -346,6 +349,17 @@ class Estetico:
                stroke_width=2, stroke_fill=(0, 0, 0, 70))
 
 
+def color_inverso(img):
+    """Tono complementario al del fondo, vivo y claro, para que la letra resalte."""
+    import colorsys
+    r, g, b = np.asarray(img.resize((12, 20), Image.BILINEAR), np.float32).reshape(-1, 3).mean(0) / 255
+    h, s, v = colorsys.rgb_to_hsv(r, g, b)
+    if s < 0.08:  # fondo casi gris: un tono cálido o frío según lo claro que sea
+        h = 0.08 if v < 0.5 else 0.6
+    rr, gg, bb = colorsys.hsv_to_rgb((h + 0.5) % 1, 0.62, 1.0)
+    return rr * 255, gg * 255, bb * 255
+
+
 def suave_fundido(x):
     x = max(0.0, min(1.0, x))
     return x * x * (3 - 2 * x)
@@ -371,6 +385,7 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                              "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", *CODIFICAR, "-threads", "2", "-an", salida],
                             stdin=subprocess.PIPE)
     anterior = None
+    color = None
     if est.fundido and desde > 0:  # el último fotograma de la escena anterior, para el fundido
         ini, fin, ruta, offset = est.escenas[desde - 1]
         f_fin = min(total, int(round(fin * fps)))
@@ -419,6 +434,13 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
                 if est.fundido and f_fin - i <= 1:
                     anterior = img.copy()  # último fotograma (sin letra) para fundirlo con la siguiente imagen
+                img = est.efectos.aplicar(img, i / fps, analisis.golpe[i])
+                if i % 6 == 0 or color is None:  # color de la letra: inverso al fondo (suavizado)
+                    nuevo = color_inverso(img)
+                    color = nuevo if color is None else tuple(c * 0.7 + n * 0.3 for c, n in zip(color, nuevo))
+                    if est.anim:
+                        est.anim.poner_color(color)
+                    est.color_letra = tuple(int(c * 0.55 + 255 * 0.45) for c in color)
                 if est.anim:
                     img = est.anim.dibujar(img, i / fps, analisis.golpe[i])
                     if est.anim.titulo(i / fps):

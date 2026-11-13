@@ -13,6 +13,7 @@ Cada modo convierte la letra en "algo" que pasa en pantalla:
   maquina        máquina de escribir sobre papel
   pantalla       tipografía gigante palabra a palabra
   camara         la cámara viaja de frase en frase
+  letras3d       palabras en 3D con volumen que entran girando y deslizándose
   mezcla         va cambiando de modo cada 2-3 frases
 """
 import glob
@@ -187,6 +188,10 @@ class Base:
 
     def tx(self, p):
         return p.texto.lower() if self.min else p.texto
+
+    def poner_color(self, acento):
+        """Color de la letra calculado en cada momento (tono inverso al fondo)."""
+        self.acento = tuple(int(c) for c in acento)
 
     def fondo(self, t, t_escena):
         return None
@@ -911,7 +916,7 @@ class Neon(Base):
 
     def dibujar(self, img, t, golpe):
         k = linea_activa(self.lineas, t, antes=0.2, despues=1.0)
-        img = oscurecer(img, 0.4)
+        img = oscurecer(img, 0.55)
         if k is None:
             return img
         l = self.lineas[k]
@@ -1164,6 +1169,125 @@ class Camara(Base):
 # MEZCLA: cambia de modo cada 2-3 frases
 # =========================================================================================
 
+class Letras3D(Base):
+    """Cada palabra es un bloque 3D con volumen (cara + fondo extruido) que entra girando en perspectiva
+    y deslizándose desde un lado; la frase sale volando hacia arriba. Color = tono inverso al fondo."""
+    con_titulo = False
+    PROF = 16  # grosor de la extrusión en píxeles
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self.f = fuente("negra", 118)
+        self._mascaras = {}
+        self._filas = {}
+
+    def _mascara(self, texto):
+        """(cara, volumen) en escala de grises; el volumen es la cara desplazada en diagonal."""
+        if texto not in self._mascaras:
+            import numpy as np
+            f = self.f
+            x0, y0, x1, y1 = f.getbbox(texto)
+            pad = self.PROF + 8
+            m = Image.new("L", (int(x1 - x0) + 2 * pad, int(y1 - y0) + 2 * pad))
+            ImageDraw.Draw(m).text((pad - x0, pad - y0), texto, font=f, fill=255)
+            cara = np.asarray(m, np.float32) / 255
+            vol = np.zeros_like(cara)
+            for k in range(1, self.PROF + 1):
+                dx, dy = int(k * 0.45), k
+                vol[dy:, dx:] = np.maximum(vol[dy:, dx:], cara[:cara.shape[0] - dy, :cara.shape[1] - dx])
+            grad = np.linspace(1.18, 0.82, cara.shape[0], dtype=np.float32)[:, None]
+            self._mascaras[texto] = (cara, vol, grad, pad)
+        return self._mascaras[texto]
+
+    def _capa(self, texto, color):
+        import numpy as np
+        cara, vol, grad, pad = self._mascara(texto)
+        c = np.array(color, np.float32)
+        frente = np.clip(c[None, None, :] * grad[..., None], 0, 255)
+        lado = c * 0.38
+        a = np.maximum(cara, vol)
+        rgb = frente * cara[..., None] + lado[None, None, :] * (vol * (1 - cara))[..., None]
+        rgb = rgb / np.maximum(a, 1e-3)[..., None]
+        out = np.dstack([rgb, a[..., None] * 255]).astype(np.uint8)
+        return out, pad
+
+    def _disposicion(self, k):
+        if k not in self._filas:
+            l = self.lineas[k]
+            textos = [self.tx(p) for p in l.palabras]
+            filas = partir(textos, self.f, 860)
+            alto = self.f.size * 1.18
+            y = 900 - (len(filas) - 1) * alto / 2
+            pos = {}
+            for fila in filas:
+                x = (W - ancho_fila(fila, self.f)) / 2
+                for j, tx, w in fila:
+                    pos[j] = (x + w / 2, y)
+                    x += w + self.f.size * 0.42
+                y += alto
+            self._filas[k] = pos
+        return self._filas[k]
+
+    def _pegar(self, img, capa, pad, cx, cy, rx, ry, rz, esc, alfa_k):
+        import numpy as np
+        import cv2
+        from tresde import rotacion
+        h, w = capa.shape[:2]
+        esq = np.array([[-w / 2, -h / 2, 0], [w / 2, -h / 2, 0], [w / 2, h / 2, 0], [-w / 2, h / 2, 0]], np.float32) * esc
+        r = esq @ rotacion(rx, ry, rz).T
+        focal = 1500.0
+        z = focal + r[:, 2]
+        if z.min() < 200:
+            return
+        dst = np.stack([cx + focal * r[:, 0] / z, cy + focal * r[:, 1] / z], 1).astype(np.float32)
+        bx0, by0 = int(max(0, dst[:, 0].min())), int(max(0, dst[:, 1].min()))
+        bx1, by1 = int(min(W, dst[:, 0].max() + 1)), int(min(H, dst[:, 1].max() + 1))
+        if bx1 - bx0 < 2 or by1 - by0 < 2:
+            return
+        src = np.array([[0, 0], [w, 0], [w, h], [0, h]], np.float32)
+        M = cv2.getPerspectiveTransform(src, dst - np.array([bx0, by0], np.float32))
+        trozo = cv2.warpPerspective(capa, M, (bx1 - bx0, by1 - by0), flags=cv2.INTER_LINEAR)
+        if alfa_k < 0.999:
+            trozo[..., 3] = (trozo[..., 3] * alfa_k).astype(np.uint8)
+        img.alpha_composite(Image.fromarray(trozo, "RGBA"), (bx0, by0))
+
+    def dibujar(self, img, t, golpe):
+        k = linea_activa(self.lineas, t, antes=0.45, despues=0.9)
+        if k is None:
+            return img
+        l = self.lineas[k]
+        sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
+        fin = min(sig - 0.09, l.fin + 0.9)
+        salida = suave((t - (fin - 0.35)) / 0.35)  # 0 → 1 al irse
+        pos = self._disposicion(k)
+        color = tuple(min(255, int(c * 0.82 + 255 * 0.18)) for c in self.acento)
+        lado0 = 1 if k % 2 else -1
+        img = img.convert("RGBA")
+        # sombra suave bajo la frase
+        for j, p in enumerate(l.palabras):
+            entra = (t - (p.inicio - 0.32)) / 0.42
+            if entra <= 0:
+                continue
+            e = rebote(entra)
+            lado = lado0 if j % 2 == 0 else -lado0
+            cx, cy = pos[j]
+            cx += lado * 520 * (1 - e)
+            ry = lado * 1.25 * (1 - e)
+            rx = -0.5 * (1 - _lim(entra))
+            cantando = p.inicio <= t < p.fin + 0.05
+            esc = 1 + (0.05 + 0.05 * golpe if cantando else 0)
+            cy -= 14 if cantando else 0
+            # salida: suben girando hacia atrás con un pequeño desfase por palabra
+            s = _lim(salida * 1.4 - j * 0.05)
+            cy -= 700 * s * s
+            rx += 1.1 * s
+            ry += 0.15 * math.sin(t * 1.3 + j) * (1 - s)
+            capa, pad = self._capa(self.tx(p), color)
+            self._pegar(img, capa, pad, cx + self.PROF * 0.2, cy + self.PROF * 0.5, rx, ry, 0.04 * lado * (1 - e),
+                        esc, _lim(entra * 3) * (1 - s))
+        return img.convert("RGB")
+
+
 class Mezcla(Base):
     def __init__(self, lineas, modos=None, **op):
         super().__init__(lineas, **op)
@@ -1205,6 +1329,11 @@ class Mezcla(Base):
         _, a = self._activo(t)
         return a.titulo(t) if a else True
 
+    def poner_color(self, acento):
+        super().poner_color(acento)
+        for _, inst, _ in self.bloques:
+            inst.poner_color(acento)
+
     def dibujar(self, img, t, golpe):
         _, a = self._activo(t)
         return a.dibujar(img, t, golpe) if a else img
@@ -1212,7 +1341,7 @@ class Mezcla(Base):
 
 MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
          "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
-         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "mezcla": Mezcla}
+         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "mezcla": Mezcla}
 
 
 def crear(modo, lineas, **opciones):

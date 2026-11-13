@@ -37,7 +37,7 @@ TT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "")
 PALETAS = ["neon", "atardecer", "oceano", "fuego", "verde", "rosa"]
 TEMATICAS = ["chica aesthetic", "noche y ciudad", "verano y playa", "romántico", "triste"]
 ESTILOS_LETRA = {
-    "chat": "💬 Chat de móvil", "notificaciones": "🔔 Notificaciones en la pantalla de bloqueo",
+    "letras3d": "🧊 Letras 3D que entran girando y deslizándose", "chat": "💬 Chat de móvil", "notificaciones": "🔔 Notificaciones en la pantalla de bloqueo",
     "notas": "📝 Se escribe en una nota del móvil", "buscador": "🔍 Se escribe en un buscador",
     "reproductor": "🎧 Letra de reproductor de música", "postits": "🟨 Pósits que se pegan",
     "polaroid": "📸 Polaroids con la frase escrita", "ventanas": "🪟 Ventanas retro Y2K",
@@ -45,7 +45,8 @@ ESTILOS_LETRA = {
     "pantalla": "🔠 Pantalla completa palabra a palabra", "camara": "🎥 La cámara viaja entre frases"}
 LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_LETRA,
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
-ESCENARIOS = {"historia": "🎨 Imágenes de tu letra (IA)",
+ESCENARIOS = {"mundo3d": "🧊 Mundo 3D animado según tu letra (sin fotos)",
+              "historia": "🎨 Imágenes de tu letra (IA)",
               "sorpresa": "🎲 Sorpresa (uno distinto cada vez)",
               "clips": "👩 Clips aesthetic de chicas (Pexels o tus clips)",
               "lago": "🌙 Lago: la letra se refleja en el agua", "paisaje": "🏔️ Paisaje al atardecer",
@@ -55,7 +56,7 @@ FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "F
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
                "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido",
-               "letra_animada": "mezcla", "modos_mezcla": [], "escena": "historia", "version": 2}
+               "letra_animada": "mezcla", "modos_mezcla": [], "escena": "mundo3d", "version": 3}
 
 
 # --- GitHub ------------------------------------------------------------------
@@ -236,6 +237,8 @@ def _ajustes():
         return dict(POR_DEFECTO)
     if a.get("version", 1) < 2:  # novedad: las imágenes de la letra pasan a ser lo normal
         a.update(escena="historia", version=2)
+    if a.get("version", 1) < 3:  # novedad: animación 3D según la letra en vez de fotos
+        a.update(escena="mundo3d", version=3)
     return a
 
 
@@ -1369,7 +1372,7 @@ def inicio():
                 else "PUBLIC_TO_EVERYONE",
             }
             _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")}
-                             | {"version": 2})
+                             | {"version": 3})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"

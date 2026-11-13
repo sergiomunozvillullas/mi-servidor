@@ -10,7 +10,7 @@ La carpeta tiene el audio (audio.mp3/.wav/.m4a…), opcionalmente portada.jpg y 
   "inicio": 0, "duracion": 0,                para recortar el trozo (0 = todo)
   "estilo": "estetico",                      estetico (clips tipo Pinterest) o musica (visualizador)
   "tematica": "chica aesthetic",             temática de los clips (o tus clips en la carpeta clips/)
-  "escena": "clips",                         clips (Pexels/tuyos), lago, paisaje, lluvia, galaxia o sorpresa
+  "escena": "clips",                         mundo3d, historia, clips (Pexels/tuyos), lago, paisaje, lluvia, galaxia o sorpresa
   "origen": "",                              carpeta de otra canción: reusa su audio, letra y clips
   "filtro": "calido",                        calido, suave, noche, bn
   "letra_animada": "mezcla",                 mezcla, chat, notificaciones, notas, buscador, reproductor, postits,
@@ -170,7 +170,7 @@ def main(carpeta):
         import estetico
         escena = cfg.get("escena") or "clips"
         if escena == "sorpresa":  # un escenario al azar
-            opciones = list(escenas.ESCENAS) + ["historia", "historia", "historia"]  # imágenes de la letra: lo más probable
+            opciones = list(escenas.ESCENAS) + ["mundo3d"] * 4 + ["historia"]  # animación 3D de la letra: lo más probable
             if estetico.clips_propios(fuente_dir) or os.environ.get("PEXELS_API_KEY"):
                 opciones += ["clips", "clips"]
             escena = __import__("random").Random(semilla).choice(opciones)

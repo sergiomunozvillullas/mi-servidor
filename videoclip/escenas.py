@@ -80,7 +80,7 @@ class Lago(Escena):
     nombre = "lago"
     HORIZONTE = 1180
     acento = (255, 196, 150)
-    modos = ["neon", "pantalla", "camara", "ventanas"]
+    modos = ["letras3d", "neon", "pantalla", "camara", "ventanas"]
 
     def __init__(self, semilla=0, analisis=None):
         super().__init__(semilla, analisis)
@@ -255,7 +255,7 @@ class Lluvia(Escena):
 class Galaxia(Escena):
     nombre = "galaxia"
     acento = (190, 140, 255)
-    modos = ["neon", "pantalla", "camara", "notificaciones", "ventanas", "maquina", "reproductor", "chat"]
+    modos = ["letras3d", "neon", "pantalla", "camara", "notificaciones", "ventanas", "maquina", "reproductor", "chat"]
 
     def __init__(self, semilla=0, analisis=None):
         super().__init__(semilla, analisis)
@@ -293,7 +293,84 @@ class Galaxia(Escena):
         return img
 
 
-ESCENAS = {"lago": Lago, "paisaje": Paisaje, "lluvia": Lluvia, "galaxia": Galaxia}
+# =========================================================================================
+# MUNDO 3D: nada de fotos; un espacio animado con figuras 3D, luces y niebla que siguen la música.
+# Los objetos de la letra (cuervos, corazones, hielo…) los añade tresde por encima.
+# =========================================================================================
+
+class Mundo3D(Escena):
+    nombre = "mundo3d"
+    acento = (255, 170, 120)
+    modos = ["letras3d", "pantalla", "camara", "neon", "notificaciones", "ventanas", "reproductor"]
+    PALETAS = [  # (arriba, medio, abajo, color de las figuras)
+        ((10, 8, 30), (52, 24, 84), (150, 60, 110), (170, 150, 255)),
+        ((4, 16, 30), (16, 60, 90), (40, 140, 150), (150, 240, 255)),
+        ((24, 6, 16), (90, 20, 50), (230, 110, 80), (255, 190, 150)),
+        ((6, 6, 10), (30, 30, 46), (90, 80, 110), (220, 220, 240)),
+        ((14, 4, 32), (90, 20, 120), (255, 120, 170), (255, 170, 230)),
+    ]
+
+    def __init__(self, semilla=0, analisis=None):
+        super().__init__(semilla, analisis)
+        import tresde
+        self.t3 = tresde
+        orden = list(range(len(self.PALETAS)))
+        self.rng.shuffle(orden)
+        self.fondos = [np.asarray(_degradado([(0, self.PALETAS[k][0]), (0.55, self.PALETAS[k][1]),
+                                              (1, self.PALETAS[k][2])]), np.float32) for k in orden[:3]]
+        self.colores = [self.PALETAS[k][3] for k in orden[:3]]
+        self.dur = analisis.duracion if analisis is not None else 30
+        formas = [tresde.malla_cristal(), tresde.malla_toro(n=14, m=6)]
+        self.figuras = []
+        for k in range(7):
+            v, c = formas[k % len(formas)]
+            self.figuras.append(dict(v=v, c=c, x=self.rng.uniform(-3.2, 3.2), y=self.rng.uniform(-5, 5),
+                                     z=self.rng.uniform(5, 14), esc=self.rng.uniform(0.5, 1.3),
+                                     giro=(self.rng.uniform(-0.6, 0.6), self.rng.uniform(-0.8, 0.8)),
+                                     fase=self.rng.uniform(0, 6.28)))
+        self.polvo = self.nrng.uniform([-6, -9, 2], [6, 9, 16], (45, 3))
+
+    def fotograma(self, i, t, golpe):
+        tz = self.t3
+        e = self.a.energia[i] if self.a is not None else 0.5
+        # el fondo pasa de una paleta a otra a lo largo de la canción
+        pos = (t / max(1.0, self.dur)) * (len(self.fondos) - 1)
+        k = min(int(pos), len(self.fondos) - 2)
+        f = suave_paso(pos - k)
+        f = round(f * 24) / 24  # el degradado cambia a saltitos invisibles: se guarda y no se recalcula
+        clave = (k, f)
+        if getattr(self, "_clave", None) != clave:
+            self._clave = clave
+            self._fondo = Image.fromarray((self.fondos[k] * (1 - f) + self.fondos[k + 1] * f).astype(np.uint8))
+        col = tuple(a * (1 - f) + b * f for a, b in zip(self.colores[k], self.colores[k + 1]))
+        img = self._fondo
+        if golpe > 0.05:  # destello suave en cada golpe
+            img = Image.eval(img, lambda v, g=golpe: min(255, int(v * (1 + 0.12 * g))))
+        lz = tz.Lienzo()
+        cam_x, cam_y = 0.6 * math.sin(t * 0.21), 0.5 * math.sin(t * 0.17)
+        avance = t * (0.5 + 0.6 * e)
+        for fg in self.figuras:
+            z = (fg["z"] - avance - 3) % 12 + 3  # la cámara avanza entre las figuras
+            niebla = min(1.0, (z - 3) / 2) * max(0.0, 1 - (z - 9) / 6)
+            v = (fg["v"] * fg["esc"] * (1 + 0.08 * golpe)) @ tz.rotacion(t * fg["giro"][0] + fg["fase"],
+                                                                        t * fg["giro"][1], 0.3).T
+            v = v + np.array([fg["x"] - cam_x, fg["y"] + 0.4 * math.sin(t * 0.5 + fg["fase"]) - cam_y, z], np.float32)
+            lz.malla(v, fg["c"], col, opacidad=0.55 * niebla, borde=(255, 255, 255), brillo=0.05 + 0.2 * golpe)
+        for x, y, z0 in self.polvo:  # motas de luz flotando (bokeh)
+            z = (z0 - avance * 1.3 - 2) % 14 + 2
+            px, py = W / 2 + tz.FOCAL * (x - cam_x) / z, H / 2 - tz.FOCAL * (y - cam_y) / z
+            if -40 < px < W + 40 and -40 < py < H + 40:
+                r = 60 / z * (1 + 0.6 * golpe)
+                lz.mancha(px, py, r * 3, col, 0.35 * min(1.0, (z - 2) / 2))
+        return lz.mezclar(img)
+
+
+def suave_paso(x):
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
+ESCENAS = {"mundo3d": Mundo3D, "lago": Lago, "paisaje": Paisaje, "lluvia": Lluvia, "galaxia": Galaxia}
 
 
 def crear(nombre, semilla=0, analisis=None):

@@ -1,0 +1,137 @@
+[
+ {
+  "inicio": 0.0,
+  "fin": 2.6,
+  "texto": "Te cuidaría más que me te",
+  "objeto": "a butterfly fluttering",
+  "mov": "late",
+  "n": 2,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 1.43,
+  "fin": 4.4,
+  "texto": "maché Y si preguntas si te",
+  "objeto": "a bottle of ink",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "07.png"
+ },
+ {
+  "inicio": 3.75,
+  "fin": 6.6,
+  "texto": "quiero",
+  "objeto": "a bouquet of red roses",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "03.png"
+ },
+ {
+  "inicio": 5.01,
+  "fin": 7.86,
+  "texto": "Saltando encima mío parece",
+  "objeto": "a flock of swans flying",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "08.png"
+ },
+ {
+  "inicio": 6.83,
+  "fin": 9.86,
+  "texto": "yo, sí Y yo soy diferente,",
+  "objeto": "a butterfly fluttering",
+  "mov": "late",
+  "n": 2,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 9.21,
+  "fin": 12.06,
+  "texto": "no conocía nada",
+  "objeto": "a bouquet of wildflowers",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "04.png"
+ },
+ {
+  "inicio": 15.21,
+  "fin": 18.06,
+  "texto": "cuero Si me buscas estoy",
+  "objeto": "a leather bound book",
+  "mov": "aparece",
+  "n": 2,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 17.34,
+  "fin": 20.19,
+  "texto": "en el subsuelo",
+  "objeto": "a glowing emerald leaf",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "06.png"
+ },
+ {
+  "inicio": 26.03,
+  "fin": 28.88,
+  "texto": "cuero Si me buscas estoy",
+  "objeto": "a leather bound book",
+  "mov": "aparece",
+  "n": 2,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 28.2,
+  "fin": 31.05,
+  "texto": "en el subsuelo",
+  "objeto": "a glowing emerald leaf",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "06.png"
+ },
+ {
+  "inicio": 29.32,
+  "fin": 32.63,
+  "texto": "La",
+  "objeto": "a rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 33.14,
+  "fin": 35.99,
+  "texto": "rosa como Sakura",
+  "objeto": "a rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 36.74,
+  "fin": 39.79,
+  "texto": "cura De pensarte me lleva",
+  "objeto": "a rose petal",
+  "mov": "late",
+  "n": 2,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 44.32,
+  "fin": 47.17,
+  "texto": "de tus aventuras",
+  "objeto": "a bouquet of wildflowers",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "04.png"
+ },
+ {
+  "inicio": 48.18,
+  "fin": 50.0,
+  "texto": "Y no te enfades",
+  "objeto": "a bouquet of red roses",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "03.png"
+ }
+]

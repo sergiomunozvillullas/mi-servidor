@@ -157,6 +157,9 @@ def panel():
 
 <style>
 .ico{{font-size:22px;width:40px}}td{{vertical-align:middle}}
+@media(max-width:620px){{table.apps tr{{display:grid;grid-template-columns:40px minmax(0,1fr);padding:6px 0}}
+table.apps td{{border:0}}table.apps tr+tr{{border-top:1px solid var(--line)}}
+table.apps td:last-child{{grid-column:1/-1}}.acciones-app{{justify-content:flex-start}}}}
 .acciones-app{{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}}.acciones-app form{{margin:0}}
 .acciones-app .btn{{padding:7px 12px}}.borrar:hover{{border-color:var(--err)!important}}
 #copiado{{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#22c55e;color:#04130a;font-weight:600;
@@ -175,7 +178,7 @@ document.addEventListener("click", async (e) => {{
 <div class="card"><h2>Tus apps</h2>
 <p class="muted">Arranca una app en la terminal en cualquier puerto (p. ej. 8000) y aparecerá aquí con su enlace.
 Las apps <b>públicas</b> las ve cualquiera con la URL; las <b>privadas</b> piden tu contraseña.</p>
-<table>{filas}</table>
+<table class=apps>{filas}</table>
 <form method="post" class="fila" style="margin-top:14px">
 <input type="hidden" name="accion" value="principal">
 <span>App en la portada (<code>{html.escape(base)}/</code>): puerto</span>

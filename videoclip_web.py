@@ -411,11 +411,13 @@ border-top:.5px solid var(--sep)}
 a{color:#b9a2ff}
 /* ===== fondo vivo ===== */
 .aurora{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:var(--bg)}
-.aurora i{position:absolute;width:62vmax;height:62vmax;border-radius:50%;filter:blur(110px);opacity:.2;
+.aurora i{position:absolute;width:80vmax;height:80vmax;border-radius:50%;opacity:.5;
 animation:flota 26s ease-in-out infinite alternate;will-change:transform}
-.aurora i:nth-child(1){background:#7c3aed;top:-28vmax;left:-18vmax}
-.aurora i:nth-child(2){background:#ff2d78;top:6vmax;right:-30vmax;animation-duration:32s;animation-delay:-8s;opacity:.14}
-.aurora i:nth-child(3){background:#0891b2;bottom:-34vmax;left:6vmax;animation-duration:38s;animation-delay:-14s;opacity:.12}
+.aurora i:nth-child(1){background:radial-gradient(circle,rgba(124,58,237,.55),transparent 62%);top:-36vmax;left:-28vmax}
+.aurora i:nth-child(2){background:radial-gradient(circle,rgba(255,45,120,.38),transparent 62%);top:-2vmax;right:-40vmax;
+animation-duration:32s;animation-delay:-8s}
+.aurora i:nth-child(3){background:radial-gradient(circle,rgba(8,145,178,.32),transparent 62%);bottom:-44vmax;left:-4vmax;
+animation-duration:38s;animation-delay:-14s}
 @keyframes flota{0%{transform:translate(0,0) scale(1)}50%{transform:translate(9vmax,7vmax) scale(1.18)}
 100%{transform:translate(-7vmax,11vmax) scale(.9)}}
 body{background:transparent;min-height:100vh}
@@ -501,6 +503,18 @@ animation:gira 7s linear infinite}
 @keyframes gira{to{--ang:360deg}}
 .crear{background:var(--grad);background-size:200% 100%;animation:brilla 6s linear infinite;box-shadow:0 8px 26px -8px rgba(255,45,120,.6)}
 .crear:disabled{animation:none;box-shadow:none}
+@media(hover:none),(max-width:820px){
+  /* sin desenfoques en vivo ni mezclas: es lo que más tironea en el móvil */
+  .grano{display:none}
+  .nav,.nav.marca-nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,4,10,.92)}
+  .compositor{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;animation:none;
+    background:linear-gradient(#17161d,#17161d) padding-box,linear-gradient(120deg,rgba(167,139,250,.7),rgba(255,45,120,.6),rgba(34,211,238,.5)) border-box!important}
+  .pildora,.tarjeta,.btn-cristal,.thumb .marca,.cuenta,.papelera,.toast,.alerta{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .tarjeta{background:#121118}.btn-cristal{background:#1a1922}.thumb .marca,.cuenta,.papelera{background:rgba(0,0,0,.72)}
+  .degradado,.btn-brillo,.crear,.logo b{animation:none}
+  .aurora i{animation-duration:60s}
+  .tile .thumb,.tile .thumb img{transition:none}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
 .revela{opacity:1;transform:none}}
 /* cerrar las opciones */
@@ -526,6 +540,14 @@ font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
 font-weight:700;display:grid;place-items:center;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .h1-carpeta{font-size:28px!important;overflow-wrap:anywhere}
 .rejilla.sin-caja{padding-bottom:calc(40px + var(--abajo))}
+/* tablet: vídeo y botones lado a lado, la letra debajo */
+@media(min-width:620px) and (max-width:959px){
+  .detalle:has(.tres){max-width:920px;padding:10px 24px 40px}
+  .tres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 26px;align-items:start;
+  grid-template-areas:"video acciones" "video archivos" "letra letra"}
+  .c-video{grid-area:video;position:sticky;top:64px}.c-acciones{grid-area:acciones}.c-archivos{grid-area:archivos}
+  .c-letra{grid-area:letra}.c-video video{max-height:72vh}
+}
 /* pantalla de un vídeo en el ordenador: letra | vídeo | botones */
 .editar-mini{float:right;text-transform:none;letter-spacing:0;font-size:13px}
 @media(min-width:960px){
@@ -632,18 +654,20 @@ document.addEventListener("keydown", (e) => {
 </script>"""
 
 
-JS_3D = """<script type="module">
+JS_3D = """<link rel="modulepreload" href="/videoclip/static/three.module.min.js">
+<script type="module">
 // Escena 3D de fondo: un vinilo que gira, un nudo iridiscente, gemas flotando, luces de colores y estrellas.
 import * as THREE from "/videoclip/static/three.module.min.js";  // Three.js r160 (MIT), servido desde aquí
 const lienzo = document.getElementById("escena3d");
 const movil = matchMedia("(max-width: 700px)").matches;
+const tactil = matchMedia("(hover: none)").matches || movil;
 const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const portada = document.body.dataset.escena === "portada";
 let render;
 try {
   render = new THREE.WebGLRenderer({canvas: lienzo, antialias: !movil, alpha: true, powerPreference: "low-power"});
 } catch (e) { throw e; }  // sin WebGL: se quedan las luces de fondo normales
-render.setPixelRatio(Math.min(devicePixelRatio, movil ? 1.25 : 1.6));
+render.setPixelRatio(tactil ? 1 : Math.min(devicePixelRatio, 1.6));
 render.outputColorSpace = THREE.SRGBColorSpace;
 render.setClearColor(0x000000, 0);
 const escena = new THREE.Scene();
@@ -681,8 +705,9 @@ escena.add(vinilo);
 
 // --- nudo iridiscente ---
 const nudo = new THREE.Mesh(new THREE.TorusKnotGeometry(1.1, 0.33, movil ? 140 : 240, movil ? 20 : 32),
-  new THREE.MeshPhysicalMaterial({color: 0xffffff, metalness: 0.2, roughness: 0.1, clearcoat: 1,
-    iridescence: 1, iridescenceIOR: 1.7, sheen: 1, sheenColor: new THREE.Color(0xff2d78)}));
+  tactil ? new THREE.MeshStandardMaterial({color: 0xf5d0fe, metalness: 0.35, roughness: 0.18})
+         : new THREE.MeshPhysicalMaterial({color: 0xffffff, metalness: 0.2, roughness: 0.1, clearcoat: 1,
+             iridescence: 1, iridescenceIOR: 1.7, sheen: 1, sheenColor: new THREE.Color(0xff2d78)}));
 nudo.position.set(movil ? -2.6 : -7, movil ? -5 : -2.8, -3);
 nudo.scale.setScalar(movil ? 0.7 : 1);
 escena.add(nudo);
@@ -692,12 +717,12 @@ const formas = [new THREE.IcosahedronGeometry(0.6, 0), new THREE.OctahedronGeome
   new THREE.TorusGeometry(0.45, 0.16, 16, 48), new THREE.SphereGeometry(0.4, 32, 16), new THREE.DodecahedronGeometry(0.5, 0)];
 const colores = [0x8b5cf6, 0xff2d78, 0x22d3ee, 0xfb923c, 0xa78bfa];
 const flotan = [];
-for (let i = 0; i < (movil ? 9 : 18); i++) {
+for (let i = 0; i < (movil ? 6 : tactil ? 10 : 18); i++) {
   const alambre = i % 3 === 0;
   const mat = alambre
     ? new THREE.MeshBasicMaterial({color: colores[i % 5], wireframe: true, transparent: true, opacity: 0.55})
-    : new THREE.MeshPhysicalMaterial({color: colores[i % 5], roughness: 0.15, metalness: 0.3, clearcoat: 1,
-        emissive: colores[i % 5], emissiveIntensity: 0.12});
+    : new (tactil ? THREE.MeshStandardMaterial : THREE.MeshPhysicalMaterial)({color: colores[i % 5], roughness: 0.15,
+        metalness: 0.3, emissive: colores[i % 5], emissiveIntensity: 0.12, ...(tactil ? {} : {clearcoat: 1})});
   const m = new THREE.Mesh(formas[i % formas.length], mat);
   // a los lados, no detrás del texto del centro
   const lado = i % 2 ? 1 : -1, ancho = movil ? 4.5 : 10;
@@ -708,7 +733,7 @@ for (let i = 0; i < (movil ? 9 : 18); i++) {
 }
 
 // --- estrellas ---
-const n = movil ? 500 : 1400, pos = new Float32Array(n * 3);
+const n = movil ? 250 : tactil ? 500 : 1400, pos = new Float32Array(n * 3);
 for (let i = 0; i < n * 3; i += 3) {
   pos[i] = (Math.random() - 0.5) * 40; pos[i + 1] = (Math.random() - 0.5) * 26; pos[i + 2] = -Math.random() * 25;
 }
@@ -717,15 +742,19 @@ const estrellas = new THREE.Points(geo, new THREE.PointsMaterial({color: 0xc4b5f
 escena.add(estrellas);
 
 // --- ratón, scroll y tamaño ---
-let mx = 0, my = 0, sy = scrollY;
+let mx = 0, my = 0, sy = scrollY, ultimoScroll = 0;
 addEventListener("pointermove", (e) => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; }, {passive: true});
-addEventListener("scroll", () => { sy = scrollY; }, {passive: true});
+addEventListener("scroll", () => { sy = scrollY; ultimoScroll = performance.now(); }, {passive: true});
 const tam = () => { render.setSize(innerWidth, innerHeight, false); camara.aspect = innerWidth / innerHeight; camara.updateProjectionMatrix(); };
 addEventListener("resize", tam); tam();
 
 const reloj = new THREE.Clock();
-let andando = false;
-function cuadro() {
+let andando = false, ultimoCuadro = 0;
+function cuadro(ahora = 0) {
+  andando = !quieto && !document.hidden;
+  // en táctiles: 30 fotogramas por segundo y pausa mientras haces scroll (así el scroll va fino)
+  if (tactil && andando && (ahora - ultimoCuadro < 33 || ahora - ultimoScroll < 160)) { requestAnimationFrame(cuadro); return; }
+  ultimoCuadro = ahora;
   const t = reloj.getElapsedTime();
   disco.rotation.y = t * 0.9;
   vinilo.position.y += Math.sin(t * 0.8) * 0.002;
@@ -741,12 +770,12 @@ function cuadro() {
   camara.position.y += (-my * 1.1 - baja - camara.position.y) * 0.04;
   camara.lookAt(0, -baja, 0);
   render.render(escena, camara);
-  andando = !quieto && !document.hidden;
   if (andando) requestAnimationFrame(cuadro);
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden && !andando && !quieto) requestAnimationFrame(cuadro); });
-cuadro();
-requestAnimationFrame(() => lienzo.classList.add("listo"));
+// arranca cuando la página ya está pintada (no retrasa lo importante)
+const empezar = () => { cuadro(); requestAnimationFrame(() => lienzo.classList.add("listo")); };
+if ("requestIdleCallback" in window) requestIdleCallback(empezar, {timeout: 1200}); else setTimeout(empezar, 300);
 </script>"""
 
 

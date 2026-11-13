@@ -9,6 +9,7 @@ Las mallas se proyectan con perspectiva, se ordenan por profundidad, se iluminan
 pintan con OpenCV con bordes suavizados. Rápido: unos pocos milisegundos por fotograma.
 """
 import math
+import os
 import random
 import re
 import unicodedata
@@ -401,3 +402,166 @@ class Efectos:
                 ala = (v0 * np.array([lado * 0.55, 0.55, 1], np.float32)) @ rotacion(0.5, lado * aleteo, 0).T
                 ala = ala + np.array([cx, cy, z], np.float32)
                 lz.malla(ala, caras, color, opacidad=0.95 * aparece, borde=(255, 255, 255))
+
+
+# --------------------------------------------------------------------------------------------
+# Objetos creados por IA (objetos.py): una imagen recortada + su profundidad = figura con relieve
+# que gira en perspectiva y se mueve por la pantalla.
+# --------------------------------------------------------------------------------------------
+
+def _pegar(base, rgba, x, y, opacidad=1.0):
+    """Pega rgba (uint8 HxWx4) con su esquina en (x, y) sobre base (uint8 HxWx3), recortando bordes."""
+    h, w = rgba.shape[:2]
+    x, y = int(x), int(y)
+    sx0, sy0, dx0, dy0 = max(0, -x), max(0, -y), max(0, x), max(0, y)
+    ancho, alto = min(w - sx0, W - dx0), min(h - sy0, H - dy0)
+    if ancho <= 0 or alto <= 0:
+        return
+    trozo = rgba[sy0:sy0 + alto, sx0:sx0 + ancho]
+    al = trozo[..., 3:4].astype(np.uint16)
+    if opacidad < 0.999:
+        al = (al * opacidad).astype(np.uint16)
+    zona = base[dy0:dy0 + alto, dx0:dx0 + ancho]
+    zona[:] = ((zona.astype(np.uint16) * (255 - al) + trozo[..., :3].astype(np.uint16) * al) // 255).astype(np.uint8)
+
+
+class Figura:
+    RELIEVE = 0.12  # cuánto sobresale (en proporción al tamaño)
+
+    def __init__(self, ruta_png):
+        from PIL import Image
+        img = Image.open(ruta_png).convert("RGBA")
+        w0, h0 = img.size
+        try:
+            d = np.asarray(Image.open(ruta_png[:-4] + ".prof.png").convert("L").resize((w0, h0)), np.float32) / 255
+        except OSError:
+            d = np.zeros((h0, w0), np.float32)
+        m = int(max(w0, h0) * 0.22)  # margen: para el halo y para que al girar no se corte
+        self.rgba = cv2.copyMakeBorder(np.asarray(img), m, m, m, m, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0))
+        d = cv2.copyMakeBorder(d, m, m, m, m, cv2.BORDER_CONSTANT, value=0)
+        h, w = self.rgba.shape[:2]
+        self.lado = max(w0, h0)
+        a = self.rgba[..., 3].astype(np.float32) / 255
+        d = cv2.GaussianBlur(d * a, (0, 0), 2)
+        self.prof = d * self.RELIEVE * self.lado
+        gy, gx = np.gradient(cv2.GaussianBlur(d, (0, 0), 3))
+        self.nx, self.ny = np.clip(gx * 40, -1, 1), np.clip(gy * 40, -1, 1)  # inclinación de la superficie
+        self.h, self.w = h, w
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        self.u, self.v = xx - w / 2, yy - h / 2
+        halo = cv2.GaussianBlur(self.rgba[..., 3], (0, 0), self.lado / 16)
+        self._cache = {}
+        self.halo = np.clip(halo.astype(np.float32) / 255 * 1.6, 0, 1)
+
+    def _tam(self, escala):
+        """Copias ya reducidas (se guardan por tamaño): así el giro se calcula solo con los píxeles necesarios."""
+        escala = max(0.05, round(escala * 20) / 20)
+        if escala not in self._cache:
+            w, h = max(4, int(self.w * escala)), max(4, int(self.h * escala))
+            interp = cv2.INTER_AREA if escala < 1 else cv2.INTER_LINEAR
+            yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+            self._cache[escala] = (cv2.resize(self.rgba, (w, h), interpolation=interp),
+                                   cv2.resize(self.prof, (w, h)) * escala, cv2.resize(self.nx, (w, h)),
+                                   cv2.resize(self.ny, (w, h)), xx - w / 2, yy - h / 2, w, h)
+        return self._cache[escala]
+
+    def vista(self, giro, cabeceo, escala):
+        """La figura vista girada (giro: eje vertical, cabeceo: horizontal), en RGBA al tamaño pedido."""
+        rgba, prof, nx, ny, u, v, w, h = self._tam(escala)
+        s, c = math.sin(giro), max(0.25, abs(math.cos(giro)))
+        sp, cp = math.sin(cabeceo), max(0.4, math.cos(cabeceo))
+        mx = ((u + prof * s) / c + w / 2).astype(np.float32)
+        my = ((v + prof * sp) / cp + h / 2).astype(np.float32)
+        if math.cos(giro) < 0:  # se ve por detrás: espejo
+            mx = w - mx
+        img = cv2.remap(rgba, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+        # brillo que se desliza por la superficie al girar (luz fija, objeto que gira)
+        luz = cv2.remap((1 + 0.55 * (nx * (-s) + ny * (-0.4 + sp))).astype(np.float32), mx, my, cv2.INTER_LINEAR)
+        img[..., :3] = np.clip(img[..., :3] * luz[..., None], 0, 255).astype(np.uint8)
+        return img
+
+
+class ObjetosIA:
+    """Pinta en cada fotograma los objetos que decidió la IA para cada frase."""
+
+    def __init__(self, lista, carpeta, semilla=0):
+        self.eventos = []
+        figuras = {}
+        for e in lista or []:
+            ruta = os.path.join(carpeta, e["imagen"])
+            if e["imagen"] not in figuras and os.path.exists(ruta):
+                try:
+                    figuras[e["imagen"]] = Figura(ruta)
+                except Exception as err:  # noqa: BLE001
+                    print(f"[3d] No pude cargar {ruta}: {err}", flush=True)
+            if e["imagen"] in figuras:
+                self.eventos.append((e["inicio"], e["fin"], e.get("mov", "flota"), int(e.get("n", 1)), figuras[e["imagen"]]))
+        self.semilla = semilla
+        if self.eventos:
+            print("[3d] Objetos de la IA: " + ", ".join(f"{e['objeto']} ({e['mov']}) {e['inicio']:.1f}s"
+                                                      for e in lista if e["imagen"] in figuras), flush=True)
+
+    def tramos(self):
+        return [(i, f) for i, f, *_ in self.eventos]
+
+    def aplicar(self, img, t, golpe, acento=(255, 200, 150)):
+        activos = [e for e in self.eventos if e[0] <= t < e[1]]
+        if not activos:
+            return img
+        from PIL import Image
+        base = np.array(img)
+        piezas = []
+        for ini, fin, mov, n, fig in activos:
+            vida, dur = t - ini, max(0.5, fin - ini)
+            aparece = min(1.0, vida / 0.45) * min(1.0, (fin - t) / 0.5)
+            rng = random.Random(hash((round(ini, 2), mov, self.semilla)) & 0xFFFFFFFF)
+            lado = rng.choice((-1, 1))
+            for k in range(n):
+                r = random.Random(rng.random())
+                fase = r.uniform(0, 6.28)
+                prof = r.uniform(0.75, 1.25)  # unos más cerca (grandes) y otros más lejos
+                grande = (0.85 if n == 1 else 0.48) * prof
+                giro, cabeceo = 0.45 * math.sin(t * 0.9 + fase), 0.12 * math.sin(t * 0.7 + fase)
+                if mov == "vuela":
+                    p = vida / dur
+                    x = W / 2 + lado * (-0.75 + 1.5 * p * r.uniform(0.85, 1.15) - k * 0.12) * W
+                    y = H * r.choice((0.2, 0.28, 0.66, 0.74)) + 60 * math.sin(t * 2.2 + fase) - 120 * p
+                    giro, cabeceo = lado * 0.6 + 0.15 * math.sin(t * 3 + fase), 0.25 * math.sin(t * 6 + fase)
+                    grande *= 0.8
+                elif mov in ("cae", "sube"):
+                    v = r.uniform(0.18, 0.3) * H
+                    y = (-0.15 * H + (vida * v + r.uniform(0, H)) % (1.3 * H))
+                    y = y if mov == "cae" else H - y
+                    x = r.uniform(0.1, 0.9) * W + 40 * math.sin(t * 1.5 + fase)
+                    giro, cabeceo = 1.1 * math.sin(t * 1.4 + fase), 0.4 * math.sin(t * 1.1 + fase)
+                    grande *= 0.75
+                elif mov == "aparece":
+                    e = min(1.0, vida / 1.3)
+                    e = 1 - (1 - e) ** 3
+                    grande *= 0.12 + 0.88 * e
+                    x = W / 2 + (k - (n - 1) / 2) * 320 + 30 * math.sin(t + fase)
+                    y = H * 0.27 + 25 * math.sin(t * 1.2 + fase) + (k % 2) * 160
+                else:  # flota / gira / late: arriba, encima de la letra
+                    x = W / 2 + (k - (n - 1) / 2) * 330 + 40 * math.sin(t * 0.6 + fase)
+                    y = H * 0.27 + 35 * math.sin(t * 1.1 + fase) + (k % 2) * 170
+                    if mov == "gira":
+                        giro = 0.95 * math.sin(t * 1.5 + fase)
+                    elif mov == "late":
+                        grande *= 1 + 0.18 * golpe
+                grande *= 1 + 0.05 * golpe
+                piezas.append((grande, x, y, giro, cabeceo, fig, aparece))
+        for grande, x, y, giro, cabeceo, fig, aparece in sorted(piezas, key=lambda p: p[0]):  # lejos primero
+            esc = grande * 560 / fig.lado
+            vista = fig.vista(giro, cabeceo, esc)
+            hh, ww = vista.shape[:2]
+            # halo de luz detrás (tono de la letra): se separa del fondo
+            halo = cv2.resize(fig.halo, (ww, hh))
+            luz = (halo[..., None] * np.array(acento, np.float32) * 0.55 * aparece).astype(np.uint8)
+            x0, y0 = int(x - ww / 2), int(y - hh / 2)
+            sx0, sy0, dx0, dy0 = max(0, -x0), max(0, -y0), max(0, x0), max(0, y0)
+            a, b = min(ww - sx0, W - dx0), min(hh - sy0, H - dy0)
+            if a > 0 and b > 0:
+                zona = base[dy0:dy0 + b, dx0:dx0 + a]
+                zona[:] = cv2.add(zona, luz[sy0:sy0 + b, sx0:sx0 + a])
+            _pegar(base, vista, x0, y0, aparece)
+        return Image.fromarray(base)

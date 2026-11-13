@@ -139,7 +139,7 @@ def _es_imagen(r):
     return r.status_code == 200 and r.headers.get("content-type", "").startswith("image") and len(r.content) > 15000
 
 
-def _flux_hf(prompt, ruta, semilla):
+def _flux_hf(prompt, ruta, semilla, estilo=ESTILO, ancho=768, alto=1344):
     token = os.environ.get("HF_TOKEN")
     if not token:
         return False
@@ -147,8 +147,8 @@ def _flux_hf(prompt, ruta, semilla):
         try:
             r = requests.post(f"{HF}/hf-inference/models/black-forest-labs/FLUX.1-schnell", timeout=180,
                               headers={"Authorization": f"Bearer {token}", "Accept": "image/jpeg"},
-                              json={"inputs": f"{prompt}, {ESTILO}",
-                                    "parameters": {"width": 768, "height": 1344, "num_inference_steps": 4,
+                              json={"inputs": f"{prompt}, {estilo}",
+                                    "parameters": {"width": ancho, "height": alto, "num_inference_steps": 4,
                                                    "seed": int(semilla)}})
             if _es_imagen(r):
                 with open(ruta, "wb") as f:
@@ -166,9 +166,9 @@ def _flux_hf(prompt, ruta, semilla):
 _ultima_pollinations = [0.0]
 
 
-def _pollinations(prompt, ruta, semilla, ancho=720, alto=1280):
+def _pollinations(prompt, ruta, semilla, estilo=ESTILO, ancho=720, alto=1280):
     """Gratis y sin clave, pero sin cuenta solo deja una imagen cada cierto tiempo: se espera lo necesario."""
-    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(f"{prompt}, {ESTILO}")
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(f"{prompt}, {estilo}")
            + f"?width={ancho}&height={alto}&seed={semilla}&nologo=true&model=flux&referrer=mi-servidor")
     for espera in (0, 35, 55, 75):
         hueco = 18 - (time.time() - _ultima_pollinations[0])  # pausa mínima entre peticiones
@@ -198,7 +198,7 @@ def _quitar_marca(ruta):
 _sd = {}
 
 
-def _sd_turbo(prompt, ruta, semilla):
+def _sd_turbo(prompt, ruta, semilla, estilo=ESTILO, ancho=512, alto=896):
     """Plan B: SD-Turbo en el propio ordenador (CPU). Lento, pero no depende de internet."""
     try:
         if "pipe" not in _sd:
@@ -209,8 +209,8 @@ def _sd_turbo(prompt, ruta, semilla):
             pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sd-turbo", torch_dtype=torch.float32)
             pipe.set_progress_bar_config(disable=True)
             _sd["pipe"], _sd["torch"] = pipe, torch
-        img = _sd["pipe"](prompt=f"{prompt}, {ESTILO}"[:300], num_inference_steps=2, guidance_scale=0.0,
-                          width=512, height=896,
+        img = _sd["pipe"](prompt=f"{prompt}, {estilo}"[:300], num_inference_steps=2, guidance_scale=0.0,
+                          width=ancho, height=alto,
                           generator=_sd["torch"].Generator().manual_seed(int(semilla))).images[0]
         img.save(ruta, quality=90)
         return True

@@ -1254,6 +1254,12 @@ setInterval(async () => {{
             estado_tt = "Sin subir a TikTok"
         detalles = " · ".join(x for x in (tipo.capitalize(), ESCENARIOS.get(res.get("escena"), ""),
                                            LETRAS.get(res.get("letra_animada"), "")) if x)
+        vistos = []
+        for o in res.get("objetos") or []:
+            if o.get("objeto") and o["objeto"] not in vistos:
+                vistos.append(o["objeto"])
+        if vistos:
+            detalles += " · 🧊 La IA animó: " + ", ".join(vistos[:6])
         escenas = "".join(opc(k, v, "sorpresa") for k, v in ESCENARIOS.items())
         letras = opc("sorpresa", "🎲 Sorpresa", "sorpresa") + "".join(
             opc(k, v) for k, v in LETRAS.items() if k != "aleatorio")

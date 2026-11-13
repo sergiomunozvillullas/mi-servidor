@@ -195,7 +195,8 @@ class Fuente:
 
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
-                 modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False):
+                 modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False,
+                 objetos=None, dir_objetos=None):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -220,6 +221,12 @@ class Estetico:
         self.tabla = tabla_filtro(filtro)
         import tresde
         self.efectos = tresde.Efectos(lineas, semilla, acento)  # objetos 3D según lo que dice la letra
+        self.objetos = tresde.ObjetosIA(objetos, dir_objetos, semilla) if objetos else None
+        if self.objetos and self.objetos.eventos:  # lo que ya anima la IA no se repite con las figuras fijas
+            tramos = self.objetos.tramos()
+            self.efectos.eventos = [(e, i, f) for e, i, f in self.efectos.eventos
+                                    if e in ("fuego", "lluvia", "estrellas") or
+                                    not any(i < f2 and i2 < f for i2, f2 in tramos)]
         self.color_letra = (255, 250, 244)
         # puntos fijos = una imagen por frase (escenario «historia»), en orden; si no, cortes al ritmo
         self.fundido = puntos is not None
@@ -435,6 +442,8 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                 if est.fundido and f_fin - i <= 1:
                     anterior = img.copy()  # último fotograma (sin letra) para fundirlo con la siguiente imagen
                 img = est.efectos.aplicar(img, i / fps, analisis.golpe[i])
+                if est.objetos:
+                    img = est.objetos.aplicar(img, i / fps, analisis.golpe[i], color or (255, 200, 150))
                 if i % 6 == 0 or color is None:  # color de la letra: inverso al fondo (suavizado)
                     nuevo = color_inverso(img)
                     color = nuevo if color is None else tuple(c * 0.7 + n * 0.3 for c, n in zip(color, nuevo))

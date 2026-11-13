@@ -216,7 +216,20 @@ def main(carpeta):
                                 modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
                                 puntos=[e["inicio"] for e in lista], mov3d=True)
         elif escena in escenas.ESCENAS:
+            lista_obj, dir_obj = None, os.path.join(carpeta, "objetos")
+            if escena == "mundo3d":  # la IA lee la letra y crea los objetos 3D que salen en cada frase
+                import objetos
+                try:
+                    if fuente_dir != carpeta and not cfg.get("nuevas_imagenes"):
+                        lista_obj = objetos.reutilizar(fuente_dir, dir_obj)
+                    if not lista_obj:
+                        lista_obj = objetos.crear(lineas, a.duracion, dir_obj, semilla)
+                except Exception as e:  # noqa: BLE001
+                    print(f"[objetos] No se pudieron crear: {e}", flush=True)
+                resultado["objetos"] = [{"texto": o.get("texto", ""), "objeto": o["objeto"], "mov": o["mov"]}
+                                        for o in lista_obj or []]
             estetico.renderizar(a, lineas, clip, video, [], titulo=cfg.get("titulo", ""),
+                                objetos=lista_obj, dir_objetos=dir_obj,
                                 minusculas=cfg.get("minusculas", True), escena=escena,
                                 modo_letra=cfg.get("letra_animada", "mezcla"),
                                 modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla)

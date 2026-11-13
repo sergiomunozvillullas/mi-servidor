@@ -44,8 +44,8 @@ def _normalizar(x):
     if not isinstance(x, dict):
         return None
     obj = re.sub(r"\s+", " ", str(x.get("objeto") or x.get("object") or "")).strip(" .\"'")[:80]
-    if not obj:
-        return None
+    if not obj or re.search(r"\b(text|texts|word|words|letter|letters|sign|logo|message|note|book cover)\b", obj, re.I):
+        return None  # nada de letras pintadas por la IA (salen garabatos)
     mov = str(x.get("mov") or x.get("movimiento") or "flota").lower().strip()
     mov = mov if mov in MOVIMIENTOS else "flota"
     try:
@@ -276,9 +276,15 @@ def crear(lineas, duracion, carpeta, semilla=0):
         except Exception as e:  # noqa: BLE001
             print(f"[objetos] «{clave}»: {e}", flush=True)
     lista = []
+    hechas = list(figuras)
     for k, (g, p) in enumerate(zip(grupos, plan)):
-        if not p or p["objeto"].lower() not in figuras:
-            continue
+        if not p or p["objeto"].lower() not in figuras:  # frase sin objeto propio: se reutiliza uno ya creado
+            if not hechas:
+                continue
+            otro = hechas[k % len(hechas)]
+            base = next(x for x in plan if x and x["objeto"].lower() == otro)
+            p = {**base, "mov": MOVIMIENTOS[(k * 3) % len(MOVIMIENTOS)]}
+            p["n"] = {"vuela": 3, "cae": 4, "sube": 4}.get(p["mov"], 1)
         sig = grupos[k + 1][0].inicio if k + 1 < len(grupos) else duracion
         fin = min(duracion, max(g[0].inicio + 2.6, min(sig + 0.3, g[-1].fin + 1.8)))
         lista.append({"inicio": round(max(0.0, g[0].inicio - 0.25), 2), "fin": round(fin, 2),

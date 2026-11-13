@@ -1,0 +1,101 @@
+[
+ {
+  "inicio": 0.0,
+  "fin": 4.3,
+  "texto": "Te cuidaría más que me te maché Y si preguntas si te",
+  "objeto": "a black crow with spread wings",
+  "mov": "vuela",
+  "n": 3,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 3.75,
+  "fin": 9.76,
+  "texto": "quiero Saltando encima mío parece yo, sí Y yo soy diferente,",
+  "objeto": "a single crystal teardrop",
+  "mov": "cae",
+  "n": 4,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 9.21,
+  "fin": 15.76,
+  "texto": "no conocía nada Me deja textos helados, tu cero En mi hombro una y un",
+  "objeto": "a champagne glass with bubbles",
+  "mov": "gira",
+  "n": 1,
+  "imagen": "03.png"
+ },
+ {
+  "inicio": 15.21,
+  "fin": 19.91,
+  "texto": "cuero Si me buscas estoy en el subsuelo",
+  "objeto": "a rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "04.png"
+ },
+ {
+  "inicio": 19.36,
+  "fin": 24.4,
+  "texto": "Textos helados, tu cero",
+  "objeto": "a single crystal teardrop",
+  "mov": "cae",
+  "n": 4,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 23.85,
+  "fin": 28.75,
+  "texto": "En mi hombro una y un cuero Si me buscas estoy",
+  "objeto": "a black crow with spread wings",
+  "mov": "vuela",
+  "n": 3,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 28.2,
+  "fin": 35.37,
+  "texto": "en el subsuelo La rosa como Sakura",
+  "objeto": "a single rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 34.82,
+  "fin": 39.69,
+  "texto": "Y una cicatriz que no se cura De pensarte me lleva",
+  "objeto": "a single cicatriz",
+  "mov": "late",
+  "n": 1,
+  "imagen": "06.png"
+ },
+ {
+  "inicio": 39.14,
+  "fin": 44.87,
+  "texto": "a la locura Si vas a jugar conmigo procura Que no me enteres",
+  "objeto": "a single rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 44.32,
+  "fin": 48.73,
+  "texto": "de tus aventuras Tengo otra sol y que la uso de madura",
+  "objeto": "a single rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 48.18,
+  "fin": 50.0,
+  "texto": "Y no te enfades",
+  "objeto": "a single rose petal",
+  "mov": "flota",
+  "n": 2,
+  "imagen": "05.png"
+ }
+]

@@ -1,0 +1,72 @@
+{
+  "empezado": "2026-11-13T09:08:03+00:00",
+  "ok": true,
+  "archivo": "subzero.wav",
+  "origen": "20261112-210102-subzero",
+  "duracion": 50.0,
+  "bpm": 117.5,
+  "letra": "Te cuidaría más que me te\nmaché Y si preguntas si te\nquiero\nSaltando encima mío parece\nyo, sí Y yo soy diferente,\nno conocía nada\nMe deja textos helados, tu\ncero En mi hombro una y un\ncuero Si me buscas estoy\nen el subsuelo\nTextos\nhelados, tu cero\nEn mi hombro una y un\ncuero Si me buscas estoy\nen el subsuelo\nLa\nrosa como Sakura\nY una cicatriz que no se\ncura De pensarte me lleva\na la locura\nSi vas a jugar conmigo\nprocura Que no me enteres\nde tus aventuras\nTengo otra sol y que la\nuso de madura\nY no te enfades",
+  "semilla": 3647,
+  "escena": "mundo3d",
+  "letra_animada": "mezcla",
+  "objetos": [
+    {
+      "texto": "Te cuidaría más que me te maché Y si preguntas si te",
+      "objeto": "a black crow with spread wings",
+      "mov": "vuela"
+    },
+    {
+      "texto": "quiero Saltando encima mío parece yo, sí Y yo soy diferente,",
+      "objeto": "a single crystal teardrop",
+      "mov": "cae"
+    },
+    {
+      "texto": "no conocía nada Me deja textos helados, tu cero En mi hombro una y un",
+      "objeto": "a champagne glass with bubbles",
+      "mov": "gira"
+    },
+    {
+      "texto": "cuero Si me buscas estoy en el subsuelo",
+      "objeto": "a rose petal",
+      "mov": "flota"
+    },
+    {
+      "texto": "Textos helados, tu cero",
+      "objeto": "a single crystal teardrop",
+      "mov": "cae"
+    },
+    {
+      "texto": "En mi hombro una y un cuero Si me buscas estoy",
+      "objeto": "a black crow with spread wings",
+      "mov": "vuela"
+    },
+    {
+      "texto": "en el subsuelo La rosa como Sakura",
+      "objeto": "a single rose petal",
+      "mov": "flota"
+    },
+    {
+      "texto": "Y una cicatriz que no se cura De pensarte me lleva",
+      "objeto": "a single cicatriz",
+      "mov": "late"
+    },
+    {
+      "texto": "a la locura Si vas a jugar conmigo procura Que no me enteres",
+      "objeto": "a single rose petal",
+      "mov": "flota"
+    },
+    {
+      "texto": "de tus aventuras Tengo otra sol y que la uso de madura",
+      "objeto": "a single rose petal",
+      "mov": "flota"
+    },
+    {
+      "texto": "Y no te enfades",
+      "objeto": "a single rose petal",
+      "mov": "flota"
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-13T09:23:26+00:00"
+}

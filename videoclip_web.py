@@ -751,6 +751,16 @@ requestAnimationFrame(() => lienzo.classList.add("listo"));
 
 
 JS_VIDA = """<script>
+// un formulario solo se envía una vez (dos toques seguidos no crean dos vídeos)
+document.addEventListener("submit", (e) => {
+  const f = e.target;
+  if (e.defaultPrevented) return;
+  if (f.dataset.enviado) { e.preventDefault(); return; }
+  f.dataset.enviado = "1";
+  f.querySelectorAll("button").forEach((b) => { b.disabled = true; b.style.opacity = ".55"; });
+});
+addEventListener("pageshow", (e) => { if (e.persisted) document.querySelectorAll("form[data-enviado]").forEach((f) => {
+  delete f.dataset.enviado; f.querySelectorAll("button").forEach((b) => { b.disabled = false; b.style.opacity = ""; }); }); });
 // aparecer al hacer scroll
 const vigia = new IntersectionObserver((es) => es.forEach((e) => {
   if (e.isIntersecting) { e.target.classList.add("visto"); vigia.unobserve(e.target); }
@@ -1346,7 +1356,8 @@ audio.addEventListener("change", () => {{
   if (f && !tituloTocado) $("titulo").value = f.name.replace(/\\.[^.]+$/, "");  // sin .mp3 / .wav
 }});
 $("hero-crear").addEventListener("click", () => {{
-  if (audio.files[0]) $("crear").click(); else audio.click();
+  if (audio.files[0]) $("compositor").scrollIntoView({{behavior: "smooth", block: "end"}});
+  else audio.click();
 }});
 $("quitar").addEventListener("click", () => {{
   audio.value = "";
@@ -1463,6 +1474,9 @@ def otro_estilo(carpeta):
 def publicar(carpeta):
     if not re.fullmatch(r"[\w.-]+", carpeta):
         return "No", 404
+    if not TT_KEY:
+        session["vc_error"] = "Primero conecta TikTok (botón «TikTok» arriba): sin eso no se puede subir."
+        return redirect(f"/videoclip/v/{carpeta}")
     try:
         _variante(carpeta, {"solo_publicar": carpeta, "publicar": True}, "tiktok")
         session["vc_aviso"] = "✅ Subiendo este vídeo a TikTok: mira la barra en «Tus vídeos»."
@@ -1596,6 +1610,17 @@ def guardar_edicion(carpeta):
         limpias.sort(key=lambda l: l["inicio"])
         letra_json = [_palabras_linea(l) for l in limpias]
         res = _resultado(carpeta) or {}
+        try:  # ¿ha cambiado algo de verdad (texto o tiempos)?
+            actual = _letra_de(res.get("video_de") or carpeta)
+            firma = lambda ls: [(w["texto"], round(float(w["inicio"]), 2), round(float(w["fin"]), 2))
+                                for l in ls for w in l]
+            sin_cambios = firma(actual) == firma(letra_json)
+        except Exception:  # noqa: BLE001
+            sin_cambios = False
+        escena_pedida = datos.get("escena") in ESCENARIOS and datos.get("escena") != res.get("escena")
+        letra_pedida = datos.get("letra_animada") in LETRAS and datos.get("letra_animada") != res.get("letra_animada")
+        if sin_cambios and not escena_pedida and not letra_pedida:
+            return jsonify(ok=False, sin_cambios=True, error="No has cambiado nada: no se crea ningún vídeo.")
         escena = datos.get("escena") if datos.get("escena") in ESCENARIOS else (res.get("escena") or "sorpresa")
         letra_anim = datos.get("letra_animada") if datos.get("letra_animada") in LETRAS else (
             res.get("letra_animada") or "mezcla")

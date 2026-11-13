@@ -50,6 +50,13 @@ jobs:
           fi
           echo "$lista"
           { echo "lista<<FIN"; echo "$lista"; echo "FIN"; } >> "$GITHUB_OUTPUT"
+          # ¿hay que crear algún vídeo, o solo subir a TikTok uno que ya existe? (esto último no necesita nada)
+          pesado=false
+          for c in $lista; do
+            python3 -c "import json,sys; sys.exit(0 if json.load(open('$c/config.json')).get('solo_publicar') else 1)" \
+              || pesado=true
+          done
+          echo "pesado=$pesado" >> "$GITHUB_OUTPUT"
 
       - name: Avisar a la barra de progreso
         if: steps.cuales.outputs.lista != ''
@@ -58,7 +65,7 @@ jobs:
         run: for c in $LISTA; do python3 videoclip/progreso.py "datos/$c" 5 "Preparando el ordenador (instalando programas)…"; done
 
       - name: Hacer sitio en el disco (los modelos de IA ocupan mucho)
-        if: steps.cuales.outputs.lista != ''
+        if: steps.cuales.outputs.pesado == 'true'
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL \
             /usr/local/share/boost /usr/share/swift /usr/local/julia* /opt/microsoft || true
@@ -72,7 +79,7 @@ jobs:
           cache-dependency-path: videoclip/requirements.txt
 
       - name: Programas del sistema (ffmpeg y tipografías)
-        if: steps.cuales.outputs.lista != ''
+        if: steps.cuales.outputs.pesado == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
@@ -81,7 +88,7 @@ jobs:
           done
 
       - name: Librerías de Python
-        if: steps.cuales.outputs.lista != ''
+        if: steps.cuales.outputs.pesado == 'true'
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install -r videoclip/requirements.txt
@@ -92,8 +99,12 @@ jobs:
           LISTA: ${{ steps.cuales.outputs.lista }}
         run: for c in $LISTA; do python videoclip/progreso.py "datos/$c" 11 "Programas listos, empezando…"; done
 
+      - name: Solo subir a TikTok (no hace falta instalar nada más)
+        if: steps.cuales.outputs.lista != '' && steps.cuales.outputs.pesado != 'true'
+        run: pip install -q requests
+
       - name: Guardar modelos descargados entre ejecuciones
-        if: steps.cuales.outputs.lista != ''
+        if: steps.cuales.outputs.pesado == 'true'
         uses: actions/cache@v4
         with:
           path: |

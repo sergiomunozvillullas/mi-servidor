@@ -370,11 +370,15 @@ $("srt").onclick = () => {
 };
 $("guardar").onclick = async () => {
   const b = $("guardar");
+  const cambiaEstilo = $("escena").value !== D.escena || $("letra").value !== D.letra_animada;
+  if (!cambios && !cambiaEstilo) { aviso("No has cambiado nada: no hace falta crear otro vídeo"); return; }
+  if (b.disabled) return;
   b.disabled = true; b.textContent = "Guardando…";
   try {
     const r = await fetch(location.pathname, {method: "POST", headers: {"Content-Type": "application/json"},
       body: JSON.stringify({lineas, escena: $("escena").value, letra_animada: $("letra").value})});
     const d = await r.json();
+    if (d.sin_cambios) { aviso(d.error); b.disabled = false; b.textContent = "💾 Guardar y crear el vídeo"; return; }
     if (!d.ok) throw new Error(d.error || "Error");
     cambios = false;
     location.href = "/videoclip#videos";

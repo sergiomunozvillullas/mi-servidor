@@ -32,10 +32,8 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-import animacion  # noqa: E402
 import progreso  # noqa: E402
-import audio as analisis_audio  # noqa: E402
-import letra as mod_letra  # noqa: E402
+# animacion, audio y letra se cargan solo cuando hay que crear un vídeo (subir a TikTok no los necesita)
 
 EXT_AUDIO = (".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac", ".opus", ".mp4", ".mov", ".webm")
 
@@ -125,6 +123,10 @@ def main(carpeta):
         guardar()
         progreso.informar(100, "¡Listo!", forzar=True, fin=True, ok=True)
         return
+
+    import animacion
+    import audio as analisis_audio
+    import letra as mod_letra
 
     try:
         original = buscar_audio(fuente_dir)

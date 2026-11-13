@@ -354,20 +354,31 @@ class _SinClip:
         pass
 
 
-def renderizar(analisis, lineas, audio, salida, clips, **opciones):
-    est = Estetico(analisis, lineas, clips, **opciones)
+CODIFICAR = ["-c:v", "libx264", "-preset", "faster", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M",
+             "-pix_fmt", "yuv420p", "-profile:v", "high", "-g", "60"]
+
+
+def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
+    """Dibuja las escenas [desde, hasta) y las guarda (solo imagen) en «salida»."""
     fps = analisis.fps
-    cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
-           "-i", audio, "-map", "0:v", "-map", "1:a",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M",
-           "-pix_fmt", "yuv420p", "-profile:v", "high",
-           "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", salida]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     total = analisis.frames
-    i = 0
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                             "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", *CODIFICAR, "-threads", "2", "-an", salida],
+                            stdin=subprocess.PIPE)
     anterior = None
-    for n, (ini, fin, ruta, offset) in enumerate(est.escenas):
+    if est.fundido and desde > 0:  # el último fotograma de la escena anterior, para el fundido
+        ini, fin, ruta, offset = est.escenas[desde - 1]
+        f_fin = min(total, int(round(fin * fps)))
+        fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
+        try:
+            base = fuente.siguiente()
+            if base is not None:
+                anterior = est._color(est._encuadre(base, 1.0, analisis.golpe[max(0, f_fin - 1)],
+                                                    1 if (desde - 1) % 2 else -1), f_fin - 1)
+        finally:
+            fuente.cerrar()
+    for n in range(desde, hasta):
+        ini, fin, ruta, offset = est.escenas[n]
         fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
         direccion = 1 if n % 2 else -1
         f_ini, f_fin = int(round(ini * fps)), min(total, int(round(fin * fps)))
@@ -401,13 +412,79 @@ def renderizar(analisis, lineas, audio, salida, clips, **opciones):
                 if i < 8:
                     img = Image.blend(Image.new("RGB", (W, H)), img, i / 8)
                 proc.stdin.write(img.tobytes())
-                if i % (fps * 5) == 0:
-                    print(f"[video] {i}/{total} fotogramas", flush=True)
-                if i % 10 == 0:
-                    progreso.tramo(56, 95, i / total, f"Creando el vídeo… {100 * i // total} %")
+                if contador is not None:
+                    with contador.get_lock():
+                        contador.value += 1
         finally:
             fuente.cerrar()
     proc.stdin.close()
     if proc.wait() != 0:
-        raise RuntimeError("ffmpeg falló al crear el vídeo")
+        raise RuntimeError("ffmpeg falló al crear un trozo del vídeo")
+
+
+_TRABAJO = {}
+
+
+def _trabajador(k, desde, hasta, salida, contador):
+    """Proceso aparte: monta su propio dibujante (mismo resultado) y hace su trozo."""
+    t = _TRABAJO
+    est = Estetico(t["analisis"], t["lineas"], t["clips"], **t["opciones"])
+    _dibujar_tramo(est, t["analisis"], desde, hasta, salida, contador)
+
+
+def _repartir(est, total, partes):
+    """Corta en «partes» trozos con más o menos los mismos fotogramas, siempre en un cambio de escena."""
+    fps = est.a.fps
+    finales = [min(total, int(round(fin * fps))) for _, fin, _, _ in est.escenas]
+    cortes, objetivo = [0], total / partes
+    for n, f in enumerate(finales[:-1]):
+        if len(cortes) < partes and f >= objetivo * len(cortes):
+            cortes.append(n + 1)
+    cortes.append(len(est.escenas))
+    return [(a, b) for a, b in zip(cortes, cortes[1:]) if b > a]
+
+
+def renderizar(analisis, lineas, audio, salida, clips, **opciones):
+    import multiprocessing as mp
+    import tempfile
+    import time as _time
+
+    est = Estetico(analisis, lineas, clips, **opciones)
+    total = analisis.frames
+    partes = max(1, min(os.cpu_count() or 1, 4, len(est.escenas)))
+    trozos = _repartir(est, total, partes)
+    print(f"[video] {total} fotogramas en {len(trozos)} trozos a la vez", flush=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        rutas = [os.path.join(tmp, f"trozo{k}.mp4") for k in range(len(trozos))]
+        if len(trozos) == 1:
+            _dibujar_tramo(est, analisis, trozos[0][0], trozos[0][1], rutas[0])
+        else:
+            ctx = mp.get_context("fork")
+            _TRABAJO.update(analisis=analisis, lineas=lineas, clips=clips, opciones=opciones)
+            contador = ctx.Value("i", 0)
+            procs = [ctx.Process(target=_trabajador, args=(k, a, b, rutas[k], contador))
+                     for k, (a, b) in enumerate(trozos)]
+            for pr in procs:
+                pr.start()
+            ultimo = -1
+            while any(pr.is_alive() for pr in procs):
+                hechos = contador.value
+                progreso.tramo(56, 95, hechos / total, f"Creando el vídeo… {100 * hechos // total} %")
+                if hechos // (analisis.fps * 10) != ultimo:
+                    ultimo = hechos // (analisis.fps * 10)
+                    print(f"[video] {hechos}/{total} fotogramas", flush=True)
+                _time.sleep(1)
+            for pr in procs:
+                pr.join()
+            if any(pr.exitcode != 0 for pr in procs):
+                raise RuntimeError("Falló uno de los trozos del vídeo")
+        lista = os.path.join(tmp, "lista.txt")
+        with open(lista, "w") as f:
+            f.writelines(f"file '{r}'\n" for r in rutas)
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista,
+                            "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                            "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart",
+                            salida])
+        if r.returncode != 0:
+            raise RuntimeError("ffmpeg falló al juntar el vídeo")
     print(f"[video] Listo: {salida}", flush=True)

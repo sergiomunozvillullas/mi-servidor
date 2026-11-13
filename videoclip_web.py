@@ -12,6 +12,7 @@ import os
 import re
 import secrets
 import shutil
+import subprocess
 import threading
 import time
 import unicodedata
@@ -540,6 +541,34 @@ font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
 font-weight:700;display:grid;place-items:center;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .h1-carpeta{font-size:28px!important;overflow-wrap:anywhere}
 .rejilla.sin-caja{padding-bottom:calc(40px + var(--abajo))}
+/* recortar */
+.recorte{margin:12px auto 0;max-width:420px;background:var(--s1);border-radius:16px;padding:12px}
+.recorte-cab{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;margin-bottom:8px}
+.recorte-cab .t3{font-size:12px;font-variant-numeric:tabular-nums}
+.pista-rec{position:relative;height:56px;border-radius:10px;overflow:hidden;cursor:pointer;touch-action:none;
+background:linear-gradient(90deg,#2a2342,#3b1d3a,#1b2a3a)}
+.tira{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.fuera-i,.fuera-d{position:absolute;top:0;bottom:0;background:rgba(0,0,0,.62);pointer-events:none}.fuera-i{left:0}
+.sel-rec{position:absolute;top:0;bottom:0;border:3px solid #facc15;border-radius:10px;box-sizing:border-box;pointer-events:none}
+.asa-rec{position:absolute;top:-3px;bottom:-3px;width:22px;background:#facc15;pointer-events:auto;cursor:ew-resize;touch-action:none;
+display:grid;place-items:center}
+.asa-rec::after{content:"";width:3px;height:18px;border-radius:2px;background:rgba(0,0,0,.55)}
+.asa-rec.i{left:-3px;border-radius:9px 0 0 9px}.asa-rec.d{right:-3px;border-radius:0 9px 9px 0}
+.cab-rec{position:absolute;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 6px #fff;pointer-events:none;left:0}
+.rec-campos{display:flex;gap:8px;align-items:end;margin-top:10px;flex-wrap:wrap}
+.rec-campos label{display:flex;flex-direction:column;font-size:12px;color:var(--t2);gap:3px}
+.rec-campos input{width:78px;font:inherit;font-size:15px;color:var(--t1);background:var(--s2);border:0;border-radius:9px;padding:8px 9px}
+.rec-btn{border:0;border-radius:9px;padding:9px 12px;background:var(--s2);color:#b9a2ff;font:inherit;font-size:14px;cursor:pointer}
+#rec-oir{margin-left:auto}
+/* ventana de exportar */
+.alerta.hoja{width:min(420px,100%);text-align:left}
+.hoja-cab{padding:16px 16px 6px;display:flex;flex-direction:column;gap:2px}.hoja-cab b{font-size:18px}.hoja-cab .t2{font-size:13px}
+.formatos{padding:6px 12px 10px;display:grid;gap:8px}
+.formato{display:flex;gap:12px;align-items:center;padding:11px 12px;border-radius:12px;background:rgba(255,255,255,.05);cursor:pointer;
+border:1.5px solid transparent}
+.formato input{position:absolute;opacity:0}.formato:has(input:checked){border-color:#a78bfa;background:rgba(139,92,246,.16)}
+.f-ico{font-size:22px}.f-txt{display:flex;flex-direction:column}.f-txt b{font-size:15px}.f-txt small{font-size:12px;color:var(--t2)}
+.exp-prog{padding:4px 16px 12px}.exp-prog small{color:var(--t2);font-size:13px}
 /* tablet: vídeo y botones lado a lado, la letra debajo */
 @media(min-width:620px) and (max-width:959px){
   .detalle:has(.tres){max-width:920px;padding:10px 24px 40px}
@@ -853,6 +882,108 @@ JS_LETRA = """<script>
 </script>"""
 
 
+def _ventana_exportar():
+    opciones = "".join(
+        f"<label class=formato><input type=radio name=formato value={k}{' checked' if k == 'mp4' else ''}>"
+        f"<span class=f-ico>{ico}</span><span class=f-txt><b>{tit}</b><small>{sub}</small></span></label>"
+        for k, (ico, tit, sub, _, _) in FORMATOS.items())
+    return f"""<div class=alerta-fondo id=exportar hidden><div class="alerta hoja" role=dialog aria-modal=true>
+<div class=hoja-cab><b>Exportar</b><span class=t2 id=exp-trozo></span></div>
+<div class=formatos>{opciones}</div>
+<div class=exp-prog id=exp-prog hidden><div class=pbar><div id=exp-barra></div></div><small id=exp-txt>Preparando…</small></div>
+<button class=alerta-si id=exp-ir style="color:#b9a2ff">Exportar</button><button class=alerta-no id=exp-no>Cancelar</button>
+</div></div>{JS_RECORTE}"""
+
+
+JS_RECORTE = """<script>
+(() => {
+  const v = document.getElementById("video-main"), box = document.getElementById("recorte");
+  if (!v || !box) return;
+  const $ = (id) => document.getElementById(id);
+  const pista = $("pista-rec");
+  let dur = parseFloat(box.dataset.dur) || 0, ini = 0, fin = dur;
+  const fmt = (t) => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+  function pintar() {
+    if (!dur) return;
+    const a = ini / dur * 100, b = fin / dur * 100;
+    $("sel-rec").style.left = a + "%"; $("sel-rec").style.width = (b - a) + "%";
+    $("fuera-i").style.width = a + "%"; $("fuera-d").style.left = b + "%"; $("fuera-d").style.width = (100 - b) + "%";
+    if (document.activeElement !== $("rec-ini")) $("rec-ini").value = ini.toFixed(1);
+    if (document.activeElement !== $("rec-fin")) $("rec-fin").value = fin.toFixed(1);
+    $("rec-dur").textContent = `${fmt(ini)} → ${fmt(fin)} · ${(fin - ini).toFixed(1)} s`;
+  }
+  function fijar(nuevoIni, nuevoFin) {
+    ini = Math.max(0, Math.min(nuevoIni, dur - 0.3)); fin = Math.max(ini + 0.3, Math.min(nuevoFin, dur)); pintar();
+  }
+  v.addEventListener("loadedmetadata", () => {
+    if (isFinite(v.duration)) { const era = fin >= dur - 0.01; dur = v.duration; if (era || !fin) fin = dur; }
+    pintar(); tira();
+  });
+  if (v.readyState >= 1) v.dispatchEvent(new Event("loadedmetadata"));
+  // cabezal de reproducción
+  const cabezal = () => { if (dur) $("cab-rec").style.left = (v.currentTime / dur * 100) + "%";
+    if (!v.paused && v.dataset.trozo && v.currentTime >= fin) { v.pause(); delete v.dataset.trozo; }
+    if (!v.paused) requestAnimationFrame(cabezal); };
+  v.addEventListener("play", () => requestAnimationFrame(cabezal));
+  v.addEventListener("seeked", cabezal); v.addEventListener("timeupdate", cabezal);
+  // arrastrar asas (o tocar la barra para mover el cabezal)
+  const tiempoEn = (x) => { const r = pista.getBoundingClientRect(); return Math.max(0, Math.min(1, (x - r.left) / r.width)) * dur; };
+  function arrastrar(asa, cual) {
+    asa.addEventListener("pointerdown", (e) => {
+      e.preventDefault(); e.stopPropagation(); asa.setPointerCapture(e.pointerId);
+      const mover = (ev) => { const t = tiempoEn(ev.clientX); if (cual === "i") fijar(t, fin); else fijar(ini, t);
+        v.currentTime = cual === "i" ? ini : fin; };
+      const soltar = () => { asa.removeEventListener("pointermove", mover); asa.removeEventListener("pointerup", soltar); };
+      asa.addEventListener("pointermove", mover); asa.addEventListener("pointerup", soltar);
+    });
+  }
+  arrastrar($("asa-i"), "i"); arrastrar($("asa-d"), "d");
+  pista.addEventListener("pointerdown", (e) => { if (!e.target.classList.contains("asa-rec")) v.currentTime = tiempoEn(e.clientX); });
+  $("rec-ini").addEventListener("change", (e) => fijar(parseFloat(e.target.value) || 0, fin));
+  $("rec-fin").addEventListener("change", (e) => fijar(ini, parseFloat(e.target.value) || dur));
+  $("rec-oir").onclick = () => { v.currentTime = ini; v.dataset.trozo = "1"; v.play(); };
+  $("rec-todo").onclick = () => fijar(0, dur);
+  // tira de fotogramas (se dibuja con un vídeo aparte; si el móvil no deja, se queda el degradado)
+  function tira() {
+    const c = $("tira"), ctx = c.getContext("2d"), n = 10, otro = document.createElement("video");
+    otro.muted = true; otro.playsInline = true; otro.preload = "auto"; otro.src = v.currentSrc || v.src;
+    let k = 0;
+    const siguiente = () => { if (k >= n) { otro.removeAttribute("src"); otro.load(); return; }
+      otro.currentTime = Math.min(dur - 0.05, (k + 0.5) * dur / n); };
+    otro.addEventListener("seeked", () => {
+      try { ctx.drawImage(otro, k * c.width / n, 0, c.width / n, c.height); } catch (_) { k = n; }
+      k++; siguiente(); });
+    otro.addEventListener("loadeddata", siguiente, {once: true});
+  }
+  // ventana de exportar
+  const ventana = $("exportar");
+  const abrir = () => { $("exp-trozo").textContent = `${fmt(ini)} → ${fmt(fin)} (${(fin - ini).toFixed(1)} s)`;
+    $("exp-prog").hidden = true; $("exp-ir").disabled = false; $("exp-ir").textContent = "Exportar";
+    ventana.hidden = false; requestAnimationFrame(() => ventana.classList.add("visible")); };
+  const cerrar = () => { ventana.classList.remove("visible"); setTimeout(() => ventana.hidden = true, 180); };
+  $("abrir-exportar").onclick = abrir; $("exp-no").onclick = cerrar;
+  ventana.addEventListener("click", (e) => { if (e.target === ventana) cerrar(); });
+  $("exp-ir").onclick = async () => {
+    const formato = ventana.querySelector("input[name=formato]:checked").value;
+    $("exp-ir").disabled = true; $("exp-ir").textContent = "Exportando…"; $("exp-prog").hidden = false;
+    try {
+      const r = await (await fetch("/videoclip/exportar/" + box.dataset.carpeta, {method: "POST",
+        headers: {"Content-Type": "application/json"}, body: JSON.stringify({inicio: ini, fin, formato})})).json();
+      if (!r.ok) throw new Error(r.error || "No se pudo exportar");
+      for (;;) {
+        await new Promise((ok) => setTimeout(ok, 700));
+        const e = await (await fetch("/videoclip/exportar/estado/" + r.clave, {cache: "no-store"})).json();
+        $("exp-barra").style.width = (e.pct || 0) + "%";
+        $("exp-txt").textContent = e.estado === "listo" ? "¡Listo! Descargando…" : `Preparando… ${e.pct || 0} %`;
+        if (e.estado === "error") throw new Error(e.error || "Falló");
+        if (e.estado === "listo") { location.href = "/videoclip/exportar/descargar/" + r.clave; setTimeout(cerrar, 1500); break; }
+      }
+    } catch (err) { $("exp-txt").textContent = "❌ " + err.message; $("exp-ir").disabled = false; $("exp-ir").textContent = "Reintentar"; }
+  };
+})();
+</script>"""
+
+
 def _pagina_ios(cuerpo, titulo, escena="interior"):
     return f"""<!doctype html><html lang="es" data-escena="{escena}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1128,13 +1259,29 @@ setInterval(async () => {{
             f"<button class=accion><span>📤</span>Subir a TikTok</button></form>")
         cuerpo = f"""<div class=tres>
 <section class=c-video>
-<video controls playsinline preload=metadata poster='/videoclip/archivo/{de}/miniatura.jpg'
+<video id=video-main controls playsinline preload=metadata poster='/videoclip/archivo/{de}/miniatura.jpg'
 src='/videoclip/archivo/{de}/video.mp4'></video>
+<div class=recorte id=recorte data-dur="{float(res.get('duracion') or 0)}" data-carpeta="{carpeta}">
+  <div class=recorte-cab><b>✂️ Recortar</b><span class=t3 id=rec-dur></span></div>
+  <div class=pista-rec id=pista-rec>
+    <canvas class=tira id=tira width=640 height=72></canvas>
+    <div class=fuera-i id=fuera-i></div><div class=fuera-d id=fuera-d></div>
+    <div class=sel-rec id=sel-rec><span class="asa-rec i" id=asa-i aria-label="Inicio"></span>
+      <span class="asa-rec d" id=asa-d aria-label="Final"></span></div>
+    <div class=cab-rec id=cab-rec></div>
+  </div>
+  <div class=rec-campos>
+    <label>Inicio<input id=rec-ini type=number step=0.1 min=0 inputmode=decimal></label>
+    <label>Fin<input id=rec-fin type=number step=0.1 min=0 inputmode=decimal></label>
+    <button type=button class=rec-btn id=rec-oir>▶ Trozo</button>
+    <button type=button class=rec-btn id=rec-todo>Todo</button>
+  </div>
+</div>
 <h2>{html.escape(nombre)}</h2><p class=meta>{html.escape(detalles)}<br>{estado_tt}</p>
 </section>
 <section class=c-acciones>
 <div class=acciones>
-  <a class='accion azul' href='/videoclip/archivo/{de}/video.mp4?descargar=1'><span>⬇️</span>Descargar</a>
+  <button type=button class='accion azul' id=abrir-exportar><span>⬇️</span>Exportar</button>
   <a class=accion href='/videoclip/editar/{carpeta}'><span>✏️</span>Editor de vídeo</a>
   <form method=post action='/videoclip/otro/{carpeta}'><input type=hidden name=escena value=sorpresa>
     <input type=hidden name=letra_animada value=sorpresa>
@@ -1175,7 +1322,8 @@ el vídeo otra vez con el mismo estilo.</p>
     return _pagina_ios(f"""{toast}<nav class=nav><a href="{volver}" class=atras>{html.escape(texto_volver[:28])}</a>
 <span></span></nav>
 <main class=detalle>{cuerpo}</main>
-<script>setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);</script>{JS_LETRA}""", nombre)
+<script>setTimeout(() => document.getElementById("toast")?.classList.add("fuera"), 4000);</script>{JS_LETRA}
+{_ventana_exportar() if res and res.get("ok") else ""}""", nombre)
 
 
 @bp.route("/videoclip", methods=["GET", "POST"])
@@ -1718,18 +1866,14 @@ def _limpiar_cache(max_mb=600):
         shutil.rmtree(d, ignore_errors=True)
 
 
-@bp.route("/videoclip/archivo/<carpeta>/<nombre>")
-@comun.requiere_login
-def archivo(carpeta, nombre):
-    """Sirve el vídeo (se guarda una copia en el servidor para poder verlo y avanzar/retroceder)."""
-    if not re.fullmatch(r"[\w.-]+", carpeta) or nombre not in ARCHIVOS:
-        return "No", 404
+def _en_cache(carpeta, nombre):
+    """Copia local de un archivo de la canción (la baja de GitHub la primera vez). None si aún no existe."""
     ruta = os.path.join(CACHE, carpeta, nombre)
     if not os.path.exists(ruta):
         r = _gh("GET", f"/contents/canciones/{carpeta}/{nombre}?ref={RAMA}",
                 headers={"Accept": "application/vnd.github.raw"}, stream=True, timeout=180)
         if r.status_code != 200:
-            return "Aún no está", 404
+            return None
         os.makedirs(os.path.dirname(ruta), exist_ok=True)
         tmp = f"{ruta}.{uuid.uuid4().hex}.part"
         with open(tmp, "wb") as f:
@@ -1737,6 +1881,127 @@ def archivo(carpeta, nombre):
                 f.write(trozo)
         os.replace(tmp, ruta)
         _limpiar_cache()
+    return ruta
+
+
+# --- Recortar y exportar ---------------------------------------------------------------------
+
+EXPORTAR = "/tmp/videoclip-export"
+FORMATOS = {
+    "mp4": ("🎬", "Vídeo MP4", "Calidad original · TikTok, Instagram, YouTube", "mp4", "video/mp4"),
+    "mp4_ligero": ("📱", "MP4 ligero", "720p · pesa mucho menos · WhatsApp", "mp4", "video/mp4"),
+    "gif": ("🌀", "GIF", "Animación sin sonido · hasta 15 s", "gif", "image/gif"),
+    "mp3": ("🎵", "MP3", "Solo el audio", "mp3", "audio/mpeg"),
+}
+_exportaciones = {}
+
+
+def _ffmpeg():
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:  # noqa: BLE001
+        return shutil.which("ffmpeg") or "ffmpeg"
+
+
+def _exportar_hilo(clave, origen, inicio, duracion, formato):
+    trabajo = _exportaciones[clave]
+    ext = FORMATOS[formato][3]
+    salida = os.path.join(EXPORTAR, f"{clave}.{ext}")
+    corte = ["-ss", f"{inicio:.3f}", "-i", origen, "-t", f"{duracion:.3f}"]
+    if formato == "mp4":  # sin recomprimir: instantáneo y con la calidad original
+        args = [*corte, "-c", "copy", "-avoid_negative_ts", "make_zero", "-movflags", "+faststart"]
+    elif formato == "mp4_ligero":
+        args = [*corte, "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26",
+                "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart"]
+    elif formato == "gif":
+        args = [*corte, "-vf", "fps=12,scale=360:-2:flags=lanczos,split[a][b];[a]palettegen=max_colors=128[p];"
+                               "[b][p]paletteuse=dither=bayer:bayer_scale=4", "-loop", "0"]
+    else:  # mp3
+        args = [*corte, "-vn", "-c:a", "libmp3lame", "-q:a", "2"]
+    cmd = [_ffmpeg(), "-y", "-loglevel", "error", "-nostats", "-progress", "pipe:1", *args, salida]
+    try:
+        proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        for linea in proc.stdout:
+            if linea.startswith("out_time_us=") and linea.strip()[12:].isdigit():
+                trabajo["pct"] = min(99, int(int(linea.strip()[12:]) / 1e6 / max(duracion, 0.1) * 100))
+        error = proc.stderr.read()
+        if proc.wait() != 0 or not os.path.exists(salida):
+            raise RuntimeError(error.strip()[-300:] or "ffmpeg falló")
+        trabajo.update(estado="listo", pct=100, ruta=salida, peso=os.path.getsize(salida))
+    except Exception as e:  # noqa: BLE001
+        trabajo.update(estado="error", error=str(e))
+
+
+@bp.route("/videoclip/exportar/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def exportar(carpeta):
+    """Prepara el trozo elegido en el formato elegido (en segundo plano). Devuelve una clave para seguirlo."""
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return jsonify(ok=False, error="No válido"), 400
+    datos = request.get_json(silent=True) or {}
+    formato = datos.get("formato") if datos.get("formato") in FORMATOS else "mp4"
+    res = _resultado(carpeta) or {}
+    de = res.get("video_de") or carpeta
+    origen = _en_cache(de, "video.mp4")
+    if not origen:
+        return jsonify(ok=False, error="Este vídeo todavía no está listo.")
+    total = float(res.get("duracion") or 0) or 600
+    try:
+        inicio = max(0.0, min(float(datos.get("inicio", 0)), total))
+        fin = max(inicio + 0.3, min(float(datos.get("fin", total)), total))
+    except (TypeError, ValueError):
+        return jsonify(ok=False, error="Tiempos no válidos")
+    if formato == "gif":
+        fin = min(fin, inicio + 15)
+    os.makedirs(EXPORTAR, exist_ok=True)
+    ahora = time.time()
+    for k, t in list(_exportaciones.items()):  # limpiar lo de hace más de una hora
+        if ahora - t["hora"] > 3600:
+            if t.get("ruta"):
+                try:
+                    os.remove(t["ruta"])
+                except OSError:
+                    pass
+            _exportaciones.pop(k, None)
+    clave = uuid.uuid4().hex[:16]
+    nombre, _ = _nombre_bonito(carpeta, res)
+    base = re.sub(r"[^\w.-]+", "_", os.path.splitext(nombre)[0]).strip("_") or "videoclip"
+    _exportaciones[clave] = {"estado": "haciendo", "pct": 0, "hora": ahora, "formato": formato,
+                             "nombre": f"{base}_{inicio:.1f}-{fin:.1f}s{'_720p' if formato == 'mp4_ligero' else ''}"
+                                       f".{FORMATOS[formato][3]}"}
+    threading.Thread(target=_exportar_hilo, args=(clave, origen, inicio, fin - inicio, formato), daemon=True).start()
+    return jsonify(ok=True, clave=clave)
+
+
+@bp.route("/videoclip/exportar/estado/<clave>")
+@comun.requiere_login
+def exportar_estado(clave):
+    t = _exportaciones.get(clave)
+    if not t:
+        return jsonify(estado="error", error="No encuentro esa exportación (¿el servidor se reinició?)")
+    return jsonify({k: t[k] for k in ("estado", "pct", "nombre") if k in t} | {"error": t.get("error"),
+                                                                              "peso": t.get("peso")})
+
+
+@bp.route("/videoclip/exportar/descargar/<clave>")
+@comun.requiere_login
+def exportar_descargar(clave):
+    t = _exportaciones.get(clave)
+    if not t or t.get("estado") != "listo":
+        return "No está listo", 404
+    return send_file(t["ruta"], mimetype=FORMATOS[t["formato"]][4], as_attachment=True, download_name=t["nombre"])
+
+
+@bp.route("/videoclip/archivo/<carpeta>/<nombre>")
+@comun.requiere_login
+def archivo(carpeta, nombre):
+    """Sirve el vídeo (se guarda una copia en el servidor para poder verlo y avanzar/retroceder)."""
+    if not re.fullmatch(r"[\w.-]+", carpeta) or nombre not in ARCHIVOS:
+        return "No", 404
+    ruta = _en_cache(carpeta, nombre)
+    if not ruta:
+        return "Aún no está", 404
     return send_file(ruta, mimetype=ARCHIVOS[nombre], conditional=True, max_age=600,
                      as_attachment=bool(request.args.get("descargar")), download_name=f"{carpeta}-{nombre}")
 

@@ -355,7 +355,7 @@ class _SinClip:
 
 
 CODIFICAR = ["-c:v", "libx264", "-preset", "faster", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M",
-             "-pix_fmt", "yuv420p", "-profile:v", "high", "-g", "60"]
+             "-pix_fmt", "yuv420p", "-profile:v", "high", "-g", "15"]
 
 
 def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):

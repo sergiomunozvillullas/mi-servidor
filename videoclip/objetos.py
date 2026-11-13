@@ -83,46 +83,48 @@ def _plan_local(textos):
     nombre = "Qwen/Qwen2.5-1.5B-Instruct"
     tok = AutoTokenizer.from_pretrained(nombre)
     modelo = AutoModelForCausalLM.from_pretrained(nombre, dtype=torch.float32)
-    sistema = SISTEMA + " Answer with ONE line in this exact format: object in English | movement | number"
+    sistema = SISTEMA + (" Answer with ONE short line in this exact format: object in English (max 6 words) | "
+                         "movement")
     ejemplos = []
-    for e, s in zip(EJEMPLO_ENTRADA, EJEMPLO_SALIDA):
-        ejemplos += [{"role": "user", "content": e}, {"role": "assistant", "content": f"{s['objeto']} | {s['mov']} | {s['n']}"}]
-    progreso.informar(57, "La IA está decidiendo qué animar en cada frase…")
-    entrada = tok.apply_chat_template(
-        [{"role": "system", "content": sistema + " You receive numbered lines: answer one numbered line each, "
-                                                 "like: 1. object | movement | number"},
-         {"role": "user", "content": "\n".join(f"{i + 1}. {e}" for i, e in enumerate(EJEMPLO_ENTRADA))},
-         {"role": "assistant", "content": "\n".join(f"{i + 1}. {s['objeto']} | {s['mov']} | {s['n']}"
-                                                    for i, s in enumerate(EJEMPLO_SALIDA))},
-         {"role": "user", "content": "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos))}],
-        add_generation_prompt=True, return_tensors="pt", return_dict=True)
-    largo = entrada["input_ids"].shape[1]
-    with torch.no_grad():
-        gen = modelo.generate(**entrada, max_new_tokens=22 * len(textos) + 20, do_sample=False,
-                              pad_token_id=tok.eos_token_id)
-    plan = [None] * len(textos)
-    for fila in tok.decode(gen[0][largo:], skip_special_tokens=True).split("\n"):
-        m = re.match(r"\s*(\d+)[.)]\s*(.+)", fila)
-        if m and 0 < int(m.group(1)) <= len(textos):
-            partes = [p.strip() for p in m.group(2).split("|")]
-            plan[int(m.group(1)) - 1] = _normalizar({"objeto": partes[0], "mov": partes[1] if len(partes) > 1 else "flota",
-                                                     "n": re.sub(r"\D", "", partes[2]) if len(partes) > 2 else 1})
-    if sum(1 for p in plan if p) >= len(textos) * 0.6:
-        del modelo
-        return plan
+    for e, x in zip(EJEMPLO_ENTRADA, EJEMPLO_SALIDA):
+        ejemplos += [{"role": "user", "content": e}, {"role": "assistant", "content": f"{x['objeto']} | {x['mov']}"}]
+    previo = [{"role": "system", "content": sistema}, *ejemplos]
+    # la parte común (instrucciones + ejemplos) se calcula una sola vez y se reutiliza en cada frase
+    ids_previo = tok.apply_chat_template(previo, return_tensors="pt", return_dict=True)["input_ids"]
+    cache = None
+    try:
+        import copy
+        with torch.no_grad():
+            cache = modelo(ids_previo, use_cache=True).past_key_values
+    except Exception as e:  # noqa: BLE001
+        print(f"[objetos] Sin caché de la IA ({e})", flush=True)
+    copiados = {x["objeto"].lower() for x in EJEMPLO_SALIDA}
     plan = []
     for i, t in enumerate(textos):
-        progreso.informar(56 + 3 * i / len(textos), f"Pensando qué animar en la frase {i + 1}…")
-        entrada = tok.apply_chat_template([{"role": "system", "content": sistema}, *ejemplos,
-                                           {"role": "user", "content": t}], add_generation_prompt=True,
+        progreso.informar(56 + 3 * i / len(textos), f"La IA está pensando qué animar en la frase {i + 1} de {len(textos)}…")
+        entrada = tok.apply_chat_template(previo + [{"role": "user", "content": t}], add_generation_prompt=True,
                                           return_tensors="pt", return_dict=True)
         largo = entrada["input_ids"].shape[1]
+        extra = {}
+        if cache is not None and torch.equal(entrada["input_ids"][0, :ids_previo.shape[1]], ids_previo[0]):
+            extra["past_key_values"] = copy.deepcopy(cache)
         with torch.no_grad():
-            gen = modelo.generate(**entrada, max_new_tokens=30, do_sample=False, pad_token_id=tok.eos_token_id)
+            try:
+                gen = modelo.generate(**entrada, **extra, max_new_tokens=18, do_sample=False,
+                                      pad_token_id=tok.eos_token_id)
+            except Exception as e:  # noqa: BLE001
+                if not extra:
+                    raise
+                print(f"[objetos] La caché no funcionó ({e}); sigo sin ella", flush=True)
+                cache, extra = None, {}
+                gen = modelo.generate(**entrada, max_new_tokens=18, do_sample=False, pad_token_id=tok.eos_token_id)
         partes = [p.strip() for p in tok.decode(gen[0][largo:], skip_special_tokens=True).split("\n")[0].split("|")]
-        plan.append(_normalizar({"objeto": partes[0] if partes else "",
-                                 "mov": partes[1] if len(partes) > 1 else "flota",
-                                 "n": re.sub(r"\D", "", partes[2]) if len(partes) > 2 else 1}))
+        mov = (partes[1] if len(partes) > 1 else "flota").lower().strip(" .")
+        x = _normalizar({"objeto": partes[0] if partes else "", "mov": mov,
+                         "n": {"vuela": 3, "cae": 4, "sube": 4}.get(mov, 1)})
+        if x and x["objeto"].lower() in copiados and not any(w in t.lower() for w in ("cuervo", "lágrima", "champ")):
+            x = None  # la IA pequeña a veces repite el ejemplo: mejor nada que algo que no pega
+        plan.append(x)
     del modelo
     return plan
 
@@ -188,7 +190,7 @@ def recortar(ruta_img, ruta_prof, ruta_png):
     if area < 0.02 or area > 0.85:  # nada, o la IA pintó un fondo entero
         return False
     if ia is not None:
-        alfa = ia * cv2.dilate(mascara, np.ones((7, 7), np.uint8))
+        alfa = np.clip((ia - 0.3) / 0.55, 0, 1) * cv2.dilate(mascara, np.ones((7, 7), np.uint8))
     else:
         alfa = cv2.GaussianBlur(mascara.astype(np.float32), (0, 0), 1.6)
         alfa = np.clip(alfa * 1.6 - 0.3, 0, 1) * np.clip(lum * 6, 0, 1) ** 0.5  # bordes suaves, sin halo negro

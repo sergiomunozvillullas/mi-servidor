@@ -1,0 +1,42 @@
+{
+  "empezado": "2026-11-13T14:31:47+00:00",
+  "ok": true,
+  "archivo": "dscopia.flac",
+  "origen": "",
+  "duracion": 30.0,
+  "bpm": 136.0,
+  "letra": "Pero ya no sé qué creerme, no.\nEstoy buscando la vida\nde artista, no.\nAunque a veces me siento está.\nTantas marcas ya no se registran,\nya se marchan y no me\ndejan ni una piz, piz.\nNo te odio, pero ya no.",
+  "semilla": 3112,
+  "escena": "mundo3d",
+  "letra_animada": "letras3d",
+  "objetos": [
+    {
+      "texto": "Pero ya no sé qué creerme, no.",
+      "objeto": "a confused face",
+      "mov": "late"
+    },
+    {
+      "texto": "Estoy buscando la vida de artista, no.",
+      "objeto": "a young woman walking",
+      "mov": "flota"
+    },
+    {
+      "texto": "Aunque a veces me siento está.",
+      "objeto": "a lone pine tree",
+      "mov": "late"
+    },
+    {
+      "texto": "Tantas marcas ya no se registran, ya se marchan y no me",
+      "objeto": "a faded map",
+      "mov": "cae"
+    },
+    {
+      "texto": "dejan ni una piz, piz. No te odio, pero ya no.",
+      "objeto": "a handful of sand",
+      "mov": "cae"
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-13T14:47:38+00:00"
+}

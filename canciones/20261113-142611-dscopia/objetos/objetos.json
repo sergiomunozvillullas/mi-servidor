@@ -1,0 +1,47 @@
+[
+ {
+  "inicio": 11.1,
+  "fin": 15.37,
+  "texto": "Pero ya no sé qué creerme, no.",
+  "objeto": "a confused face",
+  "mov": "late",
+  "n": 1,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 14.82,
+  "fin": 19.07,
+  "texto": "Estoy buscando la vida de artista, no.",
+  "objeto": "a young woman walking",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 18.52,
+  "fin": 22.69,
+  "texto": "Aunque a veces me siento está.",
+  "objeto": "a lone pine tree",
+  "mov": "late",
+  "n": 1,
+  "imagen": "03.png"
+ },
+ {
+  "inicio": 22.14,
+  "fin": 26.67,
+  "texto": "Tantas marcas ya no se registran, ya se marchan y no me",
+  "objeto": "a faded map",
+  "mov": "cae",
+  "n": 4,
+  "imagen": "04.png"
+ },
+ {
+  "inicio": 26.12,
+  "fin": 30.0,
+  "texto": "dejan ni una piz, piz. No te odio, pero ya no.",
+  "objeto": "a handful of sand",
+  "mov": "cae",
+  "n": 4,
+  "imagen": "05.png"
+ }
+]

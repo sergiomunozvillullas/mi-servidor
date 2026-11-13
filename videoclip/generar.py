@@ -188,7 +188,10 @@ def main(carpeta):
             if fuente_dir != carpeta and not cfg.get("nuevas_imagenes"):
                 lista = imagenes.reutilizar(fuente_dir, dir_img)
                 if not lista:  # quizá la versión anterior (no el original) ya las tenía
-                    for otra in sorted(glob.glob(os.path.join(os.path.dirname(carpeta), "*", "imagenes", "escenas.json"))):
+                    todas = glob.glob(os.path.join(os.path.dirname(carpeta), "*", "imagenes", "escenas.json"))
+                    for otra in sorted(todas, reverse=True):  # las más nuevas primero
+                        if os.path.dirname(os.path.dirname(otra)) == carpeta:
+                            continue
                         cfg_otra = os.path.join(os.path.dirname(os.path.dirname(otra)), "config.json")
                         try:
                             o = json.load(open(cfg_otra, encoding="utf-8")).get("origen")
@@ -203,12 +206,15 @@ def main(carpeta):
             if not lista:
                 raise RuntimeError("No se pudo crear ninguna imagen de la letra.")
             resultado["escenas"] = [{"texto": e["texto"], "prompt": e["prompt"], "ia": e.get("ia", "")} for e in lista]
+            import movimiento
+            progreso.informar(70, "Calculando la profundidad de cada escena (para moverse dentro de ellas)…", forzar=True)
+            resultado["profundidad"] = movimiento.calcular_profundidades([os.path.join(dir_img, e["imagen"]) for e in lista])
             estetico.renderizar(a, lineas, clip, video, [os.path.join(dir_img, e["imagen"]) for e in lista],
                                 titulo=cfg.get("titulo", ""), filtro=cfg.get("filtro", "calido"),
                                 minusculas=cfg.get("minusculas", True),
                                 modo_letra=cfg.get("letra_animada", "mezcla"),
                                 modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
-                                puntos=[e["inicio"] for e in lista])
+                                puntos=[e["inicio"] for e in lista], mov3d=True)
         elif escena in escenas.ESCENAS:
             estetico.renderizar(a, lineas, clip, video, [], titulo=cfg.get("titulo", ""),
                                 minusculas=cfg.get("minusculas", True), escena=escena,

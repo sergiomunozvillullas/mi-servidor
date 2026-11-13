@@ -254,5 +254,8 @@ def reutilizar(carpeta_origen, carpeta_destino):
     os.makedirs(carpeta_destino, exist_ok=True)
     for e in escenas:
         shutil.copy(os.path.join(carpeta_origen, "imagenes", e["imagen"]), os.path.join(carpeta_destino, e["imagen"]))
+        prof = os.path.splitext(e["imagen"])[0] + ".prof.png"  # su profundidad (si ya se calculó)
+        if os.path.exists(os.path.join(carpeta_origen, "imagenes", prof)):
+            shutil.copy(os.path.join(carpeta_origen, "imagenes", prof), os.path.join(carpeta_destino, prof))
     shutil.copy(lista, os.path.join(carpeta_destino, "escenas.json"))
     return escenas

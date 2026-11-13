@@ -195,12 +195,13 @@ class Fuente:
 
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
-                 modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None):
+                 modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
         self.minusculas = minusculas
         self.rng = random.Random(semilla)
+        self.semilla = semilla
         self.f_sub = _fuente(78)
         self.f_tit = _fuente(40)
         self.filtro = filtro
@@ -219,6 +220,10 @@ class Estetico:
         self.tabla = tabla_filtro(filtro)
         # puntos fijos = una imagen por frase (escenario «historia»), en orden; si no, cortes al ritmo
         self.fundido = puntos is not None
+        self.mov3d = mov3d  # imágenes convertidas en planos animados (cámara 3D + atmósfera)
+        if mov3d:
+            import movimiento
+            self.atm = movimiento.Atmosfera(semilla)
         self.puntos = list(puntos) + [analisis.duracion] if puntos else cortes(analisis)
         orden = clips[:] or [None]
         if not puntos:
@@ -369,23 +374,37 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
     if est.fundido and desde > 0:  # el último fotograma de la escena anterior, para el fundido
         ini, fin, ruta, offset = est.escenas[desde - 1]
         f_fin = min(total, int(round(fin * fps)))
-        fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
-        try:
-            base = fuente.siguiente()
-            if base is not None:
-                anterior = est._color(est._encuadre(base, 1.0, analisis.golpe[max(0, f_fin - 1)],
-                                                    1 if (desde - 1) % 2 else -1), f_fin - 1)
-        finally:
-            fuente.cerrar()
+        if est.mov3d and ruta:
+            import movimiento
+            plano = movimiento.Plano(ruta, desde - 1, est.semilla)
+            anterior = est._color(plano.fotograma(1.0, (f_fin - 1) / fps, analisis.golpe[max(0, f_fin - 1)]), f_fin - 1)
+        else:
+            fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
+            try:
+                base = fuente.siguiente()
+                if base is not None:
+                    anterior = est._color(est._encuadre(base, 1.0, analisis.golpe[max(0, f_fin - 1)],
+                                                        1 if (desde - 1) % 2 else -1), f_fin - 1)
+            finally:
+                fuente.cerrar()
     for n in range(desde, hasta):
         ini, fin, ruta, offset = est.escenas[n]
-        fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
+        plano = None
+        if est.mov3d and ruta:
+            import movimiento
+            plano = movimiento.Plano(ruta, n, est.semilla)
+            fuente = _SinClip()
+        else:
+            fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
         direccion = 1 if n % 2 else -1
         f_ini, f_fin = int(round(ini * fps)), min(total, int(round(fin * fps)))
         try:
             for i in range(f_ini, f_fin):
                 prog = (i - f_ini) / max(1, f_fin - f_ini)
-                if est.escena:  # escenario dibujado (lago, paisaje…)
+                if plano is not None:  # plano animado: la cámara se mueve dentro de la imagen
+                    img = est._color(plano.fotograma(prog, i / fps, analisis.golpe[i]), i)
+                    img = est.atm.aplicar(img, i / fps, analisis.golpe[i], i - f_ini, plano.d_salida)
+                elif est.escena:  # escenario dibujado (lago, paisaje…)
                     img = est.escena.fotograma(i, i / fps, analisis.golpe[i])
                     img = ImageChops.add(ImageChops.multiply(img, est.vineta), est.granos[i % len(est.granos)],
                                          scale=1, offset=-7)

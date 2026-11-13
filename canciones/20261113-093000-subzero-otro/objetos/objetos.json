@@ -1,0 +1,56 @@
+[
+ {
+  "inicio": 0.0,
+  "fin": 4.3,
+  "texto": "Te cuidaría más que me te maché Y si preguntas si te",
+  "objeto": "a hand holding a guitar",
+  "mov": "aparece",
+  "n": 1,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 3.75,
+  "fin": 9.76,
+  "texto": "quiero Saltando encima mío parece yo, sí Y yo soy diferente,",
+  "objeto": "a butterfly fluttering",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 9.21,
+  "fin": 15.76,
+  "texto": "no conocía nada Me deja textos helados, tu cero En mi hombro una y un",
+  "objeto": "a pair of roses",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "03.png"
+ },
+ {
+  "inicio": 15.21,
+  "fin": 19.91,
+  "texto": "cuero Si me buscas estoy en el subsuelo",
+  "objeto": "a leather shoe sole",
+  "mov": "aparece",
+  "n": 1,
+  "imagen": "04.png"
+ },
+ {
+  "inicio": 19.36,
+  "fin": 24.4,
+  "texto": "Textos helados, tu cero",
+  "objeto": "a frozen text",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 23.85,
+  "fin": 28.75,
+  "texto": "En mi hombro una y un cuero Si me buscas estoy",
+  "objeto": "a pair of leather boots",
+  "mov": "aparece",
+  "n": 1,
+  "imagen": "06.png"
+ }
+]

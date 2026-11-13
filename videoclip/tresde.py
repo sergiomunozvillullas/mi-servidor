@@ -520,7 +520,7 @@ class ObjetosIA:
                 r = random.Random(rng.random())
                 fase = r.uniform(0, 6.28)
                 prof = r.uniform(0.75, 1.25)  # unos más cerca (grandes) y otros más lejos
-                grande = (0.85 if n == 1 else 0.48) * prof
+                grande = (1.0 if n == 1 else 0.55) * prof
                 giro, cabeceo = 0.45 * math.sin(t * 0.9 + fase), 0.12 * math.sin(t * 0.7 + fase)
                 if mov == "vuela":
                     p = vida / dur
@@ -543,7 +543,7 @@ class ObjetosIA:
                     y = H * 0.27 + 25 * math.sin(t * 1.2 + fase) + (k % 2) * 160
                 else:  # flota / gira / late: arriba, encima de la letra
                     x = W / 2 + (k - (n - 1) / 2) * 330 + 40 * math.sin(t * 0.6 + fase)
-                    y = H * 0.27 + 35 * math.sin(t * 1.1 + fase) + (k % 2) * 170
+                    y = H * 0.25 + 35 * math.sin(t * 1.1 + fase) + (k % 2) * 170
                     if mov == "gira":
                         giro = 0.95 * math.sin(t * 1.5 + fase)
                     elif mov == "late":

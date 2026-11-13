@@ -21,9 +21,9 @@ import imagenes
 import progreso
 
 MOVIMIENTOS = ["vuela", "flota", "cae", "sube", "gira", "late", "aparece"]
-MAX_OBJETOS = 8
-ESTILO_OBJ = ("single isolated object centered, full view, nothing else in the frame, 3d render, octane, glossy, "
-              "soft studio light, colorful rim light, pure solid black background, no text, no watermark")
+MAX_OBJETOS = 6
+ESTILO_OBJ = ("single isolated object centered, whole object visible with space around it, nothing else, 3d render, "
+              "octane, glossy, soft studio light, colorful rim light, plain dark background, no text, no watermark")
 
 SISTEMA = (
     "You direct the 3D animations of a music video. You receive lines of a Spanish song. For EACH line choose ONE "
@@ -87,6 +87,29 @@ def _plan_local(textos):
     ejemplos = []
     for e, s in zip(EJEMPLO_ENTRADA, EJEMPLO_SALIDA):
         ejemplos += [{"role": "user", "content": e}, {"role": "assistant", "content": f"{s['objeto']} | {s['mov']} | {s['n']}"}]
+    progreso.informar(57, "La IA está decidiendo qué animar en cada frase…")
+    entrada = tok.apply_chat_template(
+        [{"role": "system", "content": sistema + " You receive numbered lines: answer one numbered line each, "
+                                                 "like: 1. object | movement | number"},
+         {"role": "user", "content": "\n".join(f"{i + 1}. {e}" for i, e in enumerate(EJEMPLO_ENTRADA))},
+         {"role": "assistant", "content": "\n".join(f"{i + 1}. {s['objeto']} | {s['mov']} | {s['n']}"
+                                                    for i, s in enumerate(EJEMPLO_SALIDA))},
+         {"role": "user", "content": "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos))}],
+        add_generation_prompt=True, return_tensors="pt", return_dict=True)
+    largo = entrada["input_ids"].shape[1]
+    with torch.no_grad():
+        gen = modelo.generate(**entrada, max_new_tokens=22 * len(textos) + 20, do_sample=False,
+                              pad_token_id=tok.eos_token_id)
+    plan = [None] * len(textos)
+    for fila in tok.decode(gen[0][largo:], skip_special_tokens=True).split("\n"):
+        m = re.match(r"\s*(\d+)[.)]\s*(.+)", fila)
+        if m and 0 < int(m.group(1)) <= len(textos):
+            partes = [p.strip() for p in m.group(2).split("|")]
+            plan[int(m.group(1)) - 1] = _normalizar({"objeto": partes[0], "mov": partes[1] if len(partes) > 1 else "flota",
+                                                     "n": re.sub(r"\D", "", partes[2]) if len(partes) > 2 else 1})
+    if sum(1 for p in plan if p) >= len(textos) * 0.6:
+        del modelo
+        return plan
     plan = []
     for i, t in enumerate(textos):
         progreso.informar(56 + 3 * i / len(textos), f"Pensando qué animar en la frase {i + 1}…")
@@ -104,9 +127,8 @@ def _plan_local(textos):
     return plan
 
 
-def planificar(lineas):
-    """[(linea, {objeto, mov, n} o None)] decidido por la IA."""
-    textos = [l.texto for l in lineas]
+def planificar(textos):
+    """[{objeto, mov, n} o None] por cada texto, decidido por la IA."""
     for nombre, pedir in (("Hugging Face (Qwen 72B)", _plan_hf), ("Qwen 2.5 en local", _plan_local)):
         try:
             plan = pedir(textos)
@@ -122,15 +144,38 @@ def planificar(lineas):
 # Recortar el objeto del fondo negro usando su profundidad
 # --------------------------------------------------------------------------------------------
 
+_rembg = {}
+
+
+def _alfa_ia(img):
+    """Máscara del objeto con una IA de quitar fondos (rembg · IS-Net). None si no está disponible."""
+    try:
+        if "s" not in _rembg:
+            os.environ.setdefault("U2NET_HOME", os.path.expanduser("~/.cache/huggingface/u2net"))
+            imagenes._asegurar("rembg", "onnxruntime")
+            from rembg import new_session
+            _rembg["s"] = new_session("isnet-general-use")
+        from rembg import remove
+        return np.asarray(remove(Image.fromarray(img), session=_rembg["s"], only_mask=True).convert("L"),
+                          np.float32) / 255
+    except Exception as e:  # noqa: BLE001
+        print(f"[objetos] Sin IA de recorte ({e}); recorto con la profundidad.", flush=True)
+        _rembg["s"] = None
+        return None
+
+
 def recortar(ruta_img, ruta_prof, ruta_png):
     """Deja solo el objeto (con transparencia) y su relieve. Devuelve False si no se distingue nada."""
     import cv2
     img = np.asarray(Image.open(ruta_img).convert("RGB"))
     prof = np.asarray(Image.open(ruta_prof).convert("L").resize((img.shape[1], img.shape[0])), np.float32) / 255
     lum = img.max(axis=2).astype(np.float32) / 255
-    # objeto = lo que está cerca (profundidad) y no es el negro del fondo
-    cerca = prof > max(0.18, float(np.percentile(prof, 35)))
-    mascara = ((lum > 0.07) & cerca).astype(np.uint8)
+    ia = _alfa_ia(img) if _rembg.get("s", 1) is not None else None
+    if ia is not None:
+        mascara = (ia > 0.5).astype(np.uint8)
+    else:  # objeto = lo que está cerca (profundidad) y no es el negro del fondo
+        cerca = prof > max(0.18, float(np.percentile(prof, 35)))
+        mascara = ((lum > 0.07) & cerca).astype(np.uint8)
     mascara = cv2.morphologyEx(mascara, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
     n, etiquetas, stats, _ = cv2.connectedComponentsWithStats(mascara)
     area_total = mascara.shape[0] * mascara.shape[1]
@@ -142,8 +187,11 @@ def recortar(ruta_img, ruta_prof, ruta_png):
     area = mascara.sum() / area_total
     if area < 0.02 or area > 0.85:  # nada, o la IA pintó un fondo entero
         return False
-    alfa = cv2.GaussianBlur(mascara.astype(np.float32), (0, 0), 1.6)
-    alfa = np.clip(alfa * 1.6 - 0.3, 0, 1) * np.clip(lum * 6, 0, 1) ** 0.5  # bordes suaves, sin halo negro
+    if ia is not None:
+        alfa = ia * cv2.dilate(mascara, np.ones((7, 7), np.uint8))
+    else:
+        alfa = cv2.GaussianBlur(mascara.astype(np.float32), (0, 0), 1.6)
+        alfa = np.clip(alfa * 1.6 - 0.3, 0, 1) * np.clip(lum * 6, 0, 1) ** 0.5  # bordes suaves, sin halo negro
     ys, xs = np.where(alfa > 0.05)
     y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
     pad = 12
@@ -164,13 +212,29 @@ def recortar(ruta_img, ruta_prof, ruta_png):
 # Todo junto
 # --------------------------------------------------------------------------------------------
 
+def _agrupar(lineas, duracion, min_dur=3.2, max_grupos=12):
+    """Junta trozos de frase cortos: cada objeto tiene que durar unos segundos y entenderse la frase entera."""
+    grupos = []
+    for l in lineas:
+        if grupos and (l.inicio - grupos[-1][0].inicio < min_dur or len(grupos[-1][-1].texto.split()) < 3):
+            grupos[-1].append(l)
+        else:
+            grupos.append([l])
+    while len(grupos) > max_grupos:
+        fines = [g[0].inicio for g in grupos[1:]] + [duracion]
+        k = min(range(len(grupos) - 1), key=lambda i: fines[i] - grupos[i][0].inicio)
+        grupos[k] += grupos.pop(k + 1)
+    return grupos
+
+
 def crear(lineas, duracion, carpeta, semilla=0):
     """Devuelve [{inicio, fin, objeto, mov, n, imagen}] (las frases que se quedan sin objeto no salen)."""
     if not lineas:
         return []
     os.makedirs(carpeta, exist_ok=True)
     progreso.informar(56, "La IA está leyendo tu letra para decidir qué animar…", forzar=True)
-    plan = planificar(lineas)
+    grupos = _agrupar(lineas, duracion)
+    plan = planificar([" ".join(l.texto for l in g) for g in grupos])
     if not plan:
         print("[objetos] Ninguna IA de texto respondió: solo habrá las animaciones 3D por palabras.", flush=True)
         return []
@@ -181,6 +245,7 @@ def crear(lineas, duracion, carpeta, semilla=0):
             claves[p["objeto"].lower()] = claves.get(p["objeto"].lower(), 0) + 1
     elegidos = sorted(claves, key=lambda k: -claves[k])[:MAX_OBJETOS]
     hechos = {}
+    elegidos.sort(key=lambda k: next(i for i, p in enumerate(plan) if p and p["objeto"].lower() == k))
     for i, clave in enumerate(elegidos):
         progreso.informar(59 + 9 * i / len(elegidos), f"Creando el objeto 3D {i + 1} de {len(elegidos)}: {clave}…",
                           forzar=True)
@@ -209,13 +274,13 @@ def crear(lineas, duracion, carpeta, semilla=0):
         except Exception as e:  # noqa: BLE001
             print(f"[objetos] «{clave}»: {e}", flush=True)
     lista = []
-    for k, (l, p) in enumerate(zip(lineas, plan)):
+    for k, (g, p) in enumerate(zip(grupos, plan)):
         if not p or p["objeto"].lower() not in figuras:
             continue
-        sig = lineas[k + 1].inicio if k + 1 < len(lineas) else duracion
-        fin = min(duracion, max(l.inicio + 2.6, min(sig + 0.4, l.fin + 1.8)))
-        lista.append({"inicio": round(max(0.0, l.inicio - 0.25), 2), "fin": round(fin, 2), "texto": l.texto,
-                      **p, "imagen": figuras[p["objeto"].lower()]})
+        sig = grupos[k + 1][0].inicio if k + 1 < len(grupos) else duracion
+        fin = min(duracion, max(g[0].inicio + 2.6, min(sig + 0.3, g[-1].fin + 1.8)))
+        lista.append({"inicio": round(max(0.0, g[0].inicio - 0.25), 2), "fin": round(fin, 2),
+                      "texto": " ".join(l.texto for l in g), **p, "imagen": figuras[p["objeto"].lower()]})
     with open(os.path.join(carpeta, "objetos.json"), "w", encoding="utf-8") as f:
         json.dump(lista, f, ensure_ascii=False, indent=1)
     for ruta in hechos.values():  # la imagen original ya no hace falta (se queda el recorte)

@@ -322,7 +322,7 @@ class Mundo3D(Escena):
         self.dur = analisis.duracion if analisis is not None else 30
         formas = [tresde.malla_cristal(), tresde.malla_toro(n=14, m=6)]
         self.figuras = []
-        for k in range(7):
+        for k in range(5):
             v, c = formas[k % len(formas)]
             self.figuras.append(dict(v=v, c=c, x=self.rng.uniform(-3.2, 3.2), y=self.rng.uniform(-5, 5),
                                      z=self.rng.uniform(5, 14), esc=self.rng.uniform(0.5, 1.3),
@@ -355,7 +355,7 @@ class Mundo3D(Escena):
             v = (fg["v"] * fg["esc"] * (1 + 0.08 * golpe)) @ tz.rotacion(t * fg["giro"][0] + fg["fase"],
                                                                         t * fg["giro"][1], 0.3).T
             v = v + np.array([fg["x"] - cam_x, fg["y"] + 0.4 * math.sin(t * 0.5 + fg["fase"]) - cam_y, z], np.float32)
-            lz.malla(v, fg["c"], col, opacidad=0.55 * niebla, borde=(255, 255, 255), brillo=0.05 + 0.2 * golpe)
+            lz.malla(v, fg["c"], col, opacidad=0.32 * niebla, borde=(255, 255, 255), brillo=0.05 + 0.2 * golpe)
         for x, y, z0 in self.polvo:  # motas de luz flotando (bokeh)
             z = (z0 - avance * 1.3 - 2) % 14 + 2
             px, py = W / 2 + tz.FOCAL * (x - cam_x) / z, H / 2 - tz.FOCAL * (y - cam_y) / z

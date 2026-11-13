@@ -171,7 +171,7 @@ def _pollinations(prompt, ruta, semilla, estilo=ESTILO, ancho=720, alto=1280):
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(f"{prompt}, {estilo}")
            + f"?width={ancho}&height={alto}&seed={semilla}&nologo=true&model=flux&referrer=mi-servidor")
     for espera in (0, 35, 55, 75):
-        hueco = 18 - (time.time() - _ultima_pollinations[0])  # pausa mínima entre peticiones
+        hueco = 38 - (time.time() - _ultima_pollinations[0])  # pausa mínima (con menos responde 402)
         time.sleep(max(espera, hueco, 0))
         try:
             r = requests.get(url, timeout=180, headers=CABECERAS)

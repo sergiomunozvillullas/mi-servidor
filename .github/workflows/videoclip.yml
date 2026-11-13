@@ -110,8 +110,8 @@ jobs:
           path: |
             ~/.cache/huggingface
             ~/.cache/torch
-          key: modelos-ia-v3
-          restore-keys: modelos-whisper-demucs-
+          key: modelos-ia-v4
+          restore-keys: modelos-ia-
 
       - name: Crear los vídeos (y subirlos a TikTok si está activado)
         if: steps.cuales.outputs.lista != ''

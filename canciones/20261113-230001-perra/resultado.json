@@ -1,0 +1,73 @@
+{
+  "empezado": "2026-11-13T23:05:59+00:00",
+  "ok": true,
+  "archivo": "perra.wav",
+  "origen": "",
+  "duracion": 50.0,
+  "bpm": 86.1,
+  "letra": "Como decirle que\nesto es imposible,\nno te quites el tag.\nA veces ya sé que\nno hay otro como yo.\nParece que la ropa del pisa,\nle da un patentaje.\nCuanto más pesa,\nsiempre soy yo quien la pesa.\nNo la invito hasta tu día, mi pieta.\nFuck, fuck, fuck, fuck.\nQuiera como un piso\nlo que sientes.\nNo te vuelves todas\nque lo mientes.\nMírate por dentro\nantes de salir fuera\nPerra, como tú o cualquiera\nPerra, como tú o cualquiera\nPerra, como tú o cualquiera\nPerra, parece que la ropa\nde pizza le da un patentaje\nCuanto más perra,\nyo siempre soy yo",
+  "semilla": 2902,
+  "escena": "historia",
+  "letra_animada": "ventanas",
+  "escenas": [
+    {
+      "texto": "Como decirle que / esto es imposible, / no te quites el tag.",
+      "prompt": "A young singer standing alone against a dimly lit wall, their face partially obscured by shadows, holding up a small, worn-out tag with a single word \"impossible\" etched into it, surrounded by an eerie, almost ghostly atmosphere.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "A veces ya sé que / no hay otro como yo.",
+      "prompt": "a dark silhouette of a young singer standing alone against a dimly lit wall, a single spotlight casting long shadows, graffiti writing \"I am unique\" on the wall beside him, city at dusk with distant lights, soft ambient lighting",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Parece que la ropa del pisa, / le da un patentaje.",
+      "prompt": "A dark silhouette of a young singer standing alone, wearing mismatched shoes, a pair of sunglasses covering one eye, a hint of laughter in his expression, surrounded by an eerie, foggy atmosphere.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Cuanto más pesa, / siempre soy yo quien la pesa.",
+      "prompt": "A silhouette of a young singer standing alone against a dimly lit wall, their hands clasped together, a scale hanging above them with weights gradually increasing, the weight symbolizing personal responsibility, the singer's voice echoing softly in the background.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "No la invito hasta tu día, mi pieta. / Fuck, fuck, fuck, fuck.",
+      "prompt": "A dark silhouette of a young singer standing alone, a small statue-like figure with a broken heart symbol carved into her chest, surrounded by shattered glass bottles scattered around, neon lights flickering ominously, a maniacal laugh echoing nearby, bloodstained hands reaching out menacingly.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Quiera como un piso / lo que sientes. / No te vuelves todas",
+      "prompt": "A mysterious young singer standing alone against a dimly lit wall, her face partially obscured by shadows, with an empty apartment building visible in the background, soft ambient lighting",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "que lo mientes. / Mírate por dentro / antes de salir fuera",
+      "prompt": "A mysterious young singer standing alone against a dimly lit wall, her eyes closed, a hand covering them, looking inward, then opening to reveal a mirror image of herself inside, with a hint of moonlight reflecting off her face.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Perra, como tú o cualquiera / Perra, como tú o cualquiera",
+      "prompt": "A dark silhouette of a young singer, her face obscured by shadows, standing alone on an empty stage, surrounded by dimly lit instruments, spotlight focused directly on her back, with a small dog-like creature resembling a pug, its fur slightly darker than hers, walking towards her, sniffing at her feet, the dog's eyes reflecting the flick",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Perra, como tú o cualquiera / Perra, parece que la ropa",
+      "prompt": "A dark silhouette of a young singer seen from behind, a small dog-like creature with a collar around its neck, walking towards the camera, the dog's fur slightly raised, the scene set against a dimly lit alleyway, shadows dancing under the streetlights, the dog's eyes reflecting the flickering lights",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "de pizza le da un patentaje / Cuanto más perra,",
+      "prompt": "A dark silhouette of a young singer standing alone, wearing a white t-shirt with a red heart, holding a small bag, looking at a plate of pizza, surrounded by empty chairs, dimly lit room, soft lighting, tablecloth visible, faint scent of cooking food.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "yo siempre soy yo",
+      "prompt": "A dark silhouette of a young singer standing alone, wearing a simple white shirt, looking directly at the camera with a determined expression, soft ambient lighting, moonlight filtering through trees, empty city streets at night",
+      "ia": "pollinations"
+    }
+  ],
+  "profundidad": "IA (Depth Anything V2)",
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-13T23:34:00+00:00"
+}

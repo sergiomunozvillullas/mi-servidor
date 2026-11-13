@@ -1,0 +1,580 @@
+[
+ [
+  {
+   "texto": "Como",
+   "inicio": 0.0,
+   "fin": 0.0
+  },
+  {
+   "texto": "decirle",
+   "inicio": 0.0,
+   "fin": 0.7
+  },
+  {
+   "texto": "que",
+   "inicio": 0.7,
+   "fin": 0.88
+  }
+ ],
+ [
+  {
+   "texto": "esto",
+   "inicio": 0.88,
+   "fin": 1.56
+  },
+  {
+   "texto": "es",
+   "inicio": 1.56,
+   "fin": 1.88
+  },
+  {
+   "texto": "imposible,",
+   "inicio": 1.88,
+   "fin": 2.82
+  }
+ ],
+ [
+  {
+   "texto": "no",
+   "inicio": 2.94,
+   "fin": 3.56
+  },
+  {
+   "texto": "te",
+   "inicio": 3.56,
+   "fin": 3.68
+  },
+  {
+   "texto": "quites",
+   "inicio": 3.68,
+   "fin": 4.24
+  },
+  {
+   "texto": "el",
+   "inicio": 4.24,
+   "fin": 4.44
+  },
+  {
+   "texto": "tag.",
+   "inicio": 4.44,
+   "fin": 4.92
+  }
+ ],
+ [
+  {
+   "texto": "A",
+   "inicio": 5.14,
+   "fin": 5.54
+  },
+  {
+   "texto": "veces",
+   "inicio": 5.54,
+   "fin": 5.96
+  },
+  {
+   "texto": "ya",
+   "inicio": 5.96,
+   "fin": 6.32
+  },
+  {
+   "texto": "sé",
+   "inicio": 6.32,
+   "fin": 6.52
+  },
+  {
+   "texto": "que",
+   "inicio": 6.52,
+   "fin": 6.74
+  }
+ ],
+ [
+  {
+   "texto": "no",
+   "inicio": 6.74,
+   "fin": 6.9
+  },
+  {
+   "texto": "hay",
+   "inicio": 6.9,
+   "fin": 7.06
+  },
+  {
+   "texto": "otro",
+   "inicio": 7.06,
+   "fin": 7.34
+  },
+  {
+   "texto": "como",
+   "inicio": 7.34,
+   "fin": 7.8
+  },
+  {
+   "texto": "yo.",
+   "inicio": 7.8,
+   "fin": 8.16
+  }
+ ],
+ [
+  {
+   "texto": "Parece",
+   "inicio": 8.96,
+   "fin": 9.6
+  },
+  {
+   "texto": "que",
+   "inicio": 9.6,
+   "fin": 10.08
+  },
+  {
+   "texto": "la",
+   "inicio": 10.08,
+   "fin": 10.28
+  },
+  {
+   "texto": "ropa",
+   "inicio": 10.28,
+   "fin": 10.7
+  },
+  {
+   "texto": "del",
+   "inicio": 10.7,
+   "fin": 10.84
+  },
+  {
+   "texto": "pisa,",
+   "inicio": 10.84,
+   "fin": 11.18
+  }
+ ],
+ [
+  {
+   "texto": "le",
+   "inicio": 11.4,
+   "fin": 11.66
+  },
+  {
+   "texto": "da",
+   "inicio": 11.66,
+   "fin": 12.02
+  },
+  {
+   "texto": "un",
+   "inicio": 12.02,
+   "fin": 12.2
+  },
+  {
+   "texto": "patentaje.",
+   "inicio": 12.2,
+   "fin": 12.94
+  }
+ ],
+ [
+  {
+   "texto": "Cuanto",
+   "inicio": 13.12,
+   "fin": 13.34
+  },
+  {
+   "texto": "más",
+   "inicio": 13.34,
+   "fin": 13.62
+  },
+  {
+   "texto": "pesa,",
+   "inicio": 13.62,
+   "fin": 14.36
+  }
+ ],
+ [
+  {
+   "texto": "siempre",
+   "inicio": 14.36,
+   "fin": 15.22
+  },
+  {
+   "texto": "soy",
+   "inicio": 15.22,
+   "fin": 15.6
+  },
+  {
+   "texto": "yo",
+   "inicio": 15.6,
+   "fin": 15.96
+  },
+  {
+   "texto": "quien",
+   "inicio": 15.96,
+   "fin": 16.22
+  },
+  {
+   "texto": "la",
+   "inicio": 16.22,
+   "fin": 16.46
+  },
+  {
+   "texto": "pesa.",
+   "inicio": 16.46,
+   "fin": 17.12
+  }
+ ],
+ [
+  {
+   "texto": "No",
+   "inicio": 17.14,
+   "fin": 17.34
+  },
+  {
+   "texto": "la",
+   "inicio": 17.34,
+   "fin": 17.56
+  },
+  {
+   "texto": "invito",
+   "inicio": 17.56,
+   "fin": 17.98
+  },
+  {
+   "texto": "hasta",
+   "inicio": 17.98,
+   "fin": 18.26
+  },
+  {
+   "texto": "tu",
+   "inicio": 18.26,
+   "fin": 18.5
+  },
+  {
+   "texto": "día,",
+   "inicio": 18.5,
+   "fin": 18.84
+  },
+  {
+   "texto": "mi",
+   "inicio": 18.94,
+   "fin": 19.14
+  },
+  {
+   "texto": "pieta.",
+   "inicio": 19.14,
+   "fin": 19.76
+  }
+ ],
+ [
+  {
+   "texto": "Fuck,",
+   "inicio": 20.12,
+   "fin": 20.56
+  },
+  {
+   "texto": "fuck,",
+   "inicio": 20.8,
+   "fin": 21.5
+  },
+  {
+   "texto": "fuck,",
+   "inicio": 23.41,
+   "fin": 23.67
+  },
+  {
+   "texto": "fuck.",
+   "inicio": 23.71,
+   "fin": 24.13
+  }
+ ],
+ [
+  {
+   "texto": "Quiera",
+   "inicio": 25.35,
+   "fin": 25.99
+  },
+  {
+   "texto": "como",
+   "inicio": 25.99,
+   "fin": 26.27
+  },
+  {
+   "texto": "un",
+   "inicio": 26.27,
+   "fin": 26.45
+  },
+  {
+   "texto": "piso",
+   "inicio": 26.45,
+   "fin": 26.65
+  }
+ ],
+ [
+  {
+   "texto": "lo",
+   "inicio": 26.65,
+   "fin": 26.85
+  },
+  {
+   "texto": "que",
+   "inicio": 26.85,
+   "fin": 27.07
+  },
+  {
+   "texto": "sientes.",
+   "inicio": 27.07,
+   "fin": 27.57
+  }
+ ],
+ [
+  {
+   "texto": "No",
+   "inicio": 28.01,
+   "fin": 28.65
+  },
+  {
+   "texto": "te",
+   "inicio": 28.65,
+   "fin": 28.79
+  },
+  {
+   "texto": "vuelves",
+   "inicio": 28.79,
+   "fin": 29.21
+  },
+  {
+   "texto": "todas",
+   "inicio": 29.21,
+   "fin": 29.49
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 29.49,
+   "fin": 29.81
+  },
+  {
+   "texto": "lo",
+   "inicio": 29.81,
+   "fin": 29.89
+  },
+  {
+   "texto": "mientes.",
+   "inicio": 29.89,
+   "fin": 30.41
+  }
+ ],
+ [
+  {
+   "texto": "Mírate",
+   "inicio": 30.41,
+   "fin": 31.55
+  },
+  {
+   "texto": "por",
+   "inicio": 31.55,
+   "fin": 31.87
+  },
+  {
+   "texto": "dentro",
+   "inicio": 31.87,
+   "fin": 32.23
+  }
+ ],
+ [
+  {
+   "texto": "antes",
+   "inicio": 32.23,
+   "fin": 32.61
+  },
+  {
+   "texto": "de",
+   "inicio": 32.61,
+   "fin": 32.85
+  },
+  {
+   "texto": "salir",
+   "inicio": 32.85,
+   "fin": 33.25
+  },
+  {
+   "texto": "fuera",
+   "inicio": 33.25,
+   "fin": 33.61
+  }
+ ],
+ [
+  {
+   "texto": "Perra,",
+   "inicio": 33.61,
+   "fin": 34.55
+  },
+  {
+   "texto": "como",
+   "inicio": 34.77,
+   "fin": 35.43
+  },
+  {
+   "texto": "tú",
+   "inicio": 35.43,
+   "fin": 35.73
+  },
+  {
+   "texto": "o",
+   "inicio": 35.73,
+   "fin": 35.89
+  },
+  {
+   "texto": "cualquiera",
+   "inicio": 35.89,
+   "fin": 36.77
+  }
+ ],
+ [
+  {
+   "texto": "Perra,",
+   "inicio": 36.77,
+   "fin": 37.61
+  },
+  {
+   "texto": "como",
+   "inicio": 37.61,
+   "fin": 38.21
+  },
+  {
+   "texto": "tú",
+   "inicio": 38.21,
+   "fin": 38.59
+  },
+  {
+   "texto": "o",
+   "inicio": 38.59,
+   "fin": 38.75
+  },
+  {
+   "texto": "cualquiera",
+   "inicio": 38.75,
+   "fin": 39.63
+  }
+ ],
+ [
+  {
+   "texto": "Perra,",
+   "inicio": 39.63,
+   "fin": 40.47
+  },
+  {
+   "texto": "como",
+   "inicio": 40.47,
+   "fin": 41.05
+  },
+  {
+   "texto": "tú",
+   "inicio": 41.05,
+   "fin": 41.39
+  },
+  {
+   "texto": "o",
+   "inicio": 41.39,
+   "fin": 41.55
+  },
+  {
+   "texto": "cualquiera",
+   "inicio": 41.55,
+   "fin": 42.43
+  }
+ ],
+ [
+  {
+   "texto": "Perra,",
+   "inicio": 42.43,
+   "fin": 43.25
+  },
+  {
+   "texto": "parece",
+   "inicio": 43.25,
+   "fin": 43.61
+  },
+  {
+   "texto": "que",
+   "inicio": 43.61,
+   "fin": 43.95
+  },
+  {
+   "texto": "la",
+   "inicio": 43.95,
+   "fin": 44.17
+  },
+  {
+   "texto": "ropa",
+   "inicio": 44.17,
+   "fin": 44.59
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 44.59,
+   "fin": 44.67
+  },
+  {
+   "texto": "pizza",
+   "inicio": 44.67,
+   "fin": 44.97
+  },
+  {
+   "texto": "le",
+   "inicio": 44.97,
+   "fin": 45.55
+  },
+  {
+   "texto": "da",
+   "inicio": 45.55,
+   "fin": 45.89
+  },
+  {
+   "texto": "un",
+   "inicio": 45.89,
+   "fin": 46.11
+  },
+  {
+   "texto": "patentaje",
+   "inicio": 46.11,
+   "fin": 46.83
+  }
+ ],
+ [
+  {
+   "texto": "Cuanto",
+   "inicio": 46.83,
+   "fin": 47.27
+  },
+  {
+   "texto": "más",
+   "inicio": 47.27,
+   "fin": 47.51
+  },
+  {
+   "texto": "perra,",
+   "inicio": 47.51,
+   "fin": 48.21
+  }
+ ],
+ [
+  {
+   "texto": "yo",
+   "inicio": 48.25,
+   "fin": 48.43
+  },
+  {
+   "texto": "siempre",
+   "inicio": 48.43,
+   "fin": 49.19
+  },
+  {
+   "texto": "soy",
+   "inicio": 49.19,
+   "fin": 49.49
+  },
+  {
+   "texto": "yo",
+   "inicio": 49.49,
+   "fin": 49.77
+  }
+ ]
+]

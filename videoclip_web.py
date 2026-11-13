@@ -1442,6 +1442,7 @@ def inicio():
     cuerpo = f"""{toast}
 <nav class="nav marca-nav"><a href="/panel" class=logo><b>✦</b>Editor TikTok</a>
 <span class=nav-links><a href="#mis-videos" class=navbtn>Mis vídeos</a>
+<a href="/videoclip/ia" class=navbtn>IA ✦</a>
 <a href="/videoclip/tiktok" class=navbtn>TikTok {'✓' if TT_KEY else ''}</a></span></nav>
 
 <section class=hero>
@@ -2055,6 +2056,89 @@ y guárdala también en GitHub como secreto <code>PEXELS_API_KEY</code>.</p>
 <p class=muted>Hasta que TikTok revise y apruebe tu app, los vídeos subidos en modo directo solo pueden ser
 <b>privados</b> (“Solo yo”). Puedes usar el modo “A borradores” y publicarlos tú con un toque.</p></div>""",
                    "Conectar TikTok")
+
+
+HF_CREAR = ("https://huggingface.co/settings/tokens/new?tokenType=fineGrained"
+            "&ownUserPermissions=inference.serverless.write&name=editor-tiktok")
+
+
+def _estado_hf():
+    """¿Hay HF_TOKEN guardado en los secretos de GitHub? (True, fecha) · (False, None) · (None, motivo)."""
+    try:
+        r = _gh("GET", "/actions/secrets/HF_TOKEN", timeout=20)
+    except requests.RequestException as e:
+        return None, str(e)
+    if r.status_code == 200:
+        return True, (r.json().get("updated_at") or "")[:10]
+    if r.status_code == 404:
+        return False, None
+    return None, f"GitHub respondió {r.status_code}"
+
+
+def _guardar_secreto(nombre, valor):
+    from nacl import encoding, public
+    r = _gh("GET", "/actions/secrets/public-key", timeout=20)
+    if r.status_code != 200:
+        return f"GitHub no deja leer la clave de cifrado ({r.status_code}): el GITHUB_TOKEN de Render necesita permiso para «Secrets»."
+    clave = r.json()
+    cifrado = public.SealedBox(public.PublicKey(clave["key"].encode(), encoding.Base64Encoder())).encrypt(valor.encode())
+    r = _gh("PUT", f"/actions/secrets/{nombre}", timeout=20,
+            json={"encrypted_value": base64.b64encode(cifrado).decode(), "key_id": clave["key_id"]})
+    if r.status_code not in (201, 204):
+        return f"GitHub no dejó guardar el secreto ({r.status_code}): el GITHUB_TOKEN de Render necesita permiso para «Secrets»."
+    return None
+
+
+@bp.route("/videoclip/ia", methods=["GET", "POST"])
+@comun.requiere_login
+def conectar_ia():
+    aviso = error = ""
+    if request.method == "POST":
+        if request.form.get("accion") == "quitar":
+            r = _gh("DELETE", "/actions/secrets/HF_TOKEN", timeout=20)
+            aviso = "Desconectado." if r.status_code in (204, 404) else ""
+            error = "" if aviso else f"GitHub respondió {r.status_code}"
+        else:
+            token = (request.form.get("token") or "").strip()
+            if not re.fullmatch(r"hf_[A-Za-z0-9]{20,}", token):
+                error = "Eso no parece una clave de Hugging Face (empieza por «hf_»)."
+            else:
+                try:
+                    r = requests.get("https://huggingface.co/api/whoami-v2", timeout=20,
+                                     headers={"Authorization": f"Bearer {token}"})
+                except requests.RequestException as e:
+                    r, error = None, f"No pude comprobar la clave: {e}"
+                if r is not None and r.status_code != 200:
+                    error = "Hugging Face dice que esa clave no es válida (¿la copiaste entera?)."
+                elif r is not None:
+                    error = _guardar_secreto("HF_TOKEN", token) or ""
+                    if not error:
+                        aviso = f"¡Conectado como {r.json().get('name', 'tu cuenta')}! Los próximos vídeos usarán la IA buena."
+    ok, info = _estado_hf()
+    if ok:
+        estado = (f"<p class=verde style='font-size:18px'>✅ IA conectada"
+                  f"{' (desde ' + html.escape(info) + ')' if info else ''}</p>"
+                  "<p>La letra la entiende Qwen 72B y los objetos los pinta FLUX: mejor y más rápido.</p>"
+                  "<form method=post><input type=hidden name=accion value=quitar>"
+                  "<button class=btn style='background:#333'>Desconectar</button></form>")
+    elif ok is False:
+        estado = "<p>Ahora mismo se usan IAs gratuitas más sencillas (funciona, pero tarda más y acierta menos).</p>"
+    else:
+        estado = f"<p class=err>No pude mirar el estado en GitHub: {html.escape(info or '')}</p>"
+    msg = (f"<p class=verde>{html.escape(aviso)}</p>" if aviso else "") + \
+          (f"<p class=err>{html.escape(error)}</p>" if error else "")
+    return _pagina(f"""<div class=card><h2>✦ Conectar la IA buena (gratis)</h2>{msg}{estado}</div>
+<div class=card><h2>Solo 2 pasos (1 minuto)</h2><ol>
+<li>Pulsa aquí: <a class=btn href="{HF_CREAR}" target=_blank rel=noopener>Crear mi clave en Hugging Face</a><br>
+<span class=muted>Si no tienes cuenta, te pedirá registrarte (gratis, con tu correo). Luego baja del todo y pulsa
+<b>Create token</b> y después <b>Copy</b>.</span></li>
+<li>Pégala aquí y pulsa Conectar:
+<form method=post style="margin-top:10px"><input name=token type=password autocomplete=off placeholder="hf_..." required
+style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#000;color:var(--fg)">
+<button class=btn style="margin-top:10px">Conectar</button></form></li></ol>
+<p class=muted>La clave no se guarda en este servidor: se comprueba con Hugging Face y se guarda cifrada en los
+secretos de tu GitHub, que es donde se crean los vídeos. La cuenta gratis trae un pequeño saldo mensual de IA;
+si se gasta, los vídeos siguen saliendo con las IAs gratuitas sencillas.</p></div>""", "Conectar IA")
 
 
 @bp.route("/videoclip/tiktok/callback")

@@ -1,0 +1,289 @@
+[
+ [
+  {
+   "texto": "Tu",
+   "inicio": 0.0,
+   "fin": 0.54
+  },
+  {
+   "texto": "amiga",
+   "inicio": 0.54,
+   "fin": 0.84
+  },
+  {
+   "texto": "está",
+   "inicio": 0.84,
+   "fin": 1.14
+  },
+  {
+   "texto": "suelta,",
+   "inicio": 1.14,
+   "fin": 2.1
+  }
+ ],
+ [
+  {
+   "texto": "yo",
+   "inicio": 2.1,
+   "fin": 3.08
+  },
+  {
+   "texto": "la",
+   "inicio": 3.08,
+   "fin": 4.0
+  },
+  {
+   "texto": "que",
+   "inicio": 4.0,
+   "fin": 4.14
+  },
+  {
+   "texto": "sea",
+   "inicio": 4.14,
+   "fin": 4.38
+  },
+  {
+   "texto": "mía,",
+   "inicio": 4.38,
+   "fin": 4.86
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 4.86,
+   "fin": 5.02
+  },
+  {
+   "texto": "mata",
+   "inicio": 5.02,
+   "fin": 5.3
+  },
+  {
+   "texto": "cuando",
+   "inicio": 5.3,
+   "fin": 5.62
+  },
+  {
+   "texto": "se",
+   "inicio": 5.62,
+   "fin": 5.92
+  },
+  {
+   "texto": "gira,",
+   "inicio": 5.92,
+   "fin": 6.48
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 6.56,
+   "fin": 6.7
+  },
+  {
+   "texto": "mitad",
+   "inicio": 6.7,
+   "fin": 6.9
+  },
+  {
+   "texto": "de",
+   "inicio": 6.9,
+   "fin": 7.18
+  },
+  {
+   "texto": "otra",
+   "inicio": 7.18,
+   "fin": 7.46
+  },
+  {
+   "texto": "vuelta,",
+   "inicio": 7.46,
+   "fin": 8.2
+  }
+ ],
+ [
+  {
+   "texto": "yo",
+   "inicio": 8.64,
+   "fin": 9.0
+  },
+  {
+   "texto": "no",
+   "inicio": 9.0,
+   "fin": 10.18
+  },
+  {
+   "texto": "estoy",
+   "inicio": 10.18,
+   "fin": 10.44
+  },
+  {
+   "texto": "en",
+   "inicio": 10.44,
+   "fin": 10.62
+  },
+  {
+   "texto": "la",
+   "inicio": 10.62,
+   "fin": 10.72
+  },
+  {
+   "texto": "fila,",
+   "inicio": 10.72,
+   "fin": 11.32
+  }
+ ],
+ [
+  {
+   "texto": "en",
+   "inicio": 11.32,
+   "fin": 11.46
+  },
+  {
+   "texto": "el",
+   "inicio": 11.46,
+   "fin": 11.62
+  },
+  {
+   "texto": "que",
+   "inicio": 11.62,
+   "fin": 11.7
+  },
+  {
+   "texto": "está",
+   "inicio": 11.7,
+   "fin": 11.94
+  },
+  {
+   "texto": "más",
+   "inicio": 11.94,
+   "fin": 12.18
+  },
+  {
+   "texto": "atenta,",
+   "inicio": 12.18,
+   "fin": 13.04
+  }
+ ],
+ [
+  {
+   "texto": "voy",
+   "inicio": 13.4,
+   "fin": 14.22
+  },
+  {
+   "texto": "a",
+   "inicio": 14.22,
+   "fin": 14.4
+  },
+  {
+   "texto": "poner",
+   "inicio": 14.4,
+   "fin": 14.76
+  },
+  {
+   "texto": "mi",
+   "inicio": 14.76,
+   "fin": 15.02
+  },
+  {
+   "texto": "manta",
+   "inicio": 15.02,
+   "fin": 15.34
+  },
+  {
+   "texto": "pa'",
+   "inicio": 15.34,
+   "fin": 15.6
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 15.68,
+   "fin": 15.82
+  },
+  {
+   "texto": "no",
+   "inicio": 15.82,
+   "fin": 16.02
+  },
+  {
+   "texto": "sea",
+   "inicio": 16.02,
+   "fin": 16.34
+  },
+  {
+   "texto": "libre,",
+   "inicio": 16.34,
+   "fin": 16.58
+  }
+ ],
+ [
+  {
+   "texto": "no",
+   "inicio": 17.2,
+   "fin": 17.36
+  },
+  {
+   "texto": "voy",
+   "inicio": 17.36,
+   "fin": 17.66
+  },
+  {
+   "texto": "a",
+   "inicio": 17.66,
+   "fin": 17.86
+  },
+  {
+   "texto": "pestañear",
+   "inicio": 17.86,
+   "fin": 18.48
+  },
+  {
+   "texto": "hasta",
+   "inicio": 18.48,
+   "fin": 18.9
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 18.9,
+   "fin": 19.12
+  },
+  {
+   "texto": "tú",
+   "inicio": 19.12,
+   "fin": 19.38
+  },
+  {
+   "texto": "me",
+   "inicio": 19.38,
+   "fin": 19.58
+  },
+  {
+   "texto": "mires.",
+   "inicio": 19.58,
+   "fin": 20.04
+  }
+ ],
+ [
+  {
+   "texto": "¡Suscríbete",
+   "inicio": 20.04,
+   "fin": 21.6
+  },
+  {
+   "texto": "al",
+   "inicio": 21.6,
+   "fin": 21.74
+  },
+  {
+   "texto": "canal!",
+   "inicio": 21.74,
+   "fin": 21.74
+  }
+ ]
+]

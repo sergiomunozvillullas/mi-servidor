@@ -1,18 +1,18 @@
 [
  [
   {
-   "texto": "Tu",
+   "texto": "sta",
    "inicio": 0.0,
-   "fin": 0.54
+   "fin": 0.38
   },
   {
-   "texto": "amiga",
-   "inicio": 0.54,
-   "fin": 0.84
+   "texto": "mi",
+   "inicio": 0.38,
+   "fin": 0.76
   },
   {
-   "texto": "está",
-   "inicio": 0.84,
+   "texto": "gata",
+   "inicio": 0.76,
    "fin": 1.14
   },
   {
@@ -23,13 +23,8 @@
  ],
  [
   {
-   "texto": "yo",
+   "texto": "kiero",
    "inicio": 2.1,
-   "fin": 3.08
-  },
-  {
-   "texto": "la",
-   "inicio": 3.08,
    "fin": 4.0
   },
   {
@@ -77,18 +72,13 @@
  ],
  [
   {
-   "texto": "a",
-   "inicio": 6.56,
-   "fin": 6.7
+   "texto": "mami",
+   "inicio": 6.48,
+   "fin": 6.83
   },
   {
-   "texto": "mitad",
-   "inicio": 6.7,
-   "fin": 6.9
-  },
-  {
-   "texto": "de",
-   "inicio": 6.9,
+   "texto": "date",
+   "inicio": 6.83,
    "fin": 7.18
   },
   {
@@ -136,13 +126,8 @@
  ],
  [
   {
-   "texto": "en",
+   "texto": "tienesl",
    "inicio": 11.32,
-   "fin": 11.46
-  },
-  {
-   "texto": "el",
-   "inicio": 11.46,
    "fin": 11.62
   },
   {
@@ -151,7 +136,7 @@
    "fin": 11.7
   },
   {
-   "texto": "está",
+   "texto": "estar",
    "inicio": 11.7,
    "fin": 11.94
   },
@@ -188,12 +173,12 @@
    "fin": 15.02
   },
   {
-   "texto": "manta",
+   "texto": "marca",
    "inicio": 15.02,
    "fin": 15.34
   },
   {
-   "texto": "pa'",
+   "texto": "pa",
    "inicio": 15.34,
    "fin": 15.6
   }
@@ -264,26 +249,9 @@
    "fin": 19.58
   },
   {
-   "texto": "mires.",
+   "texto": "mires",
    "inicio": 19.58,
    "fin": 20.04
-  }
- ],
- [
-  {
-   "texto": "¡Suscríbete",
-   "inicio": 20.04,
-   "fin": 21.6
-  },
-  {
-   "texto": "al",
-   "inicio": 21.6,
-   "fin": 21.74
-  },
-  {
-   "texto": "canal!",
-   "inicio": 21.74,
-   "fin": 21.74
   }
  ]
 ]

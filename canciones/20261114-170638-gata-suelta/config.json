@@ -1,7 +1,7 @@
 {
  "archivo": "gata suelta.wav",
  "titulo": "gata suelta",
- "letra": "",
+ "letra": "sta mi gata suelta,\nkiero que sea mía,\nme mata cuando se gira,\nmami date otra vuelta,\nyo no estoy en la fila,\ntienesl que estar más atenta,\nvoy a poner mi marca pa\nque no sea libre,\nno voy a pestañear hasta\nque tú me mires",
  "descripcion": "",
  "hashtags": "#musica #cantante #nuevamusica #parati #fyp",
  "inicio": 5.0,
@@ -16,10 +16,11 @@
  "idioma": "es",
  "modelo": "large-v3",
  "separar_voz": true,
- "solo_letra": true,
+ "solo_letra": false,
  "publicar": false,
  "modo": "borrador",
  "privacidad": "PUBLIC_TO_EVERYONE",
- "clave_progreso": "mjTL_ggLBr68xs5ceB0ePo1M",
- "url_progreso": "https://mi-servidor-clba.onrender.com/videoclip/progreso/20261114-170638-gata-suelta"
+ "clave_progreso": "vkFDkpGnRRl_LuWAjJpcO-vF",
+ "url_progreso": "https://mi-servidor-clba.onrender.com/videoclip/progreso/20261114-170638-gata-suelta",
+ "reusar_letra": true
 }

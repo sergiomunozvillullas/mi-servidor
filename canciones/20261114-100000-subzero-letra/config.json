@@ -6,11 +6,11 @@
  "inicio": 10.0,
  "duracion": 50.0,
  "paleta": "verde",
- "escena": "mundo3d",
+ "escena": "lago",
  "estilo": "estetico",
  "tematica": "chica aesthetic",
  "filtro": "calido",
- "letra_animada": "mezcla",
+ "letra_animada": "letras3d",
  "modos_mezcla": [],
  "idioma": "es",
  "modelo": "large-v3",
@@ -19,9 +19,9 @@
  "modo": "directo",
  "privacidad": "PUBLIC_TO_EVERYONE",
  "origen": "20261112-210102-subzero",
- "reusar_letra": false,
+ "reusar_letra": true,
  "solo_publicar": false,
  "archivo": "subzero.wav",
  "semilla": null,
- "solo_letra": true
+ "solo_letra": false
 }

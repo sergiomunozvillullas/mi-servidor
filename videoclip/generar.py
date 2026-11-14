@@ -158,6 +158,13 @@ def main(carpeta):
         with open(json_previo, "w", encoding="utf-8") as f:
             json.dump(mod_letra.a_json(lineas), f, ensure_ascii=False, indent=1)
         resultado["letra"] = "\n".join(l.texto for l in lineas)
+        if cfg.get("solo_letra"):  # paso 1: solo la letra, para revisarla antes de crear el vídeo
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-c:a", "libmp3lame", "-b:a", "128k",
+                            os.path.join(carpeta, "fragmento.mp3")], check=False)  # para escucharlo mientras la revisas
+            os.remove(clip)
+            resultado.update(ok=True, fase="letra")
+            print("      Letra lista: se revisa en la web y luego se crea el vídeo.", flush=True)
+            return
 
         print("[3/3] Creando el vídeo…", flush=True)
         progreso.informar(55, "Preparando la animación…", forzar=True)
@@ -266,7 +273,8 @@ def main(carpeta):
         resultado["terminado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         guardar()
         progreso.informar(100 if resultado["ok"] else progreso.actual(),
-                          "¡Listo!" if resultado["ok"] else f"Falló: {resultado.get('error', '')[:200]}",
+                          ("📝 Letra lista: revísala y crea el vídeo" if resultado.get("fase") == "letra" else "¡Listo!")
+                          if resultado["ok"] else f"Falló: {resultado.get('error', '')[:200]}",
                           forzar=True, fin=True, ok=resultado["ok"])
     if not resultado["ok"]:
         sys.exit(1)

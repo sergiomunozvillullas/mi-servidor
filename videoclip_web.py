@@ -81,9 +81,13 @@ def _asegurar_rama():
         raise RuntimeError(f"No pude crear la rama {RAMA}: {r.text[:200]}")
 
 
-def _subir(ruta, contenido, mensaje):
-    r = _gh("PUT", f"/contents/{ruta}", json={"message": mensaje, "branch": RAMA,
-                                               "content": base64.b64encode(contenido).decode()})
+def _subir(ruta, contenido, mensaje, reemplazar=False):
+    datos = {"message": mensaje, "branch": RAMA, "content": base64.b64encode(contenido).decode()}
+    if reemplazar:  # el archivo ya existe: GitHub pide su «sha» para sobrescribirlo
+        r = _gh("GET", f"/contents/{ruta}?ref={RAMA}")
+        if r.status_code == 200:
+            datos["sha"] = r.json().get("sha")
+    r = _gh("PUT", f"/contents/{ruta}", json=datos)
     if r.status_code not in (200, 201):
         raise RuntimeError(f"GitHub no aceptó {ruta}: {r.status_code} {r.text[:200]}")
 
@@ -160,7 +164,7 @@ def _resultado(c):
             res["origen"] = _leer_config(c).get("origen", "")
         except Exception:  # noqa: BLE001
             pass
-    if res and res.get("ok"):
+    if res and res.get("ok") and res.get("fase") != "letra":
         _resultados[c] = res
     return res
 
@@ -852,7 +856,7 @@ JS_LETRA = """<script>
   const crecer = () => { ed.style.height = "auto"; ed.style.height = ed.scrollHeight + 4 + "px"; };
   const marcar = () => {
     const cambiado = limpio(ed.value) !== original;
-    document.getElementById("sinc-estado").textContent = cambiado ? "cambios sin sincronizar" : "sin cambios";
+    document.getElementById("sinc-estado").textContent = cambiado ? "con tus cambios" : (document.getElementById("form-letra").dataset.siempre ? "letra tal cual" : "sin cambios");
     document.getElementById("sincronizar").classList.toggle("activo", cambiado);
     document.getElementById("estado-letra").textContent = cambiado ? "● cambios sin sincronizar" : "una frase por línea";
     return cambiado;
@@ -872,14 +876,14 @@ JS_LETRA = """<script>
     e.target.value = "";
   });
   document.getElementById("form-letra").addEventListener("submit", (e) => {
-    if (!marcar()) {
+    if (!marcar() && !e.target.dataset.siempre) {
       e.preventDefault();
       const s = document.getElementById("sinc-estado");
       s.textContent = "no hay cambios: no hago nada"; setTimeout(marcar, 2500);
       return;
     }
     const b = document.getElementById("sincronizar"); b.disabled = true;
-    document.getElementById("sinc-estado").textContent = "sincronizando…";
+    document.getElementById("sinc-estado").textContent = document.getElementById("form-letra").dataset.siempre ? "enviando…" : "sincronizando…";
   });
 })();
 </script>"""
@@ -1059,6 +1063,9 @@ def _tile(c, res, p, en_carpeta=False):
     if not res.get("ok"):
         return (f"<a class='tile mal' href='{enlace}'><div class=thumb>⚠️{borrar}</div>{nom}"
                 f"<div class='tsub rojo'>No se pudo crear</div></a>")
+    if res.get("fase") == "letra":
+        return (f"<a class='tile letra-lista' href='{enlace}'><div class=thumb><span style='font-size:44px'>📝</span>"
+                f"<span class=marca>Letra lista</span>{borrar}</div>{nom}<div class=tsub>Revísala y crea el vídeo</div></a>")
     de = res.get("video_de") or c
     tt = res.get("tiktok") or {}
     marca = "<span class=marca>TikTok ✓</span>" if tt.get("publish_id") else (
@@ -1096,6 +1103,8 @@ def _mini(c, res, p):
         return f"<div class=mini style='--p:{float((p or {}).get('pct', 3)):.0f}'><div class=anillo></div></div>"
     if not (res and res.get("ok")):
         return "<div class='mini mal'>⚠️</div>"
+    if res.get("fase") == "letra":
+        return "<div class=mini style='display:grid;place-items:center;font-size:28px'>📝</div>"
     return f"<img loading=lazy alt='' src='/videoclip/archivo/{res.get('video_de') or c}/miniatura.jpg'>"
 
 
@@ -1238,6 +1247,46 @@ setInterval(async () => {{
   }} catch (_) {{}}
 }}, 3000);
 </script>"""
+    elif res and res.get("ok") and res.get("fase") == "letra":
+        escenas = "".join(opc(k, v, _ajustes().get("escena", "mundo3d")) for k, v in ESCENARIOS.items())
+        letras = "".join(opc(k, v, _ajustes().get("letra_animada", "mezcla")) for k, v in LETRAS.items())
+        audio_src = f"/videoclip/archivo/{carpeta}/fragmento.mp3"
+        cuerpo = f"""<div class=tres>
+<section class=c-video>
+<div class=espera><div style='font-size:56px'>📝</div><p><b>Paso 1 de 2: revisa la letra</b></p></div>
+<h2>{html.escape(nombre)}</h2>
+<p class=meta>La IA ya ha sacado la letra{f" ({float(res.get('duracion') or 0):.0f} s)" if res.get('duracion') else ""}.
+Corrige lo que esté mal (una frase por línea) y pulsa <b>🎬 Crear el vídeo</b>. Si no cambias nada, se usa tal cual.</p>
+<audio controls preload=none src='{audio_src}' style='width:100%;margin-top:10px'></audio>
+</section>
+<section class=c-acciones>
+<p class=seccion>Paso 2: el estilo del vídeo</p>
+<div class=grupo>
+  <label class=fila><span>Escenario</span><select name=escena form=form-letra>{escenas}</select></label>
+  <label class=fila><span>Letra animada</span><select name=letra_animada form=form-letra>{letras}</select></label>
+</div>
+<div class=grupo><button type=submit form=form-letra class='fila sincronizar activo' id=sincronizar>
+  <span>🎬 Crear el vídeo</span><span class=t3 id=sinc-estado>letra tal cual</span></button></div>
+</section>
+<section class=c-letra>
+<p class=seccion>Letra <span class=editar-mini id=estado-letra>una frase por línea</span></p>
+<form id=form-letra method=post action='/videoclip/crear-video/{carpeta}' data-siempre=1>
+<textarea name=letra id=editor-letra class='texto-letra editor-letra' spellcheck=false
+  aria-label="Letra de la canción">{html.escape(res.get('letra') or '')}</textarea>
+</form>
+</section>
+<section class=c-archivos>
+<p class=seccion>Archivos</p>
+<div class=grupo>
+  <div class=fila><span>Letra (.srt)</span><span class=dos-botones>
+    <a class=boton-archivo href='/videoclip/archivo/{carpeta}/letra.srt?descargar=1'><span>⬇️</span><span>Descargar</span></a>
+    <label class=boton-archivo><input type=file id=subir-srt accept=".srt,.txt,.lrc,.vtt,text/plain">
+      <span>⬆️</span><span>Subir</span></label></span></div>
+</div>
+<div class=grupo><span class='fila rojo borrar-fila' role=button tabindex=0 data-borrar='/videoclip/borrar/{carpeta}'
+  data-que='esta canción' data-ir='{volver}'><span>Borrar</span>{PAPELERA_SVG}</span></div>
+</section>
+</div>"""
     elif not (res and res.get("ok")):
         motivo = (res or {}).get("error") or (p or {}).get("texto") or "Falló"
         cuerpo = (f"<div class=espera><div style='font-size:48px'>⚠️</div><p>No se pudo crear este vídeo.</p></div>"
@@ -1371,6 +1420,7 @@ def inicio():
                 "letra_animada": f.get("letra_animada") if f.get("letra_animada") in LETRAS else "mezcla",
                 "modos_mezcla": [m for m in f.getlist("modos_mezcla") if m in ESTILOS_LETRA],
                 "idioma": "es", "modelo": "large-v3", "separar_voz": True,
+                "solo_letra": f.get("revisar_letra") == "1",
                 "publicar": f.get("publicar") == "1",
                 "modo": "borrador" if f.get("modo") == "borrador" else "directo",
                 "privacidad": f.get("privacidad") if f.get("privacidad") in (
@@ -1378,7 +1428,7 @@ def inicio():
                 else "PUBLIC_TO_EVERYONE",
             }
             _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")}
-                             | {"version": 3})
+                             | {"version": 3, "revisar_letra": cfg["solo_letra"]})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -1399,7 +1449,8 @@ def inicio():
             _subir(f"{base}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
                    f"Ajustes: {nombre}")
             _lanzar(nombre)
-            session["vc_aviso"] = "¡Recibido! Tu vídeo se está creando ✨"
+            session["vc_aviso"] = ("¡Recibido! Sacando la letra 📝 (luego la revisas y creas el vídeo)"
+                                   if cfg["solo_letra"] else "¡Recibido! Tu vídeo se está creando ✨")
         except Exception as e:  # noqa: BLE001 - lo enseñamos en la página
             if request.headers.get("X-Requested-With") == "fetch":
                 return jsonify(ok=False, error=str(e))
@@ -1504,6 +1555,10 @@ def inicio():
           <span class=ba-icono>📄</span><span id=letra-nombre>Subir letra</span></label></div>
       <div class=fila-mini><button type=button class=enlace id=escribir-letra>o escríbela aquí</button></div>
       <label class=bloque id=caja-letra hidden><textarea name=letra rows=4 placeholder="Una frase por línea"></textarea></label>
+    </div>
+    <div class=grupo>
+      <label class=fila><span>Revisar la letra antes de crear el vídeo <small class=t3>(recomendado)</small></span>
+        <input type=checkbox class=interruptor name=revisar_letra value=1 {'checked' if aj.get('revisar_letra', True) else ''}></label>
     </div>
     <div class=grupo>
       <label class=fila><span>Subir a TikTok al terminar</span>
@@ -1777,6 +1832,48 @@ def sincronizar(carpeta):
         return redirect(volver)
 
 
+@bp.route("/videoclip/crear-video/<carpeta>", methods=["POST"])
+@comun.requiere_login
+def crear_video(carpeta):
+    """Paso 2: con la letra revisada (y corregida si hace falta) se crea el vídeo en la misma carpeta."""
+    if not re.fullmatch(r"[\w.-]+", carpeta):
+        return "No", 404
+    volver = f"/videoclip/v/{carpeta}"
+    try:
+        res = _resultado(carpeta) or {}
+        if res.get("fase") != "letra":
+            raise ValueError("Este vídeo ya está creado.")
+        nueva = _texto_limpio(request.form.get("letra", ""))[:20000]
+        if not nueva:
+            raise ValueError("La letra está vacía.")
+        actual = _letra_de(carpeta)
+        cfg = _leer_config(carpeta)
+        antes = _texto_limpio("\n".join(" ".join(w["texto"] for w in l) for l in actual))
+        if nueva != antes:  # la has corregido: se ajusta a los tiempos de tu voz
+            mod = _mod_letra()
+            palabras = [mod.Palabra(w["texto"], float(w["inicio"]), float(w["fin"])) for l in actual for w in l]
+            duracion = float(res.get("duracion") or (palabras[-1].fin + 1 if palabras else 30))
+            lineas = mod.alinear_con_letra(nueva, palabras, duracion)
+            _subir(f"canciones/{carpeta}/letra.json", json.dumps(mod.a_json(lineas), ensure_ascii=False,
+                                                                  indent=1).encode(), f"Letra revisada: {carpeta}",
+                   reemplazar=True)
+            cfg["letra"] = nueva
+        escena = request.form.get("escena") if request.form.get("escena") in ESCENARIOS else cfg.get("escena", "sorpresa")
+        letra_anim = request.form.get("letra_animada") if request.form.get("letra_animada") in LETRAS else \
+            cfg.get("letra_animada", "mezcla")
+        cfg.update(solo_letra=False, reusar_letra=True, escena=escena, letra_animada=letra_anim,
+                   estilo="musica" if escena == "visualizador" else "estetico")
+        _preparar_progreso(cfg, carpeta)
+        _resultados.pop(carpeta, None)
+        shutil.rmtree(os.path.join(CACHE, carpeta), ignore_errors=True)  # la letra.srt guardada ya no vale
+        _subir(f"canciones/{carpeta}/config.json", json.dumps(cfg, ensure_ascii=False, indent=1).encode(),
+               f"Crear el vídeo: {carpeta}", reemplazar=True)
+        session["vc_aviso"] = "🎬 ¡Vamos! Se está creando el vídeo con tu letra."
+    except Exception as e:  # noqa: BLE001
+        session["vc_error"] = f"No pude crear el vídeo: {e}"
+    return redirect(volver)
+
+
 @bp.route("/videoclip/editar/<carpeta>", methods=["POST"])
 @comun.requiere_login
 def guardar_edicion(carpeta):
@@ -1858,7 +1955,8 @@ def estado_json():
 
 
 ARCHIVOS = {"video.mp4": "video/mp4", "miniatura.jpg": "image/jpeg",
-            "letra.srt": "text/plain; charset=utf-8", "descripcion.txt": "text/plain; charset=utf-8"}
+            "letra.srt": "text/plain; charset=utf-8", "descripcion.txt": "text/plain; charset=utf-8",
+            "fragmento.mp3": "audio/mpeg"}
 
 
 def _limpiar_cache(max_mb=600):

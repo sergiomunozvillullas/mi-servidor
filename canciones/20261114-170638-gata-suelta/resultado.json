@@ -1,11 +1,43 @@
 {
-  "empezado": "2026-11-14T17:13:20+00:00",
+  "empezado": "2026-11-14T17:23:45+00:00",
   "ok": true,
   "archivo": "gata suelta.wav",
   "origen": "",
   "duracion": 30.0,
   "bpm": 99.4,
-  "letra": "Tu amiga está suelta,\nyo la que sea mía,\nme mata cuando se gira,\na mitad de otra vuelta,\nyo no estoy en la fila,\nen el que está más atenta,\nvoy a poner mi manta pa'\nque no sea libre,\nno voy a pestañear hasta\nque tú me mires.\n¡Suscríbete al canal!",
-  "fase": "letra",
-  "terminado": "2026-11-14T17:16:13+00:00"
+  "letra": "sta mi gata suelta,\nkiero que sea mía,\nme mata cuando se gira,\nmami date otra vuelta,\nyo no estoy en la fila,\ntienesl que estar más atenta,\nvoy a poner mi marca pa\nque no sea libre,\nno voy a pestañear hasta\nque tú me mires",
+  "semilla": 3496,
+  "escena": "historia",
+  "letra_animada": "ventanas",
+  "escenas": [
+    {
+      "texto": "sta mi gata suelta, / kiero que sea mía,",
+      "prompt": "A young woman with long flowing hair, dressed in a simple white dress, standing alone by a window, her eyes filled with longing, a small kitten at her feet, soft moonlight streaming through the window, casting gentle shadows.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "me mata cuando se gira, / mami date otra vuelta,",
+      "prompt": "A young singer standing alone against a dimly lit wall, her face partially obscured by shadows, with a small, mischievous smile, a hand reaching out to another person, who is not shown but implied to be her mother, gesturing for her to turn around, the scene bathed in soft, warm lighting.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "yo no estoy en la fila, / tienesl que estar más atenta,",
+      "prompt": "A lone figure standing alone in an empty room, their back to the camera, with a faint spotlight casting shadows across the walls, a pair of headphones resting on one ear, a puzzled expression on their face, surrounded by scattered papers and books, the room dimly lit with flickering candles.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "voy a poner mi marca pa / que no sea libre,",
+      "prompt": "A silhouette of a young singer with a tattooed arm, a small hand holding up a sign saying \"exclusive\" while standing in front of a busy city street at dusk, illuminated by bright lights and reflections off buildings.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "no voy a pestañear hasta / que tú me mires",
+      "prompt": "A mysterious young singer standing alone against a dimly lit wall, her eyes closed, with a single spotlight casting a soft glow on her face, she's about to open her eyes, looking directly at the camera.",
+      "ia": "pollinations"
+    }
+  ],
+  "profundidad": "IA (Depth Anything V2)",
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-14T17:39:47+00:00"
 }

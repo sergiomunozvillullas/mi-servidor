@@ -1,0 +1,37 @@
+[
+ {
+  "inicio": 0.0,
+  "texto": "sta mi gata suelta, / kiero que sea mía,",
+  "prompt": "A young woman with long flowing hair, dressed in a simple white dress, standing alone by a window, her eyes filled with longing, a small kitten at her feet, soft moonlight streaming through the window, casting gentle shadows.",
+  "imagen": "01.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 4.86,
+  "texto": "me mata cuando se gira, / mami date otra vuelta,",
+  "prompt": "A young singer standing alone against a dimly lit wall, her face partially obscured by shadows, with a small, mischievous smile, a hand reaching out to another person, who is not shown but implied to be her mother, gesturing for her to turn around, the scene bathed in soft, warm lighting.",
+  "imagen": "02.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 8.64,
+  "texto": "yo no estoy en la fila, / tienesl que estar más atenta,",
+  "prompt": "A lone figure standing alone in an empty room, their back to the camera, with a faint spotlight casting shadows across the walls, a pair of headphones resting on one ear, a puzzled expression on their face, surrounded by scattered papers and books, the room dimly lit with flickering candles.",
+  "imagen": "03.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 13.4,
+  "texto": "voy a poner mi marca pa / que no sea libre,",
+  "prompt": "A silhouette of a young singer with a tattooed arm, a small hand holding up a sign saying \"exclusive\" while standing in front of a busy city street at dusk, illuminated by bright lights and reflections off buildings.",
+  "imagen": "04.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 17.2,
+  "texto": "no voy a pestañear hasta / que tú me mires",
+  "prompt": "A mysterious young singer standing alone against a dimly lit wall, her eyes closed, with a single spotlight casting a soft glow on her face, she's about to open her eyes, looking directly at the camera.",
+  "imagen": "05.jpg",
+  "ia": "pollinations"
+ }
+]

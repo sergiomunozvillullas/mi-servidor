@@ -54,7 +54,8 @@ ESCENARIOS = {"pro": "🎬 Editor profesional: vídeos reales según tu letra",
               "lago": "🌙 Lago: la letra se refleja en el agua", "paisaje": "🏔️ Paisaje al atardecer",
               "lluvia": "🌧️ Lluvia en la ventana y luces de ciudad", "galaxia": "🌌 Viaje por la galaxia",
               "visualizador": "🎵 Visualizador de música",
-              "gameplay": "🎮 Vídeo de un juego de fondo (sube tu grabación, p. ej. Mario Kart)"}
+              "carrera": "🏎️ Carrera de karts animada (hecha por la app, sin copyright)",
+              "gameplay": "🎮 Vídeo de un juego de fondo (sube tu grabación)"}
 FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "Frío / noche", "bn": "Blanco y negro"}
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",

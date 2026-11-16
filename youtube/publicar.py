@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Copia los vídeos generados a la rama «videos» de GitHub para verlos en la app Cine de tu web.
+
+    python publicar.py                              # todos los vídeos de output/
+    python publicar.py --tema "Los pulpos tienen tres corazones"
+    python publicar.py --quitar "Los pulpos tienen tres corazones"
+
+Esto NO sube nada a YouTube: solo los guarda en tu repositorio para revisarlos desde el móvil.
+Usa git con tus credenciales de siempre (las del repositorio).
+"""
+
+import argparse
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+SALIDA = AQUI / "output"
+RAMA = "videos"
+EXTENSIONES = (".mp4", ".json", ".jpg", ".txt")
+LIMITE_MB = 95  # GitHub no admite archivos de más de 100 MB
+
+sys.path.insert(0, str(AQUI))
+from generar import slug  # noqa: E402
+
+
+def git(*args, cwd, check=True):
+    r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True)
+    if check and r.returncode != 0:
+        sys.exit(f"ERROR de git ({' '.join(args)}):\n{r.stderr.strip()}")
+    return r
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Publica los vídeos en la rama «videos» (para la app Cine).")
+    ap.add_argument("--tema", help="publicar solo los vídeos de este tema")
+    ap.add_argument("--quitar", help="quitar de la app los vídeos de este tema")
+    args = ap.parse_args()
+
+    origen = git("remote", "get-url", "origin", cwd=AQUI).stdout.strip()
+    with tempfile.TemporaryDirectory(prefix="videos_") as t:
+        tmp = Path(t)
+        existe = git("ls-remote", "--exit-code", "--heads", origen, RAMA, cwd=AQUI, check=False).returncode == 0
+        if existe:
+            git("clone", "--quiet", "--depth", "1", "--branch", RAMA, origen, str(tmp), cwd=AQUI)
+        else:
+            git("init", "--quiet", cwd=tmp)
+            git("checkout", "--quiet", "--orphan", RAMA, cwd=tmp)
+            git("remote", "add", "origin", origen, cwd=tmp)
+            (tmp / "README.md").write_text(
+                "# Vídeos para revisar\n\nRama con los vídeos generados por `youtube/generar.py`.\n"
+                "La app **Cine** de la web los muestra por carpetas. No se usa para nada más.\n", encoding="utf-8")
+
+        cambios = []
+        if args.quitar:
+            s = slug(args.quitar)
+            for f in list(tmp.glob(f"*/{s}.*")):
+                f.unlink()
+                cambios.append(f"quitado {f.parent.name}/{f.name}")
+        else:
+            solo = slug(args.tema) if args.tema else None
+            for formato in ("shorts", "largos"):
+                for f in sorted((SALIDA / formato).glob("*")) if (SALIDA / formato).exists() else []:
+                    if f.suffix not in EXTENSIONES or (solo and f.stem != solo):
+                        continue
+                    if f.stat().st_size > LIMITE_MB * 1e6:
+                        print(f"  me salto {f.name}: pesa más de {LIMITE_MB} MB")
+                        continue
+                    destino = tmp / formato / f.name
+                    destino.parent.mkdir(exist_ok=True)
+                    if not destino.exists() or destino.read_bytes() != f.read_bytes():
+                        shutil.copy2(f, destino)
+                        cambios.append(f"{formato}/{f.name}")
+
+        git("add", "-A", cwd=tmp)
+        if not git("status", "--porcelain", cwd=tmp).stdout.strip():
+            print("No hay nada nuevo que publicar.")
+            return
+        mensaje = ("Quitar " + args.quitar) if args.quitar else f"Publicar {len(cambios)} archivos de vídeo"
+        git("-c", "user.name=generador-videos", "-c", "user.email=generador-videos@localhost",
+            "commit", "--quiet", "-m", mensaje, cwd=tmp)
+        for intento in range(4):
+            r = git("push", "--quiet", "origin", f"HEAD:{RAMA}", cwd=tmp, check=False)
+            if r.returncode == 0:
+                break
+            if intento == 3:
+                sys.exit(f"ERROR al subir a GitHub:\n{r.stderr.strip()}")
+            git("pull", "--quiet", "--rebase", "origin", RAMA, cwd=tmp, check=False)
+        for c in cambios:
+            print("  " + c)
+        print(f"Listo: {len(cambios)} archivos en la rama «{RAMA}». Aparecen en la app Cine en ~1 minuto.")
+
+
+if __name__ == "__main__":
+    main()

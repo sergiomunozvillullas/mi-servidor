@@ -1,0 +1,13 @@
+{
+  "carpeta": "ciencia",
+  "tema": "Un rayo está más caliente que el Sol",
+  "gancho": "Un rayo quema *5 veces más* que el Sol",
+  "titulo": "Un rayo está 5 veces más caliente que el Sol ⚡",
+  "descripcion": "Durante un instante, el aire por el que pasa un rayo llega a unos 30.000 °C, unas cinco veces la temperatura de la superficie del Sol (unos 5.500 °C). Ese aire se expande de golpe y por eso oímos el trueno.",
+  "fuentes": [
+    "BBC Science Focus – 5 times hotter than the Sun: why lightning is so powerful https://www.sciencefocus.com/planet-earth/why-lightning-is-so-powerful",
+    "Vaisala – How hot is lightning? https://vaisala.com/en/how-hot-lightning",
+    "ScienceBlog – Lightning five times hotter than the Sun https://scienceblog.com/t-lightning-five-times-hotter-sun-heat-thunder/"
+  ],
+  "notas_verificacion": "Se compara con la SUPERFICIE del Sol (fotosfera), no con su núcleo, que es muchísimo más caliente. El calor del rayo dura solo un instante."
+}

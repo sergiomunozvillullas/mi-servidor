@@ -1,0 +1,72 @@
+[
+ {
+  "inicio": 0.0,
+  "texto": "Te cuidaría más que me te maché, / y si preguntan si te",
+  "prompt": "a dark silhouette of a young singer seen from behind, a small girl with long hair wrapped around her waist, a mirror reflecting her face, a group of people standing around her, a spotlight shining directly on her face, a hand reaching out to touch her cheek, a question mark above her head",
+  "imagen": "01.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 4.1,
+  "texto": "quiero un pan de ellos, / saltando encima mío parece yo así,",
+  "prompt": "A young singer standing alone against a bright yellow background, her eyes closed, hands raised to the sky, surrounded by dancing flames, she looks like an angel with wings, holding a golden pan in one hand and a silver knife in the other, the fire around her resembles a halo, she seems to be jumping up into the air, looking down at",
+  "imagen": "02.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 8.42,
+  "texto": "que yo soy diferente, / no la conocí en nadie. / Me dejaste en sus helados, tú cero,",
+  "prompt": "A young singer standing alone against a bright moonlit sky, her face partially obscured by shadows, with a single ice cream cone lying at her feet, symbolizing her uniqueness, surrounded by an ethereal glow, she looks lost and distant, the contrast between her solitude and the vibrant nighttime scene highlighting her individuality.",
+  "imagen": "03.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 13.8,
+  "texto": "en mi hombro un hada y un cuero, / si me buscas estoy en el subsuelo,",
+  "prompt": "A dark silhouette of a young singer standing with her back to the camera, a small glowing fairy sitting on one shoulder and a leather-bound book resting on the other, dimly lit underground tunnel, soft ambient lighting",
+  "imagen": "04.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 19.84,
+  "texto": "me dejaste en sus helados, tú cero,",
+  "prompt": "A dark silhouette of a young singer standing alone at a cold winter café table, surrounded by empty ice cream cones, snowflakes falling outside, dim lighting with warm candlelight illuminating the scene.",
+  "imagen": "05.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 24.74,
+  "texto": "en mi hombro un hada y un cuero, / si me buscas estoy en el subsuelo.",
+  "prompt": "A dark silhouette of a young singer seen from behind, a small glowing fairy sitting on the left shoulder and a leather-bound book resting on the right shoulder, dimly lit underground tunnel, soft ambient lighting",
+  "imagen": "06.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 32.24,
+  "texto": "Que tiene el pelo rosa como Sakura / Y una cicatriz que no se cura",
+  "prompt": "A young singer with long pink hair like Sakura's, standing alone against a stark white wall, her face partially obscured by shadows, a deep gash across her forehead that never heals, casting an eerie glow around it.",
+  "imagen": "07.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 37.88,
+  "texto": "De pensarte me lleva a la locura / Si vas a jugar conmigo procura",
+  "prompt": "A mysterious young singer standing alone against a dimly lit wall, their eyes closed, a small hand reaching out towards an unseen object, soft ambient lighting with flickering shadows.",
+  "imagen": "08.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 43.1,
+  "texto": "En el momento de tus aventuras / Tengo otra sol y que",
+  "prompt": "a dark silhouette of a young singer standing in front of an open window, a crescent moon hanging above, a bright yellow sun peeking through the window, city skyline visible beyond, soft ambient lighting",
+  "imagen": "09.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 47.24,
+  "texto": "la uso de armadura / Y no te enfades",
+  "prompt": "A dark silhouette of a young singer standing with her back to the camera, wearing a shiny armor-like outfit, surrounded by a halo of light, looking sternly at the viewer, with an angry expression, a small flame symbolizing anger above her head, a stormy sky background, lightning flashes visible, a gust of wind blowing through the scene,",
+  "imagen": "10.jpg",
+  "ia": "pollinations"
+ }
+]

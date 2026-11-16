@@ -42,16 +42,18 @@ class Linea:
         return " ".join(p.texto for p in self.palabras)
 
 
-MODELO_VOZ = "htdemucs_ft"  # versión afinada de Demucs: separa la voz mejor que «htdemucs» (algo más lenta)
+MODELO_VOZ = "htdemucs"  # un solo modelo: ~4 veces más rápido que «htdemucs_ft» (que junta 4) y casi igual de bueno
+MODELO_TURBO = "large-v3-turbo"  # Whisper turbo (en faster-whisper ≥1.1): ~5x más rápido que large-v3, casi igual de preciso
 PISTA_ES = "Letra de una canción en español, con mayúsculas y comas."
 
 
 def separar_voz(ruta_audio, carpeta):
     """Devuelve la ruta de la voz sola, o None si Demucs no está o falla."""
-    for modelo in (MODELO_VOZ, "htdemucs"):
+    for modelo in (MODELO_VOZ, "htdemucs_ft"):
         try:
             subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", modelo,
-                            "-o", carpeta, ruta_audio], check=True, timeout=2400)
+                            "-j", str(min(4, os.cpu_count() or 2)), "-o", carpeta, ruta_audio],
+                           check=True, timeout=2400)
         except Exception as e:  # noqa: BLE001 - si falla probamos el otro modelo o seguimos sin separar
             print(f"[letra] No se pudo separar la voz con {modelo} ({e}).", flush=True)
             continue
@@ -95,7 +97,9 @@ def transcribir(ruta_audio, idioma="es", modelo="large-v3", pista=None, usar_dem
         voz_sola = separar_voz(ruta_audio, tmp) if usar_demucs else None
         progreso.informar(34, "Preparando el oído (cargando Whisper)…", forzar=True)
         print(f"[letra] Transcribiendo con Whisper ({modelo})…", flush=True)
-        m = WhisperModel(modelo, device="cpu", compute_type="int8")
+        if modelo in ("large-v3", "large"):  # lo de antes: ahora se usa la versión turbo
+            modelo = MODELO_TURBO
+        m = WhisperModel(modelo, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
         # El audio se carga aquí (16 kHz mono) y se le pasa ya decodificado: así no dependemos del
         # lector de audio de faster-whisper (PyAV), que cambia entre versiones.
         audio = librosa.load(voz_sola or ruta_audio, sr=16000, mono=True)[0]

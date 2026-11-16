@@ -14,6 +14,7 @@ Cada modo convierte la letra en "algo" que pasa en pantalla:
   pantalla       tipografía gigante palabra a palabra
   camara         la cámara viaja de frase en frase
   letras3d       palabras en 3D con volumen que entran girando y deslizándose
+  pro            subtítulos de editor profesional, palabra a palabra
   mezcla         va cambiando de modo cada 2-3 frases
 """
 import glob
@@ -1288,6 +1289,82 @@ class Letras3D(Base):
         return img.convert("RGB")
 
 
+class Pro(Base):
+    """Subtítulos de editor profesional: limpios, palabra a palabra al ritmo de la voz.
+    Cada palabra entra con un leve fundido hacia arriba; la que suena va en color (tono inverso al vídeo)."""
+    con_titulo = False
+    Y = 1150          # tercio inferior (por encima de los botones de TikTok)
+    MAXW = 860
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self._cache = {}
+
+    def _disposicion(self, k):
+        if k not in self._cache:
+            l = self.lineas[k]
+            textos = [self.tx(p) for p in l.palabras]
+            for tam in (96, 84, 74, 64):
+                f = fuente("negra", tam)
+                filas = partir(textos, f, self.MAXW)
+                if len(filas) <= 2:
+                    break
+            alto = f.size * 1.16
+            y = self.Y - (len(filas) - 1) * alto / 2
+            pos = {}
+            for fila in filas:
+                x = (W - ancho_fila(fila, f)) / 2
+                for j, tx, w in fila:
+                    pos[j] = (x, y, tx)
+                    x += w + f.size * 0.3
+                y += alto
+            self._cache[k] = (f, pos)
+            if len(self._cache) > 6:
+                self._cache.pop(next(iter(self._cache)))
+        return self._cache[k]
+
+    def _sombra(self, k, n):
+        """Sombra suave bajo las n primeras palabras de la frase k (se guarda: cambia pocas veces)."""
+        clave = ("s", k, n)
+        if clave not in self._cache:
+            f, pos = self._disposicion(k)
+            m = Image.new("L", (W // 4, H // 8))
+            d = ImageDraw.Draw(m)
+            fp = fuente("negra", f.size / 4)
+            for j in range(n):
+                x, y, tx = pos[j]
+                d.text((x / 4, (y - H / 4) / 4 + 2), tx, font=fp, anchor="lm", fill=190, stroke_width=2, stroke_fill=190)
+            self._cache[clave] = m.filter(ImageFilter.GaussianBlur(4)).resize((W, H // 2), Image.BILINEAR)
+        return self._cache[clave]
+
+    def dibujar(self, img, t, golpe):
+        k = linea_activa(self.lineas, t, antes=0.15, despues=0.6)
+        if k is None:
+            return img
+        l = self.lineas[k]
+        sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
+        fin = min(sig - 0.06, l.fin + 0.6)
+        sale = _lim((fin - t) / 0.18)
+        f, pos = self._disposicion(k)
+        visibles = [j for j, p in enumerate(l.palabras) if t >= p.inicio - 0.08]
+        if not visibles:
+            return img
+        sombra = self._sombra(k, len(visibles))
+        img.paste((0, 0, 0), (0, int(H / 4)), sombra if sale >= 0.999 else sombra.point(lambda v: int(v * sale)))
+        d = ImageDraw.Draw(img, "RGBA")
+        acento = tuple(min(255, int(c * 0.75 + 255 * 0.25)) for c in self.acento)
+        for j in visibles:
+            p = l.palabras[j]
+            x, y, tx = pos[j]
+            e = suave((t - (p.inicio - 0.08)) / 0.16)
+            a = int(255 * e * sale)
+            cantando = p.inicio - 0.02 <= t < p.fin + 0.04
+            color = (*acento, a) if cantando else (255, 255, 255, a)
+            d.text((x, y + 14 * (1 - e) - (3 * golpe if cantando else 0)), tx, font=f, anchor="lm", fill=color,
+                   stroke_width=2, stroke_fill=(0, 0, 0, int(a * 0.35)))
+        return img
+
+
 class Mezcla(Base):
     def __init__(self, lineas, modos=None, **op):
         super().__init__(lineas, **op)
@@ -1341,7 +1418,7 @@ class Mezcla(Base):
 
 MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
          "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
-         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "mezcla": Mezcla}
+         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "pro": Pro, "mezcla": Mezcla}
 
 
 def crear(modo, lineas, **opciones):

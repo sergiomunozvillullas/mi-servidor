@@ -177,18 +177,43 @@ def main(carpeta):
         import estetico
         escena = cfg.get("escena") or "clips"
         if escena == "sorpresa":  # un escenario al azar
-            opciones = list(escenas.ESCENAS) + ["mundo3d"] * 4 + ["historia"]  # animación 3D de la letra: lo más probable
+            opciones = ["pro"] * 6 + list(escenas.ESCENAS) + ["historia"]  # editor profesional: lo más probable
             if estetico.clips_propios(fuente_dir) or os.environ.get("PEXELS_API_KEY"):
                 opciones += ["clips", "clips"]
             escena = __import__("random").Random(semilla).choice(opciones)
         resultado["escena"] = escena
         resultado["letra_animada"] = cfg.get("letra_animada", "mezcla")
         print(f"      Escenario: {escena} · letra: {resultado['letra_animada']}", flush=True)
+        pro = escena == "pro"  # editor profesional: vídeo real según la letra, montado al ritmo
+        clips_pro = puntos_pro = None
+        if pro:
+            import profesional
+            clips_pro = estetico.clips_propios(fuente_dir) or None
+            resultado["material"] = "tus clips" if clips_pro else ""
+            if not clips_pro:
+                progreso.informar(56, "Buscando planos de vídeo reales para tu letra…", forzar=True)
+                try:
+                    clips_pro, puntos_pro = profesional.material(lineas, a, os.path.join(carpeta, "_clips"), semilla,
+                                                                 cfg.get("tematica", ""))
+                    resultado["material"] = "vídeos reales (Pexels)" if clips_pro else ""
+                except Exception as e:  # noqa: BLE001
+                    print(f"[pro] No pude traer vídeos: {e}", flush=True)
+            if not clips_pro:  # sin vídeos: fotos realistas hechas por IA, con movimiento de cámara
+                print("[pro] Sin PEXELS_API_KEY: uso imágenes realistas de IA con movimiento de cámara.", flush=True)
+                resultado["material"] = "imágenes de IA con movimiento"
+        modo_letra = cfg.get("letra_animada", "pro" if pro else "mezcla")
         if cfg.get("estilo", "estetico") == "musica":
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
                                  semilla=semilla)
-        elif escena == "historia":  # imágenes hechas por IA de lo que dice la letra
+        elif pro and clips_pro:
+            progreso.informar(70, "Montando el vídeo como un editor…", forzar=True)
+            estetico.renderizar(a, lineas, clip, video, clips_pro, titulo=cfg.get("titulo", ""),
+                                minusculas=cfg.get("minusculas", False), modo_letra=modo_letra,
+                                modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
+                                puntos=puntos_pro, pro=True)
+            shutil.rmtree(os.path.join(carpeta, "_clips"), ignore_errors=True)
+        elif escena in ("historia", "pro"):  # imágenes hechas por IA de lo que dice la letra
             import imagenes
             dir_img = os.path.join(carpeta, "imagenes")
             lista = None
@@ -219,9 +244,9 @@ def main(carpeta):
             estetico.renderizar(a, lineas, clip, video, [os.path.join(dir_img, e["imagen"]) for e in lista],
                                 titulo=cfg.get("titulo", ""), filtro=cfg.get("filtro", "calido"),
                                 minusculas=cfg.get("minusculas", True),
-                                modo_letra=cfg.get("letra_animada", "mezcla"),
+                                modo_letra=modo_letra,
                                 modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
-                                puntos=[e["inicio"] for e in lista], mov3d=True)
+                                puntos=[e["inicio"] for e in lista], mov3d=True, pro=pro)
         elif escena in escenas.ESCENAS:
             lista_obj, dir_obj = None, os.path.join(carpeta, "objetos")
             if escena == "mundo3d":  # la IA lee la letra y crea los objetos 3D que salen en cada frase

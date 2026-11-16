@@ -11,6 +11,7 @@ import os
 import random
 import subprocess
 
+import cv2
 import numpy as np
 
 import progreso
@@ -77,6 +78,8 @@ def tabla_filtro(nombre):
         "calido": [(22, 255, 1.05, 0.95), (16, 242, 1.02, 1.0), (10, 222, 0.98, 1.08)],
         "suave":  [(34, 255, 0.92, 0.9), (24, 240, 0.92, 0.95), (30, 238, 0.92, 0.95)],
         "noche":  [(8, 228, 1.08, 1.05), (16, 240, 1.05, 1.0), (24, 255, 1.02, 0.95)],
+        # «cine»: negros algo levantados y azulados, luces cálidas, más contraste (el look teal & orange)
+        "cine":   [(4, 255, 1.12, 0.96), (8, 248, 1.08, 0.99), (14, 236, 1.04, 1.02)],
     }.get(nombre, [(22, 255, 1.05, 0.95), (16, 242, 1.02, 1.0), (10, 222, 0.98, 1.08)])
     return [int(v) for canal in ajustes for v in _curva(None, *canal)]
 
@@ -196,7 +199,7 @@ class Fuente:
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
                  modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False,
-                 objetos=None, dir_objetos=None):
+                 objetos=None, dir_objetos=None, pro=False):
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -222,6 +225,10 @@ class Estetico:
         import tresde
         self.efectos = tresde.Efectos(lineas, semilla, acento)  # objetos 3D según lo que dice la letra
         self.objetos = tresde.ObjetosIA(objetos, dir_objetos, semilla) if objetos else None
+        self.pro = pro  # montaje de editor: transiciones al ritmo, color de cine, sin figuras 3D encima
+        if pro:
+            self.efectos.eventos = []
+            self.tabla = tabla_filtro("cine")
         if self.objetos and self.objetos.eventos:  # lo que ya anima la IA no se repite con las figuras fijas
             tramos = self.objetos.tramos()
             self.efectos.eventos = [(e, i, f) for e, i, f in self.efectos.eventos
@@ -273,12 +280,46 @@ class Estetico:
         return img.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
 
     def _color(self, img, i):
+        if self.pro:
+            return self._color_pro(img, i)
         if self.filtro == "bn":
             img = ImageOps.grayscale(img).point(lambda v: 18 + v * 0.9).convert("RGB")
         else:
             img = img.point(self.tabla)
         img = ImageChops.multiply(img, self.vineta)
         return ImageChops.add(img, self.granos[i % len(self.granos)], scale=1, offset=-7)
+
+    def _prep_pro(self):
+        """Tablas del etalonaje de cine (se preparan una vez)."""
+        t = np.array(self.tabla, np.uint8).reshape(3, 256)
+        self._lut = cv2.merge([t[0], t[1], t[2]]).reshape(1, 256, 3)
+        lum = np.arange(256, dtype=np.float32)
+        sombra = np.clip(1 - lum / 110, 0, 1)
+        luz = np.clip((lum - 150) / 105, 0, 1)
+        tono = sombra[:, None] * np.array([-3, 2, 6], np.float32) + luz[:, None] * np.array([12, 5, -9], np.float32)
+        self._mas = [np.clip(tono[:, c], 0, 255).astype(np.uint8) for c in range(3)]   # sombras frías, luces cálidas
+        self._menos = [np.clip(-tono[:, c], 0, 255).astype(np.uint8) for c in range(3)]
+        self._brillo_lut = np.clip((np.arange(256) - 175) * 1.0, 0, 255).astype(np.uint8)
+        self._vin = np.asarray(self.vineta)
+        self._granos = [np.asarray(g) for g in self.granos]
+
+    def _color_pro(self, img, i):
+        """Etalonaje de cine: curvas, algo menos de saturación, sombras frías / luces cálidas, resplandor en las
+        luces (halation), viñeta y grano fino. Todo con OpenCV (unos 20 ms por fotograma)."""
+        if not hasattr(self, "_lut"):
+            self._prep_pro()
+        a = cv2.LUT(np.asarray(img), self._lut)
+        gris = cv2.cvtColor(a, cv2.COLOR_RGB2GRAY)
+        a = cv2.addWeighted(a, 0.86, cv2.merge([gris, gris, gris]), 0.14, 0)
+        a = cv2.add(a, cv2.merge([cv2.LUT(gris, t) for t in self._mas]))
+        a = cv2.subtract(a, cv2.merge([cv2.LUT(gris, t) for t in self._menos]))
+        peq = cv2.resize(a, (W // 8, H // 8), interpolation=cv2.INTER_AREA)
+        peq = cv2.GaussianBlur(cv2.LUT(peq, self._brillo_lut), (0, 0), 3)
+        brillo = cv2.resize(peq, (W, H), interpolation=cv2.INTER_LINEAR)
+        a = cv2.add(a, cv2.multiply(brillo, (0.55, 0.38, 0.3, 0)))
+        a = cv2.multiply(a, self._vin, scale=1 / 255)
+        a = cv2.subtract(cv2.add(a, self._granos[i % len(self._granos)]), (6, 6, 6, 0))
+        return Image.fromarray(a)
 
     # --- letra ----------------------------------------------------------------------
 
@@ -393,7 +434,7 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                             stdin=subprocess.PIPE)
     anterior = None
     color = None
-    if est.fundido and desde > 0:  # el último fotograma de la escena anterior, para el fundido
+    if (est.fundido or est.pro) and desde > 0:  # el último fotograma de la escena anterior, para el fundido
         ini, fin, ruta, offset = est.escenas[desde - 1]
         f_fin = min(total, int(round(fin * fps)))
         if est.mov3d and ruta:
@@ -435,11 +476,25 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                     img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
                     img = est._color(img, i)
                 desde_corte = i - f_ini
-                if est.fundido and n > 0 and desde_corte < 12 and anterior is not None:  # fundido entre imágenes
+                if est.pro and n > 0 and anterior is not None:
+                    golpe_corte = analisis.golpe[f_ini]
+                    if golpe_corte > 0.45 and desde_corte < 7:  # corte con «punch»: entra con un zoom rápido
+                        k = (1 - desde_corte / 7) ** 2
+                        z = 1 + 0.12 * k
+                        cw, ch = W / z, H / z
+                        img = img.resize((W, H), Image.BILINEAR,
+                                         box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+                        if desde_corte < 2:  # desenfoque de movimiento: un poco del plano anterior
+                            img = Image.blend(img, anterior, 0.3 * (1 - desde_corte / 2))
+                        if golpe_corte > 0.8 and desde_corte < 2:  # en los golpes fuertes, destello corto
+                            img = Image.blend(img, Image.new("RGB", (W, H), (255, 246, 236)), 0.3 * (1 - desde_corte / 2))
+                    elif desde_corte < 6:  # en lo suave, fundido corto
+                        img = Image.blend(anterior, img, suave_fundido(desde_corte / 6))
+                elif est.fundido and n > 0 and desde_corte < 12 and anterior is not None:  # fundido entre imágenes
                     img = Image.blend(anterior, img, suave_fundido(desde_corte / 12))
-                elif n > 0 and desde_corte < 4 and not est.escena:  # destello suave en cada corte
+                elif n > 0 and desde_corte < 4 and not est.escena and not est.pro:  # destello suave en cada corte
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
-                if est.fundido and f_fin - i <= 1:
+                if (est.fundido or est.pro) and f_fin - i <= 1:
                     anterior = img.copy()  # último fotograma (sin letra) para fundirlo con la siguiente imagen
                 img = est.efectos.aplicar(img, i / fps, analisis.golpe[i])
                 if est.objetos:

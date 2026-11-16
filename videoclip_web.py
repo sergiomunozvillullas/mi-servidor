@@ -37,6 +37,7 @@ TT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET", "")
 PALETAS = ["neon", "atardecer", "oceano", "fuego", "verde", "rosa"]
 TEMATICAS = ["chica aesthetic", "noche y ciudad", "verano y playa", "romántico", "triste"]
 ESTILOS_LETRA = {
+    "pro": "✨ Subtítulos de editor (palabra a palabra)",
     "letras3d": "🧊 Letras 3D que entran girando y deslizándose", "chat": "💬 Chat de móvil", "notificaciones": "🔔 Notificaciones en la pantalla de bloqueo",
     "notas": "📝 Se escribe en una nota del móvil", "buscador": "🔍 Se escribe en un buscador",
     "reproductor": "🎧 Letra de reproductor de música", "postits": "🟨 Pósits que se pegan",
@@ -45,7 +46,8 @@ ESTILOS_LETRA = {
     "pantalla": "🔠 Pantalla completa palabra a palabra", "camara": "🎥 La cámara viaja entre frases"}
 LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_LETRA,
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
-ESCENARIOS = {"mundo3d": "🧊 Mundo 3D animado según tu letra (sin fotos)",
+ESCENARIOS = {"pro": "🎬 Editor profesional: vídeos reales según tu letra",
+              "mundo3d": "🧊 Mundo 3D animado según tu letra (sin fotos)",
               "historia": "🎨 Imágenes de tu letra (IA)",
               "sorpresa": "🎲 Sorpresa (uno distinto cada vez)",
               "clips": "👩 Clips aesthetic de chicas (Pexels o tus clips)",
@@ -56,7 +58,7 @@ FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "F
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
                "estilo": "estetico", "tematica": "chica aesthetic", "filtro": "calido",
-               "letra_animada": "mezcla", "modos_mezcla": [], "escena": "mundo3d", "version": 3}
+               "letra_animada": "pro", "modos_mezcla": [], "escena": "pro", "version": 4}
 
 
 # --- GitHub ------------------------------------------------------------------
@@ -243,6 +245,8 @@ def _ajustes():
         a.update(escena="historia", version=2)
     if a.get("version", 1) < 3:  # novedad: animación 3D según la letra en vez de fotos
         a.update(escena="mundo3d", version=3)
+    if a.get("version", 1) < 4:  # novedad: montaje de editor profesional con vídeo real
+        a.update(escena="pro", letra_animada="pro", version=4)
     return a
 
 
@@ -1428,7 +1432,7 @@ def inicio():
                 else "PUBLIC_TO_EVERYONE",
             }
             _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")}
-                             | {"version": 3, "revisar_letra": cfg["solo_letra"]})
+                             | {"version": 4, "revisar_letra": cfg["solo_letra"]})
             aj = _ajustes()
             ahora = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
             nombre = f"{ahora}-{_slug(cfg['titulo'] or os.path.splitext(audio.filename)[0])}"
@@ -2196,6 +2200,23 @@ def conectar_ia():
             r = _gh("DELETE", "/actions/secrets/HF_TOKEN", timeout=20)
             aviso = "Desconectado." if r.status_code in (204, 404) else ""
             error = "" if aviso else f"GitHub respondió {r.status_code}"
+        elif request.form.get("accion") == "quitar_pexels":
+            r = _gh("DELETE", "/actions/secrets/PEXELS_API_KEY", timeout=20)
+            aviso = "Pexels desconectado." if r.status_code in (204, 404) else ""
+            error = "" if aviso else f"GitHub respondió {r.status_code}"
+        elif request.form.get("accion") == "pexels":
+            clave = (request.form.get("pexels") or "").strip()
+            try:
+                r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": clave},
+                                 params={"query": "city night", "per_page": 1}, timeout=20)
+            except requests.RequestException as e:
+                r, error = None, f"No pude comprobar la clave: {e}"
+            if r is not None and r.status_code != 200:
+                error = "Pexels dice que esa clave no es válida (¿la copiaste entera?)."
+            elif r is not None:
+                error = _guardar_secreto("PEXELS_API_KEY", clave) or ""
+                if not error:
+                    aviso = "¡Pexels conectado! Los vídeos del editor profesional usarán planos de vídeo reales."
         else:
             token = (request.form.get("token") or "").strip()
             if not re.fullmatch(r"hf_[A-Za-z0-9]{20,}", token):
@@ -2213,6 +2234,22 @@ def conectar_ia():
                     if not error:
                         aviso = f"¡Conectado como {r.json().get('name', 'tu cuenta')}! Los próximos vídeos usarán la IA buena."
     ok, info = _estado_hf()
+    try:
+        pexels_ok = _gh("GET", "/actions/secrets/PEXELS_API_KEY", timeout=20).status_code == 200
+    except requests.RequestException:
+        pexels_ok = False
+    if pexels_ok:
+        bloque_pexels = ("<p class=verde style='font-size:18px'>✅ Pexels conectado</p>"
+                         "<form method=post><input type=hidden name=accion value=quitar_pexels>"
+                         "<button class=btn style='background:#333'>Desconectar</button></form>")
+    else:
+        bloque_pexels = """<ol><li><a class=btn href="https://www.pexels.com/api/new/" target=_blank rel=noopener>Pedir mi clave
+de Pexels</a><br><span class=muted>Regístrate gratis, rellena el formulario (en «para qué»: <i>videoclips para mis canciones</i>)
+y copia la clave que te da.</span></li>
+<li>Pégala aquí:<form method=post style="margin-top:10px"><input type=hidden name=accion value=pexels>
+<input name=pexels type=password autocomplete=off required placeholder="clave de Pexels"
+style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#000;color:var(--fg)">
+<button class=btn style="margin-top:10px">Conectar Pexels</button></form></li></ol>"""
     if ok:
         estado = (f"<p class=verde style='font-size:18px'>✅ IA conectada"
                   f"{' (desde ' + html.escape(info) + ')' if info else ''}</p>"
@@ -2226,6 +2263,9 @@ def conectar_ia():
     msg = (f"<p class=verde>{html.escape(aviso)}</p>" if aviso else "") + \
           (f"<p class=err>{html.escape(error)}</p>" if error else "")
     return _pagina(f"""<div class=card><h2>✦ Conectar la IA buena (gratis)</h2>{msg}{estado}</div>
+<div class=card><h2>🎬 Vídeos reales para el editor profesional (gratis)</h2>
+<p>Con Pexels, cada frase de tu canción lleva planos de vídeo reales (ciudad de noche, lluvia, mar…) que elige la IA.
+Sin Pexels, el editor profesional usa fotos realistas hechas por IA con movimiento de cámara.</p>{bloque_pexels}</div>
 <div class=card><h2>Solo 2 pasos (1 minuto)</h2><ol>
 <li>Pulsa aquí: <a class=btn href="{HF_CREAR}" target=_blank rel=noopener>Crear mi clave en Hugging Face</a><br>
 <span class=muted>Si no tienes cuenta, te pedirá registrarte (gratis, con tu correo). Luego baja del todo y pulsa

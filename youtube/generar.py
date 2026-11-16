@@ -518,6 +518,7 @@ def generar(tema, formato):
         shutil.move(str(parcial), final)
 
     escribir_ficha(final.with_suffix(".txt"), tema, formato, info, total)
+    escribir_meta(final, tema, formato, info, total)
     guardar_progreso(fase="terminado", archivo=str(final.relative_to(AQUI)), **_ctx)
     aviso(f"LISTO: {final}  ({total:.1f} s)")
     return final
@@ -539,14 +540,54 @@ def escribir_ficha(ruta, tema, formato, info, total):
     ruta.write_text(texto, encoding="utf-8")
 
 
+CARPETAS = ["curiosidades", "ciencia", "espacio", "animales", "misterio", "terror", "historia"]
+
+
+def escribir_meta(video, tema, formato, info, total):
+    """Ficha para la app Cine (<video>.json) y miniatura (<video>.jpg)."""
+    titulo = info.get("titulo") or tema
+    meta = {
+        "titulo": titulo, "tema": tema, "slug": video.stem, "formato": formato,
+        "carpeta": (info.get("carpeta") or "curiosidades").lower(),
+        "duracion": round(total, 1), "gancho": info.get("gancho", "").replace("*", ""),
+        "descripcion": info.get("descripcion", ""), "fuentes": info.get("fuentes", []),
+        "creado": time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(video.stat().st_mtime)),
+    }
+    video.with_suffix(".json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    ancho = 540 if formato == "short" else 960
+    ffmpeg("-ss", "2.0", "-i", video, "-frames:v", "1", "-vf", f"scale={ancho}:-2", "-q:v", "4",
+           video.with_suffix(".jpg"))
+
+
+def solo_ficha(tema, formato):
+    """Rehace la ficha y la miniatura de un vídeo ya generado (sin volver a grabarlo)."""
+    video = SALIDA / FORMATOS[formato]["carpeta"] / f"{slug(tema)}.mp4"
+    if not video.exists():
+        aviso(f"(no existe {video.name} en {formato}; me lo salto)")
+        return
+    info_path = PALITOS / slug(tema) / "info.json"
+    info = json.loads(info_path.read_text(encoding="utf-8")) if info_path.exists() else {}
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                       capture_output=True, text=True)
+    total = float(r.stdout.strip() or 0)
+    escribir_ficha(video.with_suffix(".txt"), tema, formato, info, total)
+    escribir_meta(video, tema, formato, info, total)
+    aviso(f"ficha y miniatura listas: {video.stem} ({formato})")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Generador de vídeos sin cara (palitos + voz) para YouTube.")
     ap.add_argument("--tema", required=True, help='tema del vídeo, p. ej. "Los pulpos tienen tres corazones"')
     ap.add_argument("--formato", choices=["short", "largo", "ambos"], default="short")
+    ap.add_argument("--solo-ficha", action="store_true",
+                    help="no grabar: solo rehacer la ficha (.json/.txt) y la miniatura de un vídeo ya hecho")
     args = ap.parse_args()
     formatos = ["short", "largo"] if args.formato == "ambos" else [args.formato]
     for f in formatos:
-        generar(args.tema, f)
+        if args.solo_ficha:
+            solo_ficha(args.tema, f)
+        else:
+            generar(args.tema, f)
 
 
 if __name__ == "__main__":

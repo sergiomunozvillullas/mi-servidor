@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Cine</title>
+<style>
+  :root {
+    --bg: #f2f2f7; --bg2: #ffffff; --fill: rgba(118,118,128,.12); --fill2: rgba(118,118,128,.2);
+    --label: #000000; --label2: rgba(60,60,67,.6); --label3: rgba(60,60,67,.3); --sep: rgba(60,60,67,.18);
+    --tint: #007aff; --bar: rgba(242,242,247,.72); --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+    --sheet: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000; --bg2: #1c1c1e; --fill: rgba(118,118,128,.24); --fill2: rgba(118,118,128,.32);
+      --label: #ffffff; --label2: rgba(235,235,245,.6); --label3: rgba(235,235,245,.3); --sep: rgba(84,84,88,.6);
+      --tint: #0a84ff; --bar: rgba(22,22,24,.72); --shadow: none; --sheet: #1c1c1e;
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--label);
+    font: 17px/1.35 -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", Inter, "Segoe UI", system-ui, sans-serif;
+    letter-spacing: -.01em; padding-bottom: env(safe-area-inset-bottom);
+  }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px 48px; }
+
+  /* Barra superior translúcida */
+  .barra {
+    position: sticky; top: 0; z-index: 20; background: var(--bar);
+    -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: .5px solid transparent; transition: border-color .2s;
+    padding-top: env(safe-area-inset-top);
+  }
+  .barra.sombra { border-bottom-color: var(--sep); }
+  .barra .wrap { display: flex; align-items: center; gap: 12px; height: 52px; padding-bottom: 0; }
+  .mini-titulo { font-weight: 600; opacity: 0; transition: opacity .2s; flex: 1; text-align: center; }
+  .barra.sombra .mini-titulo { opacity: 1; }
+  .lado { width: 72px; color: var(--tint); }
+  .lado.dcha { text-align: right; }
+
+  h1 { font-size: 34px; line-height: 1.12; font-weight: 700; letter-spacing: .01em; margin: 6px 0 2px; }
+  .sub { color: var(--label2); font-size: 15px; margin: 0 0 16px; }
+
+  /* Buscador */
+  .buscar { position: relative; display: block; margin: 0 0 18px; }
+  .buscar input {
+    width: 100%; height: 38px; border: 0; border-radius: 10px; background: var(--fill); color: var(--label);
+    font: inherit; padding: 0 12px 0 34px; outline: none;
+  }
+  .buscar input::placeholder { color: var(--label2); }
+  .buscar svg { position: absolute; left: 11px; top: 50%; margin-top: -8px; width: 16px; height: 16px; fill: var(--label2); }
+
+  /* Carpetas */
+  .seccion { display: flex; align-items: baseline; justify-content: space-between; margin: 22px 0 10px; }
+  .seccion h2 { font-size: 22px; font-weight: 700; margin: 0; }
+  .seccion span { color: var(--label2); font-size: 15px; }
+  .carpetas {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 12px;
+  }
+  .carpeta {
+    background: var(--bg2); border-radius: 16px; padding: 14px; text-align: left; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; gap: 10px; min-height: 104px; transition: transform .15s;
+    outline: 2px solid transparent; outline-offset: -2px;
+  }
+  .carpeta:active { transform: scale(.97); }
+  .carpeta.activa { outline-color: var(--tint); }
+  .carpeta .icono {
+    width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; font-size: 22px;
+    background: var(--c);
+  }
+  .carpeta .fila { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+  .carpeta b { font-weight: 600; font-size: 16px; }
+  .carpeta .n { color: var(--label2); font-size: 15px; font-variant-numeric: tabular-nums; }
+  @media (max-width: 640px) {
+    .carpetas { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 2px 16px 6px;
+      scrollbar-width: none; }
+    .carpetas::-webkit-scrollbar { display: none; }
+    .carpeta { flex: 0 0 132px; scroll-snap-align: start; }
+  }
+
+  /* Control segmentado */
+  .segmentos {
+    display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: var(--fill); border-radius: 9px;
+    padding: 2px; position: relative; min-width: 260px;
+  }
+  .segmentos button { position: relative; z-index: 1; font-size: 13px; font-weight: 500; padding: 6px 14px; border-radius: 7px; }
+  .segmentos button[aria-pressed="true"] { background: var(--bg2); font-weight: 600;
+    box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 3px 1px rgba(0,0,0,.04); }
+  @media (prefers-color-scheme: dark) { .segmentos button[aria-pressed="true"] { background: #636366; } }
+  .herramientas { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 26px 0 12px; flex-wrap: wrap; }
+  .herramientas h2 { font-size: 22px; font-weight: 700; margin: 0; }
+
+  /* Vídeos */
+  .rejilla { display: grid; gap: 18px 14px; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+  .rejilla.con-largos { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+  .tarjeta { text-align: left; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .tarjeta.largo { grid-column: span 2; }
+  .portada {
+    position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: var(--fill2);
+    box-shadow: var(--shadow); transition: transform .2s;
+  }
+  .tarjeta:hover .portada { transform: scale(1.015); }
+  .tarjeta:active .portada { transform: scale(.98); }
+  .short .portada { aspect-ratio: 9 / 16; }
+  .largo .portada { aspect-ratio: 16 / 9; }
+  .portada img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .chapa {
+    position: absolute; right: 8px; bottom: 8px; padding: 3px 8px; border-radius: 99px; font-size: 12px; font-weight: 600;
+    color: #fff; background: rgba(0,0,0,.45); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    font-variant-numeric: tabular-nums;
+  }
+  .chapa.izq { left: 8px; right: auto; }
+  .tarjeta b { font-weight: 600; font-size: 15px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical; overflow: hidden; }
+  .tarjeta small { color: var(--label2); font-size: 13px; margin-top: -4px; }
+  @media (max-width: 420px) {
+    .rejilla { grid-template-columns: 1fr 1fr; gap: 16px 12px; }
+    .tarjeta.largo { grid-column: 1 / -1; }
+  }
+
+  .vacio { text-align: center; color: var(--label2); padding: 48px 16px; }
+  .vacio .grande { font-size: 54px; margin-bottom: 8px; }
+  .vacio b { color: var(--label); display: block; font-size: 20px; margin-bottom: 4px; }
+  .aviso { background: var(--bg2); border-radius: 12px; padding: 12px 14px; color: var(--label2); font-size: 15px; margin: 0 0 12px; }
+
+  /* Hoja con el reproductor */
+  .velo { position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 40; opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .velo.abierto { opacity: 1; pointer-events: auto; }
+  .hoja {
+    position: fixed; z-index: 50; left: 50%; bottom: 0; width: min(760px, 100%); max-height: 94vh; overflow-y: auto;
+    background: var(--sheet); border-radius: 14px 14px 0 0; transform: translate(-50%, 100%);
+    transition: transform .42s cubic-bezier(.32,.72,0,1); padding-bottom: calc(24px + env(safe-area-inset-bottom));
+    overscroll-behavior: contain;
+  }
+  .hoja.abierto { transform: translate(-50%, 0); }
+  @media (min-width: 800px) {
+    .hoja { bottom: auto; top: 50%; border-radius: 16px; transform: translate(-50%, -46%) scale(.98); opacity: 0;
+      transition: transform .3s cubic-bezier(.32,.72,0,1), opacity .25s; pointer-events: none; }
+    .hoja.abierto { transform: translate(-50%, -50%); opacity: 1; pointer-events: auto; }
+  }
+  .asa { width: 36px; height: 5px; border-radius: 3px; background: var(--label3); margin: 6px auto 0; }
+  .hoja-cab { display: flex; justify-content: flex-end; padding: 6px 12px 0; }
+  .cerrar { width: 30px; height: 30px; border-radius: 50%; background: var(--fill); display: grid; place-items: center;
+    color: var(--label2); font-size: 15px; font-weight: 700; }
+  .reproductor { display: flex; justify-content: center; background: #000; margin: 8px 0 0; }
+  .reproductor video { display: block; max-width: 100%; max-height: 64vh; background: #000; }
+  .reproductor.largo video { width: 100%; }
+  .detalle { padding: 16px 20px 0; }
+  .detalle h3 { font-size: 22px; line-height: 1.2; margin: 0 0 4px; font-weight: 700; }
+  .detalle .meta { color: var(--label2); font-size: 15px; margin: 0 0 14px; }
+  .botones { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 18px; }
+  .boton {
+    flex: 1 1 140px; display: flex; align-items: center; justify-content: center; gap: 6px; height: 44px; border-radius: 12px;
+    background: var(--fill); color: var(--tint); font-weight: 600; font-size: 16px; text-decoration: none;
+  }
+  .boton.lleno { background: var(--tint); color: #fff; }
+  .grupo { background: var(--bg); border-radius: 12px; padding: 12px 14px; margin: 0 0 12px; font-size: 15px; }
+  .grupo h4 { margin: 0 0 6px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; color: var(--label2); }
+  .grupo p { margin: 0; }
+  .grupo ul { margin: 0; padding-left: 18px; }
+  .grupo li { margin: 4px 0; word-break: break-word; }
+  .grupo a { color: var(--tint); }
+  .ia { color: var(--label2); font-size: 13px; text-align: center; margin: 4px 0 0; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); z-index: 60;
+    background: rgba(30,30,32,.86); color: #fff; padding: 10px 18px; border-radius: 99px; font-size: 15px; font-weight: 500;
+    -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); opacity: 0; transition: all .25s; pointer-events: none;
+  }
+  .toast.si { opacity: 1; transform: translate(-50%, 0); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="barra" id="barra">
+  <div class="wrap"><span class="lado"></span><span class="mini-titulo">Cine</span><span class="lado dcha"></span></div>
+</header>
+
+<main class="wrap">
+  <h1>Cine</h1>
+  <p class="sub">Universo Curioso ES · revisa los vídeos antes de subirlos</p>
+
+  <label class="buscar">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.9 1.5a5.4 5.4 0 0 1 4.3 8.7l3.3 3.3-1 1-3.3-3.3A5.4 5.4 0 1 1 6.9 1.5zm0 1.5a3.9 3.9 0 1 0 0 7.8 3.9 3.9 0 0 0 0-7.8z"/></svg>
+    <input id="q" type="search" placeholder="Buscar" autocomplete="off" aria-label="Buscar vídeos">
+  </label>
+
+  <div class="seccion"><h2>Carpetas</h2><span id="total"></span></div>
+  <div class="carpetas" id="carpetas"></div>
+
+  <div class="herramientas">
+    <h2 id="titulo-lista">Todos los vídeos</h2>
+    <div class="segmentos" role="group" aria-label="Formato">
+      <button data-f="todos" aria-pressed="true">Todos</button>
+      <button data-f="short" aria-pressed="false">Shorts</button>
+      <button data-f="largo" aria-pressed="false">Largos</button>
+    </div>
+  </div>
+  <div id="aviso"></div>
+  <div class="rejilla" id="rejilla"></div>
+</main>
+
+<div class="velo" id="velo"></div>
+<section class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="h-titulo" hidden>
+  <div class="asa"></div>
+  <div class="hoja-cab"><button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button></div>
+  <div class="reproductor" id="reproductor"></div>
+  <div class="detalle">
+    <h3 id="h-titulo"></h3>
+    <p class="meta" id="h-meta"></p>
+    <div class="botones">
+      <a class="boton lleno" id="h-descargar" download>Descargar</a>
+      <button class="boton" id="h-copiar-t">Copiar título</button>
+      <button class="boton" id="h-copiar-d">Copiar descripción</button>
+    </div>
+    <div class="grupo" id="h-desc-g"><h4>Descripción</h4><p id="h-desc"></p></div>
+    <div class="grupo" id="h-fuentes-g"><h4>Fuentes</h4><ul id="h-fuentes"></ul></div>
+    <p class="ia">Al subirlo a YouTube: marcar «contenido alterado o sintético» (hecho con IA).</p>
+  </div>
+</section>
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  "use strict";
+  var estado = { carpeta: "todas", formato: "todos", q: "" };
+  var datos = { carpetas: [], videos: [] };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function el(tag, attrs, hijos) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === "text") e.textContent = attrs[k];
+      else if (k === "style") e.style.cssText = attrs[k];
+      else e.setAttribute(k, attrs[k]);
+    });
+    (hijos || []).forEach(function (h) { if (h) e.appendChild(h); });
+    return e;
+  }
+  function mmss(s) { s = Math.round(s || 0); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+  function fecha(iso) {
+    if (!iso) return "";
+    var d = new Date(iso);
+    return isNaN(d) ? "" : d.toLocaleDateString("es-ES", { day: "numeric", month: "short" });
+  }
+  function carpetaDe(id) {
+    return datos.carpetas.find(function (c) { return c.id === id; }) || { nombre: id, icono: "📁", color: "#8e8e93" };
+  }
+  function normal(t) { return (t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+
+  function filtrados() {
+    var q = normal(estado.q);
+    return datos.videos.filter(function (v) {
+      if (estado.carpeta !== "todas" && v.carpeta !== estado.carpeta) return false;
+      if (estado.formato !== "todos" && v.formato !== estado.formato) return false;
+      if (q && normal(v.titulo + " " + (v.tema || "") + " " + (v.descripcion || "")).indexOf(q) < 0) return false;
+      return true;
+    });
+  }
+
+  function pintarCarpetas() {
+    var cont = $("carpetas"); cont.innerHTML = "";
+    var todas = [{ id: "todas", nombre: "Todas", icono: "🎬", color: "#636366" }].concat(datos.carpetas);
+    todas.forEach(function (c) {
+      var n = datos.videos.filter(function (v) { return c.id === "todas" || v.carpeta === c.id; }).length;
+      var b = el("button", { "class": "carpeta" + (estado.carpeta === c.id ? " activa" : ""), "aria-pressed": String(estado.carpeta === c.id) }, [
+        el("span", { "class": "icono", style: "--c:" + c.color + "33", text: c.icono }),
+        el("span", { "class": "fila" }, [el("b", { text: c.nombre }), el("span", { "class": "n", text: String(n) })])
+      ]);
+      b.addEventListener("click", function () { estado.carpeta = c.id; pintar(); });
+      cont.appendChild(b);
+    });
+    $("total").textContent = datos.videos.length + (datos.videos.length === 1 ? " vídeo" : " vídeos");
+  }
+
+  function pintarLista() {
+    var c = estado.carpeta === "todas" ? null : carpetaDe(estado.carpeta);
+    $("titulo-lista").textContent = c ? c.icono + " " + c.nombre : "Todos los vídeos";
+    var cont = $("rejilla"); cont.innerHTML = "";
+    var lista = filtrados();
+    if (!lista.length) {
+      var vacia = datos.videos.length === 0;
+      cont.appendChild(el("div", { "class": "vacio", style: "grid-column:1/-1" }, [
+        el("div", { "class": "grande", text: c ? c.icono : "🎞️" }),
+        el("b", { text: estado.q ? "Sin resultados" : (vacia ? "Todavía no hay vídeos" : "Esta carpeta está vacía") }),
+        el("span", { text: estado.q ? "Prueba con otra palabra." : "Cuando generes un vídeo de este tema aparecerá aquí." })
+      ]));
+      return;
+    }
+    lista.forEach(function (v) {
+      var cp = carpetaDe(v.carpeta);
+      var portada = el("span", { "class": "portada" }, [
+        v.miniatura ? el("img", { src: v.miniatura, alt: "", loading: "lazy" }) : null,
+        el("span", { "class": "chapa", text: mmss(v.duracion) }),
+        estado.carpeta === "todas" ? el("span", { "class": "chapa izq", text: cp.icono }) : null
+      ]);
+      var t = el("button", { "class": "tarjeta " + v.formato }, [
+        portada,
+        el("b", { text: v.titulo }),
+        el("small", { text: (v.formato === "short" ? "Short" : "Largo") + " · " + cp.nombre + (v.creado ? " · " + fecha(v.creado) : "") })
+      ]);
+      t.addEventListener("click", function () { abrir(v); });
+      cont.appendChild(t);
+    });
+  }
+
+  function pintar() { pintarCarpetas(); pintarLista(); }
+
+  // --- Hoja con el vídeo
+  var actual = null;
+  function abrir(v) {
+    actual = v;
+    var cp = carpetaDe(v.carpeta);
+    var r = $("reproductor"); r.innerHTML = ""; r.className = "reproductor " + v.formato;
+    var vid = el("video", { src: v.video, controls: "", playsinline: "", autoplay: "", preload: "auto" });
+    if (v.miniatura) vid.setAttribute("poster", v.miniatura);
+    r.appendChild(vid);
+    $("h-titulo").textContent = v.titulo;
+    $("h-meta").textContent = cp.icono + " " + cp.nombre + " · " + (v.formato === "short" ? "Short 9:16" : "Largo 16:9") +
+      " · " + mmss(v.duracion) + (v.mb ? " · " + v.mb + " MB" : "");
+    $("h-descargar").href = v.video;
+    $("h-descargar").setAttribute("download", (v.slug || "video") + ".mp4");
+    $("h-desc").textContent = v.descripcion || "";
+    $("h-desc-g").hidden = !v.descripcion;
+    var ul = $("h-fuentes"); ul.innerHTML = "";
+    (v.fuentes || []).forEach(function (f) {
+      var m = f.match(/https?:\/\/\S+/);
+      var li = el("li");
+      if (m) {
+        var nombre = f.replace(m[0], "").replace(/[–-]\s*$/, "").trim() || m[0];
+        li.appendChild(el("a", { href: m[0], target: "_blank", rel: "noopener", text: nombre }));
+      } else li.textContent = f;
+      ul.appendChild(li);
+    });
+    $("h-fuentes-g").hidden = !(v.fuentes || []).length;
+    var hoja = $("hoja"); hoja.hidden = false; hoja.scrollTop = 0;
+    requestAnimationFrame(function () { hoja.classList.add("abierto"); $("velo").classList.add("abierto"); });
+    document.body.style.overflow = "hidden";
+  }
+  function cerrar() {
+    var hoja = $("hoja");
+    hoja.classList.remove("abierto"); $("velo").classList.remove("abierto");
+    var vid = hoja.querySelector("video"); if (vid) vid.pause();
+    document.body.style.overflow = "";
+    setTimeout(function () { if (!hoja.classList.contains("abierto")) { hoja.hidden = true; $("reproductor").innerHTML = ""; } }, 420);
+  }
+  $("cerrar").addEventListener("click", cerrar);
+  $("velo").addEventListener("click", cerrar);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrar(); });
+
+  function aviso(t) { var x = $("toast"); x.textContent = t; x.classList.add("si"); setTimeout(function () { x.classList.remove("si"); }, 1600); }
+  function copiar(t) {
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).catch(function () {
+      var a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select();
+      document.execCommand("copy"); a.remove();
+    }).then(function () { aviso("✓ Copiado"); });
+  }
+  $("h-copiar-t").addEventListener("click", function () {
+    if (!actual) return;
+    var t = actual.titulo; if (actual.formato === "short" && !/#shorts/i.test(t)) t += " #Shorts";
+    copiar(t);
+  });
+  $("h-copiar-d").addEventListener("click", function () {
+    if (!actual) return;
+    var f = (actual.fuentes || []).map(function (x) { return "- " + x; }).join("\n");
+    copiar((actual.descripcion || "") + (f ? "\n\nFuentes:\n" + f : "") + "\n\nVoz y animación generadas con IA.");
+  });
+
+  // --- Controles
+  Array.prototype.forEach.call(document.querySelectorAll(".segmentos button"), function (b) {
+    b.addEventListener("click", function () {
+      estado.formato = b.dataset.f;
+      Array.prototype.forEach.call(document.querySelectorAll(".segmentos button"), function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      pintarLista();
+    });
+  });
+  $("q").addEventListener("input", function (e) { estado.q = e.target.value; pintarLista(); });
+  window.addEventListener("scroll", function () { $("barra").classList.toggle("sombra", window.scrollY > 40); }, { passive: true });
+
+  function cargar() {
+    fetch("api/videos", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+      datos = d;
+      $("aviso").innerHTML = "";
+      if (d.aviso) $("aviso").appendChild(el("p", { "class": "aviso", text: d.aviso }));
+      pintar();
+    }).catch(function () {
+      $("aviso").innerHTML = "";
+      $("aviso").appendChild(el("p", { "class": "aviso", text: "No pude cargar la lista de vídeos. Vuelve a intentarlo en un momento." }));
+    });
+  }
+  cargar();
+  setInterval(function () { if ($("hoja").hidden) cargar(); }, 60000);
+})();
+</script>
+</body>
+</html>

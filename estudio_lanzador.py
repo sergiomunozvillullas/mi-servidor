@@ -1,7 +1,7 @@
 """Arranca el Estudio Ritmo (estudio/servidor.py) en su propio puerto y lo vigila.
 
 Se ve en https://<tu-web>/p/8200/ (cambia el puerto con la variable ESTUDIO_PUERTO).
-La primera vez se marca como privado (pide tu contraseña); puedes hacerlo público en el panel.
+Es privado (pide tu contraseña) salvo que lo hagas público con el candado del panel.
 """
 import os
 import socket
@@ -10,13 +10,11 @@ import sys
 import threading
 import time
 
-import almacen
 import comun
-import proxy
 
 PUERTO = int(os.environ.get("ESTUDIO_PUERTO", "8200"))
 SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estudio", "servidor.py")
-MARCA = os.path.join(comun.CONFIG, "estudio_privado_v2")
+ARCHIVO_PUBLICO = os.path.join(comun.CONFIG, "estudio_publico")
 
 
 def _escucha():
@@ -38,35 +36,28 @@ def _lanzar():
                          cwd=os.path.dirname(SCRIPT))
 
 
-def _configurar_privado():
-    """La primera vez deja el estudio privado. Se hace DESPUÉS de recuperar la carpeta de GitHub,
-    porque la recuperación sobrescribe los ajustes del panel."""
-    if os.path.exists(MARCA):
-        return
-    proxy.fijar_privado(PUERTO, True)
-    open(MARCA, "w").close()
+def es_privado():
+    """Privado salvo que lo hagas público desde el panel (crea el archivo ~/.servidor/estudio_publico)."""
+    return not os.path.exists(ARCHIVO_PUBLICO)
+
+
+def fijar_publico(publico):
+    os.makedirs(comun.CONFIG, exist_ok=True)
+    if publico:
+        open(ARCHIVO_PUBLICO, "w").close()
+    elif os.path.exists(ARCHIVO_PUBLICO):
+        os.remove(ARCHIVO_PUBLICO)
 
 
 def _vigilar():
-    inicio = time.time()
-    configurado = False
+    time.sleep(3)
     while True:
-        if not configurado:
-            e = almacen.leer_estado()
-            # esperar a que termine la recuperación (o a que se sepa que no la habrá)
-            if e.get("restaurado") or e.get("ultimo_error") or "desactivado" in e.get("mensaje", "") \
-                    or time.time() - inicio > 300:
-                try:
-                    _configurar_privado()
-                    configurado = True
-                except OSError as ex:
-                    print(f"[estudio] no se pudo marcar como privado: {ex}", flush=True)
         try:
             if not _escucha():
                 _lanzar()
         except Exception as e:  # nunca tumbar el servidor principal
             print(f"[estudio] no se pudo arrancar: {e}", flush=True)
-        time.sleep(30 if configurado else 3)
+        time.sleep(30)
 
 
 def arrancar():

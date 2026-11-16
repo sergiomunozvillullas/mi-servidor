@@ -45,7 +45,7 @@ Probar en tu PC sin TikTok: `pip install -r videoclip/requirements.txt` y
 ## 🎹 Estudio Ritmo (`/p/8200/`)
 
 Estudio de música en el navegador que arranca solo en su propio puerto (8200) junto al servidor.
-Se abre desde el panel o en `https://<tu-web>/p/8200/` (la primera vez queda **privado** con tu contraseña;
+Se abre desde el panel o en `https://<tu-web>/p/8200/` (es **privado** con tu contraseña;
 puedes hacerlo público con el candado del panel).
 
 - **Secuenciador de canales**: bombo, caja, palmas, charles, tom, cencerro y sintes (bajo, lead, pluck, pad,

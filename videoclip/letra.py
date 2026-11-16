@@ -47,6 +47,34 @@ MODELO_TURBO = "large-v3-turbo"  # Whisper turbo (en faster-whisper ≥1.1): ~5x
 PISTA_ES = "Letra de una canción en español, con mayúsculas y comas."
 
 
+def separar_voz_rapido(ruta_audio):
+    """Demucs dentro de este mismo programa (sin arrancar otro ni necesitar ffmpeg del sistema).
+    Devuelve la voz sola como audio de 16 kHz mono (lista para Whisper), o None si falla."""
+    try:
+        import librosa
+        import numpy as np
+        import torch
+        from demucs.apply import apply_model
+        from demucs.pretrained import get_model
+        torch.set_num_threads(os.cpu_count() or 4)
+        m = get_model(MODELO_VOZ)
+        m.eval()
+        wav, _ = librosa.load(ruta_audio, sr=m.samplerate, mono=False)
+        if wav.ndim == 1:
+            wav = np.stack([wav, wav])
+        wav = wav[:2].astype(np.float32)
+        ref = wav.mean(0)
+        media, desv = float(ref.mean()), float(ref.std()) or 1.0
+        with torch.no_grad():
+            fuentes = apply_model(m, torch.from_numpy((wav - media) / desv)[None], device="cpu", shifts=0,
+                                  split=True, overlap=0.25, progress=False)[0]
+        voz = (fuentes[m.sources.index("vocals")] * desv + media).mean(0).numpy()
+        return librosa.resample(voz, orig_sr=m.samplerate, target_sr=16000)
+    except Exception as e:  # noqa: BLE001
+        print(f"[letra] Demucs rápido no pudo ({e}); pruebo el normal.", flush=True)
+        return None
+
+
 def separar_voz(ruta_audio, carpeta):
     """Devuelve la ruta de la voz sola, o None si Demucs no está o falla."""
     for modelo in (MODELO_VOZ, "htdemucs_ft"):
@@ -91,18 +119,39 @@ def transcribir(ruta_audio, idioma="es", modelo="large-v3", pista=None, usar_dem
     from faster_whisper import WhisperModel
     import librosa
 
+    import threading
+    if modelo in ("large-v3", "large"):  # lo de antes: ahora se usa la versión turbo
+        modelo = MODELO_TURBO
+    cargado = {}
+
+    def cargar():  # Whisper se carga a la vez que Demucs separa la voz (así no se espera dos veces)
+        try:
+            cargado["m"] = WhisperModel(modelo, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
+        except Exception as e:  # noqa: BLE001
+            cargado["error"] = e
+
+    hilo = threading.Thread(target=cargar, daemon=True)
+    hilo.start()
     with tempfile.TemporaryDirectory() as tmp:
+        audio = None
+        voz_sola = None
         if usar_demucs:
             progreso.informar(18, "Separando tu voz de la música…", forzar=True)
-        voz_sola = separar_voz(ruta_audio, tmp) if usar_demucs else None
+            audio = separar_voz_rapido(ruta_audio)
+            if audio is None:
+                voz_sola = separar_voz(ruta_audio, tmp)
         progreso.informar(34, "Preparando el oído (cargando Whisper)…", forzar=True)
         print(f"[letra] Transcribiendo con Whisper ({modelo})…", flush=True)
-        if modelo in ("large-v3", "large"):  # lo de antes: ahora se usa la versión turbo
-            modelo = MODELO_TURBO
-        m = WhisperModel(modelo, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
-        # El audio se carga aquí (16 kHz mono) y se le pasa ya decodificado: así no dependemos del
-        # lector de audio de faster-whisper (PyAV), que cambia entre versiones.
-        audio = librosa.load(voz_sola or ruta_audio, sr=16000, mono=True)[0]
+        hilo.join()
+        if "error" in cargado:
+            raise cargado["error"]
+        m = cargado["m"]
+        # El audio se pasa ya decodificado (16 kHz mono): así no dependemos del lector de audio de
+        # faster-whisper (PyAV), que cambia entre versiones.
+        separada = audio is not None or voz_sola is not None
+        if audio is None:
+            audio = librosa.load(voz_sola or ruta_audio, sr=16000, mono=True)[0]
+        voz_sola = voz_sola or (ruta_audio if separada else None)
         palabras, cortes = _pasada(m, audio, idioma, pista, True, (38, 50 if voz_sola else 54))
         dur = len(audio) / 16000
         if voz_sola and len(palabras) < dur * 0.6:

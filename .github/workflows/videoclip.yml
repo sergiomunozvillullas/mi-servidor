@@ -118,11 +118,10 @@ jobs:
           IA: ${{ steps.cuales.outputs.ia }}
           FUENTES_OK: ${{ steps.fuentes.outputs.cache-hit }}
         run: |
-          # apt solo si hace falta: tipografías la primera vez y ffmpeg del sistema para separar la voz
+          # apt solo la primera vez (tipografías); ffmpeg viene con imageio-ffmpeg y Demucs va dentro de Python
           (
             paquetes=""
             [ "$FUENTES_OK" != "true" ] && paquetes="fonts-montserrat fonts-ebgaramond fonts-inter fonts-comic-neue fonts-liberation fonts-dejavu"
-            [ "$VOZ" = "true" ] && paquetes="$paquetes ffmpeg"
             if [ -n "$paquetes" ]; then
               sudo apt-get update -qq
               for f in $paquetes; do sudo apt-get install -y -qq --no-install-recommends $f || true; done

@@ -21,4 +21,4 @@
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,
-  los pulpos tienen tres corazones.
+  los pulpos tienen tres corazones, los flamencos no nacen rosas, un rayo es 5 veces más caliente que el Sol.

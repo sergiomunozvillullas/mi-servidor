@@ -383,7 +383,7 @@ def zona_util(sb):
         c = (x0 + x1) / 2
         x0, x1 = max(0, c - 380), min(1280, c + 380)
     hay_titulo = any(sc.get("title") for sc in sb["scenes"])
-    y0, y1 = (10 if hay_titulo else 150), 625
+    y0, y1 = (10 if hay_titulo else 150), 660
     return {"x": round(x0), "y": y0, "w": round(x1 - x0), "h": y1 - y0}
 
 

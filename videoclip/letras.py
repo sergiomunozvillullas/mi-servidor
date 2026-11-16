@@ -1397,7 +1397,7 @@ class App(Base):
     Cada frase cambia de escena; las tarjetas están inclinadas en perspectiva y entran con un pequeño rebote."""
     con_titulo = False
     ROSA, MORADO = (255, 92, 170), (186, 84, 230)
-    ESCENAS = ["tarjeta", "grande", "chat", "tarjeta", "portada", "grande", "chat"]
+    ESCENAS = ["tarjeta", "golpe", "chat", "vinilo", "grande", "pila", "notificacion", "tarjeta", "portada", "golpe"]
 
     def __init__(self, lineas, portada=None, artista="", **op):
         super().__init__(lineas, **op)
@@ -1653,13 +1653,13 @@ class App(Base):
 
     # --- todo junto -------------------------------------------------------------------------
 
-    def dibujar(self, img, t, golpe):
+    def _dibujar_base(self, img, t, golpe):
         img = img.convert("RGBA")
         self._dur = getattr(self, "_dur", None) or (self.lineas[-1].fin + 2 if self.lineas else 10)
         primero = self.lineas[0].inicio if self.lineas else 1e9
         if t < primero - 0.4:
             self._intro(img, t, golpe, primero - 0.4)
-            return img.convert("RGB")
+            return img
         k = linea_activa(self.lineas, t, antes=0.4, despues=0.5)
         if k is None:  # entre frases o al final: el reproductor
             ult = self.lineas[-1].fin if self.lineas else 0
@@ -1669,7 +1669,7 @@ class App(Base):
             pegar_3d(img, self._reproductor(min(1.0, t / self._dur), grande), W / 2, H * 0.45,
                      0.12 + 0.04 * math.sin(t), -0.25 + 0.5 * (1 - e) + 0.05 * math.sin(t * 0.6), 0.03,
                      (1.05 + 0.2 * e) * (1 + 0.02 * golpe), a)
-            return img.convert("RGB")
+            return img
         l = self.lineas[k]
         sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
         fin = min(sig - 0.08, l.fin + 0.5)
@@ -1679,7 +1679,208 @@ class App(Base):
         getattr(self, "_esc_" + escena)(img, l, t, golpe, local, salida)
         if escena == "tarjeta" and local < 0.12:  # destello blanco al entrar la tarjeta
             img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - local / 0.12)))))
-        return img.convert("RGB")
+        return img
+
+
+    # --- escenas nuevas (más enganche visual) ------------------------------------------------
+
+    def _vinilo(self):
+        if "vinilo" not in self._cache:
+            tam = 760
+            v = Image.new("RGBA", (tam, tam))
+            d = ImageDraw.Draw(v)
+            d.ellipse((0, 0, tam - 1, tam - 1), fill=(14, 14, 16, 255))
+            for r in range(tam // 2 - 10, 150, -9):  # surcos
+                c = 26 + (r % 3) * 6
+                d.ellipse((tam / 2 - r, tam / 2 - r, tam / 2 + r, tam / 2 + r), outline=(c, c, c + 4, 255), width=2)
+            d.pieslice((20, 20, tam - 20, tam - 20), 200, 235, fill=(70, 70, 80, 120))  # reflejo
+            m = Image.new("L", (300, 300))
+            ImageDraw.Draw(m).ellipse((0, 0, 299, 299), fill=255)
+            v.paste(self.portada.resize((300, 300)), (tam // 2 - 150, tam // 2 - 150), m)
+            d.ellipse((tam / 2 - 12, tam / 2 - 12, tam / 2 + 12, tam / 2 + 12), fill=(10, 10, 12, 255))
+            self._cache["vinilo"] = v
+        return self._cache["vinilo"]
+
+    def _esc_vinilo(self, img, l, t, golpe, local, salida):
+        e, a = self._entrada(local, 0.5)
+        disco = self._vinilo().rotate(-t * 160, Image.BILINEAR)
+        pegar_3d(img, self._np(disco), W / 2 + 120 * (1 - e), H * 0.36, 0.55 + 0.05 * math.sin(t), -0.2 + 0.4 * (1 - e),
+                 0, (0.9 + 0.1 * e) * (1 + 0.04 * golpe), a * (1 - salida))
+        self._texto_abajo(img, l, t, salida, H * 0.64)
+
+    def _texto_abajo(self, img, l, t, salida, y):
+        d = ImageDraw.Draw(img)
+        f = fuente("negra", 96)
+        visibles = [p for p in l.palabras if t >= p.inicio - 0.05]
+        if not visibles:
+            return
+        filas = partir([self.tx(p) for p in visibles], f, 920)
+        for fi in filas[-2:]:
+            x = (W - ancho_fila(fi, f)) / 2
+            for j, tx, w in fi:
+                ultima = j == len(visibles) - 1 and fi is filas[-1]
+                d.text((x, y), tx, font=f, anchor="lm", fill=(*(self.ROSA if ultima else (255, 255, 255)),
+                                                                int(255 * (1 - salida))))
+                x += w + f.getlength(" ")
+            y += 104
+
+    def _notificacion(self, texto):
+        clave = ("n", texto)
+        if clave not in self._cache:
+            f, fp = fuente("seminegrita", 54), fuente("negra", 42)
+            filas = partir(texto.split(), f, 720)[:3]
+            w, h, pad, radio = 940, 150 + 64 * len(filas), 40, 44
+            capa = Image.new("RGBA", (w + 2 * pad, h + 2 * pad))
+            capa.paste((0, 0, 0, 255), (0, 0), self._sombra(w, h, radio, pad, blur=20, fuerza=140))
+            caja = Image.new("RGBA", (w, h), (52, 50, 60, 245))
+            d = ImageDraw.Draw(caja)
+            caja.paste(self.portada.resize((96, 96)), (34, 34))
+            d.text((150, 50), self.cancion.upper(), font=fp, anchor="lm", fill=(235, 235, 240, 255))
+            d.text((w - 40, 50), "ahora", font=fuente("normal", 34), anchor="rm", fill=(170, 170, 180, 255))
+            y = 112
+            for fi in filas:
+                d.text((150, y), " ".join(tx for _, tx, _ in fi), font=f, anchor="lm", fill=(255, 255, 255, 255))
+                y += 64
+            m = Image.new("L", (w, h))
+            ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), radio, fill=255)
+            capa.paste(caja, (pad, pad), m)
+            self._cache[clave] = self._np(capa)
+        return self._cache[clave]
+
+    def _esc_notificacion(self, img, l, t, golpe, local, salida):
+        """Notificaciones que caen desde arriba y se apilan (la nueva empuja a las anteriores)."""
+        k = self.lineas.index(l)
+        previas = [self.lineas[j] for j in range(max(0, k - 2), k)]
+        e = rebote(local / 0.45)
+        y = H * 0.22 - 260 * (1 - e)
+        for n, pl in enumerate(reversed(previas)):  # las de antes, más abajo y más pequeñas
+            esc = 0.92 - 0.06 * n
+            pegar_3d(img, self._notificacion(self.tx(pl)), W / 2, H * 0.22 + (n + 1) * 250 * (0.4 + 0.6 * e),
+                     0.25, 0, 0, esc, (0.75 - 0.25 * n) * (1 - salida))
+        pegar_3d(img, self._notificacion(self.tx(l)), W / 2, y, 0.25 + 0.3 * (1 - e), 0, 0.02 * math.sin(t),
+                 1.0 + 0.03 * golpe, _lim(local / 0.15) * (1 - salida))
+
+    def _tarjetita(self, palabra, n):
+        clave = ("w", palabra, n % 3)
+        if clave not in self._cache:
+            f = fuente("negra", 92)
+            fondo, tinta = [((255, 92, 170), (255, 255, 255)), ((190, 90, 240), (255, 255, 255)),
+                            ((250, 250, 252), (30, 20, 40))][n % 3]
+            w, h, pad = int(f.getlength(palabra) + 80), 150, 34
+            capa = Image.new("RGBA", (w + 2 * pad, h + 2 * pad))
+            capa.paste((0, 0, 0, 255), (0, 0), self._sombra(w, h, 34, pad, blur=16, fuerza=130))
+            caja = Image.new("RGBA", (w, h), (*fondo, 255))
+            ImageDraw.Draw(caja).text((40, h / 2 + 4), palabra, font=f, anchor="lm", fill=(*tinta, 255))
+            m = Image.new("L", (w, h))
+            ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 34, fill=255)
+            capa.paste(caja, (pad, pad), m)
+            self._cache[clave] = self._np(capa)
+        return self._cache[clave]
+
+    def _esc_pila(self, img, l, t, golpe, local, salida):
+        """Cada palabra es una tarjetita de color que vuela desde la cámara y se amontona."""
+        r = random.Random(hash(l.texto) & 0xFFFF)
+        x, y, fila_h = 90, H * 0.3, 190
+        for j, p in enumerate(l.palabras):
+            capa = self._tarjetita(self.tx(p), j)
+            w = capa.shape[1] - 68
+            if x + w > W - 90:
+                x, y = 90, y + fila_h
+            giro = r.uniform(-0.12, 0.12)
+            if t >= p.inicio - 0.08:
+                e = rebote((t - (p.inicio - 0.08)) / 0.3)
+                pegar_3d(img, capa, x + w / 2, y + 60 * (1 - e), 0.6 * (1 - e), r.uniform(-1, 1) * (1 - e), giro,
+                         (2.2 - 1.2 * e) * (1 + 0.04 * golpe), _lim(e * 2) * (1 - salida))
+            x += w + 26
+
+    def _esc_golpe(self, img, l, t, golpe, local, salida):
+        """Palabras gigantes que golpean la pantalla (una cada vez), alternando blanco y rosa."""
+        actual, n = None, 0
+        for j, p in enumerate(l.palabras):
+            if t >= p.inicio - 0.04:
+                actual, n = p, j
+        if actual is None:
+            return
+        e = _lim((t - (actual.inicio - 0.04)) / 0.12)
+        tx = self.tx(actual).upper()
+        f = fuente("negra", 300)
+        while f.getlength(tx) * 0.8 > W - 80 and f.size > 120:
+            f = fuente("negra", f.size - 20)
+        capa = Image.new("RGBA", (int(f.getlength(tx)) + 20, int(f.size * 1.3)))
+        color = (255, 255, 255) if n % 2 == 0 else self.ROSA
+        ImageDraw.Draw(capa).text((10, f.size * 1.05), tx, font=f, anchor="ls", fill=(*color, 255))
+        esc = 1.7 - 0.7 * suave(e)
+        capa = capa.resize((max(1, int(capa.width * 0.8 * esc)), max(1, int(capa.height * esc))), Image.BILINEAR)
+        if e < 1:
+            capa = capa.filter(ImageFilter.GaussianBlur(8 * (1 - e)))
+        a = int(255 * _lim(e * 3) * (1 - salida))
+        if a < 255:
+            capa.putalpha(capa.getchannel("A").point(lambda v, a=a: v * a // 255))
+        img.alpha_composite(capa, (int(W / 2 - capa.width / 2), int(H * 0.45 - capa.height / 2)))
+        if e < 0.35:  # fogonazo de color en cada palabra
+            img.alpha_composite(Image.new("RGBA", (W, H), (*color, int(70 * (1 - e / 0.35)))))
+
+    # --- capa de efectos encima de todo ------------------------------------------------------
+
+    def _particulas(self, img, t, golpe, chat):
+        if not hasattr(self, "_parts"):
+            self._parts, self._t_ant = [], t
+        dt = max(0.0, min(0.1, t - self._t_ant))
+        self._t_ant = t
+        r = self.rng
+        if chat and r.random() < 0.5:  # corazones que suben en el chat
+            self._parts.append([W / 2 + r.uniform(-300, 300), H * 0.56, r.uniform(-30, 30), r.uniform(-260, -160),
+                                1.0, "c", r.uniform(26, 46)])
+        if golpe > 0.75:  # chispas en los golpes fuertes
+            for _ in range(5):
+                self._parts.append([r.uniform(0, W), r.uniform(H * 0.2, H * 0.8), r.uniform(-90, 90),
+                                    r.uniform(-140, 40), 1.0, "e", r.uniform(5, 10)])
+        d = ImageDraw.Draw(img)
+        vivas = []
+        for p in self._parts:
+            p[0] += p[2] * dt
+            p[1] += p[3] * dt
+            p[4] -= dt * (0.7 if p[5] == "c" else 1.6)
+            if p[4] <= 0:
+                continue
+            vivas.append(p)
+            a = int(255 * min(1.0, p[4] * 1.5))
+            x, y, s = p[0], p[1], p[6]
+            if p[5] == "c":
+                d.ellipse((x - s, y - s * 0.7, x, y + s * 0.3), fill=(*self.ROSA, a))
+                d.ellipse((x, y - s * 0.7, x + s, y + s * 0.3), fill=(*self.ROSA, a))
+                d.polygon([(x - s, y - s * 0.1), (x + s, y - s * 0.1), (x, y + s)], fill=(*self.ROSA, a))
+            else:
+                d.line((x - s, y, x + s, y), fill=(255, 240, 255, a), width=3)
+                d.line((x, y - s, x, y + s), fill=(255, 240, 255, a), width=3)
+        self._parts = vivas[-160:]
+
+    def _efectos(self, img, t, golpe):
+        """Zoom de cámara al ritmo, colores separados (RGB) y cortes de «glitch» en los golpes fuertes."""
+        import numpy as np
+        z = 1 + 0.045 * golpe
+        if z > 1.005:
+            cw, ch = W / z, H / z
+            img = img.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        if golpe > 0.8:
+            a = np.asarray(img).copy()
+            k = int(7 * golpe)
+            a[..., 0] = np.roll(a[..., 0], k, axis=1)
+            a[..., 2] = np.roll(a[..., 2], -k, axis=1)
+            if golpe > 0.85:
+                r = random.Random(int(t * 30))
+                for _ in range(3):
+                    y0 = r.randrange(0, H - 80)
+                    alto = r.randrange(16, 70)
+                    a[y0:y0 + alto] = np.roll(a[y0:y0 + alto], r.randrange(-60, 60), axis=1)
+            img = Image.fromarray(a)
+        return img
+
+    def dibujar(self, img, t, golpe):
+        img = self._dibujar_base(img, t, golpe)
+        k = linea_activa(self.lineas, t, antes=0.4, despues=0.5) if self.lineas else None
+        self._particulas(img, t, golpe, k is not None and self.plan[k] == "chat")
+        return self._efectos(img.convert("RGB"), t, golpe)
 
 
 class Mezcla(Base):

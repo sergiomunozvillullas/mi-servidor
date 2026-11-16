@@ -110,7 +110,7 @@ class Lago(Escena):
         base.alpha_composite(_silueta(cerca, self.monte[1]))
         self.base = base.convert("RGB")
         self.luciernagas = [[self.rng.uniform(0, W), self.rng.uniform(hz - 400, hz - 40), self.rng.uniform(0, 6.28)]
-                            for _ in range(26)]
+                            for _ in range(14)]
         n = H - hz
         self.filas_src = (hz - 1 - np.arange(n)).clip(0, H - 1)
         self.profundidad = np.linspace(0, 1, n)
@@ -942,20 +942,55 @@ class AppFondo(Escena):
     nombre = "app"
     acento = (255, 92, 170)
     modos = ["app"]
+    BARRAS = 28
 
     def __init__(self, semilla=0, analisis=None):
         super().__init__(semilla, analisis)
         yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32)
         self.yy, self.xx = yy, xx
         self.base = np.full((H // 4, W // 4, 3), (14, 12, 18), np.float32)
+        # motas de luz (bokeh) que suben despacio
+        self.motas = [[self.rng.uniform(0, W / 4), self.rng.uniform(0, H / 4), self.rng.uniform(2, 7),
+                       self.rng.uniform(4, 14), self.rng.choice(((255, 92, 170), (170, 90, 255), (255, 170, 220)))]
+                      for _ in range(14)]
+        self.barras = np.zeros(self.BARRAS, np.float32)
+        self.fases = self.nrng.uniform(0, 6.28, self.BARRAS)
+        self.t_ant = 0.0
 
     def fotograma(self, i, t, golpe):
+        dt = max(0.0, min(0.1, t - self.t_ant)) if i else 1 / 30
+        self.t_ant = t
+        e = float(self.a.energia[i]) if self.a is not None else 0.5
         cx = W / 8 + 60 * math.sin(t * 0.3)
         cy = H / 8 + 90 * math.cos(t * 0.23)
         d = ((self.xx - cx) ** 2 + (self.yy - cy) ** 2) / (W / 4) ** 2
-        brillo = np.exp(-d * 3.5)[..., None] * (0.55 + 0.25 * golpe)
-        img = self.base + brillo * np.array([70, 26, 80], np.float32)
-        return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+        brillo = np.exp(-d * 3.5)[..., None] * (0.55 + 0.35 * golpe)
+        img = Image.fromarray(np.clip(self.base + brillo * np.array([70, 26, 80], np.float32), 0, 255).astype(np.uint8))
+        dr = ImageDraw.Draw(img, "RGBA")
+        for m in self.motas:
+            m[1] -= m[3] * dt * (1 + 2 * e)
+            m[0] += math.sin(t + m[3]) * 0.2
+            if m[1] < -10:
+                m[1] = H / 4 + 10
+            r = m[2] * (1 + 0.3 * golpe)
+            dr.ellipse((m[0] - r, m[1] - r, m[0] + r, m[1] + r), fill=(*m[4], int(26 + 40 * golpe)))
+        img = img.resize((W, H), Image.BILINEAR)
+        dr = ImageDraw.Draw(img, "RGBA")
+        # ecualizador que salta con la música (abajo)
+        objetivo = np.clip((0.25 + 0.75 * e) * (0.45 + 0.55 * np.abs(np.sin(t * 7 + self.fases)))
+                           + golpe * 0.5 * self.nrng.uniform(0.4, 1.0, self.BARRAS), 0, 1)
+        self.barras = np.maximum(objetivo, self.barras - dt * 2.2)
+        ancho = W / self.BARRAS
+        for k, v in enumerate(self.barras):
+            alto = 20 + 150 * v
+            x = k * ancho + ancho * 0.18
+            col = (255, 92, 170) if k % 2 else (186, 84, 230)
+            dr.rounded_rectangle((x, H - 40 - alto, x + ancho * 0.64, H - 40), 8, fill=(*col, 120))
+        # barra de progreso arriba (como en las historias)
+        dur = self.a.duracion if self.a is not None else 30
+        dr.rounded_rectangle((40, 40, W - 40, 48), 4, fill=(255, 255, 255, 60))
+        dr.rounded_rectangle((40, 40, 40 + (W - 80) * min(1.0, t / max(1, dur)), 48), 4, fill=(255, 255, 255, 230))
+        return img
 
 
 JUEGOS = ["carrera", "corredor", "plataformas", "naves", "gemas"]

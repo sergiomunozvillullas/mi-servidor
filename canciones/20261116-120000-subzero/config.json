@@ -31,5 +31,6 @@
  "publicar": true,
  "modo": "directo",
  "privacidad": "PUBLIC_TO_EVERYONE",
- "solo_letra": true
+ "solo_letra": false,
+ "reusar_letra": true
 }

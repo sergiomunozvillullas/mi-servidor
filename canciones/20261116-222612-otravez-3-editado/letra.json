@@ -1,0 +1,326 @@
+[
+ [
+  {
+   "texto": "Para",
+   "inicio": 0.0,
+   "fin": 0.58
+  },
+  {
+   "texto": "terminar",
+   "inicio": 0.58,
+   "fin": 0.92
+  },
+  {
+   "texto": "volviendo",
+   "inicio": 0.92,
+   "fin": 1.5
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 1.5,
+   "fin": 1.66
+  },
+  {
+   "texto": "caer",
+   "inicio": 1.66,
+   "fin": 2.0
+  },
+  {
+   "texto": "otra",
+   "inicio": 2.0,
+   "fin": 2.44
+  },
+  {
+   "texto": "vez,",
+   "inicio": 2.44,
+   "fin": 2.92
+  },
+  {
+   "texto": "otra",
+   "inicio": 3.1,
+   "fin": 3.6
+  },
+  {
+   "texto": "vez,",
+   "inicio": 3.6,
+   "fin": 4.36
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 4.4,
+   "fin": 4.98
+  },
+  {
+   "texto": "vez,",
+   "inicio": 4.98,
+   "fin": 5.66
+  },
+  {
+   "texto": "otra",
+   "inicio": 5.66,
+   "fin": 6.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 6.22,
+   "fin": 7.02
+  },
+  {
+   "texto": "otra",
+   "inicio": 7.02,
+   "fin": 7.46
+  },
+  {
+   "texto": "vez,",
+   "inicio": 7.46,
+   "fin": 8.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 8.24,
+   "fin": 8.68
+  },
+  {
+   "texto": "vez,",
+   "inicio": 8.68,
+   "fin": 9.44
+  },
+  {
+   "texto": "otra",
+   "inicio": 9.48,
+   "fin": 9.96
+  },
+  {
+   "texto": "vez,",
+   "inicio": 9.96,
+   "fin": 10.76
+  },
+  {
+   "texto": "otra",
+   "inicio": 10.76,
+   "fin": 11.22
+  },
+  {
+   "texto": "otra",
+   "inicio": 11.22,
+   "fin": 13.36
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 13.36,
+   "fin": 13.9
+  },
+  {
+   "texto": "vez,",
+   "inicio": 13.9,
+   "fin": 14.4
+  },
+  {
+   "texto": "otra",
+   "inicio": 14.42,
+   "fin": 15.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 15.14,
+   "fin": 15.24
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 15.24,
+   "fin": 15.24
+  },
+  {
+   "texto": "vez,",
+   "inicio": 15.24,
+   "fin": 15.76
+  },
+  {
+   "texto": "otra",
+   "inicio": 15.76,
+   "fin": 16.42
+  },
+  {
+   "texto": "vez,",
+   "inicio": 16.42,
+   "fin": 17.0
+  },
+  {
+   "texto": "otra",
+   "inicio": 17.02,
+   "fin": 17.74
+  },
+  {
+   "texto": "vez,",
+   "inicio": 17.74,
+   "fin": 18.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 18.22,
+   "fin": 18.9
+  },
+  {
+   "texto": "vez,",
+   "inicio": 18.9,
+   "fin": 19.42
+  },
+  {
+   "texto": "otra",
+   "inicio": 19.44,
+   "fin": 20.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 20.22,
+   "fin": 20.22
+  },
+  {
+   "texto": "otra",
+   "inicio": 20.22,
+   "fin": 20.22
+  },
+  {
+   "texto": "vez",
+   "inicio": 20.22,
+   "fin": 20.72
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 20.72,
+   "fin": 20.77
+  },
+  {
+   "texto": "vez,",
+   "inicio": 20.77,
+   "fin": 20.82
+  },
+  {
+   "texto": "otra",
+   "inicio": 20.82,
+   "fin": 20.87
+  },
+  {
+   "texto": "vez,",
+   "inicio": 20.87,
+   "fin": 20.92
+  },
+  {
+   "texto": "otra",
+   "inicio": 20.92,
+   "fin": 20.97
+  },
+  {
+   "texto": "vez",
+   "inicio": 20.97,
+   "fin": 21.02
+  }
+ ],
+ [
+  {
+   "texto": "antes",
+   "inicio": 20.72,
+   "fin": 21.12
+  },
+  {
+   "texto": "hablabamos",
+   "inicio": 21.12,
+   "fin": 21.52
+  },
+  {
+   "texto": "de",
+   "inicio": 21.52,
+   "fin": 21.92
+  },
+  {
+   "texto": "todo",
+   "inicio": 21.92,
+   "fin": 22.32
+  },
+  {
+   "texto": "hasta",
+   "inicio": 22.32,
+   "fin": 22.72
+  },
+  {
+   "texto": "la",
+   "inicio": 22.72,
+   "fin": 23.12
+  }
+ ],
+ [
+  {
+   "texto": "madrugada",
+   "inicio": 23.12,
+   "fin": 23.52
+  }
+ ],
+ [
+  {
+   "texto": "ahora",
+   "inicio": 23.52,
+   "fin": 23.92
+  },
+  {
+   "texto": "tengo",
+   "inicio": 23.92,
+   "fin": 24.32
+  },
+  {
+   "texto": "mil",
+   "inicio": 24.32,
+   "fin": 24.72
+  },
+  {
+   "texto": "cosas",
+   "inicio": 24.72,
+   "fin": 25.12
+  },
+  {
+   "texto": "y",
+   "inicio": 25.12,
+   "fin": 25.52
+  },
+  {
+   "texto": "ya",
+   "inicio": 25.52,
+   "fin": 25.92
+  },
+  {
+   "texto": "no",
+   "inicio": 25.92,
+   "fin": 26.32
+  },
+  {
+   "texto": "te",
+   "inicio": 26.32,
+   "fin": 26.72
+  }
+ ],
+ [
+  {
+   "texto": "cuento",
+   "inicio": 26.72,
+   "fin": 27.12
+  },
+  {
+   "texto": "nada",
+   "inicio": 27.12,
+   "fin": 27.52
+  }
+ ]
+]

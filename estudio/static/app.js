@@ -72,7 +72,7 @@ function proyectoDemo() {
   for (let b = 4; b < 16; b += 2) clips.push({ t: 1, b, p: p2.id });
   clips.push({ t: 1, b: 0, p: p2.id }, { t: 1, b: 2, p: p2.id });
   return {
-    version: 1, nombre: 'Mi canción', bpm: 124, swing: 0,
+    version: 1, nombre: 'Mi canción', bpm: 124, swing: 0, melodia: melodiaDemo(),
     canales: Object.values(ch), patrones: [p1, p2],
     playlist: { compases: 16, clips },
     mixer: mixerInicial(['Bombo', 'Palmas', 'Charles', 'Bajo', 'Pluck', 'Pad', 'Pista 7', 'Pista 8'], { 6: { rev: 0.45 }, 5: { eco: 0.3, rev: 0.2 } }),
@@ -111,6 +111,8 @@ function normalizar(p) {
   p.bpm = clamp(+p.bpm || 128, 40, 240); p.swing = clamp(+p.swing || 0, 0, 60);
   p.canales.forEach(c => { c.p ||= {}; c.ins = clamp(c.ins | 0, 0, NUM_INSERTS); c.raiz ??= 60; });
   p.patrones.forEach(pt => { pt.pasos ||= {}; pt.notas ||= {}; pt.len ||= 16; });
+  p.melodia = Object.assign(melodiaInicial(), p.melodia || {});
+  p.melodia.synth = Object.assign({}, PRESETS_MEL.Piano, p.melodia.synth || {});
   return p;
 }
 
@@ -175,6 +177,16 @@ function nodoCanal(g, ch) {
   return n;
 }
 
+function nodoMelodia(g) {
+  if (!g.mel) {
+    const c = g.c, n = { vol: c.createGain(), eco: c.createGain(), rev: c.createGain() };
+    n.vol.connect(g.ins[0].entrada); n.vol.connect(n.eco).connect(g.eco.entrada); n.vol.connect(n.rev).connect(g.rev.entrada);
+    g.mel = n;
+  }
+  return g.mel;
+}
+function tocarMelodia(g, t, nota, dur, vel = 0.8) { tocarSynth(g, { p: P.melodia.synth }, nodoMelodia(g).vol, t, nota, dur, vel); }
+
 function aplicarMezcla(g) {
   if (!g || !P) return;
   const t = g.c.currentTime, offline = typeof OfflineAudioContext !== 'undefined' && g.c instanceof OfflineAudioContext;
@@ -187,6 +199,8 @@ function aplicarMezcla(g) {
     fija(s.vol.gain, x.mute ? 0 : x.vol * x.vol * 1.4); fija(s.pan.pan, x.pan);
     fija(s.low.gain, x.low); fija(s.high.gain, x.high); fija(s.eco.gain, x.eco); fija(s.rev.gain, x.rev * 0.8);
   }
+  const mel = P.melodia, nm = nodoMelodia(g);
+  fija(nm.vol.gain, mel.synth.vol * mel.synth.vol); fija(nm.eco.gain, mel.synth.eco); fija(nm.rev.gain, mel.synth.rev * 0.8);
   const haySolo = P.canales.some(c => c.solo);
   for (const ch of P.canales) {
     const n = nodoCanal(g, ch);
@@ -273,12 +287,23 @@ function tocarSynth(g, ch, salida, t, nota, dur, vel) {
   amp.gain.linearRampToValueAtTime(vel * 0.32, t + att);
   amp.gain.setTargetAtTime(vel * 0.32 * sus, t + att, dec / 3);
   amp.gain.setTargetAtTime(0, fin, rel / 4);
-  const voces = (p.det || 0) > 0 ? [-1, 1] : [0];
+  const supersierra = p.onda === 'supersaw';
+  const voces = supersierra ? [-1, -0.4, 0, 0.4, 1] : (p.det || 0) > 0 ? [-1, 1] : [0];
+  let lfo = null;
+  if ((p.vib || 0) > 0) {
+    lfo = c.createOscillator(); const prof = c.createGain();
+    lfo.frequency.value = 5.5; prof.gain.setValueAtTime(0, t); prof.gain.linearRampToValueAtTime(p.vib, t + 0.25);
+    lfo.connect(prof); lfo.start(t); lfo.stop(fin + rel + 0.1); lfo = prof;
+  }
   voces.forEach(d => {
-    const o = c.createOscillator(); o.type = p.onda || 'sawtooth'; o.frequency.value = f; o.detune.value = d * (p.det || 0);
+    const o = c.createOscillator(); o.type = supersierra ? 'sawtooth' : (p.onda || 'sawtooth');
+    o.frequency.value = f; o.detune.value = d * Math.max(p.det || 0, supersierra ? 12 : 0);
+    if (lfo) lfo.connect(o.detune);
     o.connect(fil); o.start(t); o.stop(fin + rel + 0.1);
   });
-  fil.connect(amp).connect(salida);
+  const vg = voces.length > 2 ? 0.55 : 1;
+  if (vg !== 1) { const comp = c.createGain(); comp.gain.value = vg; fil.connect(comp).connect(amp); } else fil.connect(amp);
+  amp.connect(salida);
 }
 
 function tocarMuestra(g, ch, salida, t, nota, dur, vel) {
@@ -318,6 +343,13 @@ function pasosCancion() { return P.playlist.compases * 16; }
 
 function tocarPasoGlobal(g, paso, t, modoX, metro) {
   const dp = durPaso();
+  if (modoX === 'mel') {
+    const m = P.melodia, s = paso % m.len;
+    for (const n of m.notas) if (n.s === s) tocarMelodia(g, t, gradoAMidi(n.g), n.l * dp, n.v ?? 0.8);
+    if ($('#mel-ritmo').checked) { const pat = patActual(); tocarPasoPatron(g, pat, s % pat.len, t, dp); }
+    if (metro && s % 4 === 0) clicMetronomo(g, t, s % 16 === 0);
+    return s;
+  }
   if (modoX === 'pat') {
     const pat = patActual(), s = paso % pat.len;
     tocarPasoPatron(g, pat, s, t, dp);
@@ -343,8 +375,8 @@ function programar() {
   const dp = durPaso();
   while (reloj.siguiente < ctx.currentTime + 0.12) {
     const t = reloj.siguiente + desfaseSwing(reloj.paso);
-    const s = tocarPasoGlobal(G, reloj.paso, t, modo, $('#metro').checked);
-    reloj.cola.push({ s, t, modo });
+    const m = modoEfectivo(), s = tocarPasoGlobal(G, reloj.paso, t, m, $('#metro').checked);
+    reloj.cola.push({ s, t, modo: m });
     reloj.paso++; reloj.siguiente += dp;
   }
 }
@@ -362,33 +394,35 @@ async function play() {
   await asegurarAudio();
   if (reloj.sonando) return pausa();
   reloj.sonando = true; reloj.cola = [];
-  reloj.paso = modo === 'song' ? reloj.inicioCancion * 16 : 0;
+  reloj.paso = modoEfectivo() === 'song' ? reloj.inicioCancion * 16 : 0;
   reloj.siguiente = ctx.currentTime + 0.06;
   aplicarMezcla(G);
   programar();
   reloj.timer = setInterval(programar, 25);
-  $('#b-play').classList.add('on'); $('#b-play').textContent = '❚❚';
+  for (const b of ['#b-play', '#mel-play']) { $(b).classList.add('on'); $(b).textContent = '❚❚'; }
 }
 function pausa() {
   reloj.sonando = false; clearInterval(reloj.timer);
-  $('#b-play').classList.remove('on'); $('#b-play').textContent = '▶';
+  for (const b of ['#b-play', '#mel-play']) { $(b).classList.remove('on'); $(b).textContent = '▶'; }
+  marcarMel(-1);
 }
-function stop() { pausa(); reloj.cola = []; marcarPaso(-1); pintarCabeza(modo === 'song' ? reloj.inicioCancion * 16 : -1); $('#lcd').textContent = '1.1.1'; }
+function stop() { pausa(); reloj.cola = []; marcarPaso(-1); pintarCabeza(modoEfectivo() === 'song' ? reloj.inicioCancion * 16 : -1); $('#lcd').textContent = '1.1.1'; }
 
 /* ---------- Exportar WAV ---------- */
 async function exportarWav() {
   await asegurarAudio();
   const dp = durPaso();
-  const total = modo === 'song' ? pasosCancion() : patActual().len * 2;
+  const me = modoEfectivo();
+  const total = me === 'song' ? pasosCancion() : me === 'mel' ? P.melodia.len * 2 : patActual().len * 2;
   const sr = 44100, seg = total * dp + 2.5;
   aviso('Exportando…');
   const off = new OfflineAudioContext(2, Math.ceil(sr * seg), sr);
   const g = crearGrafo(off, false);
-  for (let i = 0; i < total; i++) tocarPasoGlobal(g, i, 0.02 + i * dp + desfaseSwing(i), modo, false);
+  for (let i = 0; i < total; i++) tocarPasoGlobal(g, i, 0.02 + i * dp + desfaseSwing(i), me, false);
   const buf = await off.startRendering();
   const blob = aWav(buf);
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob); a.download = (P.nombre || 'cancion') + '.wav';
+  a.href = URL.createObjectURL(blob); a.download = (P.nombre || 'cancion') + (me === 'mel' ? ' - melodia' : '') + '.wav';
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   aviso('WAV exportado ✔');
@@ -818,7 +852,7 @@ function abrirCanal(ch) {
     sub.appendChild(fi); cuerpo.appendChild(sub);
   } else {
     const ondas = document.createElement('select'); ondas.className = 'grande';
-    [['sawtooth', 'Onda: diente de sierra'], ['square', 'Onda: cuadrada'], ['triangle', 'Onda: triangular'], ['sine', 'Onda: senoidal']].forEach(([v, t]) => ondas.add(new Option(t, v)));
+    [['sawtooth', 'Onda: diente de sierra'], ['supersaw', 'Onda: supersierra (gorda)'], ['square', 'Onda: cuadrada'], ['triangle', 'Onda: triangular'], ['sine', 'Onda: senoidal']].forEach(([v, t]) => ondas.add(new Option(t, v)));
     ondas.value = p.onda || 'sawtooth'; ondas.onchange = () => { p.onda = ondas.value; prueba(); };
     cuerpo.appendChild(ondas);
     k('Octava', { min: -2, max: 2, valor: p.oct ?? 0, defecto: 0, bipolar: true, titulo: 'Octava', fmt: v => String(Math.round(v)), cambia: v => { p.oct = Math.round(v); prueba(); } });
@@ -847,7 +881,8 @@ document.addEventListener('keydown', async e => {
   if (e.target.matches('input:not([type=range]):not([type=checkbox]), select, textarea')) return;
   if (e.code === 'Space') { e.preventDefault(); if (e.target.blur) e.target.blur(); if (!e.repeat) play(); return; }
   if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
-  if (e.key === 'Escape') { if (!$('#ventana-piano').hidden) cerrarPiano(); else if (!$('#ventana-canal').hidden) cerrarVentanaCanal(); $('#ventana-abrir').hidden = true; return; }
+  if (e.key === 'Escape' && pestana === 'estudio') { if (!$('#ventana-piano').hidden) cerrarPiano(); else if (!$('#ventana-canal').hidden) cerrarVentanaCanal(); $('#ventana-abrir').hidden = true; return; }
+  if (pestana === 'mel') return teclaMelodia(e);
   const semi = TECLAS[e.key.toLowerCase()];
   if (semi === undefined) return;
   const ch = canalPorId(canalSel) || P.canales[0];
@@ -872,7 +907,8 @@ function animar() {
     while (reloj.cola.length && reloj.cola[0].t <= ahora) actual = reloj.cola.shift();
     if (actual) {
       ultimoPaso = actual.s;
-      if (actual.modo === 'pat') { marcarPaso(actual.s); PR.marca = actual.s; if (PR.ch) dibujarPiano(); pintarCabeza(-1); }
+      if (actual.modo === 'mel') marcarMel(actual.s);
+      else if (actual.modo === 'pat') { marcarPaso(actual.s); PR.marca = actual.s; if (PR.ch) dibujarPiano(); pintarCabeza(-1); }
       else { marcarPaso(-1); pintarCabeza(actual.s); }
       const c = Math.floor(actual.s / 16) + 1, tiempo = Math.floor((actual.s % 16) / 4) + 1, sub = (actual.s % 4) + 1;
       $('#lcd').textContent = `${c}.${tiempo}.${sub}`;
@@ -950,6 +986,7 @@ function cargarProyecto(p) {
   $('#sel-compases').value = String(P.playlist.compases);
   if (G) { for (const n of G.canales.values()) try { n.pan.disconnect(); } catch (e) { /* ya */ } G.canales.clear(); cargarMuestras(); }
   cambio(true);
+  pintarMelodia();
 }
 
 let tAviso = 0;
@@ -1006,11 +1043,298 @@ function iniciarControles() {
   document.addEventListener('pointerdown', () => { if (!ctx) asegurarAudio(); }, { once: true });
 }
 
+/* ---------- Melodías en tonalidad ---------- */
+const ESCALAS = {
+  mayor:      { nombre: 'Mayor (alegre)', i: [0, 2, 4, 5, 7, 9, 11] },
+  menor:      { nombre: 'Menor (triste)', i: [0, 2, 3, 5, 7, 8, 10] },
+  pentaMayor: { nombre: 'Pentatónica mayor (fácil, pop)', i: [0, 2, 4, 7, 9] },
+  pentaMenor: { nombre: 'Pentatónica menor (rap, rock)', i: [0, 3, 5, 7, 10] },
+  blues:      { nombre: 'Blues', i: [0, 3, 5, 6, 7, 10] },
+  armonica:   { nombre: 'Menor armónica (oriental)', i: [0, 2, 3, 5, 7, 8, 11] },
+  dorica:     { nombre: 'Dórica (lo-fi, funk)', i: [0, 2, 3, 5, 7, 9, 10] },
+  frigia:     { nombre: 'Frigia (oscura, trap)', i: [0, 1, 3, 5, 7, 8, 10] },
+  lidia:      { nombre: 'Lidia (de película)', i: [0, 2, 4, 6, 7, 9, 11] },
+  mixolidia:  { nombre: 'Mixolidia (rock)', i: [0, 2, 4, 5, 7, 9, 10] },
+};
+const NOTAS_ES = ['Do', 'Do#', 'Re', 'Re#', 'Mi', 'Fa', 'Fa#', 'Sol', 'Sol#', 'La', 'La#', 'Si'];
+const BASE_SYNTH = { onda: 'triangle', oct: 0, cut: 3000, res: 1, env: 0.6, att: 0.005, dec: 0.4, sus: 0.4, rel: 0.3, det: 6, vib: 0, eco: 0.15, rev: 0.25, vol: 0.8 };
+const PRESETS_MEL = {
+  Piano:     { ...BASE_SYNTH, onda: 'triangle', att: 0.003, dec: 0.6, sus: 0.25, rel: 0.4, cut: 3200, det: 4 },
+  Pluck:     { ...BASE_SYNTH, onda: 'sawtooth', att: 0.002, dec: 0.2, sus: 0, rel: 0.2, cut: 900, res: 4, env: 3, det: 8, eco: 0.3 },
+  Lead:      { ...BASE_SYNTH, onda: 'square', att: 0.01, dec: 0.2, sus: 0.6, rel: 0.15, cut: 2600, res: 3, env: 0.8, det: 10, vib: 12 },
+  Supersaw:  { ...BASE_SYNTH, onda: 'supersaw', att: 0.01, dec: 0.3, sus: 0.7, rel: 0.3, cut: 4500, res: 1, env: 0.5, det: 22, rev: 0.35, vol: 0.7 },
+  Pad:       { ...BASE_SYNTH, onda: 'sawtooth', att: 0.5, dec: 0.8, sus: 0.7, rel: 1.2, cut: 1300, res: 1, env: 0.3, det: 18, rev: 0.5, vol: 0.7 },
+  Campana:   { ...BASE_SYNTH, onda: 'sine', oct: 1, att: 0.002, dec: 0.9, sus: 0, rel: 1.2, cut: 8000, env: 0, det: 3, eco: 0.3, rev: 0.4 },
+  Flauta:    { ...BASE_SYNTH, onda: 'sine', att: 0.08, dec: 0.3, sus: 0.85, rel: 0.25, cut: 5000, env: 0, det: 0, vib: 18, rev: 0.35 },
+  'Chip 8-bit': { ...BASE_SYNTH, onda: 'square', att: 0.002, dec: 0.1, sus: 0.7, rel: 0.05, cut: 16000, res: 0, env: 0, det: 0, eco: 0.2, rev: 0.1, vol: 0.6 },
+  Bajo:      { ...BASE_SYNTH, onda: 'sawtooth', oct: -1, att: 0.004, dec: 0.25, sus: 0.6, rel: 0.12, cut: 650, res: 6, env: 1.2, det: 6, eco: 0, rev: 0.05 },
+};
+function melodiaInicial() { return { tono: 0, escala: 'mayor', oct: 4, len: 32, notas: [], preset: 'Piano', synth: { ...PRESETS_MEL.Piano } }; }
+function melodiaDemo() {
+  const notas = [[0, 4, 2], [2, 2, 2], [4, 4, 2], [6, 7, 2], [8, 5, 4], [12, 4, 2], [14, 2, 2],
+    [16, 6, 4], [20, 4, 2], [22, 2, 2], [24, 6, 2], [26, 8, 2], [28, 7, 4]].map(([s, g, l]) => ({ s, g, l, v: 0.8 }));
+  return { tono: 9, escala: 'menor', oct: 4, len: 32, notas, preset: 'Pluck', synth: { ...PRESETS_MEL.Pluck } };
+}
+
+let pestana = 'estudio';
+const modoEfectivo = () => pestana === 'mel' ? 'mel' : modo;
+const escalaMel = () => (ESCALAS[P.melodia.escala] || ESCALAS.mayor).i;
+const filasMel = () => escalaMel().length * 2 + 1;
+function gradoAMidi(g) {
+  const m = P.melodia, iv = escalaMel(), n = iv.length;
+  return 12 * (m.oct + 1) + m.tono + 12 * Math.floor(g / n) + iv[g % n];
+}
+const nombreEs = midi => NOTAS_ES[midi % 12] + ' ' + (Math.floor(midi / 12) - 1);
+
+function cambiarPestana(t) {
+  if (t === pestana) return;
+  if (reloj.sonando) stop();
+  pestana = t;
+  $('#vista-estudio').hidden = t !== 'estudio'; $('#vista-mel').hidden = t !== 'mel';
+  for (const [id, v] of [['#tab-estudio', 'estudio'], ['#tab-mel', 'mel']]) { $(id).classList.toggle('on', t === v); $(id).setAttribute('aria-selected', t === v); }
+  if (t === 'mel') pintarMelodia(); else cambio(true);
+}
+
+async function probarMel(midi, dur = 0.35) {
+  await asegurarAudio(); aplicarMezcla(G);
+  tocarMelodia(G, ctx.currentTime + 0.01, midi, dur);
+}
+
+function pintarMelodia() { pintarTono(); pintarRejillaMel(); pintarSynthMel(); }
+
+function pintarTono() {
+  const m = P.melodia;
+  [...$('#mel-notas').children].forEach((b, i) => b.classList.toggle('on', i === m.tono));
+  $('#mel-escala').value = m.escala; $('#mel-oct').value = String(m.oct); $('#mel-pasos').value = String(m.len);
+  const iv = escalaMel(), enEscala = iv.map(i => (m.tono + i) % 12);
+  const tec = $('#mel-teclado'); tec.innerHTML = '';
+  const blancas = [0, 2, 4, 5, 7, 9, 11];
+  for (let k = 0; k < 12; k++) {
+    const d = document.createElement('div'), negra = !blancas.includes(k), en = enEscala.includes(k);
+    d.className = 'mt' + (negra ? ' negra' : '') + (en ? ' en' : '') + (k === m.tono ? ' tonica' : '');
+    d.textContent = NOTAS_ES[k].replace('#', '♯');
+    d.title = en ? NOTAS_ES[k] + ': entra en la escala' : NOTAS_ES[k] + ': no entra en la escala';
+    if (negra) d.style.left = `calc(${(blancas.filter(b => b < k).length) * (100 / 7)}% - 3.5%)`;
+    if (en) d.onpointerdown = () => probarMel(12 * (m.oct + 1) + k + (k < m.tono ? 12 : 0));
+    tec.appendChild(d);
+  }
+  $('#mel-desc').innerHTML = `Escala de <b>${NOTAS_ES[m.tono]} ${ESCALAS[m.escala].nombre.split(' (')[0].toLowerCase()}</b>: ` +
+    enEscala.map(k => NOTAS_ES[k]).join(' · ') + '. Las notas grises no se pueden usar.';
+}
+
+let melCeldas = [], melMarca = -1;
+function pintarRejillaMel() {
+  const m = P.melodia, filas = filasMel(), n = escalaMel().length, rej = $('#mel-rejilla');
+  m.notas = m.notas.filter(x => x.g < filas && x.s < m.len);
+  rej.innerHTML = ''; rej.style.gridTemplateColumns = `auto repeat(${m.len}, 26px)`;
+  melCeldas = Array.from({ length: m.len }, () => []); melMarca = -1;
+  rej.appendChild(document.createElement('div'));
+  for (let s = 0; s < m.len; s++) {
+    const c = document.createElement('div'); c.className = 'mr-cab';
+    if (s % 16 === 0) c.innerHTML = '<b>' + (s / 16 + 1) + '</b>'; else if (s % 4 === 0) c.textContent = '·';
+    rej.appendChild(c);
+  }
+  const ocupa = Array.from({ length: filas }, () => Array(m.len).fill(null));
+  for (const x of m.notas) for (let k = 0; k < x.l && x.s + k < m.len; k++) ocupa[x.g][x.s + k] = x;
+  for (let g = filas - 1; g >= 0; g--) {
+    const midi = gradoAMidi(g), ton = g % n === 0;
+    const et = document.createElement('div'); et.className = 'mr-et' + (ton ? ' tonica' : '');
+    et.innerHTML = `<span class="grado">${(g % n) + 1}</span><b>${nombreEs(midi)}</b>`;
+    et.title = ton ? 'Tónica (la nota "de casa" de la escala)' : 'Grado ' + ((g % n) + 1) + ' de la escala';
+    et.onpointerdown = () => probarMel(midi);
+    rej.appendChild(et);
+    for (let s = 0; s < m.len; s++) {
+      const b = document.createElement('button'), x = ocupa[g][s];
+      let cl = 'mr' + (ton ? ' fila-ton' : '') + (s % 16 === 0 && s ? ' compas' : '');
+      if (x) cl += (x.s === s ? ' ini' : ' cont') + (s === x.s + x.l - 1 || s === m.len - 1 ? ' fin' : '');
+      b.className = cl; b.setAttribute('aria-label', `${nombreEs(midi)}, paso ${s + 1}`);
+      b.onpointerdown = e => { e.preventDefault(); clicMel(g, s, x); };
+      rej.appendChild(b); melCeldas[s].push(b);
+    }
+  }
+}
+
+function ponerNotaMel(g, s, l) {
+  const m = P.melodia;
+  const siguiente = m.notas.filter(x => x.g === g && x.s > s).reduce((a, x) => Math.min(a, x.s), m.len);
+  m.notas = m.notas.filter(x => !(x.g === g && x.s <= s && s < x.s + x.l));
+  m.notas.push({ s, g, l: Math.max(1, Math.min(l, siguiente - s, m.len - s)), v: 0.8 });
+}
+function clicMel(g, s, existente) {
+  const m = P.melodia;
+  if (existente) m.notas = m.notas.filter(x => x !== existente);
+  else { ponerNotaMel(g, s, +$('#mel-dur').value); if (!reloj.sonando) probarMel(gradoAMidi(g), +$('#mel-dur').value * durPaso()); }
+  pintarRejillaMel(); guardarLocal();
+}
+function marcarMel(s) {
+  if (melMarca === s) return;
+  melCeldas[melMarca]?.forEach(b => b.classList.remove('actual'));
+  melCeldas[s]?.forEach(b => b.classList.add('actual'));
+  melMarca = s;
+}
+
+function teclaMelodia(e) {
+  const k = e.key.toLowerCase(), abajo = 'asdfghjklñ', arriba = 'qwertyuiop', n = escalaMel().length;
+  let g = abajo.indexOf(k);
+  if (g < 0) { g = arriba.indexOf(k); if (g >= 0) g += n; }
+  if (g < 0 || g >= filasMel()) return;
+  e.preventDefault();
+  probarMel(gradoAMidi(g), 0.3);
+  if ($('#b-rec').classList.contains('on') && reloj.sonando && ultimoPaso >= 0) {
+    ponerNotaMel(g, ultimoPaso, +$('#mel-dur').value); pintarRejillaMel(); guardarLocal();
+  }
+}
+
+function ideaMelodia() {
+  const m = P.melodia, n = escalaMel().length, filas = filasMel(), mitad = Math.max(8, m.len / 2), azar = a => a[Math.floor(Math.random() * a.length)];
+  const motivo = []; let s = 0, g = n + azar([0, 2, 4].filter(x => x < n));
+  while (s < mitad) {
+    const l = azar([1, 2, 2, 2, 3, 4]);
+    if (Math.random() < 0.82) motivo.push({ s, g, l: Math.min(l, mitad - s), v: 0.8 });
+    s += l; g = clamp(g + azar([-2, -1, -1, 0, 1, 1, 2, 3, -3]), 0, filas - 1);
+  }
+  const notas = [...motivo];
+  for (let r = 1; r * mitad < m.len; r++) {
+    motivo.forEach((x, i) => {
+      const ultimas = i >= motivo.length - 2;
+      notas.push({ ...x, s: x.s + r * mitad, g: ultimas ? clamp(x.g + azar([-2, -1, 1, 2]), 0, filas - 1) : x.g });
+    });
+  }
+  const fin = notas.reduce((a, x) => x.s > a.s ? x : a, notas[0]);
+  if (fin) fin.g = Math.round(fin.g / n) * n > filas - 1 ? n : Math.round(fin.g / n) * n;  // termina en la tónica
+  m.notas = notas.filter(x => x.s < m.len);
+  pintarRejillaMel(); guardarLocal();
+  if (!reloj.sonando) play();
+}
+
+function enviarAlEstudio() {
+  const m = P.melodia;
+  if (!m.notas.length) return aviso('Escribe primero alguna nota');
+  let ch = canalPorId(m.canalId);
+  if (!ch) { ch = nuevoCanal('lead', { ins: NUM_INSERTS }); P.canales.push(ch); m.canalId = ch.id; }
+  Object.assign(ch, { nombre: 'Melodía', tipo: 'synth', clave: 'lead', color: '#f472b6', vol: m.synth.vol, p: { ...m.synth } });
+  Object.assign(P.mixer[NUM_INSERTS], { nombre: 'Melodía', eco: m.synth.eco, rev: m.synth.rev });
+  let pat = P.patrones.find(p => p.id === m.patronId);
+  if (!pat) { pat = nuevoPatron(P.patrones.length + 1); pat.nombre = 'Melodía'; pat.color = '#f472b6'; P.patrones.push(pat); m.patronId = pat.id; }
+  pat.len = m.len;
+  pat.notas[ch.id] = m.notas.map(x => ({ s: x.s, n: gradoAMidi(x.g), l: x.l, v: x.v ?? 0.8 }));
+  patSel = pat.id; canalSel = ch.id;
+  cambiarPestana('estudio'); cambio(true);
+  aviso('Melodía en el estudio ✔ (patrón «Melodía»: colócalo en la playlist)');
+}
+
+const ICONOS_ONDA = { sine: 'M1 7 Q7 -4 14 7 T27 7', triangle: 'M1 11 L7 3 L14 11 L21 3 L27 11', square: 'M1 11 V3 H8 V11 H15 V3 H22 V11 H27',
+  sawtooth: 'M1 11 L10 3 V11 L19 3 V11 L27 3', supersaw: 'M1 11 L10 3 V11 L19 3 V11 L27 3 M1 9 L9 2 M12 10 L20 4' };
+const NOMBRE_ONDA = { sine: 'Suave', triangle: 'Dulce', square: 'Hueca', sawtooth: 'Brillante', supersaw: 'Gorda' };
+
+function pintarSynthMel() {
+  const m = P.melodia, p = m.synth, caja = $('#mel-synth');
+  [...$('#mel-presets').children].forEach(b => b.classList.toggle('on', b.dataset.p === m.preset));
+  caja.innerHTML = '';
+  const grupo = t => { const d = document.createElement('div'); d.className = 'sg'; d.innerHTML = `<h4>${t}</h4>`; caja.appendChild(d); return d; };
+  let tPrueba = 0;
+  const tocado = clave => {
+    m.preset = ''; [...$('#mel-presets').children].forEach(b => b.classList.remove('on'));
+    if (['vol', 'eco', 'rev'].includes(clave)) aplicarMezcla(G);
+    dibujarAdsr(); guardarLocal();
+    clearTimeout(tPrueba);
+    if (!reloj.sonando) tPrueba = setTimeout(() => probarMel(gradoAMidi(escalaMel().length), 0.45), 160);
+  };
+  const desl = (g, et, clave, min, max, fmt, log = false, paso = 0) => {
+    const fila = document.createElement('label'); fila.className = 'desl';
+    const r = document.createElement('input'); r.type = 'range'; r.min = 0; r.max = 1000;
+    const aR = v => log ? Math.log(v / min) / Math.log(max / min) * 1000 : (v - min) / (max - min) * 1000;
+    const deR = x => { let v = log ? min * Math.pow(max / min, x / 1000) : min + (max - min) * x / 1000; return paso ? Math.round(v / paso) * paso : v; };
+    r.value = aR(p[clave]);
+    const out = document.createElement('output'); out.textContent = fmt(p[clave]);
+    r.oninput = () => { p[clave] = deR(+r.value); out.textContent = fmt(p[clave]); tocado(clave); };
+    r.ondblclick = () => { p[clave] = BASE_SYNTH[clave]; r.value = aR(p[clave]); out.textContent = fmt(p[clave]); tocado(clave); };
+    fila.append(et, r, out); g.appendChild(fila);
+  };
+  const ms = v => v < 1 ? Math.round(v * 1000) + ' ms' : v.toFixed(2) + ' s';
+
+  const g1 = grupo('Tipo de onda');
+  const ondas = document.createElement('div'); ondas.className = 'ondas';
+  for (const o of Object.keys(ICONOS_ONDA)) {
+    const b = document.createElement('button'); b.className = p.onda === o ? 'on' : ''; b.title = NOMBRE_ONDA[o];
+    b.innerHTML = `<svg viewBox="0 0 28 14"><path d="${ICONOS_ONDA[o]}" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>${NOMBRE_ONDA[o]}`;
+    b.onclick = () => { p.onda = o; [...ondas.children].forEach(x => x.classList.toggle('on', x === b)); tocado('onda'); };
+    ondas.appendChild(b);
+  }
+  g1.appendChild(ondas);
+  desl(g1, 'Octava', 'oct', -2, 2, v => (v > 0 ? '+' : '') + v, false, 1);
+  desl(g1, 'Grosor', 'det', 0, 40, v => Math.round(v) + ' cent');
+
+  const g2 = grupo('Brillo (filtro)');
+  desl(g2, 'Brillo', 'cut', 100, 14000, v => v >= 1000 ? (v / 1000).toFixed(1) + ' kHz' : Math.round(v) + ' Hz', true);
+  desl(g2, 'Resonancia', 'res', 0, 18, v => v.toFixed(1));
+  desl(g2, 'Golpe', 'env', 0, 4, v => v.toFixed(2));
+
+  const g3 = grupo('Forma del sonido');
+  const cv = document.createElement('canvas'); cv.id = 'mel-adsr'; cv.width = 300; cv.height = 46; g3.appendChild(cv);
+  desl(g3, 'Entrada', 'att', 0.002, 2, ms, true);
+  desl(g3, 'Caída', 'dec', 0.02, 2, ms, true);
+  desl(g3, 'Mantener', 'sus', 0, 1, pct);
+  desl(g3, 'Cola', 'rel', 0.02, 3, ms, true);
+
+  const g4 = grupo('Efectos y volumen');
+  desl(g4, 'Vibrato', 'vib', 0, 60, v => Math.round(v) + ' cent');
+  desl(g4, 'Eco', 'eco', 0, 1, pct);
+  desl(g4, 'Reverb', 'rev', 0, 1, pct);
+  desl(g4, 'Volumen', 'vol', 0, 1.25, pct);
+  dibujarAdsr();
+}
+
+function dibujarAdsr() {
+  const cv = $('#mel-adsr'); if (!cv) return;
+  const p = P.melodia.synth, x = cv.getContext('2d'), w = cv.width, h = cv.height;
+  const total = p.att + p.dec + 0.4 + p.rel, ax = p.att / total * w, dx = ax + p.dec / total * w, sx = dx + 0.4 / total * w;
+  x.clearRect(0, 0, w, h);
+  x.beginPath(); x.moveTo(0, h - 3); x.lineTo(ax, 4); x.lineTo(dx, h - 3 - (h - 7) * p.sus); x.lineTo(sx, h - 3 - (h - 7) * p.sus); x.lineTo(w, h - 3);
+  x.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--acento'); x.lineWidth = 2; x.stroke();
+  x.lineTo(0, h - 3); x.globalAlpha = 0.15; x.fillStyle = x.strokeStyle; x.fill(); x.globalAlpha = 1;
+}
+
+function iniciarMelodia() {
+  $('#tab-estudio').onclick = () => cambiarPestana('estudio');
+  $('#tab-mel').onclick = () => cambiarPestana('mel');
+  const notas = $('#mel-notas');
+  NOTAS_ES.forEach((nm, i) => {
+    const b = document.createElement('button'); b.innerHTML = `${nm}<br><small class="muted">${NOMBRES_NOTA[i]}</small>`;
+    b.onclick = () => { P.melodia.tono = i; pintarTono(); pintarRejillaMel(); guardarLocal(); probarMel(gradoAMidi(0)); };
+    notas.appendChild(b);
+  });
+  for (const [k, e] of Object.entries(ESCALAS)) $('#mel-escala').add(new Option(e.nombre, k));
+  $('#mel-escala').onchange = () => {
+    const m = P.melodia, nAntes = escalaMel().length;
+    m.escala = $('#mel-escala').value;
+    const n = escalaMel().length;
+    if (n !== nAntes) m.notas.forEach(x => { x.g = Math.round(x.g / nAntes * n); });  // conserva la altura aproximada
+    pintarTono(); pintarRejillaMel(); guardarLocal();
+  };
+  $('#mel-oct').onchange = () => { P.melodia.oct = +$('#mel-oct').value; pintarRejillaMel(); guardarLocal(); };
+  $('#mel-pasos').onchange = () => { P.melodia.len = +$('#mel-pasos').value; pintarRejillaMel(); guardarLocal(); };
+  $('#mel-play').onclick = play;
+  $('#mel-idea').onclick = ideaMelodia;
+  $('#mel-vaciar').onclick = () => { if (confirm('¿Borrar todas las notas de la melodía?')) { P.melodia.notas = []; pintarRejillaMel(); guardarLocal(); } };
+  $('#mel-enviar').onclick = enviarAlEstudio;
+  for (const nombre of Object.keys(PRESETS_MEL)) {
+    const b = document.createElement('button'); b.textContent = nombre; b.dataset.p = nombre;
+    b.onclick = () => {
+      P.melodia.synth = { ...PRESETS_MEL[nombre] }; P.melodia.preset = nombre;
+      aplicarMezcla(G); pintarSynthMel(); guardarLocal();
+      if (!reloj.sonando) [0, 2, 4].forEach((d, i) => setTimeout(() => probarMel(gradoAMidi(escalaMel().length + d), 0.3), i * 160));
+    };
+    $('#mel-presets').appendChild(b);
+  }
+}
+
 /* ---------- Arranque ---------- */
 (function iniciar() {
   let guardado = null;
   try { guardado = JSON.parse(localStorage.getItem('estudio-ritmo') || 'null'); } catch (e) { guardado = null; }
   iniciarControles();
+  iniciarMelodia();
   cargarProyecto(normalizar(guardado && guardado.canales ? guardado : proyectoDemo()));
   requestAnimationFrame(animar);
 })();

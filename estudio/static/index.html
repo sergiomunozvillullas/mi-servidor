@@ -10,6 +10,10 @@
 <body>
 <header class="barra">
   <div class="logo"><span class="logo-ico"></span><b>Estudio Ritmo</b></div>
+  <nav class="pestanas" role="tablist">
+    <button id="tab-estudio" class="on" role="tab" aria-selected="true">🎛 Estudio</button>
+    <button id="tab-mel" role="tab" aria-selected="false">🎼 Melodías</button>
+  </nav>
   <div class="transporte">
     <button id="b-play" class="t-btn play" title="Reproducir / pausa (Espacio)">▶</button>
     <button id="b-stop" class="t-btn" title="Parar">■</button>
@@ -41,7 +45,7 @@
   </div>
 </header>
 
-<main class="zona">
+<main class="zona" id="vista-estudio">
   <aside class="nav">
     <h3>Añadir instrumento</h3>
     <div id="lista-inst" class="lista-inst"></div>
@@ -77,6 +81,45 @@
       <div class="p-cuerpo"><div id="mixer"></div></div>
     </div>
   </section>
+</main>
+
+<main class="vista-mel" id="vista-mel" hidden>
+  <div class="mel-arriba">
+    <div class="panel mel-tono">
+      <div class="p-cab"><h2>1 · Elige la tonalidad</h2></div>
+      <div class="mel-tono-cuerpo">
+        <div class="botonera" id="mel-notas" role="group" aria-label="Nota principal"></div>
+        <div class="fila-campos">
+          <label class="campo">Escala <select id="mel-escala"></select></label>
+          <label class="campo">Registro <select id="mel-oct"><option value="3">Grave</option><option value="4" selected>Medio</option><option value="5">Agudo</option></select></label>
+          <label class="campo">Pasos <select id="mel-pasos"><option>16</option><option selected>32</option><option>64</option></select></label>
+        </div>
+        <div id="mel-teclado" class="mel-teclado" aria-label="Notas que entran en la escala"></div>
+        <p class="muted mel-nota" id="mel-desc"></p>
+      </div>
+    </div>
+    <div class="panel mel-synth">
+      <div class="p-cab"><h2>3 · Ajusta el sonido</h2><span class="muted">Elige un sonido y retócalo</span></div>
+      <div class="presets" id="mel-presets"></div>
+      <div class="synth-grupos" id="mel-synth"></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="p-cab"><h2>2 · Escribe la melodía</h2>
+      <span class="muted">Solo aparecen las notas de la escala: ¡imposible desafinar!</span>
+      <div class="p-acc mel-acc">
+        <button id="mel-play" class="t-btn play" title="Escuchar (Espacio)">▶</button>
+        <label class="campo"><input type="checkbox" id="mel-ritmo" checked> Con el ritmo</label>
+        <label class="campo">Duración <select id="mel-dur"><option value="1">1/16</option><option value="2" selected>1/8</option><option value="4">1/4</option><option value="8">1/2</option></select></label>
+        <button id="mel-idea" title="Crea una melodía al azar dentro de la escala">🎲 Idea</button>
+        <button id="mel-vaciar">Vaciar</button>
+        <button id="mel-enviar" class="primario" title="Añade la melodía como canal y patrón del estudio">➜ Pasar al estudio</button>
+      </div>
+    </div>
+    <div class="p-cuerpo"><div id="mel-rejilla" class="mel-rejilla"></div></div>
+    <p class="muted mel-nota">Clic en una casilla: poner nota · clic en una nota: quitarla · teclas <kbd>A S D F G H J K L</kbd> (y <kbd>Q W E R T…</kbd> una octava arriba) tocan la escala; con <b>●</b> activado se graban mientras suena.</p>
+  </div>
 </main>
 
 <div id="ventana-piano" class="ventana" hidden>

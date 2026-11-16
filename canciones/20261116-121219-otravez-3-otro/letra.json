@@ -1,0 +1,819 @@
+[
+ [
+  {
+   "texto": "Para",
+   "inicio": 0.0,
+   "fin": 0.58
+  },
+  {
+   "texto": "terminar",
+   "inicio": 0.58,
+   "fin": 0.92
+  },
+  {
+   "texto": "volviendo",
+   "inicio": 0.92,
+   "fin": 1.5
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 1.5,
+   "fin": 1.66
+  },
+  {
+   "texto": "caer",
+   "inicio": 1.66,
+   "fin": 2.0
+  },
+  {
+   "texto": "otra",
+   "inicio": 2.0,
+   "fin": 2.44
+  },
+  {
+   "texto": "vez,",
+   "inicio": 2.44,
+   "fin": 2.92
+  },
+  {
+   "texto": "otra",
+   "inicio": 3.1,
+   "fin": 3.6
+  },
+  {
+   "texto": "vez,",
+   "inicio": 3.6,
+   "fin": 4.36
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 4.4,
+   "fin": 4.98
+  },
+  {
+   "texto": "vez,",
+   "inicio": 4.98,
+   "fin": 5.66
+  },
+  {
+   "texto": "otra",
+   "inicio": 5.66,
+   "fin": 6.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 6.22,
+   "fin": 7.02
+  },
+  {
+   "texto": "otra",
+   "inicio": 7.02,
+   "fin": 7.46
+  },
+  {
+   "texto": "vez,",
+   "inicio": 7.46,
+   "fin": 8.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 8.24,
+   "fin": 8.68
+  },
+  {
+   "texto": "vez,",
+   "inicio": 8.68,
+   "fin": 9.44
+  },
+  {
+   "texto": "otra",
+   "inicio": 9.48,
+   "fin": 9.96
+  },
+  {
+   "texto": "vez,",
+   "inicio": 9.96,
+   "fin": 10.76
+  },
+  {
+   "texto": "otra",
+   "inicio": 10.76,
+   "fin": 11.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 11.22,
+   "fin": 12.18
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 13.36,
+   "fin": 13.9
+  },
+  {
+   "texto": "vez,",
+   "inicio": 13.9,
+   "fin": 14.4
+  },
+  {
+   "texto": "otra",
+   "inicio": 14.42,
+   "fin": 15.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 15.14,
+   "fin": 15.24
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 15.24,
+   "fin": 15.24
+  },
+  {
+   "texto": "vez,",
+   "inicio": 15.24,
+   "fin": 15.76
+  },
+  {
+   "texto": "otra",
+   "inicio": 15.76,
+   "fin": 16.42
+  },
+  {
+   "texto": "vez,",
+   "inicio": 16.42,
+   "fin": 17.0
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 17.02,
+   "fin": 17.74
+  },
+  {
+   "texto": "vez,",
+   "inicio": 17.74,
+   "fin": 18.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 18.22,
+   "fin": 18.9
+  },
+  {
+   "texto": "vez,",
+   "inicio": 18.9,
+   "fin": 19.42
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 19.44,
+   "fin": 20.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 20.22,
+   "fin": 20.22
+  },
+  {
+   "texto": "otra",
+   "inicio": 20.22,
+   "fin": 20.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 20.22,
+   "fin": 20.72
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 20.72,
+   "fin": 20.72
+  },
+  {
+   "texto": "vez,",
+   "inicio": 20.72,
+   "fin": 20.9
+  },
+  {
+   "texto": "otra",
+   "inicio": 20.9,
+   "fin": 21.36
+  },
+  {
+   "texto": "vez,",
+   "inicio": 21.36,
+   "fin": 21.88
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 21.88,
+   "fin": 21.88
+  },
+  {
+   "texto": "vez,",
+   "inicio": 21.88,
+   "fin": 22.0
+  },
+  {
+   "texto": "otra",
+   "inicio": 22.08,
+   "fin": 22.92
+  },
+  {
+   "texto": "vez,",
+   "inicio": 22.92,
+   "fin": 22.92
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 23.48,
+   "fin": 23.48
+  },
+  {
+   "texto": "vez,",
+   "inicio": 23.48,
+   "fin": 23.48
+  },
+  {
+   "texto": "otra",
+   "inicio": 23.58,
+   "fin": 23.58
+  },
+  {
+   "texto": "vez,",
+   "inicio": 23.58,
+   "fin": 23.58
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 23.58,
+   "fin": 23.58
+  },
+  {
+   "texto": "vez,",
+   "inicio": 23.58,
+   "fin": 23.58
+  },
+  {
+   "texto": "otra",
+   "inicio": 23.58,
+   "fin": 23.58
+  },
+  {
+   "texto": "vez,",
+   "inicio": 23.58,
+   "fin": 23.58
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 23.58,
+   "fin": 23.58
+  },
+  {
+   "texto": "vez,",
+   "inicio": 23.58,
+   "fin": 23.58
+  },
+  {
+   "texto": "otra",
+   "inicio": 23.88,
+   "fin": 23.88
+  },
+  {
+   "texto": "vez,",
+   "inicio": 23.88,
+   "fin": 23.88
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 23.88,
+   "fin": 24.58
+  },
+  {
+   "texto": "vez,",
+   "inicio": 24.58,
+   "fin": 24.58
+  },
+  {
+   "texto": "otra",
+   "inicio": 24.58,
+   "fin": 24.58
+  },
+  {
+   "texto": "vez,",
+   "inicio": 24.58,
+   "fin": 24.58
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 24.58,
+   "fin": 24.68
+  },
+  {
+   "texto": "vez,",
+   "inicio": 24.68,
+   "fin": 24.68
+  },
+  {
+   "texto": "otra",
+   "inicio": 24.68,
+   "fin": 24.68
+  },
+  {
+   "texto": "vez,",
+   "inicio": 24.68,
+   "fin": 24.68
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 24.68,
+   "fin": 24.68
+  },
+  {
+   "texto": "vez,",
+   "inicio": 24.68,
+   "fin": 24.92
+  },
+  {
+   "texto": "otra",
+   "inicio": 24.92,
+   "fin": 24.92
+  },
+  {
+   "texto": "vez,",
+   "inicio": 24.92,
+   "fin": 25.1
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.1,
+   "fin": 25.1
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.1,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.14,
+   "fin": 25.14
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.14,
+   "fin": 25.16
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.16,
+   "fin": 25.16
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.16,
+   "fin": 25.22
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.22,
+   "fin": 25.22
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.22,
+   "fin": 25.66
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 25.7,
+   "fin": 25.7
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.7,
+   "fin": 25.7
+  },
+  {
+   "texto": "otra",
+   "inicio": 25.7,
+   "fin": 25.82
+  },
+  {
+   "texto": "vez,",
+   "inicio": 25.82,
+   "fin": 26.16
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 26.22,
+   "fin": 26.28
+  },
+  {
+   "texto": "vez,",
+   "inicio": 26.28,
+   "fin": 26.38
+  },
+  {
+   "texto": "otra",
+   "inicio": 26.54,
+   "fin": 26.68
+  },
+  {
+   "texto": "vez,",
+   "inicio": 26.68,
+   "fin": 26.68
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 26.9,
+   "fin": 26.9
+  },
+  {
+   "texto": "vez,",
+   "inicio": 26.9,
+   "fin": 26.9
+  },
+  {
+   "texto": "otra",
+   "inicio": 26.9,
+   "fin": 27.28
+  },
+  {
+   "texto": "vez,",
+   "inicio": 27.28,
+   "fin": 28.12
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 28.16,
+   "fin": 28.16
+  },
+  {
+   "texto": "vez,",
+   "inicio": 28.16,
+   "fin": 28.16
+  },
+  {
+   "texto": "otra",
+   "inicio": 28.2,
+   "fin": 28.2
+  },
+  {
+   "texto": "vez,",
+   "inicio": 28.2,
+   "fin": 28.2
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 28.2,
+   "fin": 28.2
+  },
+  {
+   "texto": "vez,",
+   "inicio": 28.2,
+   "fin": 28.2
+  },
+  {
+   "texto": "otra",
+   "inicio": 28.36,
+   "fin": 28.36
+  },
+  {
+   "texto": "vez,",
+   "inicio": 28.36,
+   "fin": 28.72
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 28.88,
+   "fin": 28.94
+  },
+  {
+   "texto": "vez,",
+   "inicio": 28.94,
+   "fin": 29.32
+  },
+  {
+   "texto": "otra",
+   "inicio": 29.32,
+   "fin": 29.32
+  },
+  {
+   "texto": "vez,",
+   "inicio": 29.32,
+   "fin": 29.32
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 29.36,
+   "fin": 29.36
+  },
+  {
+   "texto": "vez,",
+   "inicio": 29.36,
+   "fin": 29.36
+  },
+  {
+   "texto": "otra",
+   "inicio": 29.36,
+   "fin": 29.44
+  },
+  {
+   "texto": "vez,",
+   "inicio": 29.44,
+   "fin": 29.44
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 29.44,
+   "fin": 29.72
+  },
+  {
+   "texto": "vez,",
+   "inicio": 29.72,
+   "fin": 29.82
+  },
+  {
+   "texto": "otra",
+   "inicio": 29.82,
+   "fin": 29.94
+  },
+  {
+   "texto": "vez,",
+   "inicio": 29.94,
+   "fin": 29.94
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 29.94,
+   "fin": 29.94
+  },
+  {
+   "texto": "vez,",
+   "inicio": 29.94,
+   "fin": 29.94
+  },
+  {
+   "texto": "otra",
+   "inicio": 29.94,
+   "fin": 29.98
+  },
+  {
+   "texto": "vez",
+   "inicio": 29.98,
+   "fin": 29.98
+  }
+ ]
+]

@@ -142,11 +142,13 @@ def clips_pexels(tematica, cuantos, destino, semilla=0):
 
 
 def _duracion(ruta):
+    """Duración de un vídeo leyendo lo que dice ffmpeg (así no hace falta ffprobe)."""
+    import re
     try:
-        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", ruta],
-                           capture_output=True, text=True, timeout=30)
-        return float(r.stdout.strip())
-    except (ValueError, subprocess.SubprocessError):
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-i", ruta], capture_output=True, text=True, timeout=30)
+        m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", r.stderr)
+        return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0.0
+    except (OSError, subprocess.SubprocessError):
         return 0.0
 
 

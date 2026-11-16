@@ -30,15 +30,21 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
 
+      # De la rama "canciones" solo se baja lo justo: la lista de archivos y, después, las carpetas que tocan
+      # (bajarla entera, con todos los vídeos, tardaba casi un minuto y cada vez más)
       - uses: actions/checkout@v4
         with:
           ref: canciones
           path: datos
           fetch-depth: 2
+          filter: blob:none
+          sparse-checkout: .github
 
-      - name: ¿Qué canciones hay que hacer?
+      - name: ¿Qué canciones hay que hacer y qué necesitan?
         id: cuales
         working-directory: datos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           if [ -n "${{ inputs.carpeta }}" ]; then
             lista="canciones/${{ inputs.carpeta }}"
@@ -50,17 +56,32 @@ jobs:
           fi
           echo "$lista"
           { echo "lista<<FIN"; echo "$lista"; echo "FIN"; } >> "$GITHUB_OUTPUT"
-          # ¿hay que crear algún vídeo, o solo subir a TikTok uno que ya existe? (esto último no necesita nada)
-          pesado=false
-          letra=true  # ¿todas son «solo sacar la letra»? (entonces no hacen falta los modelos de imagen)
-          for c in $lista; do
-            python3 -c "import json,sys; sys.exit(0 if json.load(open('$c/config.json')).get('solo_publicar') else 1)" \
-              || pesado=true
-            python3 -c "import json,sys; sys.exit(0 if json.load(open('$c/config.json')).get('solo_letra') else 1)" \
-              || letra=false
-          done
-          echo "pesado=$pesado" >> "$GITHUB_OUTPUT"
-          echo "solo_letra=$letra" >> "$GITHUB_OUTPUT"
+          [ -z "$lista" ] && exit 0
+          git sparse-checkout add $lista
+          # también las carpetas de las que salen (audio, letra e imágenes de la versión original)
+          extra=$(for c in $lista; do python3 -c "import json; c = json.load(open('$c/config.json'))
+          print(' '.join('canciones/' + x for x in (c.get('origen'), c.get('solo_publicar')) if x))"; done | tr ' ' '\n' | sort -u)
+          [ -n "$extra" ] && git sparse-checkout add $extra
+          # qué hace falta instalar: voz (Whisper + Demucs), IA de imagen/texto (torch…) o casi nada
+          python3 - $lista >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, os, sys
+          pesado = voz = ia = False
+          for c in sys.argv[1:]:
+              cfg = json.load(open(os.path.join(c, "config.json")))
+              if cfg.get("solo_publicar"):
+                  continue
+              pesado = True
+              origen = cfg.get("origen")
+              tiene_letra = (cfg.get("reusar_letra") and os.path.exists(os.path.join(c, "letra.json"))) or \
+                  bool(origen and os.path.exists(os.path.join("canciones", origen, "letra.json")))
+              if cfg.get("solo_letra") or not tiene_letra:
+                  voz = True
+              escena = cfg.get("escena") or "clips"
+              if not cfg.get("solo_letra") and escena in ("mundo3d", "historia", "pro", "sorpresa"):
+                  ia = True
+          print(f"pesado={str(pesado).lower()}\nvoz={str(voz).lower()}\nia={str(ia).lower()}")
+          EOF
+          cat "$GITHUB_OUTPUT" | tail -3
 
       - name: Avisar a la barra de progreso
         if: steps.cuales.outputs.lista != ''
@@ -69,7 +90,7 @@ jobs:
         run: for c in $LISTA; do python3 videoclip/progreso.py "datos/$c" 5 "Preparando el ordenador (instalando programas)…"; done
 
       - name: Hacer sitio en el disco (en segundo plano, sin esperar)
-        if: steps.cuales.outputs.pesado == 'true' && steps.cuales.outputs.solo_letra != 'true'
+        if: steps.cuales.outputs.ia == 'true'
         run: |
           nohup sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
             /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift /usr/local/julia* /opt/microsoft \
@@ -80,18 +101,52 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: videoclip/requirements.txt
+          cache-dependency-path: videoclip/requirements*.txt
 
-      - name: Programas (ffmpeg, tipografías y librerías de Python, todo a la vez)
+      - name: Tipografías (guardadas entre ejecuciones)
         if: steps.cuales.outputs.pesado == 'true'
+        id: fuentes
+        uses: actions/cache@v4
+        with:
+          path: ~/fuentes
+          key: fuentes-v1
+
+      - name: Programas (solo lo que hace falta, todo a la vez)
+        if: steps.cuales.outputs.pesado == 'true'
+        env:
+          VOZ: ${{ steps.cuales.outputs.voz }}
+          IA: ${{ steps.cuales.outputs.ia }}
+          FUENTES_OK: ${{ steps.fuentes.outputs.cache-hit }}
         run: |
-          (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg \
-            && for f in fonts-montserrat fonts-ebgaramond fonts-inter fonts-comic-neue fonts-liberation fonts-dejavu; do
-                 sudo apt-get install -y -qq --no-install-recommends $f || true; done) > /tmp/apt.log 2>&1 &
+          # apt solo si hace falta: tipografías la primera vez y ffmpeg del sistema para separar la voz
+          (
+            paquetes=""
+            [ "$FUENTES_OK" != "true" ] && paquetes="fonts-montserrat fonts-ebgaramond fonts-inter fonts-comic-neue fonts-liberation fonts-dejavu"
+            [ "$VOZ" = "true" ] && paquetes="$paquetes ffmpeg"
+            if [ -n "$paquetes" ]; then
+              sudo apt-get update -qq
+              for f in $paquetes; do sudo apt-get install -y -qq --no-install-recommends $f || true; done
+            fi
+            if [ "$FUENTES_OK" = "true" ]; then
+              sudo cp -r ~/fuentes/. /usr/share/fonts/
+            else
+              mkdir -p ~/fuentes
+              for d in truetype/montserrat opentype/ebgaramond truetype/ebgaramond opentype/inter truetype/inter \
+                       opentype/comic-neue truetype/comic-neue truetype/liberation truetype/dejavu; do
+                [ -d /usr/share/fonts/$d ] && mkdir -p ~/fuentes/$(dirname $d) && cp -r /usr/share/fonts/$d ~/fuentes/$d
+              done
+            fi
+          ) > /tmp/apt.log 2>&1 &
           apt_pid=$!
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q -r videoclip/requirements.txt
+          pip install -q -r videoclip/requirements-base.txt
+          if [ "$VOZ" = "true" ] || [ "$IA" = "true" ]; then
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          fi
+          [ "$VOZ" = "true" ] && pip install -q -r videoclip/requirements-voz.txt
           wait $apt_pid || { cat /tmp/apt.log; exit 1; }
+          # ffmpeg: si no está en el sistema, el que trae imageio-ffmpeg (incluye libx264, aac y mp3)
+          command -v ffmpeg || sudo ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+          ffmpeg -hide_banner -version | head -1
 
       - name: Avisar a la barra de progreso
         if: steps.cuales.outputs.lista != ''
@@ -103,9 +158,9 @@ jobs:
         if: steps.cuales.outputs.lista != '' && steps.cuales.outputs.pesado != 'true'
         run: pip install -q requests
 
-      # Dos cachés: la de la voz (pequeña, para sacar la letra) y la de imágenes/IA (grande, solo para el vídeo)
+      # Dos cachés: la de la voz (pequeña, para sacar la letra) y la de imágenes/IA (grande, solo si hace falta)
       - name: Modelos de voz (Whisper turbo y Demucs)
-        if: steps.cuales.outputs.pesado == 'true'
+        if: steps.cuales.outputs.voz == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -113,8 +168,8 @@ jobs:
             ~/.cache/torch
           key: modelos-voz-v1
 
-      - name: Modelos de imagen y texto (solo si hay que crear el vídeo)
-        if: steps.cuales.outputs.pesado == 'true' && steps.cuales.outputs.solo_letra != 'true'
+      - name: Modelos de imagen y texto (solo si este vídeo los usa)
+        if: steps.cuales.outputs.ia == 'true'
         uses: actions/cache@v4
         with:
           path: |

@@ -38,6 +38,7 @@ PALETAS = ["neon", "atardecer", "oceano", "fuego", "verde", "rosa"]
 TEMATICAS = ["chica aesthetic", "noche y ciudad", "verano y playa", "romántico", "triste"]
 ESTILOS_LETRA = {
     "pro": "✨ Subtítulos de editor (palabra a palabra)",
+    "app": "📱 App de música en 3D (tarjetas, chat, reproductor)",
     "letras3d": "🧊 Letras 3D que entran girando y deslizándose", "chat": "💬 Chat de móvil", "notificaciones": "🔔 Notificaciones en la pantalla de bloqueo",
     "notas": "📝 Se escribe en una nota del móvil", "buscador": "🔍 Se escribe en un buscador",
     "reproductor": "🎧 Letra de reproductor de música", "postits": "🟨 Pósits que se pegan",

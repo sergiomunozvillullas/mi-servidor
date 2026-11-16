@@ -993,10 +993,35 @@ class AppFondo(Escena):
         return img
 
 
+class Plano(Escena):
+    """Fondo liso: para estilos de letra que pintan la pantalla entera (Notas tipográficas, Póster verde)."""
+    def __init__(self, semilla=0, analisis=None, nombre="", color=(0, 0, 0)):
+        super().__init__(semilla, analisis)
+        self.nombre, self.modos = nombre, [nombre]
+        self.lienzo = Image.new("RGB", (W, H), color)
+
+    def fotograma(self, i, t, golpe):
+        return self.lienzo.copy()
+
+
+class TipografiaFondo(Plano):
+    acento = (110, 14, 26)
+
+    def __init__(self, semilla=0, analisis=None):
+        super().__init__(semilla, analisis, "tipografia", (250, 249, 245))
+
+
+class PosterFondo(Plano):
+    acento = (140, 255, 58)
+
+    def __init__(self, semilla=0, analisis=None):
+        super().__init__(semilla, analisis, "poster", (8, 8, 8))
+
+
 JUEGOS = ["carrera", "corredor", "plataformas", "naves", "gemas"]
 
 ESCENAS = {"mundo3d": Mundo3D, "lago": Lago, "paisaje": Paisaje, "lluvia": Lluvia, "galaxia": Galaxia,
-           "app": AppFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
+           "app": AppFondo, "tipografia": TipografiaFondo, "poster": PosterFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
 
 
 def crear(nombre, semilla=0, analisis=None):

@@ -51,6 +51,8 @@ _FUENTES = {
     "maquina": ["/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
                 "/usr/share/fonts/truetype/freefont/FreeMono.ttf",
                 "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"],
+    "serif": ["/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+              "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"],
     "retro": ["/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
               "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf"],
 }
@@ -1883,10 +1885,315 @@ class App(Base):
         return self._efectos(img.convert("RGB"), t, golpe)
 
 
+class Tipografia(App):
+    """«Notas tipográficas»: fondo blanco, serif negrita palabra a palabra con rebote, la palabra cantada en granate,
+    subrayado amarillo de rotulador, app de notas con la letra y palabras ilustradas con iconos que aparecen."""
+    NEGRO, GRANATE, AMARILLO, ROSA_P = (18, 16, 16), (110, 14, 26), (232, 180, 0), (246, 178, 205)
+    ESCENAS = ["cinetica", "subrayado", "notas", "ilustrada", "letras", "cinetica", "notas", "subrayado"]
+
+    def _fondo(self, img, t):
+        img.paste((250, 249, 245, 255), (0, 0, W, H))
+
+    def _actual(self, l, t):
+        n = -1
+        for j, p in enumerate(l.palabras):
+            if t >= p.inicio - 0.04:
+                n = j
+        return n
+
+    def _esc_cinetica(self, img, l, t, golpe, local, salida):
+        """Una fila larga de palabras enormes; la cámara se desliza siguiendo la que suena (se corta por los bordes)."""
+        f = fuente("serif", 190)
+        n = self._actual(l, t)
+        xs, x = [], 0
+        for p in l.palabras:
+            xs.append(x)
+            x += f.getlength(self.tx(p)) + f.getlength(" ")
+        if n < 0:
+            return
+        objetivo = xs[n] + f.getlength(self.tx(l.palabras[n])) / 2
+        anterior = xs[n - 1] + f.getlength(self.tx(l.palabras[n - 1])) / 2 if n > 0 else objetivo
+        k = suave((t - l.palabras[n].inicio) / 0.22)
+        cam = anterior + (objetivo - anterior) * k
+        d = ImageDraw.Draw(img)
+        for j, p in enumerate(l.palabras[:n + 1]):
+            e = rebote((t - (p.inicio - 0.04)) / 0.25)
+            color = self.GRANATE if j == n else self.NEGRO
+            d.text((W / 2 - cam + xs[j], H * 0.47 + 40 * (1 - e)), self.tx(p), font=f, anchor="ls",
+                   fill=(*color, int(255 * min(1, e * 1.5) * (1 - salida))))
+
+    def _esc_letras(self, img, l, t, golpe, local, salida):
+        """La palabra que suena, letra a letra con distinta altura (cada letra «bota» al entrar)."""
+        n = self._actual(l, t)
+        if n < 0:
+            return
+        p = l.palabras[n]
+        tx = self.tx(p)
+        f = fuente("serif", 230)
+        while f.getlength(tx) > W - 120 and f.size > 90:
+            f = fuente("serif", f.size - 20)
+        x = W / 2 - f.getlength(tx) / 2
+        d = ImageDraw.Draw(img)
+        r = random.Random(hash(tx) & 0xFFFF)
+        for k, c in enumerate(tx):
+            e = rebote((t - p.inicio - k * 0.03) / 0.3)
+            dy = r.choice((-26, 0, 18, 34)) * (1 - 0.3 * e)
+            gris = k % 3 == 2
+            d.text((x, H * 0.48 + dy + 60 * (1 - e)), c, font=f, anchor="ls",
+                   fill=(*((90, 90, 90) if gris else self.NEGRO), int(255 * _lim(e * 2) * (1 - salida))))
+            x += f.getlength(c)
+        previa = " ".join(self.tx(q) for q in l.palabras[:n])[-28:]
+        if previa:
+            d.text((W / 2, H * 0.32), previa, font=fuente("serif", 70), anchor="mm",
+                   fill=(*self.GRANATE, int(200 * (1 - salida))))
+
+    def _esc_subrayado(self, img, l, t, golpe, local, salida):
+        """Dos líneas grandes; la palabra más larga lleva un trazo amarillo que se dibuja debajo."""
+        f = fuente("serif", 150)
+        filas = partir([self.tx(p) for p in l.palabras], f, W - 120)[:3]
+        clave = max(range(len(l.palabras)), key=lambda j: len(l.palabras[j].texto))
+        d = ImageDraw.Draw(img)
+        y = H * 0.42 - (len(filas) - 1) * 90
+        for fi in filas:
+            x = (W - ancho_fila(fi, f)) / 2
+            for j, tx, w in fi:
+                p = l.palabras[j]
+                if t >= p.inicio - 0.05:
+                    if j == clave:  # trazo de rotulador
+                        k = _lim((t - p.inicio) / 0.35)
+                        for gros in range(6):
+                            d.line((x - 10, y + 22 + gros * 6, x - 10 + (w + 20) * k, y + 16 + gros * 6 + 6 * math.sin(gros)),
+                                   fill=(*self.AMARILLO, int(230 * (1 - salida))), width=8)
+                    e = rebote((t - (p.inicio - 0.05)) / 0.25)
+                    color = self.GRANATE if j == clave else self.NEGRO
+                    d.text((x, y + 30 * (1 - e)), tx, font=f, anchor="ls", fill=(*color, int(255 * _lim(e * 2) * (1 - salida))))
+                x += w + f.getlength(" ")
+            y += 180
+
+    def _esc_notas(self, img, l, t, golpe, local, salida):
+        """App de notas: cabecera amarilla, la letra como párrafo y la palabra que suena grande arriba."""
+        d = ImageDraw.Draw(img)
+        a = int(255 * (1 - salida))
+        e = suave(local / 0.4)
+        y0 = 160 + 200 * (1 - e)
+        d.text((60, y0), "‹ Notas", font=fuente("seminegrita", 64), anchor="lm", fill=(*self.AMARILLO, a))
+        for k in range(3):  # deshacer / rehacer / compartir
+            cx = W - 330 + k * 110
+            d.ellipse((cx - 36, y0 - 36, cx + 36, y0 + 36), outline=(*self.AMARILLO, a), width=6)
+        n = self._actual(l, t)
+        if n >= 0:
+            d.text((60, y0 + 230), self.tx(l.palabras[n]), font=fuente("negra", 120), anchor="lm", fill=(*self.NEGRO, a))
+        k = self.lineas.index(l)
+        parrafo = " ".join(self.tx(x) for x in self.lineas[max(0, k - 3):k + 1])
+        fp = fuente("normal", 52)
+        yy = y0 + 380
+        for fi in partir(parrafo.split(), fp, W - 120)[-7:]:
+            d.text((60, yy), " ".join(tx for _, tx, _ in fi), font=fp, anchor="lm", fill=(40, 40, 40, a))
+            yy += 70
+        d.line((60, yy + 20, 60 + (W - 120) * e, yy + 20), fill=(*self.AMARILLO, a), width=10)
+
+    def _esc_ilustrada(self, img, l, t, golpe, local, salida):
+        """La frase en el centro y muchos iconitos rosas (personas / corazones) que van apareciendo alrededor."""
+        f = fuente("serif", 120)
+        d = ImageDraw.Draw(img)
+        r = random.Random(hash(l.texto) & 0xFFFF)
+        for k in range(16):
+            x, y = r.uniform(80, W - 80), r.uniform(H * 0.18, H * 0.82)
+            if abs(y - H * 0.47) < 150:
+                y += 300 if y > H * 0.47 else -300
+            e = rebote((local - 0.3 - k * 0.07) / 0.3)
+            if e <= 0:
+                continue
+            s = 46 * e
+            col = (*self.ROSA_P, int(255 * (1 - salida)))
+            if k % 2:
+                d.ellipse((x - s * 0.5, y - s * 1.3, x + s * 0.5, y - s * 0.3), fill=col)
+                d.chord((x - s, y - s * 0.2, x + s, y + s * 1.6), 180, 360, fill=col)
+            else:
+                d.ellipse((x - s, y - s * 0.6, x, y + s * 0.4), fill=col)
+                d.ellipse((x, y - s * 0.6, x + s, y + s * 0.4), fill=col)
+                d.polygon([(x - s, y), (x + s, y), (x, y + s)], fill=col)
+        filas = partir([self.tx(p) for p in l.palabras], f, W - 140)[:3]
+        y = H * 0.47 - (len(filas) - 1) * 70
+        n = self._actual(l, t)
+        for fi in filas:
+            x = (W - ancho_fila(fi, f)) / 2
+            for j, tx, w in fi:
+                if j <= n:
+                    d.text((x, y), tx, font=f, anchor="ls",
+                           fill=(*(self.GRANATE if j == n else self.NEGRO), int(255 * (1 - salida))))
+                x += w + f.getlength(" ")
+            y += 140
+
+    def dibujar(self, img, t, golpe):
+        img = img.convert("RGBA")
+        self._fondo(img, t)
+        k = linea_activa(self.lineas, t, antes=0.3, despues=0.6) if self.lineas else None
+        if k is None:  # entre frases: el título pequeño en el centro
+            ImageDraw.Draw(img).text((W / 2, H / 2), self.cancion, font=fuente("serif", 64), anchor="mm",
+                                     fill=(*self.NEGRO, 255))
+            return img.convert("RGB")
+        l = self.lineas[k]
+        sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
+        fin = min(sig - 0.06, l.fin + 0.6)
+        local = t - (l.inicio - 0.3)
+        salida = _lim((t - (fin - 0.15)) / 0.15)
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        getattr(self, "_esc_" + self.plan[k])(capa, l, t, golpe, local, salida)
+        dx = int(W * 0.35 * (1 - suave(local / 0.3)) ** 2)  # la cámara llega deslizándose desde la derecha
+        if dx > 0:
+            img.alpha_composite(capa.crop((0, 0, W - dx, H)), (dx, 0))
+        else:
+            img.alpha_composite(capa)
+        return img.convert("RGB")
+
+
+class Poster(App):
+    """«Póster verde»: verde ácido, negro y blanco; letras condensadas gigantes como un póster de revista, tu portada
+    en duotono, mancha negra con la palabra, zoom con desenfoque, reloj que gira y cortes rápidos con destellos."""
+    VERDE, NEGRO, BLANCO = (140, 255, 58), (8, 8, 8), (250, 250, 248)
+    ESCENAS = ["poster", "zoom", "mancha", "vertical", "reloj", "poster", "zoom", "mancha"]
+
+    def _duotono(self):
+        if "duo" not in self._cache:
+            import numpy as np
+            g = np.asarray(self.portada.convert("L"), np.float32)[..., None] / 255
+            a = np.array(self.NEGRO, np.float32) * (1 - g) + np.array(self.VERDE, np.float32) * g
+            self._cache["duo"] = Image.fromarray(a.astype(np.uint8))
+        return self._cache["duo"]
+
+    def _condensada(self, texto, alto, color):
+        f = fuente("negra", int(alto * 1.25))
+        capa = Image.new("RGBA", (int(f.getlength(texto)) + 20, int(alto * 1.5)))
+        ImageDraw.Draw(capa).text((10, alto * 1.25), texto, font=f, anchor="ls", fill=(*color, 255))
+        return capa.resize((max(1, int(capa.width * 0.7)), capa.height), Image.BICUBIC)
+
+    def _esc_poster(self, img, l, t, golpe, local, salida):
+        img.paste((*self.VERDE, 255), (0, 0, W, H))
+        d = ImageDraw.Draw(img)
+        etiquetas = [self.tx(p).upper() for p in l.palabras][:4]
+        for k, et in enumerate(etiquetas):  # etiquetas de revista arriba
+            d.text((60 + k * (W - 120) / max(1, len(etiquetas) - 1 or 1), 70), et, font=fuente("negra", 30),
+                   anchor="mm" if 0 < k < len(etiquetas) - 1 else ("lm" if k == 0 else "rm"), fill=(*self.NEGRO, 255))
+        cs = 640
+        foto = self._duotono().resize((cs, cs))
+        n = self._actual_p(l, t)
+        palabras = [self.tx(p).upper() for p in l.palabras[:n + 1]]
+        y = 260
+        for k, fila in enumerate([palabras[i:i + 2] for i in range(0, len(palabras), 2)][-3:]):
+            capa = self._condensada(" ".join(fila), 300, self.NEGRO)
+            esc = min(1.0, (W - 60) / capa.width)
+            capa = capa.resize((int(capa.width * esc), int(capa.height * esc)))
+            img.alpha_composite(capa, (30, int(y)))
+            y += capa.height * 0.82
+            if k == 0:  # la portada en duotono, recortada por delante de las letras
+                img.paste(foto, (int(W / 2 - cs / 2 + 140), int(H * 0.36)))
+        fp = fuente("normal", 18)
+        for c in range(3):  # columnas de texto pequeño, como en una revista
+            for r_ in range(9):
+                d.text((60 + c * 330, H - 300 + r_ * 26), (l.texto + " ") * 2, font=fp, anchor="lm",
+                       fill=(*self.NEGRO, 200))
+        d.text((34, H * 0.55), self.cancion.upper(), font=fuente("negra", 44), anchor="lm", fill=(*self.NEGRO, 255))
+
+    def _actual_p(self, l, t):
+        n = 0
+        for j, p in enumerate(l.palabras):
+            if t >= p.inicio - 0.04:
+                n = j
+        return n
+
+    def _esc_zoom(self, img, l, t, golpe, local, salida):
+        """Fondo negro; la palabra entra disparada desde la cámara con desenfoque de zoom."""
+        img.paste((*self.NEGRO, 255), (0, 0, W, H))
+        n = self._actual_p(l, t)
+        p = l.palabras[n]
+        e = _lim((t - (p.inicio - 0.04)) / 0.18)
+        capa = self._condensada(self.tx(p).upper(), 340, self.VERDE if n % 2 else self.BLANCO)
+        esc = min(1.0, (W - 80) / capa.width) * (2.6 - 1.6 * suave(e))
+        capa = capa.resize((max(1, int(capa.width * esc)), max(1, int(capa.height * esc))), Image.BILINEAR)
+        if e < 1:
+            for k in range(3):  # estela del zoom
+                eco = capa.resize((int(capa.width * (1 + 0.15 * (k + 1))), int(capa.height * (1 + 0.15 * (k + 1)))))
+                eco.putalpha(eco.getchannel("A").point(lambda v, k=k: v * (60 - 15 * k) // 255))
+                img.alpha_composite(eco, (int(W / 2 - eco.width / 2), int(H / 2 - eco.height / 2)))
+        img.alpha_composite(capa, (int(W / 2 - capa.width / 2), int(H / 2 - capa.height / 2)))
+
+    def _esc_mancha(self, img, l, t, golpe, local, salida):
+        """Fondo blanco con barras grises; mancha negra orgánica que respira con la palabra dentro."""
+        img.paste((*self.BLANCO, 255), (0, 0, W, H))
+        d = ImageDraw.Draw(img)
+        for k in range(4):
+            yb = H * (0.2 + 0.18 * k) + 40 * math.sin(t * 2 + k)
+            d.rectangle((0, yb, W * (0.3 + 0.15 * k), yb + 26), fill=(205, 205, 205, 255))
+        e = rebote(local / 0.4)
+        cx, cy, r0 = W / 2, H / 2, 360 * e * (1 + 0.05 * golpe)
+        import numpy as np
+        pts = [(cx + r0 * (1 + 0.12 * math.sin(a * 3 + t * 3) + 0.06 * math.sin(a * 7 - t * 2)) * math.cos(a),
+                cy + r0 * (1 + 0.12 * math.sin(a * 3 + t * 3) + 0.06 * math.sin(a * 7 - t * 2)) * math.sin(a))
+               for a in np.linspace(0, 2 * math.pi, 60)]
+        d.polygon(pts, fill=(*self.NEGRO, 255))
+        n = self._actual_p(l, t)
+        tx = self.tx(l.palabras[n]).lower()
+        f = fuente("negra", 220)
+        while f.getlength(tx) > r0 * 1.6 and f.size > 70:
+            f = fuente("negra", f.size - 20)
+        d.text((cx, cy), tx, font=f, anchor="mm", fill=(*self.BLANCO, 255))
+
+    def _esc_vertical(self, img, l, t, golpe, local, salida):
+        """Negro con el título en vertical a la izquierda, la portada girando en 3D y la palabra en verde."""
+        img.paste((*self.NEGRO, 255), (0, 0, W, H))
+        tit = self._condensada(self.cancion.upper(), 120, self.VERDE).rotate(90, expand=True)
+        img.alpha_composite(tit, (30, int(H / 2 - tit.height / 2)))
+        e, a = self._entrada(local, 0.4)
+        foto = self._np(self._duotono().resize((560, 560)).convert("RGBA"))
+        pegar_3d(img, foto, W / 2 + 70, H * 0.4, 0.15 * math.sin(t), 0.6 * math.sin(t * 1.3) - 0.4 * (1 - e), 0,
+                 0.9 + 0.1 * e, a)
+        n = self._actual_p(l, t)
+        capa = self._condensada(" ".join(self.tx(p).upper() for p in l.palabras[max(0, n - 1):n + 1]), 170, self.VERDE)
+        esc = min(1.0, (W - 220) / capa.width)
+        capa = capa.resize((max(1, int(capa.width * esc)), max(1, int(capa.height * esc))))
+        img.alpha_composite(capa, (int(W / 2 + 70 - capa.width / 2), int(H * 0.66)))
+
+    def _esc_reloj(self, img, l, t, golpe, local, salida):
+        """Esfera de reloj verde con las agujas girando muy rápido y la palabra en el centro."""
+        img.paste((*self.NEGRO, 255), (0, 0, W, H))
+        d = ImageDraw.Draw(img)
+        cx, cy, r = W / 2, H * 0.45, 420
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(*self.VERDE, 255), width=14)
+        for k in range(60):
+            a = k * math.pi / 30
+            l0 = 0.86 if k % 5 else 0.78
+            d.line((cx + r * l0 * math.cos(a), cy + r * l0 * math.sin(a), cx + r * 0.94 * math.cos(a),
+                    cy + r * 0.94 * math.sin(a)), fill=(*self.VERDE, 255), width=4 if k % 5 else 10)
+        for vel, largo, gros in ((9, 0.85, 8), (1.4, 0.6, 16)):
+            a = t * vel - math.pi / 2
+            d.line((cx, cy, cx + r * largo * math.cos(a), cy + r * largo * math.sin(a)), fill=(*self.BLANCO, 255), width=gros)
+        n = self._actual_p(l, t)
+        capa = self._condensada(self.tx(l.palabras[n]).upper(), 150, self.VERDE)
+        img.alpha_composite(capa, (int(cx - capa.width / 2), int(cy + r + 40)))
+
+    def dibujar(self, img, t, golpe):
+        img = img.convert("RGBA")
+        k = linea_activa(self.lineas, t, antes=0.25, despues=0.5) if self.lineas else None
+        if k is None:
+            img.paste((*self.NEGRO, 255), (0, 0, W, H))
+            capa = self._condensada(self.cancion.upper(), 260, self.VERDE)
+            esc = min(1.0, (W - 80) / capa.width)
+            capa = capa.resize((max(1, int(capa.width * esc)), max(1, int(capa.height * esc))))
+            img.alpha_composite(capa, (int(W / 2 - capa.width / 2), int(H / 2 - capa.height / 2)))
+        else:
+            l = self.lineas[k]
+            local = t - (l.inicio - 0.25)
+            getattr(self, "_esc_" + self.plan[k])(img, l, t, golpe, local, 0.0)
+            if local < 0.07:  # destello blanco en cada corte
+                img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(230 * (1 - local / 0.07)))))
+        return self._efectos(img.convert("RGB"), t, golpe)
+
+
 class Mezcla(Base):
     def __init__(self, lineas, modos=None, **op):
         super().__init__(lineas, **op)
-        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app")]
+        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster")]
         self.rng.shuffle(disponibles)
         cola = []
         self.bloques = []
@@ -1936,13 +2243,14 @@ class Mezcla(Base):
 
 MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
          "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
-         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "pro": Pro, "app": App, "mezcla": Mezcla}
+         "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "pro": Pro, "app": App,
+         "tipografia": Tipografia, "poster": Poster, "mezcla": Mezcla}
 
 
 def crear(modo, lineas, **opciones):
     if not lineas or modo in (None, "", "clasica"):
         return None
     if modo == "aleatorio":
-        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app")]
+        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster")]
         modo = random.Random(opciones.get("semilla", 0)).choice(posibles)
     return MODOS.get(modo, Mezcla)(lineas, **opciones)

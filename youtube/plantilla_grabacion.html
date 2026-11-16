@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>grabacion</title>
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; }
+  body {
+    width: __W__px; height: __H__px; position: relative;
+    background: var(--bg); color: var(--ink);
+    font-family: "Arial Black", "Inter Black", "Segoe UI Black", Impact, "DejaVu Sans", sans-serif;
+  }
+  #escenario { position: absolute; display: block; }
+  #gancho {
+    position: absolute; left: 60px; right: 60px; display: flex; align-items: center; justify-content: center;
+    text-align: center; font-weight: 900; line-height: 1.08; letter-spacing: -1px;
+  }
+  #gancho b { color: var(--accent); }
+  #frase {
+    position: absolute; left: 110px; right: 110px; display: flex; align-items: center; justify-content: center;
+    text-align: center; font-family: "Segoe UI", Inter, "DejaVu Sans", Arial, sans-serif; font-weight: 700;
+    line-height: 1.25;
+  }
+</style>
+</head>
+<body>
+<div id="gancho"></div>
+<svg id="escenario" xmlns="http://www.w3.org/2000/svg"><g id="bg"></g><g id="fg"></g></svg>
+<div id="frase"></div>
+
+<script type="application/json" id="storyboard-data">__STORYBOARD__</script>
+<script type="application/json" id="library-data">__LIBRARY__</script>
+<script type="application/json" id="config-data">__CONFIG__</script>
+<script>
+__RUNTIME__
+</script>
+<script>
+(function () {
+  "use strict";
+  var sb = JSON.parse(document.getElementById("storyboard-data").textContent);
+  var lib = JSON.parse(document.getElementById("library-data").textContent);
+  var cfg = JSON.parse(document.getElementById("config-data").textContent);
+  var RT = window.StickRT;
+  var style = lib.styles[sb.style] || lib.styles.whiteboard;
+  var total = RT.total(sb);
+
+  var root = document.documentElement.style;
+  root.setProperty("--bg", style.bg);
+  root.setProperty("--ink", style.ink);
+  root.setProperty("--accent", style.accent);
+
+  // El dibujo (1280x720) recortado a su zona útil y colocado donde diga la configuración.
+  var svg = document.getElementById("escenario");
+  var c = cfg.recorte, e = cfg.escenario;
+  svg.setAttribute("viewBox", c.x + " " + c.y + " " + c.w + " " + c.h);
+  svg.setAttribute("width", e.w); svg.setAttribute("height", e.h);
+  svg.style.left = e.x + "px"; svg.style.top = e.y + "px";
+  document.getElementById("bg").innerHTML = RT.background(lib, sb.style);
+
+  // Gancho grande arriba (short). Las palabras entre *asteriscos* van en color de acento.
+  var g = document.getElementById("gancho");
+  if (cfg.gancho) {
+    var safe = cfg.gancho.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    g.innerHTML = "<span>" + safe.replace(/\*([^*]+)\*/g, "<b>$1</b>") + "</span>";
+    g.style.top = cfg.gancho_caja.y + "px"; g.style.height = cfg.gancho_caja.h + "px";
+    g.style.fontSize = cfg.gancho_caja.size + "px";
+  } else { g.style.display = "none"; }
+
+  // Frase debajo del dibujo (largo).
+  var fr = document.getElementById("frase");
+  if (cfg.frase_caja) {
+    fr.style.top = cfg.frase_caja.y + "px"; fr.style.height = cfg.frase_caja.h + "px";
+    fr.style.fontSize = cfg.frase_caja.size + "px";
+  } else { fr.style.display = "none"; }
+
+  var fg = document.getElementById("fg"), escenaMostrada = -1;
+  window.pintar = function (T) {
+    var loc = RT.locate(sb, Math.min(T, total - 0.001));
+    fg.innerHTML = RT.frame(sb, lib, sb.style, loc.index, loc.t, { T: T });
+    if (cfg.frase_caja && loc.index !== escenaMostrada) {
+      escenaMostrada = loc.index;
+      fr.textContent = sb.scenes[loc.index].caption || "";
+    }
+    return loc.index;
+  };
+  window.duracionTotal = total;
+  window.pintar(0);
+})();
+</script>
+</body>
+</html>

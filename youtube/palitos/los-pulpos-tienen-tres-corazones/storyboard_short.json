@@ -1,0 +1,308 @@
+{
+ "title": "El pulpo tiene 3 corazones",
+ "style": "blueprint",
+ "scenes": [
+  {
+   "id": "gancho",
+   "duration": 5,
+   "title": "3 corazones",
+   "caption": "Un pulpo tiene tres corazones. Y no, no es un error de la naturaleza: los necesita todos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "shrug",
+     "expression": "surprised",
+     "keys": [
+      {
+       "at": 2.6,
+       "pose": "point",
+       "expression": "happy",
+       "say": "¡Tres!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "path",
+     "x": 640,
+     "y": 400,
+     "size": 260,
+     "appear": 0.2,
+     "d": "M28 55 C28 15 72 15 72 55 M28 55 C22 70 16 80 6 84 M38 58 C36 72 32 84 24 94 M50 59 C50 74 50 86 50 96 M62 58 C64 72 68 84 76 94 M72 55 C78 70 84 80 94 84 M41 40 L41 44 M59 40 L59 44"
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 880,
+     "y": 250,
+     "size": 70,
+     "appear": 0.9
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 960,
+     "y": 340,
+     "size": 70,
+     "appear": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 880,
+     "y": 430,
+     "size": 70,
+     "appear": 1.9
+    }
+   ]
+  },
+  {
+   "id": "branquias",
+   "duration": 6,
+   "title": "Dos para las branquias",
+   "caption": "Dos de ellos bombean la sangre hacia las branquias, que es donde se carga de oxígeno.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "explain",
+     "expression": "happy",
+     "keys": [
+      {
+       "at": 2.5,
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 520,
+     "y": 300,
+     "size": 80,
+     "color": "accent2",
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 520,
+     "y": 470,
+     "size": 80,
+     "color": "accent2",
+     "appear": 0.6
+    },
+    {
+     "type": "arrow",
+     "x": 575,
+     "y": 300,
+     "x2": 760,
+     "y2": 375,
+     "bend": -30,
+     "appear": 1.6
+    },
+    {
+     "type": "arrow",
+     "x": 575,
+     "y": 470,
+     "x2": 760,
+     "y2": 400,
+     "bend": 30,
+     "appear": 1.8
+    },
+    {
+     "type": "box",
+     "x": 880,
+     "y": 390,
+     "w": 210,
+     "h": 110,
+     "label": "Branquias",
+     "appear": 2.4
+    },
+    {
+     "type": "text",
+     "x": 880,
+     "y": 510,
+     "text": "+ oxígeno",
+     "size": "m",
+     "color": "accent",
+     "appear": 3.2
+    }
+   ]
+  },
+  {
+   "id": "principal",
+   "duration": 6,
+   "title": "El grande, a todo el cuerpo",
+   "caption": "El tercero, que es el más grande y el más fuerte, la reparte por todo el cuerpo.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "point",
+     "expression": "happy",
+     "keys": [
+      {
+       "at": 3.0,
+       "pose": "confident"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 620,
+     "y": 380,
+     "size": 170,
+     "color": "accent",
+     "appear": 0.3
+    },
+    {
+     "type": "arrow",
+     "x": 720,
+     "y": 330,
+     "x2": 920,
+     "y2": 230,
+     "appear": 1.6
+    },
+    {
+     "type": "arrow",
+     "x": 730,
+     "y": 390,
+     "x2": 950,
+     "y2": 390,
+     "appear": 1.8
+    },
+    {
+     "type": "arrow",
+     "x": 720,
+     "y": 450,
+     "x2": 920,
+     "y2": 550,
+     "appear": 2.0
+    }
+   ]
+  },
+  {
+   "id": "azul",
+   "duration": 6,
+   "title": "Sangre azul",
+   "caption": "Y además su sangre es azul, porque lleva el oxígeno con cobre en vez de con hierro, como la nuestra.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "surprised",
+     "expression": "surprised",
+     "keys": [
+      {
+       "at": 2.8,
+       "pose": "explain",
+       "expression": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 560,
+     "y": 380,
+     "size": 150,
+     "color": "accent2",
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 830,
+     "y": 320,
+     "text": "Cobre = azul",
+     "size": "l",
+     "color": "accent",
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 830,
+     "y": 430,
+     "text": "Hierro = rojo",
+     "size": "m",
+     "color": "muted",
+     "appear": 2.8
+    }
+   ]
+  },
+  {
+   "id": "nadar",
+   "duration": 7,
+   "title": "Nadar le cuesta",
+   "caption": "Cuando nada a chorro, su corazón principal se para unos instantes. Por eso el pulpo prefiere ir arrastrándose.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "think",
+     "expression": "thinking",
+     "keys": [
+      {
+       "at": 3.6,
+       "pose": "confident",
+       "expression": "happy",
+       "say": "¡Mejor andando!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "path",
+     "x": 640,
+     "y": 330,
+     "size": 180,
+     "appear": 0.2,
+     "d": "M28 55 C28 15 72 15 72 55 M28 55 C22 70 16 80 6 84 M38 58 C36 72 32 84 24 94 M50 59 C50 74 50 86 50 96 M62 58 C64 72 68 84 76 94 M72 55 C78 70 84 80 94 84 M41 40 L41 44 M59 40 L59 44",
+     "keys": [
+      {
+       "at": 0.4,
+       "x": 900,
+       "y": 220,
+       "dur": 1.2
+      },
+      {
+       "at": 3.6,
+       "x": 860,
+       "y": 520,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 560,
+     "y": 210,
+     "size": 80,
+     "color": "accent",
+     "appear": 1.4,
+     "disappear": 3.4
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 560,
+     "y": 210,
+     "size": 100,
+     "appear": 1.9,
+     "disappear": 3.4
+    }
+   ]
+  }
+ ]
+}

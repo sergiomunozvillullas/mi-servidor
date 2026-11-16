@@ -8,3 +8,17 @@
   lyrics con el estilo X» (póster verde, notas tipográficas, Apple blur, mixed media VFX, interfaz de móvil…),
   implementarlo según esa ficha y generarlo.
 - Skill para ver vídeos: `/watch` (`.claude/skills/watch`). TikTok está permitido en la red del entorno.
+
+## YouTube sin cara (Universo Curioso ES)
+
+- Código en `youtube/`: `generar.py --tema "..." --formato short|largo|ambos` y `galeria.py` (puerto 8090 para
+  revisar los vídeos antes de subir). Guía completa en `youtube/README.md`.
+- Si el usuario pide un vídeo sobre un tema: comprobar los datos (buscar fuentes), escribir en
+  `youtube/palitos/<slug-del-tema>/` `storyboard_short.json` (5 escenas, ~25-30 s, composición compacta entre
+  x≈250 y x≈1000 para que el recorte vertical salga grande), `storyboard_largo.json` (~10 escenas, 1-2 min) en
+  formato Sticklore (`youtube/sticklore/`) e `info.json` (gancho con *palabra* resaltada, titulo, descripcion,
+  fuentes); validar con `python sticklore/scripts/render.py check`, generar y mirar fotogramas.
+- La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
+- Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
+- Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,
+  los pulpos tienen tres corazones.

@@ -1,0 +1,85 @@
+# Generador de vídeos sin cara para YouTube
+
+Vídeos de ciencia con **muñecos de palitos** (Sticklore) y **voz de IA** (edge-tts, voz
+Álvaro). Todo gratis: no hay ninguna API de pago, ni claves, ni tarjeta.
+
+```
+python generar.py --tema "Los pulpos tienen tres corazones" --formato short
+python generar.py --tema "Los pulpos tienen tres corazones" --formato largo
+python generar.py --tema "Los pulpos tienen tres corazones" --formato ambos
+```
+
+| Formato | Tamaño | Duración | Escenas | Qué lleva |
+|---|---|---|---|---|
+| `short` | 1080×1920 | 25-30 s | 5 | Gancho grande arriba, dibujo centrado, subtítulos de 3 palabras con la que suena en amarillo |
+| `largo` | 1920×1080 | 1-2 min | ~10 | Dibujo grande y la frase debajo |
+
+Los vídeos salen en `output/shorts/` y `output/largos/`, cada uno con un `.txt` al lado con
+el título, la descripción, las fuentes y el recordatorio de marcar «contenido generado con IA».
+
+## 1. Instalar (solo la primera vez)
+
+1. **Python 3.10 o más nuevo**: https://www.python.org/downloads/ (en Windows, marca
+   «Add Python to PATH» al instalar).
+2. **ffmpeg** (necesita libass, que ya viene en las versiones normales):
+   - Windows: `winget install Gyan.FFmpeg` (y cierra y abre la terminal).
+   - Mac: `brew install ffmpeg`. Linux: `sudo apt install ffmpeg`.
+3. **Las librerías de Python y el navegador para grabar** (desde esta carpeta `youtube/`):
+
+```
+pip install -r requirements.txt
+```
+
+```
+python -m playwright install chromium
+```
+
+Comprobar que todo está: `ffmpeg -version` y `python -c "import edge_tts, playwright, numpy"`
+no deben dar error. La voz necesita internet (usa el servicio gratuito de voz de Microsoft Edge).
+
+## 2. Hacer un vídeo nuevo
+
+1. **Guion** (lo escribe Claude). Pídele, por ejemplo:
+   > Hazme un short y un largo sobre «Por qué los flamencos son rosas» con Sticklore.
+
+   Claude comprueba los datos y crea en `palitos/<tema>/`:
+   - `storyboard_short.json` (5 escenas) y `storyboard_largo.json` (~10 escenas), en formato
+     Sticklore (escenas con `caption` = narración, `actors` = muñecos, `props` = objetos).
+   - `info.json`: `gancho` (frase grande del short; lo que va entre `*asteriscos*` sale en
+     amarillo), `titulo`, `descripcion` y `fuentes`.
+2. **Generar**: `python generar.py --tema "Por qué los flamencos son rosas" --formato ambos`
+   (el nombre de la carpeta sale del tema: minúsculas y guiones).
+3. **Revisar** en la galería (abajo). Si algo no gusta, se cambia el guion y se vuelve a generar
+   (la voz ya hecha se reutiliza, así que la segunda vez va más rápido).
+
+## 3. Ver los vídeos antes de subir nada: la galería
+
+```
+python galeria.py
+```
+
+Abre http://localhost:8090 : salen todos los shorts y largos con su ficha para YouTube, y una
+barra con el progreso del vídeo que se esté generando. **No sube nada a ningún sitio.**
+
+## Cómo funciona por dentro
+
+1. Valida el guion con el validador oficial de Sticklore (`sticklore/scripts/render.py check`).
+2. Voz: edge-tts `es-ES-AlvaroNeural`, velocidad `+8%`, con `boundary="WordBoundary"` para
+   saber cuándo suena cada palabra. Se guarda en `palitos/<tema>/voz/` para no repetirla.
+3. **Sin silencios**: se recorta el silencio del principio y del final de cada frase, cualquier
+   pausa interna se acorta a 0,22 s como máximo, y cada escena dura exactamente
+   *0,12 s + frase + 0,28 s*. Todos los tiempos de la animación (apariciones, gestos, paseos)
+   se estiran o encogen en proporción.
+4. Graba la animación fotograma a fotograma a 30 fps con Playwright (Chromium sin ventana) y
+   ffmpeg la junta con la voz normalizada a −14 LUFS (`loudnorm`, dos pasadas). En el short,
+   los subtítulos se queman con libass (archivo ASS).
+
+`sticklore/` es una copia del plugin Sticklore (licencia MIT, ver `sticklore/LICENSE`) para que
+los vídeos salgan iguales en cualquier ordenador, tenga o no el plugin instalado.
+
+## Reglas del canal
+
+- Nunca pagar nada (ni APIs ni pruebas con tarjeta).
+- No subir a YouTube sin que lo pida el dueño del canal.
+- Al subir, marcar siempre «contenido alterado o sintético» = Sí (voz y animación hechas con IA).
+- Datos siempre comprobados; las fuentes van en `info.json` y en la descripción.

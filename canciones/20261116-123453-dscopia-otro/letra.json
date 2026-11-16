@@ -1,0 +1,233 @@
+[
+ [
+  {
+   "texto": "Pero",
+   "inicio": 11.35,
+   "fin": 11.69
+  },
+  {
+   "texto": "ya",
+   "inicio": 11.69,
+   "fin": 12.35
+  },
+  {
+   "texto": "no",
+   "inicio": 12.35,
+   "fin": 12.67
+  },
+  {
+   "texto": "sé",
+   "inicio": 12.67,
+   "fin": 12.89
+  },
+  {
+   "texto": "qué",
+   "inicio": 12.89,
+   "fin": 13.11
+  },
+  {
+   "texto": "creerme,",
+   "inicio": 13.11,
+   "fin": 13.71
+  },
+  {
+   "texto": "no.",
+   "inicio": 13.83,
+   "fin": 14.29
+  }
+ ],
+ [
+  {
+   "texto": "Estoy",
+   "inicio": 15.07,
+   "fin": 15.55
+  },
+  {
+   "texto": "buscando",
+   "inicio": 15.55,
+   "fin": 16.05
+  },
+  {
+   "texto": "la",
+   "inicio": 16.05,
+   "fin": 16.43
+  },
+  {
+   "texto": "vida",
+   "inicio": 16.43,
+   "fin": 16.85
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 16.85,
+   "fin": 17.03
+  },
+  {
+   "texto": "artista,",
+   "inicio": 17.03,
+   "fin": 17.57
+  },
+  {
+   "texto": "no.",
+   "inicio": 17.59,
+   "fin": 17.81
+  }
+ ],
+ [
+  {
+   "texto": "Aunque",
+   "inicio": 18.77,
+   "fin": 19.25
+  },
+  {
+   "texto": "a",
+   "inicio": 19.25,
+   "fin": 19.39
+  },
+  {
+   "texto": "veces",
+   "inicio": 19.39,
+   "fin": 19.77
+  },
+  {
+   "texto": "me",
+   "inicio": 19.77,
+   "fin": 20.01
+  },
+  {
+   "texto": "siento",
+   "inicio": 20.01,
+   "fin": 20.37
+  },
+  {
+   "texto": "está.",
+   "inicio": 20.37,
+   "fin": 20.99
+  }
+ ],
+ [
+  {
+   "texto": "Tantas",
+   "inicio": 22.39,
+   "fin": 22.87
+  },
+  {
+   "texto": "marcas",
+   "inicio": 22.87,
+   "fin": 23.37
+  },
+  {
+   "texto": "ya",
+   "inicio": 23.37,
+   "fin": 23.55
+  },
+  {
+   "texto": "no",
+   "inicio": 23.55,
+   "fin": 23.79
+  },
+  {
+   "texto": "se",
+   "inicio": 23.79,
+   "fin": 23.99
+  },
+  {
+   "texto": "registran,",
+   "inicio": 23.99,
+   "fin": 24.83
+  }
+ ],
+ [
+  {
+   "texto": "ya",
+   "inicio": 24.83,
+   "fin": 25.07
+  },
+  {
+   "texto": "se",
+   "inicio": 25.07,
+   "fin": 25.31
+  },
+  {
+   "texto": "marchan",
+   "inicio": 25.31,
+   "fin": 25.91
+  },
+  {
+   "texto": "y",
+   "inicio": 25.91,
+   "fin": 26.13
+  },
+  {
+   "texto": "no",
+   "inicio": 26.13,
+   "fin": 26.23
+  },
+  {
+   "texto": "me",
+   "inicio": 26.23,
+   "fin": 26.37
+  }
+ ],
+ [
+  {
+   "texto": "dejan",
+   "inicio": 26.37,
+   "fin": 26.95
+  },
+  {
+   "texto": "ni",
+   "inicio": 26.95,
+   "fin": 27.11
+  },
+  {
+   "texto": "una",
+   "inicio": 27.11,
+   "fin": 27.31
+  },
+  {
+   "texto": "piz,",
+   "inicio": 27.31,
+   "fin": 27.73
+  },
+  {
+   "texto": "piz.",
+   "inicio": 27.73,
+   "fin": 27.89
+  }
+ ],
+ [
+  {
+   "texto": "No",
+   "inicio": 27.89,
+   "fin": 28.03
+  },
+  {
+   "texto": "te",
+   "inicio": 28.03,
+   "fin": 28.15
+  },
+  {
+   "texto": "odio,",
+   "inicio": 28.15,
+   "fin": 28.87
+  },
+  {
+   "texto": "pero",
+   "inicio": 28.87,
+   "fin": 29.17
+  },
+  {
+   "texto": "ya",
+   "inicio": 29.17,
+   "fin": 29.55
+  },
+  {
+   "texto": "no.",
+   "inicio": 29.55,
+   "fin": 29.79
+  }
+ ]
+]

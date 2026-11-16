@@ -44,18 +44,17 @@ Probar en tu PC sin TikTok: `pip install -r videoclip/requirements.txt` y
 
 ## 🎹 Estudio Ritmo (`/p/8200/`)
 
-Estudio de música en el navegador que arranca solo en su propio puerto (8200) junto al servidor.
-Se abre desde el panel o en `https://<tu-web>/p/8200/` (es **privado** con tu contraseña;
-puedes hacerlo público con el candado del panel).
+App para **hacer beats** en el navegador (estilo iPhone, negro y rojo) que arranca sola en el puerto 8200.
+Se abre desde el panel o en `https://<tu-web>/p/8200/` (es **privada** con tu contraseña; el candado del panel
+la hace pública).
 
-- **Secuenciador de canales**: bombo, caja, palmas, charles, tom, cencerro y sintes (bajo, lead, pluck, pad,
-  piano eléctrico, sub 808), todo generado por código. También puedes **subir tus propias muestras**.
-- **Piano roll** por canal, **patrones** (16/32/64 pasos), **playlist** para montar la canción,
-  **mezclador** de 8 pistas + master con graves/agudos, eco, reverb, panorama y vúmetros.
-- Pestaña **🎼 Melodías**: eliges tonalidad (Do…Si) y escala (mayor, menor, pentatónicas, blues, modos…) y la
-  rejilla solo muestra notas de esa escala. Sintetizador con presets (piano, pluck, lead, supersaw, pad, campana,
-  flauta, chip 8-bit, bajo) y deslizadores (onda, brillo, forma, vibrato, eco, reverb). «🎲 Idea» crea una melodía
-  y «Pasar al estudio» la convierte en canal + patrón.
-- BPM, swing, metrónomo, grabación con el teclado del ordenador y **exportar a WAV**.
-- Los proyectos y las muestras se guardan en `~/mi-espacio/estudio` (y de ahí a GitHub con el resto).
+- **🔒 Tonalidad bloqueada**: eliges nota y escala y la melodía, los acordes y el bajo **solo** pueden usar esas notas.
+- **Beat**: kits Trap / Boom bap / House / Lo-fi, 16 pasos con redobles ×2 ×3 (mantén pulsado), groove y «🎲 Ritmo».
+- **Melodía**: rejilla con solo las notas de la escala, pads para tocar, «🎲 Idea» y sintetizador con presets
+  (Pluck, Campana, Lead, Flauta, Piano, Supersaw, Chip) y ajustes (brillo, golpe, entrada, cola, grosor, vibrato,
+  distorsión, espacio, eco…).
+- **Acordes**: 4 compases con los 7 acordes de la escala, ideas de progresiones, estilo (largos, golpes, arpegio)
+  y **bajo 808** que sigue a los acordes (y al bombo) solo.
+- **Mezcla** por partes y **Canción**: 4 escenas (A–D) que se ordenan para montar el tema.
+- Deshacer, guardar en el servidor (`~/mi-espacio/estudio`) y exportar a WAV.
 - Cambia el puerto con la variable `ESTUDIO_PUERTO`. Código en `estudio/` y `estudio_lanzador.py`.

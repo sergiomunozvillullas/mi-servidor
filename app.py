@@ -150,7 +150,7 @@ def panel():
     est_priv = estudio_lanzador.es_privado()
     estudio = ("<tr><td class=ico>🎹</td><td><b>Estudio Ritmo</b><br>"
                f"<span class=muted>{'🔒 Privada' if est_priv else '🌐 Pública'} · puerto {ep} · "
-               "secuenciador, melodías, piano roll y mezclador</span></td>"
+               "beats, melodías, acordes y sintetizadores</span></td>"
                f"<td><div class=acciones-app><a class=btn href='/p/{ep}/' target=_blank>Abrir</a>"
                f"{copiar(f'{base}/p/{ep}/')}"
                f"<form method=post><input type=hidden name=accion value=estudio_privado>"

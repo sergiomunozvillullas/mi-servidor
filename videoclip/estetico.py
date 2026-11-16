@@ -199,7 +199,8 @@ class Fuente:
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
                  modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False,
-                 objetos=None, dir_objetos=None, pro=False):
+                 objetos=None, dir_objetos=None, pro=False, juego=False):
+        self.juego = juego  # un solo vídeo de fondo (p. ej. un juego) que corre seguido, sin cortes ni filtros
         self.a = analisis
         self.lineas = lineas
         self.titulo = titulo.lower() if minusculas else titulo
@@ -229,6 +230,8 @@ class Estetico:
         if pro:
             self.efectos.eventos = []
             self.tabla = tabla_filtro("cine")
+        if juego:
+            self.efectos.eventos = []
         if self.objetos and self.objetos.eventos:  # lo que ya anima la IA no se repite con las figuras fijas
             tramos = self.objetos.tramos()
             self.efectos.eventos = [(e, i, f) for e, i, f in self.efectos.eventos
@@ -236,7 +239,7 @@ class Estetico:
                                     not any(i < f2 and i2 < f for i2, f2 in tramos)]
         self.color_letra = (255, 250, 244)
         # puntos fijos = una imagen por frase (escenario «historia»), en orden; si no, cortes al ritmo
-        self.fundido = puntos is not None
+        self.fundido = puntos is not None and not juego
         self.mov3d = mov3d  # imágenes convertidas en planos animados (cámara 3D + atmósfera)
         if mov3d:
             import movimiento
@@ -251,6 +254,11 @@ class Estetico:
             dur = self.puntos[k + 1] - self.puntos[k]
             total = _duracion(ruta) if ruta and ruta.lower().endswith(EXT_VIDEO) else 0
             ini = self.rng.uniform(0, max(0.0, total - dur - 0.5)) if total else 0
+            if juego and total:  # el vídeo sigue donde se quedó (los trozos son solo para hacerlo en paralelo)
+                if k == 0:
+                    self._juego_ini = self.rng.uniform(0, max(0.0, total - analisis.duracion)) \
+                        if total > analisis.duracion else 0.0
+                ini = (self._juego_ini + self.puntos[k]) % max(1.0, total - 0.2)
             self.escenas.append((self.puntos[k], self.puntos[k + 1], ruta, ini))
         # viñeta y grano precalculados
         y, x = np.mgrid[0:H, 0:W]
@@ -265,7 +273,9 @@ class Estetico:
 
     def _encuadre(self, img, avance, golpe, direccion, extra=None):
         """Zoom lento (Ken Burns) + empujón en cada beat; en modo cámara, el fondo sigue a la cámara."""
-        z = 1 + 0.07 * avance + 0.025 * golpe
+        if self.juego:  # vídeo seguido: sin zoom que se reinicie ni paneo; solo un empujón con el beat
+            avance, direccion, extra = 0.5, 0, None
+        z = (1.04 if self.juego else 1 + 0.07 * avance) + 0.025 * golpe
         if extra:
             z *= max(0.9, min(1.25, extra[2]))
         z = max(1.0, min(z, MARGEN - 0.001))
@@ -280,6 +290,8 @@ class Estetico:
         return img.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
 
     def _color(self, img, i):
+        if self.juego:  # el juego tal cual, solo una viñeta suave para que la letra se lea mejor
+            return ImageChops.multiply(img, self.vineta)
         if self.pro:
             return self._color_pro(img, i)
         if self.filtro == "bn":
@@ -492,7 +504,7 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                         img = Image.blend(anterior, img, suave_fundido(desde_corte / 6))
                 elif est.fundido and n > 0 and desde_corte < 12 and anterior is not None:  # fundido entre imágenes
                     img = Image.blend(anterior, img, suave_fundido(desde_corte / 12))
-                elif n > 0 and desde_corte < 4 and not est.escena and not est.pro:  # destello suave en cada corte
+                elif n > 0 and desde_corte < 4 and not est.escena and not est.pro and not est.juego:  # destello en cada corte
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
                 if (est.fundido or est.pro) and f_fin - i <= 1:
                     anterior = img.copy()  # último fotograma (sin letra) para fundirlo con la siguiente imagen

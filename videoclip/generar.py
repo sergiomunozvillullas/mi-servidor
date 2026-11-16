@@ -206,6 +206,17 @@ def main(carpeta):
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
                                  semilla=semilla)
+        elif escena == "gameplay":  # tu vídeo de un juego de fondo, seguido, con la letra encima
+            fondos = [p for p in glob.glob(os.path.join(fuente_dir, "fondo.*"))
+                      if p.lower().endswith((".mp4", ".mov", ".webm", ".m4v", ".mkv"))]
+            if not fondos:
+                raise RuntimeError("No hay vídeo de fondo: sube tu grabación del juego.")
+            progreso.informar(60, "Poniendo tu vídeo de fondo…", forzar=True)
+            n = max(1, min(8, int(a.duracion // 6)))  # trozos solo para hacerlo en paralelo (el vídeo va seguido)
+            estetico.renderizar(a, lineas, clip, video, fondos, titulo=cfg.get("titulo", ""),
+                                minusculas=cfg.get("minusculas", False),
+                                modo_letra=cfg.get("letra_animada") or "pro", semilla=semilla,
+                                puntos=[a.duracion * k / n for k in range(n)], juego=True)
         elif pro and clips_pro:
             progreso.informar(70, "Montando el vídeo como un editor…", forzar=True)
             estetico.renderizar(a, lineas, clip, video, clips_pro, titulo=cfg.get("titulo", ""),

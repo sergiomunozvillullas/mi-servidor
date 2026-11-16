@@ -53,7 +53,8 @@ ESCENARIOS = {"pro": "🎬 Editor profesional: vídeos reales según tu letra",
               "clips": "👩 Clips aesthetic de chicas (Pexels o tus clips)",
               "lago": "🌙 Lago: la letra se refleja en el agua", "paisaje": "🏔️ Paisaje al atardecer",
               "lluvia": "🌧️ Lluvia en la ventana y luces de ciudad", "galaxia": "🌌 Viaje por la galaxia",
-              "visualizador": "🎵 Visualizador de música"}
+              "visualizador": "🎵 Visualizador de música",
+              "gameplay": "🎮 Vídeo de un juego de fondo (sube tu grabación, p. ej. Mario Kart)"}
 FILTROS = {"calido": "Cálido (película)", "suave": "Suave rosado", "noche": "Frío / noche", "bn": "Blanco y negro"}
 POR_DEFECTO = {"hashtags": "#musica #cantante #nuevamusica #parati #fyp", "paleta": "neon",
                "modo": "directo", "privacidad": "PUBLIC_TO_EVERYONE", "publicar": True, "titulo": "",
@@ -1431,6 +1432,8 @@ def inicio():
                     "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY")
                 else "PUBLIC_TO_EVERYONE",
             }
+            if cfg["escena"] == "gameplay" and not (request.files.get("fondo_video") and request.files["fondo_video"].filename):
+                raise RuntimeError("Para «vídeo de un juego de fondo» sube tu grabación del juego en Opciones.")
             _guardar_ajustes({k: cfg[k] for k in ("hashtags", "paleta", "modo", "privacidad", "publicar", "estilo", "tematica", "filtro", "letra_animada", "modos_mezcla", "escena")}
                              | {"version": 4, "revisar_letra": cfg["solo_letra"]})
             aj = _ajustes()
@@ -1445,6 +1448,17 @@ def inicio():
                 pext = os.path.splitext(portada.filename)[1].lower()
                 if pext in (".jpg", ".jpeg", ".png", ".webp"):
                     _subir(f"{base}/portada{pext}", portada.read(), f"Portada: {nombre}")
+            fondo = request.files.get("fondo_video")
+            if fondo and fondo.filename:  # vídeo de un juego (o lo que sea) que va de fondo todo el rato
+                fext = os.path.splitext(fondo.filename)[1].lower()
+                if fext not in (".mp4", ".mov", ".webm", ".m4v", ".mkv"):
+                    raise RuntimeError("El vídeo de fondo tiene que ser mp4, mov, webm o mkv.")
+                datos_fondo = fondo.read()
+                if len(datos_fondo) > 90 * 1024 * 1024:
+                    raise RuntimeError("El vídeo de fondo pesa más de 90 MB: sube un trozo más corto.")
+                _subir(f"{base}/fondo{fext}", datos_fondo, f"Vídeo de fondo: {nombre}")
+            elif cfg["escena"] == "gameplay":
+                raise RuntimeError("Para «vídeo de un juego de fondo» sube tu grabación del juego en Opciones.")
             for n, c in enumerate(request.files.getlist("clips")[:20]):
                 cext = os.path.splitext(c.filename or "")[1].lower()
                 if cext in (".mp4", ".mov", ".webm", ".m4v", ".jpg", ".jpeg", ".png", ".webp"):
@@ -1546,9 +1560,19 @@ def inicio():
   <details class=opciones id=opciones>
     <summary><span class=flecha>⌃</span> Opciones <small class=t3>(ya vienen puestas)</small></summary>
     <div class=grupo>
-      <label class=fila><span>Escenario</span><select name=escena>{escenarios}</select></label>
+      <label class=fila><span>Escenario</span><select name=escena id=sel-escena>{escenarios}</select></label>
+      <div class=fila id=fila-fondo hidden><span>Tu vídeo del juego <small class=t3>(hasta 90 MB)</small></span>
+        <label class=boton-archivo><input type=file name=fondo_video id=fondo-video accept="video/*">
+          <span class=ba-icono>🎮</span><span id=fondo-nombre>Elegir vídeo</span></label></div>
       <label class=fila><span>Letra animada</span><select name=letra_animada>{animaciones}</select></label>
     </div>
+    <script>(() => {{
+      const s = document.getElementById("sel-escena"), f = document.getElementById("fila-fondo");
+      const v = document.getElementById("fondo-video"), n = document.getElementById("fondo-nombre");
+      const ver = () => {{ f.hidden = s.value !== "gameplay"; }};
+      s.addEventListener("change", ver); ver();
+      v.addEventListener("change", () => {{ n.textContent = v.files[0] ? v.files[0].name.slice(0, 22) : "Elegir vídeo"; }});
+    }})();</script>
     <div class=grupo>
       <div class=fila><span>Trozo de la canción <small class=t3>(segundos)</small></span>
         <span class=doble><input name=inicio inputmode=decimal placeholder="desde 0">

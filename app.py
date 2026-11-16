@@ -9,6 +9,7 @@ from flask import Flask, jsonify, redirect, request, session, url_for
 import almacen
 import comun
 import despertador
+import estudio_lanzador
 import proxy
 import terminal
 import videoclip_web
@@ -22,6 +23,7 @@ terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
 almacen.arrancar()
 despertador.arrancar()
+estudio_lanzador.arrancar()
 ARRANQUE = datetime.now(timezone.utc)
 TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 
@@ -140,7 +142,12 @@ def panel():
                   "<span class=muted>🔒 Sube un audio y te crea el videoclip con la letra</span></td>"
                   f"<td><div class=acciones-app><a class=btn href='/videoclip'>Abrir</a>{copiar(base + '/videoclip')}"
                   "</div></td></tr>")
-    filas = videoclips + "".join(fila(a) for a in proxy.apps())
+    estudio = ("<tr><td class=ico>🎹</td><td><b>Estudio Ritmo</b><br>"
+               f"<span class=muted>{'🔒 Privada' if estudio_lanzador.PUERTO in privados else '🌐 Pública'} · "
+               f"puerto {estudio_lanzador.PUERTO} · secuenciador, piano roll, playlist y mezclador</span></td>"
+               f"<td><div class=acciones-app><a class=btn href='/p/{estudio_lanzador.PUERTO}/' target=_blank>Abrir</a>"
+               f"{copiar(f'{base}/p/{estudio_lanzador.PUERTO}/')}</div></td></tr>")
+    filas = videoclips + estudio + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"

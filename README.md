@@ -41,3 +41,17 @@ Para conectar TikTok sigue los pasos de `/videoclip/tiktok`.
 
 Probar en tu PC sin TikTok: `pip install -r videoclip/requirements.txt` y
 `python videoclip/generar.py carpeta-con-audio`.
+
+## 🎹 Estudio Ritmo (`/p/8200/`)
+
+Estudio de música en el navegador que arranca solo en su propio puerto (8200) junto al servidor.
+Se abre desde el panel o en `https://<tu-web>/p/8200/` (la primera vez queda **privado** con tu contraseña;
+puedes hacerlo público con el candado del panel).
+
+- **Secuenciador de canales**: bombo, caja, palmas, charles, tom, cencerro y sintes (bajo, lead, pluck, pad,
+  piano eléctrico, sub 808), todo generado por código. También puedes **subir tus propias muestras**.
+- **Piano roll** por canal, **patrones** (16/32/64 pasos), **playlist** para montar la canción,
+  **mezclador** de 8 pistas + master con graves/agudos, eco, reverb, panorama y vúmetros.
+- BPM, swing, metrónomo, grabación con el teclado del ordenador y **exportar a WAV**.
+- Los proyectos y las muestras se guardan en `~/mi-espacio/estudio` (y de ahí a GitHub con el resto).
+- Cambia el puerto con la variable `ESTUDIO_PUERTO`. Código en `estudio/` y `estudio_lanzador.py`.

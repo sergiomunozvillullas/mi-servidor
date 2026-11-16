@@ -47,6 +47,7 @@ ESTILOS_LETRA = {
 LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_LETRA,
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
 ESCENARIOS = {"pro": "🎬 Editor profesional: vídeos reales según tu letra",
+              "app": "📱 App de música en 3D (reproductor, tarjeta Lyrics, chat…)",
               "mundo3d": "🧊 Mundo 3D animado según tu letra (sin fotos)",
               "historia": "🎨 Imágenes de tu letra (IA)",
               "sorpresa": "🎲 Sorpresa (uno distinto cada vez)",

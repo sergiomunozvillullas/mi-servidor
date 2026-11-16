@@ -209,6 +209,10 @@ def main(carpeta):
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
                                  semilla=semilla)
+        elif escena == "app":  # estilo «app de música» en 3D (reproductor, tarjeta Lyrics, chat…)
+            estetico.renderizar(a, lineas, clip, video, [], titulo=cfg.get("titulo", ""), escena="app",
+                                minusculas=cfg.get("minusculas", False), modo_letra="app", semilla=semilla,
+                                portada=portadas[0] if portadas else None, artista=cfg.get("artista", ""))
         elif escena == "gameplay":  # tu vídeo de un juego de fondo, seguido, con la letra encima
             fondos = [p for p in glob.glob(os.path.join(fuente_dir, "fondo.*"))
                       if p.lower().endswith((".mp4", ".mov", ".webm", ".m4v", ".mkv"))]

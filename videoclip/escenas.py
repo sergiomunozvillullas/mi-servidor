@@ -934,10 +934,34 @@ class Gemas(Escena):
         return img
 
 
+# =========================================================================================
+# APP: fondo casi negro con un brillo de color que respira (para el estilo «app de música» en 3D)
+# =========================================================================================
+
+class AppFondo(Escena):
+    nombre = "app"
+    acento = (255, 92, 170)
+    modos = ["app"]
+
+    def __init__(self, semilla=0, analisis=None):
+        super().__init__(semilla, analisis)
+        yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32)
+        self.yy, self.xx = yy, xx
+        self.base = np.full((H // 4, W // 4, 3), (14, 12, 18), np.float32)
+
+    def fotograma(self, i, t, golpe):
+        cx = W / 8 + 60 * math.sin(t * 0.3)
+        cy = H / 8 + 90 * math.cos(t * 0.23)
+        d = ((self.xx - cx) ** 2 + (self.yy - cy) ** 2) / (W / 4) ** 2
+        brillo = np.exp(-d * 3.5)[..., None] * (0.55 + 0.25 * golpe)
+        img = self.base + brillo * np.array([70, 26, 80], np.float32)
+        return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+
+
 JUEGOS = ["carrera", "corredor", "plataformas", "naves", "gemas"]
 
 ESCENAS = {"mundo3d": Mundo3D, "lago": Lago, "paisaje": Paisaje, "lluvia": Lluvia, "galaxia": Galaxia,
-           "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
+           "app": AppFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
 
 
 def crear(nombre, semilla=0, analisis=None):

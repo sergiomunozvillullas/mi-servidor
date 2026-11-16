@@ -1,0 +1,223 @@
+[
+ [
+  {
+   "texto": "Pa'",
+   "inicio": 0.0,
+   "fin": 0.66
+  },
+  {
+   "texto": "terminar",
+   "inicio": 0.72,
+   "fin": 1.04
+  },
+  {
+   "texto": "volviendo",
+   "inicio": 1.04,
+   "fin": 1.6
+  },
+  {
+   "texto": "acá.",
+   "inicio": 1.6,
+   "fin": 2.0
+  }
+ ],
+ [
+  {
+   "texto": "Otra",
+   "inicio": 2.26,
+   "fin": 2.72
+  },
+  {
+   "texto": "vez,",
+   "inicio": 2.72,
+   "fin": 3.12
+  },
+  {
+   "texto": "otra",
+   "inicio": 3.36,
+   "fin": 3.82
+  },
+  {
+   "texto": "vez,",
+   "inicio": 3.82,
+   "fin": 4.38
+  },
+  {
+   "texto": "otra",
+   "inicio": 4.48,
+   "fin": 5.1
+  },
+  {
+   "texto": "vez,",
+   "inicio": 5.1,
+   "fin": 5.62
+  }
+ ],
+ [
+  {
+   "texto": "otra",
+   "inicio": 5.68,
+   "fin": 6.32
+  },
+  {
+   "texto": "vez,",
+   "inicio": 6.32,
+   "fin": 6.98
+  },
+  {
+   "texto": "otra",
+   "inicio": 7.18,
+   "fin": 7.62
+  },
+  {
+   "texto": "vez,",
+   "inicio": 7.62,
+   "fin": 8.1
+  },
+  {
+   "texto": "otra",
+   "inicio": 8.34,
+   "fin": 10.18
+  },
+  {
+   "texto": "vez,",
+   "inicio": 10.18,
+   "fin": 12.32
+  },
+  {
+   "texto": "otra",
+   "inicio": 13.36,
+   "fin": 15.22
+  },
+  {
+   "texto": "vez.",
+   "inicio": 15.22,
+   "fin": 16.96
+  }
+ ],
+ [
+  {
+   "texto": "Antes",
+   "inicio": 22.82,
+   "fin": 23.46
+  },
+  {
+   "texto": "hablábamos",
+   "inicio": 23.46,
+   "fin": 24.0
+  },
+  {
+   "texto": "de",
+   "inicio": 24.0,
+   "fin": 24.3
+  }
+ ],
+ [
+  {
+   "texto": "todo",
+   "inicio": 24.3,
+   "fin": 24.52
+  },
+  {
+   "texto": "hasta",
+   "inicio": 24.52,
+   "fin": 24.76
+  },
+  {
+   "texto": "la",
+   "inicio": 24.76,
+   "fin": 24.92
+  },
+  {
+   "texto": "madrugada.",
+   "inicio": 24.92,
+   "fin": 25.24
+  }
+ ],
+ [
+  {
+   "texto": "Ahora",
+   "inicio": 25.74,
+   "fin": 26.02
+  },
+  {
+   "texto": "tengo",
+   "inicio": 26.02,
+   "fin": 26.28
+  },
+  {
+   "texto": "mis",
+   "inicio": 26.28,
+   "fin": 26.52
+  },
+  {
+   "texto": "cosas",
+   "inicio": 26.52,
+   "fin": 26.82
+  }
+ ],
+ [
+  {
+   "texto": "y",
+   "inicio": 26.82,
+   "fin": 27.0
+  },
+  {
+   "texto": "ya",
+   "inicio": 27.0,
+   "fin": 27.14
+  },
+  {
+   "texto": "no",
+   "inicio": 27.14,
+   "fin": 27.3
+  },
+  {
+   "texto": "te",
+   "inicio": 27.3,
+   "fin": 27.42
+  },
+  {
+   "texto": "cuento",
+   "inicio": 27.42,
+   "fin": 27.74
+  },
+  {
+   "texto": "nada.",
+   "inicio": 27.74,
+   "fin": 27.98
+  }
+ ],
+ [
+  {
+   "texto": "Sabíamos",
+   "inicio": 27.98,
+   "fin": 28.7
+  },
+  {
+   "texto": "de",
+   "inicio": 28.7,
+   "fin": 28.9
+  },
+  {
+   "texto": "memoria",
+   "inicio": 28.9,
+   "fin": 29.36
+  },
+  {
+   "texto": "sin",
+   "inicio": 29.36,
+   "fin": 29.62
+  },
+  {
+   "texto": "tener",
+   "inicio": 29.62,
+   "fin": 29.86
+  },
+  {
+   "texto": "que",
+   "inicio": 29.86,
+   "fin": 29.98
+  }
+ ]
+]

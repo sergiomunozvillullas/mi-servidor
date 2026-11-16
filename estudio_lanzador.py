@@ -10,12 +10,13 @@ import sys
 import threading
 import time
 
+import almacen
 import comun
 import proxy
 
 PUERTO = int(os.environ.get("ESTUDIO_PUERTO", "8200"))
 SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estudio", "servidor.py")
-MARCA = os.path.join(comun.CONFIG, "estudio_configurado")
+MARCA = os.path.join(comun.CONFIG, "estudio_privado_v2")
 
 
 def _escucha():
@@ -37,23 +38,36 @@ def _lanzar():
                          cwd=os.path.dirname(SCRIPT))
 
 
+def _configurar_privado():
+    """La primera vez deja el estudio privado. Se hace DESPUÉS de recuperar la carpeta de GitHub,
+    porque la recuperación sobrescribe los ajustes del panel."""
+    if os.path.exists(MARCA):
+        return
+    proxy.fijar_privado(PUERTO, True)
+    open(MARCA, "w").close()
+
+
 def _vigilar():
-    time.sleep(3)
+    inicio = time.time()
+    configurado = False
     while True:
+        if not configurado:
+            e = almacen.leer_estado()
+            # esperar a que termine la recuperación (o a que se sepa que no la habrá)
+            if e.get("restaurado") or e.get("ultimo_error") or "desactivado" in e.get("mensaje", "") \
+                    or time.time() - inicio > 300:
+                try:
+                    _configurar_privado()
+                    configurado = True
+                except OSError as ex:
+                    print(f"[estudio] no se pudo marcar como privado: {ex}", flush=True)
         try:
             if not _escucha():
                 _lanzar()
         except Exception as e:  # nunca tumbar el servidor principal
             print(f"[estudio] no se pudo arrancar: {e}", flush=True)
-        time.sleep(30)
+        time.sleep(30 if configurado else 3)
 
 
 def arrancar():
-    try:
-        if not os.path.exists(MARCA):
-            proxy.fijar_privado(PUERTO, True)
-            os.makedirs(comun.CONFIG, exist_ok=True)
-            open(MARCA, "w").close()
-    except OSError:
-        pass
     threading.Thread(target=_vigilar, daemon=True, name="estudio").start()

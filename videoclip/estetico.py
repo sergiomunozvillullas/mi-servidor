@@ -221,7 +221,7 @@ class Estetico:
                     or self.escena.modos
         self.anim = letras.crear(modo_letra, lineas, titulo=titulo, acento=acento, minusculas=minusculas,
                                  semilla=semilla, duracion=analisis.duracion,
-                                 modos=modos_mezcla)
+                                 modos=modos_mezcla, letra_y=getattr(self.escena, "letra_y", None))
         self.tabla = tabla_filtro(filtro)
         import tresde
         self.efectos = tresde.Efectos(lineas, semilla, acento)  # objetos 3D según lo que dice la letra

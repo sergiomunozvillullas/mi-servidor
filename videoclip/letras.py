@@ -1299,6 +1299,8 @@ class Pro(Base):
     def __init__(self, lineas, **op):
         super().__init__(lineas, **op)
         self._cache = {}
+        if op.get("letra_y"):  # algunos escenarios (juegos) quieren la letra más arriba o más abajo
+            self.Y = op["letra_y"]
 
     def _disposicion(self, k):
         if k not in self._cache:

@@ -181,6 +181,9 @@ def main(carpeta):
             if estetico.clips_propios(fuente_dir) or os.environ.get("PEXELS_API_KEY"):
                 opciones += ["clips", "clips"]
             escena = __import__("random").Random(semilla).choice(opciones)
+        if escena == "juegos":  # «Juegos aleatorios»: uno de todos los juegos que hay
+            escena = __import__("random").Random(semilla).choice(escenas.JUEGOS)
+            print(f"      Juego elegido al azar: {escena}", flush=True)
         resultado["escena"] = escena
         resultado["letra_animada"] = cfg.get("letra_animada", "mezcla")
         print(f"      Escenario: {escena} · letra: {resultado['letra_animada']}", flush=True)

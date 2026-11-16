@@ -9,6 +9,7 @@ from flask import Flask, jsonify, redirect, request, session, url_for
 import almacen
 import comun
 import despertador
+import estudio_lanzador
 import proxy
 import terminal
 import videoclip_web
@@ -22,6 +23,7 @@ terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
 almacen.arrancar()
 despertador.arrancar()
+estudio_lanzador.arrancar()
 ARRANQUE = datetime.now(timezone.utc)
 TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 
@@ -107,6 +109,10 @@ def panel():
                 privado = request.form.get("privado") == "1"
                 proxy.fijar_privado(int(valor), privado)
                 aviso = f"✅ Puerto {valor}: ahora es {'privado (con contraseña)' if privado else 'público'}."
+        elif accion == "estudio_privado":
+            publico = request.form.get("publico") == "1"
+            estudio_lanzador.fijar_publico(publico)
+            aviso = f"✅ Estudio Ritmo: ahora es {'público' if publico else 'privado (con contraseña)'}."
         elif accion == "borrar_app":
             valor = request.form.get("puerto", "")
             if valor.isdigit():
@@ -140,7 +146,18 @@ def panel():
                   "<span class=muted>🔒 Sube un audio y te crea el videoclip con la letra</span></td>"
                   f"<td><div class=acciones-app><a class=btn href='/videoclip'>Abrir</a>{copiar(base + '/videoclip')}"
                   "</div></td></tr>")
-    filas = videoclips + "".join(fila(a) for a in proxy.apps())
+    ep = estudio_lanzador.PUERTO
+    est_priv = estudio_lanzador.es_privado()
+    estudio = ("<tr><td class=ico>🎹</td><td><b>Estudio Ritmo</b><br>"
+               f"<span class=muted>{'🔒 Privada' if est_priv else '🌐 Pública'} · puerto {ep} · "
+               "secuenciador, melodías, piano roll y mezclador</span></td>"
+               f"<td><div class=acciones-app><a class=btn href='/p/{ep}/' target=_blank>Abrir</a>"
+               f"{copiar(f'{base}/p/{ep}/')}"
+               f"<form method=post><input type=hidden name=accion value=estudio_privado>"
+               f"<input type=hidden name=publico value={'1' if est_priv else '0'}>"
+               f"<button class='btn sec' title='{'Hacer pública' if est_priv else 'Hacer privada'}'>"
+               f"{'🔒' if est_priv else '🔓'}</button></form></div></td></tr>")
+    filas = videoclips + estudio + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
@@ -212,7 +229,8 @@ def app_puerto_sin_barra(puerto):
 @app.route("/p/<int:puerto>/", defaults={"ruta": ""}, methods=TODOS)
 @app.route("/p/<int:puerto>/<path:ruta>", methods=TODOS)
 def app_puerto(puerto, ruta):
-    if puerto in proxy.puertos_privados() and not comun.conectado():
+    privado = puerto in proxy.puertos_privados() or (puerto == estudio_lanzador.PUERTO and estudio_lanzador.es_privado())
+    if privado and not comun.conectado():
         return redirect(url_for("entrar", siguiente=f"/p/{puerto}/"))
     return proxy.reenviar(puerto, ruta, prefijo=f"/p/{puerto}")
 
@@ -222,7 +240,8 @@ def app_puerto(puerto, ruta):
 def portada(ruta):
     principal = proxy.puerto_principal()
     if principal:
-        if principal in proxy.puertos_privados() and not comun.conectado():
+        if (principal in proxy.puertos_privados() or (principal == estudio_lanzador.PUERTO and estudio_lanzador.es_privado())) \
+                and not comun.conectado():
             return redirect(url_for("entrar", siguiente="/"))
         return proxy.reenviar(principal, ruta)
     if ruta == "":

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio Ritmo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314b8a6'/%3E%3Cpath d='M7 22V10m6 12V6m6 16v-8m6 8V12' stroke='%230b1220' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <div class="logo"><span class="logo-ico"></span><b>Estudio Ritmo</b></div>
+  <nav class="pestanas" role="tablist">
+    <button id="tab-estudio" class="on" role="tab" aria-selected="true">🎛 Estudio</button>
+    <button id="tab-mel" role="tab" aria-selected="false">🎼 Melodías</button>
+  </nav>
+  <div class="transporte">
+    <button id="b-play" class="t-btn play" title="Reproducir / pausa (Espacio)">▶</button>
+    <button id="b-stop" class="t-btn" title="Parar">■</button>
+    <button id="b-rec" class="t-btn rec" title="Grabar notas del teclado en el patrón">●</button>
+    <div class="modo" role="group" aria-label="Modo">
+      <button id="m-pat" class="on" title="Repetir el patrón seleccionado">PATRÓN</button>
+      <button id="m-song" title="Reproducir la playlist (canción entera)">CANCIÓN</button>
+    </div>
+    <label class="campo">BPM <input id="bpm" type="number" min="40" max="240" value="128"></label>
+    <label class="campo">Swing <input id="swing" type="range" min="0" max="60" value="0"></label>
+    <div class="lcd" id="lcd">1.1.1</div>
+    <label class="campo">Patrón
+      <select id="sel-pat"></select>
+    </label>
+    <button id="b-nuevo-pat" class="mini" title="Nuevo patrón">＋</button>
+    <button id="b-clonar-pat" class="mini" title="Duplicar patrón">⧉</button>
+    <label class="campo">Pasos
+      <select id="sel-pasos"><option>16</option><option>32</option><option>64</option></select>
+    </label>
+    <label class="campo">Metrónomo <input id="metro" type="checkbox"></label>
+  </div>
+  <div class="archivo">
+    <input id="nombre-proy" placeholder="Nombre del proyecto" value="Mi canción">
+    <button id="b-guardar">Guardar</button>
+    <button id="b-abrir">Abrir…</button>
+    <button id="b-nuevo">Nuevo</button>
+    <button id="b-wav" title="Exportar la canción (o el patrón) a WAV">Exportar WAV</button>
+    <canvas id="vu-master" width="60" height="22" title="Nivel general"></canvas>
+  </div>
+</header>
+
+<main class="zona" id="vista-estudio">
+  <aside class="nav">
+    <h3>Añadir instrumento</h3>
+    <div id="lista-inst" class="lista-inst"></div>
+    <label class="subir">🎵 Subir muestra (wav, mp3…)<input id="subir-muestra" type="file" accept="audio/*" hidden></label>
+    <h3>Ayuda rápida</h3>
+    <ul class="ayuda">
+      <li><kbd>Espacio</kbd> reproducir / pausa</li>
+      <li>Clic en un paso: encender / apagar</li>
+      <li>Botón <b>🎹</b> de un canal: piano roll</li>
+      <li>Teclas <kbd>Z S X D C V…</kbd> y <kbd>Q 2 W 3 E…</kbd>: tocar el canal elegido</li>
+      <li>Playlist: clic pone el patrón, clic derecho / mantener lo borra</li>
+      <li>Rueda sobre un mando: girarlo · doble clic: valor inicial</li>
+    </ul>
+  </aside>
+
+  <section class="paneles">
+    <div class="panel" id="p-rack">
+      <div class="p-cab"><h2>Secuenciador de canales</h2><span class="muted" id="rack-info"></span>
+        <div class="p-acc"><button class="mini" id="b-limpiar" title="Vaciar el patrón">Vaciar</button></div></div>
+      <div class="p-cuerpo"><div id="rack"></div></div>
+    </div>
+
+    <div class="panel" id="p-playlist">
+      <div class="p-cab"><h2>Playlist</h2><span class="muted">Coloca patrones a lo largo de la canción</span>
+        <div class="p-acc">
+          <label class="campo">Compases <select id="sel-compases"><option>8</option><option selected>16</option><option>32</option><option>64</option></select></label>
+        </div></div>
+      <div class="p-cuerpo"><div id="playlist"></div></div>
+    </div>
+
+    <div class="panel" id="p-mixer">
+      <div class="p-cab"><h2>Mezclador</h2><span class="muted">Cada canal va a una pista; efectos de envío: eco y reverb</span></div>
+      <div class="p-cuerpo"><div id="mixer"></div></div>
+    </div>
+  </section>
+</main>
+
+<main class="vista-mel" id="vista-mel" hidden>
+  <div class="mel-arriba">
+    <div class="panel mel-tono">
+      <div class="p-cab"><h2>1 · Elige la tonalidad</h2></div>
+      <div class="mel-tono-cuerpo">
+        <div class="botonera" id="mel-notas" role="group" aria-label="Nota principal"></div>
+        <div class="fila-campos">
+          <label class="campo">Escala <select id="mel-escala"></select></label>
+          <label class="campo">Registro <select id="mel-oct"><option value="3">Grave</option><option value="4" selected>Medio</option><option value="5">Agudo</option></select></label>
+          <label class="campo">Pasos <select id="mel-pasos"><option>16</option><option selected>32</option><option>64</option></select></label>
+        </div>
+        <div id="mel-teclado" class="mel-teclado" aria-label="Notas que entran en la escala"></div>
+        <p class="muted mel-nota" id="mel-desc"></p>
+      </div>
+    </div>
+    <div class="panel mel-synth">
+      <div class="p-cab"><h2>3 · Ajusta el sonido</h2><span class="muted">Elige un sonido y retócalo</span></div>
+      <div class="presets" id="mel-presets"></div>
+      <div class="synth-grupos" id="mel-synth"></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="p-cab"><h2>2 · Escribe la melodía</h2>
+      <span class="muted">Solo aparecen las notas de la escala: ¡imposible desafinar!</span>
+      <div class="p-acc mel-acc">
+        <button id="mel-play" class="t-btn play" title="Escuchar (Espacio)">▶</button>
+        <label class="campo"><input type="checkbox" id="mel-ritmo" checked> Con el ritmo</label>
+        <label class="campo">Duración <select id="mel-dur"><option value="1">1/16</option><option value="2" selected>1/8</option><option value="4">1/4</option><option value="8">1/2</option></select></label>
+        <button id="mel-idea" title="Crea una melodía al azar dentro de la escala">🎲 Idea</button>
+        <button id="mel-vaciar">Vaciar</button>
+        <button id="mel-enviar" class="primario" title="Añade la melodía como canal y patrón del estudio">➜ Pasar al estudio</button>
+      </div>
+    </div>
+    <div class="p-cuerpo"><div id="mel-rejilla" class="mel-rejilla"></div></div>
+    <p class="muted mel-nota">Clic en una casilla: poner nota · clic en una nota: quitarla · teclas <kbd>A S D F G H J K L</kbd> (y <kbd>Q W E R T…</kbd> una octava arriba) tocan la escala; con <b>●</b> activado se graban mientras suena.</p>
+  </div>
+</main>
+
+<div id="ventana-piano" class="ventana" hidden>
+  <div class="v-caja piano">
+    <div class="p-cab">
+      <h2 id="piano-titulo">Piano roll</h2>
+      <div class="p-acc">
+        <label class="campo">Rejilla <select id="piano-rejilla"><option value="1">1/16</option><option value="2">1/8</option><option value="4">1/4</option></select></label>
+        <label class="campo">Duración <select id="piano-dur"><option value="1">1/16</option><option value="2" selected>1/8</option><option value="4">1/4</option><option value="8">1/2</option><option value="16">1 compás</option></select></label>
+        <button class="mini" id="piano-limpiar">Vaciar</button>
+        <button class="mini" id="piano-cerrar" aria-label="Cerrar">✕</button>
+      </div>
+    </div>
+    <div class="piano-cuerpo" id="piano-scroll">
+      <div id="piano-teclas"></div>
+      <canvas id="piano-canvas"></canvas>
+    </div>
+    <p class="muted piano-ayuda">Clic: poner nota · arrastra el borde derecho: alargar · clic derecho (o mantener pulsado): borrar</p>
+  </div>
+</div>
+
+<div id="ventana-canal" class="ventana" hidden>
+  <div class="v-caja canal">
+    <div class="p-cab"><h2 id="canal-titulo">Canal</h2><div class="p-acc"><button class="mini" id="canal-cerrar" aria-label="Cerrar">✕</button></div></div>
+    <div id="canal-cuerpo"></div>
+  </div>
+</div>
+
+<div id="ventana-abrir" class="ventana" hidden>
+  <div class="v-caja abrir">
+    <div class="p-cab"><h2>Abrir proyecto</h2><div class="p-acc"><button class="mini" id="abrir-cerrar" aria-label="Cerrar">✕</button></div></div>
+    <div id="lista-proy"></div>
+  </div>
+</div>
+
+<div id="aviso" class="aviso" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

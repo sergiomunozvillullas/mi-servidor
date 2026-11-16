@@ -189,6 +189,7 @@ def servicio():
 
     _publicar_estado()
     restaurar()
+    _publicar_estado()  # para que el servidor sepa enseguida que ya terminó la recuperación
     try:
         _arranque_usuario()
     except Exception as e:

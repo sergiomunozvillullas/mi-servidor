@@ -201,7 +201,7 @@ class Fuente:
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
                  modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False,
-                 objetos=None, dir_objetos=None, pro=False, juego=False):
+                 objetos=None, dir_objetos=None, pro=False, juego=False, portada=None, artista=""):
         self.juego = juego  # un solo vídeo de fondo (p. ej. un juego) que corre seguido, sin cortes ni filtros
         self.a = analisis
         self.lineas = lineas
@@ -223,7 +223,8 @@ class Estetico:
                     or self.escena.modos
         self.anim = letras.crear(modo_letra, lineas, titulo=titulo, acento=acento, minusculas=minusculas,
                                  semilla=semilla, duracion=analisis.duracion,
-                                 modos=modos_mezcla, letra_y=getattr(self.escena, "letra_y", None))
+                                 modos=modos_mezcla, letra_y=getattr(self.escena, "letra_y", None),
+                                 portada=portada, artista=artista)
         self.tabla = tabla_filtro(filtro)
         import tresde
         self.efectos = tresde.Efectos(lineas, semilla, acento)  # objetos 3D según lo que dice la letra

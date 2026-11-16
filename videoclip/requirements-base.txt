@@ -1,0 +1,6 @@
+numpy
+librosa==1.0.0
+pillow>=11
+requests>=2.32
+opencv-python-headless
+imageio-ffmpeg==0.6.0

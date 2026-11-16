@@ -52,6 +52,20 @@ no deben dar error. La voz necesita internet (usa el servicio gratuito de voz de
 3. **Revisar** en la galería (abajo). Si algo no gusta, se cambia el guion y se vuelve a generar
    (la voz ya hecha se reutiliza, así que la segunda vez va más rápido).
 
+## Formato «serie» (mini series narradas)
+
+```
+python generar.py --tema "Brote Z episodio 1" --formato serie
+```
+
+Vertical 1080×1920, de 40 a 90 s, al estilo de las mini series de TikTok: ficha de calendario arriba
+(serie · episodio, DÍA y hora), tarjetas de **PROBLEMA**, **REGLA** (papel de libreta), **listas** que se
+rellenan cuando la voz nombra cada cosa, **datos** grandes, el **corte del edificio** por pisos y un
+**final** de suspense («EPISODIO 2 · ¿…?»). Subtítulos de 1-3 palabras en letra Anton que cortan en cada
+signo de puntuación; en las frases, `*palabra*` sale en **amarillo** y `_palabra_` en **rojo**.
+Las tarjetas y la ficha van en `palitos/<tema>/extras_serie.json` (ver `serie.py`).
+La letra Anton está en `fuentes/` (licencia OFL).
+
 ## 3. Ver los vídeos antes de subir nada: la app «Cine»
 
 Interfaz al estilo Apple con los vídeos ordenados en **carpetas** (Curiosidades, Ciencia, Espacio,

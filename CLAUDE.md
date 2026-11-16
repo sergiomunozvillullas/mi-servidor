@@ -22,6 +22,10 @@
   en el puerto 8300 (fila 🍿 en «Tus apps», privada por defecto) y lee los vídeos de la rama `videos`; se publican
   con `python youtube/publicar.py --tema "..."`. `info.json` lleva `"carpeta"` (curiosidades, ciencia, espacio,
   animales, misterio, terror, historia). Publicar en la rama `videos` NO es subir a YouTube.
+- Formato **serie** (`--formato serie`, `youtube/serie.py`): mini series verticales narradas en 2ª persona (estilo
+  «Brote zombi» de TikTok): ficha DÍA/hora, tarjetas problema/regla/lista/dato/edificio/final en
+  `palitos/<tema>/extras_serie.json`, subtítulos Anton con `*amarillo*` y `_rojo_`. Serie hecha: «Brote Z»
+  episodios 1-3 (carpeta terror). Historias originales; los consejos de supervivencia, siempre comprobados.
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,

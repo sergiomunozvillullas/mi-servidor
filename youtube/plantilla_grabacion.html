@@ -21,12 +21,63 @@
     text-align: center; font-family: "Segoe UI", Inter, "DejaVu Sans", Arial, sans-serif; font-weight: 700;
     line-height: 1.25;
   }
+  /* ---- formato serie ---- */
+  @font-face { font-family: "Anton"; src: url("__ANTON__") format("truetype"); }
+  .anton { font-family: Anton, "Arial Narrow", Impact, sans-serif; font-weight: 400; letter-spacing: .5px; }
+  #ficha { position: absolute; left: 44px; top: 70px; width: 236px; border-radius: 16px; overflow: hidden; background: #fbf8f1;
+    box-shadow: 0 6px 0 rgba(0,0,0,.18), 0 10px 26px rgba(0,0,0,.18); text-align: center; display: none; z-index: 5; }
+  #ficha .banda { background: #e23b2e; color: #fff; font: 700 17px/1 "Inter", "Segoe UI", Arial, sans-serif; letter-spacing: .4px;
+    padding: 9px 6px 8px; text-transform: uppercase; white-space: nowrap; }
+  #ficha .dia { font-size: 62px; line-height: 1.05; color: #1d1d1f; padding-top: 6px; }
+  #ficha .hora { display: inline-block; margin: 2px 0 14px; background: #1d1d1f; color: #ffc81f; border-radius: 8px;
+    font: 800 20px/1 "Inter", "Segoe UI", Arial, sans-serif; padding: 6px 12px 5px; }
+  body.serie #escenario text { font-family: Anton, Impact, "Arial Narrow", sans-serif !important; letter-spacing: 1px; }
+  #capa { position: absolute; inset: 0; display: none; z-index: 3; }
+  #capa.oscura { background: #1b2130; }
+  #capa.negra { background: #000; z-index: 10; }
+  .tarjeta { position: absolute; left: 90px; right: 90px; top: 470px; background: #fffdf8; border-radius: 26px; overflow: hidden;
+    box-shadow: 0 10px 0 rgba(0,0,0,.12), 0 24px 60px rgba(0,0,0,.18); transform-origin: 50% 40%; }
+  .cab { color: #fff; text-align: center; font-size: 66px; padding: 18px 10px 14px; }
+  .cab.rojo { background: #e23b2e; } .cab.azul { background: #2f7fe0; }
+  .tit { text-align: center; font-size: 104px; color: #1d1d1f; margin-top: 20px; line-height: 1.05; }
+  .ico { text-align: center; font-size: 170px; line-height: 1.25; padding-bottom: 26px; }
+  .papel { background: #fffdf6 repeating-linear-gradient(#fffdf6 0 68px, #b9cde8 68px 70px); padding: 30px 60px 50px 90px; position: relative; }
+  .papel:before { content: ""; position: absolute; left: 62px; top: 0; bottom: 0; width: 3px; background: #ec8b8b; }
+  .etiqueta { display: inline-block; background: #e23b2e; color: #fff; font-size: 54px; padding: 6px 30px; border-radius: 6px; margin: 4px 0 20px; }
+  .mano { font: 400 58px/70px "Segoe Print", "Comic Sans MS", "Comic Neue", "Chalkboard SE", cursive; color: #2a2a2a; }
+  .items { padding: 20px 44px 34px; }
+  .item { display: flex; align-items: center; gap: 22px; font: 700 50px/1.2 "Inter", "Segoe UI", Arial, sans-serif; color: #1d1d1f;
+    padding: 18px 0; border-bottom: 2px solid #ece6da; }
+  .item:last-child { border-bottom: 0; }
+  .item .num { flex: 0 0 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 36px; }
+  .item .val { margin-left: auto; font-weight: 800; }
+  .dato { text-align: center; padding: 40px 30px 50px; }
+  .dato .grande { font-size: 170px; line-height: 1; color: #f08a1c; }
+  .dato .peq { font: 800 46px/1.2 "Inter", "Segoe UI", Arial, sans-serif; color: #3a3a3c; margin-top: 16px; text-transform: uppercase; }
+  .vs { display: flex; justify-content: center; align-items: center; gap: 40px; font-size: 150px; }
+  .vs b { font-size: 60px; color: #3a3a3c; }
+  .edif { position: absolute; left: 150px; right: 150px; top: 420px; }
+  .edif .tit2 { position: absolute; top: -110px; left: 0; right: 0; text-align: center; color: #ffc81f; font-size: 60px; }
+  .piso { position: relative; height: 80px; border: 3px solid #4a5570; border-top: 0; background: #2a3247;
+    background-image: repeating-linear-gradient(90deg, transparent 0 70px, #3b4560 70px 120px, transparent 120px 150px); }
+  .piso:first-child { border-top: 3px solid #4a5570; }
+  .piso .n { position: absolute; left: -62px; top: 22px; color: #8d97b3; font: 800 30px/1 Inter, Arial, sans-serif; width: 46px; text-align: right; }
+  .marca { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); padding: 8px 22px; border-radius: 99px; font-size: 40px;
+    color: #fff; white-space: nowrap; }
+  .marca.verde { background: #2fb85a; } .marca.rojo { background: #e23b2e; } .marca.azul { background: #2f7fe0; } .marca.amarillo { background: #f2b31c; color: #1d1d1f; }
+  .final { position: absolute; left: 60px; right: 60px; top: 560px; text-align: center; color: #fff; }
+  .final .t1 { font-size: 150px; line-height: 1; }
+  .final hr { width: 160px; border: 0; border-top: 6px solid #e23b2e; margin: 26px auto; }
+  .final .t2 { font-size: 72px; color: #e23b2e; line-height: 1.12; }
+  .final .t3 { font: 800 30px/1 Inter, Arial, sans-serif; color: #d0d0d0; margin-top: 46px; letter-spacing: 1px; }
 </style>
 </head>
 <body>
 <div id="gancho"></div>
 <svg id="escenario" xmlns="http://www.w3.org/2000/svg"><g id="bg"></g><g id="fg"></g></svg>
 <div id="frase"></div>
+<div id="capa"></div>
+<div id="ficha" class="anton"><div class="banda"></div><div class="dia"></div><div class="hora"></div></div>
 
 <script type="application/json" id="storyboard-data">__STORYBOARD__</script>
 <script type="application/json" id="library-data">__LIBRARY__</script>
@@ -85,6 +136,85 @@ __RUNTIME__
   };
   window.duracionTotal = total;
   window.pintar(0);
+
+  // ---- formato serie: ficha de día/hora y tarjetas ----
+  if (cfg.serie) {
+    var ficha = document.getElementById("ficha"), capa = document.getElementById("capa");
+    ficha.style.display = "block";
+    document.body.classList.add("serie");
+    ficha.querySelector(".banda").textContent = cfg.serie.insignia || "";
+    var hechas = {}, escenaTarjeta = -1;
+    function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+    function construir(tj, colorBase) {
+      var h = "";
+      if (tj.tipo === "problema") {
+        h = '<div class="tarjeta"><div class="cab rojo anton">PROBLEMA #' + esc(tj.n) + '</div><div class="tit anton">' + esc(tj.titulo) +
+            '</div><div class="ico">' + esc(tj.icono || "") + '</div></div>';
+      } else if (tj.tipo === "regla") {
+        h = '<div class="tarjeta"><div class="papel"><div class="etiqueta anton">REGLA #' + esc(tj.n) + '</div><div class="mano">' +
+            esc(tj.texto) + '</div></div></div>';
+      } else if (tj.tipo === "lista") {
+        var col = tj.color === "azul" ? "#2f7fe0" : "#e23b2e", col2 = tj.color === "azul" ? "#2f7fe0" : "#f2b31c";
+        h = '<div class="tarjeta"><div class="cab anton ' + (tj.color === "azul" ? "azul" : "rojo") + '" style="font-size:58px">' + esc(tj.titulo) +
+            '</div><div class="items">';
+        (tj.items || []).forEach(function (it, k) {
+          h += '<div class="item aparece" data-t="' + it.t + '"><span class="num anton" style="background:' + col2 + '">' + (k + 1) +
+               '</span><span>' + esc(it.texto) + '</span>' + (it.valor ? '<span class="val">' + esc(it.valor) + '</span>' : "") + '</div>';
+        });
+        h += '</div></div>';
+      } else if (tj.tipo === "dato") {
+        h = '<div class="tarjeta"><div class="dato">';
+        if (tj.comparar) h += '<div class="vs"><span>' + esc(tj.comparar.izq) + '</span><b class="anton">VS</b><span>' + esc(tj.comparar.der) + '</span></div>';
+        else if (tj.icono) h += '<div class="ico" style="padding:0">' + esc(tj.icono) + '</div>';
+        h += '<div class="aparece" data-t="' + tj.t + '"><div class="grande anton">' + esc(tj.grande) + '</div>' +
+             (tj.pequeno ? '<div class="peq">' + esc(tj.pequeno) + '</div>' : "") + '</div></div></div>';
+      } else if (tj.tipo === "edificio") {
+        var n = tj.pisos || 10, marcas = {};
+        (tj.marcas || []).forEach(function (m) { (marcas[m.piso] = marcas[m.piso] || []).push(m); });
+        h = '<div class="edif">' + (tj.titulo ? '<div class="tit2 anton">' + esc(tj.titulo) + '</div>' : "");
+        for (var pi = n; pi >= 1; pi--) {
+          h += '<div class="piso"><span class="n">' + pi + '</span>';
+          (marcas[pi] || []).forEach(function (m) {
+            h += '<span class="marca anton aparece ' + esc(m.color || "verde") + '" data-t="' + m.t + '">' + esc(m.texto) + '</span>';
+          });
+          h += '</div>';
+        }
+        h += '</div>';
+      } else if (tj.tipo === "final") {
+        h = '<div class="final"><div class="t1 anton">' + esc(tj.titulo) + '</div><hr><div class="t2 anton">' + esc(tj.pregunta) +
+            '</div><div class="t3">' + esc(tj.aviso || ("NO TE PIERDAS EL " + tj.titulo)) + '</div></div>';
+      }
+      return h;
+    }
+    function rebote(u) { var c = 1.70158, v = u - 1; return 1 + (c + 1) * v * v * v + c * v * v; }
+    var pintarBase = window.pintar;
+    window.pintar = function (T) {
+      var idx = pintarBase(T), e = cfg.serie.linea[idx];
+      ficha.querySelector(".dia").textContent = e.dia || "";
+      var hora = ficha.querySelector(".hora"); hora.textContent = e.hora || ""; hora.style.display = e.hora ? "inline-block" : "none";
+      var tj = e.tarjeta;
+      if (!tj) { capa.style.display = "none"; svg.style.visibility = "visible"; escenaTarjeta = -1; return idx; }
+      if (escenaTarjeta !== idx) {
+        escenaTarjeta = idx;
+        capa.className = tj.tipo === "edificio" ? "oscura" : (tj.tipo === "final" ? "negra" : "");
+        capa.innerHTML = construir(tj);
+      }
+      capa.style.display = "block";
+      svg.style.visibility = tj.tipo === "edificio" || tj.tipo === "final" ? "hidden" : "hidden";
+      ficha.style.display = tj.tipo === "final" ? "none" : "block";
+      var u = Math.min(1, Math.max(0, (T - e.inicio) / 0.28));
+      var tarjeta = capa.firstChild;
+      if (tarjeta) { tarjeta.style.opacity = u; tarjeta.style.transform = "scale(" + (0.86 + 0.14 * rebote(u)) + ")"; }
+      Array.prototype.forEach.call(capa.querySelectorAll(".aparece"), function (el) {
+        var v = Math.min(1, Math.max(0, (T - parseFloat(el.dataset.t)) / 0.22));
+        el.style.opacity = v;
+        var base = el.classList.contains("marca") ? "translateX(-50%) " : "";
+        el.style.transform = base + "scale(" + (0.8 + 0.2 * rebote(v)) + ")";
+      });
+      return idx;
+    };
+    window.pintar(0);
+  }
 })();
 </script>
 </body>

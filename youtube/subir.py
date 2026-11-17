@@ -482,6 +482,30 @@ def seguimiento(rama, acceso, ahora_utc):
     guardar(rama, "seguimiento.json", seg)
 
 
+def suma_vistas_canal(cab, subidas):
+    """Suma las visitas de todos los vídeos del canal (lista de subidas), que YouTube actualiza mucho antes que el total."""
+    if not subidas:
+        return 0
+    ids, token_pag = [], None
+    for _ in range(20):  # hasta 1.000 vídeos
+        params = {"part": "contentDetails", "playlistId": subidas, "maxResults": 50}
+        if token_pag:
+            params["pageToken"] = token_pag
+        r = requests.get(f"{API}/playlistItems", headers=cab, params=params, timeout=30)
+        if r.status_code != 200:
+            return 0
+        ids += [i["contentDetails"]["videoId"] for i in r.json().get("items", [])]
+        token_pag = r.json().get("nextPageToken")
+        if not token_pag:
+            break
+    total = 0
+    for i in range(0, len(ids), 50):
+        r = requests.get(f"{API}/videos?part=statistics&id=" + ",".join(ids[i:i + 50]), headers=cab, timeout=30)
+        if r.status_code == 200:
+            total += sum(int(it.get("statistics", {}).get("viewCount", 0)) for it in r.json().get("items", []))
+    return total
+
+
 def estadisticas(rama, ahora_utc):
     """Lee de YouTube las cifras del canal y de cada vídeo subido y las guarda (con historial) en estadisticas.json."""
     pub = leer(rama, "publicados.json", [])
@@ -489,12 +513,17 @@ def estadisticas(rama, ahora_utc):
     est = leer(rama, "estadisticas.json", {"canal": {}, "videos": {}, "historial_canal": []})
     acceso = token()
     cab = {"Authorization": f"Bearer {acceso}"}
-    r = requests.get("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true", headers=cab, timeout=30)
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&mine=true", headers=cab, timeout=30)
     if r.status_code == 200 and r.json().get("items"):
         c = r.json()["items"][0]
         st = c.get("statistics", {})
+        # El total del canal (viewCount) YouTube lo recalcula con mucho retraso (a veces 1 vez al día). Las visitas de
+        # cada vídeo se actualizan casi al momento, así que sumamos las de TODOS los vídeos del canal y nos quedamos
+        # con la cifra más alta de las dos.
+        suma = suma_vistas_canal(cab, c.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads"))
         est["canal"] = {"titulo": c["snippet"].get("title", ""), "foto": c["snippet"].get("thumbnails", {}).get("default", {}).get("url", ""),
-                        "suscriptores": int(st.get("subscriberCount", 0)), "vistas": int(st.get("viewCount", 0)),
+                        "suscriptores": int(st.get("subscriberCount", 0)), "vistas": max(int(st.get("viewCount", 0)), suma),
+                        "vistas_youtube": int(st.get("viewCount", 0)), "vistas_suma_videos": suma,
                         "videos": int(st.get("videoCount", 0)), "ocultos": st.get("hiddenSubscriberCount", False)}
         hc = est.setdefault("historial_canal", [])
         punto = {"t": ahora_utc.isoformat(timespec="minutes"), "vistas": est["canal"]["vistas"], "suscriptores": est["canal"]["suscriptores"]}

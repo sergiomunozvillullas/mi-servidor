@@ -3212,7 +3212,7 @@
    "id": "e12"
   },
   {
-   "texto": "Desde entonces, la fecha se ha mantenido. Take-Two la ha repetido en sus resultados, y las reservas llevan semanas abiertas.",
+   "texto": "Desde entonces, la fecha se mantuvo. Take-Two la repitió en sus resultados, y las reservas se abrieron semanas antes.",
    "mundo": "playa",
    "objetos": [
     {
@@ -3285,7 +3285,7 @@
    "id": "e13"
   },
   {
-   "texto": "Y así llegamos aquí: a la medianoche del diecinueve, más de doce años después de GTA cinco, GTA seis por fin estará en tus manos.",
+   "texto": "Y así llegamos al diecinueve de noviembre: a medianoche, más de doce años después de GTA cinco, GTA seis por fin salió a la venta.",
    "mundo": "ciudad",
    "objetos": [
     {
@@ -3846,12 +3846,12 @@
    "id": "e15"
   },
   {
-   "texto": "¿Crees que tanta espera habrá merecido la pena? Te leo en los *comentarios*.",
+   "texto": "¿Ha merecido la pena tanta espera? Te leo en los *comentarios*.",
    "mundo": "vacio",
    "tarjeta": {
     "tipo": "final",
     "titulo": "GTA 6",
-    "pregunta": "¿HABRÁ MERECIDO LA PENA?",
+    "pregunta": "¿HA MERECIDO LA PENA?",
     "aviso": "SUSCRÍBETE: TODO SOBRE GTA 6"
    },
    "id": "e16"

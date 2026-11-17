@@ -26,7 +26,7 @@ reproducción (carpeta y serie) y la marca de «contenido sintético». Tú **cr
   miniatura `.mini.jpg`. Si algo falla, arréglalo y vuelve a grabar. Mejor un vídeo menos que uno roto.
 - Sin silencios largos (el generador ya los recorta; no metas pausas artificiales).
 
-## Las 10 franjas (hora de Madrid)
+## Las franjas normales (hora de Madrid)
 
 | id | hora | qué va |
 |---|---|---|
@@ -35,25 +35,30 @@ reproducción (carpeta y serie) y la marca de «contenido sintético». Tú **cr
 | `media_manana` | 11:00 | **Short** de ciencia, espacio, cuerpo humano… |
 | `largo_mediodia` | 12:00 | **Largo** |
 | `mediodia` | 14:00 | **Short** episodio de mini serie |
-| `sobremesa` | 16:00 | **Short** de dato en tendencia |
+| `sobremesa` | 16:00 | **Short** de dato en tendencia (APAGADA por el límite de YouTube) |
 | `largo_tarde` | 17:00 | **Largo** |
 | `tarde` | 19:00 | **Short** de misterio, terror o supervivencia (o episodio de otra serie) |
 | `noche` | 21:00 | **Largo** (el más trabajado del día) |
-| `trasnoche` | 22:30 | **Short** de misterio / terror |
+| `trasnoche` | 22:30 | **Short** de misterio / terror (desde el 2 de diciembre) |
 
 - **Shorts: verticales 1080×1920, entre 20 y 50 segundos** (nunca más de 59 s).
 - **Largos: horizontales 1920×1080, entre 2 y 12 minutos.** Ve rotando duraciones (unos de 2-4 min, otros de 6-10) y
   quédate con lo que mejor retenga según las estadísticas.
 
-## ESPECIAL GTA 6 (del 17 de noviembre al 1 de diciembre de 2026, pedido por el dueño)
+## ESPECIAL GTA 6 (pedido por el dueño)
 
-GTA 6 sale el **jueves 19 de noviembre de 2026** (00:00 en la España peninsular, PS5 y Xbox Series). Hasta el
-**1 de diciembre** incluido, cada día hay **3 Shorts y 3 largos de 2 a 5 minutos** sobre GTA 6, **además** de lo normal,
-en las franjas `gta_short_1` (13:00), `gta_largo_1` (15:00), `gta_short_2` (18:00), `gta_largo_2` (20:00),
-`gta_largo_3` (22:00) y `gta_short_3` (23:30). Tienen **prioridad 1**: se suben antes que las normales (YouTube limita
-las subidas diarias del canal, ~10 hoy; si no caben todas, se quedan atrás las normales, no las de GTA).
+GTA 6 sale el **jueves 19 de noviembre de 2026** (00:00 en la España peninsular, PS5 y Xbox Series).
+**Límite de YouTube: el canal sube como máximo ~10 vídeos cada 24 h** (`limite_diario` en `cola.json`; `subir.py`
+no se pasa). Por eso el reparto diario es:
 
-- **Prioridad de producción**: primero que las 6 franjas GTA tengan vídeo para hoy y mañana; luego lo normal.
+- **Hasta el 1 de diciembre**: **2 vídeos de GTA 6 al día** (franjas `gta_1` 13:00 y `gta_2` 20:00) + 8 normales
+  (la franja `sobremesa` está apagada y `trasnoche` empieza el 2 de diciembre).
+- **Desde el 2 de diciembre**: **1 vídeo de GTA 6 al día** (`gta_2`, 20:00) + 9 normales. Seguimos con lo de siempre.
+- Las franjas GTA tienen **prioridad 1**: se suben antes que las normales. Cada una admite Short (20-50 s) o largo
+  (2-5 min): alterna, y mira en `analisis.py` qué funciona mejor.
+- **Ojo con las fechas en el texto**: escribe cada guion para el día en que va a salir (no «sale este jueves» en un
+  vídeo que se publica después del lanzamiento).
+
 - **Antes del 19**: novedades, cuenta atrás, lanzamiento, horarios, precio, protagonistas, Leonida, historia, récords.
   **Desde el 19**: cosas del juego ya publicado: curiosidades, secretos, guías y trucos para empezar, lugares, vehículos,
   récords de ventas, notas de la crítica, easter eggs… **solo lo que esté publicado en medios fiables** (busca, cita
@@ -68,8 +73,7 @@ las subidas diarias del canal, ~10 hoy; si no caben todas, se quedan atrás las 
   vídeos (no la misma plantilla siempre). Shorts 20-50 s; largos 2-5 min (~330-700 palabras).
 - Carpeta `videojuegos`, serie `GTA 6` (lista «GTA 6 · Serie completa»), hashtags `#gta6 #gtavi …`, y miniatura con
   un texto corto y potente.
-- Encola con `python youtube/publicar.py --tema "gta6 …" --franja gta_short_1` (etc.).
-- Desde el 2 de diciembre, ya no se hacen vídeos GTA obligatorios (las franjas dejan de usarse solas).
+- Encola con `python youtube/publicar.py --tema "gta6 …" --franja gta_1` (o `gta_2`).
 
 ## Pasos
 

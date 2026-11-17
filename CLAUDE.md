@@ -49,6 +49,12 @@
   Conexión del canal y pausa: web → `/youtube` (secretos YT_CLIENT_ID/SECRET/REFRESH_TOKEN en GitHub; el permiso
   incluye `youtube` para listas y banner). La producción la hace una tarea programada de Claude (3 veces al día)
   siguiendo `youtube/PRODUCTOR.md`, que primero mira `python youtube/analisis.py` (qué funciona) y `tendencias.json`.
+- **Límite de YouTube**: el canal sube ~10 vídeos cada 24 h (`limite_diario` en `cola.json`; `subir.py` no se pasa).
+  **GTA 6** (sale el 19/11/2026): 2 vídeos al día hasta el 1/12 (franjas `gta_1` 13:00 y `gta_2` 20:00, prioridad 1)
+  y 1 al día después (`gta_2`); `sobremesa` apagada y `trasnoche` desde el 2/12. Guiones en `palitos/_series/gta6.py`
+  (escenas 3D originales: nunca material de Rockstar). Carpeta/lista «Videojuegos 🎮» y «GTA 6 · Serie completa».
+- La web (Studio) tiene «Actividad» (`registro.json` de la rama `videos`, lo escriben `subir.py` y `publicar.py`) y
+  colores por estado: morado programado, verde subido, rojo eliminado, gris oculto, azul solo en GitHub.
 - Próximamente (el usuario lo pidió para después): subir los mismos vídeos a TikTok e Instagram, y 2 canales de
   YouTube más.
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).

@@ -190,6 +190,13 @@ def programar(rama, simular, ahora_utc):
     hechas = []
     sin_miniaturas = False
     parar = False
+    # YouTube deja subir unos 10 vídeos cada 24 h en este canal: contamos los de las últimas 24 h para no pasarnos.
+    limite = cola.get("limite_diario", 10)
+    recientes = sum(1 for p in pub if p.get("subido")
+                    and ahora_utc - datetime.fromisoformat(p["subido"].replace("Z", "+00:00")) < timedelta(hours=24))
+    libres = max(0, limite - recientes)
+    if not libres:
+        print(f"Ya se han subido {recientes} vídeos en las últimas 24 h (límite {limite}): espero a la siguiente pasada.")
     # Las franjas con menor «prioridad» se suben primero (YouTube limita las subidas diarias del canal);
     # «desde» / «hasta» (AAAA-MM-DD) limitan las fechas de una franja especial (p. ej. GTA 6).
     orden = sorted(cola["franjas"], key=lambda f: f.get("prioridad", 5))
@@ -197,7 +204,7 @@ def programar(rama, simular, ahora_utc):
         for franja in orden:
             if not (franja.get("desde", "0000") <= dia.isoformat() <= franja.get("hasta", "9999")):
                 continue
-            if len(hechas) >= MAX_SUBIDAS or parar:
+            if len(hechas) >= min(MAX_SUBIDAS, libres) or parar:
                 break
             h, m = map(int, franja["hora"].split(":"))
             cuando = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=zona)

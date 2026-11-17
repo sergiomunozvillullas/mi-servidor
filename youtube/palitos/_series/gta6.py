@@ -164,7 +164,7 @@ VIDEOS.append(dict(
         lista("Guinness le dio *tres récords*: la revelación de un videojuego más vista en un día, el tráiler con más me gusta, casi nueve millones, y le quitó el récord de un día a *MrBeast*.",
               "3 RÉCORDS GUINNESS", [("Revelación de videojuego más vista en 24 h", "revelación"), ("Tráiler con más «me gusta»: 8,9 M", "gusta"), ("Superó el récord de MrBeast", "MrBeast")]),
         dato("Y del segundo tráiler, en mayo de dos mil veinticinco, Rockstar dijo que sumó *cuatrocientos setenta y cinco millones* de visitas en un día, contando todas las plataformas.", "475 M", "en 24 h, todas las plataformas (Rockstar)", icono="🔥"),
-        final("El jueves sale el juego. ¿Batirá también el récord de *ventas*? Te leo.", "¿BATIRÁ EL RÉCORD DE VENTAS?"),
+        final("Ahora que el juego ya está a la venta, ¿batirá también el récord de *ventas*? Te leo.", "¿BATIRÁ EL RÉCORD DE VENTAS?"),
     ]))
 
 # ================================================================== SHORT 3 · 13 años
@@ -182,7 +182,7 @@ VIDEOS.append(dict(
         lista("Y la espera de GTA seis ha sido larga: confirmado en dos mil veintidós, primer tráiler en dos mil veintitrés, y dos retrasos en dos mil veinticinco.",
               "EL CAMINO", [("2022 · Rockstar lo confirma", "confirmado"), ("2023 · primer tráiler", "tráiler"), ("2025 · dos retrasos", "retrasos")], color="azul"),
         dato("Iba a salir en otoño de dos mil veinticinco. Luego, el veintiséis de mayo. Y al final, el *diecinueve de noviembre*.", "19 NOV", "la fecha definitiva (2026)", icono="📅"),
-        final("Trece años después, ya casi está aquí. ¿Lo tienes *reservado*?", "¿LO TIENES RESERVADO?"),
+        final("Trece años después, por fin está aquí. ¿Ya lo estás *jugando*?", "¿YA LO ESTÁS JUGANDO?"),
     ]))
 
 # ================================================================== LARGO 1 · todo lo que debes saber
@@ -275,11 +275,11 @@ VIDEOS.append(dict(
               "PRIMER RETRASO", [("Iba a salir: otoño de 2025", "otoño"), ("Nueva fecha: 26 de mayo de 2026", "veintiséis"), ("6 de mayo de 2025: tráiler 2", "tráiler")], color="azul", seccion={"n": "3", "t": "Los retrasos"}),
         dato("Y en noviembre de dos mil veinticinco, el segundo: seis meses más, hasta el *diecinueve de noviembre* de dos mil veintiséis. Rockstar dijo que necesitaba tiempo para pulirlo.", "19 NOV 2026", "la fecha definitiva", icono="📅", seccion={"n": "3", "t": "Los retrasos"}),
         calle("Los retrasos no son raros en Rockstar: *Red Dead Redemption dos* también se retrasó dos veces antes de salir, en octubre de dos mil dieciocho. Y fue un éxito enorme.", seccion=(3, "Los retrasos")),
-        playa("Desde entonces, la fecha se ha mantenido. Take-Two la ha repetido en sus resultados, y las reservas llevan semanas abiertas.", seccion=(4, "La recta final")),
-        calle("Y así llegamos aquí: a la medianoche del diecinueve, más de doce años después de GTA cinco, GTA seis por fin estará en tus manos.", noche=True, seccion=(4, "La recta final")),
+        playa("Desde entonces, la fecha se mantuvo. Take-Two la repitió en sus resultados, y las reservas se abrieron semanas antes.", seccion=(4, "La recta final")),
+        calle("Y así llegamos al diecinueve de noviembre: a medianoche, más de doce años después de GTA cinco, GTA seis por fin salió a la venta.", noche=True, seccion=(4, "La recta final")),
         lista("En resumen: confirmado en dos mil veintidós, filtrado ese mismo año, tráiler récord en dos mil veintitrés, dos retrasos en dos mil veinticinco, y lanzamiento el diecinueve de noviembre.",
               "EN RESUMEN", [("2022 · confirmación y filtración", "filtrado"), ("2023 · tráiler récord", "récord"), ("2025 · dos retrasos", "retrasos"), ("19/11/2026 · lanzamiento", "lanzamiento")]),
-        final("¿Crees que tanta espera habrá merecido la pena? Te leo en los *comentarios*.", "¿HABRÁ MERECIDO LA PENA?", "SUSCRÍBETE: TODO SOBRE GTA 6"),
+        final("¿Ha merecido la pena tanta espera? Te leo en los *comentarios*.", "¿HA MERECIDO LA PENA?", "SUSCRÍBETE: TODO SOBRE GTA 6"),
     ]))
 
 # ------------------------------------------------------------------ escribir

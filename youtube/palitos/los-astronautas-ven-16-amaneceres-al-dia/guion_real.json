@@ -1,0 +1,93 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes: NASA (dominio público)",
+ "escenas": [
+  {
+   "texto": "Si vivieras aquí arriba, verías salir el sol *dieciséis veces* al día.",
+   "clip": {
+    "tipo": "foto",
+    "url": "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~large.jpg",
+    "foco": [
+     0.31,
+     0.42
+    ],
+    "zoom": "in"
+   }
+  },
+  {
+   "texto": "Esto es la Estación Espacial Internacional, a unos *cuatrocientos kilómetros* de altura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 2070,
+    "velocidad": 1
+   }
+  },
+  {
+   "texto": "Va tan rápido, unos veintiocho mil kilómetros por hora, que da *una vuelta a la Tierra* cada noventa minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 632,
+    "velocidad": 3
+   }
+  },
+  {
+   "texto": "Así que, cada hora y media, ven un *amanecer*... y un atardecer.",
+   "clip": {
+    "tipo": "foto",
+    "url": "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~large.jpg",
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "zoom": "out"
+   }
+  },
+  {
+   "texto": "De noche, las ciudades parecen *redes de luz*.",
+   "clip": {
+    "tipo": "foto",
+    "url": "https://images-assets.nasa.gov/image/iss040e091231/iss040e091231~large.jpg",
+    "foco": [
+     0.45,
+     0.6
+    ],
+    "zoom": "in"
+   }
+  },
+  {
+   "texto": "Y a veces, por encima, bailan las *auroras*.",
+   "clip": {
+    "tipo": "foto",
+    "url": "https://images-assets.nasa.gov/image/iss062e103874/iss062e103874~large.jpg",
+    "foco": [
+     0.5,
+     0.75
+    ],
+    "zoom": "in"
+   }
+  },
+  {
+   "texto": "Para no volverse locos, a bordo siguen la hora de *Greenwich*, como si vivieran en Londres.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 1830,
+    "velocidad": 2
+   }
+  },
+  {
+   "texto": "¿Tú te acostumbrarías a *dieciséis amaneceres* al día?",
+   "clip": {
+    "tipo": "foto",
+    "url": "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~large.jpg",
+    "foco": [
+     0.31,
+     0.42
+    ],
+    "zoom": "out"
+   }
+  }
+ ]
+}

@@ -309,6 +309,87 @@
   .tostada.si { opacity: 1; transform: translate(-50%, 0); }
 
   @keyframes subir { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  /* ===== la oficina: un bichito por cada proceso del canal ===== */
+  .oficina { position: relative; border-radius: 22px; overflow: hidden; margin: 0 0 18px; color: #e9ecff;
+    background: radial-gradient(120% 80% at 50% 0%, #26306a 0%, #151c45 45%, #0b1030 100%); box-shadow: 0 18px 50px rgba(10,16,48,.35); }
+  .oficina::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+    background-image: radial-gradient(1px 1px at 12% 18%, #fff8, transparent), radial-gradient(1px 1px at 38% 8%, #fff6, transparent),
+      radial-gradient(1.5px 1.5px at 66% 14%, #fff7, transparent), radial-gradient(1px 1px at 88% 6%, #fff6, transparent); }
+  .of-cab { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 20px 6px; flex-wrap: wrap; }
+  .of-rotulo { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; letter-spacing: .02em; font-size: 15px;
+    padding: 6px 12px; border-radius: 10px; background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 1.5px #ff4f8b, 0 0 18px rgba(255,79,139,.35); }
+  .of-rotulo i { width: 18px; height: 13px; border-radius: 4px; background: #ff0033; position: relative; }
+  .of-rotulo i::after { content: ""; position: absolute; left: 7px; top: 3.5px; border-left: 5px solid #fff; border-top: 3px solid transparent; border-bottom: 3px solid transparent; }
+  .of-info { display: flex; align-items: center; gap: 14px; font-size: 13px; color: #b9c0ee; }
+  .of-reloj { font: 700 15px/1 ui-monospace, Menlo, monospace; color: #fff; background: rgba(255,255,255,.08); padding: 6px 9px; border-radius: 8px; }
+  .of-plantas { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 10px; padding: 4px 18px 0; max-width: 900px; margin: 0 auto; }
+  @media (max-width: 720px) { .of-plantas { grid-template-columns: repeat(2, 1fr); } }
+  .puesto { position: relative; padding: 10px 8px 8px; border-bottom: 5px solid #2a3474; min-width: 0; }
+  .escena { position: relative; padding: 0 0 16px 0; }
+  .escena::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 0; height: 12px; border-radius: 4px 4px 0 0; background: linear-gradient(#e9d6b4, #d8bf97); }
+  .monitor { position: relative; z-index: 1; margin: 0 0 0 auto; width: 70%; max-width: 190px; aspect-ratio: 16 / 10; border-radius: 7px; background: #0d1230; border: 3px solid #39407c;
+    box-shadow: 0 0 0 1px #000a, 0 8px 18px rgba(0,0,0,.35); overflow: hidden; }
+  .monitor::after { content: ""; position: absolute; left: 50%; bottom: -12px; width: 20%; height: 9px; transform: translateX(-50%); background: #39407c; border-radius: 2px; }
+  .pantalla { position: absolute; inset: 0; padding: 6px; font: 700 8px/1 ui-monospace, Menlo, monospace; color: #9fb0ff; }
+  .pantalla .tit { color: #fff; font-size: 8.5px; letter-spacing: .04em; margin-bottom: 4px; display: flex; justify-content: space-between; }
+  .puesto.on .monitor { border-color: #4ade80; box-shadow: 0 0 0 1px #000a, 0 0 22px rgba(74,222,128,.35); }
+  .puesto.on .pantalla { animation: parpadeo 2.4s infinite; }
+  @keyframes parpadeo { 0%, 100% { filter: none; } 50% { filter: brightness(1.18); } }
+  .bichito { position: absolute; z-index: 2; left: 2%; bottom: 10px; width: 40px; image-rendering: pixelated; transform-origin: 50% 100%; }
+  .puesto.on .bichito { animation: teclear .32s steps(2) infinite; }
+  .puesto.off .bichito { animation: respirar 2.8s ease-in-out infinite; }
+  @keyframes teclear { 0% { transform: translateY(0); } 100% { transform: translateY(-2px); } }
+  @keyframes respirar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.94); } }
+  .zz { position: absolute; z-index: 3; left: 8%; bottom: 46px; font: 800 11px/1 ui-monospace, monospace; color: #b9c0ee; opacity: 0; }
+  .puesto.off .zz { animation: zz 3s ease-in-out infinite; }
+  @keyframes zz { 0% { opacity: 0; transform: translate(0, 4px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translate(8px, -14px); } }
+  .etq { position: relative; z-index: 2; margin-top: 8px; text-align: center; padding: 0 2px 2px; }
+  .etq b { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #fff; }
+  .etq b::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #6b7280; }
+  .puesto.on .etq b::before { background: #4ade80; box-shadow: 0 0 8px #4ade80; }
+  .etq small { display: block; font-size: 11.5px; color: #b9c0ee; line-height: 1.3; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* contenidos de cada pantalla */
+  .p-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+  .p-tiles span { height: 13px; border-radius: 2px; }
+  .p-fuego { position: absolute; right: 5px; top: 4px; background: #ff7a1a; color: #fff; border-radius: 4px; padding: 1px 3px; font-size: 8px; box-shadow: 0 0 10px #ff7a1a; }
+  .p-lineas i { display: block; height: 3px; border-radius: 2px; background: #c9d2ff; margin: 3px 0; opacity: .8; }
+  .puesto.on .p-lineas i:last-child { animation: escribir 1.6s steps(8) infinite; }
+  @keyframes escribir { from { width: 10%; } to { width: 80%; } }
+  .p-ondas { display: flex; align-items: center; gap: 2px; height: 70%; }
+  .p-ondas i { flex: 1; background: #4ade80; border-radius: 1px; height: 30%; }
+  .puesto.on .p-ondas i { animation: onda .5s ease-in-out infinite alternate; }
+  @keyframes onda { to { height: 90%; } }
+  .p-escena { position: absolute; inset: 14px 6px 6px; border-radius: 3px; background: linear-gradient(#f6a77f 0 55%, #3a3f5c 55%); overflow: hidden; }
+  .p-escena i { position: absolute; bottom: 20%; width: 8px; height: 5px; border-radius: 2px; background: #ff4f8b; left: 5%; }
+  .puesto.on .p-escena i { animation: coche 2.2s linear infinite; }
+  @keyframes coche { to { left: 90%; } }
+  .p-mini { position: absolute; inset: 14px 8px 8px; border-radius: 3px; background: linear-gradient(90deg, #102349 50%, #3a8dff); padding: 4px; }
+  .p-mini b { display: block; width: 60%; height: 5px; background: #fff; margin: 2px 0; border-radius: 1px; } .p-mini b + b { background: #ffd21f; width: 45%; }
+  .p-sube { position: absolute; inset: 16px 10px 8px; display: grid; place-items: center; }
+  .p-sube i { width: 22px; height: 15px; border-radius: 4px; background: #ff0033; position: relative; }
+  .p-sube i::after { content: ""; position: absolute; left: 8.5px; top: 4px; border-left: 6px solid #fff; border-top: 3.5px solid transparent; border-bottom: 3.5px solid transparent; }
+  .p-barra { position: absolute; left: 10px; right: 10px; bottom: 7px; height: 3px; background: #ffffff22; border-radius: 2px; overflow: hidden; }
+  .p-barra::after { content: ""; position: absolute; inset: 0; width: 30%; background: #4ade80; }
+  .puesto.on .p-barra::after { animation: carga 1.8s ease-in-out infinite; }
+  @keyframes carga { from { width: 0; } to { width: 100%; } }
+  .p-num { font-size: 15px; color: #fff; margin-top: 4px; }
+  .p-notas { position: absolute; inset: 14px 6px 6px; display: flex; align-items: flex-end; gap: 3px; }
+  .p-notas i { flex: 1; background: linear-gradient(#ff4f8b, #7a4fd8); border-radius: 1px; height: 25%; }
+  .puesto.on .p-notas i { animation: onda .42s ease-in-out infinite alternate; }
+  /* cinta transportadora con los vídeos en cola */
+  .cinta { position: relative; margin: 6px 14px 0; height: 46px; display: flex; align-items: center; gap: 10px; }
+  .cinta .rodillo { position: relative; flex: 1; height: 14px; border-radius: 8px; background: repeating-linear-gradient(90deg, #2a2f45 0 10px, #343a55 10px 20px);
+    box-shadow: inset 0 2px 0 #4a5175; overflow: hidden; }
+  .cinta .rodillo { animation: rodar 1s linear infinite; background-size: 20px 100%; }
+  @keyframes rodar { to { background-position: 20px 0; } }
+  .cinta .paquetes { position: absolute; left: 70px; right: 120px; bottom: 26px; height: 20px; overflow: hidden; }
+  .paquete { position: absolute; bottom: 0; width: 26px; height: 16px; border-radius: 3px; background: #ff0033; animation: viajar 14s linear infinite; }
+  .paquete::after { content: ""; position: absolute; left: 10px; top: 4.5px; border-left: 6px solid #fff; border-top: 3.5px solid transparent; border-bottom: 3.5px solid transparent; }
+  @keyframes viajar { from { left: -30px; } to { left: 100%; } }
+  .cinta small { font-size: 12px; color: #b9c0ee; white-space: nowrap; }
+  .cafe { width: 26px; height: 34px; border-radius: 4px; background: #2b2f3f; position: relative; flex: none; box-shadow: inset 0 0 0 2px #444a66; }
+  .cafe::after { content: ""; position: absolute; left: 8px; bottom: 4px; width: 10px; height: 8px; border-radius: 0 0 3px 3px; background: #fff; }
+  .of-pie { position: relative; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 8px 20px 14px; font-size: 12px; color: #9aa3dd; }
   @keyframes aparecer { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: none; } }
   @keyframes fundido { to { opacity: 1; } }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .dibuja { stroke-dashoffset: 0; } .area { opacity: 1; } }
@@ -323,6 +404,14 @@
   <section class="cab">
     <div class="avatar" id="avatar">U</div>
     <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Universo Curioso ES</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div></div>
+  </section>
+
+  <section class="oficina" id="oficina" aria-label="Así está trabajando el equipo">
+    <div class="of-cab"><span class="of-rotulo"><i></i>UNIVERSO CURIOSO · OFICINA</span>
+      <span class="of-info"><span id="of-hoy">hoy: –</span><span class="of-reloj" id="of-reloj">--:--</span></span></div>
+    <div class="of-plantas" id="of-plantas"></div>
+    <div class="cinta"><span class="cafe" title="máquina de café"></span><div class="rodillo"></div><div class="paquetes" id="paquetes"></div><small id="of-cola">– en cola</small></div>
+    <div class="of-pie"><span>Cada bichito es un proceso real del canal: teclea cuando está trabajando y se echa la siesta cuando espera su turno.</span><span id="of-prox"></span></div>
   </section>
 
   <section class="cifras" id="cifras">
@@ -484,7 +573,7 @@
         '<svg class="anillo" viewBox="0 0 38 38"><circle class="f" cx="19" cy="19" r="' + r + '"/><circle class="p" cx="19" cy="19" r="' + r + '" stroke-dasharray="' + cir + '" stroke-dashoffset="' + cir + '" data-fin="' + (cir * (1 - frac)) + '"' + (f.en_cola <= 2 ? ' style="stroke:var(--naranja)"' : "") + '/><text x="19" y="19">' + f.en_cola + "</text></svg></div>";
     }).join("");
     requestAnimationFrame(function () { document.querySelectorAll(".anillo .p").forEach(function (p) { p.style.strokeDashoffset = p.dataset.fin; }); });
-    lista(); actividad(); topVideos(); informe(); flechas();
+    lista(); actividad(); topVideos(); informe(); flechas(); oficina();
     $("leyenda").innerHTML = Object.keys(ESTADOS).map(function (k) { return '<span data-e="' + k + '"><i></i>' + ESTADOS[k] + "</span>"; }).join("");
   }
 
@@ -543,6 +632,56 @@
     requestAnimationFrame(function () { hoja.classList.add("abierto"); $("velo").classList.add("abierto"); });
     document.body.style.overflow = "hidden";
   }
+  // ---------- la oficina
+  var BICHO = '<svg class="bichito" viewBox="0 0 13 10" shape-rendering="crispEdges"><rect x="2" y="1" width="9" height="6" fill="#e07a52"/><rect x="1" y="3" width="1" height="2" fill="#e07a52"/>' +
+    '<rect x="11" y="3" width="1" height="2" fill="#e07a52"/><rect x="4" y="3" width="1" height="2" fill="#1b1b2a"/><rect x="8" y="3" width="1" height="2" fill="#1b1b2a"/>' +
+    '<rect x="3" y="7" width="1" height="2" fill="#c8623d"/><rect x="5" y="7" width="1" height="2" fill="#c8623d"/><rect x="7" y="7" width="1" height="2" fill="#c8623d"/><rect x="9" y="7" width="1" height="2" fill="#c8623d"/>' +
+    '<rect x="2" y="1" width="9" height="1" fill="#f0956f"/></svg>';
+  function horaMadrid(d) { var p = new Intl.DateTimeFormat("es-ES", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(d || new Date()); var g = function (t) { return +p.filter(function (x) { return x.type === t; })[0].value; }; return g("hour") * 60 + g("minute"); }
+  function enVentana(horas, dur) { var m = horaMadrid(); return horas.some(function (h) { var x = +h.slice(0, 2) * 60 + +h.slice(3); var d = (m - x + 1440) % 1440; return d >= 0 && d < dur; }); }
+  function siguiente(horas) { var m = horaMadrid(), mejor = null, md = 1e9; horas.forEach(function (h) { var x = +h.slice(0, 2) * 60 + +h.slice(3); var d = (x - m + 1440) % 1440; if (d < md) { md = d; mejor = h; } }); return mejor; }
+  function ventanaActions() { var d = new Date(), h = d.getUTCHours(), m = d.getUTCMinutes(); return h % 3 === 0 && m >= 20 && m < 40; }
+  function proximaActions() { var d = new Date(), h = d.getUTCHours(), m = d.getUTCMinutes(), sig = new Date(d); var dh = (3 - h % 3) % 3; if (dh === 0 && m >= 23) dh = 3; sig.setUTCHours(h + dh, 23, 0, 0);
+    return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
+  function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
+  function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
+  var PRODUCTOR = ["01:47", "10:47", "19:47"];
+  function oficina() {
+    var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = enVentana(PRODUCTOR, 110), act = ventanaActions();
+    var uc = ultimo("cola"), up = ultimo("programado"), um = ultimo("miniatura"), inf = (D.informes || [])[0], c = D.canal || {};
+    var esperaProd = "próxima tanda a las " + siguiente(PRODUCTOR);
+    var hechoProd = uc ? "último: «" + titulo(uc) + "» · " + relativo(uc.t) : esperaProd;
+    var tiles = ["#3a8dff", "#4ade80", "#7a4fd8", "#ff4f8b", "#ffc81f", "#1fc7c1"].map(function (c) { return '<span style="background:' + c + '"></span>'; }).join("");
+    var fuego = (D.top || [])[0] && D.top[0].vph >= 10 ? '<span class="p-fuego">🔥×' + Math.round(D.top[0].vph) + "</span>" : "";
+    var lineas = "<div class=\"p-lineas\"><i style=\"width:80%\"></i><i style=\"width:60%\"></i><i style=\"width:72%\"></i><i style=\"width:40%\"></i></div>";
+    var ondas = '<div class="p-ondas">' + [3, 6, 9, 5, 8, 4, 7, 10, 6, 3, 5, 8].map(function (x, k) { return '<i style="animation-delay:' + (k * 0.07) + 's;height:' + x * 8 + '%"></i>'; }).join("") + "</div>";
+    var notas = '<div class="p-notas">' + [4, 7, 5, 9, 6, 8, 3, 6].map(function (x, k) { return '<i style="animation-delay:' + (k * 0.09) + 's;height:' + x * 9 + '%"></i>'; }).join("") + "</div>";
+    var P = [
+      ["Tendencias", act, D.tendencias_fecha === new Date().toISOString().slice(0, 10) ? "tendencias de hoy listas" : "busca qué funciona a las " + proximaActions(), "TENDENCIAS", '<div class="p-tiles">' + tiles + "</div>" + fuego],
+      ["Analista", enVentana(["00:00"], 30), inf ? "informe del " + inf.fecha.slice(8) + "/" + inf.fecha.slice(5, 7) + " listo · próximo a las 00:00" : "informe a las 00:00", "INFORME", '<svg viewBox="0 0 60 30" style="width:100%;height:70%"><polyline fill="none" stroke="#4ade80" stroke-width="2" points="0,26 10,22 20,24 30,14 40,16 50,6 60,8"/></svg>'],
+      ["Guionista", prod, prod ? "escribiendo guiones con gancho" : hechoProd, "GUION", lineas],
+      ["Animador", prod, prod ? "animando en 3D, sin repetir" : esperaProd, "ANIMACIÓN", '<div class="p-escena"><i></i></div>'],
+      ["Voz", prod, prod ? "grabando la narración" : esperaProd, "● REC", ondas],
+      ["Músico", prod, prod ? "componiendo la música" : "música propia, sin copyright", "MÚSICA ♪", notas],
+      ["Miniaturas", prod, um ? "última: " + relativo(um.t) : (prod ? "diseñando miniaturas" : esperaProd), "MINIATURAS", '<div class="p-mini"><b></b><b></b></div>'],
+      ["Publicador", act, up ? "programó «" + titulo(up) + "» · " + relativo(up.t) : "próxima pasada a las " + proximaActions(), "STUDIO", '<div class="p-sube"><i></i></div><div class="p-barra"></div>'],
+      ["Estadísticas", act, (c.vistas != null ? fmtC.format(c.vistas) + " vistas · " : "") + (D.actualizado ? relativo(D.actualizado) : "cada 3 h"), "VISITAS", '<div class="p-num">' + (c.vistas != null ? fmtN.format(c.vistas) : "–") + '</div><svg viewBox="0 0 60 16" style="width:100%"><polyline fill="none" stroke="#3a8dff" stroke-width="2" points="0,14 15,12 30,10 45,6 60,3"/></svg>'],
+    ];
+    $("of-plantas").innerHTML = P.map(function (p) {
+      return '<div class="puesto ' + (p[1] ? "on" : "off") + '"><div class="escena"><div class="monitor"><div class="pantalla"><div class="tit"><span>' + p[3] + "</span>" + (p[1] ? "<span style=\"color:#4ade80\">●</span>" : "") + "</div>" + p[4] +
+        "</div></div>" + BICHO + '<span class="zz">z z</span></div><div class="etq"><b>' + p[0] + "</b><small>" + esc(p[2]) + "</small></div></div>";
+    }).join("");
+    var enCola = D.videos.filter(function (v) { return v.estado === "cola"; }).length;
+    var hoy = D.videos.filter(function (v) { return v.cuando && new Date(v.cuando).toLocaleDateString("en-CA", { timeZone: TZ }) === hoyM && (v.estado === "publicado" || v.estado === "programado"); });
+    var publicadosHoy = hoy.filter(function (v) { return v.estado === "publicado"; }).length;
+    $("of-hoy").textContent = "hoy: " + publicadosHoy + " publicados · " + (hoy.length - publicadosHoy) + " por salir";
+    $("of-cola").textContent = enCola + " vídeos en cola";
+    var n = Math.min(8, enCola);
+    $("paquetes").innerHTML = Array.apply(null, Array(n)).map(function (_, k) { return '<span class="paquete" style="animation-delay:' + (-k * 14 / Math.max(n, 1)) + 's"></span>'; }).join("");
+    $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " · informe: 00:00";
+  }
+  setInterval(function () { $("of-reloj").textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }, 1000);
+  setInterval(function () { if (D) oficina(); }, 60000);
   function topVideos() {
     var t = D.top || [];
     $("top").innerHTML = t.length ? t.map(function (v, i) {

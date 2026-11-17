@@ -125,6 +125,9 @@ no se pasa). Por eso el reparto diario es:
 6. Graba (`python youtube/generar.py …` o `python youtube/generar3d.py --tema …`). Se crean solos el MP4, la ficha,
    el fotograma y la miniatura `.mini.jpg`. Revisa fotogramas **y la miniatura**, corrige. Para rehacer solo
    ficha y miniatura: `python youtube/generar.py --tema "…" --formato … --solo-ficha`.
+   La música de fondo y los efectos se ponen solos al grabar (`ambiente.py`, según la carpeta). Escucha/revisa
+   que no tapen la voz; si un vídeo pide otro ambiente, añade `"ambiente_forzado": "terror"` (u otro) en su
+   `info.json`. Para que suenen efectos especiales, la narración puede nombrarlos (alarma, vibra, grito, puerta…).
 7. Encola: `python youtube/publicar.py --tema "<tema>" --franja <id de la tabla>`.
    Para series, encola los episodios en orden.
 8. Guarda en `main` lo nuevo de `youtube/palitos/` (guiones e `info.json`; nunca la carpeta `voz/` ni `output/`)

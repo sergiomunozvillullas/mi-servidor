@@ -117,6 +117,47 @@ def cuerpo_youtube(meta, ruta, cuando_utc):
 
 # ------------------------------------------------------------------ principal
 
+def reconciliar(rama, acceso, pub, cola, zona):
+    """Apunta los vídeos de la cola que ya están en el canal pero no en publicados.json (p. ej. si una pasada se cortó
+    a medias). Así nunca se sube dos veces el mismo vídeo."""
+    cab = {"Authorization": f"Bearer {acceso}"}
+    r = requests.get(f"{API}/channels?part=contentDetails&mine=true", headers=cab, timeout=30)
+    if r.status_code != 200 or not r.json().get("items"):
+        raise RuntimeError(f"no pude leer el canal ({r.status_code})")
+    subidas = r.json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    r = requests.get(f"{API}/playlistItems?part=contentDetails&maxResults=50&playlistId={subidas}", headers=cab, timeout=30)
+    ids = [i["contentDetails"]["videoId"] for i in r.json().get("items", [])] if r.status_code == 200 else []
+    conocidos = {p.get("youtube") for p in pub}
+    ids = [i for i in ids if i not in conocidos]
+    if not ids:
+        return 0
+    r = requests.get(f"{API}/videos?part=snippet,status&id=" + ",".join(ids), headers=cab, timeout=30)
+    en_canal = {it["snippet"]["title"]: it for it in (r.json().get("items", []) if r.status_code == 200 else [])}
+    ya = {p["ruta"] for p in pub}
+    nuevos = 0
+    for franja in cola["franjas"]:
+        for ruta in franja["videos"]:
+            if ruta in ya:
+                continue
+            titulo = cuerpo_youtube(leer(rama, f"{ruta}.json", {}), ruta, datetime.now(ZoneInfo("UTC")))["snippet"]["title"]
+            it = en_canal.pop(titulo, None)
+            if not it:
+                continue
+            st = it["status"]
+            cuando = datetime.fromisoformat((st.get("publishAt") or it["snippet"]["publishedAt"]).replace("Z", "+00:00")).astimezone(zona)
+            reg = {"ruta": ruta, "franja": franja["id"], "youtube": it["id"], "url": f"https://youtu.be/{it['id']}",
+                   "publicar_local": cuando.isoformat(), "subido": it["snippet"]["publishedAt"], "estado": st.get("privacyStatus"),
+                   "recuperado": True}
+            pub.append(reg)
+            ya.add(ruta)
+            meta = leer(rama, f"{ruta}.json", {})
+            meta.update(youtube=it["id"], youtube_url=reg["url"], publicar=cuando.isoformat())
+            guardar(rama, f"{ruta}.json", meta)
+            print(f"↺ Ya estaba en el canal (lo apunto): {ruta} → {reg['url']} · {cuando:%d/%m %H:%M}")
+            nuevos += 1
+    return nuevos
+
+
 def programar(rama, simular, ahora_utc):
     cola = leer(rama, "cola.json", None)
     if not cola:
@@ -128,10 +169,21 @@ def programar(rama, simular, ahora_utc):
     ya = {p["ruta"] for p in pub}
     ocupadas = {(p["franja"], p["publicar_local"][:10]) for p in pub}
     acceso = None if simular else token()
+    if not simular:
+        try:
+            if reconciliar(rama, acceso, pub, cola, zona):
+                guardar(rama, "publicados.json", pub)
+                ya = {p["ruta"] for p in pub}
+        except Exception as e:  # sin esto no se arriesga a duplicar: no se sube nada
+            print("No pude comprobar los vídeos que ya hay en el canal; no subo nada en esta pasada:", e)
+            return []
+        ocupadas = {(p["franja"], p["publicar_local"][:10]) for p in pub}
     hechas = []
+    sin_miniaturas = False
+    parar = False
     for dia in (ahora.date(), ahora.date() + timedelta(days=1)):
         for franja in cola["franjas"]:
-            if len(hechas) >= MAX_SUBIDAS:
+            if len(hechas) >= MAX_SUBIDAS or parar:
                 break
             h, m = map(int, franja["hora"].split(":"))
             cuando = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=zona)
@@ -147,12 +199,22 @@ def programar(rama, simular, ahora_utc):
             if simular:
                 vid, estado = "SIMULADO", "private"
             else:
-                res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
+                try:
+                    res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
+                except Exception as e:
+                    print(f"⛔ Paro las subidas de esta pasada: {e}")
+                    if "uploadLimitExceeded" in str(e):
+                        print("   YouTube limita cuántos vídeos sube este canal al día; lo que falte se sube en la siguiente pasada.")
+                    parar = True
+                    break
                 vid, estado = res["id"], res.get("status", {}).get("privacyStatus")
                 mini = rama / f"{ruta}.mini.jpg" if (rama / f"{ruta}.mini.jpg").exists() else rama / f"{ruta}.jpg"
-                if mini.exists() and (ruta.startswith("largos/") or mini.name.endswith(".mini.jpg")):
+                if not sin_miniaturas and mini.exists() and (ruta.startswith("largos/") or mini.name.endswith(".mini.jpg")):
                     ok, info = subir_miniatura(acceso, vid, mini)
-                    print("   miniatura:", "ok" if ok else f"no se pudo ({info})")
+                    print("   miniatura:", "ok" if ok else "no se pudo")
+                    if not ok and "permissions" in info:
+                        sin_miniaturas = True
+                        print("   ⚠ YouTube no deja poner miniaturas: hay que verificar el canal con el teléfono en youtube.com/verify")
             reg = {"ruta": ruta, "franja": franja["id"], "youtube": vid, "url": f"https://youtu.be/{vid}",
                    "publicar_local": cuando.isoformat(), "subido": ahora_utc.isoformat(timespec="seconds"), "estado": estado}
             pub.append(reg)
@@ -161,6 +223,7 @@ def programar(rama, simular, ahora_utc):
             meta.update(youtube=vid, youtube_url=reg["url"], publicar=cuando.isoformat())
             if not simular:
                 guardar(rama, f"{ruta}.json", meta)
+                guardar(rama, "publicados.json", pub)  # apuntado al momento: si algo falla después, no se duplica
             hechas.append(reg)
     if not simular:
         guardar(rama, "publicados.json", pub)

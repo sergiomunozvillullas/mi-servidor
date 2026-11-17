@@ -591,6 +591,61 @@ def suma_vistas_canal(cab, subidas):
     return total
 
 
+def informe_auto(rama, ahora_utc):
+    """Informe diario automático y gratis (sin Claude): números del seguimiento y de las tendencias. Lo escribe a partir
+    de la 01:00 (Madrid) si aún no hay informe de hoy; el domingo espera a las 04:00 porque lo escribe Claude (02:55)."""
+    madrid = ahora_utc.astimezone(ZoneInfo("Europe/Madrid"))
+    hoy = madrid.date().isoformat()
+    inf = leer(rama, "informes.json", [])
+    if any(r.get("fecha") == hoy for r in inf) or madrid.hour < (4 if madrid.weekday() == 6 else 1):
+        return
+    seg = leer(rama, "seguimiento.json", {}).get("videos", {})
+    ten = leer(rama, "tendencias.json", {})
+    vids = [v for v in seg.values() if v.get("horas", 0) >= 3]
+    vids.sort(key=lambda v: -v.get("media_h", 0))
+    metas = {}
+    for ruta, v in seg.items():
+        m = leer(rama, f"{ruta}.json", {})
+        metas[v.get("titulo")] = (m.get("carpeta", "?"), m.get("estilo", "?"))
+    corto = lambda t: (t or "")[:48]
+    funciona = [f"«{corto(v['titulo'])}»: {v['media_h']:.0f} vistas/h" + (f", {v['retencion_pct']} % retención" if v.get("retencion_pct") else "")
+                for v in vids[:2]]
+    mejorar = [f"«{corto(v['titulo'])}» va flojo ({v['media_h']:.1f} vistas/h): gancho más directo" for v in vids[-1:] if len(vids) > 3]
+    baja = [v for v in vids if v.get("retencion_pct") and v["retencion_pct"] < 40]
+    if baja:
+        mejorar.append(f"Retención baja en «{corto(baja[0]['titulo'])}» ({baja[0]['retencion_pct']} %): acortar el inicio")
+    shorts = [x for lista in ten.get("shorts_semana", {}).values() for x in lista]
+    shorts.sort(key=lambda x: -x.get("vistas", 0))
+    vistos, ganchos = set(), []
+    for x in shorts:
+        t = (x.get("titulo") or "").split("#")[0].strip()
+        if t and t not in vistos and "¿" in t:
+            ganchos.append(f"«{t[:60]}» ({x['vistas'] / 1e6:.1f} M)" if x["vistas"] >= 1e6 else f"«{t[:60]}» ({x['vistas'] // 1000} mil)")
+            vistos.add(t)
+        if len(ganchos) == 2:
+            break
+    populares = [x.get("titulo", "") for x in ten.get("populares_es", {}).get("todo", [])[:12]]
+    gta = sum("GTA" in t.upper() for t in populares)
+    temas = sorted(((q, sum(x.get("vistas", 0) for x in l[:5])) for q, l in ten.get("shorts_semana", {}).items()), key=lambda z: -z[1])
+    otros = ([f"GTA 6: {gta} de los 12 vídeos más vistos hoy en España"] if gta else []) + \
+            [f"Shorts que más suben esta semana: {', '.join(q for q, _ in temas[:2])}"] if temas else []
+    probar = []
+    if vids:
+        carpeta, estilo = metas.get(vids[0]["titulo"], ("?", "?"))
+        probar.append(f"Más vídeos de {carpeta} en estilo {estilo} (es lo que mejor va)")
+    if ganchos:
+        probar.append("Títulos en pregunta, como los Shorts que más funcionan")
+    probar.append("1 de cada 5 vídeos: probar un formato nuevo")
+    total_24 = sum(v.get("ultima_hora", 0) for v in seg.values())
+    resumen = (f"Lo que mejor va: «{corto(vids[0]['titulo'])}» ({vids[0]['media_h']:.0f} vistas/h)." if vids
+               else "Aún no hay vídeos con datos suficientes.")
+    inf.append({"fecha": hoy, "hora": madrid.strftime("%H:%M"), "auto": True, "resumen": resumen,
+                "funciona": funciona, "ganchos": ganchos, "mejorar": mejorar[:2], "otros_canales": otros[:2], "probar": probar[:3]})
+    guardar(rama, "informes.json", inf[-60:])
+    registrar(rama, "lista", "Informe diario automático escrito (gratis, sin Claude)")
+    print("Informe automático escrito:", resumen, total_24)
+
+
 def estadisticas(rama, ahora_utc):
     """Lee de YouTube las cifras del canal y de cada vídeo subido y las guarda (con historial) en estadisticas.json."""
     pub = leer(rama, "publicados.json", [])
@@ -663,6 +718,10 @@ def estadisticas(rama, ahora_utc):
         seguimiento(rama, acceso, ahora_utc)
     except Exception as e:
         print("Seguimiento no disponible:", e)
+    try:
+        informe_auto(rama, ahora_utc)
+    except Exception as e:
+        print("Informe automático no disponible:", e)
     print(f"Estadísticas: canal {est['canal'].get('vistas', '?')} vistas · {len(ids)} vídeos")
 
 

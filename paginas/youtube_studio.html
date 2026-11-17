@@ -736,11 +736,11 @@
     return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
-  var PRODUCTOR = ["03:07"];
+  var PRODUCTOR = ["02:55"];
   function oficina() {
     var E = D.estado || {}, vivo = function (x) { return x && x.trabajando && (Date.now() - new Date(x.t)) < 3 * 3600e3; };
     var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, 110), act = ventanaActions();
-    var paso = vivo(E.productor) ? E.productor.paso : null, ana = vivo(E.analista) || enVentana(["02:55"], 25);
+    var paso = vivo(E.productor) ? E.productor.paso : null, ana = vivo(E.analista) || (new Date().getDay() === 0 && enVentana(["02:45"], 25));
     var uc = ultimo("cola"), up = ultimo("programado"), um = ultimo("miniatura"), inf = (D.informes || [])[0], c = D.canal || {};
     var esperaProd = "próxima tanda a las " + siguiente(PRODUCTOR);
     var hechoProd = uc ? "último: «" + titulo(uc) + "» · " + relativo(uc.t) : esperaProd;
@@ -751,7 +751,7 @@
     var notas = '<div class="p-notas">' + [4, 7, 5, 9, 6, 8, 3, 6].map(function (x, k) { return '<i style="animation-delay:' + (k * 0.09) + 's;height:' + x * 9 + '%"></i>'; }).join("") + "</div>";
     var P = [
       ["Tendencias", act, (D.alertas || [])[0] ? "🔥 " + D.alertas[0].texto.slice(0, 60) : "revisa cada hora · próxima " + proximaActions(), "TENDENCIAS", '<div class="p-tiles">' + tiles + "</div>" + fuego],
-      ["Analista", ana, inf ? "informe del " + inf.fecha.slice(8) + "/" + inf.fecha.slice(5, 7) + " listo · próximo a las 02:50" : "informe a las 03:00", "INFORME", '<svg viewBox="0 0 60 30" style="width:100%;height:70%"><polyline fill="none" stroke="#4ade80" stroke-width="2" points="0,26 10,22 20,24 30,14 40,16 50,6 60,8"/></svg>'],
+      ["Analista", ana, inf ? "informe del " + inf.fecha.slice(8) + "/" + inf.fecha.slice(5, 7) + " listo · próximo a la 01:20" : "informe a la 01:23", "INFORME", '<svg viewBox="0 0 60 30" style="width:100%;height:70%"><polyline fill="none" stroke="#4ade80" stroke-width="2" points="0,26 10,22 20,24 30,14 40,16 50,6 60,8"/></svg>'],
       ["Guionista", prod, prod ? (vivo(E.productor) && E.productor.texto ? E.productor.texto : "escribiendo guiones con gancho") : hechoProd, "GUION", lineas],
       ["Animador", prod, prod ? "animando en 3D, sin repetir" : esperaProd, "ANIMACIÓN", '<div class="p-escena"><i></i></div>'],
       ["Voz", prod, prod ? "grabando la narración" : esperaProd, "● REC", ondas],
@@ -770,7 +770,7 @@
       fila(D.tendencias_fecha ? "gris" : "naranja", "📈", D.tendencias_fecha ? "Tendencias del " + D.tendencias_fecha.slice(8) + "/" + D.tendencias_fecha.slice(5, 7) + " (lo más visto en España y Shorts que funcionan)" : "Sin tendencias aún", null) +
         (D.alertas || []).slice(0, 2).map(function (a) { return fila("verde", "🔥", a.texto, a.t); }).join("") +
         ((D.top || [])[0] ? fila("verde", "🏆", "Tu vídeo que mejor va: «" + D.top[0].titulo + "»", null) : ""),
-      (D.informes || []).slice(0, 3).map(function (r) { return fila("gris", "🧠", "Informe del " + r.fecha.slice(8) + "/" + r.fecha.slice(5, 7) + ": " + (r.resumen || ""), null); }).join("") || fila("gris", "💤", "Primer informe a las 03:00", null),
+      (D.informes || []).slice(0, 3).map(function (r) { return fila("gris", "🧠", "Informe del " + r.fecha.slice(8) + "/" + r.fecha.slice(5, 7) + ": " + (r.resumen || ""), null); }).join("") || fila("gris", "💤", "Primer informe a la 01:23", null),
       deCola("✍️", "Guion de", "gris"),
       deCola("🎬", "Animado", "azul"),
       deCola("🎙️", "Voz para", "gris"),
@@ -810,7 +810,7 @@
     $("paquetes").innerHTML = items.map(function (it, k) {
       return '<span class="paquete ' + (it[0] === "yt" ? "" : it[0]) + '" style="animation-duration:' + dur + "s;animation-delay:" + (-k * dur / items.length) + 's">' + (it[0] === "emo" ? it[1] : "") + "</span>"; }).join("");
     $("of-cola").innerHTML = (txt.length ? "<b>" + txt.join(" · ") + "…</b> · " : "esperando · ") + enCola + " en cola";
-    $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " · informe: 03:00";
+    $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " · informe: 01:23";
   }
   setInterval(function () { $("of-reloj").textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }, 1000);
   setInterval(function () { if (D && !document.querySelector(".puesto.ver")) oficina(); }, 60000);
@@ -829,7 +829,7 @@
   var informeSel = 0;
   function informe() {
     var xs = D.informes || [], el = $("informe");
-    if (!xs.length) { el.innerHTML = '<div class="inf"><p class="res">El primer informe llega a las 03:00: qué funciona y qué vamos a hacer hoy.</p></div>'; $("mini-inf").textContent = "a las 03:00"; return; }
+    if (!xs.length) { el.innerHTML = '<div class="inf"><p class="res">El primer informe llega a la 01:23: qué funciona y qué vamos a hacer hoy.</p></div>'; $("mini-inf").textContent = "a la 01:23"; return; }
     var r = xs[Math.min(informeSel, xs.length - 1)], grande = duo === "inf";
     var lis = function (a, n) { return (a || []).slice(0, n).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join(""); };
     var hoyVamos = (r.probar || []).slice(0, 3).map(function (x) { return "<div><b>→</b><span>" + esc(x) + "</span></div>"; }).join("");

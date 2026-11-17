@@ -825,12 +825,12 @@
    "id": "e3"
   },
   {
-   "texto": "Trece años después, ya casi está aquí. ¿Lo tienes *reservado*?",
+   "texto": "Trece años después, por fin está aquí. ¿Ya lo estás *jugando*?",
    "mundo": "vacio",
    "tarjeta": {
     "tipo": "final",
     "titulo": "GTA 6",
-    "pregunta": "¿LO TIENES RESERVADO?",
+    "pregunta": "¿YA LO ESTÁS JUGANDO?",
     "aviso": "TE LEO EN LOS COMENTARIOS"
    },
    "id": "e4"

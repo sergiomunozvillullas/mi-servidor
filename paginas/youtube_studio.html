@@ -327,7 +327,7 @@
           <button class="boton lleno" style="width:100%">Conectar con YouTube</button></form>
       </div>
       <form class="fila" method="post" id="f-pausa"><input type="hidden" name="accion" id="accion-pausa" value="pausar">
-        <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small>10 al día: 6 Shorts y 4 largos, de 9:00 a 23:00</small></div>
+        <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small>10 al día (el máximo que deja YouTube), con 2 de GTA 6 hasta el 1/12 y 1 después</small></div>
         <button type="submit" class="interruptor" id="interruptor" aria-label="Activar o pausar subidas"></button></form>
       <form class="fila" method="post"><input type="hidden" name="accion" value="ahora">
         <span class="ico" style="background:#0a84ff">↻</span><div class="tx">Programar ahora<small>No esperar a la siguiente pasada (cada 3 h)</small></div>
@@ -429,7 +429,7 @@
     $("n-prox").textContent = prox ? "próximo " + fecha(prox.cuando) : "nada programado";
     $("graf-sub").textContent = D.actualizado ? "Actualizado " + relativo(D.actualizado) + " · cada 3 horas" : "Se actualiza cada 3 horas";
     grafica($("grafica"), (D.historial_canal || []).map(function (p) { return { t: p.t, v: p.vistas }; }));
-    var em = { manana: "🌅", largo_manana: "📺", media_manana: "☕", largo_mediodia: "🎬", mediodia: "☀️", sobremesa: "🍵", largo_tarde: "🎞️", tarde: "🌇", noche: "🌙", trasnoche: "🌌", gta_short_1: "🎮", gta_largo_1: "🎮", gta_short_2: "🎮", gta_largo_2: "🎮", gta_largo_3: "🎮", gta_short_3: "🎮" };
+    var em = { manana: "🌅", largo_manana: "📺", media_manana: "☕", largo_mediodia: "🎬", mediodia: "☀️", sobremesa: "🍵", largo_tarde: "🎞️", tarde: "🌇", noche: "🌙", trasnoche: "🌌", gta_1: "🎮", gta_2: "🎮" };
     $("franjas").innerHTML = D.franjas.map(function (f, i) {
       var max = 10, frac = Math.min(1, f.en_cola / max), r = 15, cir = 2 * Math.PI * r;
       return '<div class="franja" style="animation-delay:' + (0.2 + i * 0.06) + 's"><span class="em">' + (em[f.id] || "📺") + '</span><div><b>' + esc(f.nombre.replace(/^\S+\s/, "")) + " · " + f.hora + '</b><span>' + f.en_cola + ' en cola · ' + (f.en_cola === 1 ? "1 día" : f.en_cola + " días") + '</span></div>' +

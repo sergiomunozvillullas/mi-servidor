@@ -476,7 +476,7 @@
   </section>
 
   <section class="tarjeta graf-top">
-    <div style="min-width:0"><h2>Visualizaciones del canal</h2><div class="sub2" id="graf-sub">Se actualiza cada 3 horas</div>
+    <div style="min-width:0"><h2>Visualizaciones del canal</h2><div class="sub2" id="graf-sub">Se actualiza cada hora</div>
     <div class="grafica" id="grafica"><div class="vacio"><div><span class="ic">📈</span>Cargando…</div></div></div></div>
     <aside class="top-v"><h3>🔥 Lo que mejor funciona</h3><div id="top"><div class="vacio-top">Cargando…</div></div></aside>
   </section>
@@ -525,7 +525,7 @@
         <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small>10 al día (el máximo que deja YouTube), con 2 de GTA 6 hasta el 1/12 y 1 después</small></div>
         <button type="submit" class="interruptor" id="interruptor" aria-label="Activar o pausar subidas"></button></form>
       <form class="fila" method="post"><input type="hidden" name="accion" value="ahora">
-        <span class="ico" style="background:#0a84ff">↻</span><div class="tx">Programar ahora<small>No esperar a la siguiente pasada (cada 3 h)</small></div>
+        <span class="ico" style="background:#0a84ff">↻</span><div class="tx">Programar ahora<small>No esperar a la siguiente pasada (cada hora)</small></div>
         <button class="boton" style="height:34px;font-size:14px">Programar</button></form>
       <div class="fila"><span class="ico" style="background:#8e8e93">🗑</span><div class="tx">Limpieza<small>El MP4 se borra de GitHub en cuanto YouTube lo tiene; aquí se ve desde YouTube</small></div></div>
     </div>
@@ -544,7 +544,7 @@
   var ESTADOS = { publicado: "Subido / público", programado: "Programado", cola: "Solo en GitHub", oculto: "Oculto", eliminado: "Eliminado" };
   var ACT = { programado: ["programado", "📅", "Programado"], publicado: ["publicado", "✓", "Publicado"], cola: ["cola", "🎬", "Renderizado"],
               borrado: ["eliminado", "🗑", "Borrado"], eliminado: ["eliminado", "✕", "Eliminado"], oculto: ["oculto", "👁", "Oculto"],
-              miniatura: ["publicado", "🖼", "Miniatura"], lista: ["cola", "📁", "Lista"], aviso: ["oculto", "⚠", "Aviso"] };
+              miniatura: ["publicado", "🖼", "Miniatura"], alerta: ["publicado", "🔥", "Despegando"], lista: ["cola", "📁", "Lista"], aviso: ["oculto", "⚠", "Aviso"] };
   var fmtN = new Intl.NumberFormat("es-ES"), fmtC = new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 });
   var rtf = new Intl.RelativeTimeFormat("es", { numeric: "auto" });
   var TZ = "Europe/Madrid";  // las horas siempre en hora de España
@@ -622,7 +622,7 @@
     if (c.ocultos) $("n-subs").textContent = "ocultos en el canal";
     var prox = progs.slice().sort(function (a, b) { return new Date(a.cuando) - new Date(b.cuando); })[0];
     $("n-prox").textContent = prox ? "próximo " + fecha(prox.cuando) : "nada programado";
-    $("graf-sub").textContent = D.actualizado ? "Actualizado " + relativo(D.actualizado) + " · cada 3 horas" : "Se actualiza cada 3 horas";
+    $("graf-sub").textContent = D.actualizado ? "Actualizado " + relativo(D.actualizado) + " · cada hora" : "Se actualiza cada hora";
     grafica($("grafica"), (D.historial_canal || []).map(function (p) { return { t: p.t, v: p.vistas }; }));
     var em = { manana: "🌅", largo_manana: "📺", media_manana: "☕", largo_mediodia: "🎬", mediodia: "☀️", sobremesa: "🍵", largo_tarde: "🎞️", tarde: "🌇", noche: "🌙", trasnoche: "🌌", gta_1: "🎮", gta_2: "🎮" };
     $("franjas").innerHTML = D.franjas.map(function (f, i) {
@@ -700,8 +700,8 @@
   function horaMadrid(d) { var p = new Intl.DateTimeFormat("es-ES", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(d || new Date()); var g = function (t) { return +p.filter(function (x) { return x.type === t; })[0].value; }; return g("hour") * 60 + g("minute"); }
   function enVentana(horas, dur) { var m = horaMadrid(); return horas.some(function (h) { var x = +h.slice(0, 2) * 60 + +h.slice(3); var d = (m - x + 1440) % 1440; return d >= 0 && d < dur; }); }
   function siguiente(horas) { var m = horaMadrid(), mejor = null, md = 1e9; horas.forEach(function (h) { var x = +h.slice(0, 2) * 60 + +h.slice(3); var d = (x - m + 1440) % 1440; if (d < md) { md = d; mejor = h; } }); return mejor; }
-  function ventanaActions() { var d = new Date(), h = d.getUTCHours(), m = d.getUTCMinutes(); return h % 3 === 0 && m >= 20 && m < 40; }
-  function proximaActions() { var d = new Date(), h = d.getUTCHours(), m = d.getUTCMinutes(), sig = new Date(d); var dh = (3 - h % 3) % 3; if (dh === 0 && m >= 23) dh = 3; sig.setUTCHours(h + dh, 23, 0, 0);
+  function ventanaActions() { var m = new Date().getUTCMinutes(); return m >= 22 && m < 35; }  // GitHub Actions: cada hora a las :23
+  function proximaActions() { var d = new Date(), sig = new Date(d); sig.setUTCMinutes(23, 0, 0); if (d.getUTCMinutes() >= 23) sig.setUTCHours(sig.getUTCHours() + 1);
     return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
@@ -717,7 +717,7 @@
     var ondas = '<div class="p-ondas">' + [3, 6, 9, 5, 8, 4, 7, 10, 6, 3, 5, 8].map(function (x, k) { return '<i style="animation-delay:' + (k * 0.07) + 's;height:' + x * 8 + '%"></i>'; }).join("") + "</div>";
     var notas = '<div class="p-notas">' + [4, 7, 5, 9, 6, 8, 3, 6].map(function (x, k) { return '<i style="animation-delay:' + (k * 0.09) + 's;height:' + x * 9 + '%"></i>'; }).join("") + "</div>";
     var P = [
-      ["Tendencias", act, D.tendencias_fecha === new Date().toISOString().slice(0, 10) ? "tendencias de hoy listas" : "busca qué funciona a las " + proximaActions(), "TENDENCIAS", '<div class="p-tiles">' + tiles + "</div>" + fuego],
+      ["Tendencias", act, (D.alertas || [])[0] ? "🔥 " + D.alertas[0].texto.slice(0, 60) : "revisa cada hora · próxima " + proximaActions(), "TENDENCIAS", '<div class="p-tiles">' + tiles + "</div>" + fuego],
       ["Analista", enVentana(["00:00"], 30), inf ? "informe del " + inf.fecha.slice(8) + "/" + inf.fecha.slice(5, 7) + " listo · próximo a las 00:00" : "informe a las 00:00", "INFORME", '<svg viewBox="0 0 60 30" style="width:100%;height:70%"><polyline fill="none" stroke="#4ade80" stroke-width="2" points="0,26 10,22 20,24 30,14 40,16 50,6 60,8"/></svg>'],
       ["Guionista", prod, prod ? "escribiendo guiones con gancho" : hechoProd, "GUION", lineas],
       ["Animador", prod, prod ? "animando en 3D, sin repetir" : esperaProd, "ANIMACIÓN", '<div class="p-escena"><i></i></div>'],
@@ -725,7 +725,7 @@
       ["Músico", prod, prod ? "componiendo la música" : "música propia, sin copyright", "MÚSICA ♪", notas],
       ["Miniaturas", prod, um ? "última: " + relativo(um.t) : (prod ? "diseñando miniaturas" : esperaProd), "MINIATURAS", '<div class="p-mini"><b></b><b></b></div>'],
       ["Publicador", act, up ? "programó «" + titulo(up) + "» · " + relativo(up.t) : "próxima pasada a las " + proximaActions(), "STUDIO", '<div class="p-sube"><i></i></div><div class="p-barra"></div>'],
-      ["Estadísticas", act, (c.vistas != null ? fmtC.format(c.vistas) + " vistas · " : "") + (D.actualizado ? relativo(D.actualizado) : "cada 3 h"), "VISITAS", '<div class="p-num">' + (c.vistas != null ? fmtN.format(c.vistas) : "–") + '</div><svg viewBox="0 0 60 16" style="width:100%"><polyline fill="none" stroke="#3a8dff" stroke-width="2" points="0,14 15,12 30,10 45,6 60,3"/></svg>'],
+      ["Estadísticas", act, (c.vistas != null ? fmtC.format(c.vistas) + " vistas · " : "") + (D.actualizado ? relativo(D.actualizado) : "cada hora"), "VISITAS", '<div class="p-num">' + (c.vistas != null ? fmtN.format(c.vistas) : "–") + '</div><svg viewBox="0 0 60 16" style="width:100%"><polyline fill="none" stroke="#3a8dff" stroke-width="2" points="0,14 15,12 30,10 45,6 60,3"/></svg>'],
     ];
     // últimos trabajos de cada bichito, con el color de su estado
     var C = { verde: "🟢", morado: "🟣", azul: "🔵", gris: "⚪", rojo: "🔴", naranja: "🟠" };
@@ -735,7 +735,8 @@
     var deCola = function (emoji, verbo, color) { var xs = ev(["cola"]); return xs.length ? xs.map(function (a) { return fila(color, emoji, verbo + " «" + nombre(a) + "»", a.t); }).join("") : fila("gris", "💤", "Aún nada esta tanda", null); };
     var B = [
       fila(D.tendencias_fecha ? "gris" : "naranja", "📈", D.tendencias_fecha ? "Tendencias del " + D.tendencias_fecha.slice(8) + "/" + D.tendencias_fecha.slice(5, 7) + " (lo más visto en España y Shorts que funcionan)" : "Sin tendencias aún", null) +
-        ((D.top || [])[0] ? fila("verde", "🔥", "Tu vídeo que mejor va: «" + D.top[0].titulo + "»", null) : ""),
+        (D.alertas || []).slice(0, 2).map(function (a) { return fila("verde", "🔥", a.texto, a.t); }).join("") +
+        ((D.top || [])[0] ? fila("verde", "🏆", "Tu vídeo que mejor va: «" + D.top[0].titulo + "»", null) : ""),
       (D.informes || []).slice(0, 3).map(function (r) { return fila("gris", "🧠", "Informe del " + r.fecha.slice(8) + "/" + r.fecha.slice(5, 7) + ": " + (r.resumen || ""), null); }).join("") || fila("gris", "💤", "Primer informe a las 00:00", null),
       deCola("✍️", "Guion de", "gris"),
       deCola("🎬", "Animado", "azul"),
@@ -746,6 +747,7 @@
         var m = { programado: ["morado", "📅"], publicado: ["verde", "✅"], borrado: ["rojo", "🗑️"], aviso: ["naranja", "⚠️"] }[a.tipo];
         return fila(m[0], m[1], a.tipo === "borrado" ? "MP4 borrado de GitHub (ya en YouTube)" : a.tipo === "publicado" ? "Publicado «" + nombre(a) + "»" : a.tipo === "aviso" ? a.texto : "Programado «" + nombre(a) + "»", a.t); }).join("")) || fila("gris", "💤", "Nada subido aún", null),
       fila("gris", "📊", (c.vistas != null ? fmtN.format(c.vistas) + " vistas · " + (c.suscriptores != null ? c.suscriptores + " suscriptores" : "") : "Sin datos"), D.actualizado) +
+        fila(D.con_retencion ? "gris" : "naranja", "⏱️", D.con_retencion ? "Retención de cada vídeo actualizada cada hora" : "Retención: falta activar YouTube Analytics (ver Ajustes)", D.seguimiento_fecha) +
         (ev(["lista"], 2).map(function (a) { return fila("verde", "📁", a.texto, a.t); }).join("")),
     ];
     $("of-plantas").innerHTML = P.map(function (p, k) {
@@ -771,7 +773,8 @@
     var t = D.top || [];
     $("top").innerHTML = t.length ? t.map(function (v, i) {
       return '<button class="fila-top" data-r="' + esc(v.ruta) + '"><span class="n">' + (i + 1) + '</span><img loading="lazy" alt="" src="' + v.miniatura + '"><span class="tt"><b>' + esc(v.titulo) +
-        "</b><small>" + fmtC.format(v.vistas) + " vistas · " + String(v.vph).replace(".", ",") + "/h</small></span></button>"; }).join("")
+        "</b><small>" + fmtC.format(v.vistas) + " vistas · " + String(v.vph).replace(".", ",") + "/h" + (v.ultima_hora != null ? " · " + (v.tendencia || "") + " +" + v.ultima_hora + " última h" : "") +
+        (v.retencion != null ? " · " + String(v.retencion).replace(".", ",") + " % ret." : "") + "</small></span></button>"; }).join("")
       : '<div class="vacio-top">Cuando haya vídeos publicados con visitas, aquí verás los que mejor funcionan (vistas por hora desde que salieron).</div>';
   }
   var informeSel = 0;
@@ -874,7 +877,7 @@
       tic(); relojes.push(setInterval(tic, 1000));
     }
     document.querySelectorAll("[data-c]").forEach(function (b) { contar(b, +b.dataset.c); });
-    if ($("graf-v")) setTimeout(function () { grafica($("graf-v"), (v.historial || []).map(function (p) { return { t: p.t, v: p.vistas }; }), { vacio: "Necesito un par de lecturas más (cada 3 h) para dibujar la evolución." }); }, 380);
+    if ($("graf-v")) setTimeout(function () { grafica($("graf-v"), (v.historial || []).map(function (p) { return { t: p.t, v: p.vistas }; }), { vacio: "Necesito un par de lecturas más (cada hora) para dibujar la evolución." }); }, 380);
   }
   function cerrar() {
     var hoja = $("hoja"); hoja.classList.remove("abierto"); $("velo").classList.remove("abierto"); document.body.style.overflow = "";

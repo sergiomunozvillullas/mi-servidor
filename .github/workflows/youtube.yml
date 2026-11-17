@@ -4,7 +4,7 @@ name: YouTube automático
 # en sus listas, borra el MP4 en cuanto YouTube lo ha procesado y guarda estadísticas y tendencias. Gratis.
 on:
   schedule:
-    - cron: "23 */3 * * *"   # cada 3 horas: programa lo pendiente y actualiza las estadísticas
+    - cron: "23 * * * *"   # cada hora: programa lo pendiente, sigue la evolución de cada vídeo y actualiza las estadísticas
   workflow_dispatch:
     inputs:
       simular:

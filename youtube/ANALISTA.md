@@ -11,6 +11,8 @@ de qué funciona, qué engancha y qué mejorar, para que el canal mejore día a 
    - `publicados.json` + la ficha `.json` de cada vídeo (carpeta, estilo, serie, franja, título, miniatura).
    - `tendencias.json`: lo más visto hoy en España y los Shorts en español que más funcionan esta semana
      (curiosidades, misterio, terror, ciencia, espacio, supervivencia…), y `referencias` (vídeos modelo del dueño).
+   - `seguimiento.json`: evolución hora a hora de cada vídeo (vistas en la última hora, media, tendencia ↑↓,
+     retención media si YouTube Analytics está activado) y alertas de vídeos que despegan.
    - `informes.json`: los informes anteriores (para no repetir lo mismo y ver si lo que se probó funcionó).
 2. `python youtube/analisis.py` → ranking propio por estilo, carpeta, franja, formato y serie (vistas por hora).
 3. Si hace falta, 1-3 búsquedas web rápidas sobre lo que está en tendencia (gratis; nada de pagar).

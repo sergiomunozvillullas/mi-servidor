@@ -9,14 +9,17 @@
 import base64
 import html
 import json
+import os
+import re
 import secrets
 import threading
 import time
-from datetime import datetime
-from urllib.parse import urlencode
+from datetime import datetime, timedelta
+from urllib.parse import quote, urlencode
+from zoneinfo import ZoneInfo
 
 import requests
-from flask import Blueprint, redirect, request
+from flask import Blueprint, Response, jsonify, redirect, request
 
 import comun
 import videoclip_web as vc
@@ -77,95 +80,129 @@ def _fecha(iso):
 @bp.route("/youtube", methods=["GET", "POST"])
 @comun.requiere_login
 def youtube():
-    aviso = error = ""
+    """Studio: la página es una app (paginas/youtube_studio.html) que pide los datos a /youtube/api/datos."""
     if request.method == "POST":
-        accion = request.form.get("accion")
+        accion, aviso = request.form.get("accion"), ""
         if accion == "conectar":
             cid, csec = request.form.get("client_id", "").strip(), request.form.get("client_secret", "").strip()
             if not cid.endswith(".apps.googleusercontent.com") or len(csec) < 10:
-                error = "Revisa los datos: el Client ID termina en «.apps.googleusercontent.com»."
-            else:
-                estado = secrets.token_urlsafe(24)
-                with _lock:
-                    for k in [k for k, v in _pendientes.items() if v[2] < time.time()]:
-                        _pendientes.pop(k, None)
-                    _pendientes[estado] = (cid, csec, time.time() + 900)
-                return redirect("https://accounts.google.com/o/oauth2/v2/auth?" + urlencode({
-                    "client_id": cid, "redirect_uri": _redirect(), "response_type": "code", "scope": ALCANCE,
-                    "access_type": "offline", "prompt": "consent", "include_granted_scopes": "true", "state": estado}))
-        elif accion in ("pausar", "reanudar"):
+                return redirect("/youtube?aviso=" + quote("El ID de cliente debe terminar en .apps.googleusercontent.com"))
+            estado = secrets.token_urlsafe(24)
+            with _lock:
+                for k in [k for k, v in _pendientes.items() if v[2] < time.time()]:
+                    _pendientes.pop(k, None)
+                _pendientes[estado] = (cid, csec, time.time() + 900)
+            return redirect("https://accounts.google.com/o/oauth2/v2/auth?" + urlencode({
+                "client_id": cid, "redirect_uri": _redirect(), "response_type": "code", "scope": ALCANCE,
+                "access_type": "offline", "prompt": "consent", "include_granted_scopes": "true", "state": estado}))
+        if accion in ("pausar", "reanudar"):
             ok = _pausa(accion == "pausar")
-            aviso = ("⏸ Subidas en pausa." if accion == "pausar" else "▶ Subidas reanudadas.") if ok else ""
-            error = "" if ok else "GitHub no dejó cambiar la pausa."
+            aviso = ("Subidas en pausa" if accion == "pausar" else "Subidas reanudadas") if ok else "GitHub no dejó cambiar la pausa"
         elif accion == "ahora":
             r = vc._gh("POST", "/actions/workflows/youtube.yml/dispatches", timeout=20, json={"ref": "main"})
-            aviso = "▶ Lanzado: en 2-3 minutos estará programado." if r.status_code == 204 else ""
-            error = "" if aviso else f"GitHub no dejó lanzarlo ({r.status_code}); se hará solo en la próxima pasada."
+            aviso = "Programando… en 1-2 minutos estará al día" if r.status_code == 204 else \
+                f"GitHub no dejó lanzarlo ({r.status_code}): la llave necesita permiso «Actions». Se hará solo en la próxima pasada"
+        _cache.clear()
+        return redirect("/youtube?aviso=" + quote(aviso))
+    with open(PLANTILLA, encoding="utf-8") as f:
+        return f.read()
 
-    conectado = _secreto_existe("YT_REFRESH_TOKEN")
-    canal = _canal()
-    pausado = _leer_rama("pausa") is not None
+
+PLANTILLA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "paginas", "youtube_studio.html")
+_cache = {}
+
+
+def _cacheado(clave, segundos, funcion):
+    ahora = time.time()
+    if clave in _cache and ahora - _cache[clave][0] < segundos:
+        return _cache[clave][1]
+    valor = funcion()
+    _cache[clave] = (ahora, valor)
+    return valor
+
+
+def _json_rama(nombre, defecto):
     try:
-        cola = json.loads(_leer_rama("cola.json") or "null")
-        pub = json.loads(_leer_rama("publicados.json") or "[]")
+        t = _leer_rama(nombre)
+        return json.loads(t) if t else defecto
     except ValueError:
-        cola, pub = None, []
+        return defecto
 
-    ahora = datetime.now().astimezone()
-    proximos = sorted([p for p in pub if datetime.fromisoformat(p["publicar_local"]) > ahora], key=lambda p: p["publicar_local"])
-    hechos = sorted([p for p in pub if datetime.fromisoformat(p["publicar_local"]) <= ahora], key=lambda p: p["publicar_local"], reverse=True)[:9]
-    ya = {p["ruta"] for p in pub}
-    franjas = ""
-    if cola:
-        for fr in cola["franjas"]:
-            quedan = [v for v in fr["videos"] if v not in ya]
-            dias = len(quedan)
-            sig = html.escape(quedan[0].split("/")[-1].replace("-", " ")) if quedan else "—"
-            color = "err" if dias <= 2 else ("" if dias > 5 else "muted")
-            franjas += (f"<tr><td><b>{html.escape(fr.get('nombre', fr['id']))}</b> · {fr['hora']}</td>"
-                        f"<td class={color}>{dias} en cola</td><td class=muted>{sig}</td></tr>")
 
-    def fila(p):
-        nombre = html.escape(p["ruta"].split("/")[-1].replace("-", " "))
-        enlace = f"<a href='{html.escape(p['url'])}' target=_blank>ver</a>" if p.get("youtube") not in (None, "SIMULADO") else ""
-        return f"<tr><td>{_fecha(p['publicar_local'])}</td><td>{nombre}</td><td>{enlace}</td></tr>"
+def _datos():
+    cola = _json_rama("cola.json", None) or {"zona": "Europe/Madrid", "franjas": []}
+    pub = _json_rama("publicados.json", [])
+    est = _json_rama("estadisticas.json", {"canal": {}, "videos": {}, "historial_canal": []})
+    pausado = _leer_rama("pausa") is not None
+    zona = ZoneInfo(cola.get("zona", "Europe/Madrid"))
+    ahora = datetime.now(zona)
+    publicados = {p["ruta"]: p for p in pub}
+    rutas = list(publicados)
+    franja_de = {}
+    estimado = {}
+    for fr in cola.get("franjas", []):
+        h, m = map(int, fr["hora"].split(":"))
+        ocupados = {p["publicar_local"][:10] for p in pub if p["franja"] == fr["id"]}
+        dia = ahora.date()
+        pendientes = [v for v in fr["videos"] if v not in publicados]
+        for ruta in pendientes:  # fecha estimada: siguiente día libre de esa franja
+            while True:
+                cuando = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=zona)
+                if cuando > ahora + timedelta(minutes=40) and dia.isoformat() not in ocupados:
+                    break
+                dia += timedelta(days=1)
+            estimado[ruta] = cuando.isoformat()
+            ocupados.add(dia.isoformat())
+        for v in fr["videos"]:
+            franja_de[v] = fr
+        rutas += [v for v in pendientes if v not in rutas]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:
+        metas = dict(zip(rutas, ex.map(lambda r: _json_rama(f"{r}.json", {}), rutas)))
+    videos = []
+    for ruta in rutas:
+        meta = metas[ruta]
+        p = publicados.get(ruta)
+        fr = franja_de.get(ruta, {})
+        v = {"ruta": ruta, "titulo": meta.get("titulo") or ruta.split("/")[-1].replace("-", " "), "descripcion": meta.get("descripcion", ""),
+             "fuentes": meta.get("fuentes", []), "carpeta": meta.get("carpeta", ""), "duracion": meta.get("duracion"),
+             "formato": "short" if ruta.startswith("shorts/") else "largo", "serie": meta.get("serie", ""),
+             "franja": fr.get("nombre", ""), "miniatura": "/youtube/miniatura?ruta=" + quote(ruta)}
+        if p:
+            s = est.get("videos", {}).get(p["youtube"], {})
+            publicado = datetime.fromisoformat(p["publicar_local"]) <= ahora
+            v.update(estado="publicado" if publicado else "programado", cuando=p["publicar_local"], youtube=p["youtube"], url=p["url"],
+                     vistas=s.get("vistas"), megusta=s.get("megusta"), comentarios=s.get("comentarios"),
+                     privacidad=s.get("privacidad"), historial=s.get("historial", []))
+        else:
+            v.update(estado="cola", cuando=estimado.get(ruta))
+        videos.append(v)
+    return {"canal": est.get("canal", {}), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
+            "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
+            "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"],
+                         "en_cola": len([v for v in f["videos"] if v not in publicados])} for f in cola.get("franjas", [])],
+            "redirect": _redirect(), "ahora": ahora.isoformat()}
 
-    estado = ("<span class=ok>✅ Conectado</span>" + (f" · {html.escape(canal.get('titulo', ''))}" if canal.get("titulo") else "")
-              if conectado else "<span class=err>Sin conectar</span>")
-    return vc._pagina(f"""
-<div class=fila style="justify-content:space-between"><h1>📺 YouTube automático</h1><a href="/panel" class=muted>Panel</a></div>
-<p class=ok>{html.escape(aviso)}</p><p class=err>{html.escape(error)}</p>
-<div class=card><h2>Estado</h2>
-<table><tr><td>Canal</td><td>{estado}</td></tr>
-<tr><td>Subidas</td><td>{"<span class=err>⏸ En pausa</span>" if pausado else "<span class=ok>▶ Activas</span>"} · se programan solas 2 veces al día</td></tr>
-<tr><td>Borrado</td><td>El MP4 se borra de tu almacenamiento 3 días después de publicarse</td></tr></table>
-<div class=fila style="margin-top:12px">
-<form method=post><input type=hidden name=accion value="{'reanudar' if pausado else 'pausar'}"><button class="btn sec">{'▶ Reanudar' if pausado else '⏸ Pausar'}</button></form>
-<form method=post><input type=hidden name=accion value=ahora><button class="btn sec">Programar ahora</button></form>
-<a class="btn sec" href="/p/8300/" target=_blank>🍿 Ver vídeos (Cine)</a></div></div>
 
-<div class=card><h2>Franjas y cola</h2>
-<table>{franjas or "<tr><td class=muted>Aún no hay cola.</td></tr>"}</table>
-<p class=muted>Cada vídeo en cola es un día de esa franja. La cola la rellena Claude con vídeos nuevos (datos comprobados).</p></div>
+@bp.route("/youtube/api/datos")
+@comun.requiere_login
+def api_datos():
+    return jsonify(_cacheado("datos", 60, _datos))
 
-<div class=card><h2>Próximas publicaciones</h2><table>{"".join(fila(p) for p in proximos) or "<tr><td class=muted>Nada programado todavía.</td></tr>"}</table></div>
-<div class=card><h2>Últimas publicadas</h2><table>{"".join(fila(p) for p in hechos) or "<tr><td class=muted>Todavía ninguna.</td></tr>"}</table></div>
 
-<div class=card><h2>{"Volver a conectar" if conectado else "Conectar tu canal (una sola vez)"}</h2><ol>
-<li>Entra en <a href="https://console.cloud.google.com/projectcreate" target=_blank>Google Cloud</a> con la cuenta de tu canal y crea
-un proyecto (nombre: <i>universo-curioso</i>). Es gratis; <b>no pongas tarjeta</b>, no hace falta.</li>
-<li>Activa la <a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" target=_blank>YouTube Data API v3</a>.</li>
-<li>En <a href="https://console.cloud.google.com/auth/overview" target=_blank>Google Auth Platform</a>: tipo <b>Externo</b>, pon tu correo
-y, en «Público», pulsa <b>Publicar app</b> (si se queda «en pruebas», el permiso caduca cada 7 días).</li>
-<li>En <a href="https://console.cloud.google.com/auth/clients" target=_blank>Clientes</a> → Crear cliente → <b>Aplicación web</b>.
-En «URI de redireccionamiento autorizados» añade:<br><code>{html.escape(_redirect())}</code></li>
-<li>Copia el <b>ID de cliente</b> y el <b>Secreto del cliente</b> aquí:</li></ol>
-<form method=post><input type=hidden name=accion value=conectar>
-<label>ID de cliente<input name=client_id placeholder="123…apps.googleusercontent.com" autocomplete=off></label>
-<label>Secreto del cliente<input name=client_secret type=password autocomplete=off></label>
-<button class=btn style="margin-top:12px">Conectar con YouTube</button></form>
-<p class=muted>Google te avisará de que la app «no está verificada»: es tu propia app, pulsa <i>Configuración avanzada → Ir a…</i>.
-Las claves se guardan cifradas en los secretos de tu GitHub, no en este servidor.</p></div>""", "YouTube automático")
+@bp.route("/youtube/miniatura")
+@comun.requiere_login
+def miniatura():
+    ruta = request.args.get("ruta", "")
+    if not re.fullmatch(r"(shorts|largos)/[\w.-]+", ruta):
+        return "", 404
+    def traer():
+        r = vc._gh("GET", f"/contents/{ruta}.jpg?ref={RAMA}", timeout=30, headers={"Accept": "application/vnd.github.raw"})
+        return r.content if r.status_code == 200 else b""
+    datos = _cacheado("mini:" + ruta, 6 * 3600, traer)
+    if not datos:
+        return "", 404
+    return Response(datos, mimetype="image/jpeg", headers={"Cache-Control": "private, max-age=86400"})
 
 
 @bp.route("/youtube/callback")

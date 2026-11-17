@@ -191,10 +191,20 @@ def callback():
         titulo = c.get("items", [{}])[0].get("snippet", {}).get("title", "")
     except (requests.RequestException, ValueError, IndexError):
         pass
-    for nombre, valor in (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", csec), ("YT_REFRESH_TOKEN", tok["refresh_token"])):
-        fallo = vc._guardar_secreto(nombre, valor)
-        if fallo:
-            return vc._pagina(f"<p class=err>{html.escape(fallo)}</p>", "YouTube")
+    valores = (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", csec), ("YT_REFRESH_TOKEN", tok["refresh_token"]))
+    fallos = [n for n, v in valores if vc._guardar_secreto(n, v)]
+    if fallos:
+        # GitHub no dejó guardarlos solo: se enseñan para pegarlos a mano (solo los ve el dueño, con su contraseña)
+        cajas = "".join(f"<label><b>{n}</b><textarea rows=2 readonly onclick='this.select()'>{html.escape(v)}</textarea></label>"
+                        for n, v in valores)
+        url = f"https://github.com/{html.escape(vc.almacen.REPO)}/settings/secrets/actions/new"
+        return vc._pagina(f"""<div class=card><h2>✅ Google ha dado permiso{f" · Canal: {html.escape(titulo)}" if titulo else ""}</h2>
+<p class=err>Pero GitHub no dejó guardar las claves automáticamente (la llave GITHUB_TOKEN de Render no tiene permiso
+para «Secrets»).</p>
+<p>Guárdalas tú en un minuto: abre <a href="{url}" target=_blank>GitHub → Settings → Secrets → New repository secret</a>
+y crea estos tres secretos, uno a uno (nombre exacto y valor). No se los enseñes a nadie.</p>{cajas}
+<p class=muted>Cuando estén los tres, vuelve a <a href="/youtube">YouTube automático</a> y pulsa «Programar ahora».</p></div>""",
+                          "YouTube: guardar claves")
     try:
         import os
         os.makedirs(comun.CONFIG, exist_ok=True)

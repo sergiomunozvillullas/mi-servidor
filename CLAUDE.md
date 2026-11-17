@@ -8,6 +8,10 @@
   lyrics con el estilo X» (póster verde, notas tipográficas, Apple blur, mixed media VFX, interfaz de móvil…),
   implementarlo según esa ficha y generarlo.
 - Skill para ver vídeos: `/watch` (`.claude/skills/watch`). TikTok está permitido en la red del entorno.
+- **open-higgsfield-skills** (mojomast, MIT, 37 skills en `.claude/skills/`, licencias en
+  `.claude/skills/_open-higgsfield-skills/`): `video-director` y compañía generan vídeo con modelos abiertos (FLUX, LTX,
+  Wan…) en un servidor **ComfyUI con GPU** (propio, Google Colab o alojado). Este entorno no tiene GPU. Antes de usar
+  Colab u otro servicio, avisar de si cuesta dinero (Colab de pago gasta "compute units"): el usuario nunca paga.
 
 ## YouTube sin cara (Universo Curioso ES)
 

@@ -534,7 +534,7 @@ function renderCabecera() {
     el('span', { title: 'Pulsa para escribir', onclick: () => { const v = prompt('Tempo (BPM)', P.bpm); if (v && +v) cambiarBpm(+v - P.bpm); } }, String(P.bpm), el('small', {}, 'BPM')),
     el('button', { 'aria-label': 'Más rápido', onclick: () => cambiarBpm(1) }, '+'));
   top.append(
-    el('div', { class: 'marca' }, el('i', { html: ICO.logo }), el('span', {}, 'Estudio Ritmo')),
+    el('a', { class: 'marca', href: '/panel', title: 'Volver a mi servidor' }, el('i', { html: ICO.logo }), el('span', {}, 'Estudio Ritmo')),
     el('button', { class: 'pastilla tono-movil', onclick: hojaTono, title: 'Cambiar tonalidad' }, '🔒 ', nombreTono()),
     el('div', { class: 'fila-top' },
       el('button', { class: 'icono', id: 'b-deshacer', 'aria-label': 'Deshacer', title: 'Deshacer', html: ICO.deshacer, onclick: deshacer }),

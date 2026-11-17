@@ -223,6 +223,7 @@ def _datos():
             "informes": list(reversed(_json_rama("informes.json", [])))[:30],
             "alertas": list(reversed(seg.get("alertas", [])))[:10], "seguimiento_fecha": seg.get("actualizado"),
             "con_retencion": seg.get("con_retencion", False),
+            "estado": _json_rama("estado.json", {}) or {},
             "tendencias_fecha": (_json_rama("tendencias.json", {}) or {}).get("fecha"), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,

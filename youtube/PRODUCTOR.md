@@ -77,6 +77,12 @@ no se pasa). Por eso el reparto diario es:
 
 ## Pasos
 
+**Avisa a la web de lo que haces** (los bichitos de la oficina se despiertan con esto):
+`python youtube/estado.py productor empieza "Haciendo 4 vídeos: …"` al empezar, por cada vídeo
+`python youtube/estado.py productor paso guion "«Título»"` (y `animacion`, `voz`, `musica`, `miniatura` al llegar a
+cada parte) y `python youtube/estado.py productor termina "4 vídeos en cola"` al acabar (también si algo falla).
+
+
 1. Preparación: `pip install -q -r youtube/requirements.txt` (si no está). Comprueba la voz con una frase corta.
 2. **Mira qué funciona** (antes de decidir temas):
    - **Último informe diario** (lo escribe el analista a las 00:00, ver `ANALISTA.md`):

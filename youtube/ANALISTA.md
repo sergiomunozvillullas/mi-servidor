@@ -6,6 +6,9 @@ de qué funciona, qué engancha y qué mejorar, para que el canal mejore día a 
 
 ## Qué mirar
 
+Al empezar: `python youtube/estado.py analista empieza "Investigando"`; al acabar: `python youtube/estado.py analista termina "Informe listo"`.
+
+
 1. `git fetch origin videos` y lee de esa rama:
    - `estadisticas.json`: vistas, me gusta y comentarios de cada vídeo propio (con historial cada 3 h).
    - `publicados.json` + la ficha `.json` de cada vídeo (carpeta, estilo, serie, franja, título, miniatura).

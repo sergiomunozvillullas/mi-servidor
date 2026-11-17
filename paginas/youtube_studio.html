@@ -367,7 +367,20 @@
   .puesto.on .pantalla { animation: parpadeo 2.4s infinite; }
   @keyframes parpadeo { 0%, 100% { filter: none; } 50% { filter: brightness(1.18); } }
   .bichito { position: absolute; z-index: 2; left: 2%; bottom: 10px; width: 40px; image-rendering: pixelated; transform-origin: 50% 100%; }
-  .puesto.on .bichito { animation: teclear .32s steps(2) infinite; }
+  .puesto.on .bichito { animation: currar .5s ease-in-out infinite; }
+  @keyframes currar { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-5px) rotate(3deg); } }
+  /* cuando trabaja: su emoji de tarea sale flotando y lleva un teclado que se ilumina */
+  .accion { position: absolute; z-index: 3; left: 9%; bottom: 44px; font-size: 15px; opacity: 0; pointer-events: none; }
+  .puesto.on .accion { animation: humo 1.6s ease-out infinite; }
+  .puesto.on .accion.b { animation-delay: .8s; left: 15%; }
+  @keyframes humo { 0% { opacity: 0; transform: translateY(6px) scale(.6); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateY(-26px) scale(1.15); } }
+  .teclado { position: absolute; z-index: 2; left: 3%; bottom: 12px; width: 44px; height: 6px; border-radius: 2px; background: #39407c; opacity: 0; }
+  .puesto.on .teclado { opacity: 1; animation: teclas .3s steps(2) infinite; }
+  @keyframes teclas { 0% { background: #39407c; box-shadow: none; } 100% { background: #4ade80; box-shadow: 0 0 10px #4ade80; } }
+  .puesto.on .bichito { left: 2%; bottom: 18px; }
+  .puesto.on .zz { display: none; }
+  .puesto.foco .monitor { border-color: #ffd21f; box-shadow: 0 0 0 1px #000a, 0 0 26px rgba(255,210,31,.5); }
+  .puesto.foco .etq b::before { background: #ffd21f; box-shadow: 0 0 8px #ffd21f; }
   .puesto.off .bichito { animation: respirar 2.8s ease-in-out infinite; }
   @keyframes teclear { 0% { transform: translateY(0); } 100% { transform: translateY(-2px); } }
   @keyframes respirar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.94); } }
@@ -707,7 +720,9 @@
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
   var PRODUCTOR = ["01:47", "10:47", "19:47"];
   function oficina() {
-    var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = enVentana(PRODUCTOR, 110), act = ventanaActions();
+    var E = D.estado || {}, vivo = function (x) { return x && x.trabajando && (Date.now() - new Date(x.t)) < 3 * 3600e3; };
+    var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, 110), act = ventanaActions();
+    var paso = vivo(E.productor) ? E.productor.paso : null, ana = vivo(E.analista) || enVentana(["00:00"], 30);
     var uc = ultimo("cola"), up = ultimo("programado"), um = ultimo("miniatura"), inf = (D.informes || [])[0], c = D.canal || {};
     var esperaProd = "próxima tanda a las " + siguiente(PRODUCTOR);
     var hechoProd = uc ? "último: «" + titulo(uc) + "» · " + relativo(uc.t) : esperaProd;
@@ -718,8 +733,8 @@
     var notas = '<div class="p-notas">' + [4, 7, 5, 9, 6, 8, 3, 6].map(function (x, k) { return '<i style="animation-delay:' + (k * 0.09) + 's;height:' + x * 9 + '%"></i>'; }).join("") + "</div>";
     var P = [
       ["Tendencias", act, (D.alertas || [])[0] ? "🔥 " + D.alertas[0].texto.slice(0, 60) : "revisa cada hora · próxima " + proximaActions(), "TENDENCIAS", '<div class="p-tiles">' + tiles + "</div>" + fuego],
-      ["Analista", enVentana(["00:00"], 30), inf ? "informe del " + inf.fecha.slice(8) + "/" + inf.fecha.slice(5, 7) + " listo · próximo a las 00:00" : "informe a las 00:00", "INFORME", '<svg viewBox="0 0 60 30" style="width:100%;height:70%"><polyline fill="none" stroke="#4ade80" stroke-width="2" points="0,26 10,22 20,24 30,14 40,16 50,6 60,8"/></svg>'],
-      ["Guionista", prod, prod ? "escribiendo guiones con gancho" : hechoProd, "GUION", lineas],
+      ["Analista", ana, inf ? "informe del " + inf.fecha.slice(8) + "/" + inf.fecha.slice(5, 7) + " listo · próximo a las 00:00" : "informe a las 00:00", "INFORME", '<svg viewBox="0 0 60 30" style="width:100%;height:70%"><polyline fill="none" stroke="#4ade80" stroke-width="2" points="0,26 10,22 20,24 30,14 40,16 50,6 60,8"/></svg>'],
+      ["Guionista", prod, prod ? (vivo(E.productor) && E.productor.texto ? E.productor.texto : "escribiendo guiones con gancho") : hechoProd, "GUION", lineas],
       ["Animador", prod, prod ? "animando en 3D, sin repetir" : esperaProd, "ANIMACIÓN", '<div class="p-escena"><i></i></div>'],
       ["Voz", prod, prod ? "grabando la narración" : esperaProd, "● REC", ondas],
       ["Músico", prod, prod ? "componiendo la música" : "música propia, sin copyright", "MÚSICA ♪", notas],
@@ -750,8 +765,10 @@
         fila(D.con_retencion ? "gris" : "naranja", "⏱️", D.con_retencion ? "Retención de cada vídeo actualizada cada hora" : "Retención: falta activar YouTube Analytics (ver Ajustes)", D.seguimiento_fecha) +
         (ev(["lista"], 2).map(function (a) { return fila("verde", "📁", a.texto, a.t); }).join("")),
     ];
+    var EMO = ["📈", "🧠", "✍️", "🎬", "🎙️", "🎵", "🖼️", "📤", "📊"], PASO = { guion: 2, animacion: 3, voz: 4, musica: 5, miniatura: 6 };
     $("of-plantas").innerHTML = P.map(function (p, k) {
-      return '<div class="puesto ' + (p[1] ? "on" : "off") + '"><div class="escena"><div class="monitor"><div class="pantalla"><div class="tit"><span>' + p[3] + "</span>" + (p[1] ? "<span style=\"color:#4ade80\">●</span>" : "") + "</div>" + p[4] +
+      var foco = paso && PASO[paso] === k;
+      return '<div class="puesto ' + (p[1] ? "on" : "off") + (foco ? " foco" : "") + '"><div class="escena"><span class="accion">' + EMO[k] + '</span><span class="accion b">' + EMO[k] + '</span><span class="teclado"></span><div class="monitor"><div class="pantalla"><div class="tit"><span>' + p[3] + "</span>" + (p[1] ? "<span style=\"color:#4ade80\">●</span>" : "") + "</div>" + p[4] +
         "</div></div>" + BICHO + '<span class="zz">z z</span><div class="bocadillo"><h6>' + p[0] + " · lo último</h6>" + B[k] + '</div></div><div class="etq"><b>' + p[0] + "</b><small>" + esc(p[2]) + "</small></div></div>";
     }).join("");
     var enCola = D.videos.filter(function (v) { return v.estado === "cola"; }).length;

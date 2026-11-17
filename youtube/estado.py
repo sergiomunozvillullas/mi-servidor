@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Avisa a la web de qué está haciendo el equipo (para que los bichitos de la oficina se despierten de verdad).
+
+    python youtube/estado.py productor empieza "Haciendo 4 vídeos: GTA 6, misterio…"
+    python youtube/estado.py productor paso guion|animacion|voz|musica|miniatura "«Título del vídeo»"
+    python youtube/estado.py productor termina "4 vídeos en cola"
+    python youtube/estado.py analista empieza / termina
+
+Escribe estado.json en la rama «videos» (la web lo lee). Si algo falla, no rompe nada: solo avisa.
+"""
+import json
+import subprocess
+import sys
+import tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+
+
+def git(*a, cwd):
+    return subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True)
+
+
+def main():
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    quien, que = sys.argv[1], sys.argv[2]
+    paso = sys.argv[3] if que == "paso" and len(sys.argv) > 3 else None
+    texto = sys.argv[4] if paso and len(sys.argv) > 4 else (sys.argv[3] if not paso and len(sys.argv) > 3 else "")
+    origen = git("remote", "get-url", "origin", cwd=AQUI).stdout.strip()
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        if git("clone", "-q", "--depth", "1", "--branch", "videos", origen, str(tmp), cwd=AQUI).returncode:
+            print("(no pude avisar a la web)")
+            return
+        f = tmp / "estado.json"
+        est = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        ahora = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        e = est.get(quien, {})
+        if que == "empieza":
+            e = {"trabajando": True, "desde": ahora, "texto": texto, "paso": None, "t": ahora}
+        elif que == "paso":
+            e.update(trabajando=True, paso=paso, texto=texto or e.get("texto", ""), t=ahora)
+        else:
+            e.update(trabajando=False, paso=None, texto=texto or e.get("texto", ""), t=ahora, hasta=ahora)
+        est[quien] = e
+        f.write_text(json.dumps(est, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        git("add", "estado.json", cwd=tmp)
+        git("-c", "user.name=equipo", "-c", "user.email=equipo@localhost", "commit", "-qm", f"Estado: {quien} {que} {paso or ''}".strip(), cwd=tmp)
+        for _ in range(4):
+            if git("push", "-q", "origin", "HEAD:videos", cwd=tmp).returncode == 0:
+                print(f"✓ web avisada: {quien} {que} {paso or ''}")
+                return
+            git("pull", "-q", "--rebase", "origin", "videos", cwd=tmp)
+        print("(no pude avisar a la web)")
+
+
+if __name__ == "__main__":
+    main()

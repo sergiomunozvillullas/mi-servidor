@@ -206,3 +206,43 @@ def callback():
 <p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b></p>
 <p>Desde ahora se programan solos 3 vídeos al día. Puedes verlo y pausarlo en <a href="/youtube">YouTube automático</a>.</p></div>""",
                       "YouTube conectado")
+
+
+# --- Páginas públicas que Google pide para publicar la app (sin contraseña) -----------------------------
+
+def _publica(titulo, cuerpo):
+    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{titulo}</title>{comun.ESTILO}</head>
+<body><main><div class=card>{cuerpo}</div></main></body></html>"""
+
+
+@bp.route("/youtube/app")
+def pagina_app():
+    return _publica("Universo Curioso automático", """<h1>Universo Curioso automático</h1>
+<p>Herramienta privada del canal de YouTube <b>Universo Curioso ES</b>. La usa únicamente el propietario del canal
+para programar en su propio canal los vídeos de divulgación que prepara (voz y animación generadas con IA, marcadas
+siempre como contenido generado con IA).</p>
+<p>No es un servicio abierto al público: nadie más puede iniciar sesión ni usarla.</p>
+<p><a href="/youtube/privacidad">Política de privacidad</a></p>""")
+
+
+@bp.route("/youtube/privacidad")
+def privacidad():
+    return _publica("Política de privacidad", """<h1>Política de privacidad</h1>
+<p><b>Universo Curioso automático</b> es una herramienta privada que usa solo el propietario del canal de YouTube
+Universo Curioso ES.</p>
+<h2>Qué datos usa</h2>
+<ul><li>Un permiso de acceso de Google (token OAuth) con los ámbitos <code>youtube.upload</code> y
+<code>youtube.readonly</code>, para subir y programar vídeos en el canal del propietario y leer el nombre del canal.</li></ul>
+<h2>Cómo se guardan</h2>
+<p>El permiso se guarda cifrado en los secretos privados del repositorio de GitHub del propietario. No se guarda en
+ningún otro sitio, no se vende ni se comparte con terceros y no se usa para publicidad.</p>
+<h2>Uso de los datos de Google</h2>
+<p>El uso de la información recibida de las API de Google cumple la
+<a href="https://developers.google.com/terms/api-services-user-data-policy" target=_blank>Política de datos de usuario de los servicios de API de Google</a>,
+incluidos los requisitos de uso limitado. La herramienta usa también los
+<a href="https://www.youtube.com/t/terms" target=_blank>Términos del servicio de YouTube</a>.</p>
+<h2>Cómo revocar el acceso</h2>
+<p>En cualquier momento desde <a href="https://myaccount.google.com/permissions" target=_blank>myaccount.google.com/permissions</a>.</p>
+<h2>Contacto</h2>
+<p>A través del canal de YouTube Universo Curioso ES.</p>""")

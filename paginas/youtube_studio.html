@@ -110,7 +110,12 @@
   .top-v .tt small { font-size: 12px; color: var(--label2); }
   .top-v .vacio-top { font-size: 13px; color: var(--label2); line-height: 1.4; }
   /* actividad + informe, lado a lado; el que se pulsa se estira y el otro queda pequeño abajo a la derecha */
-  .duo { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 30px; align-items: start; }
+  .duo { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 30px; align-items: stretch; }
+  .panel-duo { display: flex; flex-direction: column; }
+  .panel-duo > .cuerpo { flex: 1; display: flex; flex-direction: column; }
+  .panel-duo > .cuerpo > section { flex: 1; display: flex; flex-direction: column; }
+  .panel-duo .ver-todo { margin-top: auto; }
+  .panel-duo .inf { flex: 1; }
   @media (max-width: 860px) { .duo { grid-template-columns: 1fr; } }
   .panel-duo { position: relative; background: var(--card); border-radius: 18px; box-shadow: var(--sombra); padding: 16px 0 6px; min-width: 0;
     transition: box-shadow .3s, transform .35s cubic-bezier(.2,.8,.2,1); animation: subir .5s cubic-bezier(.2,.8,.2,1) both; }

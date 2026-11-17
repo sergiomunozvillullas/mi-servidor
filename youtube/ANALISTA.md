@@ -25,12 +25,11 @@ Añade **un** objeto al final de `informes.json` (rama `videos`; guarda los 60 �
  "funciona": ["…"], "ganchos": ["…"], "mejorar": ["…"], "otros_canales": ["…"], "probar": ["…"]}
 ```
 
-- Cada punto **muy breve** (máx. ~12 palabras), concreto y con cifra si la hay. 3-4 puntos por apartado.
-- `funciona`: lo que mejor va en el canal (vistas/hora, retención si la hay) y en las tendencias.
-- `ganchos`: títulos o primeras frases que están enganchando (propios o de otros, entre comillas, con vistas).
-- `mejorar`: qué cambiar en nuestros vídeos (gancho, duración, miniatura, título, ritmo, sonido…).
-- `otros_canales`: formatos o ideas que funcionan en otros canales (sin copiar contenido, solo el formato).
-- `probar`: 2-3 cosas concretas para los vídeos de mañana (el productor las lee).
+- **MUY breve, solo lo importante** (la web lo enseña en una tarjeta pequeña «Hoy en el canal · Investigado hoy»):
+  - `resumen`: UNA frase de 15 palabras como mucho: lo más importante que has descubierto.
+  - `probar`: **lo que vamos a hacer HOY**, 3 puntos de 10 palabras como mucho (el productor los aplica).
+  - `ganchos`: 1-2 títulos o frases que están enganchando (entre comillas, con vistas).
+  - `funciona`, `mejorar`, `otros_canales`: 2 puntos cada uno, 10 palabras como mucho, con cifra si la hay.
 - Datos reales: si no hay vídeos públicos o datos suficientes, dilo. Nada inventado.
 
 Publica con un commit en la rama `videos` (con reintentos de `git pull --rebase` si el push falla) y termina con

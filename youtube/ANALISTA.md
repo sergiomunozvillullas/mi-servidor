@@ -1,6 +1,6 @@
 # Analista diario (informe de las 03:00)
 
-Lo lee la tarea programada que se lanza cada día a las 03:02 (hora de Madrid; antes del productor de las 03:21). Objetivo: un **informe muy breve**
+Lo lee la tarea programada que se lanza cada día a las 02:55 (hora de Madrid; antes del productor de las 03:07). Termina rápido: el dueño quiere su límite de uso entero a las 8:00. Objetivo: un **informe muy breve**
 de qué funciona, qué engancha y qué mejorar, para que el canal mejore día a día. Lo muestra la web
 (`/youtube` → «Informe diario», en blanco y negro) y lo usa el productor (`PRODUCTOR.md`).
 

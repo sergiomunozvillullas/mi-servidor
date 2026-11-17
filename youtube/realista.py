@@ -7,6 +7,8 @@ Guion en palitos/<slug>/guion_real.json:
 {
  "formato": "vertical" | "horizontal",
  "creditos": "Imágenes: NASA (dominio público)",
+ "cine": true,                      (por defecto: bandas negras, color de película, grano; false = colores vivos)
+ "titulo": "La Tierra",             (opcional: título pequeño con letras separadas al empezar, como en los de cine)
  "escenas": [
    {"texto": "Si vivieras aquí, verías salir el sol *16 veces al día*.",
     "clip": {"tipo": "foto", "url": "https://…jpg", "foco": [0.5, 0.4], "zoom": "in"}},
@@ -14,7 +16,8 @@ Guion en palitos/<slug>/guion_real.json:
  ]
 }
 - foto: zoom lento tipo documental (in / out), centrado en «foco» (x, y de 0 a 1).
-- video: se corta desde «desde» (segundos) el trozo que dure la frase (× velocidad, para acelerarlo).
+- video: se corta desde «desde» (segundos) el trozo que dure la frase (× velocidad: 2 = rápido, 0.6 = cámara lenta).
+- «fundido»: true en un plano = entra desde negro (en 2-4 momentos clave, no en todos).
 Los archivos se descargan una vez a palitos/<slug>/clips/. Solo material con licencia libre (y créditos en la descripción).
 """
 import argparse
@@ -32,6 +35,7 @@ sys.path.insert(0, str(AQUI))
 import generar as G  # noqa: E402
 import generar3d as G3  # noqa: E402
 import serie  # noqa: E402
+import cine  # noqa: E402
 
 FPS = 30
 
@@ -54,7 +58,13 @@ def ffmpeg(*args):
         sys.exit("ERROR de ffmpeg: " + r.stderr[-800:])
 
 
-ACABADO = "eq=contrast=1.06:saturation=1.12,vignette=PI/5"  # un poco más de contraste y color, viñeta suave
+ACABADO_VIVO = "eq=contrast=1.06:saturation=1.12,vignette=PI/5"  # el de antes: más color (con "cine": false)
+ACABADO = cine.color()  # por defecto, color de película como los vídeos de referencia (lo cambia generar())
+
+
+def fundido(clip):
+    """«fundido»: true → el plano entra desde negro (como en los vídeos de cine); úsalo en 2-4 cambios clave."""
+    return ",fade=in:st=0:d=0.4" if clip.get("fundido") else ""
 
 
 def rotulo(clip, W, H):
@@ -65,7 +75,7 @@ def rotulo(clip, W, H):
     t = t.replace("\\", "").replace(":", "\\:").replace("'", "’")
     fuente = (G.AQUI / "fuentes" / "Anton-Regular.ttf").as_posix()
     tam = 58 if W > H else 64
-    return (f",drawtext=fontfile='{fuente}':text='{t}':x={int(W * 0.04)}:y={int(H * 0.06)}:fontsize={tam}:fontcolor=white:"
+    return (f",drawtext=fontfile='{fuente}':text='{t}':x={int(W * 0.04)}:y={cine.bandas(W, H) + int(H * 0.035)}:fontsize={tam}:fontcolor=white:"
             f"box=1:boxcolor=0x0b1030@0.72:boxborderw=22:shadowcolor=black@0.4:shadowy=3")
 
 
@@ -81,14 +91,14 @@ def tramo_foto(clip, dur, W, H, carpeta, salida):
         fh = int(round(W * ih / iw / 2)) * 2
         zoom = f"zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='iw*{fx}-(iw/zoom/2)':y='ih*{fy}-(ih/zoom/2)':d={n}:s={W}x{fh}:fps={FPS}"
         filtro = (f"[0]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,eq=brightness=-0.12[fondo];"
-                  f"[b]scale={W * 3}:-2,{zoom}[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO},format=yuv420p")
+                  f"[b]scale={W * 3}:-2,{zoom}[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO}{fundido(clip)},format=yuv420p")
         ffmpeg("-loop", "1", "-i", foto, "-filter_complex", filtro, "-frames:v", n, "-r", FPS, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
         return
     # 1) recorte con la proporción de salida alrededor del foco  2) zoom lento suave (sin temblor: se escala grande antes)
     recorte = (f"crop='min(iw,ih*{W}/{H})':'min(ih,iw*{H}/{W})':"
                f"'max(0,min(iw-ow,iw*{fx}-ow/2))':'max(0,min(ih-oh,ih*{fy}-oh/2))'")
     zoom = (f"zoompan=z='{z0}+({z1}-{z0})*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps={FPS}")
-    ffmpeg("-loop", "1", "-i", foto, "-vf", f"{recorte},scale={W * 3}:{H * 3},{zoom},{ACABADO},format=yuv420p",
+    ffmpeg("-loop", "1", "-i", foto, "-vf", f"{recorte},scale={W * 3}:{H * 3},{zoom},{ACABADO}{fundido(clip)},format=yuv420p",
            "-frames:v", n, "-r", FPS, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
 
 
@@ -102,13 +112,13 @@ def tramo_video(clip, dur, W, H, salida):
     if clip.get("encuadre") == "completo":
         filtro = (f"[0]setpts=PTS/{vel}{vuelta},fps={FPS},split[a][b];"
                   f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:4,eq=brightness=-0.32:saturation=0.8[fondo];"
-                  f"[b]scale={W}:-2:flags=lanczos[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO}{rotulo(clip, W, H)},format=yuv420p")
+                  f"[b]scale={W}:-2:flags=lanczos[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO}{fundido(clip)}{rotulo(clip, W, H)},format=yuv420p")
         ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.3:.2f}", "-i", clip["url"], "-an", "-filter_complex", filtro,
                "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
         return
     recorte = f"crop='min(iw,ih*{W}/{H})':'min(ih,iw*{H}/{W})',scale={W}:{H}:flags=lanczos"
     ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.3:.2f}", "-i", clip["url"], "-an",
-           "-vf", f"setpts=PTS/{vel}{vuelta},fps={FPS},{recorte},{ACABADO}{rotulo(clip, W, H)},format=yuv420p", "-frames:v", n,
+           "-vf", f"setpts=PTS/{vel}{vuelta},fps={FPS},{recorte},{ACABADO}{fundido(clip)}{rotulo(clip, W, H)},format=yuv420p", "-frames:v", n,
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
 
 
@@ -119,6 +129,9 @@ def generar(tema):
     guion = json.loads((carpeta / "guion_real.json").read_text(encoding="utf-8"))
     info = json.loads((carpeta / "info.json").read_text(encoding="utf-8")) if (carpeta / "info.json").exists() else {}
     vertical = guion.get("formato", "vertical") == "vertical"
+    global ACABADO
+    de_cine = guion.get("cine", True)
+    ACABADO = cine.color() if de_cine else ACABADO_VIVO
     W, H = (1080, 1920) if vertical else (1920, 1080)
     formato = "short" if vertical else "largo"
     final = G.SALIDA / G.FORMATOS[formato]["carpeta"] / f"{G.slug(tema)}.mp4"
@@ -150,7 +163,7 @@ def generar(tema):
         G.aviso("3/3 Montando…")
         parcial = tmp / "final.mp4"
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", "planos.mp4", "-i", str(voz),
-                        "-vf", "ass=subs.ass:fontsdir=fuentes", "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}",
+                        "-vf", (cine.final(W, H, guion.get("titulo", "")) + "," if de_cine else "") + "ass=subs.ass:fontsdir=fuentes", "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", "parcial.mp4"], cwd=tmp, check=True)
         shutil.move(str(tmp / "parcial.mp4"), final)

@@ -283,7 +283,7 @@ VIDEOS.append(dict(
     ]))
 
 # ------------------------------------------------------------------ escribir
-for n, v in enumerate(VIDEOS, 1):
+for n, v in enumerate(VIDEOS if __name__ == "__main__" else [], 1):
     carpeta = RAIZ / v["slug"]
     carpeta.mkdir(exist_ok=True)
     for i, sc in enumerate(v["escenas"]):

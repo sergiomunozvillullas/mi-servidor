@@ -119,6 +119,19 @@ python galeria.py
 Abre http://localhost:8090 : salen todos los shorts y largos con su ficha para YouTube, y una
 barra con el progreso del vídeo que se esté generando. **No sube nada a ningún sitio.**
 
+## YouTube automático (3 vídeos al día)
+
+1. **Conectar el canal (una vez):** en tu web → panel → **📺 YouTube automático**. La página explica cómo crear,
+   gratis, el proyecto de Google Cloud y luego pulsas «Conectar con YouTube».
+2. **Publicación:** GitHub Actions (`.github/workflows/youtube.yml`) se ejecuta dos veces al día y programa en
+   YouTube los vídeos de hoy y mañana: 🌅 9:00, ☀️ 14:00 y 🌙 21:00 (hora de Madrid). Se suben como privados con
+   fecha de publicación, marcados como contenido generado con IA, y YouTube los hace públicos a su hora.
+3. **Limpieza:** 3 días después de publicarse, el MP4 se borra de la rama `videos` (queda la ficha con el enlace
+   a YouTube) y la rama se compacta para liberar espacio.
+4. **Producción:** una tarea diaria de Claude crea vídeos nuevos y los mete en la cola (`PRODUCTOR.md`):
+   `python publicar.py --tema "..." --franja manana|mediodia|noche`.
+5. **Pausa:** botón ⏸ en la página de YouTube (crea el archivo `pausa` en la rama `videos`).
+
 ## Cómo funciona por dentro
 
 1. Valida el guion con el validador oficial de Sticklore (`sticklore/scripts/render.py check`).

@@ -14,6 +14,7 @@ import estudio_lanzador
 import proxy
 import terminal
 import videoclip_web
+import youtube_web
 
 app = Flask(__name__, static_folder=None)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
@@ -22,6 +23,7 @@ app.config.update(SESSION_COOKIE_NAME="mi_servidor_sesion", SESSION_COOKIE_HTTPO
                   MAX_CONTENT_LENGTH=200 * 1024 * 1024)
 terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
+app.register_blueprint(youtube_web.bp)
 almacen.arrancar()
 despertador.arrancar()
 estudio_lanzador.arrancar()
@@ -174,7 +176,10 @@ def panel():
             f"<input type=hidden name=publico value={'1' if cine_priv else '0'}>"
             f"<button class='btn sec' title='{'Hacer pública' if cine_priv else 'Hacer privada'}'>"
             f"{'🔒' if cine_priv else '🔓'}</button></form></div></td></tr>")
-    filas = videoclips + estudio + cine + "".join(fila(a) for a in proxy.apps())
+    yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
+          "<span class=muted>🔒 3 vídeos al día programados solos (mañana, mediodía y noche)</span></td>"
+          f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
+    filas = videoclips + yt + estudio + cine + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"

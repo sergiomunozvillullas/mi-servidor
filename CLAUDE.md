@@ -35,6 +35,13 @@
   Series hechas: «Niebla» (PS2, 3 capítulos, misterio), «Naufragio» (vector plano, 5 episodios, aventura) y
   «Tecnología por dentro» (3D explicativo, 10 vídeos de ~2 min, ciencia). Revisar siempre fotogramas: en vertical la
   cámara debe ir lejos (el campo horizontal es estrecho).
+- **YouTube automático** (pedido por el usuario): 3 vídeos al día (🌅 9:00 short de curiosidad, ☀️ 14:00 episodio de
+  serie, 🌙 21:00 explicativo). `cola.json` y `publicados.json` viven en la rama `videos`. GitHub Actions
+  (`.github/workflows/youtube.yml` + `youtube/subir.py`) programa con `publishAt` lo de hoy y mañana, marca
+  `containsSyntheticMedia`, y borra el MP4 de la rama 3 días después de publicarse (compactando la rama).
+  Conexión del canal y pausa: web → `/youtube` (`youtube_web.py`; secretos YT_CLIENT_ID/SECRET/REFRESH_TOKEN en
+  GitHub). La producción diaria la hace una tarea programada de Claude siguiendo `youtube/PRODUCTOR.md`
+  (encola con `publicar.py --tema … --franja …`).
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,

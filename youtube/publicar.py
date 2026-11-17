@@ -10,6 +10,7 @@ Usa git con tus credenciales de siempre (las del repositorio).
 """
 
 import argparse
+import json
 import shutil
 import subprocess
 import sys
@@ -37,6 +38,8 @@ def main():
     ap = argparse.ArgumentParser(description="Publica los vídeos en la rama «videos» (para la app Cine).")
     ap.add_argument("--tema", help="publicar solo los vídeos de este tema")
     ap.add_argument("--quitar", help="quitar de la app los vídeos de este tema")
+    ap.add_argument("--franja", choices=["manana", "mediodia", "noche"],
+                    help="además, ponerlo al final de la cola de YouTube de esa franja (cola.json)")
     args = ap.parse_args()
 
     origen = git("remote", "get-url", "origin", cwd=AQUI).stdout.strip()
@@ -74,6 +77,23 @@ def main():
                         shutil.copy2(f, destino)
                         cambios.append(f"{formato}/{f.name}")
 
+        if args.franja and args.tema:
+            s = slug(args.tema)
+            cola_f = tmp / "cola.json"
+            if not cola_f.exists():
+                sys.exit("No hay cola.json en la rama «videos».")
+            cola = json.loads(cola_f.read_text(encoding="utf-8"))
+            franja = next(f for f in cola["franjas"] if f["id"] == args.franja)
+            for formato in ("shorts", "largos"):
+                ruta = f"{formato}/{s}"
+                if (tmp / f"{ruta}.mp4").exists() and ruta not in franja["videos"]:
+                    franja["videos"].append(ruta)
+                    cambios.append(f"cola {args.franja} ← {ruta}")
+            cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            guion = AQUI / "palitos" / s  # copia del guion, para tenerlo guardado junto al vídeo
+            if guion.exists():
+                destino = tmp / "guiones" / s
+                shutil.copytree(guion, destino, dirs_exist_ok=True, ignore=shutil.ignore_patterns("voz", "*_cronometrado.json"))
         git("add", "-A", cwd=tmp)
         if not git("status", "--porcelain", cwd=tmp).stdout.strip():
             print("No hay nada nuevo que publicar.")

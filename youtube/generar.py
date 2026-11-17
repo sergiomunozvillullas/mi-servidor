@@ -54,9 +54,9 @@ DESPUES = 0.28    # segundos de aire después de cada frase
 FPS = 30
 
 FORMATOS = {
-    "short": {"W": 1080, "H": 1920, "carpeta": "shorts", "escenas": "5", "dur": "25-30 s"},
-    "largo": {"W": 1920, "H": 1080, "carpeta": "largos", "escenas": "~10", "dur": "1-2 min"},
-    "serie": {"W": 1080, "H": 1920, "carpeta": "shorts", "escenas": "~12", "dur": "60-90 s"},
+    "short": {"W": 1080, "H": 1920, "carpeta": "shorts", "escenas": "5-8", "dur": "20-50 s"},
+    "largo": {"W": 1920, "H": 1080, "carpeta": "largos", "escenas": "~20-80", "dur": "2-12 min"},
+    "serie": {"W": 1080, "H": 1920, "carpeta": "shorts", "escenas": "~8-10", "dur": "35-50 s"},
 }
 
 
@@ -576,12 +576,21 @@ def escribir_ficha(ruta, tema, formato, info, total):
 CARPETAS = ["curiosidades", "ciencia", "espacio", "animales", "misterio", "terror", "historia", "aventura"]
 
 
+def estilo_de(video, formato):
+    cfg = PALITOS / video.stem / "guion3d_cronometrado.json"
+    if cfg.exists():
+        return json.loads(cfg.read_text(encoding="utf-8")).get("estilo", "3d")
+    return {"serie": "serie-palitos", "largo": "palitos-largo"}.get(formato, "palitos")
+
+
 def escribir_meta(video, tema, formato, info, total):
-    """Ficha para la app Cine (<video>.json) y miniatura (<video>.jpg)."""
+    """Ficha para la web (Studio) (<video>.json) y miniatura (<video>.jpg)."""
     titulo = info.get("titulo") or tema
     meta = {
         "titulo": titulo, "tema": tema, "slug": video.stem, "formato": "short" if formato == "serie" else formato,
         "serie": info.get("serie", ""), "episodio": info.get("episodio"),
+        "estilo": info.get("estilo") or estilo_de(video, formato), "hashtags": info.get("hashtags", []),
+        "miniatura": info.get("miniatura", ""),
         "carpeta": (info.get("carpeta") or "curiosidades").lower(),
         "duracion": round(total, 1), "gancho": info.get("gancho", "").replace("*", ""),
         "descripcion": info.get("descripcion", ""), "fuentes": info.get("fuentes", []),
@@ -591,6 +600,11 @@ def escribir_meta(video, tema, formato, info, total):
     ancho = 960 if formato == "largo" else 540
     ffmpeg("-ss", "2.0", "-i", video, "-frames:v", "1", "-vf", f"scale={ancho}:-2", "-q:v", "4",
            video.with_suffix(".jpg"))
+    try:  # miniatura de diseño para YouTube (<vídeo>.mini.jpg)
+        import miniatura
+        miniatura.crear(video, miniatura.texto_por_defecto(info, titulo))
+    except Exception as e:
+        aviso(f"  (sin miniatura de diseño: {e})")
 
 
 def solo_ficha(tema, formato):

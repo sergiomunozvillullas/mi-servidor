@@ -1,9 +1,13 @@
 {
-  "carpeta": "misterio", "serie": "Niebla", "episodio": 2, "tema": "Niebla capitulo 2",
+  "carpeta": "misterio",
+  "serie": "Niebla",
+  "episodio": 2,
+  "tema": "Niebla capitulo 2",
   "titulo": "NIEBLA · Capítulo 2: Valdeniebla 🌫️",
   "descripcion": "Mini serie de misterio con estética de videojuego de los 2000 (ficción). Capítulo 2: un pueblo vacío y una cabina que suena. Lo que es real: la niebla es una nube a ras de suelo, que se forma cuando el aire húmedo se enfría y el vapor se condensa en gotitas; y en meteorología solo se llama niebla cuando la visibilidad baja de un kilómetro.",
   "fuentes": [
     "AEMET – Brumas y nieblas https://aemetblog.es/2019/04/22/la-meteorologia-en-el-museo-del-prado-vii-brumas-y-nieblas/",
     "Maldita Ciencia – Qué es la niebla y cómo se forma https://maldita.es/malditaciencia/20231116/niebla-que-es-como-se-forman-tipos"
-  ]
+  ],
+  "miniatura": "LA CABINA *SONÓ*"
 }

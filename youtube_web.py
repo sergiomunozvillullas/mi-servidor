@@ -19,17 +19,22 @@ from urllib.parse import quote, urlencode
 from zoneinfo import ZoneInfo
 
 import requests
-from flask import Blueprint, Response, jsonify, redirect, request
+from flask import Blueprint, Response, jsonify, redirect, request, send_file
 
 import comun
 import videoclip_web as vc
 
 bp = Blueprint("youtube_web", __name__)
 RAMA = "videos"
-ALCANCE = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+ALCANCE = ("https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload "
+           "https://www.googleapis.com/auth/youtube.readonly")
 _pendientes = {}  # estado -> (client_id, client_secret, caduca): solo vive en memoria unos minutos
 _lock = threading.Lock()
 ARCHIVO_CANAL = f"{comun.CONFIG}/youtube_canal.json"
+CACHE_VIDEOS = "/tmp/yt_cola_videos"  # MP4 de la cola (aún no subidos) para verlos aquí; se borran solos
+# Mismas listas que crea youtube/subir.py en el canal
+LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬", "espacio": "Espacio 🪐", "animales": "Animales 🐙",
+                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭"}
 
 
 def _redirect():
@@ -167,17 +172,22 @@ def _datos():
         v = {"ruta": ruta, "titulo": meta.get("titulo") or ruta.split("/")[-1].replace("-", " "), "descripcion": meta.get("descripcion", ""),
              "fuentes": meta.get("fuentes", []), "carpeta": meta.get("carpeta", ""), "duracion": meta.get("duracion"),
              "formato": "short" if ruta.startswith("shorts/") else "largo", "serie": meta.get("serie", ""),
-             "franja": fr.get("nombre", ""), "miniatura": "/youtube/miniatura?ruta=" + quote(ruta)}
+             "franja": fr.get("nombre", ""), "miniatura": "/youtube/miniatura?ruta=" + quote(ruta),
+             "listas": ([LISTAS_CARPETA[meta["carpeta"]]] if meta.get("carpeta") in LISTAS_CARPETA else [])
+                       + ([f"{meta['serie']} · Serie completa"] if meta.get("serie") else [])
+                       + (["Shorts ⚡"] if ruta.startswith("shorts/") else []),
+             "episodio": meta.get("episodio")}
         if p:
             s = est.get("videos", {}).get(p["youtube"], {})
             publicado = datetime.fromisoformat(p["publicar_local"]) <= ahora
             v.update(estado="publicado" if publicado else "programado", cuando=p["publicar_local"], youtube=p["youtube"], url=p["url"],
                      vistas=s.get("vistas"), megusta=s.get("megusta"), comentarios=s.get("comentarios"),
-                     privacidad=s.get("privacidad"), historial=s.get("historial", []))
+                     privacidad=s.get("privacidad"), historial=s.get("historial", []), en_github=not p.get("borrado"))
         else:
-            v.update(estado="cola", cuando=estimado.get(ruta))
+            v.update(estado="cola", cuando=estimado.get(ruta), en_github=True)
         videos.append(v)
     return {"canal": est.get("canal", {}), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
+            "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"],
                          "en_cola": len([v for v in f["videos"] if v not in publicados])} for f in cola.get("franjas", [])],
@@ -196,13 +206,42 @@ def miniatura():
     ruta = request.args.get("ruta", "")
     if not re.fullmatch(r"(shorts|largos)/[\w.-]+", ruta):
         return "", 404
-    def traer():
-        r = vc._gh("GET", f"/contents/{ruta}.jpg?ref={RAMA}", timeout=30, headers={"Accept": "application/vnd.github.raw"})
-        return r.content if r.status_code == 200 else b""
+    def traer():  # la miniatura de diseño (la misma que en YouTube) y, si no hay, el fotograma
+        for ext in (".mini.jpg", ".jpg"):
+            r = vc._gh("GET", f"/contents/{ruta}{ext}?ref={RAMA}", timeout=30, headers={"Accept": "application/vnd.github.raw"})
+            if r.status_code == 200:
+                return r.content
+        return b""
     datos = _cacheado("mini:" + ruta, 6 * 3600, traer)
     if not datos:
         return "", 404
     return Response(datos, mimetype="image/jpeg", headers={"Cache-Control": "private, max-age=86400"})
+
+
+@bp.route("/youtube/video")
+@comun.requiere_login
+def video_cola():
+    """MP4 de un vídeo que aún está en la cola (los subidos se ven desde YouTube y ya no están en GitHub)."""
+    ruta = request.args.get("ruta", "")
+    if not re.fullmatch(r"(shorts|largos)/[\w.-]+", ruta):
+        return "", 404
+    os.makedirs(CACHE_VIDEOS, exist_ok=True)
+    for f in os.listdir(CACHE_VIDEOS):  # limpieza: nada de más de 6 horas
+        fp = os.path.join(CACHE_VIDEOS, f)
+        if time.time() - os.path.getmtime(fp) > 6 * 3600:
+            os.remove(fp)
+    destino = os.path.join(CACHE_VIDEOS, ruta.replace("/", "__") + ".mp4")
+    if not os.path.exists(destino):
+        r = vc._gh("GET", f"/contents/{ruta}.mp4?ref={RAMA}", timeout=180, stream=True,
+                   headers={"Accept": "application/vnd.github.raw"})
+        if r.status_code != 200:
+            return "Este vídeo ya no está en GitHub (ya se subió a YouTube).", 404
+        tmp = destino + ".parcial"
+        with open(tmp, "wb") as fh:
+            for trozo in r.iter_content(1 << 20):
+                fh.write(trozo)
+        os.replace(tmp, destino)
+    return send_file(destino, mimetype="video/mp4", conditional=True, max_age=3600)
 
 
 @bp.route("/youtube/callback")
@@ -251,7 +290,7 @@ y crea estos tres secretos, uno a uno (nombre exacto y valor). No se los enseñe
         pass
     return vc._pagina(f"""<div class=card><h2>✅ YouTube conectado</h2>
 <p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b></p>
-<p>Desde ahora se programan solos 3 vídeos al día. Puedes verlo y pausarlo en <a href="/youtube">YouTube automático</a>.</p></div>""",
+<p>Desde ahora se programan solos 10 vídeos al día (6 Shorts y 4 largos). Puedes verlo y pausarlo en <a href="/youtube">YouTube automático</a>.</p></div>""",
                       "YouTube conectado")
 
 
@@ -279,8 +318,9 @@ def privacidad():
 <p><b>Universo Curioso automático</b> es una herramienta privada que usa solo el propietario del canal de YouTube
 Universo Curioso ES.</p>
 <h2>Qué datos usa</h2>
-<ul><li>Un permiso de acceso de Google (token OAuth) con los ámbitos <code>youtube.upload</code> y
-<code>youtube.readonly</code>, para subir y programar vídeos en el canal del propietario y leer el nombre del canal.</li></ul>
+<ul><li>Un permiso de acceso de Google (token OAuth) con los ámbitos <code>youtube</code>, <code>youtube.upload</code> y
+<code>youtube.readonly</code>, para subir y programar vídeos en el canal del propietario, organizarlos en listas de
+reproducción, mantener la descripción y el banner del canal, y leer las estadísticas públicas del canal y de sus vídeos.</li></ul>
 <h2>Cómo se guardan</h2>
 <p>El permiso se guarda cifrado en los secretos privados del repositorio de GitHub del propietario. No se guarda en
 ningún otro sitio, no se vende ni se comparte con terceros y no se usa para publicidad.</p>

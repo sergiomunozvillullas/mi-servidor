@@ -1,42 +1,103 @@
 # Productor diario de vídeos (instrucciones para Claude)
 
-Lo lee la tarea programada que se lanza cada día. Objetivo: que cada franja de YouTube tenga siempre vídeos de
-sobra en la cola. La **subida** no la haces tú: la hace GitHub Actions (`.github/workflows/youtube.yml`) con lo que
-haya en la cola. Tú **creas** vídeos nuevos y los dejas en la cola.
+Lo lee la tarea programada que se lanza **tres veces al día**. Objetivo: que el canal «Universo Curioso ES»
+publique **10 vídeos al día** (6 Shorts verticales de 20-50 s + 4 largos horizontales de 2 a 12 min), que cada
+franja tenga siempre vídeos de sobra en la cola y que el canal **aprenda de sus estadísticas**.
+
+La **subida** no la haces tú: la hace GitHub Actions (`.github/workflows/youtube.yml` + `youtube/subir.py`) con
+lo que haya en la cola. Ese mismo proceso pone título, descripción, hashtags, miniatura de diseño, lista de
+reproducción (carpeta y serie) y la marca de «contenido sintético». Tú **creas** vídeos nuevos y los encolas.
 
 ## Reglas que no se saltan nunca
 
 - Nunca pagar nada (ni APIs, ni servicios de prueba con tarjeta). Voz: edge-tts. Nada de Higgsfield ni ComfyUI de pago.
 - **No subas nada a YouTube tú directamente.** Solo `python youtube/publicar.py --tema "..." --franja ...`, que lo
   deja en la rama `videos`. El dueño del canal autorizó que esa rama se use así y que Actions publique desde ella.
+- Siempre se marca como IA (lo hace `subir.py`); no lo quites ni lo disimules en títulos o descripciones.
 - Datos **siempre comprobados** con búsquedas (dos fuentes fiables como mínimo); si hay dudas o fuentes que se
-  contradicen, dilo con prudencia en el guion o elige otro dato. Las fuentes van en `info.json`.
-- Historias de ficción **originales** (sin copiar personajes ni tramas de nadie). Los consejos que contengan, reales.
+  contradicen, dilo con prudencia o elige otro dato. Las fuentes van en `info.json`.
+- Historias de ficción **originales** (sin copiar personajes, tramas, nombres ni estética de nadie). Los consejos
+  que contengan, reales y comprobados.
+- **Política de YouTube de contenido repetitivo / producido en masa** (desmonetiza canales): cada vídeo tiene que
+  aportar algo propio (guion escrito para ese tema, datos concretos, explicación clara). Nada de plantillas
+  idénticas con solo el tema cambiado; varía estructura, gancho, estilo visual y duración.
 - No repitas temas: mira `youtube/palitos/`, la carpeta `guiones/` de la rama `videos` y la lista de CLAUDE.md.
-- Revisa SIEMPRE fotogramas antes de publicar (cámaras que tapan, textos cortados, escenas vacías). Si algo falla,
-  arréglalo y vuelve a grabar. Mejor un vídeo menos que uno roto.
+- Revisa SIEMPRE fotogramas antes de publicar (cámaras que tapan, textos cortados, escenas vacías) y también la
+  miniatura `.mini.jpg`. Si algo falla, arréglalo y vuelve a grabar. Mejor un vídeo menos que uno roto.
+- Sin silencios largos (el generador ya los recorta; no metas pausas artificiales).
+
+## Las 10 franjas (hora de Madrid)
+
+| id | hora | qué va |
+|---|---|---|
+| `manana` | 09:00 | **Short** de curiosidad / dato en tendencia |
+| `largo_manana` | 10:00 | **Largo** |
+| `media_manana` | 11:00 | **Short** de ciencia, espacio, cuerpo humano… |
+| `largo_mediodia` | 12:00 | **Largo** |
+| `mediodia` | 14:00 | **Short** episodio de mini serie |
+| `sobremesa` | 16:00 | **Short** de dato en tendencia |
+| `largo_tarde` | 17:00 | **Largo** |
+| `tarde` | 19:00 | **Short** de misterio, terror o supervivencia (o episodio de otra serie) |
+| `noche` | 21:00 | **Largo** (el más trabajado del día) |
+| `trasnoche` | 22:30 | **Short** de misterio / terror |
+
+- **Shorts: verticales 1080×1920, entre 20 y 50 segundos** (nunca más de 59 s).
+- **Largos: horizontales 1920×1080, entre 2 y 12 minutos.** Ve rotando duraciones (unos de 2-4 min, otros de 6-10) y
+  quédate con lo que mejor retenga según las estadísticas.
 
 ## Pasos
 
 1. Preparación: `pip install -q -r youtube/requirements.txt` (si no está). Comprueba la voz con una frase corta.
-2. Mira cuántos vídeos quedan en cada franja:
-   `git fetch origin videos` y lee `cola.json` y `publicados.json` de esa rama
-   (`git show origin/videos:cola.json`). En cola = los de la lista que no están en `publicados.json`.
-3. Produce, por orden de urgencia, **hasta 3 vídeos** en total en esta ejecución:
-   - Franja con 3 o menos en cola: haz 2 para ella. Con 4 a 6: haz 1. Con más de 6: nada.
-4. Qué tipo de vídeo va en cada franja:
-   - **manana (9:00)** — short de curiosidad de 25-30 s. Tema sorprendente y que la gente busque ahora
-     (ciencia, animales, espacio, cuerpo humano, historia curiosa…). Formato Sticklore `--formato short`
-     (ver CLAUDE.md y `youtube/README.md`) o vertical del motor 3D (`estilo plano`) si encaja mejor.
-   - **mediodia (14:00)** — episodio de mini serie vertical. Si hay una serie a medias en la cola, sigue en orden;
-     si no, crea una serie nueva completa de 3 a 5 episodios (escríbelos todos y grábalos en ejecuciones seguidas),
-     alternando estilos: `--formato serie` (palitos), motor 3D `ps2` y motor 3D `plano`. Cada episodio termina con
-     un gancho al siguiente y mezcla la historia con un consejo o dato real.
-   - **noche (21:00)** — explicativo 3D horizontal de 1:40 a 2:00, serie «Tecnología por dentro» (o un nicho
-     nuevo de «cómo funciona…» si se agota): portada, secciones, etiquetas, un dato en tarjeta, resumen y
-     anuncio del siguiente. Mira `youtube/palitos/_series/tecnologia.py` como modelo.
-5. Graba (`python youtube/generar.py …` o `python youtube/generar3d.py --tema …`), revisa fotogramas, corrige.
-6. Publica en la cola: `python youtube/publicar.py --tema "<tema>" --franja <manana|mediodia|noche>`.
+2. **Mira qué funciona** (antes de decidir temas):
+   - `python youtube/analisis.py` → ranking de estilo, carpeta, franja, formato y serie por vistas/hora.
+   - `git fetch origin videos && git show origin/videos:tendencias.json` → lo más visto hoy en España y los
+     Shorts en español que más funcionan esta semana (curiosidades, misterio, terror, ciencia, espacio,
+     supervivencia…), con títulos, etiquetas y vistas. `referencias` = vídeos que el dueño quiere de modelo
+     (fíjate en su gancho, su ritmo y su duración).
+   - Con eso, decide: **más** de lo que da más vistas/hora (estilo, carpeta y tipo de gancho), **menos** de lo
+     que va peor, y siempre **1 de cada 5 vídeos prueba algo nuevo** (otro estilo, nicho o formato) para seguir
+     aprendiendo. Mientras haya pocos datos (menos de ~15 vídeos publicados), reparte estilos a partes iguales.
+   - Apunta en 2-3 líneas tu decisión en el resumen final («esta semana van mejor los shorts de terror PS2…»).
+3. **Cuánto hace falta**: lee `cola.json` y `publicados.json` de la rama `videos`
+   (`git show origin/videos:cola.json`). En cola = los de cada franja que no están en `publicados.json`.
+   Produce **hasta 4 vídeos** por ejecución (3 ejecuciones al día ≈ 10-12 vídeos), por orden de urgencia:
+   - Franja con 0-1 en cola: primero. Con 2: 1 si sobra tiempo. Con 3 o más: nada.
+   - Los largos tardan más en grabarse: si vas justo de tiempo, prioriza que ninguna franja se quede a cero.
+4. **Qué hacer en cada tipo**:
+   - **Shorts** (`manana`, `media_manana`, `sobremesa`, `tarde`, `trasnoche`): gancho en el primer segundo (pregunta o
+     afirmación imposible, con *palabra* resaltada), 20-50 s, final que invite a comentar o a ver el siguiente. Formatos: Sticklore
+     `--formato short` (ver CLAUDE.md y `youtube/README.md`), motor 3D vertical `plano` o `ps2`
+     (`generar3d.py`, guion en `palitos/<tema>/guion3d.json`), o `--formato serie` para un relato en 2ª persona.
+     Temas: lo que esté en tendencia y encaje con el canal (ciencia, espacio, animales, cuerpo humano, historia,
+     misterios reales, supervivencia), siempre con el dato comprobado.
+   - **Serie** (`mediodia`, y `tarde` si hay otra serie en marcha): si hay una serie a medias en la cola, continúa en orden; si no, crea una **serie nueva
+     de 5 episodios** (historia original, ficha DÍA/hora o capítulo, cada episodio acaba con gancho al
+     siguiente y mezcla la historia con un consejo o dato real). Alterna estilos entre series: `--formato serie`
+     (palitos), motor 3D `ps2` y motor 3D `plano`. En `info.json` pon `"serie"` y `"episodio"`: así `subir.py`
+     crea la lista «<Serie> · Serie completa» y mete los 5 capítulos en orden.
+   - **Largos** (`largo_manana`, `largo_mediodia`, `largo_tarde`, `noche`): 2 a 12 min, horizontal. Varía:
+     explicativo 3D («cómo funciona…», modelo: `palitos/_series/tecnologia.py`), Sticklore largo
+     (`--formato largo`, escribiendo ~20-80 escenas para llegar a 3-10 min), recopilatorio («7 datos sobre…»),
+     misterio real narrado, o historia original por capítulos en `plano`/`ps2` horizontal. Estructura: gancho
+     fuerte en 5 s, promesa («al final te cuento…»), secciones con tarjetas, datos en pantalla, resumen y
+     anuncio del siguiente. Si hay una serie de largos (p. ej. «Tecnología por dentro»), puedes seguirla, pero
+     no llenes todas las franjas de largos con la misma serie.
+5. **Ficha completa en `palitos/<slug>/info.json`** (la usan miniatura, descripción, hashtags y listas):
+   - `gancho` (con *palabra* resaltada), `titulo` (≤ 70 caracteres, atractivo pero sin engañar, 1 emoji como
+     mucho), `descripcion` (2-4 frases con el dato y su contexto), `fuentes`,
+   - `carpeta` (curiosidades, ciencia, espacio, animales, misterio, terror, historia, aventura): también decide
+     la lista de reproducción,
+   - `serie` y `episodio` si es una serie,
+   - `hashtags`: 3-5 específicos del tema (sin `#shorts`, que se añade solo), p. ej. `["#pulpos", "#animales", "#datoscuriosos"]`,
+   - `miniatura`: texto corto en mayúsculas para la miniatura (2-5 palabras, `*palabra*` sale en amarillo), distinto
+     del título: «¿POR QUÉ *NO SE CAE*?», «DÍA 3: *LA RADIO*»,
+   - `estilo` si quieres forzarlo (si no, se detecta: `palitos`, `serie-palitos`, `palitos-largo`, `ps2`, `plano`, `explicativo`).
+6. Graba (`python youtube/generar.py …` o `python youtube/generar3d.py --tema …`). Se crean solos el MP4, la ficha,
+   el fotograma y la miniatura `.mini.jpg`. Revisa fotogramas **y la miniatura**, corrige. Para rehacer solo
+   ficha y miniatura: `python youtube/generar.py --tema "…" --formato … --solo-ficha`.
+7. Encola: `python youtube/publicar.py --tema "<tema>" --franja <id de la tabla>`.
    Para series, encola los episodios en orden.
-7. Al terminar, deja un resumen corto: qué vídeos has hecho, para qué franja, y cuántos quedan en cada una.
-   Si algo no se pudo hacer (voz caída, error de grabación), dilo claramente.
+8. Guarda en `main` lo nuevo de `youtube/palitos/` (guiones e `info.json`; nunca la carpeta `voz/` ni `output/`)
+   con un commit en una rama `claude/…` y una PR que fusionas tú mismo si solo toca `youtube/palitos/`.
+9. Resumen final corto: qué vídeos has hecho y para qué franja, cuántos quedan en cada una, qué has aprendido de
+   las estadísticas y qué vas a probar. Si algo no se pudo hacer (voz caída, error de grabación), dilo claramente.

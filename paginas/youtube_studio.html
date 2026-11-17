@@ -105,6 +105,31 @@
     transition: transform .35s cubic-bezier(.3,1.2,.4,1), width .35s; }
   @media (prefers-color-scheme: dark) { .seg .pulgar { background: #636366; } }
   .seg button { position: relative; z-index: 1; font-size: 13px; font-weight: 500; padding: 6px 10px; white-space: nowrap; }
+  @media (max-width: 480px) { .seg button { padding: 6px 4px; font-size: 12px; } }
+  .herr h2 { display: flex; align-items: center; gap: 6px; }
+  .volver { color: #0071e3; font-size: 28px; line-height: 1; font-weight: 500; padding: 0 4px 3px 0; }
+  .volver[hidden] { display: none; }
+
+  /* listas = carpetas */
+  .carpeta { text-align: left; display: flex; flex-direction: column; gap: 10px; animation: subir .5s cubic-bezier(.2,.8,.2,1) both; min-width: 0; }
+  .pila { position: relative; aspect-ratio: 16 / 9; }
+  .pila::before, .pila::after { content: ""; position: absolute; left: 6%; right: 6%; height: 100%; border-radius: 14px; background: var(--fill2); }
+  .pila::before { top: -12px; left: 12%; right: 12%; opacity: .5; }
+  .pila::after { top: -6px; opacity: .8; }
+  .mosaico { position: absolute; inset: 0; z-index: 1; border-radius: 14px; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2px;
+    background: var(--card); box-shadow: var(--sombra); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+  .mosaico.uno { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+  .mosaico img { width: 100%; height: 100%; object-fit: cover; display: block; background: var(--fill); }
+  .carpeta:hover .mosaico { transform: translateY(-3px) scale(1.012); box-shadow: 0 14px 34px rgba(0,0,0,.18); }
+  .carpeta:active .mosaico { transform: scale(.985); }
+  .mosaico .num { position: absolute; right: 0; top: 0; bottom: 0; width: 34%; background: rgba(0,0,0,.66); color: #fff; display: grid; place-content: center; text-align: center;
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font-weight: 700; font-size: 22px; line-height: 1.1; }
+  .mosaico .num small { display: block; font-size: 12px; font-weight: 500; opacity: .85; }
+  .carpeta b { font-size: 16px; font-weight: 600; }
+  .carpeta small { display: block; color: var(--label2); font-size: 14px; margin-top: 2px; }
+  .cab-lista { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: var(--label2); font-size: 14px; margin-top: -4px; }
+  .cab-lista a { color: #0071e3; font-weight: 600; text-decoration: none; }
+  .heroe video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
   .seg button[aria-pressed="true"] { font-weight: 600; }
 
   /* rejilla de vídeos (como YouTube) */
@@ -237,10 +262,10 @@
   <section class="franjas" id="franjas"></section>
 
   <div class="herr">
-    <h2 id="titulo-lista">Contenido</h2>
+    <h2><button class="volver" id="volver" hidden aria-label="Volver a las listas">‹</button><span id="titulo-lista">Contenido</span></h2>
     <div class="seg" id="seg" role="group" aria-label="Filtrar">
       <span class="pulgar" id="pulgar"></span>
-      <button data-f="todo" aria-pressed="true">Todo</button><button data-f="publicado" aria-pressed="false">Publicados</button>
+      <button data-f="todo" aria-pressed="true">Todo</button><button data-f="listas" aria-pressed="false">Listas</button><button data-f="publicado" aria-pressed="false">Publicados</button>
       <button data-f="programado" aria-pressed="false">Programados</button><button data-f="cola" aria-pressed="false">En cola</button>
     </div>
   </div>
@@ -264,13 +289,12 @@
           <button class="boton lleno" style="width:100%">Conectar con YouTube</button></form>
       </div>
       <form class="fila" method="post" id="f-pausa"><input type="hidden" name="accion" id="accion-pausa" value="pausar">
-        <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small>3 al día: 9:00, 14:00 y 21:00</small></div>
+        <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small>10 al día: 6 Shorts y 4 largos, de 9:00 a 23:00</small></div>
         <button type="submit" class="interruptor" id="interruptor" aria-label="Activar o pausar subidas"></button></form>
       <form class="fila" method="post"><input type="hidden" name="accion" value="ahora">
         <span class="ico" style="background:#0a84ff">↻</span><div class="tx">Programar ahora<small>No esperar a la siguiente pasada (cada 3 h)</small></div>
         <button class="boton" style="height:34px;font-size:14px">Programar</button></form>
-      <div class="fila"><span class="ico" style="background:#8e8e93">🗑</span><div class="tx">Limpieza<small>El vídeo se borra de tu almacenamiento 3 días después de publicarse</small></div></div>
-      <div class="fila"><span class="ico" style="background:#ff9f0a">🍿</span><div class="tx">Ver los vídeos en Cine</div><a class="dcha" href="/p/8300/" target="_blank">Abrir ›</a></div>
+      <div class="fila"><span class="ico" style="background:#8e8e93">🗑</span><div class="tx">Limpieza<small>El MP4 se borra de GitHub en cuanto YouTube lo tiene; aquí se ve desde YouTube</small></div></div>
     </div>
   </section>
 </main>
@@ -283,7 +307,7 @@
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
-  var D = null, filtro = "todo", relojes = [];
+  var D = null, filtro = "todo", relojes = [], carpeta = null;
   var fmtN = new Intl.NumberFormat("es-ES"), fmtC = new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 });
   var rtf = new Intl.RelativeTimeFormat("es", { numeric: "auto" });
   var TZ = "Europe/Madrid";  // las horas siempre en hora de España
@@ -353,7 +377,7 @@
     $("reconectar").textContent = D.conectado ? "Reconectar" : "Conectar"; $("aj-redir").textContent = D.redirect;
     if (c.foto) $("avatar").innerHTML = '<img src="' + esc(c.foto) + '" alt="">'; else $("avatar").textContent = nombre.charAt(0);
     $("punto").className = "punto" + (D.conectado && !D.pausado ? "" : " off");
-    $("estado-txt").textContent = !D.conectado ? "Sin conectar" : (D.pausado ? "En pausa" : "Publicando solo · 3 al día");
+    $("estado-txt").textContent = !D.conectado ? "Sin conectar" : (D.pausado ? "En pausa" : "Publicando solo · 10 al día");
     var inter = $("interruptor"); inter.className = "interruptor" + (D.pausado ? "" : " on"); $("accion-pausa").value = D.pausado ? "reanudar" : "pausar";
     var pubs = vids.filter(function (v) { return v.estado === "publicado"; }), progs = vids.filter(function (v) { return v.estado === "programado"; });
     var nums = { suscriptores: c.ocultos ? null : c.suscriptores, vistas: c.vistas, publicados: pubs.length, programados: progs.length };
@@ -363,7 +387,7 @@
     $("n-prox").textContent = prox ? "próximo " + fecha(prox.cuando) : "nada programado";
     $("graf-sub").textContent = D.actualizado ? "Actualizado " + relativo(D.actualizado) + " · cada 3 horas" : "Se actualiza cada 3 horas";
     grafica($("grafica"), (D.historial_canal || []).map(function (p) { return { t: p.t, v: p.vistas }; }));
-    var em = { manana: "🌅", mediodia: "☀️", noche: "🌙" };
+    var em = { manana: "🌅", largo_manana: "📺", media_manana: "☕", largo_mediodia: "🎬", mediodia: "☀️", sobremesa: "🍵", largo_tarde: "🎞️", tarde: "🌇", noche: "🌙", trasnoche: "🌌" };
     $("franjas").innerHTML = D.franjas.map(function (f, i) {
       var max = 10, frac = Math.min(1, f.en_cola / max), r = 15, cir = 2 * Math.PI * r;
       return '<div class="franja" style="animation-delay:' + (0.2 + i * 0.06) + 's"><span class="em">' + (em[f.id] || "📺") + '</span><div><b>' + esc(f.nombre.replace(/^\S+\s/, "")) + " · " + f.hora + '</b><span>' + f.en_cola + ' en cola · ' + (f.en_cola === 1 ? "1 día" : f.en_cola + " días") + '</span></div>' +
@@ -384,16 +408,38 @@
     return v.cuando ? "Saldría " + fecha(v.cuando) + " · " + (v.franja || "") : "En cola";
   }
 
+  function listasDe() {  // las mismas listas que se crean en el canal de YouTube
+    var orden = (D.carpetas || []).slice(), res = {};
+    D.videos.forEach(function (v) { (v.listas || []).forEach(function (n) { (res[n] = res[n] || []).push(v); if (orden.indexOf(n) < 0) orden.push(n); }); });
+    return orden.filter(function (n) { return res[n]; }).map(function (n) { return { nombre: n, videos: res[n] }; });
+  }
+  function carpetas() {
+    var cont = $("rejilla"), ls = listasDe();
+    if (!ls.length) { cont.innerHTML = '<div class="nada"><span class="ic">📁</span>Todavía no hay listas.</div>'; return; }
+    cont.innerHTML = ls.map(function (l, i) {
+      var pubs = l.videos.filter(function (v) { return v.estado === "publicado"; }).length, mi = l.videos.slice(0, 4);
+      return '<button class="carpeta" data-l="' + esc(l.nombre) + '" style="animation-delay:' + Math.min(i * 0.05, .6) + 's"><div class="pila"><div class="mosaico' + (mi.length < 4 ? " uno" : "") + '">' +
+        (mi.length < 4 ? mi.slice(0, 1) : mi).map(function (v) { return '<img loading="lazy" alt="" src="' + v.miniatura + '" onerror="this.style.opacity=0">'; }).join("") +
+        '<div class="num">' + l.videos.length + "<small>vídeos</small></div></div></div>" +
+        "<div><b>" + esc(l.nombre) + "</b><small>" + pubs + " publicados · " + (l.videos.length - pubs) + " por salir" + ((D.playlists || {})[l.nombre] ? " · en YouTube" : "") + "</small></div></button>";
+    }).join("");
+  }
   function lista() {
+    $("volver").hidden = !(filtro === "listas" && carpeta);
+    if (filtro === "listas" && !carpeta) { $("titulo-lista").textContent = "Listas"; return carpetas(); }
     var orden = { programado: 0, cola: 2, publicado: 1 };
-    var vids = D.videos.filter(function (v) { return filtro === "todo" || v.estado === filtro; }).sort(function (a, b) {
-      if (filtro === "todo" && orden[a.estado] !== orden[b.estado]) return orden[a.estado] - orden[b.estado];
+    var enCarpeta = filtro === "listas";
+    if (enCarpeta) $("titulo-lista").textContent = carpeta;
+    var vids = D.videos.filter(function (v) { return enCarpeta ? (v.listas || []).indexOf(carpeta) >= 0 : (filtro === "todo" || v.estado === filtro); }).sort(function (a, b) {
+      if (enCarpeta && a.episodio && b.episodio && / · Serie completa$/.test(carpeta)) return a.episodio - b.episodio;
+      if ((filtro === "todo" || enCarpeta) && orden[a.estado] !== orden[b.estado]) return orden[a.estado] - orden[b.estado];
       return a.estado === "publicado" ? new Date(b.cuando) - new Date(a.cuando) : new Date(a.cuando || 8e15) - new Date(b.cuando || 8e15);
     });
     var cont = $("rejilla");
     if (!vids.length) { cont.innerHTML = '<div class="nada"><span class="ic">🎬</span>' + ({ publicado: "Todavía no se ha publicado ningún vídeo.", programado: "No hay nada programado ahora mismo.", cola: "La cola está vacía.", todo: "No hay vídeos." }[filtro]) + "</div>"; return; }
     var av = D.canal && D.canal.foto ? '<img src="' + esc(D.canal.foto) + '" alt="">' : "U";
-    cont.innerHTML = vids.map(function (v, i) {
+    var pl = enCarpeta && (D.playlists || {})[carpeta];
+    cont.innerHTML = (enCarpeta ? '<div class="cab-lista">' + vids.length + " vídeos" + (pl ? ' · <a href="https://www.youtube.com/playlist?list=' + esc(pl) + '" target="_blank" rel="noopener">▶ Ver la lista en YouTube</a>' : " · la lista se crea en YouTube al subir el primero") + "</div>" : "") + vids.map(function (v, i) {
       var e = etiquetaEstado(v), vert = v.formato === "short";
       return '<button class="video" data-i="' + D.videos.indexOf(v) + '" style="animation-delay:' + Math.min(i * 0.04, .6) + 's"><div class="mini-v">' +
         (vert ? '<div class="fondo" style="background-image:url(' + v.miniatura + ')"></div>' : "") +
@@ -409,6 +455,7 @@
     var e = etiquetaEstado(v), h = "";
     var publico = v.estado === "publicado" && v.privacidad === "public";
     h += '<div class="heroe">' + (publico ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '?rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
+      : v.estado === "cola" ? '<video controls playsinline preload="none" poster="' + v.miniatura + '" src="/youtube/video?ruta=' + encodeURIComponent(v.ruta) + '"></video>'
       : '<img src="' + v.miniatura + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:' + (v.formato === "short" ? "contain" : "cover") + '">') + "</div>";
     h += '<div class="det"><h3>' + esc(v.titulo) + '</h3><div class="meta"><span class="pildora ' + e[0] + '">' + e[1] + "</span><span>" + (v.formato === "short" ? "Short 9:16" : "Vídeo 16:9") + "</span>" + (v.franja ? "<span>" + esc(v.franja) + "</span>" : "") + "</div>";
     if (v.estado === "programado" || v.estado === "cola") {
@@ -443,7 +490,10 @@
   }
   $("cerrar").addEventListener("click", cerrar); $("velo").addEventListener("click", cerrar);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrar(); });
-  $("rejilla").addEventListener("click", function (e) { var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
+  $("rejilla").addEventListener("click", function (e) {
+    var c = e.target.closest(".carpeta[data-l]"); if (c) { carpeta = c.dataset.l; lista(); window.scrollTo({ top: $("seg").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); return; }
+    var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
+  $("volver").addEventListener("click", function () { carpeta = null; lista(); });
 
   // ---------- control segmentado con pulgar deslizante
   var botones = Array.prototype.slice.call(document.querySelectorAll("#seg button"));
@@ -452,8 +502,8 @@
     p.style.width = b.offsetWidth + "px"; p.style.transform = "translateX(" + (b.offsetLeft - 2) + "px)";
   }
   botones.forEach(function (b) { b.addEventListener("click", function () {
-    filtro = b.dataset.f; botones.forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); }); moverPulgar();
-    $("titulo-lista").textContent = { todo: "Contenido", publicado: "Publicados", programado: "Programados", cola: "En cola" }[filtro];
+    filtro = b.dataset.f; carpeta = null; botones.forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); }); moverPulgar();
+    $("titulo-lista").textContent = { todo: "Contenido", listas: "Listas", publicado: "Publicados", programado: "Programados", cola: "En cola" }[filtro];
     if (D) lista();
   }); });
   window.addEventListener("resize", function () { moverPulgar(); if (D) grafica($("grafica"), (D.historial_canal || []).map(function (p) { return { t: p.t, v: p.vistas }; })); });

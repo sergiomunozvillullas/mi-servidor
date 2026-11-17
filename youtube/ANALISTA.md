@@ -1,6 +1,6 @@
-# Analista diario (informe de las 00:00)
+# Analista diario (informe de las 03:00)
 
-Lo lee la tarea programada que se lanza cada día a las 00:00 (hora de Madrid). Objetivo: un **informe muy breve**
+Lo lee la tarea programada que se lanza cada día a las 03:02 (hora de Madrid; antes del productor de las 03:21). Objetivo: un **informe muy breve**
 de qué funciona, qué engancha y qué mejorar, para que el canal mejore día a día. Lo muestra la web
 (`/youtube` → «Informe diario», en blanco y negro) y lo usa el productor (`PRODUCTOR.md`).
 
@@ -25,7 +25,7 @@ Al empezar: `python youtube/estado.py analista empieza "Investigando"`; al acaba
 Añade **un** objeto al final de `informes.json` (rama `videos`; guarda los 60 últimos) con la fecha de hoy:
 
 ```json
-{"fecha": "AAAA-MM-DD", "hora": "00:00",
+{"fecha": "AAAA-MM-DD", "hora": "03:00",
  "resumen": "1 frase con lo más importante",
  "funciona": ["…"], "ganchos": ["…"], "mejorar": ["…"], "otros_canales": ["…"], "probar": ["…"]}
 ```

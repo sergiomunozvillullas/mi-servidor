@@ -42,19 +42,30 @@ Para conectar TikTok sigue los pasos de `/videoclip/tiktok`.
 Probar en tu PC sin TikTok: `pip install -r videoclip/requirements.txt` y
 `python videoclip/generar.py carpeta-con-audio`.
 
-## 🎹 Estudio Ritmo (`/p/8200/`)
+## 🆓 claude-free: Claude con IAs gratuitas cuando se acaba tu plan
 
-App para **hacer beats** en el navegador (estilo iPhone, negro y rojo) que arranca sola en el puerto 8200.
-Se abre desde el panel o en `https://<tu-web>/p/8200/` (es **privada** con tu contraseña; el candado del panel
-la hace pública).
+Cuando se te acaben los tokens de Claude, abre la **terminal del panel** (también desde el móvil) y escribe:
 
-- **🔒 Tonalidad bloqueada**: eliges nota y escala y la melodía, los acordes y el bajo **solo** pueden usar esas notas.
-- **Beat**: kits Trap / Boom bap / House / Lo-fi, 16 pasos con redobles ×2 ×3 (mantén pulsado), groove y «🎲 Ritmo».
-- **Melodía**: rejilla con solo las notas de la escala, pads para tocar, «🎲 Idea» y sintetizador con presets
-  (Pluck, Campana, Lead, Flauta, Piano, Supersaw, Chip) y ajustes (brillo, golpe, entrada, cola, grosor, vibrato,
-  distorsión, espacio, eco…).
-- **Acordes**: 4 compases con los 7 acordes de la escala, ideas de progresiones, estilo (largos, golpes, arpegio)
-  y **bajo 808** que sigue a los acordes (y al bombo) solo.
-- **Mezcla** por partes y **Canción**: 4 escenas (A–D) que se ordenan para montar el tema.
-- Deshacer, guardar en el servidor (`~/mi-espacio/estudio`) y exportar a WAV.
-- Cambia el puerto con la variable `ESTUDIO_PUERTO`. Código en `estudio/` y `estudio_lanzador.py`.
+```
+claude-free
+```
+
+Se abre Claude Code igual que siempre, pero usando IAs gratuitas (Gemini, Nemotron, Qwen…) a través de
+[FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi). **No gasta tu plan de Claude.**
+
+- **Se activa** escribiendo `claude-free`. **Se desactiva** saliendo de Claude (`/exit` o Ctrl+C dos veces):
+  FreeLLMAPI se apaga solo al salir y el servidor vuelve a gastar la misma memoria de siempre.
+- Solo funciona **dentro de esta terminal**. La app de Claude del móvil/web siempre usa tu plan de Claude:
+  cuando se te renueve, simplemente vuelve a usar la app.
+- La primera vez (y tras cada reinicio de Render) descarga FreeLLMAPI y Claude Code en `~/.cache` (1-2 minutos).
+- Otros usos: `claude-free --estado`, `claude-free --apagar` (si se quedó encendido), `claude-free --actualizar`.
+- Usa primero la IA más lista disponible y, si se le acaba el cupo, pasa a la siguiente. Solo usa modelos que
+  saben usar herramientas.
+
+**Claves (una sola vez)**: en Render → *Environment* añade `GOOGLE_AI_KEY` (de aistudio.google.com/apikey) y
+`OPENROUTER_API_KEY` (de openrouter.ai/keys). Sin ellas solo hay IAs sin registro, mucho peores.
+Los ajustes de FreeLLMAPI se guardan en `~/.servidor/freellmapi` (rama `datos`); su puerto (3001) es siempre privado.
+
+**Memoria**: el plan gratis de Render tiene 512 MB y claude-free usa unos 300 MB mientras está abierto. Si Render
+llegara a reiniciarse, vuelve a abrir la terminal y escribe `claude-free` otra vez.
+Código: `claude_free/claude-free` (el comando) y `claude_free.py` (lo instala al arrancar).

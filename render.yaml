@@ -16,3 +16,7 @@ services:
         sync: false
       - key: TIKTOK_CLIENT_SECRET
         sync: false
+      - key: GOOGLE_AI_KEY          # claude-free: clave gratis de aistudio.google.com/apikey
+        sync: false
+      - key: OPENROUTER_API_KEY     # claude-free: clave gratis de openrouter.ai/keys
+        sync: false

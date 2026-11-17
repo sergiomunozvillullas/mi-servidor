@@ -1,0 +1,12 @@
+{
+  "carpeta": "terror",
+  "serie": "Brote Z",
+  "episodio": 2,
+  "tema": "Brote Z episodio 2",
+  "titulo": "BROTE Z · Episodio 2: Sin luz 🧟",
+  "descripcion": "Mini serie de supervivencia zombi (ficción). Día 2: se va la luz. Lo que es real: con la puerta cerrada, la nevera mantiene la comida segura unas 4 horas; un congelador lleno, unas 48 horas (24 si está a medias). Primero se come lo de la nevera, luego lo del congelador y al final las latas. Y si dudas de algo: a la basura.",
+  "fuentes": [
+    "USDA FSIS – Keep your food safe during emergencies https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/keep-your-food-safe-during-emergencies",
+    "FoodSafety.gov – Avoid foodborne illness during temporary power outages https://www.foodsafety.gov/blog/avoid-foodborne-illness-during-temporary-power-outages"
+  ]
+}

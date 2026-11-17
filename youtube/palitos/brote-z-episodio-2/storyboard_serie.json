@@ -1,0 +1,55 @@
+{
+  "title": "Brote Z · Episodio 2",
+  "style": "whiteboard",
+  "style_overrides": { "bg": "#ece5d8", "accent": "#e23b2e", "accent2": "#f2a51c", "pattern": "none" },
+  "scenes": [
+    { "id": "mirilla", "duration": 6,
+      "caption": "Miras por la mirilla. Es *Marcos*, el vecino del *sexto*. Sabe tu nombre por los buzones.",
+      "actors": [
+        { "id": "yo", "x": 300, "pose": "think", "expression": "thinking", "label": "TÚ",
+          "keys": [ { "at": 3.2, "pose": "explain", "expression": "neutral" } ] },
+        { "id": "marcos", "x": 820, "pose": "wave", "expression": "sad", "color": "accent2", "label": "MARCOS", "face": "left" }
+      ],
+      "props": [ { "type": "box", "x": 560, "y": 430, "w": 30, "h": 320, "color": "muted", "label": "puerta" } ] },
+    { "id": "cadena", "duration": 6,
+      "caption": "Abres con la _cadena_ puesta. Viene solo, sin heridas a la vista. Le dejas pasar.",
+      "actors": [
+        { "id": "yo", "x": 330, "pose": "point", "expression": "neutral" },
+        { "id": "marcos", "x": 900, "pose": "stand", "expression": "sad", "color": "accent2", "label": "MARCOS", "face": "left",
+          "keys": [ { "at": 3.4, "x": 620, "pose": "stand" } ] }
+      ] },
+    { "id": "luz", "duration": 5,
+      "caption": "A la mañana siguiente, la casa está en silencio. Se ha ido la _luz._",
+      "actors": [
+        { "id": "yo", "x": 330, "pose": "surprised", "expression": "surprised" },
+        { "id": "marcos", "x": 820, "pose": "shrug", "expression": "sad", "color": "accent2", "face": "left" }
+      ],
+      "props": [ { "type": "icon", "name": "bulb", "x": 580, "y": 220, "size": 110, "color": "muted", "appear": 0.2 },
+                 { "type": "icon", "name": "cross", "x": 580, "y": 220, "size": 130, "appear": 2.2 } ] },
+    { "id": "problema", "duration": 3, "caption": "Segundo problema: _la comida._" },
+    { "id": "nevera", "duration": 5,
+      "caption": "Con la puerta cerrada, la nevera aguanta unas *cuatro horas* fría." },
+    { "id": "congelador", "duration": 6,
+      "caption": "El congelador, más: *dos días* si está *lleno*, y solo *uno* si está a *medias*." },
+    { "id": "regla", "duration": 5,
+      "caption": "Regla número *dos*: cada vez que abres la nevera, le _robas horas._" },
+    { "id": "orden", "duration": 6,
+      "caption": "Así que primero, lo de la *nevera*. Después, lo del *congelador*. Y las *latas*, al final." },
+    { "id": "duda", "duration": 5,
+      "caption": "¿Y si algo huele raro? No lo pruebes. _A la basura._",
+      "actors": [ { "id": "yo", "x": 330, "pose": "point", "expression": "sad",
+        "keys": [ { "at": 2.6, "pose": "confident", "expression": "neutral" } ] } ],
+      "props": [ { "type": "box", "x": 700, "y": 520, "w": 130, "h": 140, "label": "BASURA" },
+                 { "type": "icon", "name": "warning", "x": 700, "y": 350, "size": 90, "appear": 0.5 } ] },
+    { "id": "brazo", "duration": 6,
+      "caption": "Por la tarde, Marcos no come. Suda. Y se tapa el _brazo_ con la manga cada vez que le miras.",
+      "actors": [
+        { "id": "yo", "x": 330, "pose": "think", "expression": "thinking",
+          "keys": [ { "at": 3.6, "pose": "surprised", "expression": "surprised" } ] },
+        { "id": "marcos", "x": 820, "pose": "sad", "expression": "sad", "color": "accent2", "label": "MARCOS", "face": "left" }
+      ],
+      "props": [ { "type": "icon", "name": "question", "x": 820, "y": 200, "size": 90, "appear": 2.2 } ] },
+    { "id": "final", "duration": 4,
+      "caption": "En el episodio *tres*: ¿qué _esconde_ Marcos?" }
+  ]
+}

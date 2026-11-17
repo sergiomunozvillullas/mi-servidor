@@ -8,6 +8,10 @@
   lyrics con el estilo X» (póster verde, notas tipográficas, Apple blur, mixed media VFX, interfaz de móvil…),
   implementarlo según esa ficha y generarlo.
 - Skill para ver vídeos: `/watch` (`.claude/skills/watch`). TikTok está permitido en la red del entorno.
+- **open-higgsfield-skills** (mojomast, MIT, 37 skills en `.claude/skills/`, licencias en
+  `.claude/skills/_open-higgsfield-skills/`): `video-director` y compañía generan vídeo con modelos abiertos (FLUX, LTX,
+  Wan…) en un servidor **ComfyUI con GPU** (propio, Google Colab o alojado). Este entorno no tiene GPU. Antes de usar
+  Colab u otro servicio, avisar de si cuesta dinero (Colab de pago gasta "compute units"): el usuario nunca paga.
 
 ## YouTube sin cara (Universo Curioso ES)
 
@@ -22,6 +26,22 @@
   en el puerto 8300 (fila 🍿 en «Tus apps», privada por defecto) y lee los vídeos de la rama `videos`; se publican
   con `python youtube/publicar.py --tema "..."`. `info.json` lleva `"carpeta"` (curiosidades, ciencia, espacio,
   animales, misterio, terror, historia). Publicar en la rama `videos` NO es subir a YouTube.
+- Formato **serie** (`--formato serie`, `youtube/serie.py`): mini series verticales narradas en 2ª persona (estilo
+  «Brote zombi» de TikTok): ficha DÍA/hora, tarjetas problema/regla/lista/dato/edificio/final en
+  `palitos/<tema>/extras_serie.json`, subtítulos Anton con `*amarillo*` y `_rojo_`. Serie hecha: «Brote Z»
+  episodios 1-3 (carpeta terror). Historias originales; los consejos de supervivencia, siempre comprobados.
+- **Motor 3D** (`youtube/generar3d.py` + `youtube/motor3d/`, Three.js): estilos `ps2`, `plano` (vector plano) y
+  `explicativo` (3D horizontal). Guiones en `palitos/<tema>/guion3d.json`, generados por `palitos/_series/*.py`.
+  Series hechas: «Niebla» (PS2, 3 capítulos, misterio), «Naufragio» (vector plano, 5 episodios, aventura) y
+  «Tecnología por dentro» (3D explicativo, 10 vídeos de ~2 min, ciencia). Revisar siempre fotogramas: en vertical la
+  cámara debe ir lejos (el campo horizontal es estrecho).
+- **YouTube automático** (pedido por el usuario): 3 vídeos al día (🌅 9:00 short de curiosidad, ☀️ 14:00 episodio de
+  serie, 🌙 21:00 explicativo). `cola.json` y `publicados.json` viven en la rama `videos`. GitHub Actions
+  (`.github/workflows/youtube.yml` + `youtube/subir.py`) programa con `publishAt` lo de hoy y mañana, marca
+  `containsSyntheticMedia`, y borra el MP4 de la rama 3 días después de publicarse (compactando la rama).
+  Conexión del canal y pausa: web → `/youtube` (`youtube_web.py`; secretos YT_CLIENT_ID/SECRET/REFRESH_TOKEN en
+  GitHub). La producción diaria la hace una tarea programada de Claude siguiendo `youtube/PRODUCTOR.md`
+  (encola con `publicar.py --tema … --franja …`).
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,

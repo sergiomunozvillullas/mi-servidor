@@ -1,0 +1,791 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Atraviesa paredes, no se ve, y te trae vídeos en alta resolución. Pero ¿qué es exactamente el *wifi*?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 9",
+    "titulo": "¿Qué es el wifi?",
+    "subtitulo": "Ondas de radio invisibles que atraviesan paredes"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "El wifi son *ondas de radio*. Las mismas que usa la radio del coche, pero con una frecuencia mucho más alta.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      0,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 4,
+     "cuantas": 5,
+     "aparece": "@radio"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.2,
+      7
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40,
+     "orbita": 30
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      2.2,
+      7
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Ondas de radio"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Wifi es solo un nombre comercial. Por detrás hay unas normas técnicas con un nombre mucho menos bonito: *IEEE ochocientos dos once*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      0,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "IEEE 802.11",
+     "color": "#2f7fe0",
+     "ancho": 4.5,
+     "alto": 0.6,
+     "pos": [
+      0,
+      2.2,
+      0
+     ],
+     "aparece": "@ieee"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      6
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Ondas de radio"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Usa sobre todo dos bandas: *dos coma cuatro* y *cinco* gigahercios. Y las redes más nuevas, también la de *seis*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      -0.5,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -0.5,
+      1.5,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 3
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Ondas de radio"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "2,4 · 5 · 6",
+    "pequeno": "gigahercios (GHz)",
+    "encima": true,
+    "en": "cinco"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Para enviar datos, el router modifica la onda con muchísima precisión: su *fuerza* y su *fase*. Cada pequeño cambio significa un grupo de unos y ceros.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      -3.5,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "telefono",
+     "pos": [
+      3.5,
+      1.2,
+      0
+     ],
+     "rot": [
+      0,
+      -20,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -3,
+       1.2,
+       0
+      ],
+      [
+       -1.5,
+       1.8,
+       0
+      ],
+      [
+       0,
+       0.8,
+       0
+      ],
+      [
+       1.5,
+       1.8,
+       0
+      ],
+      [
+       3,
+       1.2,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 14,
+     "carril": "#2f7fe0"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "1011 0010 1110",
+     "color": "#2f7fe0",
+     "ancho": 4,
+     "alto": 0.6,
+     "pos": [
+      0,
+      2.8,
+      0
+     ],
+     "aparece": "@ceros"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "mira": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Datos en la onda"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "Los routers modernos no lanzan la señal a lo loco: con varias antenas la *dirigen* hacia tu móvil. Esa técnica se llama beamforming.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      -3,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "telefono",
+     "pos": [
+      3,
+      1.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -2.4,
+      1,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 5,
+     "arco": 40,
+     "aparece": "@dirigen"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.4,
+      9
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Datos en la onda"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "¿Te suena lo de dos coma cuatro gigahercios? Es casi la misma frecuencia que el *microondas*. Por eso, a veces, el wifi va peor mientras calientas la comida.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "microondas",
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "esc": 0.8
+    },
+    {
+     "tipo": "router",
+     "pos": [
+      2.6,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -2.2,
+      0.9,
+      0
+     ],
+     "color": "#e23b2e",
+     "radio": 3,
+     "aparece": "@microondas"
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      2.6,
+      1,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 3
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.4,
+      9
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Interferencias"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Las paredes gruesas, el *metal* y el *agua* absorben o rebotan la señal. Un espejo grande o un acuario pueden crear una zona sin cobertura.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      9,
+      0.1,
+      6
+     ],
+     "color": "#d9c7a8",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.2,
+      2.4,
+      6
+     ],
+     "color": "#e9e3d8",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      9,
+      2.4,
+      0.2
+     ],
+     "color": "#e9e3d8",
+     "pos": [
+      0,
+      0,
+      -3
+     ]
+    },
+    {
+     "tipo": "router",
+     "pos": [
+      -3,
+      0.1,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -3,
+      0.6,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 3.2,
+     "plano": "suelo"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      0.9,
+      0.6
+     ],
+     "color": "#7fc4ff",
+     "op": 0.6,
+     "pos": [
+      2.5,
+      0.1,
+      0
+     ],
+     "aparece": "@agua",
+     "etiqueta": "Acuario",
+     "etiquetaT": "@acuario",
+     "etiquetaClase": "azul"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.1,
+      1.6,
+      1.4
+     ],
+     "color": "#d9e2ec",
+     "metal": 0.95,
+     "rugoso": 0.05,
+     "pos": [
+      3.8,
+      0.1,
+      -1.5
+     ],
+     "aparece": "@metal",
+     "etiqueta": "Espejo",
+     "etiquetaT": "@espejo"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      7,
+      8
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Qué la bloquea"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "La banda de *dos coma cuatro* llega más lejos y atraviesa mejor las paredes. La de *cinco* es más rápida, pero tiene menos alcance.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    {
+     "tipo": "toro",
+     "radio": 4.2,
+     "grosor": 0.06,
+     "color": "#ffc81f",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "aparece": "@dos",
+     "etiqueta": "2,4 GHz: más alcance",
+     "etiquetaT": "@lejos",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      3,
+      0.6,
+      2.9
+     ]
+    },
+    {
+     "tipo": "toro",
+     "radio": 2.4,
+     "grosor": 0.06,
+     "color": "#2f7fe0",
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "aparece": "@cinco",
+     "etiqueta": "5 GHz: más rápida",
+     "etiquetaT": "@rápida",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      -1.7,
+      0.6,
+      1.7
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      9,
+      7
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "2,4 contra 5"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "Truco: pon el router en *alto*, en el *centro* de la casa, y lejos del microondas, de espejos y de muebles de metal.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      -0.5,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -0.5,
+      1.5,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 3
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Un truco"
+   },
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "DÓNDE PONER EL ROUTER",
+    "color": "rojo",
+    "encima": true,
+    "items": [
+     {
+      "texto": "En alto",
+      "en": "alto"
+     },
+     {
+      "texto": "En el centro de la casa",
+      "en": "centro"
+     },
+     {
+      "texto": "Lejos del microondas",
+      "en": "microondas"
+     },
+     {
+      "texto": "Lejos de espejos y metal",
+      "en": "espejos"
+     }
+    ]
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "Y tranquilo: son ondas de muy poca energía. No tienen fuerza para romper moléculas ni dañar el ADN, como sí hacen los rayos X. Un router emite con menos potencia que una bombilla.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      -1.5,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -1.5,
+      1,
+      0
+     ],
+     "color": "#2f7fe0",
+     "radio": 3
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.5,
+     "color": "#fff3b0",
+     "brillo": 1.2,
+     "pos": [
+      2,
+      1.4,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      7
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Un truco"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "En resumen: ondas de radio de alta frecuencia, datos escondidos en cómo cambia la onda, y obstáculos como el agua y el metal.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "router",
+     "pos": [
+      -0.5,
+      0.6,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Ondas de radio",
+      "en": "ondas"
+     },
+     {
+      "texto": "Datos en la forma de la onda",
+      "en": "datos"
+     },
+     {
+      "texto": "El agua y el metal la frenan",
+      "en": "agua"
+     }
+    ]
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "Invisible, pero ahí está. En el próximo vídeo: cómo se carga tu móvil sin cables, con un truco de mil ochocientos treinta y uno.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Cómo se carga el móvil sin cables?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e12"
+  }
+ ]
+}

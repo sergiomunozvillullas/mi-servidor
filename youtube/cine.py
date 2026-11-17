@@ -37,6 +37,7 @@ CARPETAS = [
     {"id": "misterio", "nombre": "Misterio", "icono": "🕵️", "color": "#8e8e93"},
     {"id": "terror", "nombre": "Terror", "icono": "👻", "color": "#ff375f"},
     {"id": "historia", "nombre": "Historia", "icono": "🏛️", "color": "#bf8a4c"},
+    {"id": "aventura", "nombre": "Aventura", "icono": "🧭", "color": "#64d2ff"},
 ]
 
 REPO = os.environ.get("CINE_REPO", "")
@@ -157,20 +158,23 @@ def videos_github():
     lista = []
     for ruta, info in t.items():
         partes = ruta.split("/")
-        if len(partes) != 2 or partes[0] not in FORMATOS or not ruta.endswith(".mp4"):
+        if len(partes) != 2 or partes[0] not in FORMATOS or not ruta.endswith(".json"):
             continue
-        formato, nombre = partes[0], partes[1][:-4]
+        formato, nombre = partes[0], partes[1][:-5]
         base = f"{formato}/{nombre}"
-        meta = {}
-        if f"{base}.json" in t:
-            try:
-                meta = json.loads(descargar(f"{base}.json").read_text(encoding="utf-8"))
-            except Exception:
-                meta = {}
+        try:
+            meta = json.loads(descargar(f"{base}.json").read_text(encoding="utf-8"))
+        except Exception:
+            meta = {}
+        hay_mp4 = f"{base}.mp4" in t
+        if not hay_mp4 and not meta.get("youtube_url"):
+            continue  # ficha suelta sin vídeo ni enlace
         meta = _completar(meta, formato, nombre, "")
+        if not hay_mp4:
+            meta["video"] = ""  # ya borrado del almacenamiento: se ve en YouTube
         meta["miniatura"] = f"archivo/{base}.jpg" if f"{base}.jpg" in t else ""
         meta["ficha"] = f"archivo/{base}.txt" if f"{base}.txt" in t else ""
-        meta["mb"] = round(info["size"] / 1e6, 1)
+        meta["mb"] = round(t[f"{base}.mp4"]["size"] / 1e6, 1) if hay_mp4 else 0
         lista.append(meta)
     return lista
 

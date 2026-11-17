@@ -39,6 +39,8 @@ import time
 import unicodedata
 from pathlib import Path
 
+import serie
+
 AQUI = Path(__file__).resolve().parent
 STICKLORE = AQUI / "sticklore"
 PALITOS = AQUI / "palitos"
@@ -54,6 +56,7 @@ FPS = 30
 FORMATOS = {
     "short": {"W": 1080, "H": 1920, "carpeta": "shorts", "escenas": "5", "dur": "25-30 s"},
     "largo": {"W": 1920, "H": 1080, "carpeta": "largos", "escenas": "~10", "dur": "1-2 min"},
+    "serie": {"W": 1080, "H": 1920, "carpeta": "shorts", "escenas": "~12", "dur": "60-90 s"},
 }
 
 
@@ -105,7 +108,7 @@ def cargar_guion(carpeta, formato):
     salida = (r.stdout + r.stderr).strip()
     if r.returncode != 0:
         sys.exit(f"El guion tiene errores (Sticklore):\n{salida}")
-    avisos = [l for l in salida.splitlines() if l.lower().startswith("warn") and "caption takes" not in l]
+    avisos = [l for l in salida.splitlines() if l.lower().startswith("warn") and "caption takes" not in l and "nothing on screen" not in l and "is a lot" not in l]
     for l in avisos:
         aviso("  aviso Sticklore: " + l)
     sb = json.loads(sb_path.read_text(encoding="utf-8"))
@@ -260,7 +263,9 @@ def preparar_audio_y_tiempos(sb, lib, cache, tmp):
     n = len(sb["scenes"])
     for i, sc in enumerate(sb["scenes"]):
         guardar_progreso(fase=f"voz {i + 1}/{n}", **_ctx)
-        mp3, palabras = voz_escena(sc["caption"].strip(), cache)
+        sc["caption_marcado"] = sc["caption"].strip()
+        sc["caption"] = serie.limpiar(sc["caption_marcado"])
+        mp3, palabras = voz_escena(sc["caption"], cache)
         limpio, palabras = quitar_silencios(leer_audio(mp3), palabras)
         pista = np.concatenate([np.zeros(int(round(ANTES * SR)), np.float32), limpio,
                                 np.zeros(int(round(DESPUES * SR)), np.float32)])
@@ -404,6 +409,17 @@ def configuracion(formato, sb, info):
                "gancho": gancho, "gancho_caja": {"y": 150, "h": 380, "size": size}}
         centro_subs = min(top + alto + 140, 1480)
         return W, H, cfg, centro_subs
+    if formato == "serie":
+        rec = zona_util(sb)
+        ancho = W
+        alto = round(ancho * rec["h"] / rec["w"])
+        if alto > 960:
+            alto = 960
+            ancho = round(alto * rec["w"] / rec["h"])
+        subs = 1370
+        top = max(300, subs - 110 - alto)  # el dibujo, justo encima de los subtítulos
+        cfg = {"recorte": rec, "escenario": {"x": (W - ancho) // 2, "y": top, "w": ancho, "h": alto}, "gancho": ""}
+        return W, H, cfg, subs
     rec = {"x": 0, "y": 0, "w": 1280, "h": 720}
     ancho, alto = 1536, 864
     cfg = {"recorte": rec, "escenario": {"x": (W - ancho) // 2, "y": 12, "w": ancho, "h": alto},
@@ -420,7 +436,7 @@ def pagina(sb, cfg, W, H):
         return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
     plantilla = (AQUI / "plantilla_grabacion.html").read_text(encoding="utf-8")
-    partes = {"__W__": str(W), "__H__": str(H), "__STORYBOARD__": emb(sb), "__LIBRARY__": emb(lib),
+    partes = {"__ANTON__": (AQUI / "fuentes" / "Anton-Regular.ttf").as_uri(), "__W__": str(W), "__H__": str(H), "__STORYBOARD__": emb(sb), "__LIBRARY__": emb(lib),
               "__CONFIG__": emb(cfg), "__RUNTIME__": (STICKLORE / "assets" / "runtime.js").read_text(encoding="utf-8")}
     patron = re.compile("|".join(re.escape(k) for k in partes))
     return patron.sub(lambda m: partes[m.group(0)], plantilla)
@@ -441,7 +457,9 @@ def abrir_chromium(p):
 def grabar(html_path, W, H, total, voz_wav, ass, destino, tmp):
     from playwright.sync_api import sync_playwright
     n = int(round(total * FPS))
-    filtros_v = ["ass=subs.ass"] if ass else []
+    filtros_v = ["ass=subs.ass:fontsdir=fuentes"] if ass else []
+    if ass:
+        shutil.copytree(AQUI / "fuentes", Path(tmp) / "fuentes", dirs_exist_ok=True)
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
            "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-",
            "-i", str(voz_wav)]
@@ -498,14 +516,29 @@ def generar(tema, formato):
         (carpeta / f"storyboard_{formato}_cronometrado.json").write_text(
             json.dumps(sb2, ensure_ascii=False, indent=1), encoding="utf-8")
 
-        if formato == "short":  # el gancho grande hace de título: fuera los títulos pequeños
+        if formato in ("short", "serie"):  # el gancho / la ficha hacen de título: fuera los títulos pequeños
             for sc in sb2["scenes"]:
                 sc.pop("title", None)
         aviso("    normalizando volumen a -14 LUFS (2 pasadas)…")
         voz = normalizar(voz, tmp)
         W, H, cfg, centro_subs = configuracion(formato, sb2, info)
         ass = None
-        if formato == "short":
+        if formato == "serie":
+            extras_path = carpeta / "extras_serie.json"
+            extras = json.loads(extras_path.read_text(encoding="utf-8")) if extras_path.exists() else {}
+            inicios, acc = [], 0.0
+            for sc in sb2["scenes"]:
+                inicios.append(acc)
+                acc += sc["duration"]
+            linea = serie.linea_tiempo(sb2, extras, palabras, inicios)
+            cfg["serie"] = {"insignia": extras.get("insignia", info.get("serie", "")), "linea": linea}
+            escenas_subs = []
+            for i, sc in enumerate(sb2["scenes"]):
+                fs = serie.alinear(serie.fichas(sc["caption_marcado"]), [p for p in palabras if p["escena"] == i])
+                escenas_subs.append({"inicio": linea[i]["inicio"], "fin": linea[i]["fin"], "fichas": fs})
+            ass = tmp / "subs.ass"
+            serie.crear_ass(escenas_subs, W, H, centro_subs, ass)
+        elif formato == "short":
             ass = tmp / "subs.ass"
             crear_ass(palabras, W, H, centro_subs, ass)
         html_path = tmp / "grabacion.html"
@@ -526,7 +559,7 @@ def generar(tema, formato):
 
 def escribir_ficha(ruta, tema, formato, info, total):
     titulo = info.get("titulo") or tema
-    if formato == "short" and "#shorts" not in titulo.lower():
+    if formato in ("short", "serie") and "#shorts" not in titulo.lower():
         titulo += " #Shorts"
     fuentes = "\n".join(f"- {f}" for f in info.get("fuentes", []))
     texto = (
@@ -540,21 +573,22 @@ def escribir_ficha(ruta, tema, formato, info, total):
     ruta.write_text(texto, encoding="utf-8")
 
 
-CARPETAS = ["curiosidades", "ciencia", "espacio", "animales", "misterio", "terror", "historia"]
+CARPETAS = ["curiosidades", "ciencia", "espacio", "animales", "misterio", "terror", "historia", "aventura"]
 
 
 def escribir_meta(video, tema, formato, info, total):
     """Ficha para la app Cine (<video>.json) y miniatura (<video>.jpg)."""
     titulo = info.get("titulo") or tema
     meta = {
-        "titulo": titulo, "tema": tema, "slug": video.stem, "formato": formato,
+        "titulo": titulo, "tema": tema, "slug": video.stem, "formato": "short" if formato == "serie" else formato,
+        "serie": info.get("serie", ""), "episodio": info.get("episodio"),
         "carpeta": (info.get("carpeta") or "curiosidades").lower(),
         "duracion": round(total, 1), "gancho": info.get("gancho", "").replace("*", ""),
         "descripcion": info.get("descripcion", ""), "fuentes": info.get("fuentes", []),
         "creado": time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(video.stat().st_mtime)),
     }
     video.with_suffix(".json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-    ancho = 540 if formato == "short" else 960
+    ancho = 960 if formato == "largo" else 540
     ffmpeg("-ss", "2.0", "-i", video, "-frames:v", "1", "-vf", f"scale={ancho}:-2", "-q:v", "4",
            video.with_suffix(".jpg"))
 
@@ -578,7 +612,7 @@ def solo_ficha(tema, formato):
 def main():
     ap = argparse.ArgumentParser(description="Generador de vídeos sin cara (palitos + voz) para YouTube.")
     ap.add_argument("--tema", required=True, help='tema del vídeo, p. ej. "Los pulpos tienen tres corazones"')
-    ap.add_argument("--formato", choices=["short", "largo", "ambos"], default="short")
+    ap.add_argument("--formato", choices=["short", "largo", "ambos", "serie"], default="short")
     ap.add_argument("--solo-ficha", action="store_true",
                     help="no grabar: solo rehacer la ficha (.json/.txt) y la miniatura de un vídeo ya hecho")
     args = ap.parse_args()

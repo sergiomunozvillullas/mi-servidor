@@ -1,0 +1,77 @@
+name: YouTube automático
+
+# Programa en YouTube los vídeos de la cola (rama «videos») para hoy y mañana a su hora (mañana, mediodía, noche)
+# y borra el MP4 de los publicados hace más de 3 días. Gratis: solo sube archivos ya hechos (2-3 min por ejecución).
+on:
+  schedule:
+    - cron: "23 6 * * *"    # ~07:23 en Madrid (invierno)
+    - cron: "41 15 * * *"   # ~16:41 en Madrid (invierno)
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Solo mostrar lo que haría (no sube nada)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-automatico
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: videos
+          path: rama-videos
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Programar vídeos y limpiar los ya publicados
+        id: subir
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then
+            echo "YouTube aún no está conectado (falta el secreto YT_REFRESH_TOKEN). Conéctalo en la web → YouTube."
+            python youtube/subir.py --rama rama-videos --simular
+            exit 0
+          fi
+          if [ "${{ inputs.simular }}" = "true" ]; then
+            python youtube/subir.py --rama rama-videos --simular
+          else
+            python youtube/subir.py --rama rama-videos
+          fi
+      - name: Guardar el estado en la rama «videos»
+        if: ${{ inputs.simular != true }}
+        working-directory: rama-videos
+        run: |
+          git config user.name "youtube-automatico"
+          git config user.email "youtube-automatico@users.noreply.github.com"
+          base=$(git rev-parse HEAD)
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          if [ "${{ steps.subir.outputs.borrados }}" != "0" ] && [ -n "${{ steps.subir.outputs.borrados }}" ]; then
+            # Se han borrado vídeos: rehacemos la rama en un solo commit para que el espacio se libere de verdad.
+            arbol=$(git write-tree)
+            nuevo=$(git commit-tree "$arbol" -m "Vídeos pendientes y fichas (limpieza $(date -u +%F))")
+            if git push --force-with-lease=videos:$base origin $nuevo:refs/heads/videos; then exit 0; fi
+            echo "La rama cambió mientras tanto: guardo sin compactar."
+          fi
+          git commit -q -m "YouTube: programados y limpieza $(date -u +%F)"
+          for i in 1 2 3 4; do
+            git push origin HEAD:videos && exit 0
+            git pull -q --rebase origin videos || true
+            sleep $((i * 5))
+          done
+          exit 1

@@ -1,0 +1,521 @@
+{
+ "estilo": "ps2",
+ "hud": "CAP. 3 · EL AMANECER",
+ "escenas": [
+  {
+   "id": "titulo",
+   "texto": "Capítulo tres: el amanecer.",
+   "tarjeta": {
+    "tipo": "capitulo",
+    "antetitulo": "CAPÍTULO 3",
+    "titulo": "EL AMANECER"
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "bosque",
+   "texto": "Huyes hacia el bosque. Cuando te das la vuelta, ya no ves la _carretera_.",
+   "mundo": "bosque",
+   "luz": "noche",
+   "cielo": "#1a2026",
+   "niebla": [
+    2,
+    18
+   ],
+   "colorNiebla": "#2f3740",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.2,
+      9
+     ],
+     "mira": [
+      0,
+      -0.3,
+      0
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      1,
+      2,
+      6
+     ],
+     "mira": [
+      0,
+      -0.2,
+      -2
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      5
+     ],
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "anim": [
+      {
+       "t": 0.05,
+       "pos": [
+        0,
+        0,
+        -1
+       ],
+       "dur": 0.5,
+       "correr": true
+      },
+      {
+       "t": 0.65,
+       "pose": "miedo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perdido",
+   "texto": "Cada árbol parece el mismo. Estás _perdido_.",
+   "mundo": "bosque",
+   "luz": "noche",
+   "cielo": "#1a2026",
+   "niebla": [
+    1.5,
+    14
+   ],
+   "colorNiebla": "#2f3740",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      6,
+      6
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 50,
+     "orbita": 120
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      6,
+      6
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "pose": "miedo",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "anim": [
+      {
+       "t": 0.1,
+       "mira": 120
+      },
+      {
+       "t": 0.5,
+       "mira": 260
+      },
+      {
+       "t": 0.8,
+       "mira": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consejo",
+   "texto": "Si te pierdes, _para_. No sigas andando a ciegas: quédate en un sitio, *refúgiate* y deja que te encuentren.",
+   "tarjeta": {
+    "tipo": "consejo",
+    "texto": "Si te pierdes, para. No sigas andando a ciegas: quédate en un sitio, refúgiate y deja que te encuentren."
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "esperas",
+   "texto": "Así que te sientas junto a un árbol, apagas la linterna para ahorrar pila, y *esperas*.",
+   "mundo": "bosque",
+   "luz": "noche",
+   "cielo": "#1a2026",
+   "niebla": [
+    1.5,
+    16
+   ],
+   "colorNiebla": "#2f3740",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.5,
+      1.6,
+      4
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      2,
+      1.4,
+      3
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "fov": 45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "arbol",
+     "alto": 5,
+     "color": "#2f4a38",
+     "pos": [
+      0,
+      0,
+      -0.8
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "pose": "sentado",
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      20,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.6,
+       "pose": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farol",
+   "texto": "Entonces, una luz entre los árboles. La silueta. Es una _mujer mayor_ con un farol.",
+   "mundo": "bosque",
+   "luz": "noche",
+   "cielo": "#1a2026",
+   "niebla": [
+    1.5,
+    18
+   ],
+   "colorNiebla": "#2f3740",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -2.5,
+      1.6,
+      6.5
+     ],
+     "mira": [
+      2,
+      0.0,
+      -3
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      -2,
+      1.5,
+      5.5
+     ],
+     "mira": [
+      1.5,
+      0.2,
+      -1.5
+     ],
+     "fov": 42
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "pose": "sentado",
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      160,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      5,
+      0,
+      -8
+     ],
+     "camisa": "#3b3d48",
+     "pantalon": "#3b3d48",
+     "pelo": "#d8d8d8",
+     "peloLargo": true,
+     "piel": "#d9a882",
+     "pose": "linterna",
+     "linterna": 25,
+     "luzColor": "#ffb04a",
+     "anim": [
+      {
+       "t": 0.1,
+       "pos": [
+        2,
+        0,
+        -1.5
+       ],
+       "dur": 0.8,
+       "lineal": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mujer",
+   "texto": "Llevo cuarenta años buscando gente perdida en esta niebla. Tú eres el primero que se queda *quieto*.",
+   "hablante": "MUJER",
+   "mundo": "bosque",
+   "luz": "noche",
+   "cielo": "#1a2026",
+   "niebla": [
+    1.5,
+    16
+   ],
+   "colorNiebla": "#2f3740",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -1.5,
+      1.8,
+      4.5
+     ],
+     "mira": [
+      1.4,
+      0.5,
+      -1.6
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      -1.1,
+      1.7,
+      3.8
+     ],
+     "mira": [
+      1.4,
+      0.6,
+      -1.6
+     ],
+     "fov": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      1.6,
+      0,
+      -1.6
+     ],
+     "camisa": "#3b3d48",
+     "pantalon": "#3b3d48",
+     "pelo": "#d8d8d8",
+     "peloLargo": true,
+     "piel": "#d9a882",
+     "pose": "explicar",
+     "rot": [
+      0,
+      200,
+      0
+     ],
+     "linterna": 20,
+     "luzColor": "#ffb04a"
+    }
+   ]
+  },
+  {
+   "id": "amanece",
+   "texto": "Amanece. La niebla se levanta y, desde la colina, por fin ves el *pueblo*.",
+   "mundo": "pueblo",
+   "luz": "atardecer",
+   "cielo": "#d9b48f",
+   "niebla": [
+    10,
+    90
+   ],
+   "colorNiebla": "#d9b48f",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -30,
+      14,
+      28
+     ],
+     "mira": [
+      0,
+      -4,
+      0
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      -24,
+      11,
+      22
+     ],
+     "mira": [
+      0,
+      -4,
+      0
+     ],
+     "fov": 45
+    }
+   ],
+   "objetos": []
+  },
+  {
+   "id": "giro",
+   "texto": "Te giras para darle las gracias a la mujer... pero allí ya no hay _nadie_.",
+   "mundo": "bosque",
+   "luz": "atardecer",
+   "cielo": "#d9b48f",
+   "niebla": [
+    6,
+    50
+   ],
+   "colorNiebla": "#d9b48f",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      1.5,
+      2.4,
+      8
+     ],
+     "mira": [
+      0,
+      0.4,
+      -2
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      1.2,
+      2.2,
+      6.5
+     ],
+     "mira": [
+      0,
+      0.5,
+      -2
+     ],
+     "fov": 45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "pose": "sorpresa",
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      180,
+      0
+     ]
+    },
+    {
+     "tipo": "farola",
+     "alto": 0.01,
+     "encendida": false,
+     "pos": [
+      0,
+      -5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "texto": "Fin. ¿O no? ¿Quién te _ayudó_ en la niebla?",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "FIN",
+    "pregunta": "¿QUIÉN TE AYUDÓ EN LA NIEBLA?",
+    "aviso": "GRACIAS POR JUGAR"
+   },
+   "mundo": "vacio"
+  }
+ ]
+}

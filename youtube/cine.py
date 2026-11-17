@@ -31,7 +31,7 @@ def titulo(texto, W, H, desde=0.4, hasta=3.4):
         return ""
     t = "  ".join(" ".join(p) for p in texto.upper().split())
     t = t.replace("\\", "").replace(":", "\\:").replace("'", "’")
-    tam = int((W if W < H else H) * 0.034)
+    tam = int((W if W < H else H) * 0.05)
     a = (f"if(lt(t,{desde}),0,if(lt(t,{desde + 0.8}),(t-{desde})/0.8,if(lt(t,{hasta - 0.8}),1,"
          f"if(lt(t,{hasta}),({hasta}-t)/0.8,0))))")
     return (f",drawtext=fontfile='{FUENTE}':text='{t}':fontsize={tam}:fontcolor=white:x=(w-tw)/2:y=h*0.36:"

@@ -53,6 +53,9 @@
   **GTA 6** (sale el 19/11/2026): 2 vídeos al día hasta el 1/12 (franjas `gta_1` 13:00 y `gta_2` 20:00, prioridad 1)
   y 1 al día después (`gta_2`); `sobremesa` apagada y `trasnoche` desde el 2/12. Guiones en `palitos/_series/gta6.py`
   (escenas 3D originales: nunca material de Rockstar). Carpeta/lista «Videojuegos 🎮» y «GTA 6 · Serie completa».
+- **Rutina**: cada franja de `cola.json` tiene `tema` fijo (lo puede cambiar el analista según estadísticas, con
+  `tema_motivo`); `minimo_por_franja` = 2 y ninguna franja activa puede quedar a 0 (el productor rellena primero las
+  vacías; `subir.prestado()` presta un vídeo del mismo tipo como red de seguridad).
 - La web (Studio) tiene «Actividad» (`registro.json` de la rama `videos`, lo escriben `subir.py` y `publicar.py`) y
   colores por estado: morado programado, verde subido, rojo eliminado, gris oculto, azul solo en GitHub.
 - Próximamente (el usuario lo pidió para después): subir los mismos vídeos a TikTok e Instagram, y 2 canales de

@@ -167,6 +167,27 @@ def reconciliar(rama, acceso, pub, cola, zona):
     return nuevos
 
 
+def prestado(cola, franja, ya, rama):
+    """Vídeo pendiente de otra franja del mismo tipo (Short/largo, GTA/normal) que tenga al menos 2 en cola.
+    Se coge el ÚLTIMO de esa franja, para no quitarle el que le toca a ella."""
+    tipo = "shorts/" if "short" in (franja.get("tipo", "") + franja["id"]).lower() and "largo" not in franja["id"] else None
+    gta = franja["id"].startswith("gta")
+    if gta:
+        tipo = None  # las franjas de GTA admiten Short o largo
+    mejor = None
+    for f in cola["franjas"]:
+        if f is franja or f["id"].startswith("gta") != gta:
+            continue
+        pend = [r for r in f["videos"] if r not in ya and (rama / f"{r}.mp4").exists()]
+        if tipo:
+            pend = [r for r in pend if r.startswith(tipo)]
+        elif not gta:
+            pend = [r for r in pend if r.startswith("largos/")]
+        if len(pend) >= 2 and (not mejor or len(pend) > len(mejor)):
+            mejor = pend
+    return mejor[-1] if mejor else None
+
+
 def programar(rama, simular, ahora_utc):
     cola = leer(rama, "cola.json", None)
     if not cola:
@@ -211,6 +232,10 @@ def programar(rama, simular, ahora_utc):
             if cuando < ahora + timedelta(minutes=MARGEN_MIN) or (franja["id"], dia.isoformat()) in ocupadas:
                 continue
             ruta = next((r for r in franja["videos"] if r not in ya and (rama / f"{r}.mp4").exists()), None)
+            if not ruta:  # que ninguna franja se quede sin vídeo: se lo presta la franja con más del mismo tipo
+                ruta = prestado(cola, franja, ya, rama)
+                if ruta:
+                    print(f"↪ «{franja['id']}» estaba vacía: le presto {ruta}")
             if not ruta:
                 print(f"⚠ La franja «{franja['id']}» no tiene vídeos listos para el {dia}.")
                 continue

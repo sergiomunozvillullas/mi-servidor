@@ -37,5 +37,8 @@ Añade **un** objeto al final de `informes.json` (rama `videos`; guarda los 60 �
   - `funciona`, `mejorar`, `otros_canales`: 2 puntos cada uno, 10 palabras como mucho, con cifra si la hay.
 - Datos reales: si no hay vídeos públicos o datos suficientes, dilo. Nada inventado.
 
+**Rutina**: si las estadísticas lo justifican (varios días de datos, no un solo vídeo), puedes cambiar el `tema` de una
+franja en `cola.json` (rama `videos`): pon también `"tema_motivo": "AAAA-MM-DD: …"` y menciónalo en el informe.
+
 Publica con un commit en la rama `videos` (con reintentos de `git pull --rebase` si el push falla) y termina con
 un resumen de 2-3 líneas. No toques la cola ni subas nada a YouTube.

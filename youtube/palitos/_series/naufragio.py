@@ -194,7 +194,7 @@ EPISODIOS.append(dict(
               camara=[{"t": 0, "pos": [0, 14, 12], "mira": [0, 0, 0], "zoom": 8}, {"t": 1, "pos": [0, 18, 8], "mira": [0, 0, 0], "zoom": 9}], mundo="vacio", cielo="#f0d9a8", colorSuelo="#f0d9a8"),
         playa("Echáis hojas verdes al fuego y sale muchísimo humo, *espeso*: de día se ve mucho más que una llama.",
               [persona("leo", -1.3, pose="cargar"), {"tipo": "fogata", "pos": [0.3, 0.2, 0]},
-               {"tipo": "particulas", "cuantas": 160, "radio": 0.7, "alto": 7, "tam": 0.35, "color": "#f2f2f2", "op": 0.85, "pos": [0.3, 1, 0], "aparece": "@hojas"}],
+               {"tipo": "particulas", "cuantas": 160, "radio": 0.7, "alto": 7, "tam": 0.35, "color": "#8d939c", "op": 0.85, "pos": [0.3, 1, 0], "aparece": "@hojas"}],
               camara=cam(0, 10, 2.5)),
         playa("Con la tapa metálica de la mochila, hacéis *destellos* hacia el barco.",
               [persona("tu", 0, pose="senalar", rot=[0, 180, 0]), {"tipo": "esfera", "radio": 0.12, "color": "#ffffff", "pos": [0, 1.45, -0.6], "late": [0.6, 14]},

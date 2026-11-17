@@ -1,6 +1,6 @@
 # Productor diario de vídeos (instrucciones para Claude)
 
-Lo lee la tarea programada que se lanza **una vez al día (03:21)**, para gastar menos uso de Claude (todo el trabajo automático cae entre las 03:00 y las 08:00, así a las 8 el dueño tiene su plan entero). Objetivo: que el canal «Universo Curioso ES»
+Lo lee la tarea programada que se lanza **una vez al día (03:07)**, para gastar menos uso de Claude (todo el trabajo automático cae entre las 03:00 y las 08:00, así a las 8 el dueño tiene su plan entero). Objetivo: que el canal «Universo Curioso ES»
 publique **10 vídeos al día** (6 Shorts verticales de 20-50 s + 4 largos horizontales de 2 a 12 min), que cada
 franja tenga siempre vídeos de sobra en la cola y que el canal **aprenda de sus estadísticas**.
 
@@ -97,6 +97,13 @@ ni créditos de la fuente (mira una hoja de fotogramas segundo a segundo antes),
 `"encuadre": "completo"` para clips de poca resolución en Shorts. Créditos en la descripción. Mezcla este estilo con
 la animación y compara en `analisis.py` (estilo `realista`).
 
+## HORA LÍMITE: 07:40 (hora de Madrid)
+
+El dueño usa Claude desde las 8:00 y quiere tener su límite de uso entero. La ventana de uso empieza con el analista
+(02:55) y se cierra a las 07:55. **Mira la hora (`TZ=Europe/Madrid date +%H:%M`) antes de empezar cada vídeo**: si son
+las 07:40 o más, no empieces otro; termina el que estés haciendo, encola lo hecho, ejecuta
+`python youtube/estado.py productor termina "…"` y acaba. Lo que falte se hace la noche siguiente.
+
 ## Pasos
 
 **Avisa a la web de lo que haces** (los bichitos de la oficina se despiertan con esto):
@@ -107,7 +114,7 @@ cada parte) y `python youtube/estado.py productor termina "4 vídeos en cola"` a
 
 1. Preparación: `pip install -q -r youtube/requirements.txt` (si no está). Comprueba la voz con una frase corta.
 2. **Mira qué funciona** (antes de decidir temas):
-   - **Último informe diario** (lo escribe el analista a las 03:02, ver `ANALISTA.md`):
+   - **Último informe diario** (lo escribe el analista a las 02:55, ver `ANALISTA.md`):
      `git show origin/videos:informes.json` → aplica sus puntos «probar» y «mejorar» en los vídeos de hoy.
    - **Seguimiento hora a hora**: `git show origin/videos:seguimiento.json` → si un vídeo «despega» (alertas) o tiene
      buena retención, haz más de ese tema/formato; si la retención es baja, acorta y engancha antes.

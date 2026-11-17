@@ -1,7 +1,7 @@
 name: YouTube automático
 
-# Programa en YouTube los vídeos de la cola (rama «videos») para hoy y mañana a su hora (mañana, mediodía, noche)
-# y borra el MP4 de los publicados hace más de 3 días; guarda las estadísticas del canal. Gratis (~1 min por ejecución).
+# Programa en YouTube los vídeos de la cola (rama «videos») para hoy y mañana a su hora (10 franjas al día), los mete
+# en sus listas, borra el MP4 en cuanto YouTube lo ha procesado y guarda estadísticas y tendencias. Gratis.
 on:
   schedule:
     - cron: "23 */3 * * *"   # cada 3 horas: programa lo pendiente y actualiza las estadísticas
@@ -51,6 +51,16 @@ jobs:
           else
             python youtube/subir.py --rama rama-videos
           fi
+      - name: Banner y descripción del canal (solo la primera vez)
+        if: ${{ inputs.simular != true }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -f rama-videos/canal_ok ]; then exit 0; fi
+          python youtube/canal.py && date -u +%FT%TZ > rama-videos/canal_ok
       - name: Guardar el estado en la rama «videos»
         if: ${{ inputs.simular != true }}
         working-directory: rama-videos

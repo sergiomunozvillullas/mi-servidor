@@ -7,14 +7,14 @@ Lo ejecuta GitHub Actions cada día (.github/workflows/youtube.yml) sobre una co
     python youtube/subir.py --rama ... --simular                    # solo dice lo que haría
 
 En la rama «videos»:
-  cola.json        franjas (mañana, mediodía, noche) con su hora y la lista ordenada de vídeos a publicar
+  cola.json        franjas (10 al día: 6 Shorts y 4 largos) con su hora y la lista ordenada de vídeos a publicar
   publicados.json  lo ya subido: id de YouTube, cuándo se publica, cuándo se borró el MP4
   pausa            si existe este archivo, no se sube nada (se activa desde la web, página YouTube)
 
 Cada vídeo se sube como privado con fecha de publicación (publishAt), así YouTube lo hace público solo a su
-hora. Se marca como contenido sintético (IA) y no dirigido a niños. Tres días después de publicarse se borra el
-MP4 de la rama (se quedan la ficha y la miniatura, con el enlace a YouTube) y se compacta la rama para liberar
-espacio de verdad.
+hora. Se marca como contenido sintético (IA) y no dirigido a niños. En cuanto YouTube confirma que lo ha procesado
+(o, como muy tarde, un día después de subirlo) se borra el MP4 de la rama: se quedan la ficha y la miniatura con
+el enlace a YouTube, y la web lo reproduce desde YouTube. La rama se compacta para liberar espacio de verdad.
 
 Secretos (variables de entorno): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 """
@@ -29,9 +29,12 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-DIAS_BORRAR = 3
+HORAS_BORRAR = 24       # como muy tarde, aunque YouTube no haya confirmado el procesado
 MARGEN_MIN = 40          # no programar nada para dentro de menos de 40 minutos
-MAX_SUBIDAS = 6          # por ejecución (cupo de YouTube: 100 subidas al día)
+MAX_SUBIDAS = 20         # por ejecución (cupo de YouTube: 100 subidas al día)
+LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬", "espacio": "Espacio 🪐", "animales": "Animales 🐙",
+                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭"}
+API = "https://www.googleapis.com/youtube/v3"
 CATEGORIA = {"ciencia": "28", "espacio": "28", "animales": "28", "curiosidades": "27", "historia": "27",
              "misterio": "24", "terror": "24", "aventura": "24"}
 
@@ -91,9 +94,19 @@ def cuerpo_youtube(meta, ruta, cuando_utc):
         titulo = f"{titulo} #Shorts"
     titulo = titulo[:100]
     fuentes = "\n".join(f"• {f}" for f in meta.get("fuentes", []))
-    descripcion = (meta.get("descripcion", "").strip() + ("\n\nFuentes:\n" + fuentes if fuentes else "") +
-                   "\n\nVoz y animación generadas con IA (contenido sintético).\n#ciencia #curiosidades")[:4900]
-    etiquetas = [t for t in ["curiosidades", "ciencia", meta.get("carpeta", ""), meta.get("serie", ""), "explicación"] if t]
+    tags = meta.get("hashtags") or []
+    if not tags:
+        tags = {"ciencia": ["ciencia", "curiosidades", "datoscuriosos"], "espacio": ["espacio", "universo", "ciencia"],
+                "animales": ["animales", "naturaleza", "curiosidades"], "misterio": ["misterio", "historia", "serie"],
+                "terror": ["terror", "historiasdeterror", "serie"], "historia": ["historia", "curiosidades"],
+                "aventura": ["supervivencia", "aventura", "serie"]}.get(meta.get("carpeta", ""), ["curiosidades", "sabiasque"])
+    tags = [t.lstrip("#").replace(" ", "") for t in tags][:5]
+    hashtags = " ".join("#" + t for t in (tags + (["shorts"] if corto else []))[:6])
+    serie = f"\n\n▶ Serie «{meta['serie']}» completa en la lista del canal." if meta.get("serie") else ""
+    descripcion = (meta.get("descripcion", "").strip() + serie + ("\n\nFuentes:\n" + fuentes if fuentes else "") +
+                   "\n\n🔔 Suscríbete a Universo Curioso ES: curiosidades y ciencia todos los días."
+                   "\nVoz y animación generadas con IA (contenido sintético).\n\n" + hashtags)[:4900]
+    etiquetas = list(dict.fromkeys(tags + [t for t in [meta.get("carpeta", ""), meta.get("serie", ""), "curiosidades", "universo curioso"] if t]))
     return {
         "snippet": {"title": titulo, "description": descripcion, "tags": etiquetas[:15],
                     "categoryId": CATEGORIA.get(meta.get("carpeta", ""), "27"), "defaultLanguage": "es", "defaultAudioLanguage": "es"},
@@ -136,8 +149,9 @@ def programar(rama, simular, ahora_utc):
             else:
                 res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
                 vid, estado = res["id"], res.get("status", {}).get("privacyStatus")
-                if ruta.startswith("largos/") and (rama / f"{ruta}.jpg").exists():
-                    ok, info = subir_miniatura(acceso, vid, rama / f"{ruta}.jpg")
+                mini = rama / f"{ruta}.mini.jpg" if (rama / f"{ruta}.mini.jpg").exists() else rama / f"{ruta}.jpg"
+                if mini.exists() and (ruta.startswith("largos/") or mini.name.endswith(".mini.jpg")):
+                    ok, info = subir_miniatura(acceso, vid, mini)
                     print("   miniatura:", "ok" if ok else f"no se pudo ({info})")
             reg = {"ruta": ruta, "franja": franja["id"], "youtube": vid, "url": f"https://youtu.be/{vid}",
                    "publicar_local": cuando.isoformat(), "subido": ahora_utc.isoformat(timespec="seconds"), "estado": estado}
@@ -154,17 +168,19 @@ def programar(rama, simular, ahora_utc):
 
 
 def limpiar(rama, simular, ahora_utc):
-    """Borra el MP4 de lo publicado hace más de 3 días (se queda la ficha con el enlace a YouTube)."""
+    """Borra el MP4 de lo ya subido a YouTube (se queda la ficha con el enlace; la web lo ve desde YouTube)."""
     pub = leer(rama, "publicados.json", [])
+    est = leer(rama, "estadisticas.json", {}).get("videos", {})
     borrados = []
     for p in pub:
         if p.get("borrado") or p.get("youtube") in (None, "SIMULADO"):
             continue
-        cuando = datetime.fromisoformat(p["publicar_local"])
-        if ahora_utc >= cuando + timedelta(days=DIAS_BORRAR):
+        procesado = est.get(p["youtube"], {}).get("estado_subida") == "processed"
+        subido = datetime.fromisoformat(p.get("subido") or p["publicar_local"])
+        if procesado or ahora_utc >= subido + timedelta(hours=HORAS_BORRAR):
             mp4 = rama / f"{p['ruta']}.mp4"
             if mp4.exists():
-                print(f"🗑 {p['ruta']}.mp4 (publicado el {cuando:%d/%m})")
+                print(f"🗑 {p['ruta']}.mp4 (ya está en YouTube: {p.get('url')})")
                 if not simular:
                     mp4.unlink()
                 borrados.append(p["ruta"])
@@ -172,6 +188,95 @@ def limpiar(rama, simular, ahora_utc):
     if not simular:
         guardar(rama, "publicados.json", pub)
     return borrados
+
+
+def listas(rama, acceso):
+    """Mete cada vídeo subido en la lista de su carpeta y, si es de una serie, en la lista de la serie (las crea si hace falta)."""
+    pub = leer(rama, "publicados.json", [])
+    ids = leer(rama, "playlists.json", {})
+    cab = {"Authorization": f"Bearer {acceso}", "Content-Type": "application/json"}
+
+    def lista(nombre, descripcion):
+        if nombre in ids:
+            return ids[nombre]
+        r = requests.post(f"{API}/playlists?part=snippet,status", headers=cab, timeout=30, json={
+            "snippet": {"title": nombre[:150], "description": descripcion[:4900], "defaultLanguage": "es"}, "status": {"privacyStatus": "public"}})
+        if r.status_code != 200:
+            raise PermissionError(f"{r.status_code} {r.text[:200]}")
+        ids[nombre] = r.json()["id"]
+        print(f"📁 Lista creada: {nombre}")
+        return ids[nombre]
+
+    hechos = 0
+    try:
+        for p in pub:
+            if p.get("listas_ok") or p.get("youtube") in (None, "SIMULADO"):
+                continue
+            meta = leer(rama, f"{p['ruta']}.json", {})
+            destino = []
+            if meta.get("carpeta") in LISTAS_CARPETA:
+                destino.append(lista(LISTAS_CARPETA[meta["carpeta"]], f"Vídeos de {meta['carpeta']} de Universo Curioso ES."))
+            if meta.get("serie"):
+                destino.append(lista(f"{meta['serie']} · Serie completa", f"Todos los episodios de «{meta['serie']}», en orden. Universo Curioso ES."))
+            if p["ruta"].startswith("shorts/"):
+                destino.append(lista("Shorts ⚡", "Todos los Shorts de Universo Curioso ES."))
+            for pl in destino:
+                r = requests.post(f"{API}/playlistItems?part=snippet", headers=cab, timeout=30, json={
+                    "snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": p["youtube"]}}})
+                if r.status_code not in (200, 409):
+                    raise PermissionError(f"{r.status_code} {r.text[:200]}")
+            p["listas_ok"] = True
+            hechos += 1
+    except PermissionError as e:
+        print("Listas pendientes (¿falta reconectar YouTube con permiso para gestionar el canal?):", e)
+    guardar(rama, "playlists.json", ids)
+    guardar(rama, "publicados.json", pub)
+    print(f"Listas: {hechos} vídeos colocados")
+
+
+BUSQUEDAS = ["curiosidades", "datos curiosos", "misterio sin resolver", "historia de terror", "ciencia explicada",
+             "sabías que", "espacio universo", "supervivencia"]
+
+
+def tendencias(rama, acceso, ahora_utc):
+    """Una vez al día: lo más visto en España y los Shorts en español que más funcionan esta semana (para el productor)."""
+    t = leer(rama, "tendencias.json", {})
+    if t.get("fecha") == ahora_utc.date().isoformat():
+        return
+    cab = {"Authorization": f"Bearer {acceso}"}
+
+    def detalles(ids):
+        if not ids:
+            return []
+        r = requests.get(f"{API}/videos?part=snippet,statistics,contentDetails&id=" + ",".join(ids[:50]), headers=cab, timeout=30)
+        out = []
+        for it in (r.json().get("items", []) if r.status_code == 200 else []):
+            st, sn = it.get("statistics", {}), it["snippet"]
+            out.append({"id": it["id"], "titulo": sn.get("title"), "canal": sn.get("channelTitle"), "publicado": sn.get("publishedAt"),
+                        "vistas": int(st.get("viewCount", 0)), "megusta": int(st.get("likeCount", 0) or 0),
+                        "comentarios": int(st.get("commentCount", 0) or 0), "duracion": it.get("contentDetails", {}).get("duration"),
+                        "etiquetas": (sn.get("tags") or [])[:12], "descripcion": (sn.get("description") or "")[:400]})
+        return sorted(out, key=lambda x: -x["vistas"])
+
+    populares = {}
+    for cat in ("", "28", "27", "24"):
+        r = requests.get(f"{API}/videos?part=id&chart=mostPopular&regionCode=ES&maxResults=25" + (f"&videoCategoryId={cat}" if cat else ""),
+                         headers=cab, timeout=30)
+        if r.status_code == 200:
+            populares[cat or "todo"] = detalles([i["id"] for i in r.json().get("items", [])])
+    semana = (ahora_utc - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    shorts = {}
+    for q in BUSQUEDAS:
+        r = requests.get(f"{API}/search", headers=cab, timeout=30, params={
+            "part": "id", "q": q + " #shorts", "type": "video", "videoDuration": "short", "order": "viewCount",
+            "publishedAfter": semana, "regionCode": "ES", "relevanceLanguage": "es", "maxResults": 12})
+        if r.status_code == 200:
+            shorts[q] = detalles([i["id"]["videoId"] for i in r.json().get("items", [])])
+    refs = leer(rama, "referencias.json", [])
+    t = {"fecha": ahora_utc.date().isoformat(), "populares_es": populares, "shorts_semana": shorts,
+         "referencias": detalles([x["id"] if isinstance(x, dict) else x for x in refs])}
+    guardar(rama, "tendencias.json", t)
+    print(f"Tendencias: {sum(len(v) for v in populares.values())} populares, {sum(len(v) for v in shorts.values())} shorts de la semana")
 
 
 def estadisticas(rama, ahora_utc):
@@ -212,6 +317,14 @@ def estadisticas(rama, ahora_utc):
             v["historial"] = h[-240:]
     est["actualizado"] = ahora_utc.isoformat(timespec="seconds")
     guardar(rama, "estadisticas.json", est)
+    try:
+        listas(rama, acceso)
+    except Exception as e:
+        print("Listas no disponibles:", e)
+    try:
+        tendencias(rama, acceso, ahora_utc)
+    except Exception as e:
+        print("Tendencias no disponibles:", e)
     print(f"Estadísticas: canal {est['canal'].get('vistas', '?')} vistas · {len(ids)} vídeos")
 
 
@@ -228,12 +341,12 @@ def main():
     else:
         hechas = programar(rama, args.simular, ahora)
         print(f"Programados: {len(hechas)}")
-    borrados = limpiar(rama, args.simular, ahora)
     if not args.simular and os.environ.get("YT_REFRESH_TOKEN"):
         try:
             estadisticas(rama, ahora)
         except Exception as e:  # las cifras nunca deben romper la publicación
             print("Estadísticas no disponibles:", e)
+    borrados = limpiar(rama, args.simular, ahora)
     print(f"MP4 borrados: {len(borrados)}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:

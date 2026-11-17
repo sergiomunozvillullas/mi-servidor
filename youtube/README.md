@@ -45,7 +45,7 @@ no deben dar error. La voz necesita internet (usa el servicio gratuito de voz de
    Claude comprueba los datos y crea en `palitos/<tema>/`:
    - `storyboard_short.json` (5 escenas) y `storyboard_largo.json` (~10 escenas), en formato
      Sticklore (escenas con `caption` = narración, `actors` = muñecos, `props` = objetos).
-   - `info.json`: `carpeta` (dónde sale en la app Cine), `gancho` (frase grande del short; lo que va entre `*asteriscos*` sale en
+   - `info.json`: `carpeta` (en qué lista va, en YouTube y en la web), `gancho` (frase grande del short; lo que va entre `*asteriscos*` sale en
      amarillo), `titulo`, `descripcion` y `fuentes`.
 2. **Generar**: `python generar.py --tema "Por qué los flamencos son rosas" --formato ambos`
    (el nombre de la carpeta sale del tema: minúsculas y guiones).
@@ -88,22 +88,19 @@ Las series largas se escriben con un pequeño programa en `palitos/_series/` (po
 `python palitos/_series/tecnologia.py`), que genera los `guion3d.json`. `--solo 0,3` graba solo esas escenas
 para probar.
 
-## 3. Ver los vídeos antes de subir nada: la app «Cine»
+## 3. Ver los vídeos: web → YouTube → «Contenido»
 
-Interfaz al estilo Apple con los vídeos ordenados en **carpetas** (Curiosidades, Ciencia, Espacio,
-Animales, Misterio, Terror, Historia). Cada vídeo abre una hoja con el reproductor, la descripción,
-las fuentes y botones para descargar y copiar el título o la descripción.
-
-- **En tu web** (Render): panel → «Tus apps» → **🍿 Cine** (`/p/8300/`, privada con tu contraseña).
-  Para que un vídeo aparezca ahí, publícalo en la rama `videos` de GitHub:
+En la web (`/youtube`, con tu contraseña) está el **Studio**: los vídeos publicados, programados y en cola, y la
+pestaña **Listas**, con las mismas listas de reproducción que tiene el canal (Curiosidades, Ciencia, Terror…, una por
+serie y «Shorts ⚡»), como carpetas. Lo ya subido se reproduce desde YouTube; lo que está en cola, desde GitHub.
+Para que un vídeo nuevo entre en la cola:
 
 ```
-python publicar.py --tema "Los pulpos tienen tres corazones"
+python publicar.py --tema "Los pulpos tienen tres corazones" --franja manana
 ```
 
-  (`python publicar.py` sin nada publica todos; `--quitar "tema"` lo quita de la app.) Esto **no** sube
-  nada a YouTube: solo lo guarda en tu repositorio para revisarlo desde el móvil.
-- **En tu ordenador**: `python cine.py` y abre http://localhost:8300 (lee la carpeta `output/`).
+(`python publicar.py` sin nada publica todos; `--quitar "tema"` lo quita.) Esto **no** sube nada a YouTube por sí
+solo: lo sube GitHub Actions a su hora, y en cuanto YouTube lo tiene se borra el MP4 de GitHub.
 
 La carpeta de cada vídeo se elige con `"carpeta"` en `palitos/<tema>/info.json`
 (`curiosidades`, `ciencia`, `espacio`, `animales`, `misterio`, `terror` o `historia`; cualquier otro

@@ -22,10 +22,11 @@
   x≈250 y x≈1000 para que el recorte vertical salga grande), `storyboard_largo.json` (~10 escenas, 1-2 min) en
   formato Sticklore (`youtube/sticklore/`) e `info.json` (gancho con *palabra* resaltada, titulo, descripcion,
   fuentes); validar con `python sticklore/scripts/render.py check`, generar y mirar fotogramas.
-- App **Cine** (`youtube/cine.py` + `cine.html`, estilo Apple, por carpetas): en Render la arranca `cine_lanzador.py`
-  en el puerto 8300 (fila 🍿 en «Tus apps», privada por defecto) y lee los vídeos de la rama `videos`; se publican
-  con `python youtube/publicar.py --tema "..."`. `info.json` lleva `"carpeta"` (curiosidades, ciencia, espacio,
-  animales, misterio, terror, historia). Publicar en la rama `videos` NO es subir a YouTube.
+- **Studio** (web → `/youtube`, `youtube_web.py` + `paginas/youtube_studio.html`, estilo Apple): cifras, gráfica,
+  franjas, «Contenido» (Todo / **Listas** = las mismas listas del canal, como carpetas / Publicados / Programados /
+  En cola). Lo subido se ve desde YouTube; lo de la cola, desde el MP4 de la rama `videos`. (La app Cine se quitó.)
+  `info.json` lleva `"carpeta"` (curiosidades, ciencia, espacio, animales, misterio, terror, historia, aventura),
+  que decide la lista. Publicar en la rama `videos` (`publicar.py`) NO es subir a YouTube: lo sube Actions.
 - Formato **serie** (`--formato serie`, `youtube/serie.py`): mini series verticales narradas en 2ª persona (estilo
   «Brote zombi» de TikTok): ficha DÍA/hora, tarjetas problema/regla/lista/dato/edificio/final en
   `palitos/<tema>/extras_serie.json`, subtítulos Anton con `*amarillo*` y `_rojo_`. Serie hecha: «Brote Z»
@@ -35,13 +36,21 @@
   Series hechas: «Niebla» (PS2, 3 capítulos, misterio), «Naufragio» (vector plano, 5 episodios, aventura) y
   «Tecnología por dentro» (3D explicativo, 10 vídeos de ~2 min, ciencia). Revisar siempre fotogramas: en vertical la
   cámara debe ir lejos (el campo horizontal es estrecho).
-- **YouTube automático** (pedido por el usuario): 3 vídeos al día (🌅 9:00 short de curiosidad, ☀️ 14:00 episodio de
-  serie, 🌙 21:00 explicativo). `cola.json` y `publicados.json` viven en la rama `videos`. GitHub Actions
-  (`.github/workflows/youtube.yml` + `youtube/subir.py`) programa con `publishAt` lo de hoy y mañana, marca
-  `containsSyntheticMedia`, y borra el MP4 de la rama 3 días después de publicarse (compactando la rama).
-  Conexión del canal y pausa: web → `/youtube` (`youtube_web.py`; secretos YT_CLIENT_ID/SECRET/REFRESH_TOKEN en
-  GitHub). La producción diaria la hace una tarea programada de Claude siguiendo `youtube/PRODUCTOR.md`
-  (encola con `publicar.py --tema … --franja …`).
+- **YouTube automático** (pedido por el usuario): **10 vídeos al día**: 6 Shorts verticales de 20-50 s y 4 largos
+  horizontales de 2-12 min, en 10 franjas (manana 9:00 S, largo_manana 10:00 L, media_manana 11:00 S,
+  largo_mediodia 12:00 L, mediodia 14:00 S serie, sobremesa 16:00 S, largo_tarde 17:00 L, tarde 19:00 S, noche 21:00
+  L, trasnoche 22:30 S). `cola.json`, `publicados.json`, `estadisticas.json`, `playlists.json`, `tendencias.json` y
+  `referencias.json` viven en la rama `videos`. GitHub Actions (`.github/workflows/youtube.yml` + `youtube/subir.py`,
+  cada 3 h) programa con `publishAt` lo de hoy y mañana, sube la miniatura de diseño (`miniatura.py` →
+  `<vídeo>.mini.jpg`), pone hashtags y descripción, mete cada vídeo en la lista de su carpeta, de su serie y «Shorts ⚡»,
+  marca `containsSyntheticMedia`, guarda estadísticas y tendencias, y **borra el MP4 en cuanto YouTube lo ha
+  procesado** (compactando la rama). Banner y descripción del canal: `youtube/canal/` + `canal.py` (se aplican solos
+  una vez; el logo `canal/logo.png` se sube a mano en YouTube Studio, la API no deja).
+  Conexión del canal y pausa: web → `/youtube` (secretos YT_CLIENT_ID/SECRET/REFRESH_TOKEN en GitHub; el permiso
+  incluye `youtube` para listas y banner). La producción la hace una tarea programada de Claude (3 veces al día)
+  siguiendo `youtube/PRODUCTOR.md`, que primero mira `python youtube/analisis.py` (qué funciona) y `tendencias.json`.
+- Próximamente (el usuario lo pidió para después): subir los mismos vídeos a TikTok e Instagram, y 2 canales de
+  YouTube más.
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,

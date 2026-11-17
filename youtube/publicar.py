@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copia los vídeos generados a la rama «videos» de GitHub para verlos en la app Cine de tu web.
+"""Copia los vídeos generados a la rama «videos» de GitHub para verlos en la web (/youtube → Contenido) y para la cola de YouTube.
 
     python publicar.py                              # todos los vídeos de output/
     python publicar.py --tema "Los pulpos tienen tres corazones"
@@ -35,10 +35,10 @@ def git(*args, cwd, check=True):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Publica los vídeos en la rama «videos» (para la app Cine).")
+    ap = argparse.ArgumentParser(description="Publica los vídeos en la rama «videos» (web y cola de YouTube).")
     ap.add_argument("--tema", help="publicar solo los vídeos de este tema")
     ap.add_argument("--quitar", help="quitar de la app los vídeos de este tema")
-    ap.add_argument("--franja", choices=["manana", "mediodia", "noche"],
+    ap.add_argument("--franja", choices=["manana", "largo_manana", "media_manana", "largo_mediodia", "mediodia", "sobremesa", "largo_tarde", "tarde", "noche", "trasnoche"],
                     help="además, ponerlo al final de la cola de YouTube de esa franja (cola.json)")
     args = ap.parse_args()
 
@@ -54,7 +54,7 @@ def main():
             git("remote", "add", "origin", origen, cwd=tmp)
             (tmp / "README.md").write_text(
                 "# Vídeos para revisar\n\nRama con los vídeos generados por `youtube/generar.py`.\n"
-                "La app **Cine** de la web los muestra por carpetas. No se usa para nada más.\n", encoding="utf-8")
+                "La web (/youtube) los muestra por listas; GitHub Actions los sube a YouTube y borra el MP4.\n", encoding="utf-8")
 
         cambios = []
         if args.quitar:
@@ -73,6 +73,17 @@ def main():
                         continue
                     destino = tmp / formato / f.name
                     destino.parent.mkdir(exist_ok=True)
+                    if f.suffix == ".json" and destino.exists():  # conservar lo que añadió el publicador de YouTube
+                        viejo = json.loads(destino.read_text(encoding="utf-8"))
+                        nuevo = json.loads(f.read_text(encoding="utf-8"))
+                        for k in ("youtube", "youtube_url", "publicar"):
+                            if k in viejo:
+                                nuevo[k] = viejo[k]
+                        texto = json.dumps(nuevo, ensure_ascii=False, indent=1)
+                        if destino.read_text(encoding="utf-8") != texto:
+                            destino.write_text(texto, encoding="utf-8")
+                            cambios.append(f"{formato}/{f.name}")
+                        continue
                     if not destino.exists() or destino.read_bytes() != f.read_bytes():
                         shutil.copy2(f, destino)
                         cambios.append(f"{formato}/{f.name}")
@@ -110,7 +121,7 @@ def main():
             git("pull", "--quiet", "--rebase", "origin", RAMA, cwd=tmp, check=False)
         for c in cambios:
             print("  " + c)
-        print(f"Listo: {len(cambios)} archivos en la rama «{RAMA}». Aparecen en la app Cine en ~1 minuto.")
+        print(f"Listo: {len(cambios)} archivos en la rama «{RAMA}». Aparecen en la web (/youtube) en ~1 minuto.")
 
 
 if __name__ == "__main__":

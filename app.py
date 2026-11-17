@@ -7,7 +7,6 @@ from datetime import datetime, timezone
 from flask import Flask, jsonify, redirect, request, session, url_for
 
 import almacen
-import cine_lanzador
 import comun
 import despertador
 import estudio_lanzador
@@ -27,7 +26,6 @@ app.register_blueprint(youtube_web.bp)
 almacen.arrancar()
 despertador.arrancar()
 estudio_lanzador.arrancar()
-cine_lanzador.arrancar()
 ARRANQUE = datetime.now(timezone.utc)
 TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 
@@ -117,10 +115,6 @@ def panel():
             publico = request.form.get("publico") == "1"
             estudio_lanzador.fijar_publico(publico)
             aviso = f"✅ Estudio Ritmo: ahora es {'público' if publico else 'privado (con contraseña)'}."
-        elif accion == "cine_privado":
-            publico = request.form.get("publico") == "1"
-            cine_lanzador.fijar_publico(publico)
-            aviso = f"✅ Cine: ahora es {'público' if publico else 'privado (con contraseña)'}."
         elif accion == "borrar_app":
             valor = request.form.get("puerto", "")
             if valor.isdigit():
@@ -165,21 +159,10 @@ def panel():
                f"<input type=hidden name=publico value={'1' if est_priv else '0'}>"
                f"<button class='btn sec' title='{'Hacer pública' if est_priv else 'Hacer privada'}'>"
                f"{'🔒' if est_priv else '🔓'}</button></form></div></td></tr>")
-    cp = cine_lanzador.PUERTO
-    cine_priv = cine_lanzador.es_privado()
-    cine = ("<tr><td class=ico>🍿</td><td><b>Cine</b><br>"
-            f"<span class=muted>{'🔒 Privada' if cine_priv else '🌐 Pública'} · puerto {cp} · "
-            "tus vídeos de YouTube por carpetas, antes de subirlos</span></td>"
-            f"<td><div class=acciones-app><a class=btn href='/p/{cp}/' target=_blank>Abrir</a>"
-            f"{copiar(f'{base}/p/{cp}/')}"
-            f"<form method=post><input type=hidden name=accion value=cine_privado>"
-            f"<input type=hidden name=publico value={'1' if cine_priv else '0'}>"
-            f"<button class='btn sec' title='{'Hacer pública' if cine_priv else 'Hacer privada'}'>"
-            f"{'🔒' if cine_priv else '🔓'}</button></form></div></td></tr>")
     yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
-          "<span class=muted>🔒 3 vídeos al día programados solos (mañana, mediodía y noche)</span></td>"
+          "<span class=muted>🔒 10 vídeos al día (6 Shorts + 4 largos), listas, estadísticas y tendencias</span></td>"
           f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
-    filas = videoclips + yt + estudio + cine + "".join(fila(a) for a in proxy.apps())
+    filas = videoclips + yt + estudio + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
@@ -245,8 +228,7 @@ terminal, arráncalo con <code>nohup comando &amp;</code>.</p></div>
 
 def _es_privado(puerto):
     return (puerto in proxy.puertos_privados()
-            or (puerto == estudio_lanzador.PUERTO and estudio_lanzador.es_privado())
-            or (puerto == cine_lanzador.PUERTO and cine_lanzador.es_privado()))
+            or (puerto == estudio_lanzador.PUERTO and estudio_lanzador.es_privado()))
 
 
 @app.route("/p/<int:puerto>", methods=TODOS)

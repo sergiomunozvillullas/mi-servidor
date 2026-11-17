@@ -573,7 +573,7 @@ def escribir_ficha(ruta, tema, formato, info, total):
     ruta.write_text(texto, encoding="utf-8")
 
 
-CARPETAS = ["curiosidades", "ciencia", "espacio", "animales", "misterio", "terror", "historia", "aventura"]
+CARPETAS = ["curiosidades", "ciencia", "espacio", "animales", "misterio", "terror", "historia", "aventura", "videojuegos"]
 
 
 def estilo_de(video, formato):

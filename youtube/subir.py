@@ -33,10 +33,10 @@ HORAS_BORRAR = 24       # como muy tarde, aunque YouTube no haya confirmado el p
 MARGEN_MIN = 40          # no programar nada para dentro de menos de 40 minutos
 MAX_SUBIDAS = 20         # por ejecución (cupo de YouTube: 100 subidas al día)
 LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬", "espacio": "Espacio 🪐", "animales": "Animales 🐙",
-                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭"}
+                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭", "videojuegos": "Videojuegos 🎮"}
 API = "https://www.googleapis.com/youtube/v3"
 CATEGORIA = {"ciencia": "28", "espacio": "28", "animales": "28", "curiosidades": "27", "historia": "27",
-             "misterio": "24", "terror": "24", "aventura": "24"}
+             "misterio": "24", "terror": "24", "aventura": "24", "videojuegos": "20"}
 
 
 # ------------------------------------------------------------------ YouTube
@@ -181,8 +181,13 @@ def programar(rama, simular, ahora_utc):
     hechas = []
     sin_miniaturas = False
     parar = False
+    # Las franjas con menor «prioridad» se suben primero (YouTube limita las subidas diarias del canal);
+    # «desde» / «hasta» (AAAA-MM-DD) limitan las fechas de una franja especial (p. ej. GTA 6).
+    orden = sorted(cola["franjas"], key=lambda f: f.get("prioridad", 5))
     for dia in (ahora.date(), ahora.date() + timedelta(days=1)):
-        for franja in cola["franjas"]:
+        for franja in orden:
+            if not (franja.get("desde", "0000") <= dia.isoformat() <= franja.get("hasta", "9999")):
+                continue
             if len(hechas) >= MAX_SUBIDAS or parar:
                 break
             h, m = map(int, franja["hora"].split(":"))

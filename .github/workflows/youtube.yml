@@ -62,7 +62,7 @@ jobs:
           if [ -z "$YT_REFRESH_TOKEN" ] || [ -f rama-videos/canal_ok ]; then exit 0; fi
           python youtube/canal.py && date -u +%FT%TZ > rama-videos/canal_ok
       - name: Guardar el estado en la rama «videos»
-        if: ${{ inputs.simular != true }}
+        if: ${{ always() && inputs.simular != true }}
         working-directory: rama-videos
         run: |
           git config user.name "youtube-automatico"

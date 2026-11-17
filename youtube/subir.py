@@ -174,6 +174,47 @@ def limpiar(rama, simular, ahora_utc):
     return borrados
 
 
+def estadisticas(rama, ahora_utc):
+    """Lee de YouTube las cifras del canal y de cada vídeo subido y las guarda (con historial) en estadisticas.json."""
+    pub = leer(rama, "publicados.json", [])
+    ids = [p["youtube"] for p in pub if p.get("youtube") not in (None, "SIMULADO")]
+    est = leer(rama, "estadisticas.json", {"canal": {}, "videos": {}, "historial_canal": []})
+    acceso = token()
+    cab = {"Authorization": f"Bearer {acceso}"}
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true", headers=cab, timeout=30)
+    if r.status_code == 200 and r.json().get("items"):
+        c = r.json()["items"][0]
+        st = c.get("statistics", {})
+        est["canal"] = {"titulo": c["snippet"].get("title", ""), "foto": c["snippet"].get("thumbnails", {}).get("default", {}).get("url", ""),
+                        "suscriptores": int(st.get("subscriberCount", 0)), "vistas": int(st.get("viewCount", 0)),
+                        "videos": int(st.get("videoCount", 0)), "ocultos": st.get("hiddenSubscriberCount", False)}
+        hc = est.setdefault("historial_canal", [])
+        punto = {"t": ahora_utc.isoformat(timespec="minutes"), "vistas": est["canal"]["vistas"], "suscriptores": est["canal"]["suscriptores"]}
+        if not hc or hc[-1]["t"][:13] != punto["t"][:13]:
+            hc.append(punto)
+        est["historial_canal"] = hc[-500:]
+    for i in range(0, len(ids), 50):
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos?part=statistics,status,contentDetails&id=" + ",".join(ids[i:i + 50]),
+                         headers=cab, timeout=30)
+        if r.status_code != 200:
+            print("No pude leer estadísticas:", r.status_code, r.text[:200])
+            continue
+        for it in r.json().get("items", []):
+            st, stt = it.get("statistics", {}), it.get("status", {})
+            v = est["videos"].setdefault(it["id"], {"historial": []})
+            v.update(vistas=int(st.get("viewCount", 0)), megusta=int(st.get("likeCount", 0)), comentarios=int(st.get("commentCount", 0)),
+                     privacidad=stt.get("privacyStatus"), publicar=stt.get("publishAt"), estado_subida=stt.get("uploadStatus"),
+                     duracion=it.get("contentDetails", {}).get("duration"))
+            h = v["historial"]
+            punto = {"t": ahora_utc.isoformat(timespec="minutes"), "vistas": v["vistas"], "megusta": v["megusta"]}
+            if not h or h[-1]["t"][:13] != punto["t"][:13]:
+                h.append(punto)
+            v["historial"] = h[-240:]
+    est["actualizado"] = ahora_utc.isoformat(timespec="seconds")
+    guardar(rama, "estadisticas.json", est)
+    print(f"Estadísticas: canal {est['canal'].get('vistas', '?')} vistas · {len(ids)} vídeos")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Programa los vídeos de la cola en YouTube y limpia los publicados.")
     ap.add_argument("--rama", required=True, help="carpeta con la rama «videos»")
@@ -188,6 +229,11 @@ def main():
         hechas = programar(rama, args.simular, ahora)
         print(f"Programados: {len(hechas)}")
     borrados = limpiar(rama, args.simular, ahora)
+    if not args.simular and os.environ.get("YT_REFRESH_TOKEN"):
+        try:
+            estadisticas(rama, ahora)
+        except Exception as e:  # las cifras nunca deben romper la publicación
+            print("Estadísticas no disponibles:", e)
     print(f"MP4 borrados: {len(borrados)}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:

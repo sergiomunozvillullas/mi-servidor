@@ -1,11 +1,10 @@
 name: YouTube automático
 
 # Programa en YouTube los vídeos de la cola (rama «videos») para hoy y mañana a su hora (mañana, mediodía, noche)
-# y borra el MP4 de los publicados hace más de 3 días. Gratis: solo sube archivos ya hechos (2-3 min por ejecución).
+# y borra el MP4 de los publicados hace más de 3 días; guarda las estadísticas del canal. Gratis (~1 min por ejecución).
 on:
   schedule:
-    - cron: "23 6 * * *"    # ~07:23 en Madrid (invierno)
-    - cron: "41 15 * * *"   # ~16:41 en Madrid (invierno)
+    - cron: "23 */3 * * *"   # cada 3 horas: programa lo pendiente y actualiza las estadísticas
   workflow_dispatch:
     inputs:
       simular:

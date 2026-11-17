@@ -81,10 +81,22 @@ def tramo_foto(clip, dur, W, H, carpeta, salida):
 
 
 def tramo_video(clip, dur, W, H, salida):
+    """Un mini vídeo real: el trozo que dura la frase (acelerado si «velocidad» > 1, al revés si «reves»), con un
+    zoom muy lento para que respire. «encuadre: completo» = el plano entero en el centro con fondo desenfocado
+    (para vídeos de poca resolución o muy panorámicos en un Short)."""
     vel = float(clip.get("velocidad", 1))
+    n = max(1, int(round(dur * FPS)))
+    vuelta = ",reverse" if clip.get("reves") else ""
+    if clip.get("encuadre") == "completo":
+        filtro = (f"[0]setpts=PTS/{vel}{vuelta},fps={FPS},split[a][b];"
+                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:4,eq=brightness=-0.32:saturation=0.8[fondo];"
+                  f"[b]scale={W}:-2:flags=lanczos[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO},format=yuv420p")
+        ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.3:.2f}", "-i", clip["url"], "-an", "-filter_complex", filtro,
+               "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
+        return
     recorte = f"crop='min(iw,ih*{W}/{H})':'min(ih,iw*{H}/{W})',scale={W}:{H}:flags=lanczos"
-    ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.2:.2f}", "-i", clip["url"], "-an",
-           "-vf", f"setpts=PTS/{vel},{recorte},{ACABADO},fps={FPS},format=yuv420p", "-t", f"{dur:.3f}",
+    ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.3:.2f}", "-i", clip["url"], "-an",
+           "-vf", f"setpts=PTS/{vel}{vuelta},fps={FPS},{recorte},{ACABADO},format=yuv420p", "-frames:v", n,
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
 
 

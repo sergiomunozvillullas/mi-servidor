@@ -54,7 +54,8 @@ no se pasa). Por eso el reparto diario es:
 - **Hasta el 1 de diciembre**: **2 vídeos de GTA 6 al día** (franjas `gta_1` 13:00 y `gta_2` 20:00) + 8 normales
   (la franja `sobremesa` está apagada y `trasnoche` empieza el 2 de diciembre).
 - **Desde el 2 de diciembre**: **1 vídeo de GTA 6 al día** (`gta_2`, 20:00) + 9 normales. Seguimos con lo de siempre.
-- Las franjas GTA tienen **prioridad 1**: se suben antes que las normales. Cada una admite Short (20-50 s) o largo
+- Las franjas GTA tienen **prioridad 1**: se suben antes que las normales, también las de mañana (`subir.py` las programa
+  primero, así el cupo de ~10 diarias nunca deja un día sin GTA). Mantén siempre **al menos 2 vídeos GTA en cola**. Cada una admite Short (20-50 s) o largo
   (2-5 min): alterna, y mira en `analisis.py` qué funciona mejor.
 - **Ojo con las fechas en el texto**: escribe cada guion para el día en que va a salir (no «sale este jueves» en un
   vídeo que se publica después del lanzamiento).

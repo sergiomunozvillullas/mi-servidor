@@ -220,65 +220,69 @@ def programar(rama, simular, ahora_utc):
         print(f"Ya se han subido {recientes} vídeos en las últimas 24 h (límite {limite}): espero a la siguiente pasada.")
     # Las franjas con menor «prioridad» se suben primero (YouTube limita las subidas diarias del canal);
     # «desde» / «hasta» (AAAA-MM-DD) limitan las fechas de una franja especial (p. ej. GTA 6).
-    orden = sorted(cola["franjas"], key=lambda f: f.get("prioridad", 5))
-    for dia in (ahora.date(), ahora.date() + timedelta(days=1)):
-        for franja in orden:
-            if not (franja.get("desde", "0000") <= dia.isoformat() <= franja.get("hasta", "9999")):
-                continue
-            if len(hechas) >= min(MAX_SUBIDAS, libres) or parar:
+    # Las prioritarias (GTA 6, prioridad 1) van ANTES que todo, también las de mañana: así el cupo diario nunca
+    # se gasta en vídeos normales dejando un día sin GTA. Después, las normales de hoy y de mañana.
+    orden = sorted(cola["franjas"], key=lambda f: (f.get("prioridad", 5), f["hora"]))
+    dias = (ahora.date(), ahora.date() + timedelta(days=1))
+    plan = [(d, f) for f in orden if f.get("prioridad", 5) <= 1 for d in dias]
+    plan += [(d, f) for d in dias for f in orden if f.get("prioridad", 5) > 1]
+    for dia, franja in plan:
+        if not (franja.get("desde", "0000") <= dia.isoformat() <= franja.get("hasta", "9999")):
+            continue
+        if len(hechas) >= min(MAX_SUBIDAS, libres) or parar:
+            break
+        h, m = map(int, franja["hora"].split(":"))
+        cuando = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=zona)
+        if cuando < ahora + timedelta(minutes=MARGEN_MIN) or (franja["id"], dia.isoformat()) in ocupadas:
+            continue
+        ruta = next((r for r in franja["videos"] if r not in ya and (rama / f"{r}.mp4").exists()), None)
+        if not ruta:  # que ninguna franja se quede sin vídeo: se lo presta la franja con más del mismo tipo
+            ruta = prestado(cola, franja, ya, rama)
+            if ruta:
+                print(f"↪ «{franja['id']}» estaba vacía: le presto {ruta}")
+        if not ruta:
+            print(f"⚠ La franja «{franja['id']}» no tiene vídeos listos para el {dia}.")
+            continue
+        meta = leer(rama, f"{ruta}.json", {})
+        cuerpo = cuerpo_youtube(meta, ruta, cuando.astimezone(ZoneInfo("UTC")))
+        print(f"→ {franja['id']} {cuando:%d/%m %H:%M}: {ruta} · «{cuerpo['snippet']['title']}»")
+        mini_hecha = False
+        if simular:
+            vid, estado = "SIMULADO", "private"
+        else:
+            try:
+                res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
+            except Exception as e:
+                print(f"⛔ Paro las subidas de esta pasada: {e}")
+                registrar(rama, "aviso", "YouTube ha puesto tope a las subidas de hoy; lo que falta se sube en la siguiente pasada"
+                          if "uploadLimitExceeded" in str(e) else f"No se pudo subir «{cuerpo['snippet']['title']}»", ruta)
+                if "uploadLimitExceeded" in str(e):
+                    print("   YouTube limita cuántos vídeos sube este canal al día; lo que falte se sube en la siguiente pasada.")
+                parar = True
                 break
-            h, m = map(int, franja["hora"].split(":"))
-            cuando = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=zona)
-            if cuando < ahora + timedelta(minutes=MARGEN_MIN) or (franja["id"], dia.isoformat()) in ocupadas:
-                continue
-            ruta = next((r for r in franja["videos"] if r not in ya and (rama / f"{r}.mp4").exists()), None)
-            if not ruta:  # que ninguna franja se quede sin vídeo: se lo presta la franja con más del mismo tipo
-                ruta = prestado(cola, franja, ya, rama)
-                if ruta:
-                    print(f"↪ «{franja['id']}» estaba vacía: le presto {ruta}")
-            if not ruta:
-                print(f"⚠ La franja «{franja['id']}» no tiene vídeos listos para el {dia}.")
-                continue
-            meta = leer(rama, f"{ruta}.json", {})
-            cuerpo = cuerpo_youtube(meta, ruta, cuando.astimezone(ZoneInfo("UTC")))
-            print(f"→ {franja['id']} {cuando:%d/%m %H:%M}: {ruta} · «{cuerpo['snippet']['title']}»")
-            mini_hecha = False
-            if simular:
-                vid, estado = "SIMULADO", "private"
-            else:
-                try:
-                    res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
-                except Exception as e:
-                    print(f"⛔ Paro las subidas de esta pasada: {e}")
-                    registrar(rama, "aviso", "YouTube ha puesto tope a las subidas de hoy; lo que falta se sube en la siguiente pasada"
-                              if "uploadLimitExceeded" in str(e) else f"No se pudo subir «{cuerpo['snippet']['title']}»", ruta)
-                    if "uploadLimitExceeded" in str(e):
-                        print("   YouTube limita cuántos vídeos sube este canal al día; lo que falte se sube en la siguiente pasada.")
-                    parar = True
-                    break
-                vid, estado = res["id"], res.get("status", {}).get("privacyStatus")
-                mini = rama / f"{ruta}.mini.jpg" if (rama / f"{ruta}.mini.jpg").exists() else rama / f"{ruta}.jpg"
-                if not sin_miniaturas and mini.exists() and (ruta.startswith("largos/") or mini.name.endswith(".mini.jpg")):
-                    ok, info = subir_miniatura(acceso, vid, mini)
-                    print("   miniatura:", "ok" if ok else "no se pudo")
-                    mini_hecha = ok
-                    if not ok and "permissions" in info:
-                        sin_miniaturas = True
-                        print("   ⚠ YouTube no deja poner miniaturas: hay que verificar el canal con el teléfono en youtube.com/verify")
-            reg = {"ruta": ruta, "franja": franja["id"], "youtube": vid, "url": f"https://youtu.be/{vid}",
-                   "publicar_local": cuando.isoformat(), "subido": ahora_utc.isoformat(timespec="seconds"), "estado": estado}
-            if mini_hecha:
-                reg["mini_ok"] = True
-            pub.append(reg)
-            ya.add(ruta)
-            ocupadas.add((franja["id"], dia.isoformat()))
-            meta.update(youtube=vid, youtube_url=reg["url"], publicar=cuando.isoformat())
-            if not simular:
-                guardar(rama, f"{ruta}.json", meta)
-                guardar(rama, "publicados.json", pub)  # apuntado al momento: si algo falla después, no se duplica
-                registrar(rama, "programado", f"«{cuerpo['snippet']['title']}» subido y programado para el {cuando:%d/%m/%Y a las %H:%M}", ruta,
-                          cuando=cuando.isoformat(), url=reg["url"])
-            hechas.append(reg)
+            vid, estado = res["id"], res.get("status", {}).get("privacyStatus")
+            mini = rama / f"{ruta}.mini.jpg" if (rama / f"{ruta}.mini.jpg").exists() else rama / f"{ruta}.jpg"
+            if not sin_miniaturas and mini.exists() and (ruta.startswith("largos/") or mini.name.endswith(".mini.jpg")):
+                ok, info = subir_miniatura(acceso, vid, mini)
+                print("   miniatura:", "ok" if ok else "no se pudo")
+                mini_hecha = ok
+                if not ok and "permissions" in info:
+                    sin_miniaturas = True
+                    print("   ⚠ YouTube no deja poner miniaturas: hay que verificar el canal con el teléfono en youtube.com/verify")
+        reg = {"ruta": ruta, "franja": franja["id"], "youtube": vid, "url": f"https://youtu.be/{vid}",
+               "publicar_local": cuando.isoformat(), "subido": ahora_utc.isoformat(timespec="seconds"), "estado": estado}
+        if mini_hecha:
+            reg["mini_ok"] = True
+        pub.append(reg)
+        ya.add(ruta)
+        ocupadas.add((franja["id"], dia.isoformat()))
+        meta.update(youtube=vid, youtube_url=reg["url"], publicar=cuando.isoformat())
+        if not simular:
+            guardar(rama, f"{ruta}.json", meta)
+            guardar(rama, "publicados.json", pub)  # apuntado al momento: si algo falla después, no se duplica
+            registrar(rama, "programado", f"«{cuerpo['snippet']['title']}» subido y programado para el {cuando:%d/%m/%Y a las %H:%M}", ruta,
+                      cuando=cuando.isoformat(), url=reg["url"])
+        hechas.append(reg)
     if not simular:
         guardar(rama, "publicados.json", pub)
     return hechas

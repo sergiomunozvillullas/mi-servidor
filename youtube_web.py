@@ -207,7 +207,16 @@ def _datos():
     for a in actividad:
         a["titulo"] = titulos.get(a.get("ruta"), (a.get("ruta") or "").split("/")[-1].replace("-", " "))
     actividad.sort(key=lambda a: a["t"], reverse=True)
-    return {"canal": est.get("canal", {}), "actividad": actividad[:150], "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
+    # top de vídeos que mejor funcionan: vistas por hora desde que se publicaron
+    top = []
+    for v in videos:
+        if v.get("estado") == "publicado" and v.get("vistas") and v.get("cuando"):
+            horas = max(1.0, (ahora - datetime.fromisoformat(v["cuando"])).total_seconds() / 3600)
+            top.append({"ruta": v["ruta"], "titulo": v["titulo"], "vistas": v["vistas"], "vph": round(v["vistas"] / horas, 1),
+                        "miniatura": v["miniatura"], "formato": v["formato"], "megusta": v.get("megusta")})
+    top.sort(key=lambda x: -x["vph"])
+    return {"canal": est.get("canal", {}), "actividad": actividad[:150], "top": top[:5],
+            "informes": list(reversed(_json_rama("informes.json", [])))[:30], "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"],

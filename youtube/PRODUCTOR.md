@@ -79,6 +79,8 @@ no se pasa). Por eso el reparto diario es:
 
 1. Preparación: `pip install -q -r youtube/requirements.txt` (si no está). Comprueba la voz con una frase corta.
 2. **Mira qué funciona** (antes de decidir temas):
+   - **Último informe diario** (lo escribe el analista a las 00:00, ver `ANALISTA.md`):
+     `git show origin/videos:informes.json` → aplica sus puntos «probar» y «mejorar» en los vídeos de hoy.
    - `python youtube/analisis.py` → ranking de estilo, carpeta, franja, formato y serie por vistas/hora.
    - `git fetch origin videos && git show origin/videos:tendencias.json` → lo más visto hoy en España y los
      Shorts en español que más funcionan esta semana (curiosidades, misterio, terror, ciencia, espacio,

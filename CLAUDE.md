@@ -57,6 +57,10 @@
   colores por estado: morado programado, verde subido, rojo eliminado, gris oculto, azul solo en GitHub.
 - Próximamente (el usuario lo pidió para después): subir los mismos vídeos a TikTok e Instagram, y 2 canales de
   YouTube más.
+- **Informe diario** (pedido por el usuario): tarea programada a las 00:00 (Madrid) que sigue `youtube/ANALISTA.md` y
+  añade a `informes.json` (rama `videos`) un informe breve: funciona, ganchos, mejorar, otros canales, probar. La web lo
+  muestra en blanco y negro y el productor aplica sus «probar». La web también muestra el top de vídeos (vistas/hora),
+  la actividad (3 últimas + hoja con todo) y flechas para mover las franjas en el ordenador.
 - **Música y efectos** (`youtube/ambiente.py`, pedido por el usuario): todo vídeo nuevo sale con música de fondo
   SINTETIZADA aquí (sin copyright; distinta en cada vídeo) según su carpeta: lofi (curiosidades/ciencia/animales/
   historia), espacio, misterio, terror (dron, latidos, viento, stingers, grito lejano), aventura, synthwave

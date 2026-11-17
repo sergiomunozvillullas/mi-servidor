@@ -88,6 +88,51 @@
   /* franjas */
   .franjas { display: flex; gap: 10px; margin: 14px 0 26px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .franjas::-webkit-scrollbar { display: none; }
+  .franjas { scroll-behavior: smooth; }
+  .franjas-caja { position: relative; }
+  .flecha { position: absolute; top: calc(50% - 6px); transform: translateY(-50%); z-index: 3; width: 38px; height: 38px; border-radius: 50%;
+    background: var(--card); color: var(--label); box-shadow: 0 4px 16px rgba(0,0,0,.18), 0 0 0 1px var(--sep); font-size: 22px; line-height: 1;
+    display: none; place-items: center; transition: opacity .25s, transform .2s; }
+  .flecha:hover { transform: translateY(-50%) scale(1.08); }
+  .flecha.izq { left: -16px; } .flecha.der { right: -16px; }
+  .flecha.oculta { opacity: 0; pointer-events: none; }
+  @media (hover: hover) and (pointer: fine) { .flecha { display: grid; } }
+  /* gráfica + top de vídeos */
+  .graf-top { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 22px; }
+  @media (max-width: 860px) { .graf-top { grid-template-columns: 1fr; } }
+  .top-v h3 { margin: 2px 0 10px; font-size: 15px; font-weight: 700; }
+  .top-v .fila-top { display: flex; gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid var(--sep); text-align: left; width: 100%; }
+  .top-v .fila-top:first-of-type { border-top: 0; }
+  .top-v .n { width: 18px; font-weight: 800; color: var(--label3); font-size: 14px; text-align: center; flex: none; }
+  .top-v img { width: 64px; height: 36px; object-fit: cover; border-radius: 6px; background: var(--fill); flex: none; }
+  .top-v .tt { min-width: 0; flex: 1; }
+  .top-v .tt b { display: block; font-size: 13px; font-weight: 600; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .top-v .tt small { font-size: 12px; color: var(--label2); }
+  .top-v .vacio-top { font-size: 13px; color: var(--label2); line-height: 1.4; }
+  /* informe diario: blanco y negro, alto contraste */
+  .informe { background: #0b0b0c; color: #f5f5f7; border-radius: 18px; padding: 20px 22px; margin: 0 0 30px; font-size: 15px; line-height: 1.45;
+    box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+  @media (prefers-color-scheme: dark) { .informe { background: #f5f5f7; color: #0b0b0c; } }
+  .informe .cabi { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; letter-spacing: .08em;
+    font: 700 12px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; text-transform: uppercase; opacity: .7; margin-bottom: 10px; }
+  .informe .res { font-size: 17px; font-weight: 650; line-height: 1.35; margin: 0 0 14px; }
+  .informe .bloques { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px 22px; }
+  .informe h5 { margin: 0 0 6px; font: 800 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .1em; text-transform: uppercase;
+    border-bottom: 1px solid currentColor; padding-bottom: 6px; opacity: .9; }
+  .informe ul { margin: 0; padding-left: 16px; }
+  .informe li { margin: 3px 0; }
+  .fechas-inf { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 14px 0 0; }
+  .fechas-inf button { flex: none; font: 600 12px/1 ui-monospace, Menlo, monospace; padding: 6px 10px; border-radius: 99px; border: 1px solid currentColor; color: inherit; opacity: .55; }
+  .fechas-inf button[aria-pressed="true"] { opacity: 1; background: #f5f5f7; color: #0b0b0c; border-color: #f5f5f7; }
+  @media (prefers-color-scheme: dark) { .fechas-inf button[aria-pressed="true"] { background: #0b0b0c; color: #f5f5f7; border-color: #0b0b0c; } }
+  .ver-todo { display: block; width: 100%; text-align: center; padding: 12px; color: var(--tint); font-size: 15px; font-weight: 500; border-top: 1px solid var(--sep); }
+  /* botón de cerrar abajo, como en iPhone */
+  .cerrar-abajo { position: sticky; bottom: calc(14px + env(safe-area-inset-bottom)); display: block; margin: 18px auto 4px; padding: 11px 34px; border-radius: 99px;
+    background: rgba(120,120,128,.24); -webkit-backdrop-filter: blur(16px) saturate(1.6); backdrop-filter: blur(16px) saturate(1.6);
+    font-size: 16px; font-weight: 600; color: var(--label); box-shadow: 0 6px 20px rgba(0,0,0,.15); z-index: 5; }
+  .cerrar-abajo:active { transform: scale(.96); }
+  .hoja-act { padding: 18px 16px 0; }
+  .hoja-act h3 { margin: 4px 4px 12px; font-size: 22px; }
   .franja { flex: 1 0 200px; background: var(--card); border-radius: 16px; padding: 12px 14px; box-shadow: var(--sombra); display: flex; align-items: center; gap: 12px;
     animation: subir .6s .2s cubic-bezier(.2,.8,.2,1) both; }
   .franja .em { font-size: 26px; }
@@ -287,16 +332,19 @@
     <div class="cifra" style="animation-delay:.17s"><div class="k">📅 Programados</div><div class="v" data-n="programados">–</div><div class="n" id="n-prox">próximo: –</div></div>
   </section>
 
-  <section class="tarjeta">
-    <h2>Visualizaciones del canal</h2><div class="sub2" id="graf-sub">Se actualiza cada 3 horas</div>
-    <div class="grafica" id="grafica"><div class="vacio"><div><span class="ic">📈</span>Cargando…</div></div></div>
+  <section class="tarjeta graf-top">
+    <div style="min-width:0"><h2>Visualizaciones del canal</h2><div class="sub2" id="graf-sub">Se actualiza cada 3 horas</div>
+    <div class="grafica" id="grafica"><div class="vacio"><div><span class="ic">📈</span>Cargando…</div></div></div></div>
+    <aside class="top-v"><h3>🔥 Lo que mejor funciona</h3><div id="top"><div class="vacio-top">Cargando…</div></div></aside>
   </section>
 
-  <section class="franjas" id="franjas"></section>
+  <div class="franjas-caja"><button class="flecha izq" id="fr-izq" aria-label="Anteriores">‹</button><section class="franjas" id="franjas"></section><button class="flecha der" id="fr-der" aria-label="Siguientes">›</button></div>
 
   <div class="herr"><h2>Actividad</h2></div>
-  <div class="filtros-act" id="filtros-act"></div>
   <section class="actividad" id="actividad"><div class="act"><div class="tx"><div class="d">Cargando…</div></div></div></section>
+
+  <div class="herr"><h2>Informe diario</h2><span class="sub2" style="margin:0">qué funciona y cómo mejorar · cada día a las 00:00</span></div>
+  <section class="informe" id="informe"><div class="cabi"><span>Cargando…</span></div></section>
 
   <div class="herr">
     <h2><button class="volver" id="volver" hidden aria-label="Volver a las listas">‹</button><span id="titulo-lista">Contenido</span></h2>
@@ -436,7 +484,7 @@
         '<svg class="anillo" viewBox="0 0 38 38"><circle class="f" cx="19" cy="19" r="' + r + '"/><circle class="p" cx="19" cy="19" r="' + r + '" stroke-dasharray="' + cir + '" stroke-dashoffset="' + cir + '" data-fin="' + (cir * (1 - frac)) + '"' + (f.en_cola <= 2 ? ' style="stroke:var(--naranja)"' : "") + '/><text x="19" y="19">' + f.en_cola + "</text></svg></div>";
     }).join("");
     requestAnimationFrame(function () { document.querySelectorAll(".anillo .p").forEach(function (p) { p.style.strokeDashoffset = p.dataset.fin; }); });
-    lista(); actividad();
+    lista(); actividad(); topVideos(); informe(); flechas();
     $("leyenda").innerHTML = Object.keys(ESTADOS).map(function (k) { return '<span data-e="' + k + '"><i></i>' + ESTADOS[k] + "</span>"; }).join("");
   }
 
@@ -465,20 +513,54 @@
     return '<span class="puntos-e">' + Object.keys(ESTADOS).filter(function (k) { return n[k]; }).map(function (k) {
       return '<span data-e="' + k + '" title="' + ESTADOS[k] + '"><i></i>' + n[k] + "</span>"; }).join("") + "</span>";
   }
-  function actividad() {
-    var todos = D.actividad || [], tipos = {};
-    todos.forEach(function (a) { tipos[a.tipo] = 1; });
-    $("filtros-act").innerHTML = ["todo"].concat(Object.keys(ACT).filter(function (k) { return tipos[k]; })).map(function (k) {
-      return '<button data-fa="' + k + '" aria-pressed="' + (filtroAct === k) + '">' + (k === "todo" ? "Todo" : ACT[k][1] + " " + ACT[k][2]) + "</button>"; }).join("");
-    var xs = todos.filter(function (a) { return filtroAct === "todo" || a.tipo === filtroAct; });
-    if (!xs.length) { $("actividad").innerHTML = '<div class="act"><div class="tx"><div class="d">Todavía no hay actividad.</div></div></div>'; return; }
-    var ver = actTodo ? xs : xs.slice(0, 10);
-    $("actividad").innerHTML = ver.map(function (a, i) {
+  function filasAct(xs) {
+    return xs.map(function (a, i) {
       var k = ACT[a.tipo] || ["oculto", "•", a.tipo], d = new Date(a.t);
       var cuando = d.toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit", year: "2-digit", timeZone: TZ }) + " · " + d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ });
       return '<div class="act" data-e="' + k[0] + '" style="animation-delay:' + Math.min(i * 0.03, .4) + 's"><span class="ic">' + k[1] + '</span><div class="tx"><b>' + esc(k[2]) + (a.titulo && a.texto.indexOf("«") < 0 ? " · " + esc(a.titulo) : "") +
         '</b><div class="d">' + esc(a.texto) + (a.url ? ' · <a href="' + esc(a.url) + '" target="_blank" rel="noopener">ver</a>' : "") + "</div><time>" + cuando + " · " + relativo(a.t) + "</time></div></div>";
-    }).join("") + (xs.length > 10 ? '<button class="mas" id="mas-act">' + (actTodo ? "Ver menos" : "Ver todo (" + xs.length + ")") + "</button>" : "");
+    }).join("");
+  }
+  function actividad() {
+    var xs = D.actividad || [];
+    if (!xs.length) { $("actividad").innerHTML = '<div class="act"><div class="tx"><div class="d">Todavía no hay actividad.</div></div></div>'; return; }
+    $("actividad").innerHTML = filasAct(xs.slice(0, 3)) + (xs.length > 3 ? '<button class="ver-todo" id="ver-act">Ver toda la actividad (' + xs.length + ")</button>" : "");
+  }
+  function pintarHojaAct() {
+    var todos = D.actividad || [], tipos = {};
+    todos.forEach(function (a) { tipos[a.tipo] = 1; });
+    var xs = todos.filter(function (a) { return filtroAct === "todo" || a.tipo === filtroAct; });
+    $("hoja-c").innerHTML = '<div class="hoja-act"><h3>Actividad</h3><div class="filtros-act" id="filtros-act">' +
+      ["todo"].concat(Object.keys(ACT).filter(function (k) { return tipos[k]; })).map(function (k) {
+        return '<button data-fa="' + k + '" aria-pressed="' + (filtroAct === k) + '">' + (k === "todo" ? "Todo" : ACT[k][1] + " " + ACT[k][2]) + "</button>"; }).join("") +
+      '</div><div class="actividad" style="margin:0">' + (xs.length ? filasAct(xs) : '<div class="act"><div class="tx"><div class="d">Nada de este tipo.</div></div></div>') +
+      '</div><button class="cerrar-abajo" data-cerrar>Cerrar</button></div>';
+  }
+  function abrirActividad() {
+    relojes.forEach(clearInterval); relojes = [];
+    filtroAct = "todo"; pintarHojaAct();
+    var hoja = $("hoja"); hoja.hidden = false; hoja.scrollTop = 0;
+    requestAnimationFrame(function () { hoja.classList.add("abierto"); $("velo").classList.add("abierto"); });
+    document.body.style.overflow = "hidden";
+  }
+  function topVideos() {
+    var t = D.top || [];
+    $("top").innerHTML = t.length ? t.map(function (v, i) {
+      return '<button class="fila-top" data-r="' + esc(v.ruta) + '"><span class="n">' + (i + 1) + '</span><img loading="lazy" alt="" src="' + v.miniatura + '"><span class="tt"><b>' + esc(v.titulo) +
+        "</b><small>" + fmtC.format(v.vistas) + " vistas · " + String(v.vph).replace(".", ",") + "/h</small></span></button>"; }).join("")
+      : '<div class="vacio-top">Cuando haya vídeos publicados con visitas, aquí verás los que mejor funcionan (vistas por hora desde que salieron).</div>';
+  }
+  var informeSel = 0;
+  function informe() {
+    var xs = D.informes || [], el = $("informe");
+    if (!xs.length) { el.innerHTML = '<div class="cabi"><span>Informe diario</span><span>00:00</span></div><p class="res">El primer informe llega esta noche a las 00:00: qué funciona en el canal y en otros canales, qué gancho engancha más y qué mejorar.</p>'; return; }
+    var r = xs[Math.min(informeSel, xs.length - 1)];
+    var bloque = function (titulo, items) { return items && items.length ? "<div><h5>" + titulo + "</h5><ul>" + items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" : ""; };
+    el.innerHTML = '<div class="cabi"><span>Informe · ' + esc(new Date(r.fecha + "T12:00:00").toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" })) + "</span><span>00:00</span></div>" +
+      (r.resumen ? '<p class="res">' + esc(r.resumen) + "</p>" : "") + '<div class="bloques">' + bloque("✓ Funciona", r.funciona) + bloque("⚡ Ganchos que enganchan", r.ganchos) +
+      bloque("↗ Mejorar", r.mejorar) + bloque("👀 Visto en otros canales", r.otros_canales) + bloque("→ Mañana probamos", r.probar) + "</div>" +
+      (xs.length > 1 ? '<div class="fechas-inf">' + xs.map(function (x, k) { return '<button data-inf="' + k + '" aria-pressed="' + (k === informeSel) + '"><span>' +
+        new Date(x.fecha + "T12:00:00").toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit" }) + "</span></button>"; }).join("") + "</div>" : "");
   }
   function carpetas() {
     var cont = $("rejilla"), ls = listasDe();
@@ -535,7 +617,7 @@
     if (v.youtube) h += '<div class="botones"><a class="boton lleno" href="' + esc(v.url) + '" target="_blank" rel="noopener">▶ Ver en YouTube</a><a class="boton" href="https://studio.youtube.com/video/' + esc(v.youtube) + '/edit" target="_blank" rel="noopener">Abrir en YouTube Studio</a></div>';
     if (v.descripcion) h += '<div class="bloque"><h4>Descripción</h4><p>' + esc(v.descripcion) + "</p></div>";
     if (v.fuentes && v.fuentes.length) h += '<div class="bloque"><h4>Fuentes</h4><ul>' + v.fuentes.map(function (f) { var m = f.match(/https?:\/\/\S+/); return "<li>" + (m ? '<a href="' + esc(m[0]) + '" target="_blank" rel="noopener">' + esc(f.replace(m[0], "").replace(/[–-]\s*$/, "").trim() || m[0]) + "</a>" : esc(f)) + "</li>"; }).join("") + "</ul></div>";
-    h += "</div>";
+    h += '</div><button class="cerrar-abajo" data-cerrar>Cerrar</button>';
     $("hoja-c").innerHTML = h;
     var hoja = $("hoja"); hoja.hidden = false; hoja.scrollTop = 0;
     requestAnimationFrame(function () { hoja.classList.add("abierto"); $("velo").classList.add("abierto"); });
@@ -561,8 +643,25 @@
     var c = e.target.closest(".carpeta[data-l]"); if (c) { carpeta = c.dataset.l; lista(); window.scrollTo({ top: $("seg").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); return; }
     var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
   $("volver").addEventListener("click", function () { carpeta = null; lista(); });
-  $("filtros-act").addEventListener("click", function (e) { var b = e.target.closest("[data-fa]"); if (b) { filtroAct = b.dataset.fa; actTodo = false; actividad(); } });
-  $("actividad").addEventListener("click", function (e) { if (e.target.id === "mas-act") { actTodo = !actTodo; actividad(); } });
+  $("actividad").addEventListener("click", function (e) { if (e.target.id === "ver-act") abrirActividad(); });
+  $("hoja-c").addEventListener("click", function (e) {
+    if (e.target.closest("[data-cerrar]")) return cerrar();
+    var b = e.target.closest("[data-fa]"); if (b) { filtroAct = b.dataset.fa; pintarHojaAct(); }
+  });
+  $("informe").addEventListener("click", function (e) { var b = e.target.closest("[data-inf]"); if (b) { informeSel = +b.dataset.inf; informe(); } });
+  $("top").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-r]"); if (!b) return;
+    var v = D.videos.filter(function (x) { return x.ruta === b.dataset.r; })[0]; if (v) abrir(v);
+  });
+  function flechas() {
+    var f = $("franjas");
+    $("fr-izq").classList.toggle("oculta", f.scrollLeft < 8);
+    $("fr-der").classList.toggle("oculta", f.scrollLeft + f.clientWidth >= f.scrollWidth - 8);
+  }
+  $("fr-izq").addEventListener("click", function () { $("franjas").scrollBy({ left: -$("franjas").clientWidth * 0.8 }); });
+  $("fr-der").addEventListener("click", function () { $("franjas").scrollBy({ left: $("franjas").clientWidth * 0.8 }); });
+  $("franjas").addEventListener("scroll", flechas, { passive: true });
+  window.addEventListener("resize", flechas);
 
   // ---------- control segmentado con pulgar deslizante
   var botones = Array.prototype.slice.call(document.querySelectorAll("#seg button"));

@@ -125,7 +125,7 @@ def main():
                 cola_f = tmp / "cola.json"
                 fr = next((f for f in (json.loads(cola_f.read_text(encoding="utf-8"))["franjas"] if cola_f.exists() else []) if ruta in f["videos"]), None)
                 reg.append({"t": ahora, "tipo": "cola", "ruta": ruta,
-                            "texto": f"«{titulo}» renderizado y en cola ({fr.get('nombre', fr['id'])}, {fr['hora']})" if fr else f"«{titulo}» renderizado (solo en GitHub, sin subir)"})
+                            "texto": f"«{titulo}» renderizado y en cola ({fr.get('nombre', fr['id'])}" + ("" if fr["hora"] in fr.get("nombre", "") else f", {fr['hora']}") + ")" if fr else f"«{titulo}» renderizado (solo en GitHub, sin subir)"})
             if args.quitar:
                 reg.append({"t": ahora, "tipo": "borrado", "ruta": None, "texto": f"Quitado de GitHub: {args.quitar}"})
             reg_f.write_text(json.dumps(reg[-600:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

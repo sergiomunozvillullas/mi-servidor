@@ -12,8 +12,13 @@ from pathlib import Path
 FUENTE = (Path(__file__).resolve().parent / "fuentes" / "Inter-ExtraBold.otf").as_posix()
 
 
-def color(intensidad=1.0):
-    """Color de película: contraste suave, menos saturación, sombras azuladas y luces cálidas (teal & orange)."""
+def color(intensidad=1.0, tono="pelicula"):
+    """Color de película: contraste suave, menos saturación, sombras azuladas y luces cálidas (teal & orange).
+    tono="neon": noche de neón como la cinemática de Lucía (más oscuro, negros profundos, magenta y azul)."""
+    if tono == "neon":
+        return ("eq=contrast=1.15:saturation=1.1:brightness=-0.01:gamma=1.0,"
+                "colorbalance=rs=0.04:gs=-0.06:bs=0.10:rm=0.05:gm=-0.05:bm=0.06:rh=0.02:gh=-0.03:bh=0.04,"
+                "vignette=PI/3.6")
     k = intensidad
     return (f"eq=contrast={1 + 0.12 * k:.3f}:saturation={1 - 0.16 * k:.3f}:gamma=0.97,"
             f"colorbalance=rs={-0.05 * k:.3f}:gs={-0.01 * k:.3f}:bs={0.07 * k:.3f}:rh={0.07 * k:.3f}:gh={0.02 * k:.3f}:bh={-0.06 * k:.3f},"

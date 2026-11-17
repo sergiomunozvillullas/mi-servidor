@@ -8,6 +8,7 @@ Guion en palitos/<slug>/guion_real.json:
  "formato": "vertical" | "horizontal",
  "creditos": "Imágenes: NASA (dominio público)",
  "cine": true,                      (por defecto: bandas negras, color de película, grano; false = colores vivos)
+ "tono": "neon",                   (opcional: noche de neón oscura magenta/azul, estilo cinemática de GTA; por defecto "pelicula")
  "titulo": "La Tierra",             (opcional: título pequeño con letras separadas al empezar, como en los de cine)
  "escenas": [
    {"texto": "Si vivieras aquí, verías salir el sol *16 veces al día*.",
@@ -131,7 +132,7 @@ def generar(tema):
     vertical = guion.get("formato", "vertical") == "vertical"
     global ACABADO
     de_cine = guion.get("cine", True)
-    ACABADO = cine.color() if de_cine else ACABADO_VIVO
+    ACABADO = cine.color(tono=guion.get("tono", "pelicula")) if de_cine else ACABADO_VIVO
     W, H = (1080, 1920) if vertical else (1920, 1080)
     formato = "short" if vertical else "largo"
     final = G.SALIDA / G.FORMATOS[formato]["carpeta"] / f"{G.slug(tema)}.mp4"

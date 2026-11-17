@@ -180,14 +180,34 @@ def _datos():
              "episodio": meta.get("episodio")}
         if p:
             s = est.get("videos", {}).get(p["youtube"], {})
-            publicado = datetime.fromisoformat(p["publicar_local"]) <= ahora
-            v.update(estado="publicado" if publicado else "programado", cuando=p["publicar_local"], youtube=p["youtube"], url=p["url"],
+            cuando_pub = datetime.fromisoformat(p["publicar_local"])
+            publicado = cuando_pub <= ahora
+            if s.get("eliminado"):
+                estado = "eliminado"
+            elif not publicado:
+                estado = "programado"
+            elif s.get("privacidad") == "unlisted" or (s.get("privacidad") == "private" and ahora - cuando_pub > timedelta(hours=6)):
+                estado = "oculto"   # ya debería verse, pero en YouTube está oculto o privado
+            else:
+                estado = "publicado"
+            v.update(estado=estado, cuando=p["publicar_local"], youtube=p["youtube"], url=p["url"],
                      vistas=s.get("vistas"), megusta=s.get("megusta"), comentarios=s.get("comentarios"),
                      privacidad=s.get("privacidad"), historial=s.get("historial", []), en_github=not p.get("borrado"))
         else:
             v.update(estado="cola", cuando=estimado.get(ruta), en_github=True)
         videos.append(v)
-    return {"canal": est.get("canal", {}), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
+    # actividad: lo que apuntan subir.py y publicar.py + cuándo se ha hecho público cada vídeo
+    titulos = {r: (metas[r].get("titulo") or r.split("/")[-1]) for r in rutas}
+    actividad = [dict(a) for a in _json_rama("registro.json", [])]
+    ya_pub = {a.get("ruta") for a in actividad if a.get("tipo") == "publicado"}
+    for p in pub:
+        c = datetime.fromisoformat(p["publicar_local"])
+        if c <= ahora and p["ruta"] not in ya_pub:
+            actividad.append({"t": c.isoformat(), "tipo": "publicado", "ruta": p["ruta"], "texto": "Publicado en YouTube", "url": p.get("url")})
+    for a in actividad:
+        a["titulo"] = titulos.get(a.get("ruta"), (a.get("ruta") or "").split("/")[-1].replace("-", " "))
+    actividad.sort(key=lambda a: a["t"], reverse=True)
+    return {"canal": est.get("canal", {}), "actividad": actividad[:150], "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"],

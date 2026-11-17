@@ -13,6 +13,8 @@
     --tint: #0071e3; --tint2: #0a84ff; --verde: #248a3d; --naranja: #c93400; --rojo: #d70015;
     --bar: rgba(245,245,247,.72); --sombra: 0 1px 1px rgba(0,0,0,.04), 0 8px 28px rgba(0,0,0,.07); --sheet: #ffffff;
     --serie: #0071e3; --serie-fondo: rgba(0,113,227,.14);
+    /* estados de un vídeo */
+    --e-programado: #af52de; --e-publicado: #34c759; --e-eliminado: #ff3b30; --e-oculto: #8e8e93; --e-cola: #0a84ff;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -147,9 +149,41 @@
     -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-variant-numeric: tabular-nums; }
   .chapa.dur { right: 8px; bottom: 8px; }
   .chapa.est { left: 8px; top: 8px; display: inline-flex; align-items: center; gap: 5px; }
-  .chapa.est.programado { background: rgba(0,113,227,.86); }
-  .chapa.est.publicado { background: rgba(36,138,61,.88); }
-  .chapa.est.cola { background: rgba(60,60,67,.72); }
+  .chapa.est.programado { background: var(--e-programado); }
+  .chapa.est.publicado { background: var(--e-publicado); }
+  .chapa.est.eliminado { background: var(--e-eliminado); }
+  .chapa.est.oculto { background: var(--e-oculto); }
+  .chapa.est.cola { background: var(--e-cola); }
+  /* borde de color + sombra según el estado del vídeo */
+  .video[data-e] .mini-v { box-shadow: 0 0 0 3px var(--c), 0 10px 28px var(--c2); }
+  .video[data-e] .mini-v::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.25); }
+  .video[data-e]:hover .mini-v { box-shadow: 0 0 0 3px var(--c), 0 16px 38px var(--c2); }
+  [data-e="programado"] { --c: var(--e-programado); --c2: rgba(175,82,222,.35); }
+  [data-e="publicado"] { --c: var(--e-publicado); --c2: rgba(52,199,89,.32); }
+  [data-e="eliminado"] { --c: var(--e-eliminado); --c2: rgba(255,59,48,.32); }
+  [data-e="oculto"] { --c: var(--e-oculto); --c2: rgba(142,142,147,.32); }
+  [data-e="cola"] { --c: var(--e-cola); --c2: rgba(10,132,255,.3); }
+  .leyenda { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: -4px 0 16px; font-size: 13px; color: var(--label2); }
+  .leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+  .leyenda i, .act .pto { width: 10px; height: 10px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px var(--c2); flex: none; }
+  .puntos-e { display: inline-flex; gap: 8px; margin-left: 6px; }
+  .puntos-e span { display: inline-flex; align-items: center; gap: 3px; }
+  .puntos-e i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  /* actividad */
+  .actividad { background: var(--card); border-radius: 18px; box-shadow: var(--sombra); padding: 6px 0; margin: 0 0 30px; overflow: hidden; }
+  .act { display: flex; gap: 12px; align-items: flex-start; padding: 11px 18px; position: relative; animation: subir .45s cubic-bezier(.2,.8,.2,1) both; }
+  .act + .act::before { content: ""; position: absolute; left: 50px; right: 0; top: 0; height: 1px; background: var(--sep); }
+  .act .pto { margin-top: 6px; }
+  .act .ic { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; flex: none; color: #fff; background: var(--c); font-size: 15px; }
+  .act .tx { flex: 1; min-width: 0; }
+  .act b { display: block; font-size: 15px; font-weight: 600; line-height: 1.3; }
+  .act .d { font-size: 14px; color: var(--label2); line-height: 1.35; }
+  .act time { font-size: 12.5px; color: var(--label3); white-space: nowrap; margin-top: 2px; }
+  .act a { color: var(--tint); text-decoration: none; }
+  .mas { display: block; width: 100%; text-align: center; padding: 12px; color: var(--tint); font-size: 15px; font-weight: 500; border-top: 1px solid var(--sep); }
+  .filtros-act { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; }
+  .filtros-act button { font-size: 13px; padding: 5px 11px; border-radius: 99px; background: var(--fill); color: var(--label); }
+  .filtros-act button[aria-pressed="true"] { background: var(--label); color: var(--bg); }
   .info-v { display: flex; gap: 12px; }
   .info-v .av { width: 36px; height: 36px; border-radius: 50%; flex: none; background: linear-gradient(135deg, #ff375f, #ff9f0a); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 15px; overflow: hidden; }
   .info-v .av img { width: 100%; height: 100%; }
@@ -205,9 +239,8 @@
   .det h3 { margin: 0 0 6px; font-size: 22px; line-height: 1.22; font-weight: 700; }
   .det .meta { color: var(--label2); font-size: 15px; margin-bottom: 14px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
   .pildora { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; font-size: 13px; font-weight: 600; }
-  .pildora.programado { background: rgba(0,113,227,.14); color: var(--tint); }
-  .pildora.publicado { background: rgba(52,199,89,.16); color: var(--verde); }
-  .pildora.cola { background: var(--fill); color: var(--label2); }
+  .pildora.programado, .pildora.publicado, .pildora.eliminado, .pildora.oculto, .pildora.cola { background: var(--c2); color: var(--c); }
+  .heroe[data-e] { box-shadow: 0 0 0 3px var(--c), 0 12px 32px var(--c2); }
   .cuenta { background: linear-gradient(135deg, rgba(0,113,227,.12), rgba(94,92,230,.12)); border-radius: 16px; padding: 16px; margin-bottom: 14px; text-align: center; }
   .cuenta .t { color: var(--label2); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
   .cuenta .reloj { display: flex; justify-content: center; gap: 10px; margin-top: 8px; }
@@ -261,14 +294,19 @@
 
   <section class="franjas" id="franjas"></section>
 
+  <div class="herr"><h2>Actividad</h2></div>
+  <div class="filtros-act" id="filtros-act"></div>
+  <section class="actividad" id="actividad"><div class="act"><div class="tx"><div class="d">Cargando…</div></div></div></section>
+
   <div class="herr">
     <h2><button class="volver" id="volver" hidden aria-label="Volver a las listas">‹</button><span id="titulo-lista">Contenido</span></h2>
     <div class="seg" id="seg" role="group" aria-label="Filtrar">
       <span class="pulgar" id="pulgar"></span>
-      <button data-f="todo" aria-pressed="true">Todo</button><button data-f="listas" aria-pressed="false">Listas</button><button data-f="publicado" aria-pressed="false">Publicados</button>
+      <button data-f="listas" aria-pressed="true">Listas</button><button data-f="todo" aria-pressed="false">Todo</button><button data-f="publicado" aria-pressed="false">Publicados</button>
       <button data-f="programado" aria-pressed="false">Programados</button><button data-f="cola" aria-pressed="false">En cola</button>
     </div>
   </div>
+  <div class="leyenda" id="leyenda"></div>
   <section class="rejilla-v" id="rejilla">
     <div class="video"><div class="mini-v esqueleto"></div><div class="esqueleto" style="height:18px;width:80%"></div></div>
     <div class="video"><div class="mini-v esqueleto"></div><div class="esqueleto" style="height:18px;width:70%"></div></div>
@@ -307,7 +345,11 @@
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
-  var D = null, filtro = "todo", relojes = [], carpeta = null;
+  var D = null, filtro = "listas", relojes = [], carpeta = null, filtroAct = "todo", actTodo = false;
+  var ESTADOS = { publicado: "Subido / público", programado: "Programado", cola: "Solo en GitHub", oculto: "Oculto", eliminado: "Eliminado" };
+  var ACT = { programado: ["programado", "📅", "Programado"], publicado: ["publicado", "✓", "Publicado"], cola: ["cola", "🎬", "Renderizado"],
+              borrado: ["eliminado", "🗑", "Borrado"], eliminado: ["eliminado", "✕", "Eliminado"], oculto: ["oculto", "👁", "Oculto"],
+              miniatura: ["publicado", "🖼", "Miniatura"], lista: ["cola", "📁", "Lista"], aviso: ["oculto", "⚠", "Aviso"] };
   var fmtN = new Intl.NumberFormat("es-ES"), fmtC = new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 });
   var rtf = new Intl.RelativeTimeFormat("es", { numeric: "auto" });
   var TZ = "Europe/Madrid";  // las horas siempre en hora de España
@@ -394,17 +436,22 @@
         '<svg class="anillo" viewBox="0 0 38 38"><circle class="f" cx="19" cy="19" r="' + r + '"/><circle class="p" cx="19" cy="19" r="' + r + '" stroke-dasharray="' + cir + '" stroke-dashoffset="' + cir + '" data-fin="' + (cir * (1 - frac)) + '"' + (f.en_cola <= 2 ? ' style="stroke:var(--naranja)"' : "") + '/><text x="19" y="19">' + f.en_cola + "</text></svg></div>";
     }).join("");
     requestAnimationFrame(function () { document.querySelectorAll(".anillo .p").forEach(function (p) { p.style.strokeDashoffset = p.dataset.fin; }); });
-    lista();
+    lista(); actividad();
+    $("leyenda").innerHTML = Object.keys(ESTADOS).map(function (k) { return '<span data-e="' + k + '"><i></i>' + ESTADOS[k] + "</span>"; }).join("");
   }
 
   function etiquetaEstado(v) {
     if (v.estado === "publicado") return ["publicado", "✓ Publicado"];
     if (v.estado === "programado") return ["programado", "📅 Programado"];
-    return ["cola", "⏳ En cola"];
+    if (v.estado === "eliminado") return ["eliminado", "✕ Eliminado"];
+    if (v.estado === "oculto") return ["oculto", "👁 Oculto"];
+    return ["cola", "☁︎ Solo en GitHub"];
   }
   function lineaMeta(v) {
     if (v.estado === "publicado") return (v.vistas != null ? fmtC.format(v.vistas) + " visualizaciones · " : "") + relativo(v.cuando);
     if (v.estado === "programado") return "Se publica " + fecha(v.cuando);
+    if (v.estado === "eliminado") return "Ya no está en YouTube";
+    if (v.estado === "oculto") return "Oculto en YouTube · " + relativo(v.cuando);
     return v.cuando ? "Saldría " + fecha(v.cuando) + " · " + (v.franja || "") : "En cola";
   }
 
@@ -412,6 +459,26 @@
     var orden = (D.carpetas || []).slice(), res = {};
     D.videos.forEach(function (v) { (v.listas || []).forEach(function (n) { (res[n] = res[n] || []).push(v); if (orden.indexOf(n) < 0) orden.push(n); }); });
     return orden.filter(function (n) { return res[n]; }).map(function (n) { return { nombre: n, videos: res[n] }; });
+  }
+  function puntosEstado(vs) {
+    var n = {}; vs.forEach(function (v) { n[v.estado] = (n[v.estado] || 0) + 1; });
+    return '<span class="puntos-e">' + Object.keys(ESTADOS).filter(function (k) { return n[k]; }).map(function (k) {
+      return '<span data-e="' + k + '" title="' + ESTADOS[k] + '"><i></i>' + n[k] + "</span>"; }).join("") + "</span>";
+  }
+  function actividad() {
+    var todos = D.actividad || [], tipos = {};
+    todos.forEach(function (a) { tipos[a.tipo] = 1; });
+    $("filtros-act").innerHTML = ["todo"].concat(Object.keys(ACT).filter(function (k) { return tipos[k]; })).map(function (k) {
+      return '<button data-fa="' + k + '" aria-pressed="' + (filtroAct === k) + '">' + (k === "todo" ? "Todo" : ACT[k][1] + " " + ACT[k][2]) + "</button>"; }).join("");
+    var xs = todos.filter(function (a) { return filtroAct === "todo" || a.tipo === filtroAct; });
+    if (!xs.length) { $("actividad").innerHTML = '<div class="act"><div class="tx"><div class="d">Todavía no hay actividad.</div></div></div>'; return; }
+    var ver = actTodo ? xs : xs.slice(0, 10);
+    $("actividad").innerHTML = ver.map(function (a, i) {
+      var k = ACT[a.tipo] || ["oculto", "•", a.tipo], d = new Date(a.t);
+      var cuando = d.toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit", year: "2-digit", timeZone: TZ }) + " · " + d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ });
+      return '<div class="act" data-e="' + k[0] + '" style="animation-delay:' + Math.min(i * 0.03, .4) + 's"><span class="ic">' + k[1] + '</span><div class="tx"><b>' + esc(k[2]) + (a.titulo && a.texto.indexOf("«") < 0 ? " · " + esc(a.titulo) : "") +
+        '</b><div class="d">' + esc(a.texto) + (a.url ? ' · <a href="' + esc(a.url) + '" target="_blank" rel="noopener">ver</a>' : "") + "</div><time>" + cuando + " · " + relativo(a.t) + "</time></div></div>";
+    }).join("") + (xs.length > 10 ? '<button class="mas" id="mas-act">' + (actTodo ? "Ver menos" : "Ver todo (" + xs.length + ")") + "</button>" : "");
   }
   function carpetas() {
     var cont = $("rejilla"), ls = listasDe();
@@ -421,13 +488,13 @@
       return '<button class="carpeta" data-l="' + esc(l.nombre) + '" style="animation-delay:' + Math.min(i * 0.05, .6) + 's"><div class="pila"><div class="mosaico' + (mi.length < 4 ? " uno" : "") + '">' +
         (mi.length < 4 ? mi.slice(0, 1) : mi).map(function (v) { return '<img loading="lazy" alt="" src="' + v.miniatura + '" onerror="this.style.opacity=0">'; }).join("") +
         '<div class="num">' + l.videos.length + "<small>vídeos</small></div></div></div>" +
-        "<div><b>" + esc(l.nombre) + "</b><small>" + pubs + " publicados · " + (l.videos.length - pubs) + " por salir" + ((D.playlists || {})[l.nombre] ? " · en YouTube" : "") + "</small></div></button>";
+        "<div><b>" + esc(l.nombre) + "</b><small>" + puntosEstado(l.videos) + ((D.playlists || {})[l.nombre] ? " · en YouTube" : "") + "</small></div></button>";
     }).join("");
   }
   function lista() {
     $("volver").hidden = !(filtro === "listas" && carpeta);
     if (filtro === "listas" && !carpeta) { $("titulo-lista").textContent = "Listas"; return carpetas(); }
-    var orden = { programado: 0, cola: 2, publicado: 1 };
+    var orden = { programado: 0, cola: 2, publicado: 1, oculto: 3, eliminado: 4 };
     var enCarpeta = filtro === "listas";
     if (enCarpeta) $("titulo-lista").textContent = carpeta;
     var vids = D.videos.filter(function (v) { return enCarpeta ? (v.listas || []).indexOf(carpeta) >= 0 : (filtro === "todo" || v.estado === filtro); }).sort(function (a, b) {
@@ -441,7 +508,7 @@
     var pl = enCarpeta && (D.playlists || {})[carpeta];
     cont.innerHTML = (enCarpeta ? '<div class="cab-lista">' + vids.length + " vídeos" + (pl ? ' · <a href="https://www.youtube.com/playlist?list=' + esc(pl) + '" target="_blank" rel="noopener">▶ Ver la lista en YouTube</a>' : " · la lista se crea en YouTube al subir el primero") + "</div>" : "") + vids.map(function (v, i) {
       var e = etiquetaEstado(v), vert = v.formato === "short";
-      return '<button class="video" data-i="' + D.videos.indexOf(v) + '" style="animation-delay:' + Math.min(i * 0.04, .6) + 's"><div class="mini-v">' +
+      return '<button class="video" data-e="' + e[0] + '" data-i="' + D.videos.indexOf(v) + '" style="animation-delay:' + Math.min(i * 0.04, .6) + 's"><div class="mini-v">' +
         (vert ? '<div class="fondo" style="background-image:url(' + v.miniatura + ')"></div>' : "") +
         '<img loading="lazy" src="' + v.miniatura + '" alt="" class="' + (vert ? "vertical" : "") + '" onerror="this.style.opacity=0">' +
         '<span class="chapa est ' + e[0] + '">' + e[1] + '</span><span class="chapa dur">' + (vert ? "SHORT" : (duracion(v.duracion) || "VÍDEO")) + "</span></div>" +
@@ -454,10 +521,10 @@
     relojes.forEach(clearInterval); relojes = [];
     var e = etiquetaEstado(v), h = "";
     var publico = v.estado === "publicado" && v.privacidad === "public";
-    h += '<div class="heroe">' + (publico ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '?rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
+    h += '<div class="heroe" data-e="' + e[0] + '">' + (publico ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '?rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
       : v.estado === "cola" ? '<video controls playsinline preload="none" poster="' + v.miniatura + '" src="/youtube/video?ruta=' + encodeURIComponent(v.ruta) + '"></video>'
       : '<img src="' + v.miniatura + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:' + (v.formato === "short" ? "contain" : "cover") + '">') + "</div>";
-    h += '<div class="det"><h3>' + esc(v.titulo) + '</h3><div class="meta"><span class="pildora ' + e[0] + '">' + e[1] + "</span><span>" + (v.formato === "short" ? "Short 9:16" : "Vídeo 16:9") + "</span>" + (v.franja ? "<span>" + esc(v.franja) + "</span>" : "") + "</div>";
+    h += '<div class="det"><h3>' + esc(v.titulo) + '</h3><div class="meta"><span data-e="' + e[0] + '" class="pildora ' + e[0] + '">' + e[1] + "</span><span>" + (v.formato === "short" ? "Short 9:16" : "Vídeo 16:9") + "</span>" + (v.franja ? "<span>" + esc(v.franja) + "</span>" : "") + "</div>";
     if (v.estado === "programado" || v.estado === "cola") {
       h += '<div class="cuenta"><div class="t">' + (v.estado === "programado" ? "Se publica en" : "Saldría aproximadamente en") + '</div><div class="reloj" id="reloj"></div><div class="f">' + (v.cuando ? esc(fecha(v.cuando, true)) : "—") + "</div></div>";
     }
@@ -494,6 +561,8 @@
     var c = e.target.closest(".carpeta[data-l]"); if (c) { carpeta = c.dataset.l; lista(); window.scrollTo({ top: $("seg").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); return; }
     var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
   $("volver").addEventListener("click", function () { carpeta = null; lista(); });
+  $("filtros-act").addEventListener("click", function (e) { var b = e.target.closest("[data-fa]"); if (b) { filtroAct = b.dataset.fa; actTodo = false; actividad(); } });
+  $("actividad").addEventListener("click", function (e) { if (e.target.id === "mas-act") { actTodo = !actTodo; actividad(); } });
 
   // ---------- control segmentado con pulgar deslizante
   var botones = Array.prototype.slice.call(document.querySelectorAll("#seg button"));

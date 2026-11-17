@@ -1,0 +1,23 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Lucía",
+ "escenas": [
+  {"texto": "Ella es la clave de GTA seis: *Lucía Caminos*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "La primera protagonista *mujer* de la saga en la era 3D.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/44555/44555-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "En el primer tráiler la conocimos *en la cárcel*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/6222/6222-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Ahora sale con *Jason*, y juntos van a por un golpe fácil…",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "…que sale *muy mal*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4", "desde": 1}},
+  {"texto": "Y todo pasa de noche, en *Vice City*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/44544/44544-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "¿Lucía o Jason: con quién te quedas? Te leo en los *comentarios*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}}
+ ]
+}

@@ -31,7 +31,9 @@ separadas al empezar, música y efectos. Lo hacen solos `"cine": true` (por defe
 - **GTA 6 → cinemática con vídeo REAL** (lo eligió el dueño; el 3D no parecía GTA): planos reales de Miami (Vice City
   está inspirada en Miami), neones, autopistas de noche, deportivos, sirenas, atracos… de **Mixkit** (gratis, sin clave):
   `python youtube/mixkit.py "miami" "police car" …` → mira `output/revision/mixkit_<busqueda>.jpg` y copia las url al
-  `guion_real.json` (ejemplo: `palitos/gta6-vice-city-existe-de-verdad/`). La voz cuenta datos reales del juego; nunca
+  `guion_real.json` (ejemplo: `palitos/gta6-lucia-la-clave-de-gta-6/`). **Estilo elegido por el dueño: el de la cinemática de Lucía**:
+  `"tono": "neon"`, noche, neón rojo/morado, personaje con chaqueta de cuero, coches y aparcamientos oscuros, cámara
+  lenta (búsquedas que funcionan: «neon car», «woman walking at night», «police car», «miami», «highway night»). La voz cuenta datos reales del juego; nunca
   digas que las imágenes son del juego (descripción: «Imágenes reales de Mixkit: no son del juego ni de Rockstar»).
   Nada de tráilers, capturas, música ni personajes de Rockstar. Mixkit vale también para otros temas (ciudades, gente…).
 

@@ -6,6 +6,8 @@
 //          "explicativo" (3D limpio con sombras suaves, etiquetas y rótulos).
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
+import { Sky } from './Sky.js';
+import { Water } from './Water.js';
 
 const C = JSON.parse(document.getElementById('config').textContent);
 const W = C.W, H = C.H, E = C.estilo;
@@ -14,6 +16,9 @@ const EST = {
   plano: { escala: 1, aa: true, sombras: false, luz: 'basic', seg: 32 },
   explicativo: { escala: 1, aa: true, sombras: true, luz: 'standard', seg: 28 },
 }[E];
+// «realista»: cualquier estilo 3D (no «plano») con cielo físico, agua con reflejos, luz del entorno, niebla y viñeta
+const REAL = !!C.realista && E !== 'plano';
+if (REAL) Object.assign(EST, { escala: 1, aa: true, sombras: true, luz: 'standard', seg: 32 });
 const RAD = Math.PI / 180;
 const lerp = (a, b, u) => a + (b - a) * u;
 const clamp01 = (u) => Math.max(0, Math.min(1, u));
@@ -29,7 +34,8 @@ lienzo.id = 'lienzo';
 lienzo.style.width = W + 'px'; lienzo.style.height = H + 'px';
 document.getElementById('escena').appendChild(lienzo);
 if (EST.sombras) { renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; }
-if (E === 'explicativo') { renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; }
+if (E === 'explicativo' || REAL) { renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = REAL ? 0.62 : 1.05; }
+if (REAL) { document.body.classList.add('real'); renderer.shadowMap.type = THREE.VSMShadowMap; }
 
 // ------------------------------------------------------------------ materiales y piezas
 function mat(color, o = {}) {
@@ -471,18 +477,73 @@ function luces(escena, tipo) {
   if (EST.sombras) { sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048); const sc = sol.shadow.camera; sc.left = sc.bottom = -18; sc.right = sc.top = 18; sc.far = 60; sol.shadow.bias = -0.0004; sol.shadow.radius = 4; }
   escena.add(sol, new THREE.HemisphereLight(L[2], L[3], L[4]));
 }
+
+// ------------------------------------------------------------------ modo realista
+const vivosMundo = [];
+function ruidoTextura(tam, base, var_, rep = 8) {
+  const t = lienzoTextura(tam, tam, (g, w, h) => {
+    const c = new THREE.Color(base); g.fillStyle = '#' + c.getHexString(); g.fillRect(0, 0, w, h);
+    let sem = 7; const rnd = () => ((sem = (sem * 16807) % 2147483647) / 2147483647);
+    for (let i = 0; i < w * h / 6; i++) { const k = (rnd() - 0.5) * var_; g.fillStyle = `rgba(${k > 0 ? 255 : 0},${k > 0 ? 255 : 0},${k > 0 ? 255 : 0},${Math.abs(k)})`; g.fillRect(rnd() * w, rnd() * h, 1 + rnd() * 2, 1 + rnd() * 2); }
+  });
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep); return t;
+}
+function normalesAgua() {
+  const n = 256, d = new Uint8Array(n * n * 4);
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+    const u = x / n * Math.PI * 2, v = y / n * Math.PI * 2;
+    const dx = Math.cos(u * 3 + v) * 0.5 + Math.cos(u * 7 - v * 2) * 0.3 + Math.cos(u * 13 + v * 5) * 0.2;
+    const dy = Math.cos(v * 4 - u) * 0.5 + Math.cos(v * 9 + u * 3) * 0.3 + Math.cos(v * 15 - u * 4) * 0.2;
+    const i = (y * n + x) * 4; d[i] = 128 + dx * 60; d[i + 1] = 128 + dy * 60; d[i + 2] = 255; d[i + 3] = 255;
+  }
+  const t = new THREE.DataTexture(d, n, n); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.needsUpdate = true; return t;
+}
+function cieloReal(escena, sc) {
+  const luz = sc.luz || 'dia', noche = luz === 'noche';
+  const elev = sc.solAltura ?? ({ dia: 38, atardecer: 4, noche: -4, niebla: 20, estudio: 45 }[luz] ?? 30), azim = sc.solAzimut ?? 200;
+  const sky = new Sky(); sky.scale.setScalar(1500);
+  const U = sky.material.uniforms;
+  U.turbidity.value = luz === 'atardecer' ? 6 : luz === 'niebla' ? 14 : 3.5; U.rayleigh.value = luz === 'atardecer' ? 2.6 : 1.6;
+  U.mieCoefficient.value = luz === 'niebla' ? 0.02 : 0.006; U.mieDirectionalG.value = 0.82;
+  const sol = new THREE.Vector3().setFromSphericalCoords(1, (90 - elev) * RAD, azim * RAD); U.sunPosition.value.copy(sol);
+  // luz del entorno (reflejos y relleno) a partir del propio cielo
+  const pm = new THREE.PMREMGenerator(renderer), aux = new THREE.Scene(); aux.add(sky);
+  escena.environment = pm.fromScene(aux, 0.02).texture; pm.dispose(); escena.add(sky);
+  escena.background = null;
+  if (noche) { escena.background = new THREE.Color(sc.cielo || '#070a14'); sky.visible = false; }
+  const color = noche ? '#8aa0d8' : luz === 'atardecer' ? '#ffb070' : '#fff4e6';
+  const d = new THREE.DirectionalLight(color, noche ? 0.35 : luz === 'atardecer' ? 2.4 : luz === 'niebla' ? 0.8 : 3.2);
+  d.position.copy(noche ? new THREE.Vector3(-0.4, 0.8, 0.3) : sol).multiplyScalar(40);
+  d.castShadow = true; d.shadow.mapSize.set(2048, 2048); const c = d.shadow.camera; c.left = c.bottom = -25; c.right = c.top = 25; c.far = 120; d.shadow.bias = -0.0003; d.shadow.radius = 6; d.shadow.blurSamples = 12;
+  escena.add(d, new THREE.HemisphereLight(noche ? '#2a3550' : '#cfe0ff', noche ? '#0a0c12' : '#6a5a48', noche ? 0.25 : 0.35));
+  escena.environmentIntensity = noche ? 0.15 : 0.9;
+  const neb = sc.colorNiebla || (noche ? '#0b0f1c' : luz === 'atardecer' ? '#e8a986' : luz === 'niebla' ? '#b9c2cb' : '#bcd3ea');
+  escena.fog = new THREE.FogExp2(neb, sc.densidadNiebla ?? (luz === 'niebla' ? 0.05 : noche ? 0.018 : 0.006));
+  return sol;
+}
+function aguaReal(escena, sol, sc) {
+  const w = new Water(new THREE.PlaneGeometry(2000, 2000), { textureWidth: 512, textureHeight: 512, waterNormals: normalesAgua(),
+    sunDirection: sol.clone().normalize(), sunColor: 0xffffff, waterColor: new THREE.Color(sc.colorMar || '#0b3d52'), distortionScale: 2.6, fog: true });
+  w.rotation.x = -Math.PI / 2; w.position.y = sc.alturaMar ?? 0.02; escena.add(w);
+  w.material.uniforms.size.value = 6;
+  vivosMundo.push((t) => { w.material.uniforms.time.value = t * 0.6; });
+}
+
 function mundo(escena, sc) {
   const m = sc.mundo || 'vacio', fondo = sc.cielo || ({ ciudad: '#9cc3e6', pueblo: '#9aa4ad', bosque: '#a9c9b0', playa: '#8fd0f0', isla: '#8fd0f0', habitacion: '#e9e3d8',
     estudio: '#eef1f6', espacio: '#05060c', carretera: '#7d8791', vacio: '#eef1f6' })[m] || '#eef1f6';
   escena.background = new THREE.Color(fondo);
   const niebla = sc.niebla ?? ({ pueblo: [4, 30], carretera: [6, 40], bosque: [10, 60] })[m];
   if (niebla) escena.fog = new THREE.Fog(sc.colorNiebla || fondo, niebla[0], niebla[1]);
-  luces(escena, sc.luz || (m === 'espacio' ? 'espacio' : m === 'estudio' || m === 'vacio' ? 'estudio' : 'dia'));
+  vivosMundo.length = 0;
+  const sol = REAL && m !== 'espacio' && m !== 'vacio' && m !== 'estudio' ? cieloReal(escena, sc) : null;
+  if (!sol) luces(escena, sc.luz || (m === 'espacio' ? 'espacio' : m === 'estudio' || m === 'vacio' ? 'estudio' : 'dia'));
   const add = (o, x, y, z, ry = 0) => { o.position.set(x, y, z); o.rotation.y = ry; escena.add(o); return o; };
   if (m === 'estudio' || m === 'vacio') { if (sc.suelo !== false) add(suelo(sc.colorSuelo || sombrear(fondo, 0.96)), 0, 0, 0); }
   if (m === 'ciudad' || m === 'pueblo') {
     add(suelo(sc.colorSuelo || (m === 'pueblo' ? '#5b6168' : '#8d939c')), 0, 0, 0);
-    const calle = new THREE.Mesh(new THREE.PlaneGeometry(200, 6), EST.luz === 'basic' ? new THREE.MeshBasicMaterial({ color: '#4a4f57' }) : new THREE.MeshLambertMaterial({ color: '#3d4148' }));
+    const calle = new THREE.Mesh(new THREE.PlaneGeometry(200, 6), EST.luz === 'basic' ? new THREE.MeshBasicMaterial({ color: '#4a4f57' }) : REAL ? new THREE.MeshStandardMaterial({ color: '#3a3d42', roughness: 0.92, map: ruidoTextura(256, '#ffffff', 0.5, 40) }) : new THREE.MeshLambertMaterial({ color: '#3d4148' }));
+    calle.receiveShadow = EST.sombras;
     calle.rotation.x = -Math.PI / 2; calle.position.y = 0.01; escena.add(calle);
     const pal = m === 'pueblo' ? ['#8f8a80', '#7f8790', '#9a8c7a', '#6f7680'] : ['#c9b79c', '#9fb0c4', '#d8a58c', '#a7b7a0', '#b9a6c9'];
     for (let i = -6; i <= 6; i++) for (const z of [-8, 8]) {
@@ -517,8 +578,9 @@ function mundo(escena, sc) {
       banda(-30, 0.95, -4, sc.colorArena || '#f0d9a8'); banda(0.85, 0.95, -3.9, '#d9f0fb');
     }
   } else if (m === 'playa' || m === 'isla') {
-    add(mar({ color: sc.colorMar }), 0, 0, 0);
-    const arena = malla(new THREE.CylinderGeometry(m === 'isla' ? 9 : 60, m === 'isla' ? 11 : 62, 1, E === 'ps2' ? 10 : 64), sc.colorArena || '#f0d9a8'); arena.position.y = -0.3; arena.scale.z = m === 'isla' ? 0.8 : 0.5; arena.receiveShadow = EST.sombras;
+    if (sol) aguaReal(escena, sol, sc); else add(mar({ color: sc.colorMar }), 0, 0, 0);
+    const arena = malla(new THREE.CylinderGeometry(m === 'isla' ? 9 : 60, m === 'isla' ? 11 : 62, 1, E === 'ps2' ? 10 : 64), sc.colorArena || (sol ? '#d9c39a' : '#f0d9a8'));
+    if (sol) { arena.material.map = ruidoTextura(256, '#ffffff', 0.35, 30); arena.material.roughness = 1; } arena.position.y = -0.3; arena.scale.z = m === 'isla' ? 0.8 : 0.5; arena.receiveShadow = EST.sombras;
     if (m === 'playa') arena.position.z = -26;
     escena.add(arena);
     const palm = m === 'isla' ? [[-4, -2], [3, -3], [5, 1]] : [[-9, -4], [7, -6], [12, -3], [-14, -7]];
@@ -547,7 +609,7 @@ function construir(i) {
   mundo(escena, sc);
   const asp = W / H;
   if (E === 'plano') { const z = sc.camara?.[0]?.zoom || 8; camara = new THREE.OrthographicCamera(-z * asp / 2, z * asp / 2, z / 2, -z / 2, 0.1, 500); }
-  else camara = new THREE.PerspectiveCamera(sc.camara?.[0]?.fov || 40, asp, 0.1, 600);
+  else camara = new THREE.PerspectiveCamera(sc.camara?.[0]?.fov || 40, asp, 0.1, REAL ? 3000 : 600);
   capaEtiquetas.innerHTML = '';
   objetos = (sc.objetos || []).map((o) => {
     const g = (MODELOS[o.tipo] || MODELOS.vacio)(o);
@@ -681,6 +743,7 @@ window.pintar = function (T) {
     it.g.userData.vivo?.(T);
     colocarEtiqueta(it, u, s);
   }
+  for (const f of vivosMundo) f(T);
   renderer.render(escena, camara);
   window.capas?.(T, i, u);
   return i;

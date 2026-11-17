@@ -183,7 +183,7 @@ def generar(tema, solo=None):
                     if not (sc.get("tarjeta", {}).get("tipo") == "portada" and estilo == "explicativo" and sc.get("sinSubtitulos"))]
             centro = 1370 if vertical else H - 92
             serie.crear_ass(subs, W, H, centro, ass, estilo="explicativo" if estilo == "explicativo" else "serie")
-        cfg = {"W": W, "H": H, "estilo": estilo, "insignia": guion.get("insignia", ""), "hud": guion.get("hud", ""),
+        cfg = {"W": W, "H": H, "estilo": estilo, "realista": bool(guion.get("realista")), "insignia": guion.get("insignia", ""), "hud": guion.get("hud", ""),
                "marca": guion.get("marca", ""), "escenas": guion["escenas"]}
         plantilla = (MOTOR / "motor.html").read_text(encoding="utf-8")
         html = tmp / "pagina.html"

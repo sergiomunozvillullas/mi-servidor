@@ -220,7 +220,10 @@ function fogata(o) {
   for (let i = 0; i < 5; i++) { const l = cilindro(0.07, 0.07, 1, '#6b4a2f'); l.rotation.z = Math.PI / 2; l.rotation.y = i * Math.PI / 5; l.position.y = 0.08; g.add(l); }
   const llamas = [];
   for (const [r, h, c] of [[0.38, 1.1, '#ff7a1a'], [0.24, 0.8, '#ffc23a'], [0.12, 0.5, '#fff1a8']]) {
-    const f = malla(new THREE.ConeGeometry(r, h, E === 'ps2' ? 5 : 10), c, { brillo: 1.0, sinSombra: true }); f.position.y = h / 2 + 0.1; g.add(f); llamas.push(f);
+    const f = new THREE.Group();
+    const punta = malla(new THREE.ConeGeometry(r, h * 0.75, E === 'ps2' ? 5 : 16), c, { brillo: 1.0, sinSombra: true }); punta.position.y = h * 0.5; f.add(punta);
+    const gota = malla(new THREE.SphereGeometry(r, E === 'ps2' ? 5 : 16, 12), c, { brillo: 1.0, sinSombra: true }); gota.position.y = h * 0.12; f.add(gota);
+    f.position.y = 0.1; g.add(f); llamas.push(f);
   }
   if (E !== 'plano') { const pl = new THREE.PointLight('#ff9a3a', o.intensidad || 25, 14, 1.5); pl.position.y = 1; g.add(pl); g.userData.luz = pl; }
   g.userData.llamas = llamas;

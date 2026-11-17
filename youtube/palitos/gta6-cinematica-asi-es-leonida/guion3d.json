@@ -1,0 +1,2141 @@
+{
+ "estilo": "explicativo",
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Leonida",
+ "escenas": [
+  {
+   "texto": "Esto es *Leonida*, el estado inspirado en Florida donde transcurre GTA seis.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ffcc33"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      36,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      48,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -20,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      50,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        -10,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -30,
+      26,
+      18
+     ],
+     "mira": [
+      10,
+      0,
+      0
+     ],
+     "fov": 58
+    },
+    {
+     "t": 1,
+     "pos": [
+      -18,
+      20,
+      10
+     ],
+     "mira": [
+      10,
+      0,
+      0
+     ],
+     "fov": 58
+    }
+   ],
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e0"
+  },
+  {
+   "texto": "Su gran ciudad es *Vice City*: neones, playas, autopistas… y mucha policía.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ffcc33"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      36,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      48,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        60,
+        0,
+        0
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -16,
+      0,
+      -1.3
+     ],
+     "color": "#15171c",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "policia": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        -1.3
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -24,
+      0,
+      1.3
+     ],
+     "color": "#15171c",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "policia": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        42,
+        0,
+        1.3
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -26,
+      1.1,
+      3.2
+     ],
+     "mira": [
+      -8,
+      1.0,
+      0
+     ],
+     "fov": 64
+    },
+    {
+     "t": 1,
+     "pos": [
+      14,
+      1.1,
+      3.0
+     ],
+     "mira": [
+      30,
+      1.0,
+      0
+     ],
+     "fov": 64
+    }
+   ],
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e1"
+  },
+  {
+   "texto": "Los protagonistas son *Lucía y Jason*, una pareja que acaba metida en el mundo del crimen.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ffcc33"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      36,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      48,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -30,
+      0,
+      0.6
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        0.6
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -42,
+      0,
+      -0.8
+     ],
+     "color": "#15171c",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "policia": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        30,
+        0,
+        -0.8
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      4,
+      0.45,
+      2.6
+     ],
+     "mira": [
+      -6,
+      0.8,
+      0
+     ],
+     "fov": 70
+    },
+    {
+     "t": 1,
+     "pos": [
+      4,
+      0.5,
+      2.4
+     ],
+     "mira": [
+      10,
+      0.8,
+      0
+     ],
+     "fov": 70
+    }
+   ],
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e2"
+  },
+  {
+   "texto": "Y desde el *diecinueve de noviembre*, ya se puede jugar en PS5 y Xbox Series.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      30,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        -5,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -10,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        36,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      1.6,
+      0.6
+     ],
+     "mira": [
+      14,
+      3.4,
+      0
+     ],
+     "fov": 62
+    },
+    {
+     "t": 1,
+     "pos": [
+      -12,
+      1.8,
+      -0.2
+     ],
+     "mira": [
+      14,
+      3.4,
+      0
+     ],
+     "fov": 62
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "id": "e3"
+  },
+  {
+   "texto": "¿Ya estás recorriendo Leonida? Te leo en los *comentarios*.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -28,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      35,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      -3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      42,
+      0,
+      3.8
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      -3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      49,
+      0,
+      3.8
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      -3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      56,
+      0,
+      3.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      12,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ffcc33"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      24,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#ff3fa4"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      36,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#2ee6ff"
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      48,
+      0,
+      3.3
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 28,
+     "luz": "#b44dff"
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      0
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        60,
+        0,
+        0
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -16,
+      0,
+      -1.3
+     ],
+     "color": "#15171c",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "policia": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        -1.3
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -24,
+      0,
+      1.3
+     ],
+     "color": "#15171c",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "policia": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        42,
+        0,
+        1.3
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -26,
+      1.1,
+      3.2
+     ],
+     "mira": [
+      -8,
+      1.0,
+      0
+     ],
+     "fov": 64
+    },
+    {
+     "t": 1,
+     "pos": [
+      14,
+      1.1,
+      3.0
+     ],
+     "mira": [
+      30,
+      1.0,
+      0
+     ],
+     "fov": 64
+    }
+   ],
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e4"
+  }
+ ]
+}

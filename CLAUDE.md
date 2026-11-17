@@ -61,6 +61,10 @@
   añade a `informes.json` (rama `videos`) un informe breve: funciona, ganchos, mejorar, otros canales, probar. La web lo
   muestra en blanco y negro y el productor aplica sus «probar». La web también muestra el top de vídeos (vistas/hora),
   la actividad (3 últimas + hoja con todo) y flechas para mover las franjas en el ordenador.
+- **Oficina** (arriba del Studio, inspirada en un TikTok del usuario): un bichito pixelado por cada proceso real
+  (Tendencias, Analista, Guionista, Animador, Voz, Músico, Miniaturas, Publicador, Estadísticas). Teclea cuando su
+  tarea está en marcha (productor 01:47/10:47/19:47, Actions cada 3 h a las :23 UTC, informe 00:00) y duerme si
+  espera; cinta con los vídeos en cola. Si se cambian horarios de tareas, actualizar `PRODUCTOR` en el HTML.
 - **Música y efectos** (`youtube/ambiente.py`, pedido por el usuario): todo vídeo nuevo sale con música de fondo
   SINTETIZADA aquí (sin copyright; distinta en cada vídeo) según su carpeta: lofi (curiosidades/ciencia/animales/
   historia), espacio, misterio, terror (dron, latidos, viento, stingers, grito lejano), aventura, synthwave

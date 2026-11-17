@@ -216,7 +216,8 @@ def _datos():
                         "miniatura": v["miniatura"], "formato": v["formato"], "megusta": v.get("megusta")})
     top.sort(key=lambda x: -x["vph"])
     return {"canal": est.get("canal", {}), "actividad": actividad[:150], "top": top[:5],
-            "informes": list(reversed(_json_rama("informes.json", [])))[:30], "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
+            "informes": list(reversed(_json_rama("informes.json", [])))[:30],
+            "tendencias_fecha": (_json_rama("tendencias.json", {}) or {}).get("fecha"), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"],

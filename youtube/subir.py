@@ -167,6 +167,43 @@ def reconciliar(rama, acceso, pub, cola, zona):
     return nuevos
 
 
+def reprogramar(rama, acceso, pub, ahora_utc):
+    """Cambia la fecha de publicación de vídeos ya programados (siguen privados hasta su nueva hora).
+    En publicados.json: "reprogramar": "AAAA-MM-DDTHH:MM:SS+01:00" y, si cambia de franja, "reprogramar_franja"."""
+    cambios = 0
+    for p in pub:
+        nuevo = p.get("reprogramar")
+        if not nuevo or not p.get("youtube"):
+            continue
+        cuando = datetime.fromisoformat(nuevo)
+        actual = datetime.fromisoformat(p["publicar_local"])
+        if actual <= ahora_utc or cuando <= ahora_utc + timedelta(minutes=MARGEN_MIN):
+            print(f"⚠ No reprogramo {p['ruta']}: ya se publicó o la nueva hora está demasiado cerca.")
+            p.pop("reprogramar", None), p.pop("reprogramar_franja", None)
+            cambios += 1
+            continue
+        cuerpo = {"id": p["youtube"], "status": {"privacyStatus": "private",
+                  "publishAt": cuando.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                  "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
+        r = requests.put(f"{API}/videos?part=status", headers={"Authorization": f"Bearer {acceso}", "Content-Type": "application/json"},
+                         data=json.dumps(cuerpo), timeout=30)
+        if r.status_code != 200:
+            print(f"⚠ YouTube no dejó reprogramar {p['ruta']} ({r.status_code}): {r.text[:200]}")
+            continue
+        p["publicar_local"] = cuando.isoformat()
+        if p.get("reprogramar_franja"):
+            p["franja"] = p["reprogramar_franja"]
+        p.pop("reprogramar", None), p.pop("reprogramar_franja", None)
+        meta = leer(rama, f"{p['ruta']}.json", {})
+        if meta:
+            meta["publicar"] = cuando.isoformat()
+            guardar(rama, f"{p['ruta']}.json", meta)
+        print(f"⇢ Reprogramado: {p['ruta']} → {cuando:%d/%m %H:%M}")
+        registrar(rama, "programado", f"Reprogramado para el {cuando:%d/%m/%Y a las %H:%M}", p["ruta"], cuando=cuando.isoformat())
+        cambios += 1
+    return cambios
+
+
 def prestado(cola, franja, ya, rama):
     """Vídeo pendiente de otra franja del mismo tipo (Short/largo, GTA/normal) que tenga al menos 2 en cola.
     Se coge el ÚLTIMO de esa franja, para no quitarle el que le toca a ella."""
@@ -204,6 +241,8 @@ def programar(rama, simular, ahora_utc):
             if reconciliar(rama, acceso, pub, cola, zona):
                 guardar(rama, "publicados.json", pub)
                 ya = {p["ruta"] for p in pub}
+            if reprogramar(rama, acceso, pub, ahora_utc):
+                guardar(rama, "publicados.json", pub)
         except Exception as e:  # sin esto no se arriesga a duplicar: no se sube nada
             print("No pude comprobar los vídeos que ya hay en el canal; no subo nada en esta pasada:", e)
             return []
@@ -226,8 +265,11 @@ def programar(rama, simular, ahora_utc):
     dias = (ahora.date(), ahora.date() + timedelta(days=1))
     plan = [(d, f) for f in orden if f.get("prioridad", 5) <= 1 for d in dias]
     plan += [(d, f) for d in dias for f in orden if f.get("prioridad", 5) > 1]
+    solo_gta = set(cola.get("dias_solo_prioritarias", []))  # días en que solo entran vídeos nuevos de franjas prioritarias
     for dia, franja in plan:
         if not (franja.get("desde", "0000") <= dia.isoformat() <= franja.get("hasta", "9999")):
+            continue
+        if dia.isoformat() in solo_gta and franja.get("prioridad", 5) > 1:
             continue
         if len(hechas) >= min(MAX_SUBIDAS, libres) or parar:
             break

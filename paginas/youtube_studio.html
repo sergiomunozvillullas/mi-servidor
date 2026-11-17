@@ -829,7 +829,7 @@
   var informeSel = 0;
   function informe() {
     var xs = D.informes || [], el = $("informe");
-    if (!xs.length) { el.innerHTML = '<div class="inf"><p class="res">El primer informe llega a las 03:00: qué funciona y qué vamos a hacer hoy.</p></div>'; $("mini-inf").textContent = "a las 00:00"; return; }
+    if (!xs.length) { el.innerHTML = '<div class="inf"><p class="res">El primer informe llega a las 03:00: qué funciona y qué vamos a hacer hoy.</p></div>'; $("mini-inf").textContent = "a las 03:00"; return; }
     var r = xs[Math.min(informeSel, xs.length - 1)], grande = duo === "inf";
     var lis = function (a, n) { return (a || []).slice(0, n).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join(""); };
     var hoyVamos = (r.probar || []).slice(0, 3).map(function (x) { return "<div><b>→</b><span>" + esc(x) + "</span></div>"; }).join("");

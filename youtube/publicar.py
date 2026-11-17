@@ -15,6 +15,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -107,6 +108,23 @@ def main():
             if guion.exists():
                 destino = tmp / "guiones" / s
                 shutil.copytree(guion, destino, dirs_exist_ok=True, ignore=shutil.ignore_patterns("voz", "*_cronometrado.json"))
+        # registro de actividad (lo muestra la web): vídeos renderizados que quedan en GitHub
+        nuevos = [c for c in cambios if c.endswith(".mp4") and not c.startswith("quitado")]
+        if nuevos or args.quitar:
+            reg_f = tmp / "registro.json"
+            reg = json.loads(reg_f.read_text(encoding="utf-8")) if reg_f.exists() else []
+            ahora = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            for c in nuevos:
+                ruta = c[:-4]
+                meta_f = tmp / f"{ruta}.json"
+                titulo = json.loads(meta_f.read_text(encoding="utf-8")).get("titulo", ruta) if meta_f.exists() else ruta
+                cola_f = tmp / "cola.json"
+                fr = next((f for f in (json.loads(cola_f.read_text(encoding="utf-8"))["franjas"] if cola_f.exists() else []) if ruta in f["videos"]), None)
+                reg.append({"t": ahora, "tipo": "cola", "ruta": ruta,
+                            "texto": f"«{titulo}» renderizado y en cola ({fr.get('nombre', fr['id'])}, {fr['hora']})" if fr else f"«{titulo}» renderizado (solo en GitHub, sin subir)"})
+            if args.quitar:
+                reg.append({"t": ahora, "tipo": "borrado", "ruta": None, "texto": f"Quitado de GitHub: {args.quitar}"})
+            reg_f.write_text(json.dumps(reg[-600:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         git("add", "-A", cwd=tmp)
         if not git("status", "--porcelain", cwd=tmp).stdout.strip():
             print("No hay nada nuevo que publicar.")

@@ -87,6 +87,14 @@ def guardar(rama, nombre, datos):
     (rama / nombre).write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def registrar(rama, tipo, texto, ruta=None, **extra):
+    """Apunta un suceso en registro.json (lo muestra la web, en «Actividad»). tipo: programado, publicado, cola,
+    borrado, eliminado, oculto, miniatura, lista, aviso."""
+    reg = leer(rama, "registro.json", [])
+    reg.append({"t": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds"), "tipo": tipo, "texto": texto, "ruta": ruta, **extra})
+    guardar(rama, "registro.json", reg[-600:])
+
+
 def cuerpo_youtube(meta, ruta, cuando_utc):
     corto = ruta.startswith("shorts/")
     titulo = (meta.get("titulo") or meta.get("tema") or ruta.split("/")[-1]).strip()
@@ -154,6 +162,7 @@ def reconciliar(rama, acceso, pub, cola, zona):
             meta.update(youtube=it["id"], youtube_url=reg["url"], publicar=cuando.isoformat())
             guardar(rama, f"{ruta}.json", meta)
             print(f"↺ Ya estaba en el canal (lo apunto): {ruta} → {reg['url']} · {cuando:%d/%m %H:%M}")
+            registrar(rama, "programado", f"«{it['snippet']['title']}» programado para el {cuando:%d/%m/%Y a las %H:%M}", ruta, cuando=cuando.isoformat())
             nuevos += 1
     return nuevos
 
@@ -201,6 +210,7 @@ def programar(rama, simular, ahora_utc):
             meta = leer(rama, f"{ruta}.json", {})
             cuerpo = cuerpo_youtube(meta, ruta, cuando.astimezone(ZoneInfo("UTC")))
             print(f"→ {franja['id']} {cuando:%d/%m %H:%M}: {ruta} · «{cuerpo['snippet']['title']}»")
+            mini_hecha = False
             if simular:
                 vid, estado = "SIMULADO", "private"
             else:
@@ -208,6 +218,8 @@ def programar(rama, simular, ahora_utc):
                     res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
                 except Exception as e:
                     print(f"⛔ Paro las subidas de esta pasada: {e}")
+                    registrar(rama, "aviso", "YouTube ha puesto tope a las subidas de hoy; lo que falta se sube en la siguiente pasada"
+                              if "uploadLimitExceeded" in str(e) else f"No se pudo subir «{cuerpo['snippet']['title']}»", ruta)
                     if "uploadLimitExceeded" in str(e):
                         print("   YouTube limita cuántos vídeos sube este canal al día; lo que falte se sube en la siguiente pasada.")
                     parar = True
@@ -217,11 +229,14 @@ def programar(rama, simular, ahora_utc):
                 if not sin_miniaturas and mini.exists() and (ruta.startswith("largos/") or mini.name.endswith(".mini.jpg")):
                     ok, info = subir_miniatura(acceso, vid, mini)
                     print("   miniatura:", "ok" if ok else "no se pudo")
+                    mini_hecha = ok
                     if not ok and "permissions" in info:
                         sin_miniaturas = True
                         print("   ⚠ YouTube no deja poner miniaturas: hay que verificar el canal con el teléfono en youtube.com/verify")
             reg = {"ruta": ruta, "franja": franja["id"], "youtube": vid, "url": f"https://youtu.be/{vid}",
                    "publicar_local": cuando.isoformat(), "subido": ahora_utc.isoformat(timespec="seconds"), "estado": estado}
+            if mini_hecha:
+                reg["mini_ok"] = True
             pub.append(reg)
             ya.add(ruta)
             ocupadas.add((franja["id"], dia.isoformat()))
@@ -229,6 +244,8 @@ def programar(rama, simular, ahora_utc):
             if not simular:
                 guardar(rama, f"{ruta}.json", meta)
                 guardar(rama, "publicados.json", pub)  # apuntado al momento: si algo falla después, no se duplica
+                registrar(rama, "programado", f"«{cuerpo['snippet']['title']}» subido y programado para el {cuando:%d/%m/%Y a las %H:%M}", ruta,
+                          cuando=cuando.isoformat(), url=reg["url"])
             hechas.append(reg)
     if not simular:
         guardar(rama, "publicados.json", pub)
@@ -251,6 +268,7 @@ def limpiar(rama, simular, ahora_utc):
                 print(f"🗑 {p['ruta']}.mp4 (ya está en YouTube: {p.get('url')})")
                 if not simular:
                     mp4.unlink()
+                    registrar(rama, "borrado", f"MP4 de «{p['ruta'].split('/')[-1]}» borrado de GitHub (ya está en YouTube)", p["ruta"])
                 borrados.append(p["ruta"])
             p["borrado"] = ahora_utc.isoformat(timespec="seconds")
     if not simular:
@@ -295,11 +313,39 @@ def listas(rama, acceso):
                     raise PermissionError(f"{r.status_code} {r.text[:200]}")
             p["listas_ok"] = True
             hechos += 1
+            if destino:
+                nombres = [n for n, i in ids.items() if i in destino]
+                registrar(rama, "lista", f"Añadido a {', '.join(nombres)}", p["ruta"])
     except PermissionError as e:
         print("Listas pendientes (¿falta reconectar YouTube con permiso para gestionar el canal?):", e)
     guardar(rama, "playlists.json", ids)
     guardar(rama, "publicados.json", pub)
     print(f"Listas: {hechos} vídeos colocados")
+
+
+def miniaturas_pendientes(rama, acceso):
+    """Pone la miniatura de diseño a los vídeos que se subieron sin ella (p. ej. antes de verificar el canal)."""
+    pub = leer(rama, "publicados.json", [])
+    hechas = 0
+    for p in pub:
+        if p.get("mini_ok") or p.get("youtube") in (None, "SIMULADO") or p.get("mini_intentos", 0) >= 3:
+            continue
+        mini = rama / f"{p['ruta']}.mini.jpg"
+        if not mini.exists():
+            p["mini_ok"] = True
+            continue
+        ok, info = subir_miniatura(acceso, p["youtube"], mini)
+        if ok:
+            p["mini_ok"] = True
+            hechas += 1
+            registrar(rama, "miniatura", "Miniatura de diseño puesta en YouTube", p["ruta"])
+        elif "permissions" in info:
+            print("Miniaturas: el canal aún no tiene permiso (verificación por teléfono).")
+            break
+        else:
+            p["mini_intentos"] = p.get("mini_intentos", 0) + 1
+    guardar(rama, "publicados.json", pub)
+    print(f"Miniaturas puestas ahora: {hechas}")
 
 
 BUSQUEDAS = ["curiosidades", "datos curiosos", "misterio sin resolver", "historia de terror", "ciencia explicada",
@@ -372,9 +418,22 @@ def estadisticas(rama, ahora_utc):
         if r.status_code != 200:
             print("No pude leer estadísticas:", r.status_code, r.text[:200])
             continue
+        vistos = {it["id"] for it in r.json().get("items", [])}
+        for vid in ids[i:i + 50]:
+            v = est["videos"].setdefault(vid, {"historial": []})
+            if vid not in vistos and not v.get("eliminado"):
+                v["eliminado"] = True
+                ruta = next((p["ruta"] for p in pub if p.get("youtube") == vid), None)
+                registrar(rama, "eliminado", f"El vídeo {vid} ya no está en YouTube (eliminado)", ruta)
         for it in r.json().get("items", []):
             st, stt = it.get("statistics", {}), it.get("status", {})
             v = est["videos"].setdefault(it["id"], {"historial": []})
+            antes = v.get("privacidad")
+            ruta = next((p["ruta"] for p in pub if p.get("youtube") == it["id"]), None)
+            if antes == "public" and stt.get("privacyStatus") in ("private", "unlisted"):
+                registrar(rama, "oculto", f"El vídeo {it['id']} ha pasado a {'privado' if stt.get('privacyStatus') == 'private' else 'oculto'}", ruta)
+            if antes and antes != "public" and stt.get("privacyStatus") == "public":
+                registrar(rama, "publicado", "Ya es público en YouTube", ruta, url=f"https://youtu.be/{it['id']}")
             v.update(vistas=int(st.get("viewCount", 0)), megusta=int(st.get("likeCount", 0)), comentarios=int(st.get("commentCount", 0)),
                      privacidad=stt.get("privacyStatus"), publicar=stt.get("publishAt"), estado_subida=stt.get("uploadStatus"),
                      duracion=it.get("contentDetails", {}).get("duration"))
@@ -389,6 +448,10 @@ def estadisticas(rama, ahora_utc):
         listas(rama, acceso)
     except Exception as e:
         print("Listas no disponibles:", e)
+    try:
+        miniaturas_pendientes(rama, acceso)
+    except Exception as e:
+        print("Miniaturas pendientes no disponibles:", e)
     try:
         tendencias(rama, acceso, ahora_utc)
     except Exception as e:

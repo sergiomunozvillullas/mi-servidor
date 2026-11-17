@@ -8,8 +8,7 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
 - **No leas** archivos grandes ni el repo entero: todo lo necesario lo da `python youtube/tanda.py plan`.
 - Revisa cada vídeo con **una** imagen (`output/revision/<slug>.jpg`, 8 fotogramas), no fotograma a fotograma.
 - 1-2 búsquedas web por tema, no más. Escribe cada guion de una vez (un Write) y la ficha `info.json` de una vez.
-- Prefiere los formatos baratos de escribir y rápidos de grabar: **realista** (≈1 min de grabación) y Sticklore;
-  el 3D tarda ≈6 min por Short y ≈25 por largo.
+- Realista graba en ≈1 min; la cinemática 3D de GTA, ≈10 min por Short (hazla mientras escribes los demás).
 - Nada de PR a `main`: `publicar.py` ya guarda una copia del guion en la rama `videos` (`guiones/`).
 - Resumen final de 3-5 líneas.
 
@@ -22,6 +21,17 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
 3. `python youtube/tanda.py grabar slug1 slug2 …` (graba 2 a la vez, respeta la hora límite, avisa a la web) → mira
    cada `output/revision/<slug>.jpg`; si algo está roto, corrige y graba solo ese.
 4. `python youtube/tanda.py encolar slug1:franja slug2:franja …` (encola y avisa a la web de que has terminado).
+
+## Estilo del canal (desde el 17/11/2026, lo pidió el dueño): REALISTA Y DE CINE, nada de monigotes
+Copia el estilo de sus vídeos de referencia (`referencias_vistas/` en la rama `videos`): bandas negras de cine, color
+de película (contraste, poco saturado), grano, cámara lenta, planos bonitos y tranquilos, un título pequeño con letras
+separadas al empezar, música y efectos. Lo hacen solos `"cine": true` (por defecto en realista) + `"titulo"`.
+- **Vídeos normales → formato realista** (vídeo real de NASA/NOAA). Usa `"velocidad": 0.6-0.8` en planos tranquilos
+  (cámara lenta) y `"fundido": true` en 2-4 cambios clave. Sticklore y monigotes: ya no, salvo que el dueño lo pida.
+- **GTA 6 → cinemáticas 3D originales** (`palitos/_series/gta6_cine.py`: `aereo`, `persecucion`, `pasada`,
+  `atardecer`; ciudad de noche con neones, patrullas con sirenas): la voz cuenta datos reales del juego sobre esos planos.
+  Copia un dict de `VIDEOS`, cambia textos y orden de planos y ejecuta el script. Nada de imágenes, música ni personajes
+  de Rockstar (ni dibujar a Lucía o Jason): solo se habla de ellos.
 
 ## Formatos (elige según el tema de la franja)
 - **Realista** (`guion_real.json`, `realista.py`): solo mini vídeos reales de dominio público. NASA

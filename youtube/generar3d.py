@@ -24,6 +24,7 @@ import time
 from pathlib import Path
 
 import generar as G
+import cine  # noqa: E402
 import serie
 
 MOTOR = G.AQUI / "motor3d"
@@ -104,14 +105,17 @@ def servir(tmp):
     return manejar
 
 
-def grabar(html, W, H, total, voz, ass, destino, tmp):
+def grabar(html, W, H, total, voz, ass, destino, tmp, extra_vf=""):
     from playwright.sync_api import sync_playwright
     n = int(round(total * G.FPS))
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg",
            "-framerate", str(G.FPS), "-i", "-", "-i", str(voz)]
+    vf = [extra_vf] if extra_vf else []
     if ass:
         shutil.copytree(FUENTES, tmp / "fuentes", dirs_exist_ok=True)
-        cmd += ["-vf", "ass=subs.ass:fontsdir=fuentes"]
+        vf.append("ass=subs.ass:fontsdir=fuentes")
+    if vf:
+        cmd += ["-vf", ",".join(vf)]
     cmd += ["-af", "apad", "-ar", "48000", "-t", f"{n / G.FPS:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
             "-pix_fmt", "yuv420p", "-r", str(G.FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(destino)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, cwd=tmp)
@@ -192,7 +196,9 @@ def generar(tema, solo=None):
         (carpeta / "guion3d_cronometrado.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1), encoding="utf-8")
         G.aviso(f"2/3 Grabando 3D {W}x{H} a {G.FPS} fps…")
         parcial = tmp / "video.mp4"
-        grabar(html, W, H, total, voz, ass, parcial, tmp)
+        # «cine»: true → acabado de película (bandas, color, grano, desenfoque de movimiento, título) como las cinemáticas de referencia
+        extra = (cine.color() + "," + cine.final(W, H, guion.get("titulo", ""), movimiento=True)) if guion.get("cine") else ""
+        grabar(html, W, H, total, voz, ass, parcial, tmp, extra)
         G.aviso("3/3 Guardando…")
         shutil.move(str(parcial), final)
     G.escribir_ficha(final.with_suffix(".txt"), tema, formato, info, total)

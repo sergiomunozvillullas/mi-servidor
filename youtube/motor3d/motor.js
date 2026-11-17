@@ -219,6 +219,19 @@ function coche(o) {
     const f = esfera(0.14, '#fff6d0', { brillo: o.faros ? 1.5 : 0.2 }); f.position.set(2.0, 0.85, z); g.add(f);
     if (o.faros && E !== 'plano') { const sl = new THREE.SpotLight('#fff3c4', 60, 30, 0.45, 0.6, 1.3); sl.position.set(2.1, 0.85, z); const tg = new THREE.Object3D(); tg.position.set(12, 0, z); g.add(sl, tg); sl.target = tg; }
   }
+  if (o.policia) {
+    // coche patrulla (original): puertas blancas, barra de luces rojo/azul que parpadea y luz que tiñe el suelo
+    for (const z of [-0.91, 0.91]) { const p = caja(1.6, 0.5, 0.02, '#f2f2f2'); p.position.set(-0.1, 0.75, z); g.add(p); }
+    const roja = caja(0.3, 0.16, 0.6, '#ff2a2a', { brillo: 1.5 }), azul = caja(0.3, 0.16, 0.6, '#2a5bff', { brillo: 1.5 });
+    roja.position.set(-0.2, 1.83, 0.33); azul.position.set(-0.2, 1.83, -0.33); g.add(roja, azul);
+    const lr = E !== 'plano' ? new THREE.PointLight('#ff2a2a', 30, 14, 1.6) : null, la = E !== 'plano' ? new THREE.PointLight('#2a5bff', 30, 14, 1.6) : null;
+    if (lr) { lr.position.set(-0.2, 2.2, 0.6); la.position.set(-0.2, 2.2, -0.6); g.add(lr, la); }
+    g.userData.vivo = (t) => {
+      const on = Math.floor(t * 6) % 2 === 0;
+      roja.visible = on; azul.visible = !on;
+      if (lr) { lr.intensity = on ? 30 : 0; la.intensity = on ? 0 : 30; }
+    };
+  }
   return g;
 }
 function fogata(o) {

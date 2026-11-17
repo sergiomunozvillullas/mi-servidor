@@ -1,0 +1,53 @@
+name: "YouTube: ver vídeos de referencia"
+
+# Claude no puede abrir YouTube desde su servidor: este flujo descarga los vídeos de referencia del dueño, saca
+# fotogramas (hojas de 12), subtítulos y datos, y lo guarda en la rama «videos» (referencias_vistas/<id>/).
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "URLs de YouTube separadas por espacios"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q -U yt-dlp
+      - uses: actions/checkout@v4
+        with:
+          ref: videos
+      - name: Ver
+        env:
+          URLS: ${{ github.event.inputs.urls }}
+        run: |
+          for u in $URLS; do
+            id=$(yt-dlp --get-id "$u" 2>/dev/null || echo "${u##*=}")
+            d=referencias_vistas/$id; mkdir -p "$d"
+            yt-dlp -q --no-warnings --skip-download --write-info-json --write-auto-subs --write-subs --sub-langs "es.*,en" \
+              --sub-format vtt -o "$d/v" "$u" || echo "sin datos $u" > "$d/error.txt"
+            yt-dlp -q --no-warnings -f "bv*[height<=480]+ba/b[height<=480]/b" --merge-output-format mp4 -o "$d/v.mp4" "$u" || echo "sin vídeo $u" >> "$d/error.txt"
+            if [ -f "$d/v.info.json" ]; then
+              python3 -c "import json,sys;i=json.load(open('$d/v.info.json'));json.dump({k:i.get(k) for k in ('title','channel','duration','description','chapters','tags','view_count','like_count','width','height','upload_date')},open('$d/datos.json','w'),ensure_ascii=False,indent=1)"
+              rm "$d/v.info.json"
+            fi
+            if [ -f "$d/v.mp4" ]; then
+              dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$d/v.mp4")
+              n=36; [ "${dur%.*}" -gt 120 ] && n=48
+              ffmpeg -loglevel error -y -i "$d/v.mp4" -vf "fps=$n/$dur,scale=320:-2,drawtext=text='%{pts\:hms}':x=6:y=6:fontsize=18:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x2" "$d/hoja_%02d.jpg"
+              # cortes de plano (para medir el ritmo)
+              ffmpeg -i "$d/v.mp4" -vf "select='gt(scene,0.3)',showinfo" -f null - 2>&1 | grep -o 'pts_time:[0-9.]*' | cut -d: -f2 > "$d/cortes.txt" || true
+              # volumen (para ver si hay música de fondo en los silencios de voz)
+              ffmpeg -i "$d/v.mp4" -af "astats=metadata=1:reset=2,ametadata=print:key=lavfi.astats.Overall.RMS_level" -f null - 2>&1 | grep -o 'RMS_level=[-0-9.inf]*' | cut -d= -f2 | awk 'NR%2==1' | head -120 | tr '\n' ' ' > "$d/volumen_cada_s.txt" || true
+              rm "$d/v.mp4"
+            fi
+          done
+          git config user.name equipo; git config user.email equipo@localhost
+          git add referencias_vistas && git commit -qm "Referencias vistas" || exit 0
+          for i in 1 2 3 4; do git push -q && break; git pull -q --rebase; done

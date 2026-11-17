@@ -26,6 +26,11 @@
   «Brote zombi» de TikTok): ficha DÍA/hora, tarjetas problema/regla/lista/dato/edificio/final en
   `palitos/<tema>/extras_serie.json`, subtítulos Anton con `*amarillo*` y `_rojo_`. Serie hecha: «Brote Z»
   episodios 1-3 (carpeta terror). Historias originales; los consejos de supervivencia, siempre comprobados.
+- **Motor 3D** (`youtube/generar3d.py` + `youtube/motor3d/`, Three.js): estilos `ps2`, `plano` (vector plano) y
+  `explicativo` (3D horizontal). Guiones en `palitos/<tema>/guion3d.json`, generados por `palitos/_series/*.py`.
+  Series hechas: «Niebla» (PS2, 3 capítulos, misterio), «Naufragio» (vector plano, 5 episodios, aventura) y
+  «Tecnología por dentro» (3D explicativo, 10 vídeos de ~2 min, ciencia). Revisar siempre fotogramas: en vertical la
+  cámara debe ir lejos (el campo horizontal es estrecho).
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,

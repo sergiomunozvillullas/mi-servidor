@@ -93,8 +93,11 @@ def _ass_t(s):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def crear_ass(escenas, W, H, centro_y, ruta):
-    """escenas = [{inicio, fin, fichas(alineadas)}]. Trozos de 1-3 palabras que cortan en la puntuación."""
+def crear_ass(escenas, W, H, centro_y, ruta, estilo="serie"):
+    """escenas = [{inicio, fin, fichas(alineadas)}]. Trozos de 1-3 palabras que cortan en la puntuación.
+    estilo «explicativo»: frases de hasta 7 palabras abajo, en Inter ExtraBold (vídeos horizontales)."""
+    expl = estilo == "explicativo"
+    maxp = 7 if expl else 3
     lineas = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}",
         "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
@@ -102,7 +105,8 @@ def crear_ass(escenas, W, H, centro_y, ruta):
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
         "Alignment, MarginL, MarginR, MarginV, Encoding",
-        "Style: Sub,Anton,140,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,7,0,5,40,40,0,1",
+        ("Style: Sub,Inter ExtraBold,62,&H00FFFFFF,&H00FFFFFF,&H00141414,&H64000000,0,0,0,0,100,100,0,0,1,5,2,5,40,40,0,1" if expl else
+         "Style: Sub,Anton,140,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,7,0,5,40,40,0,1"),
         "", "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
@@ -110,7 +114,7 @@ def crear_ass(escenas, W, H, centro_y, ruta):
         trozos, actual = [], []
         for f in esc["fichas"]:
             actual.append(f)
-            if len(actual) == 3 or re.search(r"[,.;:?!…]$", f["texto"]):
+            if len(actual) == maxp or re.search(r"[.;:?!…]$" if expl else r"[,.;:?!…]$", f["texto"]) or (expl and len(actual) >= 4 and f["texto"].endswith(",")):
                 trozos.append(actual)
                 actual = []
         if actual:
@@ -122,7 +126,8 @@ def crear_ass(escenas, W, H, centro_y, ruta):
                 fin = ini + 0.12
             partes = []
             for f in tr:
-                t = f["texto"].upper().replace("{", "").replace("}", "").replace("\\", "")
+                t = f["texto"].replace("{", "").replace("}", "").replace("\\", "")
+                t = t if expl else t.upper()
                 if f["color"] == "amarillo":
                     partes.append("{\\c" + AMARILLO + "}" + t + "{\\c" + BLANCO + "}")
                 elif f["color"] == "rojo":
@@ -130,8 +135,8 @@ def crear_ass(escenas, W, H, centro_y, ruta):
                 else:
                     partes.append(t)
             largo = sum(len(f["texto"]) for f in tr) + len(tr) - 1
-            size = int(min(140, W * 0.9 / max(1, largo) / 0.43))
-            pop = r"\fscx82\fscy82\t(0,90,\fscx100\fscy100)"
+            size = int(min(62, W * 0.86 / max(1, largo) / 0.56)) if expl else int(min(140, W * 0.9 / max(1, largo) / 0.43))
+            pop = r"\fad(60,0)" if expl else r"\fscx82\fscy82\t(0,90,\fscx100\fscy100)"
             texto = "{\\an5\\pos(%d,%d)\\fs%d%s}" % (W // 2, centro_y, size, pop) + " ".join(partes)
             lineas.append(f"Dialogue: 0,{_ass_t(ini)},{_ass_t(fin)},Sub,,0,0,0,,{texto}")
     ruta.write_text("\n".join(lineas) + "\n", encoding="utf-8")

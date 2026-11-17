@@ -37,6 +37,7 @@ CARPETAS = [
     {"id": "misterio", "nombre": "Misterio", "icono": "🕵️", "color": "#8e8e93"},
     {"id": "terror", "nombre": "Terror", "icono": "👻", "color": "#ff375f"},
     {"id": "historia", "nombre": "Historia", "icono": "🏛️", "color": "#bf8a4c"},
+    {"id": "aventura", "nombre": "Aventura", "icono": "🧭", "color": "#64d2ff"},
 ]
 
 REPO = os.environ.get("CINE_REPO", "")

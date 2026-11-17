@@ -1,0 +1,522 @@
+{
+ "estilo": "plano",
+ "insignia": "NAUFRAGIO · EPISODIO 1",
+ "escenas": [
+  {
+   "texto": "Abres los ojos. Arena caliente, olor a sal... y ni rastro del _barco_.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.6,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "tumbado",
+     "anim": [
+      {
+       "t": 0.55,
+       "pose": "sorpresa"
+      }
+     ]
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      1.8,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.9,
+     "color": "#ffd34d",
+     "pos": [
+      2.6,
+      7.5,
+      -30
+     ]
+    },
+    {
+     "tipo": "nube",
+     "pos": [
+      -2,
+      6.5,
+      -25
+     ],
+     "flota": 0.15
+    }
+   ],
+   "dia": "DÍA 1",
+   "hora": "7:10 a. m.",
+   "id": "e0"
+  },
+  {
+   "texto": "Del crucero solo queda una *mochila* que la marea ha dejado a tus pies.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 7.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.9,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "senalar",
+     "rot": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      0.55,
+      0.3
+     ],
+     "color": "#c0392b",
+     "redondo": true,
+     "pos": [
+      0.7,
+      0.2,
+      0.3
+     ],
+     "aparece": "@mochila"
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      2.2,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.9,
+     "color": "#ffd34d",
+     "pos": [
+      2.6,
+      7.5,
+      -30
+     ]
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Primer problema: el _sol_. A mediodía, la arena quema.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "problema",
+    "n": 1,
+    "titulo": "EL SOL",
+    "icono": "☀️"
+   },
+   "hora": "12:30 p. m.",
+   "id": "e2"
+  },
+  {
+   "texto": "Los supervivientes usan la regla del tres: *tres minutos* sin aire, *tres horas* sin refugio con calor o frío extremos, *tres días* sin agua y *tres semanas* sin comida.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "LA REGLA DEL TRES",
+    "color": "azul",
+    "items": [
+     {
+      "texto": "Sin aire",
+      "valor": "3 min",
+      "en": "minutos"
+     },
+     {
+      "texto": "Sin refugio (extremo)",
+      "valor": "3 h",
+      "en": "horas"
+     },
+     {
+      "texto": "Sin agua",
+      "valor": "3 días",
+      "en": "días"
+     },
+     {
+      "texto": "Sin comida",
+      "valor": "3 sem.",
+      "en": "semanas"
+     }
+    ]
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Así que lo primero no es comer. Es la _sombra_.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.6,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "anim": [
+      {
+       "t": 0.1,
+       "pos": [
+        0.9,
+        0.2,
+        -0.6
+       ],
+       "dur": 0.6
+      },
+      {
+       "t": 0.8,
+       "pose": "confiado"
+      }
+     ]
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      1.6,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.9,
+     "color": "#ffd34d",
+     "pos": [
+      2.6,
+      7.5,
+      -30
+     ]
+    }
+   ],
+   "id": "e4"
+  },
+  {
+   "texto": "Regla número *uno*: monta el refugio por encima de la línea de algas y conchas. Hasta ahí sube la _marea_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "regla",
+    "n": 1,
+    "texto": "Monta el refugio por encima de la línea de algas: hasta ahí sube la marea."
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Con ramas y hojas de palmera levantas un techo. No es un hotel, pero da *sombra*.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.2,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "cargar"
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -2.6,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      2.4,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.06,
+     "alto": 2.2,
+     "color": "#8a6a45",
+     "pos": [
+      0.4,
+      0.2,
+      -0.5
+     ],
+     "rot": [
+      0,
+      0,
+      25
+     ],
+     "aparece": 0.15
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.06,
+     "alto": 2.2,
+     "color": "#8a6a45",
+     "pos": [
+      1.6,
+      0.2,
+      -0.5
+     ],
+     "rot": [
+      0,
+      0,
+      -25
+     ],
+     "aparece": 0.3
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.12,
+      1.4
+     ],
+     "color": "#3fa35a",
+     "pos": [
+      1.0,
+      2.1,
+      -0.5
+     ],
+     "apoyado": false,
+     "aparece": "@techo"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.9,
+     "color": "#ffd34d",
+     "pos": [
+      2.6,
+      7.5,
+      -30
+     ]
+    }
+   ],
+   "id": "e6"
+  },
+  {
+   "texto": "Al caer la noche, algo se mueve entre las _palmeras_.",
+   "mundo": "playa",
+   "cielo": "#24305a",
+   "colorMar": "#2f6fa8",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.6,
+      0.9,
+      20
+     ],
+     "mira": [
+      0.6,
+      0.9,
+      0
+     ],
+     "zoom": 7
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.4,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "miedo"
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -2.4,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      1.9,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      2.9,
+      0.2,
+      -3
+     ],
+     "alto": 3.6
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.6,
+     "color": "#f2f2e0",
+     "pos": [
+      -2.2,
+      7.6,
+      -30
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#ffd34d",
+     "pos": [
+      2.3,
+      1.0,
+      -1.2
+     ],
+     "aparece": 0.5
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#ffd34d",
+     "pos": [
+      2.55,
+      1.0,
+      -1.2
+     ],
+     "aparece": 0.5
+    }
+   ],
+   "tinte": "rgba(70,90,170,0.55)",
+   "hora": "9:40 p. m.",
+   "id": "e7"
+  },
+  {
+   "texto": "En el episodio *dos*: ¿quién anda _ahí_?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "EPISODIO 2",
+    "pregunta": "¿QUIÉN ANDA AHÍ?"
+   },
+   "id": "e8"
+  }
+ ]
+}

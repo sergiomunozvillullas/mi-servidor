@@ -66,6 +66,28 @@ signo de puntuación; en las frases, `*palabra*` sale en **amarillo** y `_palabr
 Las tarjetas y la ficha van en `palitos/<tema>/extras_serie.json` (ver `serie.py`).
 La letra Anton está en `fuentes/` (licencia OFL).
 
+## Motor 3D: estilos «PS2», «vector plano» y «3D explicativo»
+
+```
+python generar3d.py --tema "Niebla capitulo 1"
+```
+
+Lee `palitos/<tema>/guion3d.json` y graba con Three.js (librería 3D gratuita, licencia MIT, copiada en
+`motor3d/vendor/`). Cada escena lleva su `texto` (narración, con `*amarillo*` y `_rojo_`), un `mundo` ya montado
+(`carretera`, `pueblo`, `bosque`, `playa`, `estudio`, `espacio`…), `objetos` (personas articuladas con poses,
+coches, palmeras, satélites, chips, ondas, flujos de partículas, texto 3D…), `camara` (posiciones y giros) y,
+si hace falta, una `tarjeta`. Cualquier tiempo puede ser `"@palabra"`: aparece cuando la voz la dice.
+
+| `estilo` | Formato | Cómo se ve |
+|---|---|---|
+| `ps2` | vertical | Poca resolución, polígonos planos, niebla, cuadro de diálogo que se escribe con la voz, pantallas de «CONSEJO» |
+| `plano` | vertical | Ilustración en vector plano por capas, ficha DÍA/hora, tarjetas y subtítulos Anton |
+| `explicativo` | horizontal 1920×1080 | 3D limpio con sombras, etiquetas, secciones, datos y subtítulos abajo |
+
+Las series largas se escriben con un pequeño programa en `palitos/_series/` (por ejemplo
+`python palitos/_series/tecnologia.py`), que genera los `guion3d.json`. `--solo 0,3` graba solo esas escenas
+para probar.
+
 ## 3. Ver los vídeos antes de subir nada: la app «Cine»
 
 Interfaz al estilo Apple con los vídeos ordenados en **carpetas** (Curiosidades, Ciencia, Espacio,

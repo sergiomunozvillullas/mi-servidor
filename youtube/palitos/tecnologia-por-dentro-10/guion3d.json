@@ -1,0 +1,1178 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Dejas el móvil encima de una base y se carga. Sin cables, sin tocar nada. ¿Magia? No: un truco de *mil ochocientos treinta y uno*.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 10",
+    "titulo": "¿Cómo se carga el móvil sin cables?",
+    "subtitulo": "La inducción: un truco de 1831"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "En mil ochocientos treinta y uno, *Michael Faraday* descubrió que al mover un imán dentro de una bobina de cable aparece electricidad. Se llama *inducción*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bobina",
+     "radio": 1,
+     "vueltas": 8,
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "color": "#c97a3a"
+    },
+    {
+     "tipo": "iman",
+     "largo": 2,
+     "pos": [
+      -3,
+      1,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.25,
+       "pos": [
+        0,
+        1,
+        0
+       ],
+       "dur": 0.2
+      },
+      {
+       "t": 0.5,
+       "pos": [
+        -3,
+        1,
+        0
+       ],
+       "dur": 0.2
+      },
+      {
+       "t": 0.75,
+       "pos": [
+        0,
+        1,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.2,
+     "color": "#ffc81f",
+     "brillo": 2,
+     "pos": [
+      2.5,
+      1,
+      0
+     ],
+     "late": [
+      0.5,
+      10
+     ],
+     "aparece": "@electricidad",
+     "etiqueta": "¡Corriente!",
+     "etiquetaClase": "acento"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.2,
+      7
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Faraday"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Faraday era hijo de un herrero y apenas fue a la escuela. Aprendió ciencia leyendo los libros que encuadernaba cuando era aprendiz.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#5a4632",
+     "pantalon": "#2d3446",
+     "pose": "pensar"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.7,
+      0.15
+     ],
+     "color": "#e23b2e",
+     "redondo": true,
+     "pos": [
+      0.35,
+      1.0,
+      0.35
+     ],
+     "apoyado": false
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      4.5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Faraday"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "La base del cargador tiene una *bobina* por la que pasa corriente alterna, que cambia de sentido muchas veces por segundo.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      0,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       1.2,
+       0.3,
+       0
+      ],
+      [
+       0,
+       0.3,
+       1.2
+      ],
+      [
+       -1.2,
+       0.3,
+       0
+      ],
+      [
+       0,
+       0.3,
+       -1.2
+      ],
+      [
+       1.2,
+       0.3,
+       0
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 10,
+     "tam": 0.08,
+     "velocidad": 0.6,
+     "aparece": "@corriente"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3.5,
+      4.5
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "fov": 40,
+     "orbita": 30
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      3.5,
+      4.5
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Dos bobinas"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Su descubrimiento también es la base de los generadores: casi toda la electricidad que llega a tu enchufe se produce por inducción.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bobina",
+     "radio": 1,
+     "vueltas": 8,
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "tipo": "iman",
+     "largo": 1.6,
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "gira": 180
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      6
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Faraday"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "Esa corriente crea un *campo magnético* que también cambia sin parar.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      0,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "color": "#b77cff",
+     "radio": 1.8,
+     "plano": "suelo",
+     "cuantas": 5,
+     "aparece": "@campo"
+    },
+    {
+     "tipo": "toro",
+     "radio": 0.9,
+     "grosor": 0.03,
+     "color": "#b77cff",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "late": [
+      0.25,
+      6
+     ],
+     "aparece": "@magnético"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.5,
+      4.5
+     ],
+     "mira": [
+      0,
+      0.5,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Dos bobinas"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Dentro de tu móvil hay *otra bobina*. El campo que cambia genera corriente en ella... y esa corriente carga la batería.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      0,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.6,
+      0.1,
+      3.1
+     ],
+     "color": "#1d1d1f",
+     "redondo": true,
+     "pos": [
+      0,
+      1.5,
+      0
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "bobina",
+     "radio": 0.6,
+     "pos": [
+      0,
+      1.43,
+      0
+     ],
+     "color": "#d4af37"
+    },
+    {
+     "tipo": "toro",
+     "radio": 0.8,
+     "grosor": 0.03,
+     "color": "#b77cff",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "late": [
+      0.25,
+      6
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.6,
+       1.45,
+       0
+      ],
+      [
+       0,
+       1.45,
+       0.6
+      ],
+      [
+       -0.6,
+       1.45,
+       0
+      ],
+      [
+       0,
+       1.45,
+       -0.6
+      ],
+      [
+       0.6,
+       1.45,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 8,
+     "tam": 0.06,
+     "aparece": "@corriente"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.5,
+      2.2,
+      3.5
+     ],
+     "mira": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Tu móvil"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Por eso hay que colocarlo bien: si las dos bobinas no están alineadas, se pierde energía. Algunos móviles usan *imanes* para encajarlo justo encima.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      0,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.6,
+      0.1,
+      3.1
+     ],
+     "color": "#1d1d1f",
+     "redondo": true,
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "apoyado": false,
+     "anim": [
+      {
+       "t": 0.3,
+       "pos": [
+        0,
+        0.4,
+        0
+       ],
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 0.6,
+     "pos": [
+      0,
+      0.33,
+      0
+     ],
+     "color": "#d4af37",
+     "anim": [
+      {
+       "t": 0.3,
+       "pos": [
+        0,
+        0.4,
+        0
+       ],
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      0.9,
+      0.3,
+      0.0
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      0.78,
+      0.3,
+      0.45
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      0.45,
+      0.3,
+      0.78
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      0.0,
+      0.3,
+      0.9
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      -0.45,
+      0.3,
+      0.78
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      -0.78,
+      0.3,
+      0.45
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      -0.9,
+      0.3,
+      0.0
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      -0.78,
+      0.3,
+      -0.45
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      -0.45,
+      0.3,
+      -0.78
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      -0.0,
+      0.3,
+      -0.9
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      0.45,
+      0.3,
+      -0.78
+     ],
+     "aparece": "@imanes"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#9aa1ab",
+     "metal": 0.8,
+     "pos": [
+      0.78,
+      0.3,
+      -0.45
+     ],
+     "aparece": "@imanes"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      4,
+      4
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Alinearlo"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "Parte de la energía se pierde como *calor*. Por eso la carga inalámbrica suele ser algo más lenta, y el móvil se templa.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      -0.6,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "El precio"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "🔥",
+    "pequeno": "parte de la energía se va en calor",
+    "encima": true,
+    "en": "calor"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "Las dos bobinas tienen que estar muy cerca, a pocos milímetros. Por eso una funda gruesa, o con piezas de metal, puede impedir la carga.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      0,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.6,
+      0.1,
+      3.1
+     ],
+     "color": "#1d1d1f",
+     "redondo": true,
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "bobina",
+     "radio": 0.6,
+     "pos": [
+      0,
+      0.6299999999999999,
+      0
+     ],
+     "color": "#d4af37"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      3,
+      1.2,
+      3
+     ],
+     "mira": [
+      0,
+      0.4,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Alinearlo"
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "El estándar que usan casi todos se llama *Qi*, como la palabra china para la energía que fluye.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      -0.8,
+      0,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "El estándar"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "Qi",
+    "pequeno": "el estándar de carga inalámbrica",
+    "encima": true,
+    "en": "qi"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "Y no es nuevo: los *cepillos de dientes eléctricos* llevan décadas cargándose así, sin contactos de metal que se oxiden con el agua.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 0.6,
+     "alto": 0.6,
+     "color": "#f2f4f7",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.22,
+     "alto": 2.6,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.1,
+     "alto": 0.6,
+     "color": "#2f7fe0",
+     "pos": [
+      0,
+      3.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "color": "#b77cff",
+     "radio": 1.2,
+     "plano": "suelo"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.4,
+      6
+     ],
+     "mira": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 40,
+     "orbita": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      2.4,
+      6
+     ],
+     "mira": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "No es nuevo"
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "En resumen: corriente que cambia en una bobina, un campo magnético que cambia, y otra bobina en tu móvil que lo convierte otra vez en corriente.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.25,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "bobina",
+     "radio": 1.2,
+     "pos": [
+      -0.6,
+      0.28,
+      0
+     ],
+     "color": "#c97a3a"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Bobina en la base",
+      "en": "bobina"
+     },
+     {
+      "texto": "Campo magnético que cambia",
+      "en": "campo"
+     },
+     {
+      "texto": "Bobina en el móvil",
+      "en": "móvil"
+     },
+     {
+      "texto": "Corriente que carga la batería",
+      "en": "corriente"
+     }
+    ]
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "Y las cocinas de inducción usan el mismo truco, pero calentando directamente el metal de la sartén.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.2,
+      3
+     ],
+     "color": "#1d1d1f",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 1,
+     "alto": 0.3,
+     "color": "#9aa1ab",
+     "metal": 0.7,
+     "pos": [
+      0,
+      0.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "color": "#ff7a1a",
+     "radio": 1.2,
+     "plano": "suelo"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      4
+     ],
+     "mira": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "No es nuevo"
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "Y con esto termina la serie. ¿Qué cosa quieres que expliquemos por dentro? Déjalo en los comentarios.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Qué explicamos ahora?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e14"
+  }
+ ]
+}

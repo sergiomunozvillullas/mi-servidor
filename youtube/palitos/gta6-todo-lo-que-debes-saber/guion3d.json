@@ -1,0 +1,3065 @@
+{
+ "estilo": "explicativo",
+ "formato": "horizontal",
+ "marca": "GTA 6 · CUENTA ATRÁS",
+ "escenas": [
+  {
+   "texto": "Faltan horas para el juego más esperado de la década. Esto es *todo lo que tienes que saber* de GTA seis antes de que salga.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "GTA 6 · CUENTA ATRÁS",
+    "titulo": "GTA 6: todo lo que debes saber",
+    "subtitulo": "Fecha, precio, protagonistas, mapa… y qué es rumor"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Empecemos por lo importante: sale el *jueves diecinueve de noviembre* de dos mil veintiséis.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.4,
+      0.5
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.6,
+      -0.3
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "La fecha"
+   },
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "id": "e1"
+  },
+  {
+   "texto": "En la España peninsular se desbloquea a las *doce de la noche*, al pasar del miércoles al jueves. En Canarias, a las once del miércoles.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "00:00",
+    "pequeno": "jueves 19 · península (23:00 en Canarias)",
+    "icono": "🕛",
+    "encima": true
+   },
+   "seccion": {
+    "n": "1",
+    "t": "La fecha"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Rockstar lo lanza a la medianoche de cada país, así que va *por husos horarios*: Nueva Zelanda juega unas doce horas antes que España, y Estados Unidos, varias horas después.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -8,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      6,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      20,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.4,
+      0.5
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.6,
+      -0.3
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "La fecha"
+   },
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e3"
+  },
+  {
+   "texto": "Las plataformas: solo *PlayStation cinco* y *Xbox Series*. No sale en PS cuatro ni en Xbox One. ¿Y en PC? Rockstar no ha dado fecha.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "PLATAFORMAS",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "PlayStation 5",
+      "en": "PlayStation"
+     },
+     {
+      "texto": "Xbox Series X|S",
+      "en": "Xbox"
+     },
+     {
+      "texto": "PC: sin fecha anunciada",
+      "en": "PC"
+     }
+    ]
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "El precio de referencia en España es de *setenta y nueve con noventa y nueve* euros la edición normal, y noventa y nueve con noventa y nueve la Ultimate. Algunas tiendas lo venden más caro, así que compara.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "PRECIO (REFERENCIA)",
+    "color": "rojo",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Edición estándar: 79,99 €",
+      "en": "setenta"
+     },
+     {
+      "texto": "Edición Ultimate: 99,99 €",
+      "en": "Ultimate"
+     },
+     {
+      "texto": "Compara tiendas",
+      "en": "compara"
+     }
+    ]
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Y prepara la consola: varios medios hablan de una descarga de *más de doscientos gigas*. Rockstar no lo ha confirmado, pero mejor deja espacio de sobra.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "+200 GB",
+    "pequeno": "según varios medios (sin confirmar)",
+    "icono": "💾",
+    "encima": true
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Ahora, la historia. Por primera vez en la saga moderna hay *dos protagonistas* en pareja: *Lucía Caminos* y *Jason Duval*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "camisa": "#ff4f8b",
+     "pantalon": "#2d3446",
+     "peloLargo": true,
+     "pose": "de_pie",
+     "rot": [
+      0,
+      196,
+      0
+     ],
+     "etiqueta": "Lucía",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1,
+      0,
+      0
+     ],
+     "camisa": "#3a4a5c",
+     "pantalon": "#2d3446",
+     "pose": "de_pie",
+     "rot": [
+      0,
+      160,
+      0
+     ],
+     "etiqueta": "Jason",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      10,
+      0
+     ]
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -4,
+      0,
+      -4.0
+     ],
+     "alto": 4.5
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      4,
+      0,
+      -3.4
+     ],
+     "alto": 5.1
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      6.5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.6,
+      1.5,
+      6
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Los protagonistas"
+   },
+   "cielo": "#f6a77f",
+   "colorSuelo": "#e9c9a8",
+   "luz": "atardecer",
+   "id": "e7"
+  },
+  {
+   "texto": "El primer tráiler empieza con Lucía en la *cárcel*. Jason tiene pasado militar. Juntos, y al estilo de Bonnie y Clyde, se meten en algo que se les va de las manos.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "camisa": "#ff4f8b",
+     "pantalon": "#2d3446",
+     "peloLargo": true,
+     "pose": "de_pie",
+     "rot": [
+      0,
+      196,
+      0
+     ],
+     "etiqueta": "Lucía",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1,
+      0,
+      0
+     ],
+     "camisa": "#3a4a5c",
+     "pantalon": "#2d3446",
+     "pose": "de_pie",
+     "rot": [
+      0,
+      160,
+      0
+     ],
+     "etiqueta": "Jason",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      10,
+      0
+     ]
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -4,
+      0,
+      -4.0
+     ],
+     "alto": 4.5
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      4,
+      0,
+      -3.4
+     ],
+     "alto": 5.1
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      6.5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.6,
+      1.5,
+      6
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Los protagonistas"
+   },
+   "cielo": "#f6a77f",
+   "colorSuelo": "#e9c9a8",
+   "luz": "atardecer",
+   "id": "e8"
+  },
+  {
+   "texto": "La acción ocurre en *Leonida*, un estado inventado inspirado en *Florida*. Y su gran ciudad es la mítica *Vice City*.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.2,
+      2.2
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.2,
+      1.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.2,
+      1.8
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.35,
+      2.0
+     ],
+     "color": "#ff4f8b",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0,
+     "etiqueta": "Vice City",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.2,
+      0.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Leonida"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e9"
+  },
+  {
+   "texto": "Rockstar ha enseñado seis zonas: Vice City, los cayos de Leonida Keys, los pantanos de Grassrivers, Port Gellhorn, Ambrosia y la montaña de *Mount Kalaga*.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.35,
+      2.2
+     ],
+     "color": "#4f8a4a",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0.05,
+     "etiqueta": "Mount Kalaga",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.35,
+      1.6
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0.11,
+     "etiqueta": "Port Gellhorn",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.35,
+      1.8
+     ],
+     "color": "#c9a24a",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0.17,
+     "etiqueta": "Ambrosia",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.35,
+      2.0
+     ],
+     "color": "#5fa36a",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0.23,
+     "etiqueta": "Grassrivers",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.35,
+      2.0
+     ],
+     "color": "#ff4f8b",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0.29,
+     "etiqueta": "Vice City",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.35,
+      0.6
+     ],
+     "color": "#1fc7c1",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0.35,
+     "etiqueta": "Leonida Keys",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Leonida"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e10"
+  },
+  {
+   "texto": "De los tráilers se sabe que habrá playas, pantanos con *caimanes*, fiestas, y muchísimos vídeos al estilo de las *redes sociales*, que se burlan de la vida en Florida.",
+   "mundo": "playa",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -3,
+      0.2,
+      -2
+     ],
+     "alto": 4.6
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      3.5,
+      0.2,
+      -4
+     ],
+     "alto": 5.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.2,
+     "color": "#ffcf6b",
+     "brillo": 1.2,
+     "pos": [
+      0,
+      4,
+      -40
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      1,
+      2.1,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Lo que se ha visto"
+   },
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "colorMar": "#2aa6c9",
+   "id": "e11"
+  },
+  {
+   "texto": "Y ojo con lo que circula por internet: el tamaño exacto del mapa, la duración de la historia o el GTA Online nuevo, por ahora, son *rumores*.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "RUMORES (SIN CONFIRMAR)",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Tamaño exacto del mapa",
+      "en": "mapa"
+     },
+     {
+      "texto": "Duración de la historia",
+      "en": "duración"
+     },
+     {
+      "texto": "El nuevo GTA Online",
+      "en": "Online"
+     }
+    ]
+   },
+   "seccion": {
+    "n": "5",
+    "t": "Rumores"
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "Para que te hagas una idea de la expectación: el primer tráiler hizo *noventa millones* de visitas en YouTube en un solo día. Récord Guinness.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "90 M",
+    "pequeno": "visitas en 24 h · récord Guinness",
+    "icono": "🏆",
+    "encima": true
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "En resumen: jueves diecinueve a medianoche, PS cinco y Xbox Series, unos ochenta euros, Lucía y Jason, y el estado de Leonida.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "rojo",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Jueves 19 · 00:00",
+      "en": "jueves"
+     },
+     {
+      "texto": "PS5 y Xbox Series",
+      "en": "Xbox"
+     },
+     {
+      "texto": "~80 € la edición normal",
+      "en": "euros"
+     },
+     {
+      "texto": "Lucía, Jason y Leonida",
+      "en": "Leonida"
+     }
+    ]
+   },
+   "id": "e14"
+  },
+  {
+   "texto": "Y tú, ¿qué es lo primero que vas a hacer cuando lo tengas? Te leo en los *comentarios*, y suscríbete: esta semana subimos todo sobre GTA seis.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "GTA 6",
+    "pregunta": "¿QUÉ HARÁS PRIMERO?",
+    "aviso": "SUSCRÍBETE: TODO SOBRE GTA 6 ESTA SEMANA"
+   },
+   "id": "e15"
+  }
+ ]
+}

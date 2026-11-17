@@ -38,7 +38,7 @@ def main():
     ap = argparse.ArgumentParser(description="Publica los vídeos en la rama «videos» (web y cola de YouTube).")
     ap.add_argument("--tema", help="publicar solo los vídeos de este tema")
     ap.add_argument("--quitar", help="quitar de la app los vídeos de este tema")
-    ap.add_argument("--franja", choices=["manana", "largo_manana", "media_manana", "largo_mediodia", "mediodia", "sobremesa", "largo_tarde", "tarde", "noche", "trasnoche"],
+    ap.add_argument("--franja",
                     help="además, ponerlo al final de la cola de YouTube de esa franja (cola.json)")
     args = ap.parse_args()
 
@@ -94,7 +94,9 @@ def main():
             if not cola_f.exists():
                 sys.exit("No hay cola.json en la rama «videos».")
             cola = json.loads(cola_f.read_text(encoding="utf-8"))
-            franja = next(f for f in cola["franjas"] if f["id"] == args.franja)
+            franja = next((f for f in cola["franjas"] if f["id"] == args.franja), None)
+            if not franja:
+                sys.exit(f"No existe la franja «{args.franja}». Hay: " + ", ".join(f["id"] for f in cola["franjas"]))
             for formato in ("shorts", "largos"):
                 ruta = f"{formato}/{s}"
                 if (tmp / f"{ruta}.mp4").exists() and ruta not in franja["videos"]:

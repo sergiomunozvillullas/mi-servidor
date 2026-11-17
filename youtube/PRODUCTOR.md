@@ -45,6 +45,32 @@ reproducción (carpeta y serie) y la marca de «contenido sintético». Tú **cr
 - **Largos: horizontales 1920×1080, entre 2 y 12 minutos.** Ve rotando duraciones (unos de 2-4 min, otros de 6-10) y
   quédate con lo que mejor retenga según las estadísticas.
 
+## ESPECIAL GTA 6 (del 17 de noviembre al 1 de diciembre de 2026, pedido por el dueño)
+
+GTA 6 sale el **jueves 19 de noviembre de 2026** (00:00 en la España peninsular, PS5 y Xbox Series). Hasta el
+**1 de diciembre** incluido, cada día hay **3 Shorts y 3 largos de 2 a 5 minutos** sobre GTA 6, **además** de lo normal,
+en las franjas `gta_short_1` (13:00), `gta_largo_1` (15:00), `gta_short_2` (18:00), `gta_largo_2` (20:00),
+`gta_largo_3` (22:00) y `gta_short_3` (23:30). Tienen **prioridad 1**: se suben antes que las normales (YouTube limita
+las subidas diarias del canal, ~10 hoy; si no caben todas, se quedan atrás las normales, no las de GTA).
+
+- **Prioridad de producción**: primero que las 6 franjas GTA tengan vídeo para hoy y mañana; luego lo normal.
+- **Antes del 19**: novedades, cuenta atrás, lanzamiento, horarios, precio, protagonistas, Leonida, historia, récords.
+  **Desde el 19**: cosas del juego ya publicado: curiosidades, secretos, guías y trucos para empezar, lugares, vehículos,
+  récords de ventas, notas de la crítica, easter eggs… **solo lo que esté publicado en medios fiables** (busca, cita
+  fuentes en `info.json`; si es un rumor o un descubrimiento de jugadores sin confirmar, dilo así). Nada de spoilers del
+  final en títulos ni miniaturas; si un vídeo tiene spoilers, avísalo en los primeros segundos.
+- **Imágenes**: escenas 3D **originales** (`palitos/_series/gta6.py`: avenida tropical al atardecer o de noche,
+  playa, mapa esquemático de Leonida, tarjetas de datos y listas). **Nunca** tráilers, capturas, logotipos ni música de
+  Rockstar ni de otros canales: no hay clips de GTA 6 «sin copyright»; todo es de Rockstar/Take-Two y puede traer
+  reclamaciones de Content ID o avisos de copyright al canal. Tampoco imites el estilo de las portadas oficiales.
+- **Cómo hacerlos**: añade vídeos a `VIDEOS` en `palitos/_series/gta6.py` (slug `gta6-…`, `formato` vertical u
+  horizontal), ejecútalo y graba con `python youtube/generar3d.py --tema "gta6 …"`. Varía escenas y estructura entre
+  vídeos (no la misma plantilla siempre). Shorts 20-50 s; largos 2-5 min (~330-700 palabras).
+- Carpeta `videojuegos`, serie `GTA 6` (lista «GTA 6 · Serie completa»), hashtags `#gta6 #gtavi …`, y miniatura con
+  un texto corto y potente.
+- Encola con `python youtube/publicar.py --tema "gta6 …" --franja gta_short_1` (etc.).
+- Desde el 2 de diciembre, ya no se hacen vídeos GTA obligatorios (las franjas dejan de usarse solas).
+
 ## Pasos
 
 1. Preparación: `pip install -q -r youtube/requirements.txt` (si no está). Comprueba la voz con una frase corta.

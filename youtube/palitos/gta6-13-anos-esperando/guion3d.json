@@ -1,0 +1,839 @@
+{
+ "estilo": "explicativo",
+ "formato": "vertical",
+ "marca": "GTA 6 · CUENTA ATRÁS",
+ "escenas": [
+  {
+   "texto": "GTA cinco salió en *septiembre de dos mil trece*. Si entonces tenías doce años, hoy tienes veinticinco.",
+   "mundo": "playa",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -3,
+      0.2,
+      -2
+     ],
+     "alto": 4.6
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      3.5,
+      0.2,
+      -4
+     ],
+     "alto": 5.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.2,
+     "color": "#ffcf6b",
+     "brillo": 1.2,
+     "pos": [
+      0,
+      4,
+      -40
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.6,
+      14
+     ],
+     "mira": [
+      0,
+      2.2,
+      0
+     ],
+     "fov": 46
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "colorMar": "#2aa6c9",
+   "id": "e0"
+  },
+  {
+   "texto": "Desde entonces ha vendido *más de doscientos millones* de copias. Uno de los juegos más vendidos de la historia.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "+200 M",
+    "pequeno": "copias vendidas de GTA V",
+    "icono": "💰",
+    "encima": true
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Y la espera de GTA seis ha sido larga: confirmado en dos mil veintidós, primer tráiler en dos mil veintitrés, y dos retrasos en dos mil veinticinco.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EL CAMINO",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "2022 · Rockstar lo confirma",
+      "en": "confirmado"
+     },
+     {
+      "texto": "2023 · primer tráiler",
+      "en": "tráiler"
+     },
+     {
+      "texto": "2025 · dos retrasos",
+      "en": "retrasos"
+     }
+    ]
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Iba a salir en otoño de dos mil veinticinco. Luego, el veintiséis de mayo. Y al final, el *diecinueve de noviembre*.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "19 NOV",
+    "pequeno": "la fecha definitiva (2026)",
+    "icono": "📅",
+    "encima": true
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Trece años después, ya casi está aquí. ¿Lo tienes *reservado*?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "GTA 6",
+    "pregunta": "¿LO TIENES RESERVADO?",
+    "aviso": "TE LEO EN LOS COMENTARIOS"
+   },
+   "id": "e4"
+  }
+ ]
+}

@@ -387,7 +387,7 @@
     $("n-prox").textContent = prox ? "próximo " + fecha(prox.cuando) : "nada programado";
     $("graf-sub").textContent = D.actualizado ? "Actualizado " + relativo(D.actualizado) + " · cada 3 horas" : "Se actualiza cada 3 horas";
     grafica($("grafica"), (D.historial_canal || []).map(function (p) { return { t: p.t, v: p.vistas }; }));
-    var em = { manana: "🌅", largo_manana: "📺", media_manana: "☕", largo_mediodia: "🎬", mediodia: "☀️", sobremesa: "🍵", largo_tarde: "🎞️", tarde: "🌇", noche: "🌙", trasnoche: "🌌" };
+    var em = { manana: "🌅", largo_manana: "📺", media_manana: "☕", largo_mediodia: "🎬", mediodia: "☀️", sobremesa: "🍵", largo_tarde: "🎞️", tarde: "🌇", noche: "🌙", trasnoche: "🌌", gta_short_1: "🎮", gta_largo_1: "🎮", gta_short_2: "🎮", gta_largo_2: "🎮", gta_largo_3: "🎮", gta_short_3: "🎮" };
     $("franjas").innerHTML = D.franjas.map(function (f, i) {
       var max = 10, frac = Math.min(1, f.en_cola / max), r = 15, cir = 2 * Math.PI * r;
       return '<div class="franja" style="animation-delay:' + (0.2 + i * 0.06) + 's"><span class="em">' + (em[f.id] || "📺") + '</span><div><b>' + esc(f.nombre.replace(/^\S+\s/, "")) + " · " + f.hora + '</b><span>' + f.en_cola + ' en cola · ' + (f.en_cola === 1 ? "1 día" : f.en_cola + " días") + '</span></div>' +

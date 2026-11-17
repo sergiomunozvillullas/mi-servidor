@@ -34,7 +34,7 @@ ARCHIVO_CANAL = f"{comun.CONFIG}/youtube_canal.json"
 CACHE_VIDEOS = "/tmp/yt_cola_videos"  # MP4 de la cola (aún no subidos) para verlos aquí; se borran solos
 # Mismas listas que crea youtube/subir.py en el canal
 LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬", "espacio": "Espacio 🪐", "animales": "Animales 🐙",
-                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭"}
+                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭", "videojuegos": "Videojuegos 🎮"}
 
 
 def _redirect():
@@ -151,9 +151,10 @@ def _datos():
         dia = ahora.date()
         pendientes = [v for v in fr["videos"] if v not in publicados]
         for ruta in pendientes:  # fecha estimada: siguiente día libre de esa franja
-            while True:
+            for _ in range(400):
                 cuando = datetime(dia.year, dia.month, dia.day, h, m, tzinfo=zona)
-                if cuando > ahora + timedelta(minutes=40) and dia.isoformat() not in ocupados:
+                if (cuando > ahora + timedelta(minutes=40) and dia.isoformat() not in ocupados
+                        and fr.get("desde", "0000") <= dia.isoformat() <= fr.get("hasta", "9999")):
                     break
                 dia += timedelta(days=1)
             estimado[ruta] = cuando.isoformat()

@@ -26,17 +26,19 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
 Copia el estilo de sus vídeos de referencia (`referencias_vistas/` en la rama `videos`): bandas negras de cine, color
 de película (contraste, poco saturado), grano, cámara lenta, planos bonitos y tranquilos, un título pequeño con letras
 separadas al empezar, música y efectos. Lo hacen solos `"cine": true` (por defecto en realista) + `"titulo"`.
-- **Vídeos normales → formato realista** (vídeo real de NASA/NOAA). Usa `"velocidad": 0.6-0.8` en planos tranquilos
+- **Vídeos normales → formato realista** (vídeo real de NASA/NOAA/Mixkit). Usa `"velocidad": 0.6-0.8` en planos tranquilos
   (cámara lenta) y `"fundido": true` en 2-4 cambios clave. Sticklore y monigotes: ya no, salvo que el dueño lo pida.
-- **GTA 6 → cinemáticas 3D originales** (`palitos/_series/gta6_cine.py`: `aereo`, `persecucion`, `pasada`,
-  `atardecer`; ciudad de noche con neones, patrullas con sirenas): la voz cuenta datos reales del juego sobre esos planos.
-  Copia un dict de `VIDEOS`, cambia textos y orden de planos y ejecuta el script. Nada de imágenes, música ni personajes
-  de Rockstar (ni dibujar a Lucía o Jason): solo se habla de ellos.
+- **GTA 6 → cinemática con vídeo REAL** (lo eligió el dueño; el 3D no parecía GTA): planos reales de Miami (Vice City
+  está inspirada en Miami), neones, autopistas de noche, deportivos, sirenas, atracos… de **Mixkit** (gratis, sin clave):
+  `python youtube/mixkit.py "miami" "police car" …` → mira `output/revision/mixkit_<busqueda>.jpg` y copia las url al
+  `guion_real.json` (ejemplo: `palitos/gta6-vice-city-existe-de-verdad/`). La voz cuenta datos reales del juego; nunca
+  digas que las imágenes son del juego (descripción: «Imágenes reales de Mixkit: no son del juego ni de Rockstar»).
+  Nada de tráilers, capturas, música ni personajes de Rockstar. Mixkit vale también para otros temas (ciudades, gente…).
 
 ## Formatos (elige según el tema de la franja)
-- **Realista** (`guion_real.json`, `realista.py`): solo mini vídeos reales de dominio público. NASA
+- **Realista** (`guion_real.json`, `realista.py`): solo mini vídeos reales libres. NASA
   (`images-api.nasa.gov`, espacio) y NOAA Ocean Exploration (`oceanexplorer.noaa.gov/wp-json/wp/v2/media?media_type=video&search=…`,
-  fondo marino). Usa trozos sin rótulos de la fuente; `"rotulo"` en listas; `"encuadre": "completo"` si es de baja resolución.
+  fondo marino). Para ciudad, gente, coches o naturaleza que no sea NASA/NOAA: Mixkit (`mixkit.py`). Usa trozos sin rótulos de la fuente; `"rotulo"` en listas; `"encuadre": "completo"` si es de baja resolución.
 - **Sticklore** (`storyboard_short|largo.json`) y **serie** (`storyboard_serie.json` + `extras_serie.json`): ver `README.md`.
 - **Motor 3D** (`guion3d.json`): `ps2`, `plano`, `explicativo`; modelos en `palitos/_series/*.py`.
 - Shorts verticales de 20-50 s; largos horizontales de 2-12 min (GTA 6: 2-5 min).

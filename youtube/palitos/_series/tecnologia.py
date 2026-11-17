@@ -583,6 +583,71 @@ VIDEOS.append(dict(
 
 
 # ------------------------------------------------------------------ escenas extra (para llegar a ~2 minutos)
+# ================================================================== 11. Nevera
+NEV = [{"tipo": "caja", "tam": [2.2, 3.6, 1.8], "color": "#dfe5ec", "op": 0.5, "pos": [0, 0, 0]},
+       {"tipo": "caja", "tam": [2.0, 0.06, 1.6], "color": "#cfd6df", "op": 0.5, "pos": [0, 1.2, 0.05], "apoyado": False},
+       {"tipo": "caja", "tam": [2.0, 0.06, 1.6], "color": "#cfd6df", "op": 0.5, "pos": [0, 2.3, 0.05], "apoyado": False}]
+COMPRESOR = {"tipo": "cilindro", "radio": 0.32, "alto": 0.55, "color": "#2b2f36", "metal": 0.5, "pos": [0.55, 0, -1.3], "etiqueta": "Compresor", "etiquetaClase": "acento", "etiquetaPos": [0, 0.9, 0]}
+ZIG_FUERA = [[0.55, 0.5, -1.3], [-0.8, 0.9, -1.2], [0.8, 1.4, -1.2], [-0.8, 1.9, -1.2], [0.8, 2.4, -1.2], [-0.8, 2.9, -1.2], [0.6, 3.3, -1.2]]
+CAPILAR = [[0.6, 3.3, -1.2], [0.75, 3.45, -0.95], [0.75, 3.3, -0.7]]
+ZIG_DENTRO = [[0.75, 3.3, -0.7], [-0.75, 3.15, -0.7], [0.75, 3.0, -0.7], [-0.75, 2.85, -0.7], [-0.85, 1.5, -0.75], [-0.6, 0.4, -1.1], [0.55, 0.3, -1.3]]
+CIRCUITO = [{"tipo": "flujo", "puntos": ZIG_FUERA, "color": ROJO, "cuantas": 14, "velocidad": 0.18, "carril": ROJO},
+            {"tipo": "flujo", "puntos": CAPILAR, "color": AMARILLO, "cuantas": 4, "velocidad": 0.5, "carril": AMARILLO, "tam": 0.06},
+            {"tipo": "flujo", "puntos": ZIG_DENTRO, "color": AZUL, "cuantas": 12, "velocidad": 0.18, "carril": AZUL}]
+VIDEOS.append(dict(
+    titulo="¿Cómo enfría una nevera?", sub="No fabrica frío: saca el calor y lo tira por detrás",
+    miniatura="¿POR QUÉ *CALIENTA* DETRÁS?", hashtags=["#nevera", "#tecnologia", "#ciencia", "#comofunciona"],
+    descripcion="Cómo funciona una nevera: el refrigerante que hierve a temperaturas bajo cero, el evaporador, el compresor, el condensador de la parte de atrás y el tubo capilar. Por qué la parte trasera está caliente, a qué temperatura ponerla (4 °C y -18 °C en el congelador) y qué pasó con los CFC y la capa de ozono.",
+    fuentes=["U.S. FDA – Refrigerator Thermometers: Cold Facts about Food Safety (4 °C y -18 °C) https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+             "Penn State EGEE 102 – Refrigerators (ciclo de compresión de vapor) https://courses.ems.psu.edu/egee102/book/export/html/2402",
+             "iFixit – How a Refrigerator Works https://www.ifixit.com/Wiki/How_a_Refrigerator_Works",
+             "UNEP Ozone Secretariat – The Montreal Protocol https://ozone.unep.org/treaties/montreal-protocol",
+             "PubChem – Isobutane (punto de ebullición -11,7 °C) https://pubchem.ncbi.nlm.nih.gov/compound/Isobutane"],
+    escenas=[
+        portada("Abre la nevera: dentro hace frío. Ahora toca la parte de atrás: está _caliente_. Una nevera no fabrica frío. Hace algo mucho más curioso.", 11, "¿Cómo enfría una nevera?", "No fabrica frío: saca el calor y lo tira por detrás"),
+        esc("La regla de oro: el frío no existe como tal. Solo hay más o menos *calor*. Enfriar algo es sacarle calor y llevarlo a otra parte.",
+            NEV + [{"tipo": "ondas", "pos": [0, 1.8, -1.4], "color": ROJO, "radio": 2.5, "aparece": "@calor", "op": 0.6}],
+            cam((4.5, 2.6, 6.5), (0, 1.6, 0), 40, (5.5, 2.8, 4)), seccion=(1, "El truco")),
+        esc("Para eso usa un líquido especial, el *refrigerante*, que viaja sin parar por un circuito de tubos cerrado: dentro, fuera, y otra vez dentro.",
+            NEV + [COMPRESOR] + CIRCUITO, cam((5.5, 2.4, 3.5), (0, 1.6, -0.6), 42, orbita=40), seccion=(1, "El truco")),
+        dato("En muchas neveras modernas es isobutano, un gas que hierve a unos *doce grados bajo cero*. Es decir: dentro de tu nevera, hierve.",
+             "-12 °C", "temperatura a la que hierve el isobutano", en="bajo", objetos=NEV, seccion=(2, "Hervir para enfriar")),
+        esc("Ese es el corazón del invento. Para *hervir*, un líquido necesita calor, y se lo roba a lo que tiene alrededor: la leche, la fruta, el aire. Igual que el sudor te refresca al evaporarse.",
+            NEV + [{"tipo": "flujo", "puntos": ZIG_DENTRO[:4], "color": AZUL, "cuantas": 10, "velocidad": 0.25, "carril": AZUL, "etiqueta": "Evaporador", "etiquetaClase": "azul", "etiquetaPos": [0, 3.6, -0.7]},
+                   {"tipo": "flujo", "puntos": [[-0.6, 1.6, 0.6], [-0.2, 2.4, 0], [0.2, 3.0, -0.6]], "color": ROJO, "cuantas": 6, "velocidad": 0.4, "aparece": "@roba"}],
+            cam((2.6, 2.6, 4.5), (0, 2.6, -0.6), 40), seccion=(2, "Hervir para enfriar")),
+        esc("El refrigerante, ya convertido en gas y cargado de calor, baja hasta el *compresor*: el motor que oyes zumbar. Lo aprieta, y al comprimirlo se calienta todavía más.",
+            NEV + [COMPRESOR, {"tipo": "flujo", "puntos": ZIG_DENTRO[3:], "color": AZUL, "cuantas": 8, "velocidad": 0.3, "carril": AZUL},
+                   {"tipo": "esfera", "radio": 0.42, "color": ROJO, "op": 0.45, "pos": [0.55, 0.3, -1.3], "late": [0.15, 4], "aparece": "@aprieta"}],
+            cam((3.2, 1.4, -3.5), (0.4, 0.5, -1.2), 40), seccion=(3, "El compresor")),
+        esc("Ese gas caliente sube por la rejilla de tubos negros de la parte de atrás, el *condensador*. Ahí suelta el calor al aire de tu cocina y vuelve a ser líquido.",
+            NEV + [COMPRESOR, CIRCUITO[0], {"tipo": "ondas", "pos": [0, 1.9, -1.5], "color": ROJO, "radio": 2, "op": 0.6, "aparece": "@suelta"},
+                   {"tipo": "vacio", "pos": [-1.1, 3.2, -1.3], "etiqueta": "Condensador", "etiquetaClase": "rojo", "etiquetaT": "@condensador"}],
+            cam((2.5, 2.2, -6.5), (0, 1.8, -1.2), 40), seccion=(4, "La parte de atrás")),
+        esc("Por eso la parte trasera está *caliente*, y por eso hay que dejarle unos centímetros de hueco a la pared: si el calor no puede escapar, la nevera trabaja más y gasta más.",
+            NEV + [COMPRESOR, CIRCUITO[0], {"tipo": "caja", "tam": [3.4, 4.2, 0.15], "color": "#c8ccd2", "pos": [0, 0, -1.9]},
+                   letrero("hueco", 1.3, 2.6, -1.55, color="#15171c", ancho=1.5, aparece="@hueco")],
+            cam((6, 4.6, 3.5), (0, 1.6, -1.5), 42), seccion=(4, "La parte de atrás")),
+        esc("Queda un paso: el líquido pasa por un tubo finísimo, el *tubo capilar*. Al salir de golpe a un espacio más ancho, su presión cae, se enfría muchísimo y entra otra vez en la nevera, listo para hervir.",
+            NEV + [{**CIRCUITO[1], "etiqueta": "Tubo capilar", "etiquetaClase": "acento", "etiquetaPos": [0.75, 3.75, -0.9]}, CIRCUITO[2]],
+            cam((3.2, 4.4, 3.2), (0.3, 3.0, -0.8), 40), seccion=(5, "El tubo capilar")),
+        lista("El ciclo completo: el refrigerante hierve dentro y roba calor, el compresor lo aprieta, el condensador lo tira fuera y el capilar lo enfría para volver a empezar.",
+              "EL CICLO", [("Hierve dentro y roba calor", "hierve"), ("El compresor lo aprieta", "compresor"), ("Atrás suelta el calor", "condensador"), ("El capilar lo enfría", "capilar")],
+              objetos=NEV + [COMPRESOR] + CIRCUITO, camara=cam((4, 2.6, 7), (1.6, 1.6, 0)), seccion=(6, "Resumen")),
+        esc("El compresor no está siempre en marcha. Un *termostato* mide la temperatura de dentro: cuando sube, lo enciende; cuando baja lo suficiente, lo apaga. Por eso a ratos oyes el zumbido y a ratos no.",
+            NEV + [COMPRESOR, {"tipo": "esfera", "radio": 0.42, "color": VERDE, "op": 0.45, "pos": [0.55, 0.3, -1.3], "late": [0.15, 2], "aparece": "@enciende"}],
+            cam((4, 2, -4.5), (0.3, 1, -1), 40), seccion=(7, "Usarla bien")),
+        esc("Y cada vez que dejas la puerta abierta entra aire *caliente* y húmedo de la cocina. Todo ese calor extra lo tiene que sacar el compresor, así que trabaja más y gasta más luz.",
+            NEV + [{"tipo": "flujo", "puntos": [[3, 1.8, 2.5], [1.2, 1.8, 1.2], [0, 1.8, 0.2]], "color": ROJO, "cuantas": 10, "velocidad": 0.4, "aparece": "@caliente"}],
+            cam((4.5, 2.6, 6.5), (0, 1.6, 0), 40), seccion=(7, "Usarla bien")),
+        dato("¿Y a qué temperatura ponerla? La agencia de alimentos de Estados Unidos recomienda la nevera a *cuatro grados* o menos, y el congelador a dieciocho bajo cero.",
+             "4 °C", "nevera · y -18 °C el congelador", en="cuatro", objetos=NEV, seccion=(7, "Usarla bien")),
+        esc("Un detalle de historia: las neveras antiguas usaban gases llamados CFC, que destruían la *capa de ozono*. En mil novecientos ochenta y siete, casi todos los países firmaron el Protocolo de Montreal para eliminarlos. Por eso hoy se usan gases como el isobutano, que no dañan el ozono.",
+            [{"tipo": "planeta", "tierra": True, "radio": 2.4, "gira": 8}, {"tipo": "esfera", "radio": 2.75, "color": AZUL, "op": 0.18, "pos": [0, 0, 0]}],
+            cam((0, 1, 9), (0, 0, 0), 40), seccion=(8, "El ozono"), mundo="espacio"),
+        cierre("Así que tu nevera no fabrica frío: es una bomba que saca el calor de dentro y lo tira por detrás. ¿Qué otro aparato de casa quieres ver por dentro? Dímelo en comentarios.", "¿Qué aparato quieres ver por dentro?"),
+    ]))
+
 EXTRAS = {
     1: [(2, esc("En inglés, un token es de media unas tres cuartas partes de una palabra. En español suelen hacer falta algunos más.",
                token("tok", -1.2, color=AMARILLO) + token("ens", 0.6, color=AMARILLO), cam((0, 1.4, 6), (0, 0.8, 0), 40), seccion=(1, "Los tokens"))),
@@ -703,6 +768,12 @@ for n, v in enumerate(VIDEOS, 1):
     (carpeta / "guion3d.json").write_text(json.dumps(guion, ensure_ascii=False, indent=1), encoding="utf-8")
     info = {"carpeta": "ciencia", "serie": "Tecnología por dentro", "episodio": n, "tema": f"Tecnologia por dentro {n}",
             "titulo": f"{v['titulo']} | Tecnología por dentro #{n}", "descripcion": v["descripcion"] + " Animación 3D explicativa.", "fuentes": v["fuentes"]}
-    (carpeta / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
+    for k in ("miniatura", "hashtags", "gancho"):
+        if k in v:
+            info[k] = v[k]
+    ruta_info = carpeta / "info.json"
+    if ruta_info.exists():  # conserva lo añadido a mano (miniatura, hashtags…)
+        info = {**json.loads(ruta_info.read_text(encoding="utf-8")), **info}
+    ruta_info.write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     palabras = sum(len(sc["texto"].split()) for sc in v["escenas"])
     print(f"{carpeta.name}: {len(v['escenas'])} escenas, {palabras} palabras (~{palabras / 2.7:.0f} s)")

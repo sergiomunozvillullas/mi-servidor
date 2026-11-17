@@ -18,15 +18,16 @@ una carretera de noche o Miami: se busca cómo se ve en la realidad y el vídeo 
 | Tipo | Cómo |
 |---|---|
 | Curiosidades, ciencia, espacio, animales, mar, cuerpo humano | **Realista con planos reales** (`realista.py`, `guion_real.json`), como el de la NASA |
-| Series (isla, terror, misterio…) | Igual que ahora, pero en **3D realista**: `"realista": true` en `guion3d.json` |
-| GTA 6 | **3D realista original** al estilo de Florida/Vice City + planos reales de Miami (Pexels) |
+| Series (isla, terror, misterio…) | Misma historia y tarjetas, sobre **planos reales** de Mixkit; 3D realista solo para planos sin personas |
+| GTA 6 | **Planos reales de Miami/Florida** de Mixkit (`palitos/gta6-vice-city-existe-de-verdad` es el ejemplo) |
 | Si no hay planos reales del tema | 3D realista |
 
 ### Planos reales (solo con licencia libre)
 - **NASA** (`images-api.nasa.gov`, dominio público): espacio, la Tierra, cohetes, astronautas.
 - **NOAA Ocean Exploration** (`oceanexplorer.noaa.gov`, dominio público): fondo marino y criaturas.
-- **Pexels** (`api.pexels.com/videos/search?query=…`, licencia Pexels: uso gratis también en YouTube, sin atribución
-  obligatoria, aunque se agradece en la descripción). Necesita la clave gratuita en los secretos del entorno.
+- **Mixkit** (`python youtube/mixkit.py "miami night" "jungle" …`, sin clave; licencia Mixkit: gratis en YouTube): ciudades,
+  gente de lejos, coches, playas, selva, tormentas, bosques de noche… La fuente principal para series, curiosidades y GTA 6.
+- **Pexels** (`api.pexels.com`, gratis) solo si el dueño añade su clave a los secretos del entorno.
   No uses clips en los que la protagonista sea una marca, un logotipo o una persona reconocible.
 - Wikimedia Commons, Archive.org, USGS y NPS dan error 429/403 desde el entorno: no cuentes con ellos.
 - Nunca: tráilers, capturas, gameplay, música ni vídeos de otros canales o empresas (Content ID y avisos de copyright).

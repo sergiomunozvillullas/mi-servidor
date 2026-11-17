@@ -87,6 +87,16 @@ no se pasa). Por eso el reparto diario es:
 - El **analista** puede cambiar el `tema` de una franja cuando las estadísticas lo justifiquen (lo dice en el informe y
   deja `tema_motivo`). Tú sigue siempre el tema que haya en `cola.json`.
 
+## Estilo REALISTA (aprobado por el dueño, en prueba)
+
+Además de la animación, se pueden hacer vídeos con **mini vídeos reales** encadenados (nada de fotos fijas):
+`python youtube/realista.py --tema "…"` con `palitos/<slug>/guion_real.json` (ver la cabecera de `realista.py`).
+Fuentes de dominio público: **NASA** (`images-api.nasa.gov`, espacio) y **NOAA Ocean Exploration**
+(`oceanexplorer.noaa.gov/wp-json/wp/v2/media?media_type=video&search=…`, fondo marino). Usa solo trozos SIN rótulos
+ni créditos de la fuente (mira una hoja de fotogramas segundo a segundo antes), pon `"rotulo"` para listas numeradas y
+`"encuadre": "completo"` para clips de poca resolución en Shorts. Créditos en la descripción. Mezcla este estilo con
+la animación y compara en `analisis.py` (estilo `realista`).
+
 ## Pasos
 
 **Avisa a la web de lo que haces** (los bichitos de la oficina se despiertan con esto):

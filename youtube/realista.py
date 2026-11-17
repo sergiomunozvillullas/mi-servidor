@@ -57,6 +57,18 @@ def ffmpeg(*args):
 ACABADO = "eq=contrast=1.06:saturation=1.12,vignette=PI/5"  # un poco más de contraste y color, viñeta suave
 
 
+def rotulo(clip, W, H):
+    """Rótulo opcional arriba a la izquierda (p. ej. «#3 · RAPE ABISAL · 900 m»)."""
+    t = clip.get("rotulo")
+    if not t:
+        return ""
+    t = t.replace("\\", "").replace(":", "\\:").replace("'", "’")
+    fuente = (G.AQUI / "fuentes" / "Anton-Regular.ttf").as_posix()
+    tam = 58 if W > H else 64
+    return (f",drawtext=fontfile='{fuente}':text='{t}':x={int(W * 0.04)}:y={int(H * 0.06)}:fontsize={tam}:fontcolor=white:"
+            f"box=1:boxcolor=0x0b1030@0.72:boxborderw=22:shadowcolor=black@0.4:shadowy=3")
+
+
 def tramo_foto(clip, dur, W, H, carpeta, salida):
     foto = bajar(clip["url"], carpeta / "clips")
     fx, fy = clip.get("foco", [0.5, 0.5])
@@ -90,13 +102,13 @@ def tramo_video(clip, dur, W, H, salida):
     if clip.get("encuadre") == "completo":
         filtro = (f"[0]setpts=PTS/{vel}{vuelta},fps={FPS},split[a][b];"
                   f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:4,eq=brightness=-0.32:saturation=0.8[fondo];"
-                  f"[b]scale={W}:-2:flags=lanczos[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO},format=yuv420p")
+                  f"[b]scale={W}:-2:flags=lanczos[delante];[fondo][delante]overlay=0:(H-h)/2,{ACABADO}{rotulo(clip, W, H)},format=yuv420p")
         ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.3:.2f}", "-i", clip["url"], "-an", "-filter_complex", filtro,
                "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
         return
     recorte = f"crop='min(iw,ih*{W}/{H})':'min(ih,iw*{H}/{W})',scale={W}:{H}:flags=lanczos"
     ffmpeg("-ss", clip.get("desde", 0), "-t", f"{dur * vel + 0.3:.2f}", "-i", clip["url"], "-an",
-           "-vf", f"setpts=PTS/{vel}{vuelta},fps={FPS},{recorte},{ACABADO},format=yuv420p", "-frames:v", n,
+           "-vf", f"setpts=PTS/{vel}{vuelta},fps={FPS},{recorte},{ACABADO}{rotulo(clip, W, H)},format=yuv420p", "-frames:v", n,
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", salida)
 
 
@@ -139,7 +151,7 @@ def generar(tema):
         parcial = tmp / "final.mp4"
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", "planos.mp4", "-i", str(voz),
                         "-vf", "ass=subs.ass:fontsdir=fuentes", "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}",
-                        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", "parcial.mp4"], cwd=tmp, check=True)
         shutil.move(str(tmp / "parcial.mp4"), final)
         # para la música y los efectos (cortes y palabras clave) y para la web

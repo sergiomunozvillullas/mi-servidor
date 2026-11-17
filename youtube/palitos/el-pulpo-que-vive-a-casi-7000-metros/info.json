@@ -1,0 +1,21 @@
+{
+  "carpeta": "animales",
+  "tema": "el pulpo que vive a casi 7000 metros",
+  "titulo": "El pulpo que vive a casi 7.000 METROS 🐙",
+  "miniatura": "VIVE A *7.000 M*",
+  "hashtags": [
+    "#pulpo",
+    "#animales",
+    "#oceano",
+    "#curiosidades"
+  ],
+  "estilo": "realista",
+  "descripcion": "El pulpo dumbo (género Grimpoteuthis) nada con dos aletas que recuerdan a orejas de elefante. En 2019 se filmó uno a 6.957 metros en la fosa de Java: el pulpo más profundo jamás visto. Vive en la oscuridad total y se traga sus presas enteras. Vídeos reales: NOAA Ocean Exploration (dominio público).",
+  "fuentes": [
+    "Guinness World Records – Deepest octopus (6.957 m, fosa de Java) https://www.guinnessworldrecords.com/world-records/83167-deepest-octopus",
+    "Live Science – World's deepest octopus https://www.livescience.com/worlds-deepest-octopus.html",
+    "Smithsonian Ocean – Cirrate octopod (dumbo octopus) https://ocean.si.edu/ocean-life/invertebrates/video-cirrate-octopod-aka-dumbo-octopus",
+    "NOAA Ocean Exploration – vídeos de expediciones (dominio público) https://oceanexplorer.noaa.gov/"
+  ],
+  "ambiente_forzado": "misterio"
+}

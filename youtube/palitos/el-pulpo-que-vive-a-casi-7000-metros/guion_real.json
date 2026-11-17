@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: NOAA Ocean Exploration (dominio público)",
+ "escenas": [
+  {
+   "texto": "Este pulpo parece de dibujos animados... pero vive donde *casi nada* puede vivir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-dumbo1.mp4",
+    "desde": 24
+   }
+  },
+  {
+   "texto": "Es el pulpo *dumbo*: lo llaman así porque nada moviendo dos aletas que parecen orejas de elefante.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1903-dumbo.mp4",
+    "desde": 5,
+    "encuadre": "completo"
+   }
+  },
+  {
+   "texto": "Y tiene un récord: se grabó uno a casi *siete mil metros* de profundidad. Ningún pulpo se ha visto más abajo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1903-dumbo.mp4",
+    "desde": 12,
+    "encuadre": "completo"
+   }
+  },
+  {
+   "texto": "Allí no llega ni un rayo de sol, y el agua aprieta *cientos de veces* más que aquí arriba.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/07/ctenophore-1080p.mp4",
+    "desde": 6
+   }
+  },
+  {
+   "texto": "No persigue a sus presas: flota sobre el fondo y se las traga *enteras*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-dumbo1.mp4",
+    "desde": 15
+   }
+  },
+  {
+   "texto": "¿Sabías que existía este bicho? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-dumbo1.mp4",
+    "desde": 28
+   }
+  }
+ ]
+}

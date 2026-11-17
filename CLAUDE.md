@@ -41,7 +41,7 @@
   largo_mediodia 12:00 L, mediodia 14:00 S serie, sobremesa 16:00 S, largo_tarde 17:00 L, tarde 19:00 S, noche 21:00
   L, trasnoche 22:30 S). `cola.json`, `publicados.json`, `estadisticas.json`, `playlists.json`, `tendencias.json` y
   `referencias.json` viven en la rama `videos`. GitHub Actions (`.github/workflows/youtube.yml` + `youtube/subir.py`,
-  cada 3 h) programa con `publishAt` lo de hoy y mañana, sube la miniatura de diseño (`miniatura.py` →
+  cada hora) programa con `publishAt` lo de hoy y mañana, sube la miniatura de diseño (`miniatura.py` →
   `<vídeo>.mini.jpg`), pone hashtags y descripción, mete cada vídeo en la lista de su carpeta, de su serie y «Shorts ⚡»,
   marca `containsSyntheticMedia`, guarda estadísticas y tendencias, y **borra el MP4 en cuanto YouTube lo ha
   procesado** (compactando la rama). Banner y descripción del canal: `youtube/canal/` + `canal.py` (se aplican solos
@@ -57,6 +57,11 @@
   colores por estado: morado programado, verde subido, rojo eliminado, gris oculto, azul solo en GitHub.
 - Próximamente (el usuario lo pidió para después): subir los mismos vídeos a TikTok e Instagram, y 2 canales de
   YouTube más.
+- **Seguimiento cada hora** (Actions, gratis): `subir.seguimiento()` escribe `seguimiento.json` (vistas última hora,
+  media, tendencia, retención de YouTube Analytics si el permiso `yt-analytics.readonly` y la API están activos) y
+  registra alertas 🔥 cuando un vídeo despega. Las tareas de Claude (productor 01:47/10:47/19:47 y analista 00:00) se
+  lanzan DENTRO de sesiones fijas con el repo («🏭 Productor de vídeos» y «🧠 Analista del canal»); las sesiones nuevas
+  sin repositorio no pueden trabajar.
 - **Informe diario** (pedido por el usuario): tarea programada a las 00:00 (Madrid) que sigue `youtube/ANALISTA.md` y
   añade a `informes.json` (rama `videos`) un informe breve: funciona, ganchos, mejorar, otros canales, probar. La web lo
   muestra en blanco y negro y el productor aplica sus «probar». La web también muestra el top de vídeos (vistas/hora),

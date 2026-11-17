@@ -400,6 +400,63 @@ def tendencias(rama, acceso, ahora_utc):
     print(f"Tendencias: {sum(len(v) for v in populares.values())} populares, {sum(len(v) for v in shorts.values())} shorts de la semana")
 
 
+def retencion(acceso, ids, ahora_utc):
+    """Retención media de cada vídeo (YouTube Analytics). Necesita el permiso yt-analytics.readonly y la «YouTube
+    Analytics API» activada en Google Cloud; si no, devuelve {} sin romper nada. Los datos llegan con 1-2 días de retraso."""
+    if not ids:
+        return {}
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", headers={"Authorization": f"Bearer {acceso}"}, timeout=30, params={
+        "ids": "channel==MINE", "startDate": "2026-01-01", "endDate": ahora_utc.date().isoformat(),
+        "metrics": "views,averageViewDuration,averageViewPercentage,likes,subscribersGained", "dimensions": "video",
+        "filters": "video==" + ",".join(ids[:200]), "maxResults": 200, "sort": "-views"})
+    if r.status_code != 200:
+        print("Retención no disponible:", r.status_code, r.text[:160])
+        return {}
+    cols = [c["name"] for c in r.json().get("columnHeaders", [])]
+    return {fila[0]: dict(zip(cols[1:], fila[1:])) for fila in r.json().get("rows", [])}
+
+
+def seguimiento(rama, acceso, ahora_utc):
+    """Cada hora: cómo evoluciona cada vídeo (vistas en la última hora, media, tendencia, retención) y alertas si uno
+    despega. Lo escribe en seguimiento.json para la web, el analista y el productor."""
+    pub = leer(rama, "publicados.json", [])
+    est = leer(rama, "estadisticas.json", {}).get("videos", {})
+    seg = leer(rama, "seguimiento.json", {"videos": {}, "alertas": []})
+    ids = [p["youtube"] for p in pub if p.get("youtube") not in (None, "SIMULADO")]
+    ret = retencion(acceso, ids, ahora_utc)
+    for p in pub:
+        vid = p.get("youtube")
+        s = est.get(vid)
+        if not s or datetime.fromisoformat(p["publicar_local"]) > ahora_utc:
+            continue
+        h = s.get("historial", [])
+        horas = max(1.0, (ahora_utc - datetime.fromisoformat(p["publicar_local"])).total_seconds() / 3600)
+        ultima = (h[-1]["vistas"] - h[-2]["vistas"]) if len(h) >= 2 else s.get("vistas", 0)
+        anterior = (h[-2]["vistas"] - h[-3]["vistas"]) if len(h) >= 3 else None
+        media = s.get("vistas", 0) / horas
+        meta = leer(rama, f"{p['ruta']}.json", {})
+        r = ret.get(vid, {})
+        v = {"titulo": meta.get("titulo", p["ruta"]), "youtube": vid, "horas": round(horas, 1), "vistas": s.get("vistas", 0),
+             "ultima_hora": ultima, "media_h": round(media, 1),
+             "tendencia": "↑" if anterior is not None and ultima > anterior else ("↓" if anterior is not None and ultima < anterior else "="),
+             "megusta": s.get("megusta", 0), "comentarios": s.get("comentarios", 0)}
+        if r:
+            v.update(retencion_pct=round(float(r.get("averageViewPercentage", 0)), 1), duracion_media_s=int(r.get("averageViewDuration", 0)),
+                     subs_ganados=int(r.get("subscribersGained", 0)))
+        seg["videos"][p["ruta"]] = v
+        # alerta: un vídeo que despega (la última hora vale 3 veces su media y al menos 20 vistas)
+        ya = [a for a in seg["alertas"] if a["ruta"] == p["ruta"]]
+        if ultima >= max(20, 3 * media) and (not ya or ahora_utc - datetime.fromisoformat(ya[-1]["t"]) > timedelta(hours=6)):
+            texto = f"«{v['titulo']}» está despegando: +{ultima} vistas en la última hora (×{ultima / max(media, 0.1):.0f} su media)"
+            seg["alertas"].append({"t": ahora_utc.isoformat(timespec="seconds"), "ruta": p["ruta"], "texto": texto})
+            registrar(rama, "alerta", texto, p["ruta"], url=p.get("url"))
+            print("🔥", texto)
+    seg["alertas"] = seg["alertas"][-100:]
+    seg["actualizado"] = ahora_utc.isoformat(timespec="seconds")
+    seg["con_retencion"] = bool(ret)
+    guardar(rama, "seguimiento.json", seg)
+
+
 def estadisticas(rama, ahora_utc):
     """Lee de YouTube las cifras del canal y de cada vídeo subido y las guarda (con historial) en estadisticas.json."""
     pub = leer(rama, "publicados.json", [])
@@ -463,6 +520,10 @@ def estadisticas(rama, ahora_utc):
         tendencias(rama, acceso, ahora_utc)
     except Exception as e:
         print("Tendencias no disponibles:", e)
+    try:
+        seguimiento(rama, acceso, ahora_utc)
+    except Exception as e:
+        print("Seguimiento no disponible:", e)
     print(f"Estadísticas: canal {est['canal'].get('vistas', '?')} vistas · {len(ids)} vídeos")
 
 

@@ -27,7 +27,7 @@ import videoclip_web as vc
 bp = Blueprint("youtube_web", __name__)
 RAMA = "videos"
 ALCANCE = ("https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload "
-           "https://www.googleapis.com/auth/youtube.readonly")
+           "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly")
 _pendientes = {}  # estado -> (client_id, client_secret, caduca): solo vive en memoria unos minutos
 _lock = threading.Lock()
 ARCHIVO_CANAL = f"{comun.CONFIG}/youtube_canal.json"
@@ -214,9 +214,15 @@ def _datos():
             horas = max(1.0, (ahora - datetime.fromisoformat(v["cuando"])).total_seconds() / 3600)
             top.append({"ruta": v["ruta"], "titulo": v["titulo"], "vistas": v["vistas"], "vph": round(v["vistas"] / horas, 1),
                         "miniatura": v["miniatura"], "formato": v["formato"], "megusta": v.get("megusta")})
+    seg = _json_rama("seguimiento.json", {}) or {}
+    for t in top:
+        sv = seg.get("videos", {}).get(t["ruta"], {})
+        t.update(ultima_hora=sv.get("ultima_hora"), tendencia=sv.get("tendencia"), retencion=sv.get("retencion_pct"))
     top.sort(key=lambda x: -x["vph"])
     return {"canal": est.get("canal", {}), "actividad": actividad[:150], "top": top[:5],
             "informes": list(reversed(_json_rama("informes.json", [])))[:30],
+            "alertas": list(reversed(seg.get("alertas", [])))[:10], "seguimiento_fecha": seg.get("actualizado"),
+            "con_retencion": seg.get("con_retencion", False),
             "tendencias_fecha": (_json_rama("tendencias.json", {}) or {}).get("fecha"), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
@@ -350,8 +356,9 @@ def privacidad():
 Universo Curioso ES.</p>
 <h2>Qué datos usa</h2>
 <ul><li>Un permiso de acceso de Google (token OAuth) con los ámbitos <code>youtube</code>, <code>youtube.upload</code> y
-<code>youtube.readonly</code>, para subir y programar vídeos en el canal del propietario, organizarlos en listas de
-reproducción, mantener la descripción y el banner del canal, y leer las estadísticas públicas del canal y de sus vídeos.</li></ul>
+<code>youtube.readonly</code> y <code>yt-analytics.readonly</code>, para subir y programar vídeos en el canal del propietario,
+organizarlos en listas de reproducción, mantener la descripción y el banner del canal, leer las estadísticas del canal y de
+sus vídeos y la retención media de cada vídeo (YouTube Analytics), solo para mejorar los vídeos del propio canal.</li></ul>
 <h2>Cómo se guardan</h2>
 <p>El permiso se guarda cifrado en los secretos privados del repositorio de GitHub del propietario. No se guarda en
 ningún otro sitio, no se vende ni se comparte con terceros y no se usa para publicidad.</p>

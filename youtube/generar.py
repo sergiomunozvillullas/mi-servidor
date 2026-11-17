@@ -605,6 +605,11 @@ def escribir_meta(video, tema, formato, info, total):
         miniatura.crear(video, miniatura.texto_por_defecto(info, titulo))
     except Exception as e:
         aviso(f"  (sin miniatura de diseño: {e})")
+    try:  # música de fondo y efectos propios (sin copyright); no se repite si el MP4 ya los tiene
+        import ambiente
+        ambiente.ambientar(video)
+    except Exception as e:
+        aviso(f"  (sin música ni efectos: {e})")
 
 
 def solo_ficha(tema, formato):

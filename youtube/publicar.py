@@ -65,9 +65,13 @@ def main():
                 cambios.append(f"quitado {f.parent.name}/{f.name}")
         else:
             solo = slug(args.tema) if args.tema else None
+            pub_f = tmp / "publicados.json"  # lo que ya está en YouTube no vuelve a GitHub (su MP4 ya se borró)
+            ya_subidos = {p["ruta"] for p in json.loads(pub_f.read_text(encoding="utf-8"))} if pub_f.exists() else set()
             for formato in ("shorts", "largos"):
                 for f in sorted((SALIDA / formato).glob("*")) if (SALIDA / formato).exists() else []:
-                    if f.suffix not in EXTENSIONES or (solo and f.stem != solo):
+                    if f.suffix not in EXTENSIONES or (solo and f.name.split(".")[0] != solo):
+                        continue
+                    if f.suffix == ".mp4" and f"{formato}/{f.stem}" in ya_subidos:
                         continue
                     if f.stat().st_size > LIMITE_MB * 1e6:
                         print(f"  me salto {f.name}: pesa más de {LIMITE_MB} MB")

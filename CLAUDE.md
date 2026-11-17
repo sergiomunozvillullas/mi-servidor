@@ -57,6 +57,14 @@
   colores por estado: morado programado, verde subido, rojo eliminado, gris oculto, azul solo en GitHub.
 - Próximamente (el usuario lo pidió para después): subir los mismos vídeos a TikTok e Instagram, y 2 canales de
   YouTube más.
+- **Música y efectos** (`youtube/ambiente.py`, pedido por el usuario): todo vídeo nuevo sale con música de fondo
+  SINTETIZADA aquí (sin copyright; distinta en cada vídeo) según su carpeta: lofi (curiosidades/ciencia/animales/
+  historia), espacio, misterio, terror (dron, latidos, viento, stingers, grito lejano), aventura, synthwave
+  (videojuegos/GTA), comedia; y un kit de efectos sincronizado con el guion como en los reels de referencia (whoosh en
+  cortes, riser+sub en portada, pop+ding en datos, click en listas, impacto final, y palabras que disparan sonido:
+  alarma→sirena, vibra→móvil, grito, explosión, latidos, puerta, récords→brillo). Ducking bajo la voz y -14 LUFS.
+  Lo llama `generar.escribir_meta`; `python youtube/ambiente.py --todos` para los ya hechos. Risas de comedia: no hay
+  sintetizadas (sonarían falsas).
 - La voz (edge-tts) necesita `speech.platform.bing.com` en la red del entorno (ya añadido).
 - Nunca pagar nada, no subir a YouTube sin que lo pida, y marcar siempre «contenido generado con IA».
 - Temas ya hechos: Venus (día más largo que el año), por qué el cielo es azul, plátanos radiactivos,

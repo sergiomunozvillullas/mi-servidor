@@ -75,7 +75,24 @@ no se pasa). Por eso el reparto diario es:
   un texto corto y potente.
 - Encola con `python youtube/publicar.py --tema "gta6 …" --franja gta_1` (o `gta_2`).
 
+## Rutina: ninguna franja vacía
+
+- Cada franja de `cola.json` tiene su **`tema`** (formato + temática fija: «10:00 largo 3D ¿Cómo funciona…?», «19:00 Short
+  de misterio»…). Haz los vídeos de cada franja **según su tema**: así el canal tiene una estructura reconocible.
+- **Ninguna franja activa puede quedarse sin vídeo.** Primero rellena las que tienen 0, luego las que tienen 1, hasta
+  que todas tengan al menos `minimo_por_franja` (2). Solo después, adelanta trabajo.
+- Si aun así una franja se vacía, `subir.py` le presta un vídeo de la franja con más del mismo tipo (red de seguridad,
+  no la norma).
+- El **analista** puede cambiar el `tema` de una franja cuando las estadísticas lo justifiquen (lo dice en el informe y
+  deja `tema_motivo`). Tú sigue siempre el tema que haya en `cola.json`.
+
 ## Pasos
+
+**Avisa a la web de lo que haces** (los bichitos de la oficina se despiertan con esto):
+`python youtube/estado.py productor empieza "Haciendo 4 vídeos: …"` al empezar, por cada vídeo
+`python youtube/estado.py productor paso guion "«Título»"` (y `animacion`, `voz`, `musica`, `miniatura` al llegar a
+cada parte) y `python youtube/estado.py productor termina "4 vídeos en cola"` al acabar (también si algo falla).
+
 
 1. Preparación: `pip install -q -r youtube/requirements.txt` (si no está). Comprueba la voz con una frase corta.
 2. **Mira qué funciona** (antes de decidir temas):

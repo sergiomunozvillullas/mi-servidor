@@ -223,10 +223,13 @@ def _datos():
             "informes": list(reversed(_json_rama("informes.json", [])))[:30],
             "alertas": list(reversed(seg.get("alertas", [])))[:10], "seguimiento_fecha": seg.get("actualizado"),
             "con_retencion": seg.get("con_retencion", False),
+            "estado": _json_rama("estado.json", {}) or {},
             "tendencias_fecha": (_json_rama("tendencias.json", {}) or {}).get("fecha"), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
-            "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"],
+            "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"], "tema": f.get("tema", ""),
+                         "activa": f.get("desde", "0000") <= ahora.date().isoformat() <= f.get("hasta", "9999"),
+                         "desde": f.get("desde"), "hasta": f.get("hasta"),
                          "en_cola": len([v for v in f["videos"] if v not in publicados])} for f in cola.get("franjas", [])],
             "redirect": _redirect(), "ahora": ahora.isoformat()}
 

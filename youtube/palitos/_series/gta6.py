@@ -113,9 +113,9 @@ def mapa(texto, resaltar=None, camara=None, seccion=None, vertical=False):
 
 
 def dos(texto, seccion=None, vertical=False):
-    objs = [{"tipo": "persona", "pos": [-1, 0, 0], "camisa": ROSA, "pantalon": "#2d3446", "peloLargo": True, "pose": "de_pie", "rot": [0, 196, 0],
+    objs = [{"tipo": "persona", "pos": [-1, 0, 0], "camisa": ROSA, "pantalon": "#2d3446", "peloLargo": True, "pose": "de_pie", "rot": [0, 16, 0],
              "etiqueta": "Lucía", "etiquetaClase": "acento", "etiquetaPos": [0, 2.3, 0]},
-            {"tipo": "persona", "pos": [1, 0, 0], "camisa": "#3a4a5c", "pantalon": "#2d3446", "pose": "de_pie", "rot": [0, 160, 0],
+            {"tipo": "persona", "pos": [1, 0, 0], "camisa": "#3a4a5c", "pantalon": "#2d3446", "pose": "de_pie", "rot": [0, -20, 0],
              "etiqueta": "Jason", "etiquetaClase": "azul", "etiquetaPos": [0, 2.3, 0]},
             coche(0, -3, ROSA, rot=10)] + palmeras([-4, 4], z=-4)
     c = cam((0, 1.8, 9), (0, 1.3, 0), 40) if vertical else cam((0, 1.6, 6.5), (0, 1.2, 0), 40, (0.6, 1.5, 6))

@@ -374,6 +374,29 @@
   .zz { position: absolute; z-index: 3; left: 8%; bottom: 46px; font: 800 11px/1 ui-monospace, monospace; color: #b9c0ee; opacity: 0; }
   .puesto.off .zz { animation: zz 3s ease-in-out infinite; }
   @keyframes zz { 0% { opacity: 0; transform: translate(0, 4px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translate(8px, -14px); } }
+  /* bocadillo con los últimos trabajos de cada bichito */
+  .bocadillo { position: absolute; z-index: 20; left: 0; bottom: calc(100% - 4px); width: 300px; max-width: 86vw; padding: 10px 12px; border-radius: 14px;
+    background: rgba(22,26,58,.96); color: #fff; box-shadow: 0 16px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.12);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); opacity: 0; transform: translateY(8px) scale(.96); transform-origin: 20px 100%;
+    pointer-events: none; transition: opacity .2s, transform .25s cubic-bezier(.2,.8,.2,1); text-align: left; }
+  .bocadillo::after { content: ""; position: absolute; left: 22px; bottom: -7px; width: 14px; height: 14px; background: rgba(22,26,58,.96); transform: rotate(45deg);
+    box-shadow: 1px 1px 0 rgba(255,255,255,.12); }
+  .puesto:nth-child(3n) .bocadillo { left: auto; right: 0; transform-origin: calc(100% - 20px) 100%; }
+  .puesto:nth-child(3n) .bocadillo::after { left: auto; right: 22px; }
+  @media (max-width: 720px) { .puesto:nth-child(3n) .bocadillo { left: 0; right: auto; } .puesto:nth-child(2n) .bocadillo { left: auto; right: 0; } }
+  .escena { cursor: pointer; }
+  .escena:hover .bocadillo, .puesto.ver .bocadillo { opacity: 1; transform: none; pointer-events: auto; }
+  .puesto:hover, .puesto.ver { z-index: 10; }
+  .bocadillo h6 { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #b9c0ee; text-transform: uppercase; letter-spacing: .05em; }
+  .bocadillo .fila-b { display: flex; gap: 7px; align-items: flex-start; font-size: 12.5px; line-height: 1.3; padding: 4px 0; border-top: 1px solid rgba(255,255,255,.08); }
+  .bocadillo .fila-b:first-of-type { border-top: 0; }
+  .bocadillo .fila-b span:first-child { flex: none; }
+  .bocadillo .fila-b span:last-child { flex: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+  /* primera fila: el bocadillo se abre hacia abajo para que no lo corte el borde */
+  .puesto:nth-child(-n+3) .bocadillo { bottom: auto; top: calc(100% - 14px); transform-origin: 20px 0; }
+  .puesto:nth-child(-n+3) .bocadillo::after { bottom: auto; top: -7px; box-shadow: -1px -1px 0 rgba(255,255,255,.12); }
+  @media (max-width: 720px) { .puesto:nth-child(3) .bocadillo { bottom: calc(100% - 4px); top: auto; } .puesto:nth-child(3) .bocadillo::after { top: auto; bottom: -7px; } }
+  .bocadillo .fila-b small { display: block; color: #9aa3dd; font-size: 11px; }
   .etq { position: relative; z-index: 2; margin-top: 8px; text-align: center; padding: 0 2px 2px; }
   .etq b { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #fff; }
   .etq b::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #6b7280; }
@@ -704,9 +727,30 @@
       ["Publicador", act, up ? "programó «" + titulo(up) + "» · " + relativo(up.t) : "próxima pasada a las " + proximaActions(), "STUDIO", '<div class="p-sube"><i></i></div><div class="p-barra"></div>'],
       ["Estadísticas", act, (c.vistas != null ? fmtC.format(c.vistas) + " vistas · " : "") + (D.actualizado ? relativo(D.actualizado) : "cada 3 h"), "VISITAS", '<div class="p-num">' + (c.vistas != null ? fmtN.format(c.vistas) : "–") + '</div><svg viewBox="0 0 60 16" style="width:100%"><polyline fill="none" stroke="#3a8dff" stroke-width="2" points="0,14 15,12 30,10 45,6 60,3"/></svg>'],
     ];
-    $("of-plantas").innerHTML = P.map(function (p) {
+    // últimos trabajos de cada bichito, con el color de su estado
+    var C = { verde: "🟢", morado: "🟣", azul: "🔵", gris: "⚪", rojo: "🔴", naranja: "🟠" };
+    var ev = function (tipos, n) { return (D.actividad || []).filter(function (a) { return tipos.indexOf(a.tipo) >= 0; }).slice(0, n || 3); };
+    var nombre = function (a) { return titulo(a) || (a.titulo || "").slice(0, 40); };
+    var fila = function (color, emoji, txt, t) { return '<div class="fila-b"><span>' + C[color] + " " + emoji + "</span><span>" + esc(txt) + (t ? "<small>" + relativo(t) + "</small>" : "") + "</span></div>"; };
+    var deCola = function (emoji, verbo, color) { var xs = ev(["cola"]); return xs.length ? xs.map(function (a) { return fila(color, emoji, verbo + " «" + nombre(a) + "»", a.t); }).join("") : fila("gris", "💤", "Aún nada esta tanda", null); };
+    var B = [
+      fila(D.tendencias_fecha ? "gris" : "naranja", "📈", D.tendencias_fecha ? "Tendencias del " + D.tendencias_fecha.slice(8) + "/" + D.tendencias_fecha.slice(5, 7) + " (lo más visto en España y Shorts que funcionan)" : "Sin tendencias aún", null) +
+        ((D.top || [])[0] ? fila("verde", "🔥", "Tu vídeo que mejor va: «" + D.top[0].titulo + "»", null) : ""),
+      (D.informes || []).slice(0, 3).map(function (r) { return fila("gris", "🧠", "Informe del " + r.fecha.slice(8) + "/" + r.fecha.slice(5, 7) + ": " + (r.resumen || ""), null); }).join("") || fila("gris", "💤", "Primer informe a las 00:00", null),
+      deCola("✍️", "Guion de", "gris"),
+      deCola("🎬", "Animado", "azul"),
+      deCola("🎙️", "Voz para", "gris"),
+      deCola("🎵", "Música para", "gris"),
+      (ev(["miniatura"]).map(function (a) { return fila("verde", "🖼️", "Miniatura puesta en YouTube" + (a.titulo ? ": «" + a.titulo.slice(0, 40) + "»" : ""), a.t); }).join("")) || fila("gris", "💤", "Sin miniaturas nuevas", null),
+      (ev(["programado", "publicado", "borrado", "aviso"], 4).map(function (a) {
+        var m = { programado: ["morado", "📅"], publicado: ["verde", "✅"], borrado: ["rojo", "🗑️"], aviso: ["naranja", "⚠️"] }[a.tipo];
+        return fila(m[0], m[1], a.tipo === "borrado" ? "MP4 borrado de GitHub (ya en YouTube)" : a.tipo === "publicado" ? "Publicado «" + nombre(a) + "»" : a.tipo === "aviso" ? a.texto : "Programado «" + nombre(a) + "»", a.t); }).join("")) || fila("gris", "💤", "Nada subido aún", null),
+      fila("gris", "📊", (c.vistas != null ? fmtN.format(c.vistas) + " vistas · " + (c.suscriptores != null ? c.suscriptores + " suscriptores" : "") : "Sin datos"), D.actualizado) +
+        (ev(["lista"], 2).map(function (a) { return fila("verde", "📁", a.texto, a.t); }).join("")),
+    ];
+    $("of-plantas").innerHTML = P.map(function (p, k) {
       return '<div class="puesto ' + (p[1] ? "on" : "off") + '"><div class="escena"><div class="monitor"><div class="pantalla"><div class="tit"><span>' + p[3] + "</span>" + (p[1] ? "<span style=\"color:#4ade80\">●</span>" : "") + "</div>" + p[4] +
-        "</div></div>" + BICHO + '<span class="zz">z z</span></div><div class="etq"><b>' + p[0] + "</b><small>" + esc(p[2]) + "</small></div></div>";
+        "</div></div>" + BICHO + '<span class="zz">z z</span><div class="bocadillo"><h6>' + p[0] + " · lo último</h6>" + B[k] + '</div></div><div class="etq"><b>' + p[0] + "</b><small>" + esc(p[2]) + "</small></div></div>";
     }).join("");
     var enCola = D.videos.filter(function (v) { return v.estado === "cola"; }).length;
     var hoy = D.videos.filter(function (v) { return v.cuando && new Date(v.cuando).toLocaleDateString("en-CA", { timeZone: TZ }) === hoyM && (v.estado === "publicado" || v.estado === "programado"); });
@@ -718,7 +762,11 @@
     $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " · informe: 00:00";
   }
   setInterval(function () { $("of-reloj").textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }, 1000);
-  setInterval(function () { if (D) oficina(); }, 60000);
+  setInterval(function () { if (D && !document.querySelector(".puesto.ver")) oficina(); }, 60000);
+  $("of-plantas").addEventListener("click", function (e) {  // en el móvil: tocar al bichito abre/cierra su bocadillo
+    var p = e.target.closest(".puesto"); document.querySelectorAll(".puesto.ver").forEach(function (x) { if (x !== p) x.classList.remove("ver"); });
+    if (p) p.classList.toggle("ver");
+  });
   function topVideos() {
     var t = D.top || [];
     $("top").innerHTML = t.length ? t.map(function (v, i) {

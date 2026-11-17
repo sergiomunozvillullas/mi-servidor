@@ -736,7 +736,7 @@
     return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
-  var PRODUCTOR = ["01:47", "10:47", "19:47"];
+  var PRODUCTOR = ["01:47"];
   function oficina() {
     var E = D.estado || {}, vivo = function (x) { return x && x.trabajando && (Date.now() - new Date(x.t)) < 3 * 3600e3; };
     var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, 110), act = ventanaActions();

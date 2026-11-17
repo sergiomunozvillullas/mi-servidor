@@ -1,6 +1,6 @@
 # Productor diario de vídeos (instrucciones para Claude)
 
-Lo lee la tarea programada que se lanza **tres veces al día**. Objetivo: que el canal «Universo Curioso ES»
+Lo lee la tarea programada que se lanza **una vez al día (01:47)**, para gastar menos uso de Claude. Objetivo: que el canal «Universo Curioso ES»
 publique **10 vídeos al día** (6 Shorts verticales de 20-50 s + 4 largos horizontales de 2 a 12 min), que cada
 franja tenga siempre vídeos de sobra en la cola y que el canal **aprenda de sus estadísticas**.
 
@@ -122,7 +122,8 @@ cada parte) y `python youtube/estado.py productor termina "4 vídeos en cola"` a
    - Apunta en 2-3 líneas tu decisión en el resumen final («esta semana van mejor los shorts de terror PS2…»).
 3. **Cuánto hace falta**: lee `cola.json` y `publicados.json` de la rama `videos`
    (`git show origin/videos:cola.json`). En cola = los de cada franja que no están en `publicados.json`.
-   Produce **hasta 4 vídeos** por ejecución (3 ejecuciones al día ≈ 10-12 vídeos), por orden de urgencia:
+   Produce **de una vez, en la única tanda del día, hasta 10 vídeos** (aunque el aviso de la tarea diga «hasta 4»),
+   los necesarios para que todas las franjas activas tengan al menos 2 en cola, por orden de urgencia:
    - Franja con 0-1 en cola: primero. Con 2: 1 si sobra tiempo. Con 3 o más: nada.
    - Los largos tardan más en grabarse: si vas justo de tiempo, prioriza que ninguna franja se quede a cero.
 4. **Qué hacer en cada tipo**:

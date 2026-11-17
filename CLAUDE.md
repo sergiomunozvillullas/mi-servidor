@@ -47,7 +47,7 @@
   procesado** (compactando la rama). Banner y descripción del canal: `youtube/canal/` + `canal.py` (se aplican solos
   una vez; el logo `canal/logo.png` se sube a mano en YouTube Studio, la API no deja).
   Conexión del canal y pausa: web → `/youtube` (secretos YT_CLIENT_ID/SECRET/REFRESH_TOKEN en GitHub; el permiso
-  incluye `youtube` para listas y banner). La producción la hace una tarea programada de Claude (3 veces al día)
+  incluye `youtube` para listas y banner). La producción la hace una tarea programada de Claude (1 vez al día, 01:47; gasta uso del plan de Claude)
   siguiendo `youtube/PRODUCTOR.md`, que primero mira `python youtube/analisis.py` (qué funciona) y `tendencias.json`.
 - **Límite de YouTube**: el canal sube ~10 vídeos cada 24 h (`limite_diario` en `cola.json`; `subir.py` no se pasa).
   **GTA 6** (sale el 19/11/2026): 2 vídeos al día hasta el 1/12 (franjas `gta_1` 13:00 y `gta_2` 20:00, prioridad 1)
@@ -69,7 +69,7 @@
   YouTube más.
 - **Seguimiento cada hora** (Actions, gratis): `subir.seguimiento()` escribe `seguimiento.json` (vistas última hora,
   media, tendencia, retención de YouTube Analytics si el permiso `yt-analytics.readonly` y la API están activos) y
-  registra alertas 🔥 cuando un vídeo despega. Las tareas de Claude (productor 01:47/10:47/19:47 y analista 00:00) se
+  registra alertas 🔥 cuando un vídeo despega. Las tareas de Claude (productor 1 vez al día a las 01:47, hasta 10 vídeos, y analista 00:00) se
   lanzan DENTRO de sesiones fijas con el repo («🏭 Productor de vídeos» y «🧠 Analista del canal»); las sesiones nuevas
   sin repositorio no pueden trabajar.
 - **Informe diario** (pedido por el usuario): tarea programada a las 00:00 (Madrid) que sigue `youtube/ANALISTA.md` y
@@ -78,7 +78,7 @@
   la actividad (3 últimas + hoja con todo) y flechas para mover las franjas en el ordenador.
 - **Oficina** (arriba del Studio, inspirada en un TikTok del usuario): un bichito pixelado por cada proceso real
   (Tendencias, Analista, Guionista, Animador, Voz, Músico, Miniaturas, Publicador, Estadísticas). Teclea cuando su
-  tarea está en marcha (productor 01:47/10:47/19:47, Actions cada 3 h a las :23 UTC, informe 00:00) y duerme si
+  tarea está en marcha (productor 01:47, Actions cada hora a las :23 UTC, informe 00:00) y duerme si
   espera; cinta con los vídeos en cola. Si se cambian horarios de tareas, actualizar `PRODUCTOR` en el HTML.
 - **Música y efectos** (`youtube/ambiente.py`, pedido por el usuario): todo vídeo nuevo sale con música de fondo
   SINTETIZADA aquí (sin copyright; distinta en cada vídeo) según su carpeta: lofi (curiosidades/ciencia/animales/

@@ -53,6 +53,13 @@
   **GTA 6** (sale el 19/11/2026): 2 vídeos al día hasta el 1/12 (franjas `gta_1` 13:00 y `gta_2` 20:00, prioridad 1)
   y 1 al día después (`gta_2`); `sobremesa` apagada y `trasnoche` desde el 2/12. Guiones en `palitos/_series/gta6.py`
   (escenas 3D originales: nunca material de Rockstar). Carpeta/lista «Videojuegos 🎮» y «GTA 6 · Serie completa».
+- **Vídeos REALISTAS** (aprobado por el usuario): `youtube/realista.py` + `palitos/<slug>/guion_real.json`: SOLO mini
+  vídeos reales encadenados (nada de fotos fijas) de fuentes de dominio público: NASA (`images-api.nasa.gov`) y NOAA
+  Ocean Exploration (`oceanexplorer.noaa.gov/wp-json/wp/v2/media?media_type=video&search=…`). Usar trozos SIN rótulos de
+  la fuente, `"rotulo"` para listas, `"encuadre": "completo"` para clips de baja resolución. Hechos: «16 amaneceres»
+  (ISS), «pulpo a 7.000 m» y «7 criaturas del fondo del mar» (largo). Wikimedia Commons da 429 desde aquí.
+- **Fijos**: `cola.json` → `"fijos": [{"ruta","fecha","hora"}]` publica un vídeo concreto a un día y hora concretos, antes
+  que las franjas (respeta el límite diario). El 18/11 el usuario eligió «3 GTA + 3 realistas» (no el 80 % GTA).
 - **Rutina**: cada franja de `cola.json` tiene `tema` fijo (lo puede cambiar el analista según estadísticas, con
   `tema_motivo`); `minimo_por_franja` = 2 y ninguna franja activa puede quedar a 0 (el productor rellena primero las
   vacías; `subir.prestado()` presta un vídeo del mismo tipo como red de seguridad).

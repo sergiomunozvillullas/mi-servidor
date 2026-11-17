@@ -257,6 +257,45 @@ def programar(rama, simular, ahora_utc):
     libres = max(0, limite - recientes)
     if not libres:
         print(f"Ya se han subido {recientes} vídeos en las últimas 24 h (límite {limite}): espero a la siguiente pasada.")
+    # «fijos»: vídeos concretos a un día y hora concretos (pedidos a mano); van antes que todo
+    for f in cola.get("fijos", []):
+        if len(hechas) >= min(MAX_SUBIDAS, libres) or parar:
+            break
+        ruta = f["ruta"]
+        h, m = map(int, f["hora"].split(":"))
+        y, mo, d = map(int, f["fecha"].split("-"))
+        cuando = datetime(y, mo, d, h, m, tzinfo=zona)
+        if ruta in ya or cuando < ahora + timedelta(minutes=MARGEN_MIN) or cuando.date() > ahora.date() + timedelta(days=1) \
+                or not (rama / f"{ruta}.mp4").exists():
+            continue
+        meta = leer(rama, f"{ruta}.json", {})
+        cuerpo = cuerpo_youtube(meta, ruta, cuando.astimezone(ZoneInfo("UTC")))
+        print(f"→ fijo {cuando:%d/%m %H:%M}: {ruta} · «{cuerpo['snippet']['title']}»")
+        if simular:
+            vid, estado = "SIMULADO", "private"
+        else:
+            try:
+                res = subir_video(acceso, rama / f"{ruta}.mp4", cuerpo)
+            except Exception as e:
+                print(f"⛔ Paro las subidas de esta pasada: {e}")
+                parar = True
+                break
+            vid, estado = res["id"], res.get("status", {}).get("privacyStatus")
+            mini = rama / f"{ruta}.mini.jpg"
+            if mini.exists():
+                ok, info = subir_miniatura(acceso, vid, mini)
+                print("   miniatura:", "ok" if ok else "no se pudo")
+        reg = {"ruta": ruta, "franja": f.get("franja", "fijo"), "youtube": vid, "url": f"https://youtu.be/{vid}",
+               "publicar_local": cuando.isoformat(), "subido": ahora_utc.isoformat(timespec="seconds"), "estado": estado}
+        pub.append(reg)
+        ya.add(ruta)
+        meta.update(youtube=vid, youtube_url=reg["url"], publicar=cuando.isoformat())
+        if not simular:
+            guardar(rama, f"{ruta}.json", meta)
+            guardar(rama, "publicados.json", pub)
+            registrar(rama, "programado", f"«{cuerpo['snippet']['title']}» subido y programado para el {cuando:%d/%m/%Y a las %H:%M}", ruta,
+                      cuando=cuando.isoformat(), url=reg["url"])
+        hechas.append(reg)
     # Las franjas con menor «prioridad» se suben primero (YouTube limita las subidas diarias del canal);
     # «desde» / «hasta» (AAAA-MM-DD) limitan las fechas de una franja especial (p. ej. GTA 6).
     # Las prioritarias (GTA 6, prioridad 1) van ANTES que todo, también las de mañana: así el cupo diario nunca

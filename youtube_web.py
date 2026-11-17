@@ -162,6 +162,12 @@ def _datos():
         for v in fr["videos"]:
             franja_de[v] = fr
         rutas += [v for v in pendientes if v not in rutas]
+    for f in cola.get("fijos", []):  # vídeos con día y hora fijos
+        if f["ruta"] not in publicados:
+            estimado[f["ruta"]] = f'{f["fecha"]}T{f["hora"]}:00+01:00'
+            franja_de[f["ruta"]] = {"nombre": "📌 " + f.get("nombre", "Especial")}
+            if f["ruta"] not in rutas:
+                rutas.append(f["ruta"])
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(8) as ex:
         metas = dict(zip(rutas, ex.map(lambda r: _json_rama(f"{r}.json", {}), rutas)))

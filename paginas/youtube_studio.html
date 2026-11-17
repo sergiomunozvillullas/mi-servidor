@@ -461,6 +461,7 @@
   .paquete { position: absolute; bottom: 0; width: 26px; height: 16px; border-radius: 3px; background: #ff0033; animation: viajar 14s linear infinite; }
   .paquete::after { content: ""; position: absolute; left: 10px; top: 4.5px; border-left: 6px solid #fff; border-top: 3.5px solid transparent; border-bottom: 3.5px solid transparent; }
   @keyframes viajar { from { left: -30px; } to { left: 100%; } }
+  .cinta.parada .rodillo { animation: none; opacity: .6; }
   .paquete.emo { background: none; width: auto; height: auto; font-size: 18px; line-height: 1; bottom: -2px; filter: drop-shadow(0 3px 4px rgba(0,0,0,.5)); }
   .paquete.emo::after { display: none; }
   .paquete.caja { background: #5b6390; animation-duration: 26s; }
@@ -803,8 +804,9 @@
     if (ana) { cosas.push(["emo", "🧠"]); txt.push("🧠 escribiendo el informe"); }
     var items = [];
     if (cosas.length) { for (var k = 0; k < 8; k++) items.push(cosas[k % cosas.length]); }
-    else { for (var k2 = 0; k2 < Math.min(6, Math.max(1, enCola)); k2++) items.push(["caja", ""]); }
+    // si nadie trabaja: cinta vacía y parada (nada animándose de más)
     var dur = cosas.length ? 9 : 26;
+    document.querySelector(".cinta").classList.toggle("parada", !cosas.length);
     $("paquetes").innerHTML = items.map(function (it, k) {
       return '<span class="paquete ' + (it[0] === "yt" ? "" : it[0]) + '" style="animation-duration:' + dur + "s;animation-delay:" + (-k * dur / items.length) + 's">' + (it[0] === "emo" ? it[1] : "") + "</span>"; }).join("");
     $("of-cola").innerHTML = (txt.length ? "<b>" + txt.join(" · ") + "…</b> · " : "esperando · ") + enCola + " en cola";

@@ -60,8 +60,8 @@ def _redirect():
     return request.host_url.replace("http://", "https://").rstrip("/") + "/youtube/callback"
 
 
-def _leer_rama(nombre):
-    r = vc._gh("GET", f"/contents/{nombre}?ref={_rama()}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
+def _leer_rama(nombre, rama=None):
+    r = vc._gh("GET", f"/contents/{nombre}?ref={rama or _rama()}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
     return r.text if r.status_code == 200 else None
 
 
@@ -162,6 +162,13 @@ def _json_rama(nombre, defecto):
         return defecto
 
 
+def _equipo():
+    try:
+        return (json.loads(_leer_rama("equipo.json", "videos") or "[]") or [])[-12:]
+    except ValueError:
+        return []
+
+
 def _datos():
     cola = _json_rama("cola.json", None) or {"zona": "Europe/Madrid", "franjas": []}
     pub = _json_rama("publicados.json", [])
@@ -258,7 +265,7 @@ def _datos():
             "alertas": list(reversed(seg.get("alertas", [])))[:10], "seguimiento_fecha": seg.get("actualizado"),
             "con_retencion": seg.get("con_retencion", False),
             "estado": _json_rama("estado.json", {}) or {},
-            "equipo": (_json_rama("equipo.json", []) or [])[-12:] if _cid() == "1" else [],
+            "equipo": _equipo(),  # el equipo es común a los dos canales: su conversación vive en la rama «videos»
             "tendencias_fecha": (_json_rama("tendencias.json", {}) or {}).get("fecha"), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe(CANALES[_cid()]["secreto"]), "canal_id": _cid(),

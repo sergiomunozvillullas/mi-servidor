@@ -289,6 +289,9 @@ def main():
     reg.append({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tipo": "cola", "ruta": None,
                 "texto": f"Noticias: {len(slugs)} vídeos nuevos ({', '.join(v['titulo'][:40] for v in videos[:6])})"})
     (rama / "registro.json").write_text(json.dumps(reg[-500:], ensure_ascii=False, indent=1), encoding="utf-8")
+    (rama / "pase_equipo.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "de": "noticias", "para": "dueño", "texto": f"{len(slugs)} vídeos: " + " · ".join(v["titulo"][:38] for v in videos[:6])},
+        ensure_ascii=False), encoding="utf-8")  # el flujo lo añade a la conversación del equipo (rama «videos»)
     aviso(f"LISTO: {len(slugs)} vídeos de noticias en cola.")
 
 

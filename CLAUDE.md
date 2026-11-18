@@ -7,6 +7,8 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Comando `claude-free` en la terminal del panel: FreeLLMAPI bajo demanda en 127.0.0.1:3001 (se apaga al salir).
   Código `claude_free/claude-free` + `claude_free.py`; detalle en el README. Claves en Render: `GOOGLE_AI_KEY`,
   `OPENROUTER_API_KEY`. Datos en `~/.servidor/freellmapi`. El Estudio Ritmo se quitó para ahorrar memoria.
+- Interfaz web `/claude-free` (`claude_free_web.py` + `paginas/claude_free.html`): `claude -p --resume` por mensaje,
+  stream-json por WebSocket; conversaciones en `~/.servidor/claude-free` (compartidas con la terminal).
 
 ## Videoclips (Editor TikTok de subtítulos)
 - `videoclip_web.py` (web) y `videoclip/` (GitHub Actions). Canciones en la rama `canciones`.

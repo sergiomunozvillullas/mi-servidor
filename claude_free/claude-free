@@ -9,7 +9,8 @@
 # - Claves de las IAs: variables de Render GOOGLE_AI_KEY y OPENROUTER_API_KEY (nunca en el código).
 # - Sus ajustes van a ~/.servidor/freellmapi (sí se guardan en GitHub, rama "datos").
 #
-#   claude-free               abre Claude Code con las IAs gratuitas
+#   claude-free               abre Claude Code con las IAs gratuitas (y te da el enlace a la interfaz web)
+#   claude-free --web         solo te da el enlace a la interfaz web (/claude-free)
 #   claude-free --actualizar  vuelve a descargar FreeLLMAPI y Claude Code
 #   claude-free --estado      dice si FreeLLMAPI está encendido
 #   claude-free --apagar      apaga FreeLLMAPI si se quedó encendido
@@ -21,17 +22,37 @@ CACHE="$HOME/.cache/claude-free"
 APP="$CACHE/freellmapi"
 NPM="$CACHE/npm"
 DATOS="$HOME/.servidor/freellmapi"
+CONFIG_CLAUDE="$HOME/.servidor/claude-free"   # tus conversaciones (se guardan en GitHub, rama datos)
+USOS="$CACHE/usos"
 IMAGEN="tashfeenahmed/freellmapi"
 CORREO="claude-free@example.com"
 
-aviso() { printf '\033[36m[claude-free]\033[0m %s\n' "$*"; }
+aviso() { printf '\033[36m[claude-free]\033[0m %s\n' "$*" >&2; }
 fallo() { printf '\033[31m[claude-free]\033[0m %s\n' "$*" >&2; exit 1; }
 
 encendido() { curl -fs -o /dev/null -m 3 "$URL/api/ping"; }
 
 apagar() {
   pkill -f "$APP/server/dist/index.js" 2>/dev/null && aviso "FreeLLMAPI apagado."
+  rm -rf "$USOS"
   return 0
+}
+
+# Quién está usando FreeLLMAPI: una marca por terminal abierta (su número de proceso) y "web"
+# para la interfaz /claude-free. Solo se apaga cuando ya nadie lo usa.
+usar() { mkdir -p "$USOS" && touch "$USOS/$1"; }
+liberar() {
+  rm -f "$USOS/$1"
+  local marca
+  for marca in "$USOS"/*; do
+    [ -e "$marca" ] || continue
+    case "$(basename "$marca")" in
+      web) [ -n "$(find "$marca" -mmin -20 2>/dev/null)" ] && return 0 ;;   # la web lo usó hace poco
+      *) kill -0 "$(basename "$marca")" 2>/dev/null && return 0 ;;          # otra terminal sigue abierta
+    esac
+    rm -f "$marca"
+  done
+  apagar
 }
 
 descargar_freellmapi() {
@@ -113,9 +134,12 @@ print(json.load(urllib.request.urlopen(peticion, timeout=15))["token"])') || fal
     python3 -c 'import sys,json;print(json.load(sys.stdin)["apiKey"])' || fallo "No pude leer la clave de FreeLLMAPI"
 }
 
+WEB="${RENDER_EXTERNAL_URL:-}/claude-free"
 case "${1:-}" in
+  --web) aviso "Abre la interfaz (pulsa el enlace): $WEB"; exit 0 ;;
   --apagar) apagar; exit 0 ;;
   --estado) if encendido; then aviso "FreeLLMAPI está encendido."; else aviso "FreeLLMAPI está apagado."; fi; exit 0 ;;
+  --liberar) liberar web; exit 0 ;;
   --actualizar) apagar; rm -rf "$APP" "$NPM"; shift ;;
 esac
 
@@ -127,19 +151,31 @@ mkdir -p "$CACHE"
 [ -f "$APP/server/dist/index.js" ] || descargar_freellmapi
 [ -x "$NPM/bin/claude" ] || instalar_claude
 preparar_datos
-
-YA_ESTABA=0
-encendido && YA_ESTABA=1
 encender
 CLAVE="$(clave_unificada)"
 
-# Al salir de Claude (o al cerrar la terminal) se apaga FreeLLMAPI, si lo encendimos nosotros.
-[ "$YA_ESTABA" = 1 ] || { trap apagar EXIT; trap 'exit 129' HUP; trap 'exit 143' TERM; }
+# Lo que necesita Claude Code para hablar con FreeLLMAPI.
+export CLAUDE_CONFIG_DIR="$CONFIG_CLAUDE" ANTHROPIC_BASE_URL="$URL" ANTHROPIC_AUTH_TOKEN="$CLAVE" \
+  ANTHROPIC_MODEL=auto ANTHROPIC_DEFAULT_OPUS_MODEL=auto ANTHROPIC_DEFAULT_SONNET_MODEL=auto \
+  ANTHROPIC_DEFAULT_HAIKU_MODEL=auto DISABLE_AUTOUPDATER=1 CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+unset ANTHROPIC_API_KEY
+
+# Modo para la interfaz web (/claude-free): deja FreeLLMAPI encendido y le pasa a la web
+# (por la salida estándar, nunca por pantalla) cómo lanzar Claude Code.
+if [ "${1:-}" = "--entorno" ]; then
+  usar web
+  python3 -c 'import json, os, sys
+nombres = ["CLAUDE_CONFIG_DIR", "ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_MODEL",
+           "ANTHROPIC_DEFAULT_OPUS_MODEL", "ANTHROPIC_DEFAULT_SONNET_MODEL", "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+           "DISABLE_AUTOUPDATER", "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"]
+print(json.dumps({"claude": sys.argv[1], "env": {n: os.environ[n] for n in nombres}}))' "$NPM/bin/claude"
+  exit 0
+fi
+
+# Al salir de Claude (o al cerrar la terminal) se apaga FreeLLMAPI, salvo que la web lo esté usando.
+usar "$$"
+trap 'liberar "$$"' EXIT; trap 'exit 129' HUP; trap 'exit 143' TERM
 
 aviso "Listo. Estás usando IAs gratuitas (no gasta tu plan de Claude). Para salir: /exit"
-unset ANTHROPIC_API_KEY
-CLAUDE_CONFIG_DIR="$CACHE/config" \
-ANTHROPIC_BASE_URL="$URL" ANTHROPIC_AUTH_TOKEN="$CLAVE" \
-ANTHROPIC_MODEL=auto ANTHROPIC_DEFAULT_OPUS_MODEL=auto ANTHROPIC_DEFAULT_SONNET_MODEL=auto \
-ANTHROPIC_DEFAULT_HAIKU_MODEL=auto DISABLE_AUTOUPDATER=1 CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 \
-  "$NPM/bin/claude" "$@"
+aviso "¿Prefieres verlo como una app? Pulsa: $WEB"
+"$NPM/bin/claude" "$@"

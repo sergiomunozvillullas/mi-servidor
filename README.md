@@ -58,7 +58,22 @@ Se abre Claude Code igual que siempre, pero usando IAs gratuitas (Gemini, Nemotr
 - Solo funciona **dentro de esta terminal**. La app de Claude del móvil/web siempre usa tu plan de Claude:
   cuando se te renueve, simplemente vuelve a usar la app.
 - La primera vez (y tras cada reinicio de Render) descarga FreeLLMAPI y Claude Code en `~/.cache` (1-2 minutos).
-- Otros usos: `claude-free --estado`, `claude-free --apagar` (si se quedó encendido), `claude-free --actualizar`.
+- Otros usos: `claude-free --estado`, `claude-free --apagar` (si se quedó encendido), `claude-free --actualizar`,
+  `claude-free --web` (te da el enlace a la interfaz).
+
+### Interfaz tipo app (`/claude-free`)
+
+Si prefieres una pantalla como la de la app en vez de la terminal, abre **`/claude-free`** (botón **✳️ Claude gratis**
+en el panel y en la barra de la terminal; `claude-free` también te da el enlace al arrancar). Funciona en el móvil.
+
+- Conversaciones a la izquierda (las mismas que en la terminal: puedes empezar en una y seguir en la otra), chat en el
+  centro y, plegadas, las herramientas que usa Claude con su resultado. Botón ■ para parar una respuesta.
+- Arriba eliges qué puede hacer sin preguntarte: **🔒 Seguro** (lee y edita archivos) o **⚡ Total** (también ejecuta
+  comandos). La web no puede pedirte permiso a mitad de una respuesta como la terminal.
+- Trabaja en tu carpeta del servidor. Las IAs se encienden al escribir y se apagan solas tras 15 minutos sin usarla.
+- Las conversaciones se guardan en `~/.servidor/claude-free` (rama `datos`), así que sobreviven a los reinicios.
+- Tus sesiones de la nube de Claude no pueden salir aquí: esas siempre usan tu plan de Claude.
+- Código: `claude_free_web.py` (servidor) y `paginas/claude_free.html` (la página).
 - Usa primero la IA más lista disponible y, si se le acaba el cupo, pasa a la siguiente. Solo usa modelos que
   saben usar herramientas.
 

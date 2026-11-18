@@ -8,6 +8,7 @@ from flask import Flask, jsonify, redirect, request, session, url_for
 
 import almacen
 import claude_free
+import claude_free_web
 import comun
 import despertador
 import proxy
@@ -23,6 +24,7 @@ app.config.update(SESSION_COOKIE_NAME="mi_servidor_sesion", SESSION_COOKIE_HTTPO
 terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
 app.register_blueprint(youtube_web.bp)
+app.register_blueprint(claude_free_web.bp)
 almacen.arrancar()
 despertador.arrancar()
 claude_free.arrancar()
@@ -147,7 +149,11 @@ def panel():
     yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
           "<span class=muted>🔒 10 vídeos al día (6 Shorts + 4 largos), listas, estadísticas y tendencias</span></td>"
           f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
-    filas = videoclips + yt + "".join(fila(a) for a in proxy.apps() if a["puerto"] != claude_free.PUERTO)
+    claude_gratis = ("<tr><td class=ico>✳️</td><td><b>Claude gratis</b><br>"
+                     "<span class=muted>🔒 Claude Code con IAs gratuitas cuando se acaba tu plan</span></td>"
+                     f"<td><div class=acciones-app><a class=btn href='/claude-free' target=_blank>Abrir</a>"
+                     f"{copiar(base + '/claude-free')}</div></td></tr>")
+    filas = claude_gratis + videoclips + yt + "".join(fila(a) for a in proxy.apps() if a["puerto"] != claude_free.PUERTO)
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"

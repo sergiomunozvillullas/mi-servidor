@@ -30,12 +30,14 @@ PAGINA_TERMINAL = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <style>html,body{margin:0;height:100%;background:#000}
 #barra{font:13px system-ui;color:#aaa;background:#111;padding:6px 12px;display:flex;gap:16px}
 #barra a{color:#aaa}#estado{flex:1}#t{position:absolute;top:30px;left:0;right:0;bottom:0;padding:4px}</style></head><body>
-<div id="barra"><span id="estado">Conectando…</span><a href="/panel">Panel</a><a href="/salir">Salir</a></div><div id="t"></div>
+<div id="barra"><span id="estado">Conectando…</span><a href="/claude-free" target="_blank">✳️ Claude gratis</a><a href="/panel">Panel</a><a href="/salir">Salir</a></div><div id="t"></div>
 <script src="https://cdn.jsdelivr.net/npm/@xterm/xterm@5.5.0/lib/xterm.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@xterm/addon-fit@0.10.0/lib/addon-fit.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@xterm/addon-web-links@0.11.0/lib/addon-web-links.js"></script>
 <script>
 const term = new Terminal({cursorBlink:true, fontSize:14});
 const fit = new FitAddon.FitAddon(); term.loadAddon(fit);
+term.loadAddon(new WebLinksAddon.WebLinksAddon());  // los enlaces (p. ej. el de claude-free) se abren con un toque
 term.open(document.getElementById('t')); fit.fit();
 const estado = document.getElementById('estado');
 const ws = new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/terminal/ws');

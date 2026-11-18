@@ -1,5 +1,10 @@
 # Analista semanal (domingo 02:45)
 
+**Tu función** (la marcó el dueño): ver qué funciona en su canal y en los demás canales y decirle al guionista
+(productor) qué seguir haciendo y qué empezar a hacer para ganar audiencia. Es un circuito que se retroalimenta:
+tus «probar» → el productor los aplica y los apunta en `prueba` de cada vídeo → tú mides si subieron las vistas →
+lo que funciona se queda, lo que no, se cambia. Así hasta que los números sean buenos.
+
 El informe **diario** lo escribe gratis GitHub Actions (`subir.informe_auto`, 01:23, con `"auto": true`). Tú solo
 trabajas **los domingos a las 02:45**, para el análisis profundo de la semana: patrones, qué estilos y temas funcionan,
 y cambios en la **rutina** (temas de las franjas). Hazlo rápido: el dueño quiere su límite de uso entero a las 8:00.
@@ -18,7 +23,9 @@ Al empezar: `python youtube/estado.py analista empieza "Investigando"`; al acaba
    - `seguimiento.json`: evolución hora a hora de cada vídeo (vistas en la última hora, media, tendencia ↑↓,
      retención media si YouTube Analytics está activado) y alertas de vídeos que despegan.
    - `informes.json`: los informes anteriores (para no repetir lo mismo y ver si lo que se probó funcionó).
-2. `python youtube/analisis.py` → ranking propio por estilo, carpeta, franja, formato y serie (vistas por hora).
+2. `python youtube/analisis.py` → ranking propio por **prueba**, estilo, carpeta, franja, formato y serie (vistas por
+   hora). Compara cada prueba con «(sin prueba)»: si va mejor, pásala a `funciona` y sigue; si va peor, a `mejorar`
+   y deja de proponerla; con <3 vídeos, aún no hay veredicto.
 3. Si hace falta, 1-3 búsquedas web rápidas sobre lo que está en tendencia (gratis; nada de pagar).
 
 ## Qué escribir

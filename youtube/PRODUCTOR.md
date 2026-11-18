@@ -17,7 +17,8 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
    lo que mejor va y temas ya hechos (no repetir). Produce lo que dice «TOTAL A PRODUCIR» (máx. 10); si es 0, acaba.
 2. Por cada vídeo: comprueba el dato (2 fuentes fiables), escribe `palitos/<slug>/` + `info.json` con:
    `titulo` (≤70 caracteres, 1 emoji como mucho), `descripcion` (2-4 frases), `fuentes`, `carpeta`, `hashtags` (3-5),
-   `miniatura` (2-5 palabras, `*palabra*` en amarillo), `serie`/`episodio` si es serie.
+   `miniatura` (2-5 palabras, `*palabra*` en amarillo), `serie`/`episodio` si es serie, y `prueba`: el punto de
+   «HOY VAMOS A» que aplica ese vídeo, copiado tal cual (así el analista mide si funcionó; vacío si ninguno).
 3. `python youtube/tanda.py grabar slug1 slug2 …` (graba 2 a la vez, respeta la hora límite, avisa a la web) → mira
    cada `output/revision/<slug>.jpg`; si algo está roto, corrige y graba solo ese.
 4. `python youtube/tanda.py encolar slug1:franja slug2:franja …` (encola y avisa a la web de que has terminado).

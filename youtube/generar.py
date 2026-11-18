@@ -590,7 +590,7 @@ def escribir_meta(video, tema, formato, info, total):
         "titulo": titulo, "tema": tema, "slug": video.stem, "formato": "short" if formato == "serie" else formato,
         "serie": info.get("serie", ""), "episodio": info.get("episodio"),
         "estilo": info.get("estilo") or estilo_de(video, formato), "hashtags": info.get("hashtags", []),
-        "miniatura": info.get("miniatura", ""),
+        "miniatura": info.get("miniatura", ""), "prueba": info.get("prueba", ""),
         "carpeta": (info.get("carpeta") or "curiosidades").lower(),
         "duracion": round(total, 1), "gancho": info.get("gancho", "").replace("*", ""),
         "descripcion": info.get("descripcion", ""), "fuentes": info.get("fuentes", []),

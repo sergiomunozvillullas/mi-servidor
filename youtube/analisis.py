@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""¿Qué funciona mejor en el canal? Ranking por estilo, carpeta, franja, formato y serie.
+"""¿Qué funciona mejor en el canal? Ranking por prueba (del informe), estilo, carpeta, franja, formato y serie.
 
     python youtube/analisis.py            # tabla legible
     python youtube/analisis.py --json     # lo mismo en JSON (para el productor)
@@ -43,7 +43,7 @@ def datos():
             "ruta": p["ruta"], "titulo": meta.get("titulo", p["ruta"]), "url": p.get("url"),
             "formato": "short" if p["ruta"].startswith("shorts/") else "largo",
             "estilo": meta.get("estilo", "?"), "carpeta": meta.get("carpeta", "?"), "franja": p.get("franja", "?"),
-            "serie": meta.get("serie") or "(suelto)", "horas": round(horas, 1), "vistas": vistas,
+            "serie": meta.get("serie") or "(suelto)", "prueba": meta.get("prueba") or "(sin prueba)", "horas": round(horas, 1), "vistas": vistas,
             "vph": round(vistas / horas, 2), "megusta": s.get("megusta", 0), "comentarios": s.get("comentarios", 0),
             "interaccion": round(100 * (s.get("megusta", 0) + 2 * s.get("comentarios", 0)) / vistas, 1) if vistas else 0.0,
         })
@@ -67,7 +67,7 @@ def main():
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
     filas = datos()
-    res = {"publicados": len(filas), "por": {c: agrupar(filas, c) for c in ("estilo", "carpeta", "franja", "formato", "serie")},
+    res = {"publicados": len(filas), "por": {c: agrupar(filas, c) for c in ("prueba", "estilo", "carpeta", "franja", "formato", "serie")},
            "mejores": sorted(filas, key=lambda f: -f["vph"])[:8], "peores": sorted(filas, key=lambda f: f["vph"])[:5]}
     if args.json:
         print(json.dumps(res, ensure_ascii=False, indent=1))

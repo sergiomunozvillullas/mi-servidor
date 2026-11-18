@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tiburones",
+ "escenas": [
+  {
+   "texto": "Los tiburones son más antiguos que los *árboles*. Y no es broma.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22047/22047-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los primeros restos de tiburón tienen unos *cuatrocientos cincuenta millones* de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12391/12391-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los primeros árboles aparecieron unos *sesenta millones* de años después.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/121/121-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Han sobrevivido a las *cinco* grandes extinciones, incluida la de los dinosaurios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22048/22048-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Ojo: aquellos tiburones no eran como los de hoy, pero son de la *misma familia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4406/4406-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué otro animal crees que es más viejo que los árboles? Te leo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22046/22046-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

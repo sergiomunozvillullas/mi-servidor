@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Hessdalen",
+ "escenas": [
+  {
+   "texto": "En un valle de *Noruega* aparecen luces en el cielo que nadie ha sabido explicar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31626/31626-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Se llama *Hessdalen*. Las luces empezaron a verse en diciembre de mil novecientos ochenta y uno.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4281/4281-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Bolas brillantes que *flotan*, se quedan quietas y desaparecen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46203/46203-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Desde mil novecientos noventa y ocho hay una *estación* de medición vigilando el cielo día y noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30910/30910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hay hipótesis, pero ninguna explicación *convincente*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4093/4093-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué crees que son? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Peligro",
+ "escenas": [
+  {
+   "texto": "*NUNCA* mezcles lejía y amoniaco para limpiar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27465/27465-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Juntos sueltan un gas tóxico llamado *cloramina*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5319/5319-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Pica en los ojos, hace *toser* y puede dejarte sin respiración.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33705/33705-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Y la lejía con productos *ácidos*, como algunos antical, suelta otro gas: cloro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20685/20685-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Si te pasa: sal a respirar aire fresco, ventila y llama al *uno uno dos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15735/15735-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Compártelo con quien limpia en tu casa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27465/27465-720.mp4",
+    "desde": 5,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

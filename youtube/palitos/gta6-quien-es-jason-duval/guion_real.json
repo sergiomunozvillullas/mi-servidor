@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Jason",
+ "escenas": [
+  {
+   "texto": "Todo el mundo habla de Lucía. Pero ¿quién es *Jason Duval*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39808/39808-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es el otro protagonista de GTA seis: un *exmilitar*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47615/47615-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Según Rockstar, trabaja en los *cayos* de Leonida para unos traficantes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46005/46005-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su jefe es un tal *Brian*, que lleva el negocio con su mujer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49440/49440-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Jason quiere una vida *fácil*. Y entonces aparece Lucía…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44545/44545-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Jason o Lucía: quién te cae mejor? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "neon"
+}

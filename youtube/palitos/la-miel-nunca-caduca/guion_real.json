@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Miel",
+ "escenas": [
+  {
+   "texto": "¿Sabías que la miel *nunca* caduca?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2801/2801-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En tumbas del antiguo Egipto se han encontrado tarros de miel de *miles de años*… y seguía comestible.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46375/46375-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El secreto: casi no tiene *agua*. Es tan dulce que las bacterias se secan antes de poder crecer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11707/11707-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Además es *ácida*, y las abejas le añaden una enzima que produce agua oxigenada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8596/8596-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Eso sí: si la dejas abierta, absorbe humedad y entonces *sí* se puede estropear.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2690/2690-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Tienes un tarro viejo en casa? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4860/4860-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

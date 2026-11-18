@@ -72,3 +72,10 @@ un resumen de 2-3 líneas. No toques los vídeos de la cola (sí `hora`/`tema` d
 y crea al Guionista pasándole tus 3 «probar».
 
 ## Notas del dueño
+
+## Notas del dueño (prueba de voz y de formato)
+- Vídeo de referencia de voz y ritmo: https://www.youtube.com/shorts/MpKHEZ9fGCw (le gusta más este tipo de voz). El analista no pudo verlo
+  desde el entorno (YouTube bloquea la descarga); si hace falta el detalle, pedirlo al dueño en vez de inventarlo.
+- Lo que funciona hoy y se mantiene: 1 vídeo de sticks, 1 de GTA (novedad) y 1 de realidad (NASA/NOAA).
+- El vídeo de prueba de cada día (el extra) se hace en el estilo de la referencia de arriba: decirlo al guionista y al montador.
+- Ten en cuenta las horas de subida de las franjas de `cola.json` al decidir la `hora` de cada vídeo.

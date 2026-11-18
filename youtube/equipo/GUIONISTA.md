@@ -11,3 +11,8 @@ Al acabar los guiones:
 2. Sigue `youtube/equipo/PASE.md` (eres «guionista»): pásale al Montador la rama y la lista `slug:franja`.
 
 ## Notas del dueño
+
+## Notas del dueño (voz de prueba)
+- Los vídeos de prueba que pase el analista se escriben con el tipo de voz del vídeo de referencia
+  https://www.youtube.com/shorts/MpKHEZ9fGCw (le gusta más ese tipo de voz). Si no está claro, preguntar al analista.
+- Los vídeos normales (sticks, GTA, realidad) no cambian de estilo.

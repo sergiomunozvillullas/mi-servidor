@@ -79,3 +79,5 @@ y crea al Guionista pasándole tus 3 «probar».
 - Lo que funciona hoy y se mantiene: 1 vídeo de sticks, 1 de GTA (novedad) y 1 de realidad (NASA/NOAA).
 - El vídeo de prueba de cada día (el extra) se hace en el estilo de la referencia de arriba: decirlo al guionista y al montador.
 - Ten en cuenta las horas de subida de las franjas de `cola.json` al decidir la `hora` de cada vídeo.
+- Horas de subida: cuando veas qué horas dan más audiencia, escríbelas en tu pase (`estado.py pase analista productor …`)
+  con la franja y la hora recomendadas, para que quien sube los vídeos ajuste la `hora` de esas franjas en `cola.json`.

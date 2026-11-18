@@ -39,7 +39,30 @@ FEEDS = {
     "mundo_en": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
     "portada_en": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
 }
-MODELOS = ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite")
+MODELOS_RESERVA = ("gemini-3.7-flash", "gemini-3-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite")
+
+
+def modelos(clave):
+    """Pregunta a Google qué modelos hay (los nombres cambian cada pocos meses) y ordena: flash más nuevo primero."""
+    try:
+        r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                   headers={"x-goog-api-key": clave})
+        ms = json.load(urllib.request.urlopen(r, timeout=30)).get("models", [])
+    except Exception as e:
+        aviso(f"  (no pude listar los modelos: {e})")
+        return list(MODELOS_RESERVA)
+    malos = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview", "thinking", "robotics", "learnlm", "gemma")
+    nombres = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+    buenos = [n for n in nombres if n.startswith("gemini") and not any(x in n for x in malos)]
+
+    def nota(n):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        ver = float(v.group(1)) if v else 0
+        tipo = 0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2  # flash > flash-lite > pro (cuota)
+        return (tipo, -ver, len(n))
+    orden = sorted(buenos, key=nota)[:5]
+    aviso(f"  modelos Gemini disponibles: {', '.join(orden) or 'ninguno'}")
+    return orden or list(MODELOS_RESERVA)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
 
 
@@ -106,7 +129,7 @@ def gemini(prompt):
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}}).encode()
     ultimo = None
-    for m in MODELOS:
+    for m in modelos(clave):
         try:
             r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                        data=cuerpo, headers={"Content-Type": "application/json", "x-goog-api-key": clave})

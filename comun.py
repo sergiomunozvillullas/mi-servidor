@@ -44,7 +44,9 @@ def entorno_usuario(**extra):
     venv_app = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".venv")
     rutas = [r for r in entorno.get("PATH", "/usr/bin:/bin").split(":") if r and not r.startswith(venv_app)]
     local_bin = os.path.join(ESPACIO, ".local", "bin")
-    entorno.update(HOME=ESPACIO, PATH=":".join([local_bin, *_bin_python_moderno(), *rutas]))
+    # Comandos del propio servidor (claude-free), siempre la versión del código y por delante de copias viejas.
+    comandos = os.path.join(os.path.dirname(os.path.abspath(__file__)), "claude_free")
+    entorno.update(HOME=ESPACIO, PATH=":".join([comandos, local_bin, *_bin_python_moderno(), *rutas]))
     entorno.update(extra)
     return entorno
 

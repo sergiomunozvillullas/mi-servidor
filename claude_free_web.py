@@ -148,7 +148,7 @@ def mensajes(sesion_id):
 # --- Encender / apagar FreeLLMAPI ----------------------------------------------------------
 
 def _comando():
-    return claude_free.DESTINO if os.path.exists(claude_free.DESTINO) else claude_free.ORIGEN
+    return claude_free.COMANDO
 
 
 def _liberar():
@@ -194,7 +194,8 @@ def _preparar(enviar):
 
     hilo = threading.Thread(target=avisos, daemon=True)
     hilo.start()
-    salida, _ = proceso.communicate(timeout=600)
+    salida = proceso.stdout.read()  # los avisos (stderr) los lee solo el hilo de arriba
+    proceso.wait(timeout=600)
     hilo.join(timeout=5)
     if proceso.returncode != 0:
         raise RuntimeError("No se pudo preparar claude-free (mira los avisos de arriba).")

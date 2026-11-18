@@ -83,4 +83,4 @@ Los ajustes de FreeLLMAPI se guardan en `~/.servidor/freellmapi` (rama `datos`);
 
 **Memoria**: el plan gratis de Render tiene 512 MB y claude-free usa unos 300 MB mientras está abierto. Si Render
 llegara a reiniciarse, vuelve a abrir la terminal y escribe `claude-free` otra vez.
-Código: `claude_free/claude-free` (el comando) y `claude_free.py` (lo instala al arrancar).
+Código: `claude_free/claude-free` (el comando; la terminal lo usa directamente desde el código) y `claude_free.py`.

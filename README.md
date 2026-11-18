@@ -71,7 +71,8 @@ en el panel y en la barra de la terminal; `claude-free` también te da el enlace
 - Arriba eliges qué puede hacer sin preguntarte: **🔒 Seguro** (lee y edita archivos) o **⚡ Total** (también ejecuta
   comandos). La web no puede pedirte permiso a mitad de una respuesta como la terminal.
 - Trabaja en tu carpeta del servidor. Las IAs se encienden al escribir y se apagan solas tras 15 minutos sin usarla.
-- Las conversaciones se guardan en `~/.servidor/claude-free` (rama `datos`), así que sobreviven a los reinicios.
+- Las conversaciones se guardan en `~/.servidor/claude-free` (rama `datos`) al terminar cada respuesta, así que
+  sobreviven a los reinicios (las de la terminal, en el guardado de cada 5 minutos).
 - Tus sesiones de la nube de Claude no pueden salir aquí: esas siempre usan tu plan de Claude.
 - Código: `claude_free_web.py` (servidor) y `paginas/claude_free.html` (la página).
 - Usa primero la IA más lista disponible y, si se le acaba el cupo, pasa a la siguiente. Solo usa modelos que

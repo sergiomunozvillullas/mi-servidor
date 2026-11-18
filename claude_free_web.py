@@ -18,6 +18,7 @@ import time
 
 from flask import Blueprint, jsonify, send_file
 
+import almacen
 import claude_free
 import comun
 import terminal
@@ -321,6 +322,10 @@ def conversacion_ws(ws):
             with _lock:
                 _estado["ocupado"] = False
                 _estado["ultimo_uso"] = time.time()
+            try:  # guardar ya la conversación en GitHub (si no, espera al guardado de cada 5 min)
+                almacen.pedir_guardado()
+            except Exception:
+                pass
 
 
 # --- Página y API --------------------------------------------------------------------------

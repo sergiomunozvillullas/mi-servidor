@@ -1,0 +1,80 @@
+name: "Noticias: El Mundo en 4 Horas"
+
+# Canal 2. Cada 4 horas (01:07, 05:07, 09:07, 13:07, 17:07, 21:07 hora de Madrid en invierno): lee Google Noticias,
+# la IA gratuita (Gemini) elige las noticias más importantes, se graban Shorts con vídeo real (Mixkit) y se suben.
+on:
+  schedule:
+    - cron: "7 0,4,8,12,16,20 * * *"
+  workflow_dispatch:
+    inputs:
+      maximo:
+        description: "Vídeos normales por tanda (5-6 si hay una noticia muy importante)"
+        default: "4"
+      sin_subir:
+        description: "Solo grabar (no subir a YouTube)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias
+  cancel-in-progress: false
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: noticias
+          path: rama-noticias
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q edge-tts numpy pillow requests
+      - name: Buscar noticias y grabar los vídeos
+        env:
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+        run: python youtube/noticias.py --rama rama-noticias --max "${{ inputs.maximo || '4' }}"
+      - name: Subir a YouTube (canal 2)
+        id: subir
+        if: ${{ inputs.sin_subir != true }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+          CANAL_NOMBRE: "El Mundo en 4 Horas"
+          CANAL_PIE: "🔔 Suscríbete a El Mundo en 4 Horas 🌍: lo más importante del mundo, cada 4 horas."
+          CANAL_ETIQUETAS: "noticias,ultima hora,el mundo en 4 horas,actualidad"
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then
+            echo "El canal 2 aún no está conectado (falta YT2_REFRESH_TOKEN): conéctalo en la web → Studio → El Mundo en 4 Horas."
+            exit 0
+          fi
+          python youtube/subir.py --rama rama-noticias
+          if [ ! -f rama-noticias/canal_ok ]; then
+            CANAL_DIR=canal2 python youtube/canal.py && date -u +%FT%TZ > rama-noticias/canal_ok || true
+          fi
+      - name: Guardar en la rama «noticias»
+        if: always()
+        working-directory: rama-noticias
+        run: |
+          git config user.name "noticias-automatico"
+          git config user.email "noticias-automatico@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -q -m "Noticias $(date -u +%F\ %H:%M)"
+          for i in 1 2 3 4; do
+            git push origin HEAD:noticias && exit 0
+            git pull -q --rebase origin noticias || true
+            sleep $((i * 5))
+          done
+          exit 1

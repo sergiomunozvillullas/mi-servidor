@@ -110,6 +110,14 @@
   .top-v .tt small { font-size: 12px; color: var(--label2); }
   .top-v .vacio-top { font-size: 13px; color: var(--label2); line-height: 1.4; }
   /* actividad + informe, lado a lado; el que se pulsa se estira y el otro queda pequeño abajo a la derecha */
+  .selector { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .selector button { display: flex; align-items: center; gap: 8px; border: 0; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600;
+    padding: 5px 14px 5px 5px; border-radius: 999px; background: var(--fill); color: var(--label2); transition: background .2s, color .2s; }
+  .selector button img { width: 26px; height: 26px; border-radius: 50%; }
+  .selector button[aria-pressed="true"] { background: #ff3b30; color: #fff; box-shadow: 0 6px 18px rgba(255,59,48,.3); }
+  .panel-duo > header .logo-c { width: 30px; height: 30px; border-radius: 50%; flex: none; }
+  .panel-duo .hoy-c { margin: 4px 18px 6px; font-size: 13px; color: var(--label2); }
+  .panel-duo .ir-c { margin: 2px 18px 8px; border: 0; background: none; color: #0a84ff; font: inherit; font-size: 14px; cursor: pointer; padding: 0; }
   .duo { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 30px; align-items: stretch; }
   .panel-duo { display: flex; flex-direction: column; }
   .panel-duo > .cuerpo { flex: 1; display: flex; flex-direction: column; }
@@ -484,11 +492,14 @@
 <main class="wrap">
   <section class="cab">
     <div class="avatar" id="avatar">U</div>
-    <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Antes de Dormir</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div></div>
+    <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Antes de Dormir</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div>
+      <div class="selector" id="selector" role="group" aria-label="Elegir canal">
+        <button data-c="1" aria-pressed="true"><img src="/youtube/logo?canal=1" alt="">Antes de Dormir</button>
+        <button data-c="2" aria-pressed="false"><img src="/youtube/logo?canal=2" alt="">El Mundo en 4 Horas</button></div></div>
   </section>
 
   <section class="oficina" id="oficina" aria-label="Así está trabajando el equipo">
-    <div class="of-cab"><span class="of-rotulo"><i></i>UNIVERSO CURIOSO · OFICINA</span>
+    <div class="of-cab"><span class="of-rotulo"><i></i><span id="of-nombre">ANTES DE DORMIR</span> · OFICINA</span>
       <span class="of-info"><span id="of-hoy">hoy: –</span><span class="of-reloj" id="of-reloj">--:--</span></span></div>
     <div class="of-plantas" id="of-plantas"></div>
     <div class="cinta"><span class="cafe" title="máquina de café"></span><div class="rodillo"></div><div class="paquetes" id="paquetes"></div><small id="of-cola">– en cola</small></div>
@@ -511,12 +522,12 @@
   <div class="franjas-caja"><button class="flecha izq" id="fr-izq" aria-label="Anteriores">‹</button><section class="franjas" id="franjas"></section><button class="flecha der" id="fr-der" aria-label="Siguientes">›</button></div>
 
   <section class="duo" id="duo">
-    <article class="panel-duo" data-p="act"><header><h2>Actividad</h2><span class="estirar" aria-hidden="true">⤢</span></header>
+    <article class="panel-duo" data-p="act"><header><img class="logo-c" src="/youtube/logo?canal=1" alt=""><h2>Antes de Dormir</h2><span class="estirar" aria-hidden="true">⤢</span></header>
       <div class="mini-txt" id="mini-act"></div>
       <div class="cuerpo"><section class="actividad" id="actividad"><div class="act"><div class="tx"><div class="d">Cargando…</div></div></div></section></div></article>
-    <article class="panel-duo" data-p="inf"><header><h2>Hoy en el canal</h2><span class="nuevo"><i></i>Investigado hoy</span><span class="estirar" aria-hidden="true">⤢</span></header>
+    <article class="panel-duo" data-p="inf"><header><img class="logo-c" src="/youtube/logo?canal=2" alt=""><h2>El Mundo en 4 Horas</h2><span class="nuevo"><i></i>Noticias</span><span class="estirar" aria-hidden="true">⤢</span></header>
       <div class="mini-txt" id="mini-inf"></div>
-      <div class="cuerpo"><section id="informe"><div class="inf"><p class="res">Cargando…</p></div></section></div></article>
+      <div class="cuerpo"><section class="actividad" id="informe"><div class="act"><div class="tx"><div class="d">Cargando…</div></div></div></section></div></article>
   </section>
 
 
@@ -543,17 +554,20 @@
       <div class="conectar" id="conectar">
         <ol><li>En Google Cloud → Clientes, abre tu cliente web (redirección: <code id="aj-redir"></code>).</li>
           <li>Copia el ID de cliente y crea un secreto nuevo («Add secret»).</li></ol>
-        <form method="post"><input type="hidden" name="accion" value="conectar">
+        <form method="post"><input type="hidden" name="accion" value="conectar"><p class="aviso-c" id="aviso-c" style="margin:0 0 8px;font-size:13px"></p>
           <input name="client_id" placeholder="ID de cliente (…apps.googleusercontent.com)" autocomplete="off">
           <input name="client_secret" type="password" placeholder="Secreto del cliente (GOCSPX-…)" autocomplete="off">
           <button class="boton lleno" style="width:100%">Conectar con YouTube</button></form>
       </div>
       <form class="fila" method="post" id="f-pausa"><input type="hidden" name="accion" id="accion-pausa" value="pausar">
-        <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small>10 al día (el máximo que deja YouTube), con 2 de GTA 6 hasta el 1/12 y 1 después</small></div>
+        <span class="ico" style="background:#34c759">⏱</span><div class="tx">Subidas automáticas<small id="txt-subidas">10 al día (el máximo que deja YouTube), con 2 de GTA 6 hasta el 1/12 y 1 después</small></div>
         <button type="submit" class="interruptor" id="interruptor" aria-label="Activar o pausar subidas"></button></form>
       <form class="fila" method="post"><input type="hidden" name="accion" value="ahora">
-        <span class="ico" style="background:#0a84ff">↻</span><div class="tx">Programar ahora<small>No esperar a la siguiente pasada (cada hora)</small></div>
+        <span class="ico" style="background:#0a84ff">↻</span><div class="tx">Programar ahora<small id="txt-ahora">No esperar a la siguiente pasada (cada hora)</small></div>
         <button class="boton" style="height:34px;font-size:14px">Programar</button></form>
+      <form class="fila" method="post" id="f-ia" hidden><input type="hidden" name="accion" value="activar_ia">
+        <span class="ico" style="background:#af52de">✨</span><div class="tx">IA gratis para las noticias<small id="ia-txt">Copia tu clave gratuita de Gemini (de Render) a GitHub, sin enseñarla</small></div>
+        <button class="boton" style="height:34px;font-size:14px">Activar</button></form>
       <div class="fila"><span class="ico" style="background:#8e8e93">🗑</span><div class="tx">Limpieza<small>El MP4 se borra de GitHub en cuanto YouTube lo tiene; aquí se ve desde YouTube</small></div></div>
     </div>
   </section>
@@ -567,6 +581,8 @@
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
+  var CANAL = (new URLSearchParams(location.search).get("canal") || (function () { try { return localStorage.getItem("yt-canal"); } catch (e) { return null; } })() || "1") === "2" ? "2" : "1";
+  var DD = {}, NOMBRES = { "1": "Antes de Dormir", "2": "El Mundo en 4 Horas" };
   var D = null, filtro = "listas", relojes = [], carpeta = null, filtroAct = "todo", actTodo = false;
   var ESTADOS = { publicado: "Subido / público", programado: "Programado", cola: "Solo en GitHub", oculto: "Oculto", eliminado: "Eliminado" };
   var ACT = { programado: ["programado", "📅", "Programado"], publicado: ["publicado", "✓", "Publicado"], cola: ["cola", "🎬", "Renderizado"],
@@ -636,12 +652,17 @@
   // ---------- pintar
   function pintar() {
     var c = D.canal || {}, vids = D.videos;
-    var nombre = c.titulo || "Antes de Dormir";
+    var nombre = NOMBRES[CANAL];
+    $("of-nombre").textContent = nombre.toUpperCase();
+    $("f-ia").hidden = !(CANAL === "2"); $("ia-txt").textContent = D.ia_noticias ? "Activada ✅ (Gemini, capa gratuita)" : "Copia tu clave gratuita de Gemini (de Render) a GitHub, sin enseñarla";
+    $("txt-subidas").textContent = CANAL === "2" ? "Cada 4 horas: 4 noticias (5-6 si hay una muy importante)" : "10 al día: 9 Shorts y 1 largo, con 2 de GTA 6 hasta el 1/12";
+    $("txt-ahora").textContent = CANAL === "2" ? "Buscar noticias y hacer los vídeos ya (tarda ~20 min)" : "No esperar a la siguiente pasada (cada hora)";
+    $("aviso-c").textContent = CANAL === "2" ? "Conectando: El Mundo en 4 Horas (entra con la cuenta de ese canal)" : "Conectando: Antes de Dormir";
     $("nombre-canal").textContent = nombre; $("aj-canal").textContent = D.conectado ? "Conectado · " + nombre : "Sin conectar";
     $("reconectar").textContent = D.conectado ? "Reconectar" : "Conectar"; $("aj-redir").textContent = D.redirect;
-    if (c.foto) $("avatar").innerHTML = '<img src="' + esc(c.foto) + '" alt="">'; else $("avatar").textContent = nombre.charAt(0);
+    $("avatar").innerHTML = '<img src="/youtube/logo?canal=' + CANAL + '" alt="">';
     $("punto").className = "punto" + (D.conectado && !D.pausado ? "" : " off");
-    $("estado-txt").textContent = !D.conectado ? "Sin conectar" : (D.pausado ? "En pausa" : "Publicando solo · 10 al día");
+    $("estado-txt").textContent = !D.conectado ? "Sin conectar" : (D.pausado ? "En pausa" : "Publicando solo · " + (CANAL === "2" ? "cada 4 horas" : "10 al día"));
     var inter = $("interruptor"); inter.className = "interruptor" + (D.pausado ? "" : " on"); $("accion-pausa").value = D.pausado ? "reanudar" : "pausar";
     var pubs = vids.filter(function (v) { return v.estado === "publicado"; }), progs = vids.filter(function (v) { return v.estado === "programado"; });
     var nums = { suscriptores: c.ocultos ? null : c.suscriptores, vistas: c.vistas, publicados: pubs.length, programados: progs.length };
@@ -699,13 +720,17 @@
         '</b><div class="d">' + esc(a.texto) + (a.url ? ' · <a href="' + esc(a.url) + '" target="_blank" rel="noopener">ver</a>' : "") + "</div><time>" + cuando + " · " + relativo(a.t) + "</time></div></div>";
     }).join("");
   }
-  function actividad() {
-    var xs = D.actividad || [];
-    if (!xs.length) { $("actividad").innerHTML = '<div class="act"><div class="tx"><div class="d">Todavía no hay actividad.</div></div></div>'; return; }
-    var n = duo === "act" ? 8 : 3;
-    $("actividad").innerHTML = filasAct(xs.slice(0, n)) + (xs.length > n ? '<button class="ver-todo" id="ver-act">Ver toda la actividad (' + xs.length + ")</button>" : "");
-    $("mini-act").textContent = xs[0] ? (ACT[xs[0].tipo] || ["", "", ""])[2] + " · " + relativo(xs[0].t) : "";
+  function cuadroCanal(id, el, mini, grande) {
+    var d = DD[id], xs = (d && d.actividad) || [], inf = d && (d.informes || [])[0];
+    var hoy = inf && (inf.resumen || (inf.probar || [])[0]) ? '<p class="hoy-c">📋 ' + esc(inf.resumen || inf.probar[0]) + "</p>" : "";
+    var ir = id !== CANAL ? '<button class="ir-c" data-ir="' + id + '">Ver este canal ›</button>' : "";
+    if (!d) { $(el).innerHTML = '<div class="act"><div class="tx"><div class="d">Cargando…</div></div></div>'; return; }
+    if (!xs.length) { $(el).innerHTML = hoy + '<div class="act"><div class="tx"><div class="d">' + (d.conectado ? "Todavía no hay actividad." : "Canal sin conectar: Ajustes → Conectar.") + "</div></div></div>" + ir; return; }
+    var n = grande ? 8 : 3;
+    $(el).innerHTML = hoy + filasAct(xs.slice(0, n)) + (xs.length > n ? '<button class="ver-todo" data-ver="' + id + '">Ver toda la actividad (' + xs.length + ")</button>" : "") + ir;
+    $(mini).textContent = xs[0] ? (ACT[xs[0].tipo] || ["", "", ""])[2] + " · " + relativo(xs[0].t) : "";
   }
+  function actividad() { cuadroCanal("1", "actividad", "mini-act", duo === "act"); }
   function pintarHojaAct() {
     var todos = D.actividad || [], tipos = {};
     todos.forEach(function (a) { tipos[a.tipo] = 1; });
@@ -736,10 +761,11 @@
     return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
-  var PRODUCTOR = ["02:55"];
+  var PRODUCTOR = ["02:55"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
   function oficina() {
+    PRODUCTOR = CANAL === "2" ? TANDAS_NOTICIAS : ["02:55"];
     var E = D.estado || {}, vivo = function (x) { return x && x.trabajando && (Date.now() - new Date(x.t)) < 3 * 3600e3; };
-    var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, 110), act = ventanaActions();
+    var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, CANAL === "2" ? 25 : 110), act = CANAL === "2" ? enVentana(PRODUCTOR, 25) : ventanaActions();
     var paso = vivo(E.productor) ? E.productor.paso : null, ana = vivo(E.analista) || (new Date().getDay() === 0 && enVentana(["02:45"], 25));
     var uc = ultimo("cola"), up = ultimo("programado"), um = ultimo("miniatura"), inf = (D.informes || [])[0], c = D.canal || {};
     var esperaProd = "próxima tanda a las " + siguiente(PRODUCTOR);
@@ -810,7 +836,7 @@
     $("paquetes").innerHTML = items.map(function (it, k) {
       return '<span class="paquete ' + (it[0] === "yt" ? "" : it[0]) + '" style="animation-duration:' + dur + "s;animation-delay:" + (-k * dur / items.length) + 's">' + (it[0] === "emo" ? it[1] : "") + "</span>"; }).join("");
     $("of-cola").innerHTML = (txt.length ? "<b>" + txt.join(" · ") + "…</b> · " : "esperando · ") + enCola + " en cola";
-    $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " · informe: 01:23";
+    $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + (CANAL === "2" ? " · noticias cada 4 h" : " · informe: 01:23");
   }
   setInterval(function () { $("of-reloj").textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }, 1000);
   setInterval(function () { if (D && !document.querySelector(".puesto.ver")) oficina(); }, 60000);
@@ -827,24 +853,7 @@
       : '<div class="vacio-top">Cuando haya vídeos publicados con visitas, aquí verás los que mejor funcionan (vistas por hora desde que salieron).</div>';
   }
   var informeSel = 0;
-  function informe() {
-    var xs = D.informes || [], el = $("informe");
-    if (!xs.length) { el.innerHTML = '<div class="inf"><p class="res">El primer informe llega a la 01:23: qué funciona y qué vamos a hacer hoy.</p></div>'; $("mini-inf").textContent = "a la 01:23"; return; }
-    var r = xs[Math.min(informeSel, xs.length - 1)], grande = duo === "inf";
-    var lis = function (a, n) { return (a || []).slice(0, n).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join(""); };
-    var hoyVamos = (r.probar || []).slice(0, 3).map(function (x) { return "<div><b>→</b><span>" + esc(x) + "</span></div>"; }).join("");
-    var h = '<div class="inf">' + (r.resumen ? '<p class="res">' + esc(r.resumen) + "</p>" : "") +
-      (hoyVamos ? '<h5>Hoy vamos a</h5><div class="hoy-vamos">' + hoyVamos + "</div>" : "") +
-      ((r.ganchos || [])[0] ? '<h5>Lo que más engancha</h5><div class="gancho"><q>' + esc(r.ganchos[0].replace(/^«|»$/g, "")) + "</q></div>" : "");
-    if (grande) {
-      h += '<div class="cols"><div><h5>✓ Funciona</h5><ul>' + lis(r.funciona, 2) + '</ul></div><div><h5>↗ Mejorar</h5><ul>' + lis(r.mejorar, 2) +
-        '</ul></div><div><h5>👀 Otros canales</h5><ul>' + lis(r.otros_canales, 2) + "</ul></div></div>";
-      if (xs.length > 1) h += '<div class="fechas-inf">' + xs.map(function (x, k) { return '<button data-inf="' + k + '" aria-pressed="' + (k === informeSel) + '">' +
-        new Date(x.fecha + "T12:00:00").toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit" }) + "</button>"; }).join("") + "</div>";
-    }
-    el.innerHTML = h + "</div>";
-    $("mini-inf").textContent = (r.probar || [])[0] ? "Hoy: " + r.probar[0] : (r.resumen || "");
-  }
+  function informe() { cuadroCanal("2", "informe", "mini-inf", duo === "inf"); }
   var duo = "";
   function ponerDuo(cual) {
     duo = cual;
@@ -900,7 +909,7 @@
     var e = etiquetaEstado(v), h = "";
     var publico = v.estado === "publicado" && v.privacidad === "public";
     h += '<div class="heroe" data-e="' + e[0] + '">' + (publico ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '?rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
-      : v.estado === "cola" ? '<video controls playsinline preload="none" poster="' + v.miniatura + '" src="/youtube/video?ruta=' + encodeURIComponent(v.ruta) + '"></video>'
+      : v.estado === "cola" ? '<video controls playsinline preload="none" poster="' + v.miniatura + '" src="/youtube/video?canal=' + CANAL + '&ruta=' + encodeURIComponent(v.ruta) + '"></video>'
       : '<img src="' + v.miniatura + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:' + (v.formato === "short" ? "contain" : "cover") + '">') + "</div>";
     h += '<div class="det"><h3>' + esc(v.titulo) + '</h3><div class="meta"><span data-e="' + e[0] + '" class="pildora ' + e[0] + '">' + e[1] + "</span><span>" + (v.formato === "short" ? "Short 9:16" : "Vídeo 16:9") + "</span>" + (v.franja ? "<span>" + esc(v.franja) + "</span>" : "") + "</div>";
     if (v.estado === "programado" || v.estado === "cola") {
@@ -939,14 +948,26 @@
     var c = e.target.closest(".carpeta[data-l]"); if (c) { carpeta = c.dataset.l; lista(); window.scrollTo({ top: $("seg").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); return; }
     var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
   $("volver").addEventListener("click", function () { carpeta = null; lista(); });
-  $("actividad").addEventListener("click", function (e) { if (e.target.id === "ver-act") abrirActividad(); });
+  $("duo").addEventListener("click", function (e) {
+    var v = e.target.closest("[data-ver]"), ir = e.target.closest("[data-ir]");
+    if (v) { if (v.dataset.ver !== CANAL) elegirCanal(v.dataset.ver); D = DD[v.dataset.ver]; abrirActividad(); }
+    if (ir) elegirCanal(ir.dataset.ir);
+  });
+  $("selector").addEventListener("click", function (e) { var b = e.target.closest("[data-c]"); if (b) elegirCanal(b.dataset.c); });
+  function elegirCanal(c) {
+    CANAL = c; try { localStorage.setItem("yt-canal", c); } catch (e) {}
+    document.querySelectorAll("#selector [data-c]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.c === c)); });
+    document.querySelectorAll("form[method=post]").forEach(function (f) { var h = f.querySelector("input[name=canal]");
+      if (!h) { h = document.createElement("input"); h.type = "hidden"; h.name = "canal"; f.appendChild(h); } h.value = c; });
+    if (DD[c]) { D = DD[c]; carpeta = null; pintar(); } else cargar(false);
+  }
   $("hoja-c").addEventListener("click", function (e) {
     if (e.target.closest("[data-cerrar]")) return cerrar();
     var b = e.target.closest("[data-fa]"); if (b) { filtroAct = b.dataset.fa; pintarHojaAct(); }
   });
   $("informe").addEventListener("click", function (e) { var b = e.target.closest("[data-inf]"); if (b) { e.stopPropagation(); informeSel = +b.dataset.inf; informe(); } });
   $("duo").addEventListener("click", function (e) {
-    if (e.target.closest("a, #ver-act, [data-inf]")) return;
+    if (e.target.closest("a, [data-ver], [data-ir], [data-inf]")) return;
     var p = e.target.closest(".panel-duo"); if (!p) return;
     if (window.innerWidth <= 860) return;
     if (p.classList.contains("abierto")) { if (e.target.closest("header")) ponerDuo(""); return; }
@@ -983,16 +1004,18 @@
 
   function cargar(manual) {
     if (manual) $("refrescar").textContent = "…";
-    fetch("/youtube/api/datos", { cache: "no-store", credentials: "same-origin" }).then(function (r) {
+    var traer = function (c) { return fetch("/youtube/api/datos?canal=" + c, { cache: "no-store", credentials: "same-origin" }).then(function (r) {
       if (r.redirected || r.status === 401 || r.status === 302) { location.href = "/entrar?siguiente=/youtube"; throw 0; }
-      return r.json();
-    }).then(function (d) { D = d; pintar(); if (manual) tostada("Actualizado"); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
+      return r.json(); }); };
+    var otro = CANAL === "1" ? "2" : "1";
+    traer(CANAL).then(function (d) { DD[CANAL] = d; D = d; pintar(); if (manual) tostada("Actualizado");
+      return traer(otro).then(function (d2) { DD[otro] = d2; actividad(); informe(); }, function () {}); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
       .then(function () { $("refrescar").textContent = "Actualizar"; });
   }
   $("refrescar").addEventListener("click", function () { cargar(true); });
-  moverPulgar(); cargar(false); setInterval(function () { if ($("hoja").hidden) cargar(false); }, 120000);
+  moverPulgar(); elegirCanal(CANAL); setInterval(function () { if ($("hoja").hidden) cargar(false); }, 120000);
   var aviso = new URLSearchParams(location.search).get("aviso");
-  if (aviso) { tostada(aviso); history.replaceState(null, "", "/youtube"); }
+  if (aviso) { tostada(aviso); history.replaceState(null, "", "/youtube?canal=" + CANAL); }
 })();
 </script>
 </body>

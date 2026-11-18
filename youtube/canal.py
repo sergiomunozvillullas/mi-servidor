@@ -11,10 +11,12 @@ from pathlib import Path
 
 import requests
 
-AQUI = Path(__file__).resolve().parent / "canal"
+AQUI = Path(__file__).resolve().parent / os.environ.get("CANAL_DIR", "canal")  # canal2 = El Mundo en 4 Horas
 API = "https://www.googleapis.com/youtube/v3"
 PALABRAS = '"antes de dormir" curiosidades misterio terror "datos curiosos" "sabías que" "historias de terror" "gta 6" series shorts'
-NOMBRE = "Antes de Dormir"  # YouTube puede no dejar cambiar el nombre por la API: entonces se cambia en YouTube Studio
+NOMBRE = (AQUI / "nombre.txt").read_text(encoding="utf-8").strip() if (AQUI / "nombre.txt").exists() else "Antes de Dormir"
+if (AQUI / "palabras.txt").exists():
+    PALABRAS = (AQUI / "palabras.txt").read_text(encoding="utf-8").strip()  # YouTube puede no dejar cambiar el nombre por la API: entonces se cambia en YouTube Studio
 
 
 def token():

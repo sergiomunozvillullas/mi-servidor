@@ -26,6 +26,25 @@ import videoclip_web as vc
 
 bp = Blueprint("youtube_web", __name__)
 RAMA = "videos"
+# Los dos canales: cada uno con su rama de datos, su llave de YouTube (secreto de GitHub) y su flujo de GitHub Actions
+CANALES = {
+    "1": {"rama": "videos", "secreto": "YT_REFRESH_TOKEN", "nombre": "Antes de Dormir", "flujo": "youtube.yml",
+          "logo": "/youtube/logo?canal=1", "ritmo": "10 al día"},
+    "2": {"rama": "noticias", "secreto": "YT2_REFRESH_TOKEN", "nombre": "El Mundo en 4 Horas", "flujo": "noticias.yml",
+          "logo": "/youtube/logo?canal=2", "ritmo": "cada 4 horas"},
+}
+
+
+def _cid():
+    """Canal elegido en la web (?canal=2 → El Mundo en 4 Horas; si no, Antes de Dormir)."""
+    try:
+        return "2" if request.values.get("canal") == "2" else "1"
+    except RuntimeError:  # fuera de una petición
+        return "1"
+
+
+def _rama():
+    return CANALES[_cid()]["rama"]
 ALCANCE = ("https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload "
            "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly")
 _pendientes = {}  # estado -> (client_id, client_secret, caduca): solo vive en memoria unos minutos
@@ -42,7 +61,7 @@ def _redirect():
 
 
 def _leer_rama(nombre):
-    r = vc._gh("GET", f"/contents/{nombre}?ref={RAMA}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
+    r = vc._gh("GET", f"/contents/{nombre}?ref={_rama()}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
     return r.text if r.status_code == 200 else None
 
 
@@ -62,13 +81,13 @@ def _secreto_existe(nombre):
 
 
 def _pausa(activar):
-    r = vc._gh("GET", f"/contents/pausa?ref={RAMA}", timeout=20)
+    r = vc._gh("GET", f"/contents/pausa?ref={_rama()}", timeout=20)
     if activar and r.status_code == 404:
-        r = vc._gh("PUT", "/contents/pausa", timeout=20, json={"message": "Pausar subidas a YouTube", "branch": RAMA,
+        r = vc._gh("PUT", "/contents/pausa", timeout=20, json={"message": "Pausar subidas a YouTube", "branch": _rama(),
                                                              "content": base64.b64encode(b"pausado desde la web\n").decode()})
         return r.status_code in (200, 201)
     if not activar and r.status_code == 200:
-        r = vc._gh("DELETE", "/contents/pausa", timeout=20, json={"message": "Reanudar subidas a YouTube", "branch": RAMA,
+        r = vc._gh("DELETE", "/contents/pausa", timeout=20, json={"message": "Reanudar subidas a YouTube", "branch": _rama(),
                                                                 "sha": r.json()["sha"]})
         return r.status_code == 200
     return True
@@ -96,7 +115,7 @@ def youtube():
             with _lock:
                 for k in [k for k, v in _pendientes.items() if v[2] < time.time()]:
                     _pendientes.pop(k, None)
-                _pendientes[estado] = (cid, csec, time.time() + 900)
+                _pendientes[estado] = (cid, csec, time.time() + 900, _cid())
             return redirect("https://accounts.google.com/o/oauth2/v2/auth?" + urlencode({
                 "client_id": cid, "redirect_uri": _redirect(), "response_type": "code", "scope": ALCANCE,
                 "access_type": "offline", "prompt": "consent", "include_granted_scopes": "true", "state": estado}))
@@ -104,11 +123,20 @@ def youtube():
             ok = _pausa(accion == "pausar")
             aviso = ("Subidas en pausa" if accion == "pausar" else "Subidas reanudadas") if ok else "GitHub no dejó cambiar la pausa"
         elif accion == "ahora":
-            r = vc._gh("POST", "/actions/workflows/youtube.yml/dispatches", timeout=20, json={"ref": "main"})
+            r = vc._gh("POST", f"/actions/workflows/{CANALES[_cid()]['flujo']}/dispatches", timeout=20, json={"ref": "main"})
             aviso = "Programando… en 1-2 minutos estará al día" if r.status_code == 204 else \
                 f"GitHub no dejó lanzarlo ({r.status_code}): la llave necesita permiso «Actions». Se hará solo en la próxima pasada"
+        elif accion == "activar_ia":
+            # Copia la clave gratuita de Gemini (variable GOOGLE_AI_KEY de Render) a los secretos de GitHub, para que el
+            # canal de noticias la use. La clave no se enseña en ningún sitio.
+            clave = os.environ.get("GOOGLE_AI_KEY", "")
+            if not clave:
+                aviso = "No hay GOOGLE_AI_KEY en Render"
+            else:
+                aviso = "IA gratis activada para las noticias ✅" if not vc._guardar_secreto("GOOGLE_AI_KEY", clave) else \
+                    "GitHub no dejó guardar la clave (la llave GITHUB_TOKEN necesita permiso «Secrets»)"
         _cache.clear()
-        return redirect("/youtube?aviso=" + quote(aviso))
+        return redirect(f"/youtube?canal={_cid()}&aviso=" + quote(aviso))
     with open(PLANTILLA, encoding="utf-8") as f:
         return f.read()
 
@@ -179,7 +207,7 @@ def _datos():
         v = {"ruta": ruta, "titulo": meta.get("titulo") or ruta.split("/")[-1].replace("-", " "), "descripcion": meta.get("descripcion", ""),
              "fuentes": meta.get("fuentes", []), "carpeta": meta.get("carpeta", ""), "duracion": meta.get("duracion"),
              "formato": "short" if ruta.startswith("shorts/") else "largo", "serie": meta.get("serie", ""),
-             "franja": fr.get("nombre", ""), "miniatura": "/youtube/miniatura?ruta=" + quote(ruta),
+             "franja": fr.get("nombre", ""), "miniatura": "/youtube/miniatura?canal=" + _cid() + "&ruta=" + quote(ruta),
              "listas": ([LISTAS_CARPETA[meta["carpeta"]]] if meta.get("carpeta") in LISTAS_CARPETA else [])
                        + ([f"{meta['serie']} · Serie completa"] if meta.get("serie") else [])
                        + (["Shorts ⚡"] if ruta.startswith("shorts/") else []),
@@ -232,7 +260,9 @@ def _datos():
             "estado": _json_rama("estado.json", {}) or {},
             "tendencias_fecha": (_json_rama("tendencias.json", {}) or {}).get("fecha"), "historial_canal": est.get("historial_canal", []), "actualizado": est.get("actualizado"),
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
-            "pausado": pausado, "conectado": _secreto_existe("YT_REFRESH_TOKEN"), "videos": videos,
+            "pausado": pausado, "conectado": _secreto_existe(CANALES[_cid()]["secreto"]), "canal_id": _cid(),
+            "canales": [{"id": k, "nombre": v["nombre"], "logo": v["logo"], "ritmo": v["ritmo"]} for k, v in CANALES.items()],
+            "ia_noticias": _secreto_existe("GOOGLE_AI_KEY") if _cid() == "2" else None, "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"], "tema": f.get("tema", ""),
                          "activa": f.get("desde", "0000") <= ahora.date().isoformat() <= f.get("hasta", "9999"),
                          "desde": f.get("desde"), "hasta": f.get("hasta"),
@@ -243,7 +273,15 @@ def _datos():
 @bp.route("/youtube/api/datos")
 @comun.requiere_login
 def api_datos():
-    return jsonify(_cacheado("datos", 60, _datos))
+    return jsonify(_cacheado("datos" + _cid(), 60, _datos))
+
+
+@bp.route("/youtube/logo")
+@comun.requiere_login
+def logo():
+    """Logo de cada canal (el diseño de youtube/canal*/logo.png)."""
+    carpeta = "canal2" if _cid() == "2" else "canal"
+    return send_file(os.path.join(os.path.dirname(os.path.abspath(__file__)), "youtube", carpeta, "logo.png"), mimetype="image/png", max_age=3600)
 
 
 @bp.route("/youtube/miniatura")
@@ -254,11 +292,11 @@ def miniatura():
         return "", 404
     def traer():  # la miniatura de diseño (la misma que en YouTube) y, si no hay, el fotograma
         for ext in (".mini.jpg", ".jpg"):
-            r = vc._gh("GET", f"/contents/{ruta}{ext}?ref={RAMA}", timeout=30, headers={"Accept": "application/vnd.github.raw"})
+            r = vc._gh("GET", f"/contents/{ruta}{ext}?ref={_rama()}", timeout=30, headers={"Accept": "application/vnd.github.raw"})
             if r.status_code == 200:
                 return r.content
         return b""
-    datos = _cacheado("mini:" + ruta, 6 * 3600, traer)
+    datos = _cacheado("mini:" + _cid() + ruta, 6 * 3600, traer)
     if not datos:
         return "", 404
     return Response(datos, mimetype="image/jpeg", headers={"Cache-Control": "private, max-age=86400"})
@@ -278,7 +316,7 @@ def video_cola():
             os.remove(fp)
     destino = os.path.join(CACHE_VIDEOS, ruta.replace("/", "__") + ".mp4")
     if not os.path.exists(destino):
-        r = vc._gh("GET", f"/contents/{ruta}.mp4?ref={RAMA}", timeout=180, stream=True,
+        r = vc._gh("GET", f"/contents/{ruta}.mp4?ref={_rama()}", timeout=180, stream=True,
                    headers={"Accept": "application/vnd.github.raw"})
         if r.status_code != 200:
             return "Este vídeo ya no está en GitHub (ya se subió a YouTube).", 404
@@ -299,7 +337,7 @@ def callback():
         datos = _pendientes.pop(request.args.get("state", ""), None)
     if not datos or datos[2] < time.time():
         return vc._pagina("<p class=err>El enlace ha caducado. Vuelve a <a href='/youtube'>conectar</a>.</p>", "YouTube")
-    cid, csec, _ = datos
+    cid, csec, _, canal = datos
     r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
         "code": request.args.get("code", ""), "client_id": cid, "client_secret": csec,
         "redirect_uri": _redirect(), "grant_type": "authorization_code"})
@@ -313,7 +351,7 @@ def callback():
         titulo = c.get("items", [{}])[0].get("snippet", {}).get("title", "")
     except (requests.RequestException, ValueError, IndexError):
         pass
-    valores = (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", csec), ("YT_REFRESH_TOKEN", tok["refresh_token"]))
+    valores = (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", csec), (CANALES[canal]["secreto"], tok["refresh_token"]))
     fallos = [n for n, v in valores if vc._guardar_secreto(n, v)]
     if fallos:
         # GitHub no dejó guardarlos solo: se enseñan para pegarlos a mano (solo los ve el dueño, con su contraseña)
@@ -336,7 +374,7 @@ y crea estos tres secretos, uno a uno (nombre exacto y valor). No se los enseñe
         pass
     return vc._pagina(f"""<div class=card><h2>✅ YouTube conectado</h2>
 <p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b></p>
-<p>Desde ahora se programan solos 10 vídeos al día (6 Shorts y 4 largos). Puedes verlo y pausarlo en <a href="/youtube">YouTube automático</a>.</p></div>""",
+<p>Canal de la web: <b>{html.escape(CANALES[canal]["nombre"])}</b> ({CANALES[canal]["ritmo"]}). Puedes verlo y pausarlo en <a href="/youtube?canal={canal}">Studio</a>.</p></div>""",
                       "YouTube conectado")
 
 

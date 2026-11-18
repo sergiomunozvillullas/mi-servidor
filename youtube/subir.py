@@ -33,9 +33,11 @@ HORAS_BORRAR = 24       # como muy tarde, aunque YouTube no haya confirmado el p
 MARGEN_MIN = 40          # no programar nada para dentro de menos de 40 minutos
 MAX_SUBIDAS = 20         # por ejecución (cupo de YouTube: 100 subidas al día)
 LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬", "espacio": "Espacio 🪐", "animales": "Animales 🐙",
-                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭", "videojuegos": "Videojuegos 🎮"}
+                  "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭", "videojuegos": "Videojuegos 🎮",
+                  "noticias": "Noticias 🌍"}
 API = "https://www.googleapis.com/youtube/v3"
-CATEGORIA = {"ciencia": "28", "espacio": "28", "animales": "28", "curiosidades": "27", "historia": "27",
+NOMBRE = os.environ.get("CANAL_NOMBRE", "Antes de Dormir")
+CATEGORIA = {"noticias": "25", "ciencia": "28", "espacio": "28", "animales": "28", "curiosidades": "27", "historia": "27",
              "misterio": "24", "terror": "24", "aventura": "24", "videojuegos": "20"}
 
 
@@ -112,9 +114,9 @@ def cuerpo_youtube(meta, ruta, cuando_utc):
     hashtags = " ".join("#" + t for t in (tags + (["shorts"] if corto else []))[:6])
     serie = f"\n\n▶ Serie «{meta['serie']}» completa en la lista del canal." if meta.get("serie") else ""
     descripcion = (meta.get("descripcion", "").strip() + serie + ("\n\nFuentes:\n" + fuentes if fuentes else "") +
-                   "\n\n🔔 Suscríbete a Antes de Dormir 🌙: curiosidades y misterios cada noche."
+                   "\n\n" + os.environ.get("CANAL_PIE", "🔔 Suscríbete a Antes de Dormir 🌙: curiosidades y misterios cada noche.") +
                    "\nVoz y animación generadas con IA (contenido sintético).\n\n" + hashtags)[:4900]
-    etiquetas = list(dict.fromkeys(tags + [t for t in [meta.get("carpeta", ""), meta.get("serie", ""), "curiosidades", "universo curioso"] if t]))
+    etiquetas = list(dict.fromkeys(tags + [t for t in [meta.get("carpeta", ""), meta.get("serie", ""), *os.environ.get("CANAL_ETIQUETAS", "curiosidades,antes de dormir").split(",")] if t]))
     return {
         "snippet": {"title": titulo, "description": descripcion, "tags": etiquetas[:15],
                     "categoryId": CATEGORIA.get(meta.get("carpeta", ""), "27"), "defaultLanguage": "es", "defaultAudioLanguage": "es"},
@@ -265,7 +267,9 @@ def programar(rama, simular, ahora_utc):
         h, m = map(int, f["hora"].split(":"))
         y, mo, d = map(int, f["fecha"].split("-"))
         cuando = datetime(y, mo, d, h, m, tzinfo=zona)
-        if ruta in ya or cuando < ahora + timedelta(minutes=MARGEN_MIN) or cuando.date() > ahora.date() + timedelta(days=1) \
+        if f.get("ahora"):  # noticias: salen enseguida (YouTube pide la hora de publicación unos minutos en el futuro)
+            cuando = max(cuando, ahora + timedelta(minutes=12))
+        if ruta in ya or (cuando < ahora + timedelta(minutes=MARGEN_MIN) and not f.get("ahora")) or cuando.date() > ahora.date() + timedelta(days=1) \
                 or not (rama / f"{ruta}.mp4").exists():
             continue
         meta = leer(rama, f"{ruta}.json", {})
@@ -418,11 +422,11 @@ def listas(rama, acceso):
             meta = leer(rama, f"{p['ruta']}.json", {})
             destino = []
             if meta.get("carpeta") in LISTAS_CARPETA:
-                destino.append(lista(LISTAS_CARPETA[meta["carpeta"]], f"Vídeos de {meta['carpeta']} de Antes de Dormir."))
+                destino.append(lista(LISTAS_CARPETA[meta["carpeta"]], f"Vídeos de {meta['carpeta']} de {NOMBRE}."))
             if meta.get("serie"):
-                destino.append(lista(f"{meta['serie']} · Serie completa", f"Todos los episodios de «{meta['serie']}», en orden. Antes de Dormir."))
+                destino.append(lista(f"{meta['serie']} · Serie completa", f"Todos los episodios de «{meta['serie']}», en orden. {NOMBRE}."))
             if p["ruta"].startswith("shorts/"):
-                destino.append(lista("Shorts ⚡", "Todos los Shorts de Antes de Dormir."))
+                destino.append(lista("Shorts ⚡", f"Todos los Shorts de {NOMBRE}."))
             for pl in destino:
                 r = requests.post(f"{API}/playlistItems?part=snippet", headers=cab, timeout=30, json={
                     "snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": p["youtube"]}}})

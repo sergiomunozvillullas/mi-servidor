@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+"""Canal 2 «El Mundo en 4 Horas»: cada 4 horas, las noticias más importantes del mundo en Shorts 100 % realistas.
+
+    python youtube/noticias.py --rama rama-noticias [--max 4] [--sin-grabar]
+
+1. Lee Google Noticias (España + Mundo + internacional en inglés) y se queda con lo publicado en las últimas ~4 h.
+2. Importancia = cuántos medios cubren la noticia (las «agrupaciones» de Google Noticias) + si sale en varias secciones.
+3. Una IA gratuita (Gemini, secreto GOOGLE_AI_KEY) elige las 4 más importantes y variadas, decide si alguna es MUY
+   importante (entonces hace un 2.º vídeo con el contexto: «qué significa / por qué importa») y escribe cada guion SOLO
+   con lo que dicen los titulares y resúmenes de los medios (nada inventado). Vídeos: 4 normalmente, 5-6 si hay bombazo.
+4. Cada escena lleva vídeo REAL de Mixkit (búsqueda en inglés que propone la IA) con el estilo de cine del canal 1.
+5. Encola cada vídeo como «fijo» para publicarse enseguida (subir.py lo sube con la hora de publicación).
+Todo gratis: GitHub Actions + Google Noticias (RSS) + Gemini (capa gratuita) + Mixkit.
+"""
+import argparse
+import email.utils
+import html
+import json
+import os
+import random
+import re
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import mixkit  # noqa: E402
+
+ZONA = ZoneInfo("Europe/Madrid")
+FEEDS = {
+    "portada_es": "https://news.google.com/rss?hl=es&gl=ES&ceid=ES:es",
+    "mundo_es": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=es&gl=ES&ceid=ES:es",
+    "mundo_en": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+    "portada_en": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+}
+MODELOS = ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite")
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+
+
+def aviso(*a):
+    print(*a, flush=True)
+
+
+# ------------------------------------------------------------------ 1-2. noticias + importancia
+def leer_feed(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+            raiz = ET.fromstring(r.read())
+    except Exception as e:
+        aviso(f"  (no pude leer {url[:60]}…: {e})")
+        return []
+    items = []
+    for it in raiz.iter("item"):
+        desc = it.findtext("description") or ""
+        titulares = [html.unescape(re.sub("<[^>]+>", "", t)).strip() for t in re.findall(r"<a [^>]*>(.*?)</a>", desc)]
+        medios = [html.unescape(m).strip() for m in re.findall(r"<font[^>]*>(.*?)</font>", desc)]
+        try:
+            fecha = email.utils.parsedate_to_datetime(it.findtext("pubDate"))
+        except Exception:
+            continue
+        titulo = html.unescape(it.findtext("title") or "")
+        items.append({"titulo": titulo, "enlace": it.findtext("link"), "fecha": fecha, "fuente": it.findtext("source") or "",
+                      "titulares": titulares or [titulo], "medios": sorted(set(medios + [it.findtext("source") or ""]) - {""})})
+    return items
+
+
+def palabras(t):
+    return {w for w in re.findall(r"[a-záéíóúñü0-9]{4,}", t.lower())}
+
+
+def candidatas(horas=4.5):
+    ahora = datetime.now(timezone.utc)
+    grupos = []
+    for seccion, url in FEEDS.items():
+        for n in leer_feed(url):
+            if ahora - n["fecha"] > timedelta(hours=horas):
+                continue
+            p = palabras(" ".join(n["titulares"]))
+            g = next((g for g in grupos if len(p & g["p"]) >= 3), None)  # misma noticia en otra sección
+            if g:
+                g["secciones"].add(seccion)
+                g["medios"] |= set(n["medios"])
+                g["titulares"] += [t for t in n["titulares"] if t not in g["titulares"]]
+                g["enlaces"].append(n["enlace"])
+                g["p"] |= p
+            else:
+                grupos.append({"titulo": n["titulo"], "titulares": list(n["titulares"]), "medios": set(n["medios"]),
+                               "secciones": {seccion}, "enlaces": [n["enlace"]], "p": p, "fecha": n["fecha"]})
+    for g in grupos:
+        g["importancia"] = len(g["medios"]) + 3 * (len(g["secciones"]) - 1)
+    grupos.sort(key=lambda g: -g["importancia"])
+    return grupos
+
+
+# ------------------------------------------------------------------ 3. Gemini elige y escribe
+def gemini(prompt):
+    clave = os.environ.get("GOOGLE_AI_KEY")
+    if not clave:
+        sys.exit("Falta el secreto GOOGLE_AI_KEY (web → Studio → «Activar IA gratis para noticias»).")
+    cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                         "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}}).encode()
+    ultimo = None
+    for m in MODELOS:
+        try:
+            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                       data=cuerpo, headers={"Content-Type": "application/json", "x-goog-api-key": clave})
+            texto = json.load(urllib.request.urlopen(r, timeout=180))["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(texto)
+        except Exception as e:  # cuota agotada o modelo no disponible: probamos el siguiente
+            ultimo = e
+            aviso(f"  (Gemini {m} falló: {str(e)[:120]})")
+    sys.exit(f"Gemini no respondió: {ultimo}")
+
+
+PROMPT = """Eres el editor de «El Mundo en 4 Horas», un canal de YouTube de noticias en español (Shorts verticales).
+Hora actual en España: {hora}. Estas son las noticias de las últimas 4 horas, ordenadas por cuántos medios las cubren
+(«importancia»). Para cada una tienes los titulares de varios medios: es TODA la información que puedes usar.
+
+{lista}
+
+Ya publicadas hoy (NO repitas el mismo tema salvo novedad importante): {hechas}
+
+TAREA:
+1. Elige las {n} noticias MÁS IMPORTANTES para el mundo (no cotilleos ni deportes salvo algo histórico), variadas
+   (no todas del mismo país o tema) y que se entiendan para un público español.
+2. Marca "muy_importante": true SOLO si es un hecho excepcional (guerra o alto el fuego, catástrofe con muchas víctimas,
+   atentado grave, muerte de un líder mundial, decisión histórica…). Como mucho {max_extra}. Para esas, añade un 2.º vídeo
+   de contexto: qué significa, por qué importa o qué puede pasar ahora (sin especular: solo lo que dicen los medios).
+3. Escribe cada guion SOLO con datos de los titulares dados. Nada inventado: si no sabes una cifra, no la pongas.
+   Tono serio y neutral, frases cortas para leer en voz alta (números en letra si son pequeños). 5-7 escenas, 30-45 s.
+   Empieza con un gancho fuerte (lo más impactante primero). Termina con «Esto es El Mundo en 4 Horas».
+4. Para cada escena da una búsqueda EN INGLÉS de 1-3 palabras para encontrar vídeo de stock REAL y genérico que ilustre
+   la frase (p. ej. «parliament», «missiles night», «flood rescue», «stock market», «hospital», «protest crowd»,
+   «world map», «oil tanker»). Nunca nombres de personas ni marcas. Y un «rotulo» corto en MAYÚSCULAS (2-5 palabras).
+
+Responde SOLO con JSON:
+{{"videos": [{{"noticia": <número de la lista>, "muy_importante": false, "tipo": "noticia" | "contexto",
+  "slug": "minusculas-con-guiones-max-60", "titulo": "≤70 caracteres, claro, 1 emoji como mucho",
+  "descripcion": "2-3 frases con los hechos", "hashtags": ["#noticias", "..."], "miniatura": "2-4 PALABRAS con *una* resaltada",
+  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "..."}}]}}]}}"""
+
+
+def pedir_guiones(grupos, hechas, n=4, max_extra=1):
+    lista = "\n".join(f"{i + 1}. [importancia {g['importancia']}, {len(g['medios'])} medios] " + " | ".join(g["titulares"][:6])
+                      for i, g in enumerate(grupos[:18]))
+    hora = datetime.now(ZONA).strftime("%d/%m/%Y %H:%M")
+    return gemini(PROMPT.format(hora=hora, lista=lista, hechas="; ".join(hechas[-30:]) or "ninguna", n=n, max_extra=max_extra))
+
+
+# ------------------------------------------------------------------ 4. vídeo real
+def clip_para(busqueda, usados):
+    for q in (busqueda, " ".join(busqueda.split()[:1]), "world news", "city night"):
+        try:
+            _, clips = mixkit.buscar(q, maximo=8)
+        except Exception:
+            clips = []
+        libres = [c for c in clips if c[0] not in usados]
+        if libres:
+            c = random.choice(libres[:4])
+            usados.add(c[0])
+            return c[2]
+    return None
+
+
+def montar(v, grupo, carpeta_palitos):
+    slug = re.sub(r"[^a-z0-9-]+", "-", v["slug"].lower()).strip("-")[:60] or "noticia"
+    slug = f"{datetime.now(ZONA):%m%d-%H}-{slug}"
+    c = carpeta_palitos / slug
+    c.mkdir(parents=True, exist_ok=True)
+    usados, escenas = set(), []
+    for i, e in enumerate(v["escenas"]):
+        url = clip_para(e.get("busqueda", "news"), usados)
+        if not url:
+            continue
+        clip = {"tipo": "video", "url": url, "desde": 1, "velocidad": 0.85}
+        if e.get("rotulo"):
+            clip["rotulo"] = e["rotulo"][:28]
+            clip["rotulo_color"] = "0xc8102e"  # rojo informativo
+        if i in (0, len(v["escenas"]) - 1):
+            clip["fundido"] = True
+        escenas.append({"texto": e["texto"], "clip": clip})
+    guion = {"formato": "vertical", "cine": True, "titulo": "Última hora" if v.get("tipo") != "contexto" else "Contexto",
+             "creditos": "Imágenes de archivo: Mixkit (licencia gratuita). No son imágenes de los hechos.", "escenas": escenas}
+    (c / "guion_real.json").write_text(json.dumps(guion, ensure_ascii=False, indent=1), encoding="utf-8")
+    medios = sorted(grupo["medios"])[:6]
+    info = {"carpeta": "noticias", "tema": slug.replace("-", " "), "titulo": v["titulo"][:70],
+            "descripcion": v["descripcion"] + (" Según " + ", ".join(medios) + "." if medios else "") +
+            " Imágenes de archivo (Mixkit): no son imágenes reales de los hechos.",
+            "fuentes": [f"Google Noticias – {t}" for t in grupo["titulares"][:3]] + [u for u in grupo["enlaces"][:2] if u],
+            "hashtags": (v.get("hashtags") or ["#noticias", "#ultimahora"])[:5], "miniatura": v.get("miniatura", "ÚLTIMA *HORA*"),
+            "estilo": "noticias", "ambiente_forzado": "misterio"}
+    (c / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+    return slug
+
+
+# ------------------------------------------------------------------ 5. encolar
+def encolar(rama, slugs):
+    cola_f = rama / "cola.json"
+    cola = json.loads(cola_f.read_text(encoding="utf-8")) if cola_f.exists() else {}
+    cola.setdefault("zona", "Europe/Madrid")
+    cola.setdefault("limite_diario", 10)
+    cola.setdefault("franjas", [])
+    fijos = cola.setdefault("fijos", [])
+    hora = datetime.now(ZONA) + timedelta(minutes=15)
+    for i, s in enumerate(slugs):
+        mp4 = AQUI / "output" / "shorts" / f"{s}.mp4"
+        if not mp4.exists():
+            continue
+        destino = rama / "shorts"
+        destino.mkdir(exist_ok=True)
+        for f in mp4.parent.glob(f"{s}.*"):
+            (destino / f.name).write_bytes(f.read_bytes())
+        t = hora + timedelta(minutes=20 * i)  # escalonados para que no salgan todos a la vez
+        fijos.append({"ruta": f"shorts/{s}", "fecha": t.strftime("%Y-%m-%d"), "hora": t.strftime("%H:%M"), "ahora": True})
+    cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--rama", required=True, help="carpeta con la rama «noticias» descargada")
+    ap.add_argument("--max", type=int, default=4)
+    ap.add_argument("--sin-grabar", action="store_true", help="solo elegir y escribir (para probar)")
+    a = ap.parse_args()
+    rama = Path(a.rama)
+    hechas_f = rama / "hechas.json"
+    hechas = json.loads(hechas_f.read_text(encoding="utf-8")) if hechas_f.exists() else []
+    aviso("1/4 Leyendo Google Noticias…")
+    grupos = candidatas()
+    aviso(f"    {len(grupos)} noticias en las últimas 4 h; las 5 primeras:")
+    for g in grupos[:5]:
+        aviso(f"    · [{g['importancia']}] {g['titulo'][:90]}")
+    if not grupos:
+        return
+    aviso("2/4 La IA elige y escribe…")
+    res = pedir_guiones(grupos, [h["titulo"] for h in hechas], n=a.max)
+    videos = res.get("videos", [])[: a.max + 2]
+    for v in videos:
+        aviso(f"    {'🔴' if v.get('muy_importante') else '·'} {v.get('tipo')}: {v.get('titulo')}")
+    aviso("3/4 Montando con vídeo real…")
+    slugs = []
+    for v in videos:
+        g = grupos[max(0, min(len(grupos) - 1, int(v.get("noticia", 1)) - 1))]
+        slug = montar(v, g, AQUI / "palitos")
+        if a.sin_grabar:
+            slugs.append(slug)
+            continue
+        r = subprocess.run([sys.executable, "realista.py", "--tema", slug.replace("-", " ")], cwd=AQUI)
+        if r.returncode == 0:
+            slugs.append(slug)
+        hechas.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "titulo": v["titulo"], "slug": slug})
+    if a.sin_grabar:
+        aviso("Guiones escritos (sin grabar):", ", ".join(slugs))
+        return
+    aviso("4/4 Encolando…")
+    encolar(rama, slugs)
+    hechas_f.write_text(json.dumps(hechas[-200:], ensure_ascii=False, indent=1), encoding="utf-8")
+    (rama / "registro.json").exists() or (rama / "registro.json").write_text("[]", encoding="utf-8")
+    reg = json.loads((rama / "registro.json").read_text(encoding="utf-8"))
+    reg.append({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tipo": "cola", "ruta": None,
+                "texto": f"Noticias: {len(slugs)} vídeos nuevos ({', '.join(v['titulo'][:40] for v in videos[:6])})"})
+    (rama / "registro.json").write_text(json.dumps(reg[-500:], ensure_ascii=False, indent=1), encoding="utf-8")
+    aviso(f"LISTO: {len(slugs)} vídeos de noticias en cola.")
+
+
+if __name__ == "__main__":
+    main()

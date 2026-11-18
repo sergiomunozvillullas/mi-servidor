@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes: NASA (dominio público)",
+ "cine": true,
+ "titulo": "La Tierra de noche",
+ "escenas": [
+  {
+   "texto": "Esto es lo que ve un astronauta cuando en la Tierra *es de noche*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+    "desde": 25,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Las ciudades brillan como *redes de oro* sobre el planeta dormido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+    "desde": 138,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Desde ahí arriba se reconocen costas enteras solo por sus *luces*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~large.mp4",
+    "desde": 28.5,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero fíjate en el borde: una fina línea de colores rodea el planeta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+    "desde": 66,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Es el *airglow*: el aire, brillando de noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+    "desde": 160,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Átomos de oxígeno, a unos cien kilómetros de altura, sueltan la energía que el *Sol* les dio durante el día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+    "desde": 72,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un brillo verde y rojo que *nunca se apaga*. Buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+    "desde": 29,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

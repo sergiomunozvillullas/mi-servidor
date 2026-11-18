@@ -1,0 +1,19 @@
+{
+ "carpeta": "espacio",
+ "tema": "la tierra de noche desde el espacio",
+ "titulo": "Así se ve la Tierra de noche desde el espacio 🌍🌙",
+ "descripcion": "Desde la Estación Espacial Internacional, de noche se ven las luces de las ciudades y una fina capa de colores alrededor del planeta: el airglow (luminiscencia atmosférica). Lo producen átomos y moléculas de la alta atmósfera (el verde, sobre todo oxígeno a unos 90-100 km) que liberan como luz la energía que recibieron del Sol durante el día. Imágenes: NASA (dominio público).",
+ "fuentes": [
+  "NASA – The Secrets behind Earth's Multi-colored Glow (ICON) https://images.nasa.gov/details/GSFC_20181022_ICON_m12902_Airglow",
+  "NASA – Earth at Night (Black Marble) https://images.nasa.gov/details/GSFC_20170412_Lights_m12573_EarthAtNight"
+ ],
+ "hashtags": [
+  "#espacio",
+  "#nasa",
+  "#curiosidades",
+  "#tierra"
+ ],
+ "miniatura": "LA TIERRA *DE NOCHE*",
+ "estilo": "cine",
+ "ambiente_forzado": "espacio"
+}

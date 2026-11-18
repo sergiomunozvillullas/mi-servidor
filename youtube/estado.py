@@ -6,6 +6,7 @@
     python youtube/estado.py productor termina "4 vídeos en cola"
     python youtube/estado.py analista empieza / termina
     python youtube/estado.py pase analista guionista "Le paso 3 ideas: …"   # lo que un chat le pasa al siguiente
+    python youtube/estado.py aviso montador "No pude grabar 2 vídeos: …" <id>  # algo IMPORTANTE para el dueño («!» roja)
 
 Escribe estado.json en la rama «videos» (la web lo lee). Si algo falla, no rompe nada: solo avisa.
 """
@@ -26,6 +27,13 @@ def git(*a, cwd):
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
+    if sys.argv[1] == "aviso":  # aviso <rol> "texto" [session_id] → «!» roja en la cabeza de su bichito en la web
+        if len(sys.argv) < 4:
+            sys.exit(__doc__)
+        return guardar("equipo.json", lambda eq: (eq + [{"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                                       "de": sys.argv[2], "para": "dueño", "texto": sys.argv[3][:300], "importante": True,
+                                                       **({"chat": sys.argv[4]} if len(sys.argv) > 4 else {})}])[-40:],
+                       [], f"Aviso importante de {sys.argv[2]}")
     if sys.argv[1] == "pase":  # pase <de> <para> "texto" → equipo.json (la web lo enseña como una conversación)
         if len(sys.argv) < 5:
             sys.exit(__doc__)

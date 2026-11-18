@@ -597,11 +597,11 @@ def suma_vistas_canal(cab, subidas):
 
 def informe_auto(rama, ahora_utc):
     """Informe diario automático y gratis (sin Claude): números del seguimiento y de las tendencias. Lo escribe a partir
-    de la 01:00 (Madrid) si aún no hay informe de hoy; el domingo espera a las 04:00 porque lo escribe Claude (02:55)."""
+    de la 01:00 (Madrid) si aún no hay informe de hoy; Claude (analista, 02:45) lo sustituye por el suyo."""
     madrid = ahora_utc.astimezone(ZoneInfo("Europe/Madrid"))
     hoy = madrid.date().isoformat()
     inf = leer(rama, "informes.json", [])
-    if any(r.get("fecha") == hoy for r in inf) or madrid.hour < (4 if madrid.weekday() == 6 else 1):
+    if any(r.get("fecha") == hoy for r in inf) or madrid.hour < 1:
         return
     seg = leer(rama, "seguimiento.json", {}).get("videos", {})
     ten = leer(rama, "tendencias.json", {})

@@ -73,7 +73,11 @@ en el panel y en la barra de la terminal; `claude-free` también te da el enlace
 - Trabaja en tu carpeta del servidor. Las IAs se encienden al escribir y se apagan solas tras 15 minutos sin usarla.
 - Las conversaciones se guardan en `~/.servidor/claude-free` (rama `datos`) al terminar cada respuesta, así que
   sobreviven a los reinicios (las de la terminal, en el guardado de cada 5 minutos).
-- Tus sesiones de la nube de Claude no pueden salir aquí: esas siempre usan tu plan de Claude.
+- **☁️ Traer de la nube** (botón ☁️ arriba o en la barra lateral): conectas tu cuenta de Claude (enlace + código
+  que pegas tú), ves tus sesiones de claude.ai/code y con **Traer** se copian aquí **sin gastar plan**; luego
+  las sigues con las IAs gratis, con todo lo hablado. La original de tu cuenta no cambia. El inicio de sesión
+  se guarda solo en `~/.cache/claude-cuenta` (no va a GitHub) y se borra con cada reinicio de Render.
+  Solo se pueden traer sesiones de `mi-servidor` o de repositorios públicos. Código: `claude_nube.py`.
 - Código: `claude_free_web.py` (servidor) y `paginas/claude_free.html` (la página).
 - Usa primero la IA más lista disponible y, si se le acaba el cupo, pasa a la siguiente. Solo usa modelos que
   saben usar herramientas.

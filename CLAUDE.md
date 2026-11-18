@@ -9,6 +9,8 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
   `OPENROUTER_API_KEY`. Datos en `~/.servidor/freellmapi`. El Estudio Ritmo se quitó para ahorrar memoria.
 - Interfaz web `/claude-free` (`claude_free_web.py` + `paginas/claude_free.html`): `claude -p --resume` por mensaje,
   stream-json por WebSocket; conversaciones en `~/.servidor/claude-free` (compartidas con la terminal).
+- ☁️ Traer de la nube (`claude_nube.py`): login OAuth en `~/.cache/claude-cuenta`, lista vía `/v1/sessions`
+  y `claude --teleport <id> -p` con `ANTHROPIC_BASE_URL` a `/claude-free/sin-ia` (no gasta plan).
 
 ## Videoclips (Editor TikTok de subtítulos)
 - `videoclip_web.py` (web) y `videoclip/` (GitHub Actions). Canciones en la rama `canciones`.

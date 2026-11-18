@@ -16,10 +16,11 @@ import subprocess
 import threading
 import time
 
-from flask import Blueprint, jsonify, send_file
+from flask import Blueprint, jsonify, request, send_file
 
 import almacen
 import claude_free
+import claude_nube
 import comun
 import terminal
 
@@ -103,7 +104,8 @@ def listar():
         if not titulo:
             continue
         sesiones.append({"id": os.path.basename(ruta)[:-6], "titulo": titulo.strip().splitlines()[0][:90],
-                         "fecha": os.path.getmtime(ruta), "cwd": cwd})
+                         "fecha": os.path.getmtime(ruta), "cwd": cwd,
+                         "nube": bool(cwd and cwd.startswith(claude_nube.PROYECTOS))})
     sesiones.sort(key=lambda s: s["fecha"], reverse=True)
     return sesiones[:80]
 
@@ -247,11 +249,18 @@ def _conversar(ws, peticion):
     permisos = (["--dangerously-skip-permissions"] if peticion.get("modo") == "total"
                 else ["--permission-mode", "acceptEdits"])
     orden = [entorno_claude["claude"], "-p", texto, "--output-format", "stream-json", "--verbose", *permisos]
-    if sesion and _ruta_sesion(sesion):
+    carpeta = comun.ESPACIO
+    ruta = _ruta_sesion(sesion) if sesion else None
+    if ruta:
         orden += ["--resume", sesion]
+        # Claude Code busca la conversación según la carpeta: las traídas de la nube viven en la de su proyecto.
+        cwd = next((d.get("cwd") for d in _leer_lineas(ruta, maximo=50) if d.get("cwd")), None)
+        claude_nube.asegurar_carpeta(cwd)
+        if cwd and os.path.isdir(cwd):
+            carpeta = cwd
 
     enviar({"tipo": "estado", "texto": "Pensando…"})
-    proceso = subprocess.Popen(orden, env=entorno, cwd=comun.ESPACIO, stdin=subprocess.DEVNULL,
+    proceso = subprocess.Popen(orden, env=entorno, cwd=carpeta, stdin=subprocess.DEVNULL,
                                stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
     cola = queue.Queue()
 
@@ -380,3 +389,63 @@ def api_apagar():
         _estado["ultimo_uso"] = 0.0
     _liberar()
     return jsonify({"ok": True})
+
+
+# --- Traer sesiones de la nube (claude_nube.py) ----------------------------------------------
+
+def _respuesta(funcion, *args):
+    try:
+        return jsonify(funcion(*args))
+    except Exception as e:
+        return jsonify({"error": str(e) or "Algo falló."}), 400
+
+
+@bp.route("/claude-free/api/nube/estado")
+@comun.requiere_login
+def api_nube_estado():
+    return _respuesta(claude_nube.estado)
+
+
+@bp.route("/claude-free/api/nube/conectar", methods=["POST"])
+@comun.requiere_login
+def api_nube_conectar():
+    return _respuesta(lambda: {"enlace": claude_nube.empezar_login()})
+
+
+@bp.route("/claude-free/api/nube/codigo", methods=["POST"])
+@comun.requiere_login
+def api_nube_codigo():
+    return _respuesta(claude_nube.enviar_codigo, (request.get_json(silent=True) or {}).get("codigo"))
+
+
+@bp.route("/claude-free/api/nube/desconectar", methods=["POST"])
+@comun.requiere_login
+def api_nube_desconectar():
+    return _respuesta(claude_nube.desconectar)
+
+
+@bp.route("/claude-free/api/nube/sesiones")
+@comun.requiere_login
+def api_nube_sesiones():
+    return _respuesta(claude_nube.listar_nube)
+
+
+@bp.route("/claude-free/api/nube/traer", methods=["GET", "POST"])
+@comun.requiere_login
+def api_nube_traer():
+    if request.method == "GET":
+        return jsonify(claude_nube.estado_traer())
+    datos = request.get_json(silent=True) or {}
+    return _respuesta(lambda: claude_nube.empezar_traer(datos.get("id"), datos.get("repo"), datos.get("titulo"))
+                      or {"ok": True})
+
+
+@bp.route("/claude-free/sin-ia", defaults={"ruta": ""}, methods=["GET", "POST"])
+@bp.route("/claude-free/sin-ia/<path:ruta>", methods=["GET", "POST"])
+def sin_ia(ruta):
+    """IA falsa para traer sesiones: responde "no" al instante, así Claude Code guarda la conversación
+    sin enviar nada a Anthropic (no gasta plan). Solo para el propio servidor."""
+    if request.remote_addr not in ("127.0.0.1", "::1"):
+        return jsonify({"error": "No encontrado"}), 404
+    return jsonify({"type": "error", "error": {"type": "invalid_request_error",
+                                               "message": "claude-free: solo se está trayendo la conversación"}}), 400

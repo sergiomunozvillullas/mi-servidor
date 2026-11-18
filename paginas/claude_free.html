@@ -76,6 +76,7 @@
   }
   #menu { display: none; border: 0; background: none; font-size: 20px; padding: 4px 8px; border-radius: 8px; }
   #titulo { flex: 1; min-width: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #nube-arriba { border: 1px solid var(--sep); background: var(--card); border-radius: 8px; padding: 4px 8px; font-size: 15px; }
   #modo { border: 1px solid var(--sep); background: var(--card); border-radius: 8px; padding: 5px 8px; font-size: 13px; }
   #aviso-claves {
     display: none; margin: 12px auto 0; max-width: 760px; width: calc(100% - 32px);
@@ -134,6 +135,32 @@
   #enviar.parar { background: var(--label); color: var(--bg); font-size: 14px; }
   .nota { max-width: 760px; margin: 6px auto 0; text-align: center; font-size: 11.5px; color: var(--label3); }
 
+  /* --- Traer de la nube --- */
+  #traer-nube { margin: 0 12px 10px; padding: 9px 12px; border-radius: 10px; border: 1px dashed var(--sep);
+    background: none; display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--label2); }
+  #traer-nube:hover { border-color: var(--tint); color: var(--label); }
+  dialog#nube { border: 0; border-radius: 16px; padding: 0; width: min(560px, calc(100% - 24px)); max-height: 85vh;
+    background: var(--bg); color: var(--label); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+  dialog#nube::backdrop { background: rgba(0,0,0,.45); }
+  .nube-cab { display: flex; align-items: center; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--sep); font-weight: 600; }
+  .nube-cab button { margin-left: auto; border: 0; background: none; font-size: 18px; color: var(--label2); }
+  #nube-cuerpo { padding: 16px; overflow-y: auto; max-height: calc(85vh - 56px); display: grid; gap: 12px; font-size: 14px; }
+  #nube-cuerpo p { margin: 0; color: var(--label2); }
+  .boton { border: 0; border-radius: 10px; padding: 9px 14px; background: var(--tint); color: #fff; font-weight: 500; }
+  .boton.sec { background: var(--fill2); color: var(--label); }
+  .boton:disabled { opacity: .5; cursor: default; }
+  .enlace-auth { display: block; text-align: center; text-decoration: none; }
+  #nube-codigo { width: 100%; border: 1px solid var(--sep); border-radius: 10px; padding: 10px; background: var(--card);
+    font-family: var(--mono); font-size: 13px; }
+  .fila-nube { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--sep);
+    border-radius: 12px; background: var(--card); }
+  .fila-nube .t { flex: 1; min-width: 0; }
+  .fila-nube .t b { display: block; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fila-nube .t span { font-size: 12px; color: var(--label3); }
+  .nube-error { color: var(--rojo); white-space: pre-wrap; }
+  .nube-pie { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--label3); }
+  .nube-pie button { border: 0; background: none; color: var(--label2); text-decoration: underline; font-size: 12px; }
+
   /* --- Móvil --- */
   #velo { display: none; }
   @media (max-width: 760px) {
@@ -151,6 +178,7 @@
 <aside id="lado">
   <div class="marca"><div class="logo">✳</div>Claude gratis<span class="gratis">IAs gratis</span></div>
   <button id="nueva" type="button">＋ Nueva conversación</button>
+  <button id="traer-nube" type="button">☁️ Traer de la nube</button>
   <div class="titulo-lista">Conversaciones</div>
   <nav id="lista"><div class="vacia">Cargando…</div></nav>
   <div class="pie-lado">
@@ -160,10 +188,16 @@
 </aside>
 <div id="velo"></div>
 
+<dialog id="nube">
+  <div class="nube-cab">☁️ Traer de la nube<button type="button" id="nube-cerrar" aria-label="Cerrar">✕</button></div>
+  <div id="nube-cuerpo"></div>
+</dialog>
+
 <main id="principal">
   <header>
     <button id="menu" type="button" aria-label="Conversaciones">☰</button>
     <div id="titulo">Nueva conversación</div>
+    <button id="nube-arriba" type="button" title="Traer una sesión de la nube" aria-label="Traer de la nube">☁️</button>
     <select id="modo" title="Qué puede hacer Claude sin preguntarte">
       <option value="seguro">🔒 Seguro: lee y edita</option>
       <option value="total">⚡ Total: también ejecuta comandos</option>
@@ -257,7 +291,7 @@ async function cargarLista() {
   for (const s of sesiones) {
     const b = document.createElement('div'); b.className = 'sesion' + (s.id === sesionActual ? ' activa' : '');
     b.setAttribute('role', 'button'); b.tabIndex = 0;
-    b.innerHTML = `<span class="t">${esc(s.titulo)}</span><span class="f">${haceCuanto(s.fecha)}</span>
+    b.innerHTML = `<span class="t">${s.nube ? '☁️ ' : ''}${esc(s.titulo)}</span><span class="f">${haceCuanto(s.fecha)}</span>
       <button class="borrar" title="Borrar" aria-label="Borrar">🗑</button>`;
     b.onclick = e => { if (!e.target.closest('.borrar')) abrir(s.id, s.titulo); };
     b.querySelector('.borrar').onclick = async () => {
@@ -336,6 +370,77 @@ async function revisarEstado() {
     $('#aviso-claves').style.display = e.claves ? 'none' : 'block';
   } catch (_) {}
 }
+
+/* ---------- Traer de la nube ---------- */
+const nube = $('#nube'), nubeCuerpo = $('#nube-cuerpo');
+async function api(ruta, datos) {
+  const r = await fetch('/claude-free/api/nube/' + ruta, datos === undefined ? {} :
+    { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(datos) });
+  const j = await r.json().catch(() => ({ error: 'Respuesta no válida del servidor.' }));
+  if (!r.ok || j.error) throw new Error(j.error || 'Algo falló.');
+  return j;
+}
+function pintarNube(html) { nubeCuerpo.innerHTML = html; }
+const cargando = t => pintarNube(`<div class="estado" style="margin:0">${esc(t)}</div>`);
+const fallo = (e, volver) => pintarNube(`<div class="nube-error">⚠️ ${esc(e.message || String(e))}</div>
+  <button class="boton sec" id="nube-volver">Volver</button>`) || ($('#nube-volver').onclick = volver);
+
+async function abrirNube() {
+  document.body.classList.remove('lado-abierto');
+  nube.showModal(); cargando('Comprobando tu cuenta de Claude…');
+  try { const e = await api('estado'); e.conectada ? listarNube(e) : pantallaConectar(); }
+  catch (e) { fallo(e, abrirNube); }
+}
+function pantallaConectar() {
+  pintarNube(`<p>Conecta tu cuenta de Claude para ver tus sesiones de la nube y traerlas aquí.
+      Traerlas <b>no gasta tu plan</b>; luego las sigues con las IAs gratuitas.</p>
+    <p>Tu inicio de sesión se guarda solo en el servidor (no en GitHub) y se borra cuando Render se reinicia.</p>
+    <button class="boton" id="nube-conectar">Conectar mi cuenta de Claude</button>`);
+  $('#nube-conectar').onclick = async () => {
+    cargando('Preparando el enlace (unos segundos)…');
+    try {
+      const { enlace } = await api('conectar', {});
+      pintarNube(`<p><b>1.</b> Abre este enlace, entra con tu cuenta y pulsa <b>Autorizar</b>:</p>
+        <a class="boton enlace-auth" href="${esc(enlace)}" target="_blank" rel="noopener">Abrir Claude para autorizar ↗</a>
+        <p><b>2.</b> Copia el código que te enseña (con el botón de copiar; lleva un # en medio) y pégalo aquí:</p>
+        <input id="nube-codigo" autocomplete="off" spellcheck="false" placeholder="Pega aquí el código">
+        <button class="boton" id="nube-enviar">Conectar</button>`);
+      $('#nube-enviar').onclick = async () => {
+        const codigo = $('#nube-codigo').value.trim(); if (!codigo) return;
+        cargando('Conectando tu cuenta…');
+        try { listarNube(await api('codigo', { codigo })); } catch (e) { fallo(e, pantallaConectar); }
+      };
+    } catch (e) { fallo(e, pantallaConectar); }
+  };
+}
+async function listarNube(cuenta) {
+  cargando('Pidiendo tus sesiones de la nube…');
+  let sesiones;
+  try { sesiones = await api('sesiones'); } catch (e) { return fallo(e, abrirNube); }
+  const filas = sesiones.map((s, i) => `<div class="fila-nube"><div class="t"><b>${esc(s.titulo)}</b>
+      <span>${s.fecha ? new Date(s.fecha).toLocaleString('es-ES', { dateStyle: 'short', timeStyle: 'short' }) : ''}${s.repo ? ' · ' + esc(s.repo) : ''}</span></div>
+      <button class="boton sec" data-i="${i}">Traer</button></div>`).join('');
+  pintarNube(`<p>Elige la sesión que quieres seguir con las IAs gratis. Se copia aquí; la original de tu cuenta no cambia.</p>
+    ${filas || '<p>No hay sesiones en la nube.</p>'}
+    <div class="nube-pie"><span>Conectado${cuenta && cuenta.correo ? ' como ' + esc(cuenta.correo) : ''}</span>
+      <button id="nube-salir">Desconectar mi cuenta</button></div>`);
+  nubeCuerpo.querySelectorAll('[data-i]').forEach(b => b.onclick = () => traerNube(sesiones[+b.dataset.i]));
+  $('#nube-salir').onclick = async () => { cargando('Desconectando…'); await api('desconectar', {}).catch(() => {}); pantallaConectar(); };
+}
+async function traerNube(s) {
+  cargando('Trayendo «' + s.titulo + '» (puede tardar 1-2 minutos)…');
+  try { await api('traer', { id: s.id, repo: s.repo, titulo: s.titulo }); } catch (e) { return fallo(e, abrirNube); }
+  const vigilar = setInterval(async () => {
+    const t = await api('traer').catch(() => null); if (!t) return;
+    if (t.estado === 'trayendo') { cargando(t.mensaje + ' (' + s.titulo + ')'); return; }
+    clearInterval(vigilar);
+    if (t.estado === 'error') return fallo(new Error(t.mensaje), abrirNube);
+    nube.close(); await cargarLista(); abrir(t.sesion, '☁️ ' + s.titulo);
+  }, 2500);
+}
+$('#traer-nube').onclick = abrirNube;
+$('#nube-arriba').onclick = abrirNube;
+$('#nube-cerrar').onclick = () => nube.close();
 
 /* ---------- Eventos ---------- */
 function ajustar() { texto.style.height = 'auto'; texto.style.height = Math.min(texto.scrollHeight, 220) + 'px'; if (!ocupado) enviar.disabled = !texto.value.trim(); }

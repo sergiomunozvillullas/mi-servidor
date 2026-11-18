@@ -140,6 +140,7 @@ case "${1:-}" in
   --apagar) apagar; exit 0 ;;
   --estado) if encendido; then aviso "FreeLLMAPI está encendido."; else aviso "FreeLLMAPI está apagado."; fi; exit 0 ;;
   --liberar) liberar web; exit 0 ;;
+  --instalar) mkdir -p "$CACHE"; [ -x "$NPM/bin/claude" ] || instalar_claude; exit 0 ;;
   --actualizar) apagar; rm -rf "$APP" "$NPM"; shift ;;
 esac
 

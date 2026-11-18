@@ -839,7 +839,8 @@
     $("paquetes").innerHTML = items.map(function (it, k) {
       return '<span class="paquete ' + (it[0] === "yt" ? "" : it[0]) + '" style="animation-duration:' + dur + "s;animation-delay:" + (-k * dur / items.length) + 's">' + (it[0] === "emo" ? it[1] : "") + "</span>"; }).join("");
     $("of-cola").innerHTML = (txt.length ? "<b>" + txt.join(" · ") + "…</b> · " : "esperando · ") + enCola + " en cola";
-    $("of-prox").textContent = "Próxima subida: " + proximaActions() + " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + (CANAL === "2" ? " · noticias cada 4 h" : " · informe: 01:23");
+    $("of-prox").textContent = "Próxima subida: " + proximaActions() + (CANAL === "2" ? " · próximas noticias: " + siguiente(PRODUCTOR) + " (cada 4 h, IA gratis de Google: no gasta tu Claude)"
+      : " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " (Claude, mientras duermes) · informe: 01:23 (gratis)");
   }
   setInterval(function () { $("of-reloj").textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }, 1000);
   setInterval(function () { if (D && !document.querySelector(".puesto.ver")) oficina(); }, 60000);

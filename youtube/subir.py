@@ -633,13 +633,14 @@ def informe_auto(rama, ahora_utc):
     temas = sorted(((q, sum(x.get("vistas", 0) for x in l[:5])) for q, l in ten.get("shorts_semana", {}).items()), key=lambda z: -z[1])
     otros = ([f"GTA 6: {gta} de los 12 vídeos más vistos hoy en España"] if gta else []) + \
             [f"Shorts que más suben esta semana: {', '.join(q for q, _ in temas[:2])}"] if temas else []
-    probar = []
+    probar = ["NUEVO: 1 vídeo en un estilo que el canal nunca ha probado"]  # reparto pedido por el dueño
     if vids:
         carpeta, estilo = metas.get(vids[0]["titulo"], ("?", "?"))
-        probar.append(f"Más vídeos de {carpeta} en estilo {estilo} (es lo que mejor va)")
-    if ganchos:
-        probar.append("Títulos en pregunta, como los Shorts que más funcionan")
-    probar.append("1 de cada 5 vídeos: probar un formato nuevo")
+        probar.append(f"MÍO: {carpeta} en estilo {estilo} (lo que mejor va)")
+    else:
+        probar.append("MÍO: repetir el estilo propio con más vistas por hora")
+    probar.append(f"OTROS: Short de {temas[0][0]}, lo que más sube esta semana" if temas
+                  else "OTROS: títulos en pregunta, como los Shorts que más funcionan")
     total_24 = sum(v.get("ultima_hora", 0) for v in seg.values())
     resumen = (f"Lo que mejor va: «{corto(vids[0]['titulo'])}» ({vids[0]['media_h']:.0f} vistas/h)." if vids
                else "Aún no hay vídeos con datos suficientes.")

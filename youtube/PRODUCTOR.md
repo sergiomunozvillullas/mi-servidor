@@ -19,6 +19,8 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
    `titulo` (≤70 caracteres, 1 emoji como mucho), `descripcion` (2-4 frases), `fuentes`, `carpeta`, `hashtags` (3-5),
    `miniatura` (2-5 palabras, `*palabra*` en amarillo), `serie`/`episodio` si es serie, y `prueba`: el punto de
    «HOY VAMOS A» que aplica ese vídeo, copiado tal cual (así el analista mide si funcionó; vacío si ninguno).
+   **Reparto de cada día** (lo pidió el dueño): 1 vídeo con el punto «NUEVO» (estilo nunca probado), ≥1 con «MÍO» (lo
+   nuestro que funciona) y 1 con «OTROS» (lo que funciona en otros canales); el resto, como siempre. Empieza por esos 3.
 3. `python youtube/tanda.py grabar slug1 slug2 …` (graba 2 a la vez, respeta la hora límite, avisa a la web) → mira
    cada `output/revision/<slug>.jpg`; si algo está roto, corrige y graba solo ese.
 4. `python youtube/tanda.py encolar slug1:franja slug2:franja …` (encola y avisa a la web de que has terminado).

@@ -41,7 +41,13 @@ Añade **un** objeto al final de `informes.json` (rama `videos`; guarda los 60 �
 
 - **MUY breve, solo lo importante** (la web lo enseña en una tarjeta pequeña «Hoy en el canal · Investigado hoy»):
   - `resumen`: UNA frase de 15 palabras como mucho: lo más importante que has descubierto.
-  - `probar`: **lo que vamos a hacer HOY**, 3 puntos de 10 palabras como mucho (el productor los aplica).
+  - `probar`: **lo que vamos a hacer HOY**, siempre 3 puntos y en este orden (lo pidió el dueño), 12 palabras como mucho:
+    1. `"NUEVO: …"` → un estilo o formato que el canal **nunca** ha probado (míralo en `analisis.py`; sale de lo que
+       funciona en otros canales o en las tendencias). 1 vídeo al día.
+    2. `"MÍO: …"` → el estilo/tema propio que mejor va (vistas/h en `analisis.py`). 1 vídeo al día como mínimo.
+    3. `"OTROS: …"` → algo que funciona en otros canales (`tendencias.json`, `referencias`). 1 vídeo al día.
+    El resto de vídeos del día se hacen como siempre. Si un NUEVO de días anteriores funcionó (vph ≥ media del canal),
+    pásalo a MÍO; si no, no lo repitas.
   - `ganchos`: 1-2 títulos o frases que están enganchando (entre comillas, con vistas).
   - `funciona`, `mejorar`, `otros_canales`: 2 puntos cada uno, 10 palabras como mucho, con cifra si la hay.
 - Datos reales: si no hay vídeos públicos o datos suficientes, dilo. Nada inventado.

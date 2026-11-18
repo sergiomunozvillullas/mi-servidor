@@ -43,7 +43,8 @@ def datos():
             "ruta": p["ruta"], "titulo": meta.get("titulo", p["ruta"]), "url": p.get("url"),
             "formato": "short" if p["ruta"].startswith("shorts/") else "largo",
             "estilo": meta.get("estilo", "?"), "carpeta": meta.get("carpeta", "?"), "franja": p.get("franja", "?"),
-            "serie": meta.get("serie") or "(suelto)", "prueba": meta.get("prueba") or "(sin prueba)", "horas": round(horas, 1), "vistas": vistas,
+            "serie": meta.get("serie") or "(suelto)", "prueba": meta.get("prueba") or "(sin prueba)",
+            "tipo": (meta.get("prueba") or "normal").split(":")[0].strip().upper() if ":" in (meta.get("prueba") or "") else "normal", "horas": round(horas, 1), "vistas": vistas,
             "vph": round(vistas / horas, 2), "megusta": s.get("megusta", 0), "comentarios": s.get("comentarios", 0),
             "interaccion": round(100 * (s.get("megusta", 0) + 2 * s.get("comentarios", 0)) / vistas, 1) if vistas else 0.0,
         })
@@ -67,7 +68,7 @@ def main():
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
     filas = datos()
-    res = {"publicados": len(filas), "por": {c: agrupar(filas, c) for c in ("prueba", "estilo", "carpeta", "franja", "formato", "serie")},
+    res = {"publicados": len(filas), "por": {c: agrupar(filas, c) for c in ("tipo", "prueba", "estilo", "carpeta", "franja", "formato", "serie")},
            "mejores": sorted(filas, key=lambda f: -f["vph"])[:8], "peores": sorted(filas, key=lambda f: f["vph"])[:5]}
     if args.json:
         print(json.dumps(res, ensure_ascii=False, indent=1))

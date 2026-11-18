@@ -484,7 +484,7 @@
 <main class="wrap">
   <section class="cab">
     <div class="avatar" id="avatar">U</div>
-    <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Universo Curioso ES</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div></div>
+    <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Antes de Dormir</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div></div>
   </section>
 
   <section class="oficina" id="oficina" aria-label="Así está trabajando el equipo">
@@ -636,7 +636,7 @@
   // ---------- pintar
   function pintar() {
     var c = D.canal || {}, vids = D.videos;
-    var nombre = c.titulo || "Universo Curioso ES";
+    var nombre = c.titulo || "Antes de Dormir";
     $("nombre-canal").textContent = nombre; $("aj-canal").textContent = D.conectado ? "Conectado · " + nombre : "Sin conectar";
     $("reconectar").textContent = D.conectado ? "Reconectar" : "Conectar"; $("aj-redir").textContent = D.redirect;
     if (c.foto) $("avatar").innerHTML = '<img src="' + esc(c.foto) + '" alt="">'; else $("avatar").textContent = nombre.charAt(0);

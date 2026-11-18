@@ -13,7 +13,8 @@ import requests
 
 AQUI = Path(__file__).resolve().parent / "canal"
 API = "https://www.googleapis.com/youtube/v3"
-PALABRAS = 'curiosidades ciencia misterio terror "datos curiosos" "sabías que" "cómo funciona" animación explicación series'
+PALABRAS = '"antes de dormir" curiosidades misterio terror "datos curiosos" "sabías que" "historias de terror" "gta 6" series shorts'
+NOMBRE = "Antes de Dormir"  # YouTube puede no dejar cambiar el nombre por la API: entonces se cambia en YouTube Studio
 
 
 def token():
@@ -40,10 +41,15 @@ def main():
     marca = canal.get("brandingSettings", {})
     marca.setdefault("channel", {})
     marca["channel"].update(description=(AQUI / "descripcion.txt").read_text(encoding="utf-8").strip(),
-                            keywords=PALABRAS, country="ES", defaultLanguage="es")
+                            keywords=PALABRAS, country="ES", defaultLanguage="es", title=NOMBRE)
     marca["image"] = {"bannerExternalUrl": url_banner}
     r = requests.put(f"{API}/channels?part=brandingSettings", headers={**cab, "Content-Type": "application/json"}, timeout=30,
                      json={"id": canal["id"], "brandingSettings": marca})
+    if r.status_code != 200:  # si el nombre no se puede cambiar por la API, se pone el resto igualmente
+        marca["channel"].pop("title", None)
+        r = requests.put(f"{API}/channels?part=brandingSettings", headers={**cab, "Content-Type": "application/json"}, timeout=30,
+                         json={"id": canal["id"], "brandingSettings": marca})
+        print("ℹ️ El nombre se cambia a mano: YouTube Studio → Personalización → Información básica → Nombre")
     if r.status_code != 200:
         sys.exit(f"No se pudo actualizar el canal ({r.status_code}): {r.text[:300]}")
     print("✅ Descripción, palabras clave y banner puestos.")

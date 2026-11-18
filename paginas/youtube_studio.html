@@ -110,6 +110,13 @@
   .top-v .tt small { font-size: 12px; color: var(--label2); }
   .top-v .vacio-top { font-size: 13px; color: var(--label2); line-height: 1.4; }
   /* actividad + informe, lado a lado; el que se pulsa se estira y el otro queda pequeño abajo a la derecha */
+  .barra-bot { display: flex; gap: 10px; align-items: center; }
+  .redondo { width: 38px; height: 38px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; display: grid; place-items: center;
+    background: var(--fill); color: #0a84ff; transition: transform .2s; overflow: hidden; }
+  .redondo:hover { transform: scale(1.08); }
+  .redondo img { width: 100%; height: 100%; object-fit: cover; }
+  .redondo.girando svg { animation: girar .8s linear infinite; }
+  @keyframes girar { to { transform: rotate(360deg); } }
   .selector { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
   .selector button { display: flex; align-items: center; gap: 8px; border: 0; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600;
     padding: 5px 14px 5px 5px; border-radius: 999px; background: var(--fill); color: var(--label2); transition: background .2s, color .2s; }
@@ -486,7 +493,7 @@
 </head>
 <body>
 <header class="barra" id="barra"><div class="wrap">
-  <a class="volver" href="/panel">‹ Panel</a><span class="mini" id="mini">Studio</span><button class="refrescar" id="refrescar">Actualizar</button>
+  <a class="volver" href="/panel">‹ Panel</a><span class="mini" id="mini">Studio</span><span class="barra-bot"><button class="redondo" id="otro-canal" aria-label="Cambiar de canal" title="Cambiar de canal"><img id="otro-logo" src="/youtube/logo?canal=2" alt=""></button><button class="redondo" id="refrescar" aria-label="Actualizar" title="Actualizar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button></span>
 </div></header>
 
 <main class="wrap">
@@ -963,8 +970,9 @@
   $("volver").addEventListener("click", function () { carpeta = null; lista(); });
   $("actividad").addEventListener("click", function (e) { if (e.target.id === "ver-act") abrirActividad(); });
   $("selector").addEventListener("click", function (e) { var b = e.target.closest("[data-c]"); if (b) elegirCanal(b.dataset.c); });
+  $("otro-canal").addEventListener("click", function () { elegirCanal(CANAL === "1" ? "2" : "1"); });
   function elegirCanal(c) {
-    CANAL = c; try { localStorage.setItem("yt-canal", c); } catch (e) {}
+    CANAL = c; $("otro-logo").src = "/youtube/logo?canal=" + (c === "1" ? "2" : "1"); $("otro-canal").title = "Ir a " + NOMBRES[c === "1" ? "2" : "1"]; try { localStorage.setItem("yt-canal", c); } catch (e) {}
     document.querySelectorAll("#selector [data-c]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.c === c)); });
     document.querySelectorAll("form[method=post]").forEach(function (f) { var h = f.querySelector("input[name=canal]");
       if (!h) { h = document.createElement("input"); h.type = "hidden"; h.name = "canal"; f.appendChild(h); } h.value = c; });
@@ -1012,12 +1020,12 @@
   $("reconectar").addEventListener("click", function () { $("conectar").classList.toggle("ver"); });
 
   function cargar(manual) {
-    if (manual) $("refrescar").textContent = "…";
+    if (manual) $("refrescar").classList.add("girando");
     fetch("/youtube/api/datos?canal=" + CANAL, { cache: "no-store", credentials: "same-origin" }).then(function (r) {
       if (r.redirected || r.status === 401 || r.status === 302) { location.href = "/entrar?siguiente=/youtube"; throw 0; }
       return r.json();
     }).then(function (d) { DD[d.canal_id || CANAL] = d; if ((d.canal_id || CANAL) === CANAL) { D = d; pintar(); } if (manual) tostada("Actualizado"); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
-      .then(function () { $("refrescar").textContent = "Actualizar"; });
+      .then(function () { $("refrescar").classList.remove("girando"); });
   }
   $("refrescar").addEventListener("click", function () { cargar(true); });
   moverPulgar(); elegirCanal(CANAL); setInterval(function () { if ($("hoja").hidden) cargar(false); }, 120000);

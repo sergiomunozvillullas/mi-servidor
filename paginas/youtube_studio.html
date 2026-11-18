@@ -522,12 +522,12 @@
   <div class="franjas-caja"><button class="flecha izq" id="fr-izq" aria-label="Anteriores">‹</button><section class="franjas" id="franjas"></section><button class="flecha der" id="fr-der" aria-label="Siguientes">›</button></div>
 
   <section class="duo" id="duo">
-    <article class="panel-duo" data-p="act"><header><img class="logo-c" src="/youtube/logo?canal=1" alt=""><h2>Antes de Dormir</h2><span class="estirar" aria-hidden="true">⤢</span></header>
+    <article class="panel-duo" data-p="act"><header><h2>Actividad</h2><span class="estirar" aria-hidden="true">⤢</span></header>
       <div class="mini-txt" id="mini-act"></div>
       <div class="cuerpo"><section class="actividad" id="actividad"><div class="act"><div class="tx"><div class="d">Cargando…</div></div></div></section></div></article>
-    <article class="panel-duo" data-p="inf"><header><img class="logo-c" src="/youtube/logo?canal=2" alt=""><h2>El Mundo en 4 Horas</h2><span class="nuevo"><i></i>Noticias</span><span class="estirar" aria-hidden="true">⤢</span></header>
+    <article class="panel-duo" data-p="inf"><header><h2>Hoy en el canal</h2><span class="nuevo"><i></i>Investigado hoy</span><span class="estirar" aria-hidden="true">⤢</span></header>
       <div class="mini-txt" id="mini-inf"></div>
-      <div class="cuerpo"><section class="actividad" id="informe"><div class="act"><div class="tx"><div class="d">Cargando…</div></div></div></section></div></article>
+      <div class="cuerpo"><section id="informe"><div class="inf"><p class="res">Cargando…</p></div></section></div></article>
   </section>
 
 
@@ -720,17 +720,13 @@
         '</b><div class="d">' + esc(a.texto) + (a.url ? ' · <a href="' + esc(a.url) + '" target="_blank" rel="noopener">ver</a>' : "") + "</div><time>" + cuando + " · " + relativo(a.t) + "</time></div></div>";
     }).join("");
   }
-  function cuadroCanal(id, el, mini, grande) {
-    var d = DD[id], xs = (d && d.actividad) || [], inf = d && (d.informes || [])[0];
-    var hoy = inf && (inf.resumen || (inf.probar || [])[0]) ? '<p class="hoy-c">📋 ' + esc(inf.resumen || inf.probar[0]) + "</p>" : "";
-    var ir = id !== CANAL ? '<button class="ir-c" data-ir="' + id + '">Ver este canal ›</button>' : "";
-    if (!d) { $(el).innerHTML = '<div class="act"><div class="tx"><div class="d">Cargando…</div></div></div>'; return; }
-    if (!xs.length) { $(el).innerHTML = hoy + '<div class="act"><div class="tx"><div class="d">' + (d.conectado ? "Todavía no hay actividad." : "Canal sin conectar: Ajustes → Conectar.") + "</div></div></div>" + ir; return; }
-    var n = grande ? 8 : 3;
-    $(el).innerHTML = hoy + filasAct(xs.slice(0, n)) + (xs.length > n ? '<button class="ver-todo" data-ver="' + id + '">Ver toda la actividad (' + xs.length + ")</button>" : "") + ir;
-    $(mini).textContent = xs[0] ? (ACT[xs[0].tipo] || ["", "", ""])[2] + " · " + relativo(xs[0].t) : "";
+  function actividad() {
+    var xs = D.actividad || [];
+    if (!xs.length) { $("actividad").innerHTML = '<div class="act"><div class="tx"><div class="d">Todavía no hay actividad.</div></div></div>'; return; }
+    var n = duo === "act" ? 8 : 3;
+    $("actividad").innerHTML = filasAct(xs.slice(0, n)) + (xs.length > n ? '<button class="ver-todo" id="ver-act">Ver toda la actividad (' + xs.length + ")</button>" : "");
+    $("mini-act").textContent = xs[0] ? (ACT[xs[0].tipo] || ["", "", ""])[2] + " · " + relativo(xs[0].t) : "";
   }
-  function actividad() { cuadroCanal("1", "actividad", "mini-act", duo === "act"); }
   function pintarHojaAct() {
     var todos = D.actividad || [], tipos = {};
     todos.forEach(function (a) { tipos[a.tipo] = 1; });
@@ -853,7 +849,24 @@
       : '<div class="vacio-top">Cuando haya vídeos publicados con visitas, aquí verás los que mejor funcionan (vistas por hora desde que salieron).</div>';
   }
   var informeSel = 0;
-  function informe() { cuadroCanal("2", "informe", "mini-inf", duo === "inf"); }
+  function informe() {
+    var xs = D.informes || [], el = $("informe");
+    if (!xs.length) { el.innerHTML = '<div class="inf"><p class="res">El primer informe llega a la 01:23: qué funciona y qué vamos a hacer hoy.</p></div>'; $("mini-inf").textContent = "a la 01:23"; return; }
+    var r = xs[Math.min(informeSel, xs.length - 1)], grande = duo === "inf";
+    var lis = function (a, n) { return (a || []).slice(0, n).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join(""); };
+    var hoyVamos = (r.probar || []).slice(0, 3).map(function (x) { return "<div><b>→</b><span>" + esc(x) + "</span></div>"; }).join("");
+    var h = '<div class="inf">' + (r.resumen ? '<p class="res">' + esc(r.resumen) + "</p>" : "") +
+      (hoyVamos ? '<h5>Hoy vamos a</h5><div class="hoy-vamos">' + hoyVamos + "</div>" : "") +
+      ((r.ganchos || [])[0] ? '<h5>Lo que más engancha</h5><div class="gancho"><q>' + esc(r.ganchos[0].replace(/^«|»$/g, "")) + "</q></div>" : "");
+    if (grande) {
+      h += '<div class="cols"><div><h5>✓ Funciona</h5><ul>' + lis(r.funciona, 2) + '</ul></div><div><h5>↗ Mejorar</h5><ul>' + lis(r.mejorar, 2) +
+        '</ul></div><div><h5>👀 Otros canales</h5><ul>' + lis(r.otros_canales, 2) + "</ul></div></div>";
+      if (xs.length > 1) h += '<div class="fechas-inf">' + xs.map(function (x, k) { return '<button data-inf="' + k + '" aria-pressed="' + (k === informeSel) + '">' +
+        new Date(x.fecha + "T12:00:00").toLocaleDateString("es-ES", { day: "2-digit", month: "2-digit" }) + "</button>"; }).join("") + "</div>";
+    }
+    el.innerHTML = h + "</div>";
+    $("mini-inf").textContent = (r.probar || [])[0] ? "Hoy: " + r.probar[0] : (r.resumen || "");
+  }
   var duo = "";
   function ponerDuo(cual) {
     duo = cual;
@@ -948,11 +961,7 @@
     var c = e.target.closest(".carpeta[data-l]"); if (c) { carpeta = c.dataset.l; lista(); window.scrollTo({ top: $("seg").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); return; }
     var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
   $("volver").addEventListener("click", function () { carpeta = null; lista(); });
-  $("duo").addEventListener("click", function (e) {
-    var v = e.target.closest("[data-ver]"), ir = e.target.closest("[data-ir]");
-    if (v) { if (v.dataset.ver !== CANAL) elegirCanal(v.dataset.ver); D = DD[v.dataset.ver]; abrirActividad(); }
-    if (ir) elegirCanal(ir.dataset.ir);
-  });
+  $("actividad").addEventListener("click", function (e) { if (e.target.id === "ver-act") abrirActividad(); });
   $("selector").addEventListener("click", function (e) { var b = e.target.closest("[data-c]"); if (b) elegirCanal(b.dataset.c); });
   function elegirCanal(c) {
     CANAL = c; try { localStorage.setItem("yt-canal", c); } catch (e) {}
@@ -967,7 +976,7 @@
   });
   $("informe").addEventListener("click", function (e) { var b = e.target.closest("[data-inf]"); if (b) { e.stopPropagation(); informeSel = +b.dataset.inf; informe(); } });
   $("duo").addEventListener("click", function (e) {
-    if (e.target.closest("a, [data-ver], [data-ir], [data-inf]")) return;
+    if (e.target.closest("a, #ver-act, [data-inf]")) return;
     var p = e.target.closest(".panel-duo"); if (!p) return;
     if (window.innerWidth <= 860) return;
     if (p.classList.contains("abierto")) { if (e.target.closest("header")) ponerDuo(""); return; }
@@ -1004,12 +1013,10 @@
 
   function cargar(manual) {
     if (manual) $("refrescar").textContent = "…";
-    var traer = function (c) { return fetch("/youtube/api/datos?canal=" + c, { cache: "no-store", credentials: "same-origin" }).then(function (r) {
+    fetch("/youtube/api/datos?canal=" + CANAL, { cache: "no-store", credentials: "same-origin" }).then(function (r) {
       if (r.redirected || r.status === 401 || r.status === 302) { location.href = "/entrar?siguiente=/youtube"; throw 0; }
-      return r.json(); }); };
-    var otro = CANAL === "1" ? "2" : "1";
-    traer(CANAL).then(function (d) { DD[CANAL] = d; D = d; pintar(); if (manual) tostada("Actualizado");
-      return traer(otro).then(function (d2) { DD[otro] = d2; actividad(); informe(); }, function () {}); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
+      return r.json();
+    }).then(function (d) { DD[d.canal_id || CANAL] = d; if ((d.canal_id || CANAL) === CANAL) { D = d; pintar(); } if (manual) tostada("Actualizado"); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
       .then(function () { $("refrescar").textContent = "Actualizar"; });
   }
   $("refrescar").addEventListener("click", function () { cargar(true); });

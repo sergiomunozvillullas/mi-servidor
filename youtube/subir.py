@@ -112,7 +112,7 @@ def cuerpo_youtube(meta, ruta, cuando_utc):
     hashtags = " ".join("#" + t for t in (tags + (["shorts"] if corto else []))[:6])
     serie = f"\n\n▶ Serie «{meta['serie']}» completa en la lista del canal." if meta.get("serie") else ""
     descripcion = (meta.get("descripcion", "").strip() + serie + ("\n\nFuentes:\n" + fuentes if fuentes else "") +
-                   "\n\n🔔 Suscríbete a Universo Curioso ES: curiosidades y ciencia todos los días."
+                   "\n\n🔔 Suscríbete a Antes de Dormir 🌙: curiosidades y misterios cada noche."
                    "\nVoz y animación generadas con IA (contenido sintético).\n\n" + hashtags)[:4900]
     etiquetas = list(dict.fromkeys(tags + [t for t in [meta.get("carpeta", ""), meta.get("serie", ""), "curiosidades", "universo curioso"] if t]))
     return {
@@ -418,11 +418,11 @@ def listas(rama, acceso):
             meta = leer(rama, f"{p['ruta']}.json", {})
             destino = []
             if meta.get("carpeta") in LISTAS_CARPETA:
-                destino.append(lista(LISTAS_CARPETA[meta["carpeta"]], f"Vídeos de {meta['carpeta']} de Universo Curioso ES."))
+                destino.append(lista(LISTAS_CARPETA[meta["carpeta"]], f"Vídeos de {meta['carpeta']} de Antes de Dormir."))
             if meta.get("serie"):
-                destino.append(lista(f"{meta['serie']} · Serie completa", f"Todos los episodios de «{meta['serie']}», en orden. Universo Curioso ES."))
+                destino.append(lista(f"{meta['serie']} · Serie completa", f"Todos los episodios de «{meta['serie']}», en orden. Antes de Dormir."))
             if p["ruta"].startswith("shorts/"):
-                destino.append(lista("Shorts ⚡", "Todos los Shorts de Universo Curioso ES."))
+                destino.append(lista("Shorts ⚡", "Todos los Shorts de Antes de Dormir."))
             for pl in destino:
                 r = requests.post(f"{API}/playlistItems?part=snippet", headers=cab, timeout=30, json={
                     "snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": p["youtube"]}}})

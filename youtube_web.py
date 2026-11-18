@@ -350,8 +350,8 @@ def _publica(titulo, cuerpo):
 
 @bp.route("/youtube/app")
 def pagina_app():
-    return _publica("Universo Curioso automático", """<h1>Universo Curioso automático</h1>
-<p>Herramienta privada del canal de YouTube <b>Universo Curioso ES</b>. La usa únicamente el propietario del canal
+    return _publica("Antes de Dormir automático", """<h1>Antes de Dormir automático</h1>
+<p>Herramienta privada del canal de YouTube <b>Antes de Dormir</b>. La usa únicamente el propietario del canal
 para programar en su propio canal los vídeos de divulgación que prepara (voz y animación generadas con IA, marcadas
 siempre como contenido generado con IA).</p>
 <p>No es un servicio abierto al público: nadie más puede iniciar sesión ni usarla.</p>
@@ -361,8 +361,8 @@ siempre como contenido generado con IA).</p>
 @bp.route("/youtube/privacidad")
 def privacidad():
     return _publica("Política de privacidad", """<h1>Política de privacidad</h1>
-<p><b>Universo Curioso automático</b> es una herramienta privada que usa solo el propietario del canal de YouTube
-Universo Curioso ES.</p>
+<p><b>Antes de Dormir automático</b> es una herramienta privada que usa solo el propietario del canal de YouTube
+Antes de Dormir.</p>
 <h2>Qué datos usa</h2>
 <ul><li>Un permiso de acceso de Google (token OAuth) con los ámbitos <code>youtube</code>, <code>youtube.upload</code> y
 <code>youtube.readonly</code> y <code>yt-analytics.readonly</code>, para subir y programar vídeos en el canal del propietario,
@@ -379,4 +379,4 @@ incluidos los requisitos de uso limitado. La herramienta usa también los
 <h2>Cómo revocar el acceso</h2>
 <p>En cualquier momento desde <a href="https://myaccount.google.com/permissions" target=_blank>myaccount.google.com/permissions</a>.</p>
 <h2>Contacto</h2>
-<p>A través del canal de YouTube Universo Curioso ES.</p>""")
+<p>A través del canal de YouTube Antes de Dormir.</p>""")

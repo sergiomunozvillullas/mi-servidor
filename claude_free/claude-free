@@ -30,7 +30,7 @@ fallo() { printf '\033[31m[claude-free]\033[0m %s\n' "$*" >&2; exit 1; }
 encendido() { curl -fs -o /dev/null -m 3 "$URL/api/ping"; }
 
 apagar() {
-  pkill -f "freellmapi/server/dist/index.js" 2>/dev/null && aviso "FreeLLMAPI apagado."
+  pkill -f "$APP/server/dist/index.js" 2>/dev/null && aviso "FreeLLMAPI apagado."
   return 0
 }
 
@@ -92,7 +92,7 @@ encender() {
     cd "$APP" || exit 1
     ENCRYPTION_KEY="$(cat "$DATOS/clave")" NODE_ENV=production HOST=127.0.0.1 PORT="$PUERTO" \
       FREEAPI_DB_PATH="$DATOS/freellmapi.db" FREEAPI_CONFIG_JSON="$(configuracion)" STREAM_KEEPALIVE_MS=15000 \
-      exec node --max-old-space-size=160 server/dist/index.js
+      exec node --max-old-space-size=160 "$APP/server/dist/index.js"
   ) > "$CACHE/freellmapi.log" 2>&1 &
   for _ in $(seq 1 60); do
     encendido && return 0

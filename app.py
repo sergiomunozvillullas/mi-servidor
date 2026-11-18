@@ -26,33 +26,6 @@ almacen.arrancar()
 despertador.arrancar()
 
 
-def _limpiar_restos_claude_free():
-    """Borra lo que dejó claude-free (ya quitado): datos guardados y descargas. Se puede quitar más adelante."""
-    import shutil
-    import threading
-    import time
-
-    def limpiar():
-        time.sleep(180)  # después de que almacen.py recupere tu carpeta desde GitHub
-        restos = [os.path.join(comun.CONFIG, "freellmapi"), os.path.join(comun.CONFIG, "claude-free"),
-                  os.path.join(comun.ESPACIO, ".cache", "claude-free"),
-                  os.path.join(comun.ESPACIO, ".cache", "claude-cuenta"),
-                  os.path.join(comun.ESPACIO, ".cache", "proyectos"),
-                  os.path.join(comun.ESPACIO, ".local", "bin", "claude-free")]
-        borrados = [r for r in restos if os.path.lexists(r)]
-        for r in borrados:
-            if os.path.isdir(r) and not os.path.islink(r):
-                shutil.rmtree(r, ignore_errors=True)
-            else:
-                os.remove(r)
-        if borrados:
-            print(f"[limpieza] quitados restos de claude-free: {borrados}", flush=True)
-            almacen.pedir_guardado()
-
-    threading.Thread(target=limpiar, daemon=True, name="limpieza").start()
-
-
-_limpiar_restos_claude_free()
 ARRANQUE = datetime.now(timezone.utc)
 TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 

@@ -6,7 +6,7 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 ## Videoclips (Editor TikTok de subtítulos)
 - `videoclip_web.py` (web) y `videoclip/` (GitHub Actions). Canciones en la rama `canciones`.
 - Estilos de referencia: `videoclip/estilos_referencia.md` («un vídeo con mis lyrics con el estilo X» → esa ficha).
-- Ver vídeos: skill `/watch`. Skills de vídeo con GPU (open-higgsfield, MIT) desactivadas en `.claude/skills-desactivadas/`
+- Ver vídeos: skill `/watch`.
   (no hay GPU y gastaban tokens); se reactivan con `git mv` si algún día hay GPU gratis.
 
 ## YouTube sin cara «Universo Curioso ES» (detalle completo: `youtube/SISTEMA.md`)

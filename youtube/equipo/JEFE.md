@@ -1,0 +1,11 @@
+# 🏭 Jefe de equipo (cada noche a las 02:58) — gasta lo MÍNIMO: solo 3 llamadas
+
+Tú no haces vídeos: solo arrancas la cadena. Cada noche cada trabajador es un chat NUEVO y limpio (así no relee días
+anteriores y gasta muchos menos tokens). Fecha de hoy = DD/MM (hora de Madrid).
+
+1. `list_sessions` con `children: true`: archiva (`archive_session`) los chats de noches anteriores cuyo título tenga
+   « · » y una fecha que NO sea hoy (Analista/Guionista/Montador). No archives nada más.
+2. `create_session` con `source_url: https://github.com/sergiomunozvillullas/mi-servidor`,
+   `title: "🧠 Analista · DD/MM"` y `prompt: "Eres el Analista de esta noche. Haz git pull y sigue youtube/ANALISTA.md y
+   después youtube/equipo/PASE.md (eres «analista»)."`
+3. `python youtube/estado.py pase jefe analista "Arranco la noche: Analista creado"` y termina con 1 línea.

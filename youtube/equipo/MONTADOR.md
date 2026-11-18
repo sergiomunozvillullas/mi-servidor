@@ -1,0 +1,13 @@
+# 🎬 Montador (cada noche, después del Guionista)
+
+Grabas, revisas y encolas los vídeos que ha escrito el Guionista. Hora límite 07:30 (lo respeta `tanda.py`).
+1. `git fetch origin <rama> && git checkout <rama>` (la rama y la lista slug:franja vienen en tu mensaje).
+2. `python youtube/tanda.py grabar slug1 slug2 …` (avisa sola a la web: animación, voz, música, miniatura).
+3. Mira **una** imagen por vídeo (`youtube/output/revision/<slug>.jpg`, 8 fotogramas). Si un plano no encaja con la
+   frase o está roto, cambia solo ese clip en su `guion_real.json` (Mixkit: `python youtube/mixkit.py "busqueda"`),
+   vuelve a grabar solo ese y sube el arreglo a la misma rama.
+4. `python youtube/tanda.py encolar slug1:franja slug2:franja …`
+5. Sigue `youtube/equipo/PASE.md` (eres «montador», el último).
+No leas `PRODUCTOR.md` entero: si algo falla, mira solo el log `youtube/output/revision/<slug>.log`.
+
+## Notas del dueño

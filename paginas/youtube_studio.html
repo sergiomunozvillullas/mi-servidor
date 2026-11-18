@@ -110,6 +110,11 @@
   .top-v .tt small { font-size: 12px; color: var(--label2); }
   .top-v .vacio-top { font-size: 13px; color: var(--label2); line-height: 1.4; }
   /* actividad + informe, lado a lado; el que se pulsa se estira y el otro queda pequeño abajo a la derecha */
+  .of-chat { display: flex; gap: 8px; overflow-x: auto; padding: 4px 18px 10px; scrollbar-width: none; }
+  .of-chat .msg { flex: none; max-width: 260px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); color: #e6e8ff;
+    border-radius: 14px 14px 14px 4px; padding: 7px 10px; font-size: 12.5px; line-height: 1.3; }
+  .of-chat .msg b { display: block; font-size: 11px; color: #9aa3dd; font-weight: 600; margin-bottom: 2px; }
+  .of-chat .flecha-c { align-self: center; color: #6f78c0; flex: none; }
   .barra-bot { display: flex; gap: 10px; align-items: center; }
   .redondo { width: 38px; height: 38px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; display: grid; place-items: center;
     background: var(--fill); color: #0a84ff; transition: transform .2s; overflow: hidden; }
@@ -509,6 +514,7 @@
     <div class="of-cab"><span class="of-rotulo"><i></i><span id="of-nombre">ANTES DE DORMIR</span> · OFICINA</span>
       <span class="of-info"><span id="of-hoy">hoy: –</span><span class="of-reloj" id="of-reloj">--:--</span></span></div>
     <div class="of-plantas" id="of-plantas"></div>
+    <div class="of-chat" id="of-chat" hidden></div>
     <div class="cinta"><span class="cafe" title="máquina de café"></span><div class="rodillo"></div><div class="paquetes" id="paquetes"></div><small id="of-cola">– en cola</small></div>
     <div class="of-pie"><span>Cada bichito es un proceso real del canal: teclea cuando está trabajando y se echa la siesta cuando espera su turno.</span><span id="of-prox"></span></div>
   </section>
@@ -765,7 +771,16 @@
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
   var PRODUCTOR = ["03:04"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
+  function chatEquipo() {
+    var el = $("of-chat"), xs = (D.equipo || []).filter(function (m) { return Date.now() - new Date(m.t) < 20 * 3600e3; });
+    var N = { jefe: "Jefe", analista: "Analista", guionista: "Guionista", montador: "Montador", "dueño": "Tú" };
+    var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", "dueño": "👤" };
+    el.hidden = !xs.length;
+    el.innerHTML = xs.slice(-6).map(function (m, i) { return (i ? '<span class="flecha-c">›</span>' : "") + '<div class="msg"><b>' + (CARA[m.de] || "") + " " + (N[m.de] || m.de) + " → " +
+      (CARA[m.para] || "") + " " + (N[m.para] || m.para) + " · " + relativo(m.t) + "</b>" + esc(m.texto) + "</div>"; }).join("");
+  }
   function oficina() {
+    chatEquipo();
     PRODUCTOR = CANAL === "2" ? TANDAS_NOTICIAS : ["03:04"];
     var E = D.estado || {}, vivo = function (x) { return x && x.trabajando && (Date.now() - new Date(x.t)) < 3 * 3600e3; };
     var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, CANAL === "2" ? 25 : 110), act = CANAL === "2" ? enVentana(PRODUCTOR, 25) : ventanaActions();
@@ -795,13 +810,18 @@
     var nombre = function (a) { return titulo(a) || (a.titulo || "").slice(0, 40); };
     var fila = function (color, emoji, txt, t) { return '<div class="fila-b"><span>' + C[color] + " " + emoji + "</span><span>" + esc(txt) + (t ? "<small>" + relativo(t) + "</small>" : "") + "</span></div>"; };
     var deCola = function (emoji, verbo, color) { var xs = ev(["cola"]); return xs.length ? xs.map(function (a) { return fila(color, emoji, verbo + " «" + nombre(a) + "»", a.t); }).join("") : fila("gris", "💤", "Aún nada esta tanda", null); };
+    var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", "dueño": "👤" };
+    var chat = function (rol) {  // lo que este chat ha pasado o recibido (resumen de su conversación)
+      var xs = (D.equipo || []).filter(function (m) { return m.de === rol || m.para === rol; }).slice(-3).reverse();
+      return xs.map(function (m) { return fila(m.de === rol ? "azul" : "gris", (CARA[m.de] || "💬") + "→" + (CARA[m.para] || "💬"), m.texto, m.t); }).join("");
+    };
     var B = [
       fila(D.tendencias_fecha ? "gris" : "naranja", "📈", D.tendencias_fecha ? "Tendencias del " + D.tendencias_fecha.slice(8) + "/" + D.tendencias_fecha.slice(5, 7) + " (lo más visto en España y Shorts que funcionan)" : "Sin tendencias aún", null) +
         (D.alertas || []).slice(0, 2).map(function (a) { return fila("verde", "🔥", a.texto, a.t); }).join("") +
         ((D.top || [])[0] ? fila("verde", "🏆", "Tu vídeo que mejor va: «" + D.top[0].titulo + "»", null) : ""),
-      (D.informes || []).slice(0, 3).map(function (r) { return fila("gris", "🧠", "Informe del " + r.fecha.slice(8) + "/" + r.fecha.slice(5, 7) + ": " + (r.resumen || ""), null); }).join("") || fila("gris", "💤", "Primer informe a la 01:23", null),
-      deCola("✍️", "Guion de", "gris"),
-      deCola("🎬", "Animado", "azul"),
+      chat("analista") || (D.informes || []).slice(0, 3).map(function (r) { return fila("gris", "🧠", "Informe del " + r.fecha.slice(8) + "/" + r.fecha.slice(5, 7) + ": " + (r.resumen || ""), null); }).join("") || fila("gris", "💤", "Primer informe a la 01:23", null),
+      chat("guionista") || deCola("✍️", "Guion de", "gris"),
+      chat("montador") || deCola("🎬", "Animado", "azul"),
       deCola("🎙️", "Voz para", "gris"),
       deCola("🎵", "Música para", "gris"),
       (ev(["miniatura"]).map(function (a) { return fila("verde", "🖼️", "Miniatura puesta en YouTube" + (a.titulo ? ": «" + a.titulo.slice(0, 40) + "»" : ""), a.t); }).join("")) || fila("gris", "💤", "Sin miniaturas nuevas", null),
@@ -840,7 +860,7 @@
       return '<span class="paquete ' + (it[0] === "yt" ? "" : it[0]) + '" style="animation-duration:' + dur + "s;animation-delay:" + (-k * dur / items.length) + 's">' + (it[0] === "emo" ? it[1] : "") + "</span>"; }).join("");
     $("of-cola").innerHTML = (txt.length ? "<b>" + txt.join(" · ") + "…</b> · " : "esperando · ") + enCola + " en cola";
     $("of-prox").textContent = "Próxima subida: " + proximaActions() + (CANAL === "2" ? " · próximas noticias: " + siguiente(PRODUCTOR) + " (cada 4 h, IA gratis de Google: no gasta tu Claude)"
-      : " · próxima tanda de vídeos: " + siguiente(PRODUCTOR) + " (Claude, mientras duermes) · informe: 01:23 (gratis)");
+      : " · equipo de Claude: 02:58 (Analista → Guionista → Montador, mientras duermes) · informe: 01:23 (gratis)");
   }
   setInterval(function () { $("of-reloj").textContent = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }, 1000);
   setInterval(function () { if (D && !document.querySelector(".puesto.ver")) oficina(); }, 60000);

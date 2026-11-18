@@ -57,3 +57,8 @@ franja en `cola.json` (rama `videos`): pon también `"tema_motivo": "AAAA-MM-DD:
 
 Publica con un commit en la rama `videos` (con reintentos de `git pull --rebase` si el push falla) y termina con
 un resumen de 2-3 líneas. No toques la cola ni subas nada a YouTube.
+
+**Al terminar** (si te arrancó el Jefe, chat «🧠 Analista · DD/MM»): sigue `youtube/equipo/PASE.md` (eres «analista»)
+y crea al Guionista pasándole tus 3 «probar».
+
+## Notas del dueño

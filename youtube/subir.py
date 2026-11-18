@@ -110,8 +110,8 @@ def cuerpo_youtube(meta, ruta, cuando_utc):
                 "animales": ["animales", "naturaleza", "curiosidades"], "misterio": ["misterio", "historia", "serie"],
                 "terror": ["terror", "historiasdeterror", "serie"], "historia": ["historia", "curiosidades"],
                 "aventura": ["supervivencia", "aventura", "serie"]}.get(meta.get("carpeta", ""), ["curiosidades", "sabiasque"])
-    tags = [t.lstrip("#").replace(" ", "") for t in tags][:5]
-    hashtags = " ".join("#" + t for t in (tags + (["shorts"] if corto else []))[:6])
+    tags = [t.lstrip("#").replace(" ", "") for t in tags][:7]
+    hashtags = " ".join("#" + t for t in (tags + (["shorts"] if corto else []))[:8])  # YouTube ignora los hashtags si pasan de 15
     serie = f"\n\n▶ Serie «{meta['serie']}» completa en la lista del canal." if meta.get("serie") else ""
     descripcion = (meta.get("descripcion", "").strip() + serie + ("\n\nFuentes:\n" + fuentes if fuentes else "") +
                    "\n\n" + os.environ.get("CANAL_PIE", "🔔 Suscríbete a Universo Curioso ES 🔭: curiosidades y ciencia todos los días.") +

@@ -16,7 +16,11 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
 1. `python youtube/tanda.py plan` → franjas que necesitan vídeo (y su **tema**), fijos, informe («hoy vamos a»),
    lo que mejor va y temas ya hechos (no repetir). Produce lo que dice «TOTAL A PRODUCIR» (máx. 10); si es 0, acaba.
 2. Por cada vídeo: comprueba el dato (2 fuentes fiables), escribe `palitos/<slug>/` + `info.json` con:
-   `titulo` (≤70 caracteres, 1 emoji como mucho), `descripcion` (2-4 frases), `fuentes`, `carpeta`, `hashtags` (3-5),
+   `titulo` (≤70 caracteres, 1 emoji como mucho), `descripcion` (3-5 frases: la PRIMERA frase es un gancho llamativo —
+   una pregunta o el dato más sorprendente— que haga querer ver el vídeo; luego 2-3 frases con las palabras que la gente
+   busca de verdad, p. ej. «por qué», «cómo», «curiosidades del espacio»), `fuentes`, `carpeta`, `hashtags` (6-8, en
+   minúsculas, sin espacios, mezclando lo general —#curiosidades #ciencia— con lo concreto del tema —#agujeronegro—;
+   los 3 primeros salen encima del título, así que pon los mejores primero),
    `miniatura` (2-5 palabras, `*palabra*` en amarillo), `serie`/`episodio` si es serie, y `prueba`: el punto de
    «HOY VAMOS A» que aplica ese vídeo, copiado tal cual (así el analista mide si funcionó; vacío si ninguno).
    **Reparto de cada día** (lo pidió el dueño): 1 vídeo con el punto «NUEVO» (estilo nunca probado), ≥1 con «MÍO» (lo

@@ -30,7 +30,8 @@ def main():
         if len(sys.argv) < 5:
             sys.exit(__doc__)
         return guardar("equipo.json", lambda eq: (eq + [{"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                                                       "de": sys.argv[2], "para": sys.argv[3], "texto": sys.argv[4][:300]}])[-40:],
+                                                       "de": sys.argv[2], "para": sys.argv[3], "texto": sys.argv[4][:300],
+                                                       **({"chat": sys.argv[5]} if len(sys.argv) > 5 else {})}])[-40:],
                        [], f"Pase: {sys.argv[2]} → {sys.argv[3]}")
     quien, que = sys.argv[1], sys.argv[2]
     paso = sys.argv[3] if que == "paso" and len(sys.argv) > 3 else None

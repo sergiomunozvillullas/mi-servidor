@@ -81,6 +81,7 @@ def entrar():
 # --- Cuánto le queda al servidor (plan gratis de Render: 512 MB de memoria y 750 horas al mes) -------------
 LIMITE_MB = 512
 HORAS_MES = 750
+LIMITE_CARPETA_MB = 1024  # orientativo: se guarda en GitHub cada 5 min (mejor no pasar de ~1 GB)
 
 
 def _leer(ruta):
@@ -103,21 +104,29 @@ def recursos():
     if usado_mb is None:  # sin cgroup: memoria de este proceso
         rss = [l for l in _leer("/proc/self/status").splitlines() if l.startswith("VmRSS")]
         usado_mb = int(rss[0].split()[1]) / 1024 if rss else 0
-    import shutil
-    try:
-        d = shutil.disk_usage(comun.ESPACIO)
-        disco = (d.used / 2**30, d.total / 2**30)
-    except OSError:
-        disco = (0, 0)
+    # tu carpeta (no el disco entero de la máquina de Render, que es compartido)
+    total, n = 0, 0
+    for raiz, dirs, archivos in os.walk(comun.ESPACIO):
+        dirs[:] = [d for d in dirs if d not in (".git", "node_modules", "__pycache__")]
+        for a in archivos:
+            try:
+                total += os.path.getsize(os.path.join(raiz, a))
+            except OSError:
+                pass
+            n += 1
+        if n > 200000:
+            break
+    disco = (total / 2**20, LIMITE_CARPETA_MB)
     ahora = datetime.now(timezone.utc)
     # el despertador lo mantiene siempre encendido: las horas gastadas ≈ las horas que lleva el mes
     horas = (ahora - ahora.replace(day=1, hour=0, minute=0, second=0, microsecond=0)).total_seconds() / 3600
-    try:
-        encendido = float(_leer("/proc/uptime").split()[0]) / 3600
-    except (ValueError, IndexError):
+    try:  # cuánto lleva encendido TU servidor (no la máquina): edad de este proceso
+        arranque = int(_leer("/proc/self/stat").rsplit(")", 1)[1].split()[19]) / os.sysconf("SC_CLK_TCK")
+        encendido = (float(_leer("/proc/uptime").split()[0]) - arranque) / 3600
+    except (ValueError, IndexError, OSError):
         encendido = 0
     return {"ram_mb": round(usado_mb), "ram_tope": round(tope_mb), "ram_pct": round(100 * usado_mb / tope_mb),
-            "disco_gb": round(disco[0], 1), "disco_tope": round(disco[1], 1),
+            "disco_mb": round(disco[0]), "disco_tope": disco[1],
             "horas": round(horas), "horas_tope": HORAS_MES, "encendido_h": round(encendido, 1)}
 
 
@@ -215,7 +224,7 @@ def panel():
 <div class="uso" id="uso">
  <div>🧠 Memoria <b id="u-ram">–</b><i><span id="b-ram" style="width:0"></span></i><small id="t-ram">de 512 MB · si pasa del 100 % Render lo reinicia</small></div>
  <div>⏱️ Horas gratis del mes <b id="u-h">–</b><i><span id="b-h" style="width:0"></span></i><small id="t-h">de 750 (encendido siempre)</small></div>
- <div>💾 Disco <b id="u-d">–</b><i><span id="b-d" style="width:0"></span></i><small id="t-d">–</small></div>
+ <div>💾 Tu carpeta <b id="u-d">–</b><i><span id="b-d" style="width:0"></span></i><small id="t-d">–</small></div>
 </div>
 <script>
 (function () {{
@@ -226,8 +235,8 @@ def panel():
     pon("ram", u.ram_pct, u.ram_pct + " %"); document.getElementById("t-ram").textContent = u.ram_mb + " de " + u.ram_tope + " MB · si pasa del 100 % Render lo reinicia";
     var ph = Math.round(100 * u.horas / u.horas_tope); pon("h", ph, ph + " %");
     document.getElementById("t-h").textContent = u.horas + " de " + u.horas_tope + " h este mes · encendido hace " + u.encendido_h + " h";
-    var pd = u.disco_tope ? Math.round(100 * u.disco_gb / u.disco_tope) : 0; pon("d", pd, pd + " %");
-    document.getElementById("t-d").textContent = u.disco_gb + " de " + u.disco_tope + " GB";
+    var pd = Math.round(100 * u.disco_mb / u.disco_tope); pon("d", pd, u.disco_mb + " MB");
+    document.getElementById("t-d").textContent = "tu carpeta ~ (se guarda en GitHub) · mejor por debajo de " + u.disco_tope + " MB";
   }}).catch(function () {{}}); }}
   cargar(); setInterval(cargar, 15000);
 }})();

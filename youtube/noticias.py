@@ -105,16 +105,17 @@ def candidatas(horas=4.5):
             if ahora - n["fecha"] > timedelta(hours=horas):
                 continue
             p = palabras(" ".join(n["titulares"]))
-            g = next((g for g in grupos if len(p & g["p"]) >= 3), None)  # misma noticia en otra sección
+            # misma noticia en otra sección: muchas palabras en común (no solo 3 sueltas, que juntaba noticias distintas)
+            g = next((g for g in grupos if len(p & g["p0"]) >= 4 and len(p & g["p0"]) / max(1, min(len(p), len(g["p0"]))) >= 0.35), None)
             if g:
                 g["secciones"].add(seccion)
                 g["medios"] |= set(n["medios"])
                 g["titulares"] += [t for t in n["titulares"] if t not in g["titulares"]]
                 g["enlaces"].append(n["enlace"])
-                g["p"] |= p
             else:
                 grupos.append({"titulo": n["titulo"], "titulares": list(n["titulares"]), "medios": set(n["medios"]),
-                               "secciones": {seccion}, "enlaces": [n["enlace"]], "p": p, "fecha": n["fecha"]})
+                               "medios_ppal": list(n["medios"]), "secciones": {seccion}, "enlaces": [n["enlace"]], "p0": p,
+                               "fecha": n["fecha"]})
     for g in grupos:
         g["importancia"] = len(g["medios"]) + 3 * (len(g["secciones"]) - 1)
     grupos.sort(key=lambda g: -g["importancia"])
@@ -211,7 +212,7 @@ def montar(v, grupo, carpeta_palitos):
     guion = {"formato": "vertical", "cine": True, "titulo": "Última hora" if v.get("tipo") != "contexto" else "Contexto",
              "creditos": "Imágenes de archivo: Mixkit (licencia gratuita). No son imágenes de los hechos.", "escenas": escenas}
     (c / "guion_real.json").write_text(json.dumps(guion, ensure_ascii=False, indent=1), encoding="utf-8")
-    medios = sorted(grupo["medios"])[:6]
+    medios = grupo.get("medios_ppal", [])[:5]  # solo los medios de ESA noticia (los de su agrupación en Google Noticias)
     info = {"carpeta": "noticias", "tema": slug.replace("-", " "), "titulo": v["titulo"][:70],
             "descripcion": v["descripcion"] + (" Según " + ", ".join(medios) + "." if medios else "") +
             " Imágenes de archivo (Mixkit): no son imágenes reales de los hechos.",

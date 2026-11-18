@@ -499,9 +499,9 @@
 <main class="wrap">
   <section class="cab">
     <div class="avatar" id="avatar">U</div>
-    <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Antes de Dormir</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div>
+    <div><h1>Studio</h1><div class="sub"><span id="nombre-canal">Universo Curioso ES</span><span>·</span><span><i class="punto" id="punto"></i> <span id="estado-txt">Cargando…</span></span></div>
       <div class="selector" id="selector" role="group" aria-label="Elegir canal">
-        <button data-c="1" aria-pressed="true"><img src="/youtube/logo?canal=1" alt="">Antes de Dormir</button>
+        <button data-c="1" aria-pressed="true"><img src="/youtube/logo?canal=1" alt="">Universo Curioso ES</button>
         <button data-c="2" aria-pressed="false"><img src="/youtube/logo?canal=2" alt="">El Mundo en 4 Horas</button></div></div>
   </section>
 
@@ -589,7 +589,7 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var CANAL = (new URLSearchParams(location.search).get("canal") || (function () { try { return localStorage.getItem("yt-canal"); } catch (e) { return null; } })() || "1") === "2" ? "2" : "1";
-  var DD = {}, NOMBRES = { "1": "Antes de Dormir", "2": "El Mundo en 4 Horas" };
+  var DD = {}, NOMBRES = { "1": "Universo Curioso ES", "2": "El Mundo en 4 Horas" };
   var D = null, filtro = "listas", relojes = [], carpeta = null, filtroAct = "todo", actTodo = false;
   var ESTADOS = { publicado: "Subido / público", programado: "Programado", cola: "Solo en GitHub", oculto: "Oculto", eliminado: "Eliminado" };
   var ACT = { programado: ["programado", "📅", "Programado"], publicado: ["publicado", "✓", "Publicado"], cola: ["cola", "🎬", "Renderizado"],
@@ -664,7 +664,7 @@
     $("f-ia").hidden = !(CANAL === "2"); $("ia-txt").textContent = D.ia_noticias ? "Activada ✅ (Gemini, capa gratuita)" : "Copia tu clave gratuita de Gemini (de Render) a GitHub, sin enseñarla";
     $("txt-subidas").textContent = CANAL === "2" ? "Cada 4 horas: 4 noticias (5-6 si hay una muy importante)" : "10 al día: 9 Shorts y 1 largo, con 2 de GTA 6 hasta el 1/12";
     $("txt-ahora").textContent = CANAL === "2" ? "Buscar noticias y hacer los vídeos ya (tarda ~20 min)" : "No esperar a la siguiente pasada (cada hora)";
-    $("aviso-c").textContent = CANAL === "2" ? "Conectando: El Mundo en 4 Horas (entra con la cuenta de ese canal)" : "Conectando: Antes de Dormir";
+    $("aviso-c").textContent = CANAL === "2" ? "Conectando: El Mundo en 4 Horas (entra con la cuenta de ese canal)" : "Conectando: Universo Curioso ES";
     $("nombre-canal").textContent = nombre; $("aj-canal").textContent = D.conectado ? "Conectado · " + nombre : "Sin conectar";
     $("reconectar").textContent = D.conectado ? "Reconectar" : "Conectar"; $("aj-redir").textContent = D.redirect;
     $("avatar").innerHTML = '<img src="/youtube/logo?canal=' + CANAL + '" alt="">';

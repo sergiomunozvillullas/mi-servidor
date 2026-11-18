@@ -1,4 +1,4 @@
-# Sistema del canal Antes de Dormir (detalle completo; CLAUDE.md tiene el resumen)
+# Sistema del canal Universo Curioso ES (detalle completo; CLAUDE.md tiene el resumen)
 
 ## Videoclips (Editor TikTok de subtítulos)
 
@@ -13,7 +13,7 @@
   Wan…) en un servidor **ComfyUI con GPU** (propio, Google Colab o alojado). Este entorno no tiene GPU. Antes de usar
   Colab u otro servicio, avisar de si cuesta dinero (Colab de pago gasta "compute units"): el usuario nunca paga.
 
-## YouTube sin cara (Antes de Dormir)
+## YouTube sin cara (Universo Curioso ES)
 
 - Código en `youtube/`: `generar.py --tema "..." --formato short|largo|ambos` y `galeria.py` (puerto 8090 para
   revisar los vídeos antes de subir). Guía completa en `youtube/README.md`.

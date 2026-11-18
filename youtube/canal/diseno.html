@@ -1,49 +1,48 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <style>
-  /* «Antes de Dormir 🌙»: noche, luna creciente, estrellas, morado y azul profundo */
   @font-face { font-family: Anton; src: url("../fuentes/Anton-Regular.ttf"); }
   @font-face { font-family: InterX; src: url("../fuentes/Inter-ExtraBold.otf"); }
   body { margin: 0; background: #000; }
   .lienzo { position: relative; overflow: hidden; }
-  .fondo { position: absolute; inset: 0; background: radial-gradient(circle at 72% 28%, #4b2a8c 0%, #2a1a5e 30%, #120d33 65%, #06051a 100%); }
+  .fondo { position: absolute; inset: 0; background: radial-gradient(circle at 30% 25%, #3a8dff 0%, #1d5fd0 32%, #102349 72%, #070d1f 100%); }
   .estrellas { position: absolute; inset: 0; background-image:
-      radial-gradient(2px 2px at 10% 20%, #fffc, transparent), radial-gradient(1.5px 1.5px at 30% 70%, #fff8, transparent),
-      radial-gradient(2.5px 2.5px at 55% 15%, #fffd, transparent), radial-gradient(1.5px 1.5px at 75% 60%, #fff8, transparent),
-      radial-gradient(3px 3px at 88% 30%, #fffe, transparent), radial-gradient(1.5px 1.5px at 45% 88%, #fff7, transparent),
-      radial-gradient(2px 2px at 20% 50%, #fff9, transparent), radial-gradient(1.5px 1.5px at 65% 40%, #fff7, transparent);
-    background-size: 380px 280px; }
-  .niebla { position: absolute; left: -10%; right: -10%; bottom: -8%; height: 38%;
-    background: radial-gradient(ellipse at 50% 100%, rgba(140,110,255,.35), transparent 70%); filter: blur(20px); }
-  /* luna creciente: círculo claro tapado por otro del color del cielo */
-  .brillo { position: absolute; filter: drop-shadow(0 0 40px rgba(255,214,120,.65)) drop-shadow(0 0 120px rgba(255,214,120,.3)); }
-  .luna { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 35% 40%, #fff8d6, #ffe08a 55%, #f2b84b 100%);
-    -webkit-mask: radial-gradient(circle at 78% 22%, transparent 44%, #000 44.5%); mask: radial-gradient(circle at 78% 22%, transparent 44%, #000 44.5%); }
-  .zzz { position: absolute; font-family: Anton, sans-serif; color: #fff; opacity: .9; }
+      radial-gradient(2px 2px at 10% 20%, #fff8, transparent), radial-gradient(1.5px 1.5px at 30% 70%, #fff6, transparent),
+      radial-gradient(2px 2px at 55% 15%, #fff7, transparent), radial-gradient(1.5px 1.5px at 75% 60%, #fff6, transparent),
+      radial-gradient(2.5px 2.5px at 88% 30%, #fff9, transparent), radial-gradient(1.5px 1.5px at 45% 88%, #fff5, transparent),
+      radial-gradient(2px 2px at 20% 50%, #fff6, transparent), radial-gradient(1.5px 1.5px at 65% 40%, #fff5, transparent);
+    background-size: 420px 300px; opacity: .9; }
+  /* planeta con anillo */
+  .planeta { position: absolute; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffe27a, #ffc81f 45%, #e08a00 100%);
+    box-shadow: inset -30px -30px 60px rgba(120,60,0,.35), 0 20px 60px rgba(0,0,0,.35); }
+  .anillo { position: absolute; border-radius: 50%; border: solid rgba(255,255,255,.92); transform: rotate(-18deg); }
+  .interrogacion { position: absolute; font-family: Anton, sans-serif; color: #102349; text-align: center; line-height: 1; }
 
   #logo { width: 800px; height: 800px; }
-  #logo .brillo { width: 500px; height: 500px; left: 140px; top: 150px; }
-  #logo .zzz { left: 500px; top: 170px; font-size: 130px; transform: rotate(-12deg); }
+  #logo .planeta { width: 430px; height: 430px; left: 185px; top: 185px; }
+  #logo .anillo { width: 640px; height: 210px; left: 80px; top: 300px; border-width: 22px 22px 22px 22px; border-top-color: transparent; }
+  #logo .interrogacion { width: 430px; left: 185px; top: 225px; font-size: 330px; }
 
   #banner { width: 2560px; height: 1440px; }
-  #banner .seguro { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 60px; }
+  #banner .seguro { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 56px; }
   #banner .mini { position: relative; width: 300px; height: 300px; flex: none; }
-  #banner .mini .brillo { width: 260px; height: 260px; left: 20px; top: 20px; }
-  #banner h1 { margin: 0; font-family: Anton, sans-serif; font-weight: 400; color: #fff; font-size: 160px; line-height: .95; letter-spacing: 3px;
-    text-shadow: 0 0 40px rgba(170,140,255,.45), 0 10px 40px rgba(0,0,0,.5); }
-  #banner h1 b { color: #ffd66b; font-weight: 400; }
+  #banner .mini .planeta { width: 200px; height: 200px; left: 50px; top: 50px; }
+  #banner .mini .anillo { width: 300px; height: 100px; left: 0; top: 100px; border-width: 11px; border-top-color: transparent; }
+  #banner .mini .interrogacion { width: 200px; left: 50px; top: 68px; font-size: 155px; }
+  #banner h1 { margin: 0; font-family: Anton, sans-serif; font-weight: 400; color: #fff; font-size: 150px; line-height: .95; letter-spacing: 2px;
+    text-shadow: 0 10px 40px rgba(0,0,0,.35); }
+  #banner h1 b { color: #ffc81f; font-weight: 400; }
   #banner p { margin: 18px 0 0; font-family: InterX, sans-serif; color: rgba(255,255,255,.92); font-size: 46px; letter-spacing: .5px; }
   #banner .chips { display: flex; gap: 16px; margin-top: 26px; }
-  #banner .chips span { font-family: InterX, sans-serif; font-size: 30px; color: #1a1040; background: #ffd66b; padding: 8px 22px; border-radius: 999px; }
-  #banner .chips span.c { background: rgba(255,255,255,.14); color: #fff; }
+  #banner .chips span { font-family: InterX, sans-serif; font-size: 30px; color: #102349; background: #ffc81f; padding: 8px 22px; border-radius: 999px; }
+  #banner .chips span.c { background: rgba(255,255,255,.16); color: #fff; }
 </style></head>
 <body>
-<div class="lienzo" id="logo"><div class="fondo"></div><div class="estrellas"></div><div class="niebla"></div>
-  <div class="brillo"><div class="luna"></div></div><div class="zzz">z</div></div>
-<div class="lienzo" id="banner"><div class="fondo"></div><div class="estrellas"></div><div class="niebla"></div>
+<div class="lienzo" id="logo"><div class="fondo"></div><div class="estrellas"></div><div class="planeta"></div><div class="interrogacion">?</div><div class="anillo"></div></div>
+<div class="lienzo" id="banner"><div class="fondo"></div><div class="estrellas"></div>
   <div class="seguro">
-    <div class="mini"><div class="brillo"><div class="luna"></div></div></div>
-    <div><h1>ANTES DE <b>DORMIR</b></h1><p>Curiosidades y misterios que no te dejarán dormir</p>
-      <div class="chips"><span>Shorts cada noche</span><span class="c">Misterio</span><span class="c">Terror</span><span class="c">Curiosidades</span></div></div>
+    <div class="mini"><div class="planeta"></div><div class="interrogacion">?</div><div class="anillo"></div></div>
+    <div><h1>UNIVERSO <b>CURIOSO</b></h1><p>Ciencia, misterio y curiosidades que no sabías</p>
+      <div class="chips"><span>Shorts cada día</span><span class="c">Series</span><span class="c">Cómo funciona</span></div></div>
   </div></div>
 </body></html>

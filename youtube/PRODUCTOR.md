@@ -43,9 +43,9 @@ separadas al empezar, música y efectos. Lo hacen solos `"cine": true` (por defe
   fondo marino). Para ciudad, gente, coches o naturaleza que no sea NASA/NOAA: Mixkit (`mixkit.py`). Usa trozos sin rótulos de la fuente; `"rotulo"` en listas; `"encuadre": "completo"` si es de baja resolución.
 - **Sticklore** (`storyboard_short|largo.json`) y **serie** (`storyboard_serie.json` + `extras_serie.json`): ver `README.md`.
 - **Motor 3D** (`guion3d.json`): `ps2`, `plano`, `explicativo`; modelos en `palitos/_series/*.py`.
-- **Canal «Antes de Dormir» 🌙** (desde el 18/11): 9 Shorts verticales de 20-50 s y **1 solo largo al día** (franja `noche`,
+- **Canal «Universo Curioso ES» 🌙** (desde el 18/11): 9 Shorts verticales de 20-50 s y **1 solo largo al día** (franja `noche`,
   21:30, 3-10 min, misterio o recopilación «para ver antes de dormir»): los largos sacaban 1-2 vistas y los Shorts 600-1.100.
-  Lo que más funciona: series de misterio/terror (Brote Z, Niebla) y datos impactantes. Títulos y ganchos con ese aire nocturno.
+  Lo que más funciona: series de misterio/terror (Brote Z, Niebla) y datos impactantes. 
 
 ## Reglas que no se saltan
 - Nunca pagar nada. No subir a YouTube directamente. No ocultar que es IA (lo marca `subir.py`).

@@ -1,6 +1,6 @@
 # Productor: detalles y ejemplos (consulta puntual; las instrucciones del día están en PRODUCTOR.md)
 
-Lo lee la tarea programada que se lanza **una vez al día (03:07)**, para gastar menos uso de Claude (todo el trabajo automático cae entre las 03:00 y las 08:00, así a las 8 el dueño tiene su plan entero). Objetivo: que el canal «Antes de Dormir»
+Lo lee la tarea programada que se lanza **una vez al día (03:07)**, para gastar menos uso de Claude (todo el trabajo automático cae entre las 03:00 y las 08:00, así a las 8 el dueño tiene su plan entero). Objetivo: que el canal «Universo Curioso ES»
 publique **10 vídeos al día** (6 Shorts verticales de 20-50 s + 4 largos horizontales de 2 a 12 min), que cada
 franja tenga siempre vídeos de sobra en la cola y que el canal **aprenda de sus estadísticas**.
 

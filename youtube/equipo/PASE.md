@@ -3,9 +3,10 @@
 Cadena de cada noche: 🧠 analista → ✍️ guionista → 🎬 montador. Cada uno es un chat NUEVO: el siguiente solo sabe lo que
 tú le escribas en su `prompt`, así que pásale lo justo (nada de copiar informes enteros). Fecha = DD/MM (Madrid).
 
-1. Deja el resumen para la web (1 frase, ≤ 20 palabras, lo que le pasas):
-   `python youtube/estado.py pase <tú> <siguiente> "…"`
-2. Crea al siguiente con `create_session` (`source_url: https://github.com/sergiomunozvillullas/mi-servidor`):
+1. Deja el resumen para la web (1 frase, ≤ 20 palabras, lo que le pasas) con el id de tu chat (`get_session` sin
+   argumentos → `id`), para que el dueño pueda abrir tu chat desde la oficina:
+   `python youtube/estado.py pase <tú> <siguiente> "…" <tu_session_id>`
+2. Crea al siguiente con `create_session` (`model: "claude-sonnet-5-5"`, `source_url: https://github.com/sergiomunozvillullas/mi-servidor`):
    - analista → `title: "✍️ Guionista · DD/MM"`, `prompt: "Eres el Guionista de esta noche. Haz git pull y sigue
      youtube/equipo/GUIONISTA.md. Ideas del analista para hoy: <tus 3 «probar» tal cual>"`
    - guionista → `title: "🎬 Montador · DD/MM"`, `prompt: "Eres el Montador de esta noche. Sigue youtube/equipo/MONTADOR.md.

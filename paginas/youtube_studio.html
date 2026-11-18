@@ -813,7 +813,9 @@
     var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", "dueño": "👤" };
     var chat = function (rol) {  // lo que este chat ha pasado o recibido (resumen de su conversación)
       var xs = (D.equipo || []).filter(function (m) { return m.de === rol || m.para === rol; }).slice(-3).reverse();
-      return xs.map(function (m) { return fila(m.de === rol ? "azul" : "gris", (CARA[m.de] || "💬") + "→" + (CARA[m.para] || "💬"), m.texto, m.t); }).join("");
+      var abrir = (D.equipo || []).filter(function (m) { return m.de === rol && m.chat; }).slice(-1)[0];
+      return xs.map(function (m) { return fila(m.de === rol ? "azul" : "gris", (CARA[m.de] || "💬") + "→" + (CARA[m.para] || "💬"), m.texto, m.t); }).join("") +
+        (abrir ? '<div class="fila-b"><span>💬</span><span><a href="https://claude.ai/code/' + esc(abrir.chat) + '" target="_blank" rel="noopener" style="color:#7fb2ff">Abrir su chat de esta noche ›</a></span></div>' : "");
     };
     var B = [
       fila(D.tendencias_fecha ? "gris" : "naranja", "📈", D.tendencias_fecha ? "Tendencias del " + D.tendencias_fecha.slice(8) + "/" + D.tendencias_fecha.slice(5, 7) + " (lo más visto en España y Shorts que funcionan)" : "Sin tendencias aún", null) +

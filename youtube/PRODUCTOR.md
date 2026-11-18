@@ -1,6 +1,6 @@
 # Productor diario (instrucciones cortas: gasta los MENOS tokens posibles)
 
-Una tanda al día (02:55). **Hora límite 07:30** (Madrid): a las 8 el dueño quiere su límite de uso de Claude entero.
+Una tanda al día (03:31). **Hora límite 07:30** (Madrid): a las 8 el dueño quiere su límite de uso de Claude entero.
 Objetivo: que cada franja activa tenga ≥ 2 vídeos en cola. La subida a YouTube la hace GitHub Actions: tú solo creas y
 encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
 

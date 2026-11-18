@@ -764,12 +764,12 @@
     return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
-  var PRODUCTOR = ["02:55"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
+  var PRODUCTOR = ["03:31"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
   function oficina() {
-    PRODUCTOR = CANAL === "2" ? TANDAS_NOTICIAS : ["02:55"];
+    PRODUCTOR = CANAL === "2" ? TANDAS_NOTICIAS : ["03:31"];
     var E = D.estado || {}, vivo = function (x) { return x && x.trabajando && (Date.now() - new Date(x.t)) < 3 * 3600e3; };
     var hoyM = new Date().toLocaleDateString("en-CA", { timeZone: TZ }), prod = vivo(E.productor) || enVentana(PRODUCTOR, CANAL === "2" ? 25 : 110), act = CANAL === "2" ? enVentana(PRODUCTOR, 25) : ventanaActions();
-    var paso = vivo(E.productor) ? E.productor.paso : null, ana = vivo(E.analista) || enVentana(["02:45"], 15);
+    var paso = vivo(E.productor) ? E.productor.paso : null, ana = vivo(E.analista) || enVentana(["03:21"], 15);
     var uc = ultimo("cola"), up = ultimo("programado"), um = ultimo("miniatura"), inf = (D.informes || [])[0], c = D.canal || {};
     var esperaProd = "próxima tanda a las " + siguiente(PRODUCTOR);
     var hechoProd = uc ? "último: «" + titulo(uc) + "» · " + relativo(uc.t) : esperaProd;

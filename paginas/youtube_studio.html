@@ -99,7 +99,7 @@
   @media (hover: hover) and (pointer: fine) { .flecha { display: grid; } }
   /* gráfica + top de vídeos */
   .graf-top { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 22px; }
-  @media (max-width: 860px) { .graf-top { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .graf-top { grid-template-columns: minmax(0, 1fr); } }
   .top-v h3 { margin: 2px 0 10px; font-size: 15px; font-weight: 700; }
   .top-v .fila-top { display: flex; gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid var(--sep); text-align: left; width: 100%; }
   .top-v .fila-top:first-of-type { border-top: 0; }
@@ -110,11 +110,12 @@
   .top-v .tt small { font-size: 12px; color: var(--label2); }
   .top-v .vacio-top { font-size: 13px; color: var(--label2); line-height: 1.4; }
   /* actividad + informe, lado a lado; el que se pulsa se estira y el otro queda pequeño abajo a la derecha */
-  .of-chat { display: flex; gap: 8px; overflow-x: auto; padding: 4px 18px 10px; scrollbar-width: none; }
-  .of-chat .msg { flex: none; max-width: 260px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); color: #e6e8ff;
+  .of-chat { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; padding: 4px 18px 10px; }
+  .of-chat .msg { min-width: 0; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); color: #e6e8ff;
     border-radius: 14px 14px 14px 4px; padding: 7px 10px; font-size: 12.5px; line-height: 1.3; }
-  .of-chat .msg b { display: block; font-size: 11px; color: #9aa3dd; font-weight: 600; margin-bottom: 2px; }
-  .of-chat .flecha-c { align-self: center; color: #6f78c0; flex: none; }
+  .of-chat .msg b { display: block; font-size: 11px; color: #9aa3dd; font-weight: 600; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .of-chat .msg span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .of-chat .msg.imp { border-color: #ff2d2d; background: rgba(255,45,45,.12); }
   .barra-bot { display: flex; gap: 10px; align-items: center; }
   .redondo { width: 38px; height: 38px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; display: grid; place-items: center;
     background: var(--fill); color: #0a84ff; transition: transform .2s; overflow: hidden; }
@@ -781,8 +782,8 @@
     var N = { jefe: "Jefe", analista: "Analista", guionista: "Guionista", montador: "Montador", noticias: "Noticias", "dueño": "Tú" };
     var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", noticias: "🌍", "dueño": "👤" };
     el.hidden = !xs.length;
-    el.innerHTML = xs.slice(-6).map(function (m, i) { return (i ? '<span class="flecha-c">›</span>' : "") + '<div class="msg"><b>' + (CARA[m.de] || "") + " " + (N[m.de] || m.de) + " → " +
-      (CARA[m.para] || "") + " " + (N[m.para] || m.para) + " · " + relativo(m.t) + "</b>" + esc(m.texto) + "</div>"; }).join("");
+    el.innerHTML = xs.slice(-4).map(function (m) { return '<div class="msg' + (m.importante ? " imp" : "") + '" title="' + esc(m.texto) + '"><b>' + (CARA[m.de] || "") + " " + (N[m.de] || m.de) + " → " +
+      (CARA[m.para] || "") + " " + (N[m.para] || m.para) + " · " + relativo(m.t) + "</b><span>" + esc(m.texto) + "</span></div>"; }).join("");
   }
   function oficina() {
     chatEquipo();

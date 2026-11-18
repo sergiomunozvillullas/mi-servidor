@@ -1,0 +1,8 @@
+{
+ "zona": "Europe/Madrid",
+ "limite_diario": 10,
+ "minimo_por_franja": 0,
+ "nota_rutina": "Canal 2 «El Mundo en 4 Horas»: cada 4 horas GitHub lee Google Noticias, la IA gratuita elige las 4 más importantes (5-6 si hay una muy importante) y se publican enseguida como «fijos».",
+ "franjas": [],
+ "fijos": []
+}

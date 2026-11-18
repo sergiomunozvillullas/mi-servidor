@@ -9,7 +9,7 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Ver vídeos: skill `/watch`. Skills de vídeo con GPU (open-higgsfield, MIT) desactivadas en `.claude/skills-desactivadas/`
   (no hay GPU y gastaban tokens); se reactivan con `git mv` si algún día hay GPU gratis.
 
-## YouTube sin cara «Antes de Dormir» (detalle completo: `youtube/SISTEMA.md`)
+## YouTube sin cara «Universo Curioso ES» (detalle completo: `youtube/SISTEMA.md`)
 - Producción: **`youtube/PRODUCTOR.md`** (corto) + **`python youtube/tanda.py plan|grabar|encolar`**. Formatos:
   Sticklore (`generar.py`), serie (`serie.py`), motor 3D (`generar3d.py`: ps2/plano/explicativo) y **realista**
   (`realista.py`: mini vídeos reales de NASA/NOAA, dominio público). Música y efectos propios: `ambiente.py`.

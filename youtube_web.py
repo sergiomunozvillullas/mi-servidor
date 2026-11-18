@@ -28,7 +28,7 @@ bp = Blueprint("youtube_web", __name__)
 RAMA = "videos"
 # Los dos canales: cada uno con su rama de datos, su llave de YouTube (secreto de GitHub) y su flujo de GitHub Actions
 CANALES = {
-    "1": {"rama": "videos", "secreto": "YT_REFRESH_TOKEN", "nombre": "Antes de Dormir", "flujo": "youtube.yml",
+    "1": {"rama": "videos", "secreto": "YT_REFRESH_TOKEN", "nombre": "Universo Curioso ES", "flujo": "youtube.yml",
           "logo": "/youtube/logo?canal=1", "ritmo": "10 al día"},
     "2": {"rama": "noticias", "secreto": "YT2_REFRESH_TOKEN", "nombre": "El Mundo en 4 Horas", "flujo": "noticias.yml",
           "logo": "/youtube/logo?canal=2", "ritmo": "cada 4 horas"},
@@ -36,7 +36,7 @@ CANALES = {
 
 
 def _cid():
-    """Canal elegido en la web (?canal=2 → El Mundo en 4 Horas; si no, Antes de Dormir)."""
+    """Canal elegido en la web (?canal=2 → El Mundo en 4 Horas; si no, Universo Curioso ES)."""
     try:
         return "2" if request.values.get("canal") == "2" else "1"
     except RuntimeError:  # fuera de una petición
@@ -388,8 +388,8 @@ def _publica(titulo, cuerpo):
 
 @bp.route("/youtube/app")
 def pagina_app():
-    return _publica("Antes de Dormir automático", """<h1>Antes de Dormir automático</h1>
-<p>Herramienta privada del canal de YouTube <b>Antes de Dormir</b>. La usa únicamente el propietario del canal
+    return _publica("Universo Curioso ES automático", """<h1>Universo Curioso ES automático</h1>
+<p>Herramienta privada del canal de YouTube <b>Universo Curioso ES</b>. La usa únicamente el propietario del canal
 para programar en su propio canal los vídeos de divulgación que prepara (voz y animación generadas con IA, marcadas
 siempre como contenido generado con IA).</p>
 <p>No es un servicio abierto al público: nadie más puede iniciar sesión ni usarla.</p>
@@ -399,8 +399,8 @@ siempre como contenido generado con IA).</p>
 @bp.route("/youtube/privacidad")
 def privacidad():
     return _publica("Política de privacidad", """<h1>Política de privacidad</h1>
-<p><b>Antes de Dormir automático</b> es una herramienta privada que usa solo el propietario del canal de YouTube
-Antes de Dormir.</p>
+<p><b>Universo Curioso ES automático</b> es una herramienta privada que usa solo el propietario del canal de YouTube
+Universo Curioso ES.</p>
 <h2>Qué datos usa</h2>
 <ul><li>Un permiso de acceso de Google (token OAuth) con los ámbitos <code>youtube</code>, <code>youtube.upload</code> y
 <code>youtube.readonly</code> y <code>yt-analytics.readonly</code>, para subir y programar vídeos en el canal del propietario,
@@ -417,4 +417,4 @@ incluidos los requisitos de uso limitado. La herramienta usa también los
 <h2>Cómo revocar el acceso</h2>
 <p>En cualquier momento desde <a href="https://myaccount.google.com/permissions" target=_blank>myaccount.google.com/permissions</a>.</p>
 <h2>Contacto</h2>
-<p>A través del canal de YouTube Antes de Dormir.</p>""")
+<p>A través del canal de YouTube Universo Curioso ES.</p>""")

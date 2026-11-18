@@ -36,7 +36,7 @@ LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬"
                   "misterio": "Misterio 🕵️", "terror": "Terror 👻", "historia": "Historia 🏛️", "aventura": "Aventura 🧭", "videojuegos": "Videojuegos 🎮",
                   "noticias": "Noticias 🌍"}
 API = "https://www.googleapis.com/youtube/v3"
-NOMBRE = os.environ.get("CANAL_NOMBRE", "Antes de Dormir")
+NOMBRE = os.environ.get("CANAL_NOMBRE", "Universo Curioso ES")
 CATEGORIA = {"noticias": "25", "ciencia": "28", "espacio": "28", "animales": "28", "curiosidades": "27", "historia": "27",
              "misterio": "24", "terror": "24", "aventura": "24", "videojuegos": "20"}
 
@@ -114,9 +114,9 @@ def cuerpo_youtube(meta, ruta, cuando_utc):
     hashtags = " ".join("#" + t for t in (tags + (["shorts"] if corto else []))[:6])
     serie = f"\n\n▶ Serie «{meta['serie']}» completa en la lista del canal." if meta.get("serie") else ""
     descripcion = (meta.get("descripcion", "").strip() + serie + ("\n\nFuentes:\n" + fuentes if fuentes else "") +
-                   "\n\n" + os.environ.get("CANAL_PIE", "🔔 Suscríbete a Antes de Dormir 🌙: curiosidades y misterios cada noche.") +
+                   "\n\n" + os.environ.get("CANAL_PIE", "🔔 Suscríbete a Universo Curioso ES 🔭: curiosidades y ciencia todos los días.") +
                    "\nVoz y animación generadas con IA (contenido sintético).\n\n" + hashtags)[:4900]
-    etiquetas = list(dict.fromkeys(tags + [t for t in [meta.get("carpeta", ""), meta.get("serie", ""), *os.environ.get("CANAL_ETIQUETAS", "curiosidades,antes de dormir").split(",")] if t]))
+    etiquetas = list(dict.fromkeys(tags + [t for t in [meta.get("carpeta", ""), meta.get("serie", ""), *os.environ.get("CANAL_ETIQUETAS", "curiosidades,universo curioso").split(",")] if t]))
     return {
         "snippet": {"title": titulo, "description": descripcion, "tags": etiquetas[:15],
                     "categoryId": CATEGORIA.get(meta.get("carpeta", ""), "27"), "defaultLanguage": "es", "defaultAudioLanguage": "es"},

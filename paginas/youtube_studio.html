@@ -412,6 +412,11 @@
   .puesto.off .bichito { animation: respirar 2.8s ease-in-out infinite; }
   @keyframes teclear { 0% { transform: translateY(0); } 100% { transform: translateY(-2px); } }
   @keyframes respirar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.94); } }
+  .excl { position: absolute; z-index: 25; left: calc(8% + 12px); bottom: 70px; width: 26px; height: 34px; display: grid; place-items: center;
+    background: #ff2d2d; color: #fff; font: 900 24px/1 ui-monospace, monospace; border-radius: 6px; text-decoration: none;
+    box-shadow: 0 0 0 3px rgba(255,45,45,.25), 0 6px 18px rgba(255,45,45,.55); animation: botar 1s ease-in-out infinite; cursor: pointer; }
+  .excl:hover { transform: scale(1.15); animation-play-state: paused; }
+  @keyframes botar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
   .zz { position: absolute; z-index: 3; left: 8%; bottom: 46px; font: 800 11px/1 ui-monospace, monospace; color: #b9c0ee; opacity: 0; }
   .puesto.off .zz { animation: zz 3s ease-in-out infinite; }
   @keyframes zz { 0% { opacity: 0; transform: translate(0, 4px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translate(8px, -14px); } }
@@ -817,6 +822,14 @@
       return xs.map(function (m) { return fila(m.de === rol ? "azul" : "gris", (CARA[m.de] || "💬") + "→" + (CARA[m.para] || "💬"), m.texto, m.t); }).join("") +
         (abrir ? '<div class="fila-b"><span>💬</span><span><a href="https://claude.ai/code/' + esc(abrir.chat) + '" target="_blank" rel="noopener" style="color:#7fb2ff">Abrir su chat de esta noche ›</a></span></div>' : "");
     };
+    // avisos importantes: «!» roja en la cabeza del bichito hasta que la pulses (se recuerda en este navegador)
+    var PUESTO_ROL = { 0: "noticias", 1: "analista", 2: "guionista", 3: "montador", 7: "jefe" };
+    var vistos = (function () { try { return JSON.parse(localStorage.getItem("yt-avisos-vistos") || "{}"); } catch (e) { return {}; } })();
+    var avisoDe = function (k) { var rol = PUESTO_ROL[k]; return (D.equipo || []).filter(function (m) {
+      return m.importante && m.de === rol && !vistos[m.t] && Date.now() - new Date(m.t) < 3 * 86400e3; }).slice(-1)[0]; };
+    var excl = function (k) { var m = avisoDe(k); if (!m) return "";
+      return '<a class="excl" data-aviso="' + esc(m.t) + '" title="' + esc(m.texto) + '" ' + (m.chat ? 'href="https://claude.ai/code/' + esc(m.chat) + '" target="_blank" rel="noopener"' : 'href="#"') + ">!</a>"; };
+    var aviso = function (k) { var m = avisoDe(k); return m ? fila("rojo", "❗", "IMPORTANTE: " + m.texto, m.t) : ""; };
     var B = [
       fila(D.tendencias_fecha ? "gris" : "naranja", "📈", D.tendencias_fecha ? "Tendencias del " + D.tendencias_fecha.slice(8) + "/" + D.tendencias_fecha.slice(5, 7) + " (lo más visto en España y Shorts que funcionan)" : "Sin tendencias aún", null) +
         (D.alertas || []).slice(0, 2).map(function (a) { return fila("verde", "🔥", a.texto, a.t); }).join("") +
@@ -838,7 +851,7 @@
     $("of-plantas").innerHTML = P.map(function (p, k) {
       var foco = paso && PASO[paso] === k;
       return '<div class="puesto ' + (p[1] ? "on" : "off") + (foco ? " foco" : "") + '"><div class="escena"><span class="accion">' + EMO[k] + '</span><span class="accion b">' + EMO[k] + '</span><span class="teclado"></span><div class="monitor"><div class="pantalla"><div class="tit"><span>' + p[3] + "</span>" + (p[1] ? "<span style=\"color:#4ade80\">●</span>" : "") + "</div>" + p[4] +
-        "</div></div>" + BICHO + '<span class="zz">z z</span><div class="globo"><h6>' + p[0] + " · lo último</h6>" + B[k] + '</div></div><div class="etq"><b>' + p[0] + "</b><small>" + esc(p[2]) + "</small></div></div>";
+        "</div></div>" + BICHO + excl(k) + '<span class="zz">z z</span><div class="globo"><h6>' + p[0] + " · lo último</h6>" + aviso(k) + B[k] + '</div></div><div class="etq"><b>' + p[0] + "</b><small>" + esc(p[2]) + "</small></div></div>";
     }).join("");
     var enCola = D.videos.filter(function (v) { return v.estado === "cola"; }).length;
     var hoy = D.videos.filter(function (v) { return v.cuando && new Date(v.cuando).toLocaleDateString("en-CA", { timeZone: TZ }) === hoyM && (v.estado === "publicado" || v.estado === "programado"); });
@@ -992,6 +1005,12 @@
     var b = e.target.closest(".video[data-i]"); if (b) abrir(D.videos[+b.dataset.i]); });
   $("volver").addEventListener("click", function () { carpeta = null; lista(); });
   $("actividad").addEventListener("click", function (e) { if (e.target.id === "ver-act") abrirActividad(); });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-aviso]"); if (!a) return;
+    try { var v = JSON.parse(localStorage.getItem("yt-avisos-vistos") || "{}"); v[a.dataset.aviso] = 1; localStorage.setItem("yt-avisos-vistos", JSON.stringify(v)); } catch (x) {}
+    if (a.getAttribute("href") === "#") { e.preventDefault(); tostada(a.title); }
+    setTimeout(function () { if (D) oficina(); }, 300);
+  });
   $("selector").addEventListener("click", function (e) { var b = e.target.closest("[data-c]"); if (b) elegirCanal(b.dataset.c); });
   $("otro-canal").addEventListener("click", function () { elegirCanal(CANAL === "1" ? "2" : "1"); });
   function elegirCanal(c) {

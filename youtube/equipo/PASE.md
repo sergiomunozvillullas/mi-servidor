@@ -12,5 +12,8 @@ tú le escribas en su `prompt`, así que pásale lo justo (nada de copiar inform
    - guionista → `title: "🎬 Montador · DD/MM"`, `prompt: "Eres el Montador de esta noche. Sigue youtube/equipo/MONTADOR.md.
      Rama con los guiones: <rama>. Vídeos (slug:franja): <lista>. Avisos: <solo si hay algo raro>"`
    - montador → nadie (eres el último): `python youtube/estado.py productor termina "<N> vídeos en cola"`.
-3. Termina con 1-2 líneas. Si el dueño te escribe en este chat para cambiar algo **para siempre**, apúntalo en tu
+3. **Solo si hay algo IMPORTANTE para el dueño** (algo que no pudiste hacer, un error que necesita que decida él, una duda
+   que bloquea, algo que ha ido muy bien o muy mal), avísale y le saldrá una «!» roja en tu bichito de la web:
+   `python youtube/estado.py aviso <tú> "qué pasa y qué necesitas de él (≤ 25 palabras)" <tu_session_id>`. Nada de avisos de rutina.
+4. Termina con 1-2 líneas. Si el dueño te escribe en este chat para cambiar algo **para siempre**, apúntalo en tu
    archivo de instrucciones (sección «Notas del dueño» al final), súbelo a `main` y díselo.

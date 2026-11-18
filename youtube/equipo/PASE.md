@@ -7,7 +7,7 @@ tú le escribas en su `prompt`, así que pásale lo justo (nada de copiar inform
    argumentos → `id`), para que el dueño pueda abrir tu chat desde la oficina:
    `python youtube/estado.py pase <tú> <siguiente> "…" <tu_session_id>`
 2. Crea al siguiente con `create_session` (`model: "claude-sonnet-5-5"`, `source_url: https://github.com/sergiomunozvillullas/mi-servidor`):
-   - analista → `title: "✍️ Guionista · DD/MM"`, `prompt: "Eres el Guionista de esta noche. Haz git pull y sigue
+   - analista → `title: "✍️ Guionista · DD/MM"`, `prompt: "Eres el Guionista de esta noche. Actualiza con `git fetch -q origin main && git checkout -q origin/main` y sigue
      youtube/equipo/GUIONISTA.md. Ideas del analista para hoy: <tus 3 «probar» tal cual>"`
    - guionista → `title: "🎬 Montador · DD/MM"`, `prompt: "Eres el Montador de esta noche. Sigue youtube/equipo/MONTADOR.md.
      Rama con los guiones: <rama>. Vídeos (slug:franja): <lista>. Avisos: <solo si hay algo raro>"`

@@ -24,4 +24,10 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
   informe, franjas, listas. Render (srv-dbpkhfqfngtc73fmj68g) despliega `main`.
 - GTA 6 (salió el 19/11/2026): franjas `gta_1`/`gta_2` hasta el 1/12, luego 1 al día; solo escenas 3D originales.
 - Reglas: datos comprobados, ficción original, marcar siempre IA, sin material con copyright, contenido variado.
-- Próximamente (pedido): TikTok, Instagram y 2 canales más de YouTube.
+- Próximamente (pedido): TikTok, Instagram y 1 canal más de YouTube.
+
+## Canal 2 «El Mundo en 4 Horas» (noticias, 100 % realista, gratis)
+- `youtube/noticias.py` + `.github/workflows/noticias.yml` (cada 4 h): Google Noticias (RSS) → importancia por nº de medios →
+  Gemini gratis (secreto `GOOGLE_AI_KEY`, se activa desde la web) elige 4 (5-6 si hay bombazo) y escribe → Mixkit + `realista.py`
+  → `subir.py` (fijos con `"ahora": true`). Datos en la rama `noticias`; llave `YT2_REFRESH_TOKEN`; identidad en `youtube/canal2/`.
+- Web Studio con selector de canal (`?canal=2`) y un cuadrado por canal abajo. No gasta plan de Claude.

@@ -77,7 +77,7 @@ def rotulo(clip, W, H):
     fuente = (G.AQUI / "fuentes" / "Anton-Regular.ttf").as_posix()
     tam = 58 if W > H else 64
     return (f",drawtext=fontfile='{fuente}':text='{t}':x={int(W * 0.04)}:y={cine.bandas(W, H) + int(H * 0.035)}:fontsize={tam}:fontcolor=white:"
-            f"box=1:boxcolor=0x0b1030@0.72:boxborderw=22:shadowcolor=black@0.4:shadowy=3")
+            f"box=1:boxcolor={clip.get('rotulo_color', '0x0b1030')}@0.82:boxborderw=22:shadowcolor=black@0.4:shadowy=3")
 
 
 def tramo_foto(clip, dur, W, H, carpeta, salida):

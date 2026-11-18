@@ -15,6 +15,9 @@ import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+MADRID = ZoneInfo("Europe/Madrid")
 
 AQUI = Path(__file__).resolve().parent
 RAMA = "origin/videos"
@@ -41,6 +44,7 @@ def datos():
         vistas = s.get("vistas", 0)
         filas.append({
             "ruta": p["ruta"], "titulo": meta.get("titulo", p["ruta"]), "url": p.get("url"),
+            "hora": cuando.astimezone(MADRID).strftime("%H:00"),
             "formato": "short" if p["ruta"].startswith("shorts/") else "largo",
             "estilo": meta.get("estilo", "?"), "carpeta": meta.get("carpeta", "?"), "franja": p.get("franja", "?"),
             "serie": meta.get("serie") or "(suelto)", "prueba": meta.get("prueba") or "(sin prueba)",
@@ -49,6 +53,19 @@ def datos():
             "interaccion": round(100 * (s.get("megusta", 0) + 2 * s.get("comentarios", 0)) / vistas, 1) if vistas else 0.0,
         })
     return filas
+
+
+def horas_otros():
+    """A qué hora (Madrid) se publicaron los Shorts en español que más funcionan esta semana (tendencias.json)."""
+    ten = git_show("tendencias.json") or {}
+    g = defaultdict(list)
+    for lista in ten.get("shorts_semana", {}).values():
+        for x in lista[:10]:
+            if x.get("publicado"):
+                h = datetime.fromisoformat(x["publicado"].replace("Z", "+00:00")).astimezone(MADRID).strftime("%H:00")
+                g[h].append(x.get("vistas", 0))
+    return sorted(({"hora": h, "videos": len(v), "vistas_media": int(sum(v) / len(v))} for h, v in g.items()),
+                  key=lambda x: -x["videos"] * x["vistas_media"])
 
 
 def agrupar(filas, clave):
@@ -68,8 +85,8 @@ def main():
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
     filas = datos()
-    res = {"publicados": len(filas), "por": {c: agrupar(filas, c) for c in ("tipo", "prueba", "estilo", "carpeta", "franja", "formato", "serie")},
-           "mejores": sorted(filas, key=lambda f: -f["vph"])[:8], "peores": sorted(filas, key=lambda f: f["vph"])[:5]}
+    res = {"publicados": len(filas), "por": {c: agrupar(filas, c) for c in ("tipo", "prueba", "hora", "estilo", "carpeta", "franja", "formato", "serie")},
+           "horas_otros_canales": horas_otros(), "mejores": sorted(filas, key=lambda f: -f["vph"])[:8], "peores": sorted(filas, key=lambda f: f["vph"])[:5]}
     if args.json:
         print(json.dumps(res, ensure_ascii=False, indent=1))
         return
@@ -82,6 +99,10 @@ def main():
         for g in grupos:
             print(f"   {g['valor']:<28} {g['videos']:>3} vídeos · {g['vph_media']:>7} vistas/h · {g['interaccion_media']:>5}% interacción")
         print()
+    print("— Horas (Madrid) a las que publicaron los Shorts top de otros canales esta semana:")
+    for h in res["horas_otros_canales"][:8]:
+        print(f"   {h['hora']}  {h['videos']:>3} vídeos · {h['vistas_media']:>10} vistas de media")
+    print()
     print("— Mejores vídeos:")
     for f in res["mejores"]:
         print(f"   {f['vph']:>7} v/h · {f['vistas']:>6} vistas · {f['estilo']}/{f['carpeta']} · {f['titulo']}")

@@ -52,11 +52,21 @@ Añade **un** objeto al final de `informes.json` (rama `videos`; guarda los 60 �
   - `funciona`, `mejorar`, `otros_canales`: 2 puntos cada uno, 10 palabras como mucho, con cifra si la hay.
 - Datos reales: si no hay vídeos públicos o datos suficientes, dilo. Nada inventado.
 
+**Horas de publicación** (lo pidió el dueño: nada de horas al azar). Tú decides a qué hora sale cada franja: cambia
+su `"hora"` en `cola.json` (rama `videos`) y pon `"hora_motivo": "AAAA-MM-DD: …"`. El publicador (`subir.py`) programa
+en YouTube cada vídeo a la hora de su franja y la web la enseña en las tarjetas de franjas, así que basta con eso.
+- Datos: `analisis.py` → «Por hora» (vistas/h de lo nuestro según la hora de salida) y «Horas … otros canales» (a qué
+  hora salieron los Shorts top en español; ojo: muchos son de Latinoamérica, 03:00-05:00 en Madrid es su noche).
+- Mueve las franjas hacia las horas que mejor van; deja las que no funcionan para probar otra hora. Como mucho 2
+  cambios al día, solo con ≥2 vídeos de datos en esa hora (o patrón claro en otros canales), entre 07:00 y 00:30,
+  sin dos franjas a la misma hora (≥30 min entre ellas). Lo ya programado en YouTube no se mueve; aplica a lo siguiente.
+- Pon el cambio en el informe (en `mejorar` o `probar`, p. ej. «Hora: tarde 19:00 → 18:00 (otros canales)»).
+
 **Rutina**: si las estadísticas lo justifican (varios días de datos, no un solo vídeo), puedes cambiar el `tema` de una
 franja en `cola.json` (rama `videos`): pon también `"tema_motivo": "AAAA-MM-DD: …"` y menciónalo en el informe.
 
 Publica con un commit en la rama `videos` (con reintentos de `git pull --rebase` si el push falla) y termina con
-un resumen de 2-3 líneas. No toques la cola ni subas nada a YouTube.
+un resumen de 2-3 líneas. No toques los vídeos de la cola (sí `hora`/`tema` de las franjas) ni subas nada a YouTube.
 
 **Al terminar** (si te arrancó el Jefe, chat «🧠 Analista · DD/MM»): sigue `youtube/equipo/PASE.md` (eres «analista»)
 y crea al Guionista pasándole tus 3 «probar».

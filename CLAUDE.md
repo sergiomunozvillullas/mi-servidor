@@ -18,7 +18,7 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - GitHub Actions (`youtube.yml` + `subir.py`, cada hora, gratis): sube con `publishAt`, miniaturas, listas,
   estadísticas, seguimiento, tendencias; borra el MP4 al procesarse. Límite de YouTube ~10 subidas/24 h.
 - Informe diario automático y gratis (`subir.informe_auto`, 01:23). Tareas de Claude (gastan plan; ventana 02:58-07:58 para
-  que el usuario tenga el plan entero a las 8): productor diario 03:04 (hora límite 07:30) y análisis diario 02:58 (cada día manda 3 «probar»: 1 vídeo NUEVO estilo nunca probado, ≥1 MÍO que funciona, 1 de OTROS canales; el resto normal)
+  que el usuario tenga el plan entero a las 8): productor diario 03:04 (hora límite 07:30) y análisis diario 02:58 (cada día manda 3 «probar»: 1 vídeo NUEVO estilo nunca probado, ≥1 MÍO que funciona, 1 de OTROS canales; el resto normal; y decide la `hora` de cada franja en `cola.json` según `analisis.py`)
   (`ANALISTA.md`), cadena de chats NUEVOS cada noche: el «🏭 Jefe de equipo» (02:58) crea «🧠 Analista · DD/MM» → «✍️ Guionista» → «🎬 Montador»
   (`youtube/equipo/*.md`; se pasan un resumen con `estado.py pase`, que la web enseña en la oficina).
 - Web Studio (`/youtube`: `youtube_web.py` + `paginas/youtube_studio.html`): oficina de bichitos, cifras, actividad,

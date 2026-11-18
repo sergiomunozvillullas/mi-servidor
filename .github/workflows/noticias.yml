@@ -63,6 +63,19 @@ jobs:
           if [ ! -f rama-noticias/canal_ok ]; then
             CANAL_DIR=canal2 python youtube/canal.py && date -u +%FT%TZ > rama-noticias/canal_ok || true
           fi
+      - name: Contarlo en la conversación del equipo (rama «videos», la ven los dos canales en la web)
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -f rama-noticias/pase_equipo.json ] || exit 0
+          mv rama-noticias/pase_equipo.json /tmp/pase.json
+          git clone -q --depth 1 --branch videos "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/rv
+          cd /tmp/rv && git config user.name "noticias-automatico" && git config user.email "noticias-automatico@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            python3 -c "import json,pathlib;f=pathlib.Path('equipo.json');eq=json.loads(f.read_text()) if f.exists() else [];eq.append(json.load(open('/tmp/pase.json')));f.write_text(json.dumps(eq[-40:],ensure_ascii=False,indent=1)+'\n')"
+            git add equipo.json && git commit -qm "Pase: noticias" && git push -q origin HEAD:videos && exit 0
+            git fetch -q origin videos && git reset -q --hard origin/videos; sleep $((i * 5))
+          done
       - name: Guardar en la rama «noticias»
         if: always()
         working-directory: rama-noticias

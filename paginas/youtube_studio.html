@@ -773,8 +773,8 @@
   var PRODUCTOR = ["03:04"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
   function chatEquipo() {
     var el = $("of-chat"), xs = (D.equipo || []).filter(function (m) { return Date.now() - new Date(m.t) < 20 * 3600e3; });
-    var N = { jefe: "Jefe", analista: "Analista", guionista: "Guionista", montador: "Montador", "dueño": "Tú" };
-    var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", "dueño": "👤" };
+    var N = { jefe: "Jefe", analista: "Analista", guionista: "Guionista", montador: "Montador", noticias: "Noticias", "dueño": "Tú" };
+    var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", noticias: "🌍", "dueño": "👤" };
     el.hidden = !xs.length;
     el.innerHTML = xs.slice(-6).map(function (m, i) { return (i ? '<span class="flecha-c">›</span>' : "") + '<div class="msg"><b>' + (CARA[m.de] || "") + " " + (N[m.de] || m.de) + " → " +
       (CARA[m.para] || "") + " " + (N[m.para] || m.para) + " · " + relativo(m.t) + "</b>" + esc(m.texto) + "</div>"; }).join("");
@@ -810,7 +810,7 @@
     var nombre = function (a) { return titulo(a) || (a.titulo || "").slice(0, 40); };
     var fila = function (color, emoji, txt, t) { return '<div class="fila-b"><span>' + C[color] + " " + emoji + "</span><span>" + esc(txt) + (t ? "<small>" + relativo(t) + "</small>" : "") + "</span></div>"; };
     var deCola = function (emoji, verbo, color) { var xs = ev(["cola"]); return xs.length ? xs.map(function (a) { return fila(color, emoji, verbo + " «" + nombre(a) + "»", a.t); }).join("") : fila("gris", "💤", "Aún nada esta tanda", null); };
-    var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", "dueño": "👤" };
+    var CARA = { jefe: "🏭", analista: "🧠", guionista: "✍️", montador: "🎬", noticias: "🌍", "dueño": "👤" };
     var chat = function (rol) {  // lo que este chat ha pasado o recibido (resumen de su conversación)
       var xs = (D.equipo || []).filter(function (m) { return m.de === rol || m.para === rol; }).slice(-3).reverse();
       var abrir = (D.equipo || []).filter(function (m) { return m.de === rol && m.chat; }).slice(-1)[0];

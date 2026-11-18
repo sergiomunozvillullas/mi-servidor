@@ -597,7 +597,7 @@ def suma_vistas_canal(cab, subidas):
 
 def informe_auto(rama, ahora_utc):
     """Informe diario automático y gratis (sin Claude): números del seguimiento y de las tendencias. Lo escribe a partir
-    de la 01:00 (Madrid) si aún no hay informe de hoy; Claude (analista, 03:21) lo sustituye por el suyo."""
+    de la 01:00 (Madrid) si aún no hay informe de hoy; Claude (analista, 02:58) lo sustituye por el suyo."""
     madrid = ahora_utc.astimezone(ZoneInfo("Europe/Madrid"))
     hoy = madrid.date().isoformat()
     inf = leer(rama, "informes.json", [])

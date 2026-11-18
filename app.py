@@ -78,6 +78,55 @@ def entrar():
 <p class="err">{error}</p></form></main></body></html>"""
 
 
+# --- Cuánto le queda al servidor (plan gratis de Render: 512 MB de memoria y 750 horas al mes) -------------
+LIMITE_MB = 512
+HORAS_MES = 750
+
+
+def _leer(ruta):
+    try:
+        with open(ruta) as f:
+            return f.read().strip()
+    except OSError:
+        return ""
+
+
+def recursos():
+    usado = _leer("/sys/fs/cgroup/memory.current") or _leer("/sys/fs/cgroup/memory/memory.usage_in_bytes")
+    tope = _leer("/sys/fs/cgroup/memory.max") or _leer("/sys/fs/cgroup/memory/memory.limit_in_bytes")
+    usado_mb = int(usado) / 2**20 if usado.isdigit() else None
+    if usado_mb is not None:  # sin la caché de archivos (se libera sola), como cuenta Render
+        stat = dict(l.split() for l in (_leer("/sys/fs/cgroup/memory.stat") or _leer("/sys/fs/cgroup/memory/memory.stat")).splitlines() if len(l.split()) == 2)
+        cache = int(stat.get("total_inactive_file", stat.get("inactive_file", 0)))
+        usado_mb = max(0, usado_mb - cache / 2**20)
+    tope_mb = int(tope) / 2**20 if tope.isdigit() and int(tope) < 2**40 else LIMITE_MB
+    if usado_mb is None:  # sin cgroup: memoria de este proceso
+        rss = [l for l in _leer("/proc/self/status").splitlines() if l.startswith("VmRSS")]
+        usado_mb = int(rss[0].split()[1]) / 1024 if rss else 0
+    import shutil
+    try:
+        d = shutil.disk_usage(comun.ESPACIO)
+        disco = (d.used / 2**30, d.total / 2**30)
+    except OSError:
+        disco = (0, 0)
+    ahora = datetime.now(timezone.utc)
+    # el despertador lo mantiene siempre encendido: las horas gastadas ≈ las horas que lleva el mes
+    horas = (ahora - ahora.replace(day=1, hour=0, minute=0, second=0, microsecond=0)).total_seconds() / 3600
+    try:
+        encendido = float(_leer("/proc/uptime").split()[0]) / 3600
+    except (ValueError, IndexError):
+        encendido = 0
+    return {"ram_mb": round(usado_mb), "ram_tope": round(tope_mb), "ram_pct": round(100 * usado_mb / tope_mb),
+            "disco_gb": round(disco[0], 1), "disco_tope": round(disco[1], 1),
+            "horas": round(horas), "horas_tope": HORAS_MES, "encendido_h": round(encendido, 1)}
+
+
+@app.route("/panel/recursos")
+@comun.requiere_login
+def panel_recursos():
+    return jsonify(recursos())
+
+
 @app.route("/salir")
 def salir():
     session.clear()
@@ -145,7 +194,7 @@ def panel():
                   f"<td><div class=acciones-app><a class=btn href='/videoclip'>Abrir</a>{copiar(base + '/videoclip')}"
                   "</div></td></tr>")
     yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
-          "<span class=muted>🔒 10 vídeos al día (6 Shorts + 4 largos), listas, estadísticas y tendencias</span></td>"
+          "<span class=muted>🔒 2 canales: Universo Curioso ES (10 al día) y El Mundo en 4 Horas (noticias cada 4 h)</span></td>"
           f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
     filas = videoclips + yt + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
@@ -156,6 +205,33 @@ def panel():
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Mi servidor</title>{comun.ESTILO}</head>
 <body><main>
 <div class="fila" style="justify-content:space-between"><h1>🖥️ Mi servidor</h1><a href="/salir" class="muted">Salir</a></div>
+<style>
+.uso{{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:-4px 0 16px}}
+.uso div{{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}}
+.uso b{{font-size:20px}} .uso small{{display:block;color:var(--muted);font-size:12px;margin-top:2px}}
+.uso i{{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}}
+.uso i span{{display:block;height:100%;border-radius:3px;background:var(--acc);transition:width .6s}}
+</style>
+<div class="uso" id="uso">
+ <div>🧠 Memoria <b id="u-ram">–</b><i><span id="b-ram" style="width:0"></span></i><small id="t-ram">de 512 MB · si pasa del 100 % Render lo reinicia</small></div>
+ <div>⏱️ Horas gratis del mes <b id="u-h">–</b><i><span id="b-h" style="width:0"></span></i><small id="t-h">de 750 (encendido siempre)</small></div>
+ <div>💾 Disco <b id="u-d">–</b><i><span id="b-d" style="width:0"></span></i><small id="t-d">–</small></div>
+</div>
+<script>
+(function () {{
+  function color(p) {{ return p >= 90 ? "#f87171" : p >= 70 ? "#fbbf24" : "#22c55e"; }}
+  function pon(id, pct, txt) {{ var b = document.getElementById("b-" + id); b.style.width = Math.min(100, pct) + "%"; b.style.background = color(pct);
+    document.getElementById("u-" + id).textContent = txt; }}
+  function cargar() {{ fetch("/panel/recursos", {{ credentials: "same-origin" }}).then(function (r) {{ return r.json(); }}).then(function (u) {{
+    pon("ram", u.ram_pct, u.ram_pct + " %"); document.getElementById("t-ram").textContent = u.ram_mb + " de " + u.ram_tope + " MB · si pasa del 100 % Render lo reinicia";
+    var ph = Math.round(100 * u.horas / u.horas_tope); pon("h", ph, ph + " %");
+    document.getElementById("t-h").textContent = u.horas + " de " + u.horas_tope + " h este mes · encendido hace " + u.encendido_h + " h";
+    var pd = u.disco_tope ? Math.round(100 * u.disco_gb / u.disco_tope) : 0; pon("d", pd, pd + " %");
+    document.getElementById("t-d").textContent = u.disco_gb + " de " + u.disco_tope + " GB";
+  }}).catch(function () {{}}); }}
+  cargar(); setInterval(cargar, 15000);
+}})();
+</script>
 <p class="ok">{html.escape(aviso)}</p>
 
 <div class="card"><h2>Terminal</h2>

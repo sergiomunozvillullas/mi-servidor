@@ -4,5 +4,36 @@
  "minimo_por_franja": 0,
  "nota_rutina": "Canal 2 «El Mundo en 4 Horas»: cada 4 horas GitHub lee Google Noticias, la IA gratuita elige las 4 más importantes (5-6 si hay una muy importante) y se publican enseguida como «fijos».",
  "franjas": [],
- "fijos": []
+ "fijos": [
+  {
+   "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
+   "fecha": "2026-11-18",
+   "hora": "21:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
+   "fecha": "2026-11-18",
+   "hora": "22:14",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
+   "fecha": "2026-11-18",
+   "hora": "22:34",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego",
+   "fecha": "2026-11-18",
+   "hora": "22:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas",
+   "fecha": "2026-11-18",
+   "hora": "23:14",
+   "ahora": true
+  }
+ ]
 }

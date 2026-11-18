@@ -1,1 +1,84 @@
-[]
+[
+ {
+  "t": "2026-11-18T20:39:33+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Trump, Xi y Putin se reúnen en China por, Las claves de la cumbre entre Trump, Xi , EE. UU. y Venezuela firman un acuerdo mi, Tanques de Israel cruzan la línea de alt, Las curiosas reglas del cara a cara entr)"
+ },
+ {
+  "t": "2026-11-18T20:39:36+00:00",
+  "tipo": "programado",
+  "texto": "«Trump, Xi y Putin se reúnen en China por primera vez 🤝 #Shorts» subido y programado para el 18/11/2026 a las 21:54",
+  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
+  "cuando": "2026-11-18T21:54:00+01:00",
+  "url": "https://youtu.be/UuM994rUUAU"
+ },
+ {
+  "t": "2026-11-18T20:39:38+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐 #Shorts» subido y programado para el 18/11/2026 a las 22:14",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
+  "cuando": "2026-11-18T22:14:00+01:00",
+  "url": "https://youtu.be/P4JdLeGF2dU"
+ },
+ {
+  "t": "2026-11-18T20:39:41+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. y Venezuela firman un acuerdo militar histórico 🪖 #Shorts» subido y programado para el 18/11/2026 a las 22:34",
+  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
+  "cuando": "2026-11-18T22:34:00+01:00",
+  "url": "https://youtu.be/WdMZESzROGM"
+ },
+ {
+  "t": "2026-11-18T20:39:43+00:00",
+  "tipo": "programado",
+  "texto": "«Tanques de Israel cruzan la línea de alto el fuego en Gaza 🛑 #Shorts» subido y programado para el 18/11/2026 a las 22:54",
+  "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego",
+  "cuando": "2026-11-18T22:54:00+01:00",
+  "url": "https://youtu.be/Xq_paOCtzl4"
+ },
+ {
+  "t": "2026-11-18T20:39:46+00:00",
+  "tipo": "programado",
+  "texto": "«Las curiosas reglas del cara a cara entre Sánchez y Feijóo 📺 #Shorts» subido y programado para el 18/11/2026 a las 23:14",
+  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas",
+  "cuando": "2026-11-18T23:14:00+01:00",
+  "url": "https://youtu.be/ajOMtkoaIMI"
+ },
+ {
+  "t": "2026-11-18T20:39:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania"
+ },
+ {
+  "t": "2026-11-18T20:39:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin"
+ },
+ {
+  "t": "2026-11-18T20:39:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar"
+ },
+ {
+  "t": "2026-11-18T20:39:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego"
+ },
+ {
+  "t": "2026-11-18T20:39:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas"
+ },
+ {
+  "t": "2026-11-18T20:39:59+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ }
+]

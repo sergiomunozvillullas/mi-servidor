@@ -3,15 +3,6 @@
 Usuario no programador: responder siempre en español, paso a paso. Nunca pagar nada (ni APIs ni pruebas con tarjeta).
 Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de cada sistema está en su documento.
 
-## claude-free (Claude Code con IAs gratuitas)
-- Comando `claude-free` en la terminal del panel: FreeLLMAPI bajo demanda en 127.0.0.1:3001 (se apaga al salir).
-  Código `claude_free/claude-free` + `claude_free.py`; detalle en el README. Claves en Render: `GOOGLE_AI_KEY`,
-  `OPENROUTER_API_KEY`. Datos en `~/.servidor/freellmapi`. El Estudio Ritmo se quitó para ahorrar memoria.
-- Interfaz web `/claude-free` (`claude_free_web.py` + `paginas/claude_free.html`): `claude -p --resume` por mensaje,
-  stream-json por WebSocket; conversaciones en `~/.servidor/claude-free` (compartidas con la terminal).
-- ☁️ Traer de la nube (`claude_nube.py`): login OAuth en `~/.cache/claude-cuenta`, lista vía `/v1/sessions`
-  y `claude --teleport <id> -p` con `ANTHROPIC_BASE_URL` a `/claude-free/sin-ia` (no gasta plan).
-
 ## Videoclips (Editor TikTok de subtítulos)
 - `videoclip_web.py` (web) y `videoclip/` (GitHub Actions). Canciones en la rama `canciones`.
 - Estilos de referencia: `videoclip/estilos_referencia.md` («un vídeo con mis lyrics con el estilo X» → esa ficha).

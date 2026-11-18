@@ -7,8 +7,6 @@ from datetime import datetime, timezone
 from flask import Flask, jsonify, redirect, request, session, url_for
 
 import almacen
-import claude_free
-import claude_free_web
 import comun
 import despertador
 import proxy
@@ -24,10 +22,37 @@ app.config.update(SESSION_COOKIE_NAME="mi_servidor_sesion", SESSION_COOKIE_HTTPO
 terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
 app.register_blueprint(youtube_web.bp)
-app.register_blueprint(claude_free_web.bp)
 almacen.arrancar()
 despertador.arrancar()
-claude_free.arrancar()
+
+
+def _limpiar_restos_claude_free():
+    """Borra lo que dejó claude-free (ya quitado): datos guardados y descargas. Se puede quitar más adelante."""
+    import shutil
+    import threading
+    import time
+
+    def limpiar():
+        time.sleep(180)  # después de que almacen.py recupere tu carpeta desde GitHub
+        restos = [os.path.join(comun.CONFIG, "freellmapi"), os.path.join(comun.CONFIG, "claude-free"),
+                  os.path.join(comun.ESPACIO, ".cache", "claude-free"),
+                  os.path.join(comun.ESPACIO, ".cache", "claude-cuenta"),
+                  os.path.join(comun.ESPACIO, ".cache", "proyectos"),
+                  os.path.join(comun.ESPACIO, ".local", "bin", "claude-free")]
+        borrados = [r for r in restos if os.path.lexists(r)]
+        for r in borrados:
+            if os.path.isdir(r) and not os.path.islink(r):
+                shutil.rmtree(r, ignore_errors=True)
+            else:
+                os.remove(r)
+        if borrados:
+            print(f"[limpieza] quitados restos de claude-free: {borrados}", flush=True)
+            almacen.pedir_guardado()
+
+    threading.Thread(target=limpiar, daemon=True, name="limpieza").start()
+
+
+_limpiar_restos_claude_free()
 ARRANQUE = datetime.now(timezone.utc)
 TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 
@@ -149,11 +174,7 @@ def panel():
     yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
           "<span class=muted>🔒 10 vídeos al día (6 Shorts + 4 largos), listas, estadísticas y tendencias</span></td>"
           f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
-    claude_gratis = ("<tr><td class=ico>✳️</td><td><b>Claude gratis</b><br>"
-                     "<span class=muted>🔒 Claude Code con IAs gratuitas cuando se acaba tu plan</span></td>"
-                     f"<td><div class=acciones-app><a class=btn href='/claude-free' target=_blank>Abrir</a>"
-                     f"{copiar(base + '/claude-free')}</div></td></tr>")
-    filas = claude_gratis + videoclips + yt + "".join(fila(a) for a in proxy.apps() if a["puerto"] != claude_free.PUERTO)
+    filas = videoclips + yt + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"
@@ -218,8 +239,7 @@ terminal, arráncalo con <code>nohup comando &amp;</code>.</p></div>
 # --- Apps publicadas ---------------------------------------------------------
 
 def _es_privado(puerto):
-    # FreeLLMAPI (claude-free) es siempre privado: guarda tus claves de IA.
-    return puerto in proxy.puertos_privados() or puerto == claude_free.PUERTO
+    return puerto in proxy.puertos_privados()
 
 
 @app.route("/p/<int:puerto>", methods=TODOS)

@@ -1,11 +1,54 @@
 {
-  "empezado": "2026-11-19T18:46:04+00:00",
+  "empezado": "2026-11-19T18:54:32+00:00",
   "ok": true,
   "archivo": "subzerospeed.wav",
   "origen": "",
   "duracion": 35.0,
   "bpm": 117.5,
-  "letra": "Pelos rosas como Sakura,\ny una cicatriz que no se cura,\nde pensarte me lleva a la locura,\nsi vas a jugar conmigo procura.\nEn el momento es de tus aventuras,\ntengo otra story que\nla uso de armadura,\ny no te enfades, no seas insegura,\nestoy haciendo lo que tanto jura.\nPor la noche solo veo figuras\nVeo demonios dentro de la pintura\nLlevo una rica bandeja\na otra altura\nMe dejaste congelado en mi",
-  "fase": "letra",
-  "terminado": "2026-11-19T18:47:16+00:00"
+  "letra": "tiene el pelo rosa como Sakura,\nyo una cicatriz que no se cura,\nde pensarte me lleva a la locura,\nsi vas a jugar conmigo procura...\nque no me entere de tus aventuras,\ntengo otra shawty que\nla uso de armadura,\ny no te enfades, no seas insegura,\nestoy haciendo lo que tanto juras.\nPor la noche solo veo figuras\nVeo demonios dentro de las\npinturas\nLlevo unas rick owens\nde otra altura",
+  "semilla": 3696,
+  "escena": "pro",
+  "letra_animada": "pro",
+  "material": "imágenes de IA con movimiento",
+  "escenas": [
+    {
+      "texto": "tiene el pelo rosa como Sakura, / yo una cicatriz que no se cura,",
+      "prompt": "A young woman with pink hair like Sakura, standing alone by a tree, her face covered in a deep scar that won't heal, moonlight casting long shadows around her.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "de pensarte me lleva a la locura, / si vas a jugar conmigo procura...",
+      "prompt": "A mysterious young singer standing alone on a dimly lit stage, surrounded by an eerie fog, with a pair of eyes looking directly at the camera, symbolizing deep thought, while a hand reaches out towards the viewer, suggesting control or manipulation.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "que no me entere de tus aventuras, / tengo otra shawty que",
+      "prompt": "A dark silhouette of a young singer standing alone against a dimly lit background, with a small, mischievous dog peeking out from behind her, surrounded by other people, city streets at dusk, soft ambient lighting",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "la uso de armadura, / y no te enfades, no seas insegura,",
+      "prompt": "A dark silhouette of a young singer standing with her back to the camera, wearing a shiny silver armor, surrounded by a halo of light, looking determined and confident, with a faint smile on her face, in front of an empty stage, dimly lit, with a spotlight shining directly above her head.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "estoy haciendo lo que tanto juras. / Por la noche solo veo figuras",
+      "prompt": "A mysterious young singer standing alone at night, silhouetted against a bright moonlit sky, with an eerie figure resembling a ghostly apparition walking towards her, casting long shadows, neon lights flickering around them, creating a surreal atmosphere.",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "Veo demonios dentro de las / pinturas / Llevo unas rick owens",
+      "prompt": "A dark silhouette of a young singer standing in front of an empty room with no windows, eerie lighting casting shadows, a painting hanging on one wall depicting demons inside, she wears a red tank top and blue jeans, her hair is tied back in a ponytail, she holds a pair of ripped white t-shirts in her hands, the title \"Rick",
+      "ia": "pollinations"
+    },
+    {
+      "texto": "de otra altura",
+      "prompt": "A dark silhouette of a young singer standing at an elevated platform, with a small, ethereal figure floating above him like a guardian angel, surrounded by twinkling stars, moonlight filtering through the clouds, cityscape below in soft shadows.",
+      "ia": "pollinations"
+    }
+  ],
+  "profundidad": "IA (Depth Anything V2)",
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-19T19:13:13+00:00"
 }

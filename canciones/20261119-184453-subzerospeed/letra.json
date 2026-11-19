@@ -1,13 +1,23 @@
 [
  [
   {
-   "texto": "Pelos",
-   "inicio": 1.14,
-   "fin": 1.56
+   "texto": "tiene",
+   "inicio": 0.28,
+   "fin": 0.68
   },
   {
-   "texto": "rosas",
-   "inicio": 1.56,
+   "texto": "el",
+   "inicio": 0.68,
+   "fin": 1.08
+  },
+  {
+   "texto": "pelo",
+   "inicio": 1.08,
+   "fin": 1.48
+  },
+  {
+   "texto": "rosa",
+   "inicio": 1.48,
    "fin": 1.88
   },
   {
@@ -23,8 +33,8 @@
  ],
  [
   {
-   "texto": "y",
-   "inicio": 3.1,
+   "texto": "yo",
+   "inicio": 2.9,
    "fin": 3.74
   },
   {
@@ -122,30 +132,30 @@
    "fin": 10.32
   },
   {
-   "texto": "procura.",
+   "texto": "procura...",
    "inicio": 10.32,
    "fin": 11.06
   }
  ],
  [
   {
-   "texto": "En",
-   "inicio": 11.3,
-   "fin": 11.72
+   "texto": "que",
+   "inicio": 11.06,
+   "fin": 11.44
   },
   {
-   "texto": "el",
-   "inicio": 11.72,
-   "fin": 11.8
+   "texto": "no",
+   "inicio": 11.44,
+   "fin": 11.82
   },
   {
-   "texto": "momento",
-   "inicio": 11.8,
-   "fin": 12.14
+   "texto": "me",
+   "inicio": 11.82,
+   "fin": 12.2
   },
   {
-   "texto": "es",
-   "inicio": 12.14,
+   "texto": "entere",
+   "inicio": 12.2,
    "fin": 12.58
   },
   {
@@ -176,7 +186,7 @@
    "fin": 14.72
   },
   {
-   "texto": "story",
+   "texto": "shawty",
    "inicio": 14.72,
    "fin": 15.04
   },
@@ -272,7 +282,7 @@
    "fin": 21.46
   },
   {
-   "texto": "jura.",
+   "texto": "juras.",
    "inicio": 21.46,
    "fin": 22.76
   }
@@ -331,13 +341,15 @@
    "fin": 27.66
   },
   {
-   "texto": "la",
+   "texto": "las",
    "inicio": 27.66,
-   "fin": 27.76
-  },
+   "fin": 28.24
+  }
+ ],
+ [
   {
-   "texto": "pintura",
-   "inicio": 27.76,
+   "texto": "pinturas",
+   "inicio": 28.24,
    "fin": 28.82
   }
  ],
@@ -348,25 +360,25 @@
    "fin": 29.44
   },
   {
-   "texto": "una",
+   "texto": "unas",
    "inicio": 29.44,
-   "fin": 29.6
+   "fin": 29.705
   },
   {
-   "texto": "rica",
-   "inicio": 29.6,
-   "fin": 29.94
+   "texto": "rick",
+   "inicio": 29.705,
+   "fin": 29.97
   },
   {
-   "texto": "bandeja",
-   "inicio": 29.94,
-   "fin": 30.46
+   "texto": "owens",
+   "inicio": 29.97,
+   "fin": 30.235
   }
  ],
  [
   {
-   "texto": "a",
-   "inicio": 30.46,
+   "texto": "de",
+   "inicio": 30.235,
    "fin": 30.5
   },
   {
@@ -378,33 +390,6 @@
    "texto": "altura",
    "inicio": 30.62,
    "fin": 31.44
-  }
- ],
- [
-  {
-   "texto": "Me",
-   "inicio": 31.44,
-   "fin": 32.02
-  },
-  {
-   "texto": "dejaste",
-   "inicio": 33.53,
-   "fin": 33.99
-  },
-  {
-   "texto": "congelado",
-   "inicio": 33.99,
-   "fin": 34.67
-  },
-  {
-   "texto": "en",
-   "inicio": 34.67,
-   "fin": 34.83
-  },
-  {
-   "texto": "mi",
-   "inicio": 34.83,
-   "fin": 34.97
   }
  ]
 ]

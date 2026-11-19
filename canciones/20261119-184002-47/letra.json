@@ -23,12 +23,12 @@
    "fin": 0.2
   },
   {
-   "texto": "me",
+   "texto": "te",
    "inicio": 0.2,
    "fin": 0.25
   },
   {
-   "texto": "quieres",
+   "texto": "quiero",
    "inicio": 0.25,
    "fin": 0.3
   }
@@ -67,12 +67,12 @@
    "fin": 0.6
   },
   {
-   "texto": "te",
+   "texto": "me",
    "inicio": 0.6,
    "fin": 0.65
   },
   {
-   "texto": "quiero",
+   "texto": "quieres",
    "inicio": 0.65,
    "fin": 0.7
   }
@@ -202,12 +202,12 @@
    "fin": 29.93
   },
   {
-   "texto": "me",
+   "texto": "te",
    "inicio": 29.93,
    "fin": 29.98
   },
   {
-   "texto": "quieres",
+   "texto": "quiero",
    "inicio": 29.98,
    "fin": 30.03
   }
@@ -246,12 +246,12 @@
    "fin": 30.33
   },
   {
-   "texto": "te",
+   "texto": "me",
    "inicio": 30.33,
    "fin": 30.38
   },
   {
-   "texto": "quiero",
+   "texto": "quieres",
    "inicio": 30.38,
    "fin": 30.43
   }

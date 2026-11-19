@@ -116,6 +116,16 @@
   .of-chat .msg b { display: block; font-size: 11px; color: #9aa3dd; font-weight: 600; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .of-chat .msg span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .of-chat .msg.imp { border-color: #ff2d2d; background: rgba(255,45,45,.12); }
+  .cargando-c { position: fixed; z-index: 90; left: 50%; top: 70px; transform: translate(-50%, -20px); opacity: 0; pointer-events: none;
+    display: flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; background: rgba(20,22,40,.92); color: #fff;
+    font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,.35); transition: opacity .2s, transform .2s; backdrop-filter: blur(10px); }
+  .cargando-c.ver { opacity: 1; transform: translate(-50%, 0); }
+  .rueda { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(255,255,255,.25); border-top-color: #fff; animation: girar .7s linear infinite; flex: none; }
+  .selector button.cargando img { visibility: hidden; }
+  .selector button.cargando { position: relative; }
+  .selector button.cargando::before { content: ""; position: absolute; left: 6px; top: 50%; width: 22px; height: 22px; margin-top: -11px; border-radius: 50%;
+    border: 2.5px solid rgba(255,255,255,.3); border-top-color: #fff; animation: girar .7s linear infinite; box-sizing: border-box; }
+  main.cargando-datos .cifras, main.cargando-datos .tarjeta, main.cargando-datos .oficina { opacity: .45; transition: opacity .2s; }
   .barra-bot { display: flex; gap: 10px; align-items: center; }
   .redondo { width: 38px; height: 38px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; display: grid; place-items: center;
     background: var(--fill); color: #0a84ff; transition: transform .2s; overflow: hidden; }
@@ -517,7 +527,7 @@
   </section>
 
   <section class="oficina" id="oficina" aria-label="Así está trabajando el equipo">
-    <div class="of-cab"><span class="of-rotulo"><i></i><span id="of-nombre">ANTES DE DORMIR</span> · OFICINA</span>
+    <div class="of-cab"><span class="of-rotulo"><i></i><span id="of-nombre">UNIVERSO CURIOSO ES</span> · OFICINA</span>
       <span class="of-info"><span id="of-hoy">hoy: –</span><span class="of-reloj" id="of-reloj">--:--</span></span></div>
     <div class="of-plantas" id="of-plantas"></div>
     <div class="of-chat" id="of-chat" hidden></div>
@@ -593,6 +603,7 @@
 </main>
 
 <div class="velo" id="velo"></div>
+<div class="cargando-c" id="cargando-c" role="status" aria-live="polite"><span class="rueda"></span><span id="cargando-txt">Cargando…</span></div>
 <section class="hoja" id="hoja" role="dialog" aria-modal="true" hidden><div class="asa"></div><button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button><div id="hoja-c"></div></section>
 <div class="tostada" id="tostada"></div>
 
@@ -1019,7 +1030,7 @@
     document.querySelectorAll("#selector [data-c]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.c === c)); });
     document.querySelectorAll("form[method=post]").forEach(function (f) { var h = f.querySelector("input[name=canal]");
       if (!h) { h = document.createElement("input"); h.type = "hidden"; h.name = "canal"; f.appendChild(h); } h.value = c; });
-    if (DD[c]) { D = DD[c]; carpeta = null; pintar(); } else cargar(false);
+    if (DD[c]) { D = DD[c]; carpeta = null; pintar(); } else { cargando(c, true); cargar(false); }
   }
   $("hoja-c").addEventListener("click", function (e) {
     if (e.target.closest("[data-cerrar]")) return cerrar();
@@ -1062,13 +1073,25 @@
   window.addEventListener("scroll", function () { $("barra").classList.toggle("sombra", window.scrollY > 30); }, { passive: true });
   $("reconectar").addEventListener("click", function () { $("conectar").classList.toggle("ver"); });
 
+  function cargando(c, si) {
+    $("cargando-txt").textContent = "Cargando " + NOMBRES[c] + "…";
+    $("cargando-c").classList.toggle("ver", si);
+    document.querySelector("main").classList.toggle("cargando-datos", si);
+    document.querySelectorAll("#selector [data-c]").forEach(function (b) { b.classList.toggle("cargando", si && b.dataset.c === c); });
+  }
+  function precargar(c) {  // el otro canal se carga por detrás: así el cambio es instantáneo
+    if (DD[c]) return;
+    fetch("/youtube/api/datos?canal=" + c, { cache: "no-store", credentials: "same-origin" }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && !DD[c]) DD[c] = d; }).catch(function () {});
+  }
   function cargar(manual) {
     if (manual) $("refrescar").classList.add("girando");
     fetch("/youtube/api/datos?canal=" + CANAL, { cache: "no-store", credentials: "same-origin" }).then(function (r) {
       if (r.redirected || r.status === 401 || r.status === 302) { location.href = "/entrar?siguiente=/youtube"; throw 0; }
       return r.json();
-    }).then(function (d) { DD[d.canal_id || CANAL] = d; if ((d.canal_id || CANAL) === CANAL) { D = d; pintar(); } if (manual) tostada("Actualizado"); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
-      .then(function () { $("refrescar").classList.remove("girando"); });
+    }).then(function (d) { DD[d.canal_id || CANAL] = d; if ((d.canal_id || CANAL) === CANAL) { D = d; pintar(); } if (manual) tostada("Actualizado");
+      setTimeout(function () { precargar(CANAL === "1" ? "2" : "1"); }, 1500); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
+      .then(function () { $("refrescar").classList.remove("girando"); cargando(CANAL, false); });
   }
   $("refrescar").addEventListener("click", function () { cargar(true); });
   moverPulgar(); elegirCanal(CANAL); setInterval(function () { if ($("hoja").hidden) cargar(false); }, 120000);

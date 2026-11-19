@@ -244,7 +244,7 @@ def _datos():
     for p in pub:
         c = datetime.fromisoformat(p["publicar_local"])
         if c <= ahora and p["ruta"] not in ya_pub:
-            actividad.append({"t": c.isoformat(), "tipo": "publicado", "ruta": p["ruta"], "texto": "Publicado en YouTube", "url": p.get("url")})
+            actividad.append({"t": c.isoformat(), "tipo": "publicado", "ruta": p["ruta"], "texto": f"Publicado en YouTube · {CANALES[_cid()]['nombre']}", "url": p.get("url")})
     for a in actividad:
         a["titulo"] = titulos.get(a.get("ruta"), (a.get("ruta") or "").split("/")[-1].replace("-", " "))
     actividad.sort(key=lambda a: a["t"], reverse=True)

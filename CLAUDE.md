@@ -1,6 +1,7 @@
 # mi-servidor
 
-Usuario no programador: responder siempre en español, paso a paso. Nunca pagar nada (ni APIs ni pruebas con tarjeta).
+Usuario no programador: responder siempre en español. Nunca pagar nada (ni APIs ni pruebas con tarjeta).
+**Estilo obligatorio (skill `breve`)**: sin relleno, frases de 3-6 palabras, herramientas primero, resultado, parar. No narrar.
 Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de cada sistema está en su documento.
 
 ## Videoclips (Editor TikTok de subtítulos)

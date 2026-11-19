@@ -4,7 +4,7 @@ daño, daño, daño
 
 2
 00:00:00,150 --> 00:00:00,300
-si me quieres
+si te quiero
 
 3
 00:00:00,300 --> 00:00:00,550
@@ -12,7 +12,7 @@ por que me haces daño?
 
 4
 00:00:00,550 --> 00:00:00,700
-si te quiero
+si me quieres
 
 5
 00:00:00,700 --> 00:00:01,050
@@ -32,7 +32,7 @@ por que me haces da-a-a-a-a
 
 9
 00:00:29,880 --> 00:00:30,030
-si me quieres
+si te quiero
 
 10
 00:00:30,030 --> 00:00:30,280
@@ -40,7 +40,7 @@ por que me haces daño?
 
 11
 00:00:30,280 --> 00:00:30,430
-si te quiero
+si me quieres
 
 12
 00:00:30,430 --> 00:00:30,780

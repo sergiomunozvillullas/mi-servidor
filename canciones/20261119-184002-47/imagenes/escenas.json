@@ -1,0 +1,16 @@
+[
+ {
+  "inicio": 0.0,
+  "texto": "daño, daño, daño / si te quiero / por que me haces daño? / si me quieres / por que me tratas como un extraño? / llevo esperandote como + de un año",
+  "prompt": "A dark silhouette of a young singer standing alone, a broken heart symbol on her chest, a red rose lying on the ground, misty night street with neon lights, a figure walking towards her, a cold wind blowing, a distant city skyline",
+  "imagen": "01.jpg",
+  "ia": "pollinations"
+ },
+ {
+  "inicio": 29.48,
+  "texto": "si me quieres / por que me haces da-a-a-a-a / si te quiero / por que me haces daño? / si me quieres / por que me tratas como un extraño? / llevo esperandote como + de un año / si me quieres / por que me haces da-a-a-a-a",
+  "prompt": "A young singer standing alone with her back to the camera, wearing a dark hoodie, holding a guitar case, surrounded by an eerie, foggy atmosphere, with a faint glow emanating from it, representing the whispering voice, a pair of headphones hanging loosely around her neck, symbolizing the deep thoughts she's contemplating, a single tear streaming down",
+  "imagen": "02.jpg",
+  "ia": "pollinations"
+ }
+]

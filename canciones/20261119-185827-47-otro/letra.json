@@ -1,1 +1,377 @@
-[[{"texto": "daño,", "inicio": 0.0, "fin": 0.05}, {"texto": "daño,", "inicio": 0.05, "fin": 0.1}, {"texto": "daño", "inicio": 0.1, "fin": 0.15}], [{"texto": "si", "inicio": 0.15, "fin": 0.2}, {"texto": "te", "inicio": 0.2, "fin": 0.25}, {"texto": "quiero", "inicio": 0.25, "fin": 0.3}], [{"texto": "por", "inicio": 0.3, "fin": 0.35}, {"texto": "que", "inicio": 0.35, "fin": 0.4}, {"texto": "me", "inicio": 0.4, "fin": 0.45}, {"texto": "haces", "inicio": 0.45, "fin": 0.5}, {"texto": "daño?", "inicio": 0.5, "fin": 0.55}], [{"texto": "si", "inicio": 0.55, "fin": 0.6}, {"texto": "me", "inicio": 0.6, "fin": 0.65}, {"texto": "quieres", "inicio": 0.65, "fin": 0.7}], [{"texto": "por", "inicio": 0.7, "fin": 0.75}, {"texto": "que", "inicio": 0.75, "fin": 0.8}, {"texto": "me", "inicio": 0.8, "fin": 0.85}, {"texto": "tratas", "inicio": 0.85, "fin": 0.9}, {"texto": "como", "inicio": 0.9, "fin": 0.95}, {"texto": "un", "inicio": 0.95, "fin": 1.0}, {"texto": "extraño?", "inicio": 1.0, "fin": 1.05}], [{"texto": "llevo", "inicio": 1.05, "fin": 1.1}, {"texto": "esperandote", "inicio": 1.1, "fin": 1.15}, {"texto": "como", "inicio": 1.15, "fin": 1.2}, {"texto": "+", "inicio": 0.0, "fin": 0.88}, {"texto": "de", "inicio": 29.2, "fin": 29.38}, {"texto": "un", "inicio": 29.38, "fin": 29.43}, {"texto": "año", "inicio": 29.43, "fin": 29.48}], [{"texto": "si", "inicio": 29.48, "fin": 29.53}, {"texto": "me", "inicio": 29.53, "fin": 29.58}, {"texto": "quieres", "inicio": 29.58, "fin": 29.63}], [{"texto": "por", "inicio": 29.63, "fin": 29.68}, {"texto": "que", "inicio": 29.68, "fin": 29.73}, {"texto": "me", "inicio": 29.73, "fin": 29.78}, {"texto": "haces", "inicio": 29.78, "fin": 29.83}, {"texto": "da-a-a-a-a", "inicio": 29.83, "fin": 29.88}], [{"texto": "si", "inicio": 29.88, "fin": 29.93}, {"texto": "te", "inicio": 29.93, "fin": 29.98}, {"texto": "quiero", "inicio": 29.98, "fin": 30.03}], [{"texto": "por", "inicio": 30.03, "fin": 30.08}, {"texto": "que", "inicio": 30.08, "fin": 30.13}, {"texto": "me", "inicio": 30.13, "fin": 30.18}, {"texto": "haces", "inicio": 30.18, "fin": 30.23}, {"texto": "daño?", "inicio": 30.23, "fin": 30.28}], [{"texto": "si", "inicio": 30.28, "fin": 30.33}, {"texto": "me", "inicio": 30.33, "fin": 30.38}, {"texto": "quieres", "inicio": 30.38, "fin": 30.43}], [{"texto": "por", "inicio": 30.43, "fin": 30.48}, {"texto": "que", "inicio": 30.48, "fin": 30.53}, {"texto": "me", "inicio": 30.53, "fin": 30.58}, {"texto": "tratas", "inicio": 30.58, "fin": 30.63}, {"texto": "como", "inicio": 30.63, "fin": 30.68}, {"texto": "un", "inicio": 30.68, "fin": 30.73}, {"texto": "extraño?", "inicio": 30.73, "fin": 30.78}], [{"texto": "llevo", "inicio": 30.78, "fin": 30.83}, {"texto": "esperandote", "inicio": 30.83, "fin": 30.88}, {"texto": "como", "inicio": 30.88, "fin": 30.93}, {"texto": "+", "inicio": 30.93, "fin": 30.98}, {"texto": "de", "inicio": 30.98, "fin": 31.03}, {"texto": "un", "inicio": 31.03, "fin": 31.08}, {"texto": "año", "inicio": 31.08, "fin": 31.13}], [{"texto": "si", "inicio": 31.13, "fin": 31.18}, {"texto": "me", "inicio": 31.18, "fin": 31.23}, {"texto": "quieres", "inicio": 31.23, "fin": 31.28}], [{"texto": "por", "inicio": 31.28, "fin": 31.33}, {"texto": "que", "inicio": 31.33, "fin": 31.38}, {"texto": "me", "inicio": 31.38, "fin": 31.43}, {"texto": "haces", "inicio": 31.43, "fin": 31.48}, {"texto": "da-a-a-a-a", "inicio": 31.48, "fin": 31.53}]]
+[
+ [
+  {
+   "texto": "daño,",
+   "inicio": 0.0,
+   "fin": 0.05
+  },
+  {
+   "texto": "daño,",
+   "inicio": 0.05,
+   "fin": 0.1
+  },
+  {
+   "texto": "daño",
+   "inicio": 0.1,
+   "fin": 0.15
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 0.15,
+   "fin": 0.2
+  },
+  {
+   "texto": "te",
+   "inicio": 0.2,
+   "fin": 0.25
+  },
+  {
+   "texto": "quiero",
+   "inicio": 0.25,
+   "fin": 0.3
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 0.3,
+   "fin": 0.35
+  },
+  {
+   "texto": "que",
+   "inicio": 0.35,
+   "fin": 0.4
+  },
+  {
+   "texto": "me",
+   "inicio": 0.4,
+   "fin": 0.45
+  },
+  {
+   "texto": "haces",
+   "inicio": 0.45,
+   "fin": 0.5
+  },
+  {
+   "texto": "daño?",
+   "inicio": 0.5,
+   "fin": 0.55
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 0.55,
+   "fin": 0.6
+  },
+  {
+   "texto": "me",
+   "inicio": 0.6,
+   "fin": 0.65
+  },
+  {
+   "texto": "quieres",
+   "inicio": 0.65,
+   "fin": 0.7
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 0.7,
+   "fin": 0.75
+  },
+  {
+   "texto": "que",
+   "inicio": 0.75,
+   "fin": 0.8
+  },
+  {
+   "texto": "me",
+   "inicio": 0.8,
+   "fin": 0.85
+  },
+  {
+   "texto": "tratas",
+   "inicio": 0.85,
+   "fin": 0.9
+  },
+  {
+   "texto": "como",
+   "inicio": 0.9,
+   "fin": 0.95
+  },
+  {
+   "texto": "un",
+   "inicio": 0.95,
+   "fin": 1.0
+  },
+  {
+   "texto": "extraño?",
+   "inicio": 1.0,
+   "fin": 1.05
+  }
+ ],
+ [
+  {
+   "texto": "llevo",
+   "inicio": 1.05,
+   "fin": 1.1
+  },
+  {
+   "texto": "esperandote",
+   "inicio": 1.1,
+   "fin": 1.15
+  },
+  {
+   "texto": "como",
+   "inicio": 1.15,
+   "fin": 1.2
+  },
+  {
+   "texto": "+",
+   "inicio": 0.0,
+   "fin": 0.88
+  },
+  {
+   "texto": "de",
+   "inicio": 29.2,
+   "fin": 29.38
+  },
+  {
+   "texto": "un",
+   "inicio": 29.38,
+   "fin": 29.43
+  },
+  {
+   "texto": "año",
+   "inicio": 29.43,
+   "fin": 29.48
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 29.48,
+   "fin": 29.53
+  },
+  {
+   "texto": "me",
+   "inicio": 29.53,
+   "fin": 29.58
+  },
+  {
+   "texto": "quieres",
+   "inicio": 29.58,
+   "fin": 29.63
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 29.63,
+   "fin": 29.68
+  },
+  {
+   "texto": "que",
+   "inicio": 29.68,
+   "fin": 29.73
+  },
+  {
+   "texto": "me",
+   "inicio": 29.73,
+   "fin": 29.78
+  },
+  {
+   "texto": "haces",
+   "inicio": 29.78,
+   "fin": 29.83
+  },
+  {
+   "texto": "da-a-a-a-a",
+   "inicio": 29.83,
+   "fin": 29.88
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 29.88,
+   "fin": 29.93
+  },
+  {
+   "texto": "te",
+   "inicio": 29.93,
+   "fin": 29.98
+  },
+  {
+   "texto": "quiero",
+   "inicio": 29.98,
+   "fin": 30.03
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 30.03,
+   "fin": 30.08
+  },
+  {
+   "texto": "que",
+   "inicio": 30.08,
+   "fin": 30.13
+  },
+  {
+   "texto": "me",
+   "inicio": 30.13,
+   "fin": 30.18
+  },
+  {
+   "texto": "haces",
+   "inicio": 30.18,
+   "fin": 30.23
+  },
+  {
+   "texto": "daño?",
+   "inicio": 30.23,
+   "fin": 30.28
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 30.28,
+   "fin": 30.33
+  },
+  {
+   "texto": "me",
+   "inicio": 30.33,
+   "fin": 30.38
+  },
+  {
+   "texto": "quieres",
+   "inicio": 30.38,
+   "fin": 30.43
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 30.43,
+   "fin": 30.48
+  },
+  {
+   "texto": "que",
+   "inicio": 30.48,
+   "fin": 30.53
+  },
+  {
+   "texto": "me",
+   "inicio": 30.53,
+   "fin": 30.58
+  },
+  {
+   "texto": "tratas",
+   "inicio": 30.58,
+   "fin": 30.63
+  },
+  {
+   "texto": "como",
+   "inicio": 30.63,
+   "fin": 30.68
+  },
+  {
+   "texto": "un",
+   "inicio": 30.68,
+   "fin": 30.73
+  },
+  {
+   "texto": "extraño?",
+   "inicio": 30.73,
+   "fin": 30.78
+  }
+ ],
+ [
+  {
+   "texto": "llevo",
+   "inicio": 30.78,
+   "fin": 30.83
+  },
+  {
+   "texto": "esperandote",
+   "inicio": 30.83,
+   "fin": 30.88
+  },
+  {
+   "texto": "como",
+   "inicio": 30.88,
+   "fin": 30.93
+  },
+  {
+   "texto": "+",
+   "inicio": 30.93,
+   "fin": 30.98
+  },
+  {
+   "texto": "de",
+   "inicio": 30.98,
+   "fin": 31.03
+  },
+  {
+   "texto": "un",
+   "inicio": 31.03,
+   "fin": 31.08
+  },
+  {
+   "texto": "año",
+   "inicio": 31.08,
+   "fin": 31.13
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 31.13,
+   "fin": 31.18
+  },
+  {
+   "texto": "me",
+   "inicio": 31.18,
+   "fin": 31.23
+  },
+  {
+   "texto": "quieres",
+   "inicio": 31.23,
+   "fin": 31.28
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 31.28,
+   "fin": 31.33
+  },
+  {
+   "texto": "que",
+   "inicio": 31.33,
+   "fin": 31.38
+  },
+  {
+   "texto": "me",
+   "inicio": 31.38,
+   "fin": 31.43
+  },
+  {
+   "texto": "haces",
+   "inicio": 31.43,
+   "fin": 31.48
+  },
+  {
+   "texto": "da-a-a-a-a",
+   "inicio": 31.48,
+   "fin": 31.53
+  }
+ ]
+]

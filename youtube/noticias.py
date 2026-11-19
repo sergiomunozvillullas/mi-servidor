@@ -193,8 +193,9 @@ def clip_para(busqueda, usados):
 
 
 def montar(v, grupo, carpeta_palitos):
-    slug = re.sub(r"[^a-z0-9-]+", "-", v["slug"].lower()).strip("-")[:60] or "noticia"
-    slug = f"{datetime.now(ZONA):%m%d-%H}-{slug}"
+    base = re.sub(r"[^a-z0-9-]+", "-", v["slug"].lower()).strip("-") or "noticia"
+    # 60 caracteres EN TOTAL (como hace realista.py con el tema): si no, la carpeta no se encuentra
+    slug = f"{datetime.now(ZONA):%m%d-%H}-{base}"[:60].rstrip("-")
     c = carpeta_palitos / slug
     c.mkdir(parents=True, exist_ok=True)
     usados, escenas = set(), []
@@ -209,6 +210,8 @@ def montar(v, grupo, carpeta_palitos):
         if i in (0, len(v["escenas"]) - 1):
             clip["fundido"] = True
         escenas.append({"texto": e["texto"], "clip": clip})
+    if not escenas:  # sin ningún clip real: no se puede grabar, mejor saltarla que romper la tanda
+        return None
     guion = {"formato": "vertical", "cine": True, "titulo": "Última hora" if v.get("tipo") != "contexto" else "Contexto",
              "creditos": "Imágenes de archivo: Mixkit (licencia gratuita). No son imágenes de los hechos.", "escenas": escenas}
     (c / "guion_real.json").write_text(json.dumps(guion, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -271,6 +274,9 @@ def main():
     for v in videos:
         g = grupos[max(0, min(len(grupos) - 1, int(v.get("noticia", 1)) - 1))]
         slug = montar(v, g, AQUI / "palitos")
+        if not slug:
+            aviso(f"    (saltada, sin clips reales: {v.get('titulo', '')[:60]})")
+            continue
         if a.sin_grabar:
             slugs.append(slug)
             continue

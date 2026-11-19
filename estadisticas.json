@@ -2,11 +2,11 @@
  "canal": {
   "titulo": "El Mundo en 4 Horas",
   "foto": "https://yt3.ggpht.com/D-SSNEDyMAcI6L7tTcak6lSdVJpYfiGNR1NqLi0KQcXeUkqyx71Onh5czoR2Mndr7aJoYUJs=s88-c-k-c0x00ffffff-no-rj",
-  "suscriptores": 1,
-  "vistas": 0,
+  "suscriptores": 6,
+  "vistas": 1629,
   "vistas_youtube": 0,
-  "vistas_suma_videos": 0,
-  "videos": 0,
+  "vistas_suma_videos": 1629,
+  "videos": 5,
   "ocultos": false
  },
  "videos": {
@@ -16,15 +16,20 @@
      "t": "2026-11-18T20:39+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-11-19T13:00+00:00",
+     "vistas": 451,
+     "megusta": 5
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
+   "vistas": 451,
+   "megusta": 5,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-11-18T20:54:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT35S"
   },
   "P4JdLeGF2dU": {
    "historial": [
@@ -32,15 +37,20 @@
      "t": "2026-11-18T20:39+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-11-19T13:00+00:00",
+     "vistas": 46,
+     "megusta": 0
     }
    ],
-   "vistas": 0,
+   "vistas": 46,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-11-18T21:14:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT28S"
   },
   "WdMZESzROGM": {
    "historial": [
@@ -48,15 +58,20 @@
      "t": "2026-11-18T20:39+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-11-19T13:00+00:00",
+     "vistas": 1125,
+     "megusta": 24
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
-   "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-11-18T21:34:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "vistas": 1125,
+   "megusta": 24,
+   "comentarios": 1,
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT28S"
   },
   "Xq_paOCtzl4": {
    "historial": [
@@ -64,20 +79,46 @@
      "t": "2026-11-18T20:39+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-11-19T13:00+00:00",
+     "vistas": 7,
+     "megusta": 2
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
-   "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-11-18T21:54:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "vistas": 7,
+   "megusta": 2,
+   "comentarios": 1,
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT27S"
   },
   "ajOMtkoaIMI": {
    "historial": [
     {
      "t": "2026-11-18T20:39+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-11-19T13:00+00:00",
+     "vistas": 0,
+     "megusta": 0
+    }
+   ],
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT27S"
+  },
+  "cxUB4ZhWgBE": {
+   "historial": [
+    {
+     "t": "2026-11-19T13:00+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -86,7 +127,7 @@
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "private",
-   "publicar": "2026-11-18T22:14:00Z",
+   "publicar": "2026-11-19T13:15:00Z",
    "estado_subida": "uploaded",
    "duracion": "P0D"
   }
@@ -96,7 +137,12 @@
    "t": "2026-11-18T20:39+00:00",
    "vistas": 0,
    "suscriptores": 1
+  },
+  {
+   "t": "2026-11-19T13:00+00:00",
+   "vistas": 1629,
+   "suscriptores": 6
   }
  ],
- "actualizado": "2026-11-18T20:39:34+00:00"
+ "actualizado": "2026-11-19T13:00:57+00:00"
 }

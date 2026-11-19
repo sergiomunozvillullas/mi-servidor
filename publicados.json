@@ -8,7 +8,8 @@
   "subido": "2026-11-18T20:39:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T13:00:57+00:00"
  },
  {
   "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
@@ -19,7 +20,8 @@
   "subido": "2026-11-18T20:39:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T13:00:57+00:00"
  },
  {
   "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
@@ -30,7 +32,8 @@
   "subido": "2026-11-18T20:39:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T13:00:57+00:00"
  },
  {
   "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego",
@@ -41,7 +44,8 @@
   "subido": "2026-11-18T20:39:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T13:00:57+00:00"
  },
  {
   "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas",
@@ -50,6 +54,18 @@
   "url": "https://youtu.be/ajOMtkoaIMI",
   "publicar_local": "2026-11-18T23:14:00+01:00",
   "subido": "2026-11-18T20:39:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-19T13:00:57+00:00"
+ },
+ {
+  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
+  "franja": "fijo",
+  "youtube": "cxUB4ZhWgBE",
+  "url": "https://youtu.be/cxUB4ZhWgBE",
+  "publicar_local": "2026-11-19T14:15:00+01:00",
+  "subido": "2026-11-19T13:00:57+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

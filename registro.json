@@ -80,5 +80,117 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-11-19T13:00:57+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 1 vídeos nuevos (La ONU condena a Birmania por genocidio , Las claves de la condena histórica contr, Alemania y UniCredit pactan la compra de, El salario mínimo subirá a 1.286 euros s, Google rechaza la petición de Reino Unid)"
+ },
+ {
+  "t": "2026-11-19T13:01:00+00:00",
+  "tipo": "programado",
+  "texto": "«La ONU condena a Birmania por genocidio contra los rohinyás ⚖️ #Shorts» subido y programado para el 19/11/2026 a las 14:15",
+  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
+  "cuando": "2026-11-19T14:15:00+01:00",
+  "url": "https://youtu.be/cxUB4ZhWgBE"
+ },
+ {
+  "t": "2026-11-19T13:01:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
+  "url": "https://youtu.be/UuM994rUUAU"
+ },
+ {
+  "t": "2026-11-19T13:01:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
+  "url": "https://youtu.be/P4JdLeGF2dU"
+ },
+ {
+  "t": "2026-11-19T13:01:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
+  "url": "https://youtu.be/WdMZESzROGM"
+ },
+ {
+  "t": "2026-11-19T13:01:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego",
+  "url": "https://youtu.be/Xq_paOCtzl4"
+ },
+ {
+  "t": "2026-11-19T13:01:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas",
+  "url": "https://youtu.be/ajOMtkoaIMI"
+ },
+ {
+  "t": "2026-11-19T13:01:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump, Xi y Putin se reúnen en China por primera vez 🤝» está despegando: +451 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
+  "url": "https://youtu.be/UuM994rUUAU"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐» está despegando: +46 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
+  "url": "https://youtu.be/P4JdLeGF2dU"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. y Venezuela firman un acuerdo militar histórico 🪖» está despegando: +1125 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
+  "url": "https://youtu.be/WdMZESzROGM"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1118-21-trump-xi-putin-cumbre-china-ukrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1118-21-contexto-cumbre-trump-xi-putin» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1118-21-eeuu-venezuela-acuerdo-militar» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1118-21-israel-tanques-gaza-alto-el-fuego» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego"
+ },
+ {
+  "t": "2026-11-19T13:01:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1118-21-cara-a-cara-sanchez-feijoo-normas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas"
  }
 ]

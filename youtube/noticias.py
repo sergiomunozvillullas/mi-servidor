@@ -197,7 +197,7 @@ def clip_para(busqueda, usados):
     return None
 
 
-def montar(v, grupo, carpeta_palitos):
+def montar(v, grupo, carpeta_palitos, formato="vertical", titulo_cine=None):
     base = re.sub(r"[^a-z0-9-]+", "-", v["slug"].lower()).strip("-") or "noticia"
     # 60 caracteres EN TOTAL (como hace realista.py con el tema): si no, la carpeta no se encuentra
     slug = f"{datetime.now(ZONA):%m%d-%H}-{base}"[:60].rstrip("-")
@@ -217,7 +217,7 @@ def montar(v, grupo, carpeta_palitos):
         escenas.append({"texto": e["texto"], "clip": clip})
     if not escenas:  # sin ningún clip real: no se puede grabar, mejor saltarla que romper la tanda
         return None
-    guion = {"formato": "vertical", "cine": True, "titulo": "Última hora" if v.get("tipo") != "contexto" else "Contexto",
+    guion = {"formato": formato, "cine": True, "titulo": titulo_cine or ("Última hora" if v.get("tipo") != "contexto" else "Contexto"),
              "creditos": "Imágenes de archivo: Mixkit (licencia gratuita). No son imágenes de los hechos.", "escenas": escenas}
     (c / "guion_real.json").write_text(json.dumps(guion, ensure_ascii=False, indent=1), encoding="utf-8")
     medios = grupo.get("medios_ppal", [])[:5]  # solo los medios de ESA noticia (los de su agrupación en Google Noticias)
@@ -232,7 +232,7 @@ def montar(v, grupo, carpeta_palitos):
 
 
 # ------------------------------------------------------------------ 5. encolar
-def encolar(rama, slugs):
+def encolar(rama, slugs, carpeta="shorts", hora_fija=None):
     cola_f = rama / "cola.json"
     cola = json.loads(cola_f.read_text(encoding="utf-8")) if cola_f.exists() else {}
     cola.setdefault("zona", "Europe/Madrid")
@@ -241,16 +241,73 @@ def encolar(rama, slugs):
     fijos = cola.setdefault("fijos", [])
     hora = datetime.now(ZONA) + timedelta(minutes=15)
     for i, s in enumerate(slugs):
-        mp4 = AQUI / "output" / "shorts" / f"{s}.mp4"
+        mp4 = AQUI / "output" / carpeta / f"{s}.mp4"
         if not mp4.exists():
             continue
-        destino = rama / "shorts"
+        destino = rama / carpeta
         destino.mkdir(exist_ok=True)
         for f in mp4.parent.glob(f"{s}.*"):
             (destino / f.name).write_bytes(f.read_bytes())
         t = hora + timedelta(minutes=20 * i)  # escalonados para que no salgan todos a la vez
-        fijos.append({"ruta": f"shorts/{s}", "fecha": t.strftime("%Y-%m-%d"), "hora": t.strftime("%H:%M"), "ahora": True})
+        if hora_fija:  # p. ej. el resumen semanal: domingo a las 20:00
+            fijos.append({"ruta": f"{carpeta}/{s}", "fecha": datetime.now(ZONA).strftime("%Y-%m-%d"), "hora": hora_fija})
+        else:
+            fijos.append({"ruta": f"{carpeta}/{s}", "fecha": t.strftime("%Y-%m-%d"), "hora": t.strftime("%H:%M"), "ahora": True})
     cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ resumen semanal (cada domingo, 20:00)
+PROMPT_SEMANA = """Eres el editor de «El Mundo en 4 Horas» (noticias en español). Hoy es domingo {hoy}. Esta semana el canal
+contó estas noticias (título · resumen). Es TODA la información que puedes usar:
+
+{lista}
+
+Escribe UN vídeo largo horizontal «Resumen de la semana»: las 6-8 noticias más importantes de la semana, de la más a la
+menos importante, agrupando las que son del mismo tema. 2 a 5 minutos (400-700 palabras en total), 18-30 escenas.
+Tono serio y neutral, frases cortas para leer en voz alta. Nada inventado ni especulaciones. Empieza con un gancho
+(«Esta semana…»), cierra con «Esto ha sido el resumen de la semana de El Mundo en 4 Horas. Nos vemos el domingo que viene».
+Para cada escena: búsqueda EN INGLÉS de 1-3 palabras para vídeo de stock real y genérico (sin nombres de personas ni
+marcas) y un «rotulo» corto en MAYÚSCULAS (2-5 palabras; en la primera escena de cada noticia, el tema).
+
+Responde SOLO con JSON:
+{{"slug": "resumen-semana-...", "titulo": "≤70 caracteres, 1 emoji como mucho", "descripcion": "3-4 frases con las noticias",
+  "hashtags": ["#noticias", "#resumensemanal", "..."], "miniatura": "2-4 PALABRAS con *una* resaltada",
+  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "..."}}]}}"""
+
+
+def semanal(rama):
+    hechas = json.loads((rama / "hechas.json").read_text(encoding="utf-8")) if (rama / "hechas.json").exists() else []
+    hace7 = datetime.now(timezone.utc) - timedelta(days=7)
+    semana = [h for h in hechas if datetime.fromisoformat(h["t"]) >= hace7 and not h.get("slug", "").startswith("resumen")]
+    filas = []
+    for h in semana:
+        meta = rama / "shorts" / f"{h.get('slug', '')}.json"
+        d = json.loads(meta.read_text(encoding="utf-8")).get("descripcion", "") if meta.exists() else ""
+        filas.append(f"- {h['titulo']} · {d[:300]}")
+    aviso(f"Resumen semanal con {len(filas)} noticias de la semana")
+    if len(filas) < 3:
+        aviso("Muy pocas noticias esta semana: no hay resumen.")
+        return
+    v = gemini(PROMPT_SEMANA.format(hoy=datetime.now(ZONA).strftime("%d/%m/%Y"), lista="\n".join(filas[-60:])))
+    v["slug"] = "resumen-" + re.sub(r"[^a-z0-9-]+", "-", v.get("slug", "semana").lower()).strip("-")
+    grupo = {"titulares": [h["titulo"] for h in semana[:3]], "enlaces": [], "medios_ppal": []}
+    slug = montar(v, grupo, AQUI / "palitos", formato="horizontal", titulo_cine="Resumen de la semana")
+    if not slug:
+        return
+    info_f = AQUI / "palitos" / slug / "info.json"
+    info = json.loads(info_f.read_text(encoding="utf-8"))
+    info["fuentes"] = ["Noticias de la semana publicadas en el canal (cada una cita sus medios)"]
+    info_f.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+    r = subprocess.run([sys.executable, "realista.py", "--tema", slug.replace("-", " ")], cwd=AQUI)
+    if r.returncode:
+        return
+    encolar(rama, [slug], carpeta="largos", hora_fija="20:00")
+    hechas.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "titulo": v["titulo"], "slug": slug})
+    (rama / "hechas.json").write_text(json.dumps(hechas[-200:], ensure_ascii=False, indent=1), encoding="utf-8")
+    (rama / "pase_equipo.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "de": "noticias", "para": "dueño", "texto": f"Resumen de la semana listo para las 20:00: {v['titulo'][:60]}"},
+        ensure_ascii=False), encoding="utf-8")
+    aviso(f"LISTO: resumen semanal «{v['titulo']}» para hoy a las 20:00.")
 
 
 def main():
@@ -258,8 +315,11 @@ def main():
     ap.add_argument("--rama", required=True, help="carpeta con la rama «noticias» descargada")
     ap.add_argument("--max", type=int, default=4)
     ap.add_argument("--sin-grabar", action="store_true", help="solo elegir y escribir (para probar)")
+    ap.add_argument("--semanal", action="store_true", help="vídeo largo con el resumen de la semana (domingos, 20:00)")
     a = ap.parse_args()
     rama = Path(a.rama)
+    if a.semanal:
+        return semanal(rama)
     hechas_f = rama / "hechas.json"
     hechas = json.loads(hechas_f.read_text(encoding="utf-8")) if hechas_f.exists() else []
     aviso("1/4 Leyendo Google Noticias…")

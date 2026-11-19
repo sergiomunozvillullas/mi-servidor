@@ -274,5 +274,161 @@
   "tipo": "borrado",
   "texto": "MP4 de «1119-13-onu-condena-birmania-genocidio-rohinyas» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas"
+ },
+ {
+  "t": "2026-11-19T23:09:44+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Sánchez y Feijóo se enfrentan en el cara, Israel presiona a Estados Unidos para re, Condenados cuatro hombres por abusos a u, China da un frío recibimiento a la prime)"
+ },
+ {
+  "t": "2026-11-19T23:09:46+00:00",
+  "tipo": "programado",
+  "texto": "«Anthropic logra la mayor salida a bolsa de la historia 📈 #Shorts» subido y programado para el 20/11/2026 a las 00:21",
+  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
+  "cuando": "2026-11-20T00:21:44.550327+01:00",
+  "url": "https://youtu.be/VSZIFP9YuEA"
+ },
+ {
+  "t": "2026-11-19T23:09:49+00:00",
+  "tipo": "programado",
+  "texto": "«Sánchez y Feijóo se enfrentan en el cara a cara del 29-N #Shorts» subido y programado para el 20/11/2026 a las 00:24",
+  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n",
+  "cuando": "2026-11-20T00:24:00+01:00",
+  "url": "https://youtu.be/3MeFCsfOvIU"
+ },
+ {
+  "t": "2026-11-19T23:09:51+00:00",
+  "tipo": "programado",
+  "texto": "«Israel presiona a Estados Unidos para realizar nuevos ataques contra I #Shorts» subido y programado para el 20/11/2026 a las 00:44",
+  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran",
+  "cuando": "2026-11-20T00:44:00+01:00",
+  "url": "https://youtu.be/eckl12x3jPc"
+ },
+ {
+  "t": "2026-11-19T23:09:54+00:00",
+  "tipo": "programado",
+  "texto": "«Condenados cuatro hombres por abusos a una mujer drogada en Reino Unid #Shorts» subido y programado para el 20/11/2026 a las 01:04",
+  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido",
+  "cuando": "2026-11-20T01:04:00+01:00",
+  "url": "https://youtu.be/HngDVrhcQFQ"
+ },
+ {
+  "t": "2026-11-19T23:09:59+00:00",
+  "tipo": "programado",
+  "texto": "«China da un frío recibimiento a la primera ministra de Japón en la APE #Shorts» subido y programado para el 20/11/2026 a las 01:24",
+  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec",
+  "cuando": "2026-11-20T01:24:00+01:00",
+  "url": "https://youtu.be/N4jbLhYRKnE"
+ },
+ {
+  "t": "2026-11-19T23:09:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
+  "url": "https://youtu.be/CIDbtoGb8bg"
+ },
+ {
+  "t": "2026-11-19T23:09:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
+  "url": "https://youtu.be/YM6tj8Ijx00"
+ },
+ {
+  "t": "2026-11-19T23:09:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+  "url": "https://youtu.be/xcx0XorlQpI"
+ },
+ {
+  "t": "2026-11-19T23:09:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
+  "url": "https://youtu.be/LiOahpz9jo8"
+ },
+ {
+  "t": "2026-11-19T23:10:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia"
+ },
+ {
+  "t": "2026-11-19T23:10:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n"
+ },
+ {
+  "t": "2026-11-19T23:10:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran"
+ },
+ {
+  "t": "2026-11-19T23:10:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido"
+ },
+ {
+  "t": "2026-11-19T23:10:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump, Xi y Putin se reúnen en China por primera vez 🤝» está despegando: +363 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
+  "url": "https://youtu.be/UuM994rUUAU"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐» está despegando: +205 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
+  "url": "https://youtu.be/P4JdLeGF2dU"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania ataca por tercera vez el puente de Crimea 💥» está despegando: +910 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
+  "url": "https://youtu.be/CIDbtoGb8bg"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉» está despegando: +373 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
+  "url": "https://youtu.be/YM6tj8Ijx00"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1119-18-tercer-ataque-ucrania-puente-crimea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1119-18-claves-ataque-puente-kerch-crimea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1119-18-ataque-huti-rascacielos-riad-arabia-saudi» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi"
+ },
+ {
+  "t": "2026-11-19T23:10:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1119-18-ciberataque-con-ia-comision-europea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea"
  }
 ]

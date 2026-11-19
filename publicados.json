@@ -80,7 +80,8 @@
   "subido": "2026-11-19T17:35:08+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T23:09:44+00:00"
  },
  {
   "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
@@ -91,7 +92,8 @@
   "subido": "2026-11-19T17:35:08+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T23:09:44+00:00"
  },
  {
   "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
@@ -102,7 +104,8 @@
   "subido": "2026-11-19T17:35:08+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-19T23:09:44+00:00"
  },
  {
   "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
@@ -111,6 +114,62 @@
   "url": "https://youtu.be/LiOahpz9jo8",
   "publicar_local": "2026-11-19T19:50:00+01:00",
   "subido": "2026-11-19T17:35:08+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-19T23:09:44+00:00"
+ },
+ {
+  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
+  "franja": "fijo",
+  "youtube": "VSZIFP9YuEA",
+  "url": "https://youtu.be/VSZIFP9YuEA",
+  "publicar_local": "2026-11-20T00:21:44.550327+01:00",
+  "subido": "2026-11-19T23:09:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n",
+  "franja": "fijo",
+  "youtube": "3MeFCsfOvIU",
+  "url": "https://youtu.be/3MeFCsfOvIU",
+  "publicar_local": "2026-11-20T00:24:00+01:00",
+  "subido": "2026-11-19T23:09:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran",
+  "franja": "fijo",
+  "youtube": "eckl12x3jPc",
+  "url": "https://youtu.be/eckl12x3jPc",
+  "publicar_local": "2026-11-20T00:44:00+01:00",
+  "subido": "2026-11-19T23:09:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido",
+  "franja": "fijo",
+  "youtube": "HngDVrhcQFQ",
+  "url": "https://youtu.be/HngDVrhcQFQ",
+  "publicar_local": "2026-11-20T01:04:00+01:00",
+  "subido": "2026-11-19T23:09:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec",
+  "franja": "fijo",
+  "youtube": "N4jbLhYRKnE",
+  "url": "https://youtu.be/N4jbLhYRKnE",
+  "publicar_local": "2026-11-20T01:24:00+01:00",
+  "subido": "2026-11-19T23:09:44+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

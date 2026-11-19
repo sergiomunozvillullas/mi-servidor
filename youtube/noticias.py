@@ -21,6 +21,7 @@ import random
 import re
 import subprocess
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -130,16 +131,20 @@ def gemini(prompt):
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}}).encode()
     ultimo = None
-    for m in modelos(clave):
-        try:
-            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                                       data=cuerpo, headers={"Content-Type": "application/json", "x-goog-api-key": clave})
-            texto = json.load(urllib.request.urlopen(r, timeout=180))["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(texto)
-        except Exception as e:  # cuota agotada o modelo no disponible: probamos el siguiente
-            ultimo = e
-            aviso(f"  (Gemini {m} falló: {str(e)[:120]})")
-    sys.exit(f"Gemini no respondió: {ultimo}")
+    mods = modelos(clave)
+    for ronda in range(3):  # 3 intentos: si Google está saturado, espera un minuto y vuelve a probar
+        for m in mods:
+            try:
+                r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                           data=cuerpo, headers={"Content-Type": "application/json", "x-goog-api-key": clave})
+                texto = json.load(urllib.request.urlopen(r, timeout=180))["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(texto)
+            except Exception as e:  # cuota agotada, saturado o modelo no disponible: probamos el siguiente
+                ultimo = e
+                aviso(f"  (intento {ronda + 1}, Gemini {m} falló: {str(e)[:120]})")
+        if ronda < 2:
+            time.sleep(60)
+    raise RuntimeError(str(ultimo))
 
 
 PROMPT = """Eres el editor de «El Mundo en 4 Horas», un canal de YouTube de noticias en español (Shorts verticales).
@@ -170,11 +175,11 @@ Responde SOLO con JSON:
   "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "..."}}]}}]}}"""
 
 
-def pedir_guiones(grupos, hechas, n=4, max_extra=1):
+def armar_prompt(grupos, hechas, n=4, max_extra=1):
     lista = "\n".join(f"{i + 1}. [importancia {g['importancia']}, {len(g['medios'])} medios] " + " | ".join(g["titulares"][:6])
                       for i, g in enumerate(grupos[:18]))
     hora = datetime.now(ZONA).strftime("%d/%m/%Y %H:%M")
-    return gemini(PROMPT.format(hora=hora, lista=lista, hechas="; ".join(hechas[-30:]) or "ninguna", n=n, max_extra=max_extra))
+    return PROMPT.format(hora=hora, lista=lista, hechas="; ".join(hechas[-30:]) or "ninguna", n=n, max_extra=max_extra)
 
 
 # ------------------------------------------------------------------ 4. vídeo real
@@ -265,7 +270,22 @@ def main():
     if not grupos:
         return
     aviso("2/4 La IA elige y escribe…")
-    res = pedir_guiones(grupos, [h["titulo"] for h in hechas], n=a.max)
+    prompt = armar_prompt(grupos, [h["titulo"] for h in hechas], n=a.max)
+    guion_f, pendiente_f = rama / "guiones_claude.json", rama / "pendiente.json"
+    try:
+        res = gemini(prompt)
+        pendiente_f.unlink(missing_ok=True)
+    except RuntimeError as e:
+        aviso(f"Gemini no respondió tras 3 intentos: {str(e)[:150]}")
+        if guion_f.exists():  # los escribió Claude (tarea programada) a partir del pendiente
+            res = json.loads(guion_f.read_text(encoding="utf-8"))
+            aviso("Usando los guiones escritos por Claude.")
+            guion_f.unlink()
+        else:  # sin guiones: los deja pendientes para que Claude los escriba en la próxima hora
+            pendiente_f.write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                               "prompt": prompt}, ensure_ascii=False), encoding="utf-8")
+            aviso("Guiones pendientes: los escribe Claude en la próxima ejecución.")
+            return
     videos = res.get("videos", [])[: a.max + 2]
     for v in videos:
         aviso(f"    {'🔴' if v.get('muy_importante') else '·'} {v.get('tipo')}: {v.get('titulo')}")

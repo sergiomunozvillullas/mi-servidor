@@ -1,0 +1,65 @@
+[
+ {
+  "inicio": 0.03,
+  "fin": 6.58,
+  "texto": "tiene el pelo rosa como Sakura, yo una cicatriz que no se cura,",
+  "objeto": "a rose petal",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "01.png"
+ },
+ {
+  "inicio": 6.03,
+  "fin": 11.36,
+  "texto": "de pensarte me lleva a la locura, si vas a jugar conmigo procura...",
+  "objeto": "a pair of dice rolling",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "02.png"
+ },
+ {
+  "inicio": 10.81,
+  "fin": 15.54,
+  "texto": "que no me entere de tus aventuras, tengo otra shawty que",
+  "objeto": "a red rose petal",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "03.png"
+ },
+ {
+  "inicio": 14.99,
+  "fin": 19.92,
+  "texto": "la uso de armadura, y no te enfades, no seas insegura,",
+  "objeto": "a shield with golden edges",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "04.png"
+ },
+ {
+  "inicio": 19.37,
+  "fin": 26.42,
+  "texto": "estoy haciendo lo que tanto juras. Por la noche solo veo figuras",
+  "objeto": "a ghostly silhouette",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "05.png"
+ },
+ {
+  "inicio": 25.87,
+  "fin": 30.54,
+  "texto": "Veo demonios dentro de las pinturas Llevo unas rick owens",
+  "objeto": "a painting with eyes",
+  "mov": "flota",
+  "n": 1,
+  "imagen": "06.png"
+ },
+ {
+  "inicio": 29.98,
+  "fin": 33.24,
+  "texto": "de otra altura",
+  "objeto": "a rose petal",
+  "mov": "gira",
+  "n": 1,
+  "imagen": "01.png"
+ }
+]

@@ -1,0 +1,52 @@
+{
+  "empezado": "2026-11-19T20:07:21+00:00",
+  "ok": true,
+  "archivo": "subzerospeed.wav",
+  "origen": "20261119-184453-subzerospeed",
+  "duracion": 35.0,
+  "bpm": 117.5,
+  "letra": "tiene el pelo rosa como Sakura,\nyo una cicatriz que no se cura,\nde pensarte me lleva a la locura,\nsi vas a jugar conmigo procura...\nque no me entere de tus aventuras,\ntengo otra shawty que\nla uso de armadura,\ny no te enfades, no seas insegura,\nestoy haciendo lo que tanto juras.\nPor la noche solo veo figuras\nVeo demonios dentro de las\npinturas\nLlevo unas rick owens\nde otra altura",
+  "semilla": 4179,
+  "escena": "mundo3d",
+  "letra_animada": "chat",
+  "objetos": [
+    {
+      "texto": "tiene el pelo rosa como Sakura, yo una cicatriz que no se cura,",
+      "objeto": "a rose petal",
+      "mov": "flota"
+    },
+    {
+      "texto": "de pensarte me lleva a la locura, si vas a jugar conmigo procura...",
+      "objeto": "a pair of dice rolling",
+      "mov": "flota"
+    },
+    {
+      "texto": "que no me entere de tus aventuras, tengo otra shawty que",
+      "objeto": "a red rose petal",
+      "mov": "flota"
+    },
+    {
+      "texto": "la uso de armadura, y no te enfades, no seas insegura,",
+      "objeto": "a shield with golden edges",
+      "mov": "flota"
+    },
+    {
+      "texto": "estoy haciendo lo que tanto juras. Por la noche solo veo figuras",
+      "objeto": "a ghostly silhouette",
+      "mov": "flota"
+    },
+    {
+      "texto": "Veo demonios dentro de las pinturas Llevo unas rick owens",
+      "objeto": "a painting with eyes",
+      "mov": "flota"
+    },
+    {
+      "texto": "de otra altura",
+      "objeto": "a rose petal",
+      "mov": "gira"
+    }
+  ],
+  "video": "video.mp4",
+  "texto": "#musica #cantante #nuevamusica #parati #fyp",
+  "terminado": "2026-11-19T20:25:59+00:00"
+}

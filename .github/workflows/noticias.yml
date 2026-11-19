@@ -67,13 +67,21 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          [ -f rama-noticias/pase_equipo.json ] || exit 0
-          mv rama-noticias/pase_equipo.json /tmp/pase.json
+          [ -f rama-noticias/pase_equipo.json ] && mv rama-noticias/pase_equipo.json /tmp/pase.json || rm -f /tmp/pase.json
           git clone -q --depth 1 --branch videos "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/rv
           cd /tmp/rv && git config user.name "noticias-automatico" && git config user.email "noticias-automatico@users.noreply.github.com"
           for i in 1 2 3 4; do
-            python3 -c "import json,pathlib;f=pathlib.Path('equipo.json');eq=json.loads(f.read_text()) if f.exists() else [];eq.append(json.load(open('/tmp/pase.json')));f.write_text(json.dumps(eq[-40:],ensure_ascii=False,indent=1)+'\n')"
-            git add equipo.json && git commit -qm "Pase: noticias" && git push -q origin HEAD:videos && exit 0
+            python3 - <<'PY'
+          import json, os, pathlib
+          f = pathlib.Path('equipo.json')
+          eq = json.loads(f.read_text()) if f.exists() else []
+          # los avisos de error de Noticias duran solo hasta la siguiente ejecución: si ya no hay problema, se quitan
+          eq = [x for x in eq if not (x.get('de') == 'noticias' and x.get('importante'))]
+          if os.path.exists('/tmp/pase.json'):
+              eq.append(json.load(open('/tmp/pase.json')))
+          f.write_text(json.dumps(eq[-40:], ensure_ascii=False, indent=1) + '\n')
+          PY
+            git add equipo.json && (git diff --cached --quiet || git commit -qm "Pase: noticias") && git push -q origin HEAD:videos && exit 0
             git fetch -q origin videos && git reset -q --hard origin/videos; sleep $((i * 5))
           done
       - name: Guardar en la rama «noticias»

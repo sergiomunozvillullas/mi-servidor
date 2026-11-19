@@ -68,6 +68,51 @@
   "subido": "2026-11-19T13:00:57+00:00",
   "estado": "private",
   "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-19T17:35:08+00:00"
+ },
+ {
+  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
+  "franja": "fijo",
+  "youtube": "CIDbtoGb8bg",
+  "url": "https://youtu.be/CIDbtoGb8bg",
+  "publicar_local": "2026-11-19T18:50:00+01:00",
+  "subido": "2026-11-19T17:35:08+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
+  "franja": "fijo",
+  "youtube": "YM6tj8Ijx00",
+  "url": "https://youtu.be/YM6tj8Ijx00",
+  "publicar_local": "2026-11-19T19:10:00+01:00",
+  "subido": "2026-11-19T17:35:08+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+  "franja": "fijo",
+  "youtube": "xcx0XorlQpI",
+  "url": "https://youtu.be/xcx0XorlQpI",
+  "publicar_local": "2026-11-19T19:30:00+01:00",
+  "subido": "2026-11-19T17:35:08+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
+  "franja": "fijo",
+  "youtube": "LiOahpz9jo8",
+  "url": "https://youtu.be/LiOahpz9jo8",
+  "publicar_local": "2026-11-19T19:50:00+01:00",
+  "subido": "2026-11-19T17:35:08+00:00",
+  "estado": "private",
+  "listas_ok": true,
   "mini_ok": true
  }
 ]

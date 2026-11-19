@@ -192,5 +192,87 @@
   "tipo": "borrado",
   "texto": "MP4 de «1118-21-cara-a-cara-sanchez-feijoo-normas» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas"
+ },
+ {
+  "t": "2026-11-19T17:35:08+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ucrania ataca por tercera vez el puente , Por qué el puente de Crimea es vital par, Ataque hutí contra el rascacielos más al, La Comisión Europea sufre un ciberataque, Anthropic logra la mayor salida a bolsa )"
+ },
+ {
+  "t": "2026-11-19T17:35:11+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania ataca por tercera vez el puente de Crimea 💥 #Shorts» subido y programado para el 19/11/2026 a las 18:50",
+  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
+  "cuando": "2026-11-19T18:50:00+01:00",
+  "url": "https://youtu.be/CIDbtoGb8bg"
+ },
+ {
+  "t": "2026-11-19T17:35:14+00:00",
+  "tipo": "programado",
+  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉 #Shorts» subido y programado para el 19/11/2026 a las 19:10",
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
+  "cuando": "2026-11-19T19:10:00+01:00",
+  "url": "https://youtu.be/YM6tj8Ijx00"
+ },
+ {
+  "t": "2026-11-19T17:35:17+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢 #Shorts» subido y programado para el 19/11/2026 a las 19:30",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+  "cuando": "2026-11-19T19:30:00+01:00",
+  "url": "https://youtu.be/xcx0XorlQpI"
+ },
+ {
+  "t": "2026-11-19T17:35:20+00:00",
+  "tipo": "programado",
+  "texto": "«La Comisión Europea sufre un ciberataque con IA 🤖 #Shorts» subido y programado para el 19/11/2026 a las 19:50",
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
+  "cuando": "2026-11-19T19:50:00+01:00",
+  "url": "https://youtu.be/LiOahpz9jo8"
+ },
+ {
+  "t": "2026-11-19T17:35:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
+  "url": "https://youtu.be/cxUB4ZhWgBE"
+ },
+ {
+  "t": "2026-11-19T17:35:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea"
+ },
+ {
+  "t": "2026-11-19T17:35:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea"
+ },
+ {
+  "t": "2026-11-19T17:35:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi"
+ },
+ {
+  "t": "2026-11-19T17:35:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea"
+ },
+ {
+  "t": "2026-11-19T17:35:25+00:00",
+  "tipo": "alerta",
+  "texto": "«La ONU condena a Birmania por genocidio contra los rohinyás ⚖️» está despegando: +117 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
+  "url": "https://youtu.be/cxUB4ZhWgBE"
+ },
+ {
+  "t": "2026-11-19T17:35:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1119-13-onu-condena-birmania-genocidio-rohinyas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas"
  }
 ]

@@ -3,56 +3,67 @@
   "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania": {
    "titulo": "Trump, Xi y Putin se reúnen en China por primera vez 🤝",
    "youtube": "UuM994rUUAU",
-   "horas": 16.1,
-   "vistas": 451,
-   "ultima_hora": 451,
-   "media_h": 28.0,
-   "tendencia": "=",
-   "megusta": 5,
+   "horas": 20.7,
+   "vistas": 790,
+   "ultima_hora": 339,
+   "media_h": 38.2,
+   "tendencia": "↓",
+   "megusta": 15,
    "comentarios": 0
   },
   "shorts/1118-21-contexto-cumbre-trump-xi-putin": {
    "titulo": "Las claves de la cumbre entre Trump, Xi y Putin 🌐",
    "youtube": "P4JdLeGF2dU",
-   "horas": 15.8,
-   "vistas": 46,
-   "ultima_hora": 46,
-   "media_h": 2.9,
-   "tendencia": "=",
-   "megusta": 0,
+   "horas": 20.4,
+   "vistas": 96,
+   "ultima_hora": 50,
+   "media_h": 4.7,
+   "tendencia": "↑",
+   "megusta": 1,
    "comentarios": 0
   },
   "shorts/1118-21-eeuu-venezuela-acuerdo-militar": {
    "titulo": "EE. UU. y Venezuela firman un acuerdo militar histórico 🪖",
    "youtube": "WdMZESzROGM",
-   "horas": 15.4,
-   "vistas": 1125,
-   "ultima_hora": 1125,
-   "media_h": 72.8,
-   "tendencia": "=",
+   "horas": 20.0,
+   "vistas": 1127,
+   "ultima_hora": 2,
+   "media_h": 56.3,
+   "tendencia": "↓",
    "megusta": 24,
    "comentarios": 1
   },
   "shorts/1118-21-israel-tanques-gaza-alto-el-fuego": {
    "titulo": "Tanques de Israel cruzan la línea de alto el fuego en Gaza 🛑",
    "youtube": "Xq_paOCtzl4",
-   "horas": 15.1,
+   "horas": 19.7,
    "vistas": 7,
-   "ultima_hora": 7,
-   "media_h": 0.5,
-   "tendencia": "=",
+   "ultima_hora": 0,
+   "media_h": 0.4,
+   "tendencia": "↓",
    "megusta": 2,
    "comentarios": 1
   },
   "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas": {
    "titulo": "Las curiosas reglas del cara a cara entre Sánchez y Feijóo 📺",
    "youtube": "ajOMtkoaIMI",
-   "horas": 14.8,
-   "vistas": 0,
-   "ultima_hora": 0,
-   "media_h": 0.0,
+   "horas": 19.4,
+   "vistas": 1,
+   "ultima_hora": 1,
+   "media_h": 0.1,
+   "tendencia": "↑",
+   "megusta": 1,
+   "comentarios": 1
+  },
+  "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas": {
+   "titulo": "La ONU condena a Birmania por genocidio contra los rohinyás ⚖️",
+   "youtube": "cxUB4ZhWgBE",
+   "horas": 4.3,
+   "vistas": 117,
+   "ultima_hora": 117,
+   "media_h": 27.0,
    "tendencia": "=",
-   "megusta": 0,
+   "megusta": 1,
    "comentarios": 0
   }
  },
@@ -71,8 +82,13 @@
    "t": "2026-11-19T13:00:57+00:00",
    "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
    "texto": "«EE. UU. y Venezuela firman un acuerdo militar histórico 🪖» está despegando: +1125 vistas en la última hora (×15 su media)"
+  },
+  {
+   "t": "2026-11-19T17:35:08+00:00",
+   "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
+   "texto": "«La ONU condena a Birmania por genocidio contra los rohinyás ⚖️» está despegando: +117 vistas en la última hora (×4 su media)"
   }
  ],
- "actualizado": "2026-11-19T13:00:57+00:00",
+ "actualizado": "2026-11-19T17:35:08+00:00",
  "con_retencion": false
 }

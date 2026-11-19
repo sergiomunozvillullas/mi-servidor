@@ -40,6 +40,36 @@
    "fecha": "2026-11-19",
    "hora": "14:15",
    "ahora": true
+  },
+  {
+   "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
+   "fecha": "2026-11-19",
+   "hora": "18:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
+   "fecha": "2026-11-19",
+   "hora": "19:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+   "fecha": "2026-11-19",
+   "hora": "19:30",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
+   "fecha": "2026-11-19",
+   "hora": "19:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
+   "fecha": "2026-11-19",
+   "hora": "20:10",
+   "ahora": true
   }
  ]
 }

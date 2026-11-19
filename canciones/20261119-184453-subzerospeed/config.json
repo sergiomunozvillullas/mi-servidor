@@ -1,7 +1,7 @@
 {
  "archivo": "subzerospeed.wav",
  "titulo": "subzerospeed",
- "letra": "",
+ "letra": "tiene el pelo rosa como Sakura,\nyo una cicatriz que no se cura,\nde pensarte me lleva a la locura,\nsi vas a jugar conmigo procura...\nque no me entere de tus aventuras,\ntengo otra shawty que\nla uso de armadura,\ny no te enfades, no seas insegura,\nestoy haciendo lo que tanto juras.\nPor la noche solo veo figuras\nVeo demonios dentro de las pinturas\nLlevo unas rick owens\nde otra altura",
  "descripcion": "",
  "hashtags": "#musica #cantante #nuevamusica #parati #fyp",
  "inicio": 42.0,
@@ -16,10 +16,11 @@
  "idioma": "es",
  "modelo": "large-v3",
  "separar_voz": true,
- "solo_letra": true,
+ "solo_letra": false,
  "publicar": false,
  "modo": "borrador",
  "privacidad": "PUBLIC_TO_EVERYONE",
- "clave_progreso": "si9rxZkI49gHHc9EdrF7zZbi",
- "url_progreso": "https://mi-servidor-clba.onrender.com/videoclip/progreso/20261119-184453-subzerospeed"
+ "clave_progreso": "dgODYJpocagSoyWC9geYPpyV",
+ "url_progreso": "https://mi-servidor-clba.onrender.com/videoclip/progreso/20261119-184453-subzerospeed",
+ "reusar_letra": true
 }

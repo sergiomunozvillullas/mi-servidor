@@ -44,5 +44,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-20",
+  "hora": "08:19",
+  "auto": true,
+  "resumen": "Lo que mejor va: «China da un frío recibimiento a la primera minis» (172 vistas/h).",
+  "funciona": [
+   "«China da un frío recibimiento a la primera minis»: 172 vistas/h",
+   "«Ucrania ataca por tercera vez el puente de Crime»: 90 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Sobreviviremos al CHOQUE contra Andrómeda? 🌠» (3.9 M)",
+   "«¿Cómo escapar del pájaro asesino y la mujer cortada?» (3.2 M)"
+  ],
+  "mejorar": [
+   "«Sánchez y Feijóo se enfrentan en el cara a cara » va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "GTA 6: 7 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

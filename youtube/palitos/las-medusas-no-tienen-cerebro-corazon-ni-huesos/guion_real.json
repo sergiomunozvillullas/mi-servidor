@@ -15,7 +15,7 @@
    "clip": {
     "tipo": "video",
     "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/11/dive03-jellyfish-1280x720-1.mp4",
-    "desde": 3
+    "desde": 20
    }
   },
   {
@@ -39,7 +39,7 @@
    "clip": {
     "tipo": "video",
     "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/11/dive03-jellyfish-1280x720-1.mp4",
-    "desde": 10
+    "desde": 30
    }
   },
   {

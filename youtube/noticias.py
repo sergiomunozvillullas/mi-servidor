@@ -232,6 +232,17 @@ def montar(v, grupo, carpeta_palitos, formato="vertical", titulo_cine=None):
 
 
 # ------------------------------------------------------------------ 5. encolar
+def extra_gta(rama):
+    """Vídeo extra de GTA VI: 1 por tanda, solo en las 3 primeras tandas (youtube/canal2/extras_gta.json)."""
+    f = AQUI / "canal2" / "extras_gta.json"
+    c = rama / "extras_gta_hechos.json"
+    if not f.exists():
+        return None
+    n = json.loads(c.read_text(encoding="utf-8"))["n"] if c.exists() else 0
+    lista = json.loads(f.read_text(encoding="utf-8"))
+    return (n, lista[n]) if n < len(lista) else None
+
+
 def encolar(rama, slugs, carpeta="shorts", hora_fija=None):
     cola_f = rama / "cola.json"
     cola = json.loads(cola_f.read_text(encoding="utf-8")) if cola_f.exists() else {}
@@ -367,6 +378,16 @@ def main():
     if a.sin_grabar:
         aviso("Guiones escritos (sin grabar):", ", ".join(slugs))
         return
+    ex = None if a.sin_grabar else extra_gta(rama)
+    if ex:  # vídeo extra de GTA VI (solo en las 3 primeras tandas)
+        n, v = ex
+        g = {"medios_ppal": [], "titulares": [], "enlaces": v.get("fuentes", [])[:2]}
+        slug = montar(v, g, AQUI / "palitos", titulo_cine=v.get("cabecera"))
+        r = subprocess.run([sys.executable, "realista.py", "--tema", slug.replace("-", " ")], cwd=AQUI)
+        if r.returncode == 0:
+            slugs.append(slug)
+            (rama / "extras_gta_hechos.json").write_text(json.dumps({"n": n + 1}), encoding="utf-8")
+        aviso(f"Extra GTA VI {n + 1}: {'ok' if r.returncode == 0 else 'fallo'}")
     aviso("4/4 Encolando…")
     encolar(rama, slugs)
     hechas_f.write_text(json.dumps(hechas[-200:], ensure_ascii=False, indent=1), encoding="utf-8")

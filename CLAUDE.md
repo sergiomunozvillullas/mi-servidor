@@ -24,6 +24,7 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
   (`youtube/equipo/*.md`; se pasan un resumen con `estado.py pase`, que la web enseña en la oficina).
 - Web Studio (`/youtube`: `youtube_web.py` + `paginas/youtube_studio.html`): oficina de bichitos, cifras, actividad,
   informe, franjas, listas. Render (srv-dbpkhfqfngtc73fmj68g) despliega `main`.
+- **Miniserie fija** (pedido del dueño): `mediodia` 14:00 = episodio animado, series de 5 capítulos; al acabar una, empieza otra (ver `PRODUCTOR.md`).
 - GTA 6 (salió el 19/11/2026): franjas `gta_1`/`gta_2` hasta el 1/12, luego 1 al día; solo escenas 3D originales.
 - Reglas: datos comprobados, ficción original, marcar siempre IA, sin material con copyright, contenido variado.
 - Próximamente (pedido): TikTok, Instagram y 1 canal más de YouTube.

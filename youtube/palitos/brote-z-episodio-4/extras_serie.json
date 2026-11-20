@@ -1,0 +1,19 @@
+{
+  "insignia": "BROTE Z · EPISODIO 4",
+  "escenas": {
+    "luz":      {"dia": "DÍA 3", "hora": "11:05 p. m."},
+    "duda":     {"dia": "DÍA 3", "hora": "11:40 p. m."},
+    "problema": {"tarjeta": {"tipo": "problema", "n": 4, "titulo": "FIARTE DE UNA LUZ", "icono": "💡"}},
+    "edificio": {"tarjeta": {"tipo": "edificio", "pisos": 10, "titulo": "LA AZOTEA", "marcas": [
+                   {"piso": 10, "texto": "TÚ Y MARCOS", "color": "verde", "en": "azotea"},
+                   {"piso": 4, "texto": "LA LUZ", "color": "rojo", "en": "piso"}]}},
+    "espejo":   {"tarjeta": {"tipo": "dato", "icono": "🪞", "grande": "+15 KM", "pequeno": "alcance de un espejo", "en": "quince"}},
+    "lista":    {"tarjeta": {"tipo": "lista", "titulo": "ANTES DE FIARTE", "color": "rojo", "items": [
+                   {"texto": "Observa quién es", "en": "observa"},
+                   {"texto": "Espera al amanecer", "en": "espera"},
+                   {"texto": "Ten una salida", "en": "salida"}]}},
+    "regla":    {"tarjeta": {"tipo": "regla", "n": 4, "texto": "Nunca cruces de noche hacia alguien que no has visto."}},
+    "amanecer": {"dia": "DÍA 4", "hora": "6:48 a. m."},
+    "final":    {"tarjeta": {"tipo": "final", "titulo": "EPISODIO 5", "pregunta": "¿QUÉ TE PIDE A CAMBIO?"}}
+  }
+}

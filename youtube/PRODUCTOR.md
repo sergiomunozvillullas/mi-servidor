@@ -58,3 +58,9 @@ separadas al empezar, música y efectos. Lo hacen solos `"cine": true` (por defe
 - **GTA 6** (salió el 19/11/2026): franjas `gta_1`/`gta_2`, prioridad; desde el 19, curiosidades y guías del juego
   publicado en medios fiables; nada de spoilers en títulos; cada texto escrito para el día en que sale.
 - Música y efectos se ponen solos; para otro ambiente, `"ambiente_forzado": "terror"` en `info.json`.
+
+## Miniserie fija (pedido del dueño, 20/11)
+- La franja `mediodia` (14:00) es SIEMPRE un episodio de miniserie ANIMADA (serie.py / motor 3D plano, terror o aventura).
+- Cada miniserie dura **5 capítulos** exactos. Al acabar los 5, empieza otra serie nueva (tema distinto) sin hueco.
+- Estado: Naufragio 5/5 ✔ · Brote Z 4/5 (falta ep. 5: «¿qué te pide a cambio?») · Niebla 3 (cerrada) → siguiente serie nueva tras Brote Z.
+- Cada día el guionista deja ≥1 episodio listo en `mediodia`.

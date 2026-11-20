@@ -556,5 +556,53 @@
   "tipo": "borrado",
   "texto": "MP4 de «1120-00-frio-recibimiento-china-primera-ministra-japon-apec» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec"
+ },
+ {
+  "t": "2026-11-20T17:14:07+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 6 vídeos nuevos (Dos misiles rusos caen en Polonia 🚨, Qué significa la caída de misiles en Pol, El Reino Unido y la UE resetean sus rela, La misión BepiColombo llega a Mercurio 🚀, El Ibex 35 pierde los 19.000 puntos 📉)"
+ },
+ {
+  "t": "2026-11-20T17:14:09+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia bombardea Kiev y daña tres puentes clave 💥 #Shorts» subido y programado para el 20/11/2026 a las 18:26",
+  "ruta": "shorts/1120-08-rusia-bombardea-kiev-puentes",
+  "cuando": "2026-11-20T18:26:07.355161+01:00",
+  "url": "https://youtu.be/IZk8VexhVSQ"
+ },
+ {
+  "t": "2026-11-20T17:14:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1120-08-rusia-bombardea-kiev-puentes"
+ },
+ {
+  "t": "2026-11-20T17:14:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐» está despegando: +127 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
+  "url": "https://youtu.be/P4JdLeGF2dU"
+ },
+ {
+  "t": "2026-11-20T17:14:11+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. y Venezuela firman un acuerdo militar histórico 🪖» está despegando: +85 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
+  "url": "https://youtu.be/WdMZESzROGM"
+ },
+ {
+  "t": "2026-11-20T17:14:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉» está despegando: +140 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
+  "url": "https://youtu.be/YM6tj8Ijx00"
+ },
+ {
+  "t": "2026-11-20T17:14:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢» está despegando: +29 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+  "url": "https://youtu.be/xcx0XorlQpI"
  }
 ]

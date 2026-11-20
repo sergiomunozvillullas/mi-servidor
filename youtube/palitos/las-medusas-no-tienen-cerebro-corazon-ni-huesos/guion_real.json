@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: NOAA Ocean Exploration (dominio público)",
+ "escenas": [
+  {
+   "texto": "¿Cómo vive un animal *sin cerebro*, sin corazón y sin huesos?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/11/dive07-jellyfish-1280x720-1.mp4",
+    "desde": 2
+   }
+  },
+  {
+   "texto": "Así vive la *medusa*: más del 95 % de su cuerpo es agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/11/dive03-jellyfish-1280x720-1.mp4",
+    "desde": 3
+   }
+  },
+  {
+   "texto": "En lugar de cerebro tiene una red de *nervios* repartida por todo el cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive07-bigjelly-1280x720-1.mp4",
+    "desde": 3
+   }
+  },
+  {
+   "texto": "Y no necesita corazón: se mueve *contrayendo* su campana y el agua le lleva el oxígeno.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/11/dive07-jellyfish-1280x720-1.mp4",
+    "desde": 10
+   }
+  },
+  {
+   "texto": "Existen desde hace más de *500 millones de años*: son más antiguas que los dinosaurios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/11/dive03-jellyfish-1280x720-1.mp4",
+    "desde": 10
+   }
+  },
+  {
+   "texto": "¿Qué otro animal te parece *imposible*? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive07-bigjelly-1280x720-1.mp4",
+    "desde": 10
+   }
+  }
+ ]
+}

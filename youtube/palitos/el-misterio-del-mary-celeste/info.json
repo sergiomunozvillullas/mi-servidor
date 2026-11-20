@@ -1,0 +1,20 @@
+{
+ "carpeta": "misterio",
+ "tema": "el misterio del mary celeste",
+ "titulo": "El barco que apareció SIN NADIE a bordo 👻",
+ "miniatura": "BARCO *SIN NADIE*",
+ "hashtags": [
+  "#misterio",
+  "#maryceleste",
+  "#historia",
+  "#casosinresolver"
+ ],
+ "estilo": "cine",
+ "prueba": "",
+ "descripcion": "En diciembre de 1872 el Dei Gratia encontró a la deriva el bergantín Mary Celeste con la carga intacta y sin sus diez ocupantes. Nunca se supo con certeza qué ocurrió. Imágenes reales de Mixkit (licencia gratuita): son planos de ambientación, no del barco.",
+ "fuentes": [
+  "Encyclopaedia Britannica – Mary Celeste https://www.britannica.com/topic/Mary-Celeste",
+  "Smithsonian Magazine – The Mary Celeste https://www.smithsonianmag.com/history/the-mysterious-case-of-the-mary-celeste-180953421/"
+ ],
+ "ambiente_forzado": "misterio"
+}

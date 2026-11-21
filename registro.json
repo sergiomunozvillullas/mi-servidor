@@ -1067,5 +1067,39 @@
   "tipo": "borrado",
   "texto": "MP4 de «1120-18-gta-vi-cifras-primeros-dias» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1120-18-gta-vi-cifras-primeros-dias"
+ },
+ {
+  "t": "2026-11-21T21:51:13+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Un carguero ruso arde en el Báltico tras, Irán ataca tres petroleros y desvela una, México detiene a 'El Chapo Isidro', fugi, GTA VI bate récord histórico: 3.790 mill)"
+ },
+ {
+  "t": "2026-11-21T21:51:16+00:00",
+  "tipo": "programado",
+  "texto": "«Más de un millón de personas protestan en Italia contra Meloni 🪧 #Shorts» subido y programado para el 21/11/2026 a las 23:03",
+  "ruta": "shorts/1121-02-huelga-general-protestas-italia-meloni",
+  "cuando": "2026-11-21T23:03:13.726227+01:00",
+  "url": "https://youtu.be/-KJU_nKsnzo"
+ },
+ {
+  "t": "2026-11-21T21:51:17+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1121-02-huelga-general-protestas-italia-meloni"
+ },
+ {
+  "t": "2026-11-21T21:51:17+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢» está despegando: +65 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+  "url": "https://youtu.be/xcx0XorlQpI"
+ },
+ {
+  "t": "2026-11-21T21:51:17+00:00",
+  "tipo": "alerta",
+  "texto": "«La Comisión Europea sufre un ciberataque con IA 🤖» está despegando: +33 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
+  "url": "https://youtu.be/LiOahpz9jo8"
  }
 ]

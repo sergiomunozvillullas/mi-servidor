@@ -271,9 +271,9 @@
    "fin": 25.08
   },
   {
-   "texto": "piensas,",
+   "texto": "pienso,",
    "inicio": 25.08,
-   "fin": 25.82
+   "fin": 26.56
   }
  ],
  [
@@ -300,13 +300,13 @@
    "fin": 28.34
   },
   {
-   "texto": "pa'",
+   "texto": "por",
    "inicio": 28.34,
-   "fin": 28.66
+   "fin": 28.85
   },
   {
-   "texto": "adentrar.",
-   "inicio": 28.78,
+   "texto": "dentro.",
+   "inicio": 28.85,
    "fin": 29.36
   }
  ],
@@ -383,13 +383,8 @@
  ],
  [
   {
-   "texto": "Y",
+   "texto": "Llenarte",
    "inicio": 36.62,
-   "fin": 37.82
-  },
-  {
-   "texto": "dejarte",
-   "inicio": 37.82,
    "fin": 38.28
   },
   {
@@ -401,28 +396,23 @@
    "texto": "armario",
    "inicio": 38.48,
    "fin": 39.04
-  }
- ],
- [
+  },
   {
    "texto": "de",
    "inicio": 39.04,
    "fin": 39.28
   },
   {
-   "texto": "Luz",
+   "texto": "louis",
    "inicio": 39.28,
-   "fin": 39.64
-  },
+   "fin": 39.68
+  }
+ ],
+ [
   {
-   "texto": "y",
-   "inicio": 39.64,
-   "fin": 39.82
-  },
-  {
-   "texto": "Betón",
-   "inicio": 39.82,
-   "fin": 40.36
+   "texto": "vuitton",
+   "inicio": 39.68,
+   "fin": 40.08
   }
  ]
 ]

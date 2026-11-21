@@ -1,0 +1,428 @@
+[
+ [
+  {
+   "texto": "Quería",
+   "inicio": 0.5,
+   "fin": 1.18
+  },
+  {
+   "texto": "darte",
+   "inicio": 1.18,
+   "fin": 1.54
+  },
+  {
+   "texto": "todo",
+   "inicio": 1.54,
+   "fin": 1.9
+  },
+  {
+   "texto": "lo",
+   "inicio": 1.9,
+   "fin": 2.26
+  },
+  {
+   "texto": "que",
+   "inicio": 2.26,
+   "fin": 2.44
+  },
+  {
+   "texto": "no",
+   "inicio": 2.44,
+   "fin": 2.76
+  },
+  {
+   "texto": "tuve,",
+   "inicio": 2.76,
+   "fin": 3.86
+  }
+ ],
+ [
+  {
+   "texto": "comprarte",
+   "inicio": 4.08,
+   "fin": 4.84
+  },
+  {
+   "texto": "una",
+   "inicio": 4.84,
+   "fin": 5.2
+  },
+  {
+   "texto": "estrella",
+   "inicio": 5.2,
+   "fin": 5.72
+  },
+  {
+   "texto": "y",
+   "inicio": 5.72,
+   "fin": 5.88
+  },
+  {
+   "texto": "llevarte",
+   "inicio": 5.88,
+   "fin": 6.3
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 6.3,
+   "fin": 6.52
+  },
+  {
+   "texto": "las",
+   "inicio": 6.52,
+   "fin": 6.76
+  },
+  {
+   "texto": "nubes,",
+   "inicio": 6.76,
+   "fin": 7.64
+  },
+  {
+   "texto": "llenarte",
+   "inicio": 7.76,
+   "fin": 8.46
+  },
+  {
+   "texto": "de",
+   "inicio": 8.46,
+   "fin": 8.64
+  },
+  {
+   "texto": "besos,",
+   "inicio": 8.64,
+   "fin": 9.02
+  }
+ ],
+ [
+  {
+   "texto": "baby,",
+   "inicio": 9.08,
+   "fin": 9.38
+  },
+  {
+   "texto": "cuando",
+   "inicio": 9.46,
+   "fin": 9.8
+  },
+  {
+   "texto": "tengas",
+   "inicio": 9.8,
+   "fin": 10.32
+  },
+  {
+   "texto": "dudas.",
+   "inicio": 10.32,
+   "fin": 11.34
+  }
+ ],
+ [
+  {
+   "texto": "Ser",
+   "inicio": 11.58,
+   "fin": 11.84
+  },
+  {
+   "texto": "quien",
+   "inicio": 11.84,
+   "fin": 12.04
+  },
+  {
+   "texto": "te",
+   "inicio": 12.04,
+   "fin": 12.2
+  },
+  {
+   "texto": "abraza",
+   "inicio": 12.2,
+   "fin": 12.66
+  },
+  {
+   "texto": "cuando",
+   "inicio": 12.66,
+   "fin": 13.04
+  }
+ ],
+ [
+  {
+   "texto": "el",
+   "inicio": 13.04,
+   "fin": 13.26
+  },
+  {
+   "texto": "mundo",
+   "inicio": 13.26,
+   "fin": 13.48
+  },
+  {
+   "texto": "se",
+   "inicio": 13.48,
+   "fin": 13.72
+  },
+  {
+   "texto": "nos",
+   "inicio": 13.72,
+   "fin": 13.92
+  },
+  {
+   "texto": "derrumba,",
+   "inicio": 13.92,
+   "fin": 14.78
+  }
+ ],
+ [
+  {
+   "texto": "tomando",
+   "inicio": 15.22,
+   "fin": 15.88
+  },
+  {
+   "texto": "drogas",
+   "inicio": 15.88,
+   "fin": 16.36
+  },
+  {
+   "texto": "pa'",
+   "inicio": 16.36,
+   "fin": 16.58
+  }
+ ],
+ [
+  {
+   "texto": "olvidar",
+   "inicio": 16.76,
+   "fin": 17.22
+  },
+  {
+   "texto": "este",
+   "inicio": 17.22,
+   "fin": 17.54
+  },
+  {
+   "texto": "dolor,",
+   "inicio": 17.54,
+   "fin": 18.2
+  }
+ ],
+ [
+  {
+   "texto": "pero",
+   "inicio": 18.82,
+   "fin": 19.56
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 19.56,
+   "fin": 20.02
+  },
+  {
+   "texto": "me",
+   "inicio": 20.02,
+   "fin": 20.5
+  },
+  {
+   "texto": "quita",
+   "inicio": 20.5,
+   "fin": 20.96
+  },
+  {
+   "texto": "tu",
+   "inicio": 20.96,
+   "fin": 21.28
+  },
+  {
+   "texto": "olor.",
+   "inicio": 21.28,
+   "fin": 22.08
+  }
+ ],
+ [
+  {
+   "texto": "Esas",
+   "inicio": 22.88,
+   "fin": 23.42
+  },
+  {
+   "texto": "perras",
+   "inicio": 23.42,
+   "fin": 23.82
+  },
+  {
+   "texto": "son",
+   "inicio": 23.82,
+   "fin": 24.1
+  },
+  {
+   "texto": "buenas",
+   "inicio": 24.1,
+   "fin": 24.36
+  }
+ ],
+ [
+  {
+   "texto": "cuando",
+   "inicio": 24.36,
+   "fin": 24.8
+  },
+  {
+   "texto": "te",
+   "inicio": 24.8,
+   "fin": 25.08
+  },
+  {
+   "texto": "piensas,",
+   "inicio": 25.08,
+   "fin": 25.82
+  }
+ ],
+ [
+  {
+   "texto": "pero",
+   "inicio": 26.56,
+   "fin": 26.94
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 26.94,
+   "fin": 27.6
+  },
+  {
+   "texto": "me",
+   "inicio": 27.6,
+   "fin": 28.02
+  }
+ ],
+ [
+  {
+   "texto": "llena",
+   "inicio": 28.02,
+   "fin": 28.34
+  },
+  {
+   "texto": "pa'",
+   "inicio": 28.34,
+   "fin": 28.66
+  },
+  {
+   "texto": "adentrar.",
+   "inicio": 28.78,
+   "fin": 29.36
+  }
+ ],
+ [
+  {
+   "texto": "Quería",
+   "inicio": 29.36,
+   "fin": 30.56
+  },
+  {
+   "texto": "llevarte",
+   "inicio": 30.56,
+   "fin": 31.12
+  },
+  {
+   "texto": "a",
+   "inicio": 31.12,
+   "fin": 31.5
+  },
+  {
+   "texto": "París",
+   "inicio": 31.5,
+   "fin": 31.96
+  },
+  {
+   "texto": "o",
+   "inicio": 31.96,
+   "fin": 32.12
+  },
+  {
+   "texto": "a",
+   "inicio": 32.12,
+   "fin": 32.38
+  },
+  {
+   "texto": "Japón",
+   "inicio": 32.38,
+   "fin": 33.56
+  }
+ ],
+ [
+  {
+   "texto": "Comprarte",
+   "inicio": 33.56,
+   "fin": 34.6
+  },
+  {
+   "texto": "mil",
+   "inicio": 34.6,
+   "fin": 34.84
+  },
+  {
+   "texto": "flores",
+   "inicio": 34.84,
+   "fin": 35.26
+  }
+ ],
+ [
+  {
+   "texto": "sin",
+   "inicio": 35.26,
+   "fin": 35.58
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 35.58,
+   "fin": 36.02
+  },
+  {
+   "texto": "razón",
+   "inicio": 36.02,
+   "fin": 36.62
+  }
+ ],
+ [
+  {
+   "texto": "Y",
+   "inicio": 36.62,
+   "fin": 37.82
+  },
+  {
+   "texto": "dejarte",
+   "inicio": 37.82,
+   "fin": 38.28
+  },
+  {
+   "texto": "el",
+   "inicio": 38.28,
+   "fin": 38.48
+  },
+  {
+   "texto": "armario",
+   "inicio": 38.48,
+   "fin": 39.04
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 39.04,
+   "fin": 39.28
+  },
+  {
+   "texto": "Luz",
+   "inicio": 39.28,
+   "fin": 39.64
+  },
+  {
+   "texto": "y",
+   "inicio": 39.64,
+   "fin": 39.82
+  },
+  {
+   "texto": "Betón",
+   "inicio": 39.82,
+   "fin": 40.36
+  }
+ ]
+]

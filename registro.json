@@ -838,5 +838,234 @@
   "tipo": "borrado",
   "texto": "MP4 de «1120-08-bukele-inscribe-tercer-mandato» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1120-08-bukele-inscribe-tercer-mandato"
+ },
+ {
+  "t": "2026-11-21T12:50:19+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (🌍 Bloqueo total en la COP31 por los comb, 🤖 La ONU concluye sin prohibir los 'robo, 💶 La UE plantea recortar su presupuesto , 🎓 Europa aprueba 5.300 millones para el )"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-08-bukele-inscribe-tercer-mandato",
+  "url": "https://youtu.be/CzTMeSpdzkA"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-08-voyager-1-un-dia-luz",
+  "url": "https://youtu.be/ZcWpw8qmI7s"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-08-debate-deportaciones-ruanda-espana",
+  "url": "https://youtu.be/973uMdl8Vko"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-17-misiles-rusos-impactan-polonia-alerta-otan",
+  "url": "https://youtu.be/1F0dJpE1NVw"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-18-clave-polonia-impacto-misiles-frontera-otan",
+  "url": "https://youtu.be/h2CCjqSP_Vk"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-18-reino-unido-ue-acuerdo-movilidad-brexit",
+  "url": "https://youtu.be/oE8Lzpf35vY"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-18-sonda-bepicolombo-llega-orbita-mercurio",
+  "url": "https://youtu.be/QGemcKhRobw"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia",
+  "url": "https://youtu.be/HcnxPhHypRk"
+ },
+ {
+  "t": "2026-11-21T12:50:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1120-18-gta-vi-cifras-primeros-dias",
+  "url": "https://youtu.be/zMjtbmgzpVo"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Las curiosas reglas del cara a cara entre Sánchez y Feijóo 📺» está despegando: +54 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas",
+  "url": "https://youtu.be/ajOMtkoaIMI"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢» está despegando: +261 vistas en la última hora (×19 su media)",
+  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
+  "url": "https://youtu.be/xcx0XorlQpI"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«La Comisión Europea sufre un ciberataque con IA 🤖» está despegando: +148 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
+  "url": "https://youtu.be/LiOahpz9jo8"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Anthropic logra la mayor salida a bolsa de la historia 📈» está despegando: +154 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
+  "url": "https://youtu.be/VSZIFP9YuEA"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Sánchez y Feijóo se enfrentan en el cara a cara del 29-N» está despegando: +90 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n",
+  "url": "https://youtu.be/3MeFCsfOvIU"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Condenados cuatro hombres por abusos a una mujer drogada en Reino Unid» está despegando: +603 vistas en la última hora (×24 su media)",
+  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido",
+  "url": "https://youtu.be/HngDVrhcQFQ"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia bombardea Kiev y daña tres puentes clave 💥» está despegando: +161 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1120-08-rusia-bombardea-kiev-puentes",
+  "url": "https://youtu.be/IZk8VexhVSQ"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Bukele inscribe su candidatura para un tercer mandato 🗳️» está despegando: +1056 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-08-bukele-inscribe-tercer-mandato",
+  "url": "https://youtu.be/CzTMeSpdzkA"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«La Voyager 1 supera un día luz de distancia de la Tierra 🚀» está despegando: +383 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-08-voyager-1-un-dia-luz",
+  "url": "https://youtu.be/ZcWpw8qmI7s"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Debate en España por los centros de deportación en Ruanda ✈️» está despegando: +331 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-08-debate-deportaciones-ruanda-espana",
+  "url": "https://youtu.be/973uMdl8Vko"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Dos misiles rusos caen en Polonia 🚨» está despegando: +417 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-17-misiles-rusos-impactan-polonia-alerta-otan",
+  "url": "https://youtu.be/1F0dJpE1NVw"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Qué significa la caída de misiles en Polonia 🌐» está despegando: +947 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-18-clave-polonia-impacto-misiles-frontera-otan",
+  "url": "https://youtu.be/h2CCjqSP_Vk"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«El Reino Unido y la UE resetean sus relaciones 🤝» está despegando: +90 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-18-reino-unido-ue-acuerdo-movilidad-brexit",
+  "url": "https://youtu.be/oE8Lzpf35vY"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«La misión BepiColombo llega a Mercurio 🚀» está despegando: +244 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-18-sonda-bepicolombo-llega-orbita-mercurio",
+  "url": "https://youtu.be/QGemcKhRobw"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«El Ibex 35 pierde los 19.000 puntos 📉» está despegando: +47 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia",
+  "url": "https://youtu.be/HcnxPhHypRk"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "alerta",
+  "texto": "«GTA VI: cuántas copias se estiman el primer día 🎮» está despegando: +940 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1120-18-gta-vi-cifras-primeros-dias",
+  "url": "https://youtu.be/zMjtbmgzpVo"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-08-voyager-1-un-dia-luz» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-08-voyager-1-un-dia-luz"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-08-debate-deportaciones-ruanda-espana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-08-debate-deportaciones-ruanda-espana"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-17-misiles-rusos-impactan-polonia-alerta-otan» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-17-misiles-rusos-impactan-polonia-alerta-otan"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-18-clave-polonia-impacto-misiles-frontera-otan» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-18-clave-polonia-impacto-misiles-frontera-otan"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-18-reino-unido-ue-acuerdo-movilidad-brexit» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-18-reino-unido-ue-acuerdo-movilidad-brexit"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-18-sonda-bepicolombo-llega-orbita-mercurio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-18-sonda-bepicolombo-llega-orbita-mercurio"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-18-ibex-35-pierde-19000-caida-ia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia"
+ },
+ {
+  "t": "2026-11-21T12:50:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1120-18-gta-vi-cifras-primeros-dias» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1120-18-gta-vi-cifras-primeros-dias"
  }
 ]

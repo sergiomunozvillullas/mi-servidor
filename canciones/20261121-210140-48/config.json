@@ -1,7 +1,7 @@
 {
  "archivo": "48.wav",
  "titulo": "48",
- "letra": "",
+ "letra": "Quería darte todo lo que no tuve,\ncomprarte una estrella y llevarte\na las nubes, llenarte de besos,\nbaby, cuando tengas dudas.\nSer quien te abraza cuando\nel mundo se nos derrumba,\ntomando drogas pa'\nolvidar este dolor,\npero ninguna me quita tu olor.\nEsas perras son buenas\ncuando te pienso,\npero ninguna me\nllena por dentro.\nQuería llevarte a París o a Japón\nComprarte mil flores\nsin ninguna razón\nLlenarte el armario de louis vuitton",
  "descripcion": "",
  "hashtags": "#musica #cantante #nuevamusica #parati #fyp",
  "inicio": 0.0,
@@ -16,10 +16,11 @@
  "idioma": "es",
  "modelo": "large-v3",
  "separar_voz": true,
- "solo_letra": true,
+ "solo_letra": false,
  "publicar": false,
  "modo": "borrador",
  "privacidad": "PUBLIC_TO_EVERYONE",
- "clave_progreso": "sm1Ur3vJ7fJRaudm3Mv3uH7h",
- "url_progreso": "https://mi-servidor-clba.onrender.com/videoclip/progreso/20261121-210140-48"
+ "clave_progreso": "jUYXluYUHCcxMX9PuTXf-WGO",
+ "url_progreso": "https://mi-servidor-clba.onrender.com/videoclip/progreso/20261121-210140-48",
+ "reusar_letra": true
 }

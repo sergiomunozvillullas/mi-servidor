@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales de Mixkit (licencia gratuita): no son del juego ni de Rockstar Games.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "¿Con amigos?",
+ "escenas": [
+  {
+   "texto": "¿Puedes jugar *GTA seis* con tus amigos?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34559/34559-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La historia es para *un solo jugador*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44557/44557-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No hay modo cooperativo en la campaña, según los medios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44687/44687-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Vice City de noche, *tú solo* con Jason y Lucía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Te hubiera gustado cooperativo? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

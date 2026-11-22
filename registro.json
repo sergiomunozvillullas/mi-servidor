@@ -1522,5 +1522,19 @@
   "tipo": "borrado",
   "texto": "MP4 de «1121-13-gta-vi-opiniones-criticos-jugadores» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1121-13-gta-vi-opiniones-criticos-jugadores"
+ },
+ {
+  "t": "2026-11-22T22:10:50+00:00",
+  "tipo": "programado",
+  "texto": "«Un carguero ruso arde en el Báltico tras ser atacado con drones 🚢 #Shorts» subido y programado para el 22/11/2026 a las 23:22",
+  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones",
+  "cuando": "2026-11-22T23:22:48.363304+01:00",
+  "url": "https://youtu.be/htTRU45Aq3g"
+ },
+ {
+  "t": "2026-11-22T22:10:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones"
  }
 ]

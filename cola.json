@@ -238,6 +238,30 @@
    "fecha": "2026-11-22",
    "hora": "00:06",
    "ahora": true
+  },
+  {
+   "ruta": "shorts/1122-07-espana-prorroga-impuesto-banca-vivienda-2027",
+   "fecha": "2026-11-22",
+   "hora": "08:02",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue",
+   "fecha": "2026-11-22",
+   "hora": "08:22",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas",
+   "fecha": "2026-11-22",
+   "hora": "08:42",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei",
+   "fecha": "2026-11-22",
+   "hora": "09:02",
+   "ahora": true
   }
  ]
 }

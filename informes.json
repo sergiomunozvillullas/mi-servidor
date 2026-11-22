@@ -96,5 +96,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-22",
+  "hora": "07:47",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Más de un millón de personas protestan en Italia» (85 vistas/h).",
+  "funciona": [
+   "«Más de un millón de personas protestan en Italia»: 85 vistas/h",
+   "«Bukele inscribe su candidatura para un tercer ma»: 37 vistas/h"
+  ],
+  "ganchos": [
+   "«¿¡Caminar o Morir Sin Descanso!? ¡Una Carrera Brutal Hasta Q» (2.6 M)",
+   "«¿Qué pasaría si Perú 🇵🇪 desapareciera del mapa? 🗺️😱» (2.3 M)"
+  ],
+  "mejorar": [
+   "«Tanques de Israel cruzan la línea de alto el fue» va flojo (1.5 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (39.8 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 7 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

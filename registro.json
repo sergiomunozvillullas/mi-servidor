@@ -1536,5 +1536,65 @@
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
   "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones"
+ },
+ {
+  "t": "2026-11-23T01:05:10+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ataque con drones hunde un buque ruso en, Por qué el ataque en Libia cambia la gue, Apagones masivos en Ucrania tras ataques, Caos aéreo en EE. UU. por un fallo infor, Fuerte rebote en Wall Street tras el des)"
+ },
+ {
+  "t": "2026-11-23T01:05:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones",
+  "url": "https://youtu.be/htTRU45Aq3g"
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El Ibex 35 pierde los 19.000 puntos 📉» está despegando: +45 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia",
+  "url": "https://youtu.be/HcnxPhHypRk"
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "alerta",
+  "texto": "«Bolsonaro es hospitalizado de urgencia en Brasilia 🏥» está despegando: +61 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal",
+  "url": "https://youtu.be/tbyHRNXn3hg"
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "alerta",
+  "texto": "«Irak entra en el feudo de Kataib Hezbolá tras 12 años 🇮🇶» está despegando: +112 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola",
+  "url": "https://youtu.be/y6MpzaUPYgY"
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "alerta",
+  "texto": "«🌍 Bloqueo total en la COP31 por los combustibles fósiles» está despegando: +85 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles",
+  "url": "https://youtu.be/kh4Pjtz_xC8"
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "alerta",
+  "texto": "«🤖 La ONU concluye sin prohibir los 'robots asesinos' de IA» está despegando: +40 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia",
+  "url": "https://youtu.be/RmiW9lChOMQ"
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-11-23T01:05:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1121-22-carguero-ruso-en-llamas-baltico-drones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones"
  }
 ]

@@ -291,6 +291,36 @@
    "ruta": "largos/1122-23-resumen-resumen-semana-22-noviembre-2026",
    "fecha": "2026-11-22",
    "hora": "20:00"
+  },
+  {
+   "ruta": "shorts/1123-01-buque-ruso-hundido-libia-dron",
+   "fecha": "2026-11-23",
+   "hora": "02:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1123-01-clave-ataque-buque-ruso-libia",
+   "fecha": "2026-11-23",
+   "hora": "02:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1123-01-rusia-destruye-red-electrica-ucrania",
+   "fecha": "2026-11-23",
+   "hora": "03:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1123-02-fallo-informatico-retrasa-mil-vuelos-eeuu",
+   "fecha": "2026-11-23",
+   "hora": "03:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1123-02-wall-street-rebota-tras-caida-tecnologica",
+   "fecha": "2026-11-23",
+   "hora": "03:40",
+   "ahora": true
   }
  ]
 }

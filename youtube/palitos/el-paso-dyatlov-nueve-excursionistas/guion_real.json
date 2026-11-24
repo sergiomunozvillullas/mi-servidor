@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Imágenes ilustrativas, no del suceso.",
+ "cine": true,
+ "titulo": "Dyatlov",
+ "escenas": [
+  {
+   "texto": "Febrero de *1959*. Nueve excursionistas, los Urales rusos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31612/31612-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Montan la tienda en una ladera. Esa noche, *algo* los hace huir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34870/34870-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La tienda apareció *rasgada desde dentro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15814/15814-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Algunos huyeron *casi sin ropa*, con más de veinte grados bajo cero.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31627/31627-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Durante décadas: yetis, armas secretas, *mil teorías*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2616/2616-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En 2021, un estudio suizo apunta a un *alud de nieve* en la ladera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4423/4423-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Resuelto del todo? *No hay consenso*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2475/2475-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "pelicula"
+}

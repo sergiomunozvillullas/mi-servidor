@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Abejas",
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si *desaparecen* las abejas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4777/4777-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No nos moriríamos de hambre de un día para otro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero tres de cada cuatro cultivos principales dependen *un poco* de los polinizadores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14769/14769-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Almendras, manzanas, café o cacao darían mucho *menos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1879/1879-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y no solo la abeja de la miel: hay unas *20.000 especies* de abejas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6739/6739-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Sin ellas, la comida sería más *cara* y más *pobre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25173/25173-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué fruta echarías más de menos? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7057/7057-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

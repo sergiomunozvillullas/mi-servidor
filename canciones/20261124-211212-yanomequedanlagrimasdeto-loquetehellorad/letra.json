@@ -1,0 +1,193 @@
+[
+ [
+  {
+   "texto": "Ya",
+   "inicio": 11.0,
+   "fin": 11.18
+  },
+  {
+   "texto": "no",
+   "inicio": 11.18,
+   "fin": 11.4
+  },
+  {
+   "texto": "me",
+   "inicio": 11.4,
+   "fin": 11.56
+  },
+  {
+   "texto": "quedan",
+   "inicio": 11.56,
+   "fin": 12.06
+  },
+  {
+   "texto": "lágrimas",
+   "inicio": 12.06,
+   "fin": 12.64
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 12.64,
+   "fin": 12.88
+  },
+  {
+   "texto": "todo",
+   "inicio": 12.88,
+   "fin": 13.14
+  },
+  {
+   "texto": "lo",
+   "inicio": 13.14,
+   "fin": 13.44
+  },
+  {
+   "texto": "que",
+   "inicio": 13.44,
+   "fin": 13.64
+  },
+  {
+   "texto": "te",
+   "inicio": 13.64,
+   "fin": 13.8
+  },
+  {
+   "texto": "he",
+   "inicio": 13.8,
+   "fin": 13.96
+  },
+  {
+   "texto": "llorado,",
+   "inicio": 13.96,
+   "fin": 14.9
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 15.92,
+   "fin": 16.02
+  },
+  {
+   "texto": "preguntas",
+   "inicio": 16.02,
+   "fin": 16.64
+  },
+  {
+   "texto": "qué",
+   "inicio": 16.64,
+   "fin": 16.88
+  },
+  {
+   "texto": "me",
+   "inicio": 16.88,
+   "fin": 17.04
+  },
+  {
+   "texto": "pasa",
+   "inicio": 17.04,
+   "fin": 17.42
+  }
+ ],
+ [
+  {
+   "texto": "pero",
+   "inicio": 17.42,
+   "fin": 17.78
+  },
+  {
+   "texto": "sabes",
+   "inicio": 17.78,
+   "fin": 18.24
+  },
+  {
+   "texto": "lo",
+   "inicio": 18.24,
+   "fin": 18.5
+  },
+  {
+   "texto": "que",
+   "inicio": 18.5,
+   "fin": 18.68
+  },
+  {
+   "texto": "ha",
+   "inicio": 18.68,
+   "fin": 18.8
+  },
+  {
+   "texto": "pasado.",
+   "inicio": 18.8,
+   "fin": 19.38
+  }
+ ],
+ [
+  {
+   "texto": "Yo",
+   "inicio": 20.16,
+   "fin": 20.62
+  },
+  {
+   "texto": "no",
+   "inicio": 20.62,
+   "fin": 21.1
+  },
+  {
+   "texto": "quería",
+   "inicio": 21.1,
+   "fin": 21.58
+  },
+  {
+   "texto": "enterarme,",
+   "inicio": 21.58,
+   "fin": 22.44
+  }
+ ],
+ [
+  {
+   "texto": "prefería",
+   "inicio": 22.64,
+   "fin": 23.42
+  },
+  {
+   "texto": "confiar,",
+   "inicio": 23.42,
+   "fin": 24.52
+  }
+ ],
+ [
+  {
+   "texto": "pero",
+   "inicio": 25.06,
+   "fin": 25.98
+  },
+  {
+   "texto": "cinco",
+   "inicio": 25.98,
+   "fin": 26.4
+  },
+  {
+   "texto": "mensajes",
+   "inicio": 26.4,
+   "fin": 27.32
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 27.32,
+   "fin": 27.7
+  },
+  {
+   "texto": "hicieron",
+   "inicio": 27.7,
+   "fin": 28.34
+  },
+  {
+   "texto": "dudar.",
+   "inicio": 28.34,
+   "fin": 29.28
+  }
+ ]
+]

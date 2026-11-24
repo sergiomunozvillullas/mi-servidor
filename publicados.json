@@ -452,7 +452,8 @@
   "subido": "2026-11-23T14:32:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
  },
  {
   "ruta": "shorts/1121-22-gta-6-record-ventas-lanzamiento-historico",
@@ -475,7 +476,8 @@
   "subido": "2026-11-23T14:32:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
  },
  {
   "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue",
@@ -486,7 +488,8 @@
   "subido": "2026-11-23T14:32:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
  },
  {
   "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas",
@@ -497,7 +500,8 @@
   "subido": "2026-11-23T14:32:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
  },
  {
   "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei",
@@ -508,7 +512,8 @@
   "subido": "2026-11-23T14:32:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
  },
  {
   "ruta": "shorts/1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un",
@@ -519,7 +524,8 @@
   "subido": "2026-11-23T14:32:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
  },
  {
   "ruta": "shorts/1122-17-marc-marquez-decimo-titulo-mundial-motogp",
@@ -528,6 +534,18 @@
   "url": "https://youtu.be/V9uu4Ki4c4g",
   "publicar_local": "2026-11-23T15:44:15.080139+01:00",
   "subido": "2026-11-23T14:32:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-24T03:10:16+00:00"
+ },
+ {
+  "ruta": "shorts/1122-17-choque-gobierno-ayuso-instrucciones-profesorado-madr",
+  "franja": "fijo",
+  "youtube": "D3K-tPGJqZw",
+  "url": "https://youtu.be/D3K-tPGJqZw",
+  "publicar_local": "2026-11-24T04:22:16.094264+01:00",
+  "subido": "2026-11-24T03:10:16+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

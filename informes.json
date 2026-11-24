@@ -150,5 +150,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-24",
+  "hora": "04:10",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Un carguero ruso arde en el Báltico tras ser ata» (41 vistas/h).",
+  "funciona": [
+   "«Un carguero ruso arde en el Báltico tras ser ata»: 41 vistas/h",
+   "«Ucrania impulsa su industria militar en la UE 🇪🇺»: 32 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Cómo escapar del pájaro asesino y la mujer cortada?» (4.0 M)",
+   "«¿Hongos zombi y árboles con ojos? ¿Te acercarías?» (2.2 M)"
+  ],
+  "mejorar": [
+   "«GTA VI bate récord histórico: 3.790 millones en » va flojo (0.4 vistas/h): gancho más directo",
+   "Retención baja en «GTA VI: qué opinan los críticos y los jugadores » (34.8 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 3 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

@@ -14,7 +14,7 @@ encolas. Detalles y ejemplos (solo si los necesitas): `PRODUCTOR_detalles.md`.
 
 ## Pasos
 1. `python youtube/tanda.py plan` → franjas que necesitan vídeo (y su **tema**), fijos, informe («hoy vamos a»),
-   lo que mejor va y temas ya hechos (no repetir). Produce lo que dice «TOTAL A PRODUCIR» (máx. 10); si es 0, acaba.
+   lo que mejor va y temas ya hechos (no repetir). Produce lo que dice «TOTAL A PRODUCIR» (máx. 20); si es 0, acaba.
 2. Por cada vídeo: comprueba el dato (2 fuentes fiables), escribe `palitos/<slug>/` + `info.json` con:
    `titulo` (≤70 caracteres, 1 emoji como mucho), `descripcion` (2-4 frases), `fuentes`, `carpeta`, `hashtags` (3-5),
    `miniatura` (2-5 palabras, `*palabra*` en amarillo), `serie`/`episodio` si es serie, y `prueba`: el punto de

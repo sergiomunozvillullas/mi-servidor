@@ -1,0 +1,424 @@
+[
+ [
+  {
+   "texto": "Y",
+   "inicio": 0.88,
+   "fin": 1.44
+  },
+  {
+   "texto": "estoy",
+   "inicio": 1.44,
+   "fin": 1.64
+  },
+  {
+   "texto": "cansado",
+   "inicio": 1.64,
+   "fin": 2.26
+  },
+  {
+   "texto": "de",
+   "inicio": 2.26,
+   "fin": 2.46
+  },
+  {
+   "texto": "pensar",
+   "inicio": 2.46,
+   "fin": 2.82
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 2.82,
+   "fin": 3.0
+  },
+  {
+   "texto": "mañana",
+   "inicio": 3.0,
+   "fin": 3.44
+  },
+  {
+   "texto": "será",
+   "inicio": 3.44,
+   "fin": 3.92
+  },
+  {
+   "texto": "distinto,",
+   "inicio": 3.92,
+   "fin": 4.44
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 4.5,
+   "fin": 4.58
+  },
+  {
+   "texto": "buscar",
+   "inicio": 4.58,
+   "fin": 4.92
+  },
+  {
+   "texto": "entre",
+   "inicio": 4.92,
+   "fin": 5.22
+  },
+  {
+   "texto": "tus",
+   "inicio": 5.22,
+   "fin": 5.5
+  },
+  {
+   "texto": "ojos",
+   "inicio": 5.5,
+   "fin": 5.82
+  }
+ ],
+ [
+  {
+   "texto": "algo",
+   "inicio": 5.82,
+   "fin": 6.14
+  },
+  {
+   "texto": "que",
+   "inicio": 6.14,
+   "fin": 6.42
+  },
+  {
+   "texto": "ya",
+   "inicio": 6.42,
+   "fin": 6.78
+  },
+  {
+   "texto": "no",
+   "inicio": 6.78,
+   "fin": 6.98
+  },
+  {
+   "texto": "distingue,",
+   "inicio": 6.98,
+   "fin": 7.44
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 7.5,
+   "fin": 7.64
+  },
+  {
+   "texto": "sentir",
+   "inicio": 7.64,
+   "fin": 7.86
+  },
+  {
+   "texto": "que",
+   "inicio": 7.86,
+   "fin": 8.06
+  },
+  {
+   "texto": "estamos",
+   "inicio": 8.06,
+   "fin": 8.38
+  },
+  {
+   "texto": "juntos",
+   "inicio": 8.38,
+   "fin": 8.76
+  }
+ ],
+ [
+  {
+   "texto": "pero",
+   "inicio": 8.76,
+   "fin": 9.18
+  },
+  {
+   "texto": "que",
+   "inicio": 9.18,
+   "fin": 9.4
+  },
+  {
+   "texto": "a",
+   "inicio": 9.4,
+   "fin": 9.52
+  },
+  {
+   "texto": "mí",
+   "inicio": 9.52,
+   "fin": 9.82
+  },
+  {
+   "texto": "no",
+   "inicio": 9.82,
+   "fin": 9.96
+  },
+  {
+   "texto": "has",
+   "inicio": 9.96,
+   "fin": 10.06
+  },
+  {
+   "texto": "perdido,",
+   "inicio": 10.06,
+   "fin": 10.4
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 10.46,
+   "fin": 10.58
+  },
+  {
+   "texto": "tenerte",
+   "inicio": 10.58,
+   "fin": 11.04
+  },
+  {
+   "texto": "aquí",
+   "inicio": 11.04,
+   "fin": 11.28
+  },
+  {
+   "texto": "en",
+   "inicio": 11.28,
+   "fin": 11.44
+  },
+  {
+   "texto": "mi",
+   "inicio": 11.44,
+   "fin": 11.48
+  },
+  {
+   "texto": "lado",
+   "inicio": 11.48,
+   "fin": 11.78
+  }
+ ],
+ [
+  {
+   "texto": "y",
+   "inicio": 11.78,
+   "fin": 11.94
+  },
+  {
+   "texto": "echar",
+   "inicio": 11.94,
+   "fin": 12.24
+  },
+  {
+   "texto": "de",
+   "inicio": 12.24,
+   "fin": 12.44
+  },
+  {
+   "texto": "manos",
+   "inicio": 12.44,
+   "fin": 12.96
+  },
+  {
+   "texto": "tu",
+   "inicio": 12.96,
+   "fin": 13.16
+  },
+  {
+   "texto": "cariño.",
+   "inicio": 13.16,
+   "fin": 13.86
+  }
+ ],
+ [
+  {
+   "texto": "He",
+   "inicio": 14.52,
+   "fin": 14.94
+  },
+  {
+   "texto": "intentado",
+   "inicio": 14.94,
+   "fin": 15.5
+  },
+  {
+   "texto": "comprenderte",
+   "inicio": 15.5,
+   "fin": 16.3
+  }
+ ],
+ [
+  {
+   "texto": "incluso",
+   "inicio": 16.3,
+   "fin": 16.58
+  },
+  {
+   "texto": "cuando",
+   "inicio": 16.58,
+   "fin": 17.04
+  },
+  {
+   "texto": "no",
+   "inicio": 17.04,
+   "fin": 17.28
+  },
+  {
+   "texto": "podía,",
+   "inicio": 17.28,
+   "fin": 17.7
+  }
+ ],
+ [
+  {
+   "texto": "es",
+   "inicio": 17.92,
+   "fin": 18.24
+  },
+  {
+   "texto": "conmigo",
+   "inicio": 18.24,
+   "fin": 18.76
+  },
+  {
+   "texto": "lo",
+   "inicio": 18.76,
+   "fin": 18.96
+  },
+  {
+   "texto": "que",
+   "inicio": 18.96,
+   "fin": 19.14
+  },
+  {
+   "texto": "siento",
+   "inicio": 19.14,
+   "fin": 19.46
+  },
+  {
+   "texto": "pa'",
+   "inicio": 19.46,
+   "fin": 19.74
+  }
+ ],
+ [
+  {
+   "texto": "no",
+   "inicio": 19.84,
+   "fin": 19.92
+  },
+  {
+   "texto": "arruinarte",
+   "inicio": 19.92,
+   "fin": 20.46
+  },
+  {
+   "texto": "el",
+   "inicio": 20.46,
+   "fin": 20.64
+  },
+  {
+   "texto": "tiempo,",
+   "inicio": 20.64,
+   "fin": 20.92
+  }
+ ],
+ [
+  {
+   "texto": "he",
+   "inicio": 21.1,
+   "fin": 21.28
+  },
+  {
+   "texto": "llorado",
+   "inicio": 21.28,
+   "fin": 21.64
+  },
+  {
+   "texto": "tantas",
+   "inicio": 21.64,
+   "fin": 22.18
+  },
+  {
+   "texto": "noches",
+   "inicio": 22.18,
+   "fin": 22.52
+  }
+ ],
+ [
+  {
+   "texto": "mientras",
+   "inicio": 22.52,
+   "fin": 22.84
+  },
+  {
+   "texto": "tú",
+   "inicio": 22.84,
+   "fin": 23.1
+  },
+  {
+   "texto": "no",
+   "inicio": 23.1,
+   "fin": 23.26
+  },
+  {
+   "texto": "sabías,",
+   "inicio": 23.26,
+   "fin": 23.86
+  }
+ ],
+ [
+  {
+   "texto": "y",
+   "inicio": 23.92,
+   "fin": 24.1
+  },
+  {
+   "texto": "todavía",
+   "inicio": 24.1,
+   "fin": 24.48
+  },
+  {
+   "texto": "me",
+   "inicio": 24.48,
+   "fin": 24.94
+  },
+  {
+   "texto": "pregunté",
+   "inicio": 24.94,
+   "fin": 25.34
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 25.34,
+   "fin": 25.62
+  },
+  {
+   "texto": "algún",
+   "inicio": 25.62,
+   "fin": 25.94
+  },
+  {
+   "texto": "día",
+   "inicio": 25.94,
+   "fin": 26.08
+  },
+  {
+   "texto": "fuiste",
+   "inicio": 26.08,
+   "fin": 26.44
+  },
+  {
+   "texto": "a",
+   "inicio": 26.44,
+   "fin": 26.66
+  },
+  {
+   "texto": "mí.",
+   "inicio": 26.66,
+   "fin": 26.78
+  }
+ ]
+]

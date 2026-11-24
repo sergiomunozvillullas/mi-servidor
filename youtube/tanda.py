@@ -70,7 +70,7 @@ def plan():
     en_rama = sh("git", "ls-tree", "--name-only", "origin/videos", "guiones/").stdout.split()
     hechos = sorted({p.name for p in PALITOS.iterdir() if p.is_dir() and not p.name.startswith("_")} | {x.split("/")[-1] for x in en_rama})
     print(f"\nTEMAS YA HECHOS ({len(hechos)}, no repetir): " + ", ".join(hechos))
-    print(f"\nTOTAL A PRODUCIR HOY: {faltan} vídeos (máx. 10). Hora límite {LIMITE}.")
+    print(f"\nTOTAL A PRODUCIR HOY: {faltan} vídeos (máx. 20). Hora límite {LIMITE}.")
 
 
 # ------------------------------------------------------------------ grabar

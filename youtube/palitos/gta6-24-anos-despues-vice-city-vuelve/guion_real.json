@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Vice City",
+ "escenas": [
+  {
+   "texto": "¿Sabías que *Vice City* ya existió en dos mil dos?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Salió en PlayStation 2 y contaba los años *ochenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pasaron *veinticuatro* años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y desde el diecinueve de noviembre, *vuelve*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Con Lucía y Jason, y neón por *todas* partes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44544/44544-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Cuál fue tu *primer* GTA? Te leo en los comentarios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27142/27142-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

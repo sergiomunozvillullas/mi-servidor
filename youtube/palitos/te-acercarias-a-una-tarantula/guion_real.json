@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Te acercarías?",
+ "escenas": [
+  {
+   "texto": "¿Te *acercarías* a esta criatura?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1488/1488-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es una tarántula. Tiene *ocho* patas y ocho ojos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1482/1482-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero casi nunca ataca a las *personas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1477/1477-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Su veneno suele ser parecido a una *picadura de abeja*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45639/45639-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Algunas viven más de *veinte* años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1488/1488-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Y tú? ¿Te *acercarías*? Dímelo en comentarios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1482/1482-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

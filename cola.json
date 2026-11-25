@@ -381,6 +381,36 @@
    "fecha": "2026-11-25",
    "hora": "03:23",
    "ahora": true
+  },
+  {
+   "ruta": "shorts/1125-15-eeuu-anuncia-nuevos-aranceles-globales",
+   "fecha": "2026-11-25",
+   "hora": "15:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1125-15-claves-nuevos-aranceles-eeuu",
+   "fecha": "2026-11-25",
+   "hora": "16:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1125-15-fracaso-y-atasco-climatico-en-cop31",
+   "fecha": "2026-11-25",
+   "hora": "16:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre",
+   "fecha": "2026-11-25",
+   "hora": "16:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1125-15-cnio-stanford-descubren-talon-aquiles-cancer",
+   "fecha": "2026-11-25",
+   "hora": "17:00",
+   "ahora": true
   }
  ]
 }

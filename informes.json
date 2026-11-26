@@ -204,5 +204,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-26",
+  "hora": "01:33",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Filtraciones calculan 700.000 bajas rusas en Ucr» (43 vistas/h).",
+  "funciona": [
+   "«Filtraciones calculan 700.000 bajas rusas en Ucr»: 43 vistas/h",
+   "«Rusia planea desplegar armas nucleares en el esp»: 31 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Cómo escapar del pájaro asesino y la mujer cortada?» (4.5 M)",
+   "«¿Cómo logró esta torre sobrevivir al desafío del terremoto? » (3.1 M)"
+  ],
+  "mejorar": [
+   "«GTA VI bate récord histórico: 3.790 millones en » va flojo (0.6 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 5 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

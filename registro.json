@@ -2684,5 +2684,205 @@
   "tipo": "borrado",
   "texto": "MP4 de «1124-04-mas-de-700000-bajas-rusas-ucrania» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1124-04-mas-de-700000-bajas-rusas-ucrania"
+ },
+ {
+  "t": "2026-11-26T00:33:12+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Jueces sugieren retirar cargos contra Ne, Rusia aprueba su mayor gasto militar des, Al menos 31 muertos en una autopista de , Argentina cita al número dos del Opus De)"
+ },
+ {
+  "t": "2026-11-26T00:33:15+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. veta a la firma Megaspeed por espionaje a Nvidia 💻 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/vY_slQISQ1Y"
+ },
+ {
+  "t": "2026-11-26T00:33:18+00:00",
+  "tipo": "programado",
+  "texto": "«Hombres armados toman rehenes en Cartagena 🚨 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-01-rehenes-cartagena-colombia",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/8z5LbVT-vV4"
+ },
+ {
+  "t": "2026-11-26T00:33:21+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque con drones en la capital de Arabia Saudí 🚀 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/CEov7-T4bsI"
+ },
+ {
+  "t": "2026-11-26T00:33:23+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los hutíes atacan la capital saudí? 🌍 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-01-contexto-ataque-huties-arabia-saudi",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/Fz017Rot9cA"
+ },
+ {
+  "t": "2026-11-26T00:33:26+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia advierte a Estonia de riesgo de guerra abierta ⚠️ #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/WzmlkKaKTUc"
+ },
+ {
+  "t": "2026-11-26T00:33:29+00:00",
+  "tipo": "programado",
+  "texto": "«Venezuela desvela una deuda de 237.000 millones 💵 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-01-venezuela-revela-deuda-237-mil-millones",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/Rp79-UGl72E"
+ },
+ {
+  "t": "2026-11-26T00:33:32+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. propone aranceles de hasta el 20% a la UE y China 📈 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-15-eeuu-anuncia-nuevos-aranceles-globales",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/8fmpyQ7pH_w"
+ },
+ {
+  "t": "2026-11-26T00:33:35+00:00",
+  "tipo": "programado",
+  "texto": "«Qué suponen los nuevos aranceles de EE. UU. 🌍 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-15-claves-nuevos-aranceles-eeuu",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/28IYdw1aCW8"
+ },
+ {
+  "t": "2026-11-26T00:33:38+00:00",
+  "tipo": "programado",
+  "texto": "«El papa León XIV califica de preocupante el fracaso de la COP31 🌿 #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-15-fracaso-y-atasco-climatico-en-cop31",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/dqwadusJiKY"
+ },
+ {
+  "t": "2026-11-26T00:33:40+00:00",
+  "tipo": "programado",
+  "texto": "«Puigdemont anuncia su regreso a Barcelona el 12 de diciembre 🏛️ #Shorts» subido y programado para el 26/11/2026 a las 01:45",
+  "ruta": "shorts/1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre",
+  "cuando": "2026-11-26T01:45:12.854316+01:00",
+  "url": "https://youtu.be/5Bcj46bhjlE"
+ },
+ {
+  "t": "2026-11-26T00:33:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia"
+ },
+ {
+  "t": "2026-11-26T00:33:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-01-rehenes-cartagena-colombia"
+ },
+ {
+  "t": "2026-11-26T00:33:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad"
+ },
+ {
+  "t": "2026-11-26T00:33:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-01-contexto-ataque-huties-arabia-saudi"
+ },
+ {
+  "t": "2026-11-26T00:33:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta"
+ },
+ {
+  "t": "2026-11-26T00:33:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-01-venezuela-revela-deuda-237-mil-millones"
+ },
+ {
+  "t": "2026-11-26T00:33:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-15-eeuu-anuncia-nuevos-aranceles-globales"
+ },
+ {
+  "t": "2026-11-26T00:33:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-15-claves-nuevos-aranceles-eeuu"
+ },
+ {
+  "t": "2026-11-26T00:33:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-15-fracaso-y-atasco-climatico-en-cop31"
+ },
+ {
+  "t": "2026-11-26T00:33:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque con drones hunde un buque ruso en Libia 🚢» está despegando: +273 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1123-01-buque-ruso-hundido-libia-dron",
+  "url": "https://youtu.be/O5KQZ3gSx58"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué el ataque en Libia cambia la guerra 🌍» está despegando: +102 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1123-01-clave-ataque-buque-ruso-libia",
+  "url": "https://youtu.be/YOJVs3TfEgQ"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Apagones masivos en Ucrania tras ataques rusos ⚡» está despegando: +76 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1123-01-rusia-destruye-red-electrica-ucrania",
+  "url": "https://youtu.be/vA_Bg6J49wk"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Caos aéreo en EE. UU. por un fallo informático ✈️» está despegando: +54 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1123-02-fallo-informatico-retrasa-mil-vuelos-eeuu",
+  "url": "https://youtu.be/pbZsggK6fUE"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Tenso debate a ocho de cara a las elecciones del 29N 🇪🇸» está despegando: +27 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1124-04-debate-electoral-a-ocho-elecciones-29n",
+  "url": "https://youtu.be/qVBJ1TYUsk4"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Filtraciones calculan 700.000 bajas rusas en Ucrania 🪖» está despegando: +178 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1124-04-mas-de-700000-bajas-rusas-ucrania",
+  "url": "https://youtu.be/PNjh3ut9H3c"
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-11-26T00:33:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia"
  }
 ]

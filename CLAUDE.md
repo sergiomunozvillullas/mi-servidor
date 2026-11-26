@@ -32,5 +32,6 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - `youtube/noticias.py` + `.github/workflows/noticias.yml` (cada 4 h): Google Noticias (RSS) → importancia por nº de medios →
   Gemini gratis (secreto `GOOGLE_AI_KEY`, se activa desde la web) elige 4 (5-6 si hay bombazo) y escribe → Mixkit + `realista.py`
   → `subir.py` (fijos con `"ahora": true`). Datos en la rama `noticias`; llave `YT2_REFRESH_TOKEN`; identidad en `youtube/canal2/`.
+- Cada tanda también 1 largo horizontal 2-5 min («Últimas 4 horas»; +1 «A fondo» si hay bombazo). Noticias sin subir >8 h se descartan.
 - Domingos 17:37: resumen de la semana (`noticias.py --semanal`, largo horizontal 2-5 min) para las 20:00.
 - Web Studio con selector de canal (`?canal=2`) y un cuadrado por canal abajo. No gasta plan de Claude.

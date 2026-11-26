@@ -243,14 +243,28 @@ def extra_gta(rama):
     return (n, lista[n]) if n < len(lista) else None
 
 
-def encolar(rama, slugs, carpeta="shorts", hora_fija=None):
+def encolar(rama, slugs, carpeta="shorts", hora_fija=None, desde_min=15):
     cola_f = rama / "cola.json"
     cola = json.loads(cola_f.read_text(encoding="utf-8")) if cola_f.exists() else {}
     cola.setdefault("zona", "Europe/Madrid")
     cola.setdefault("limite_diario", 10)
     cola.setdefault("franjas", [])
     fijos = cola.setdefault("fijos", [])
-    hora = datetime.now(ZONA) + timedelta(minutes=15)
+    # noticias que llevan más de 8 h esperando (por el tope diario): ya están viejas → fuera de la cola y del disco
+    pub_f = rama / "publicados.json"
+    ya = {x["ruta"] for x in json.loads(pub_f.read_text(encoding="utf-8"))} if pub_f.exists() else set()
+    limite = datetime.now(ZONA) - timedelta(hours=8)
+    for f in [f for f in fijos if f.get("ahora") and f["ruta"] not in ya]:
+        try:
+            cuando = datetime.strptime(f"{f['fecha']} {f['hora']}", "%Y-%m-%d %H:%M").replace(tzinfo=ZONA)
+        except ValueError:
+            continue
+        if cuando < limite:
+            fijos.remove(f)
+            for x in (rama / f["ruta"]).parent.glob(Path(f["ruta"]).name + ".*"):
+                x.unlink()
+            aviso(f"    (descartada por vieja, sin subir: {f['ruta']})")
+    hora = datetime.now(ZONA) + timedelta(minutes=desde_min)
     for i, s in enumerate(slugs):
         mp4 = AQUI / "output" / carpeta / f"{s}.mp4"
         if not mp4.exists():
@@ -265,6 +279,56 @@ def encolar(rama, slugs, carpeta="shorts", hora_fija=None):
         else:
             fijos.append({"ruta": f"{carpeta}/{s}", "fecha": t.strftime("%Y-%m-%d"), "hora": t.strftime("%H:%M"), "ahora": True})
     cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ largos de cada tanda (1, o 2 si hay bombazo)
+PROMPT_LARGO = """Eres el editor de «El Mundo en 4 Horas» (noticias en español). Hora en España: {hora}. Escribe UN vídeo
+LARGO horizontal de 2 a 5 minutos (300-650 palabras, 14-28 escenas). Tipo: {tipo}.
+
+{material}
+
+Reglas: SOLO datos que aparezcan en estos titulares (nada inventado ni especulaciones; si algo no está claro, no lo digas).
+Tono serio y neutral, frases cortas para leer en voz alta. Empieza con un gancho fuerte. Cierra con «Esto es El Mundo en
+4 Horas. Suscríbete para no perderte nada». Para cada escena: búsqueda EN INGLÉS de 1-3 palabras para vídeo de stock real
+y genérico (sin personas ni marcas concretas) y un «rotulo» corto en MAYÚSCULAS (2-5 palabras).
+
+Responde SOLO con JSON:
+{{"slug": "minusculas-con-guiones", "titulo": "≤70 caracteres, 1 emoji como mucho", "descripcion": "3-4 frases con los hechos",
+  "hashtags": ["#noticias", "..."], "miniatura": "2-4 PALABRAS con *una* resaltada",
+  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "..."}}]}}"""
+
+
+def largos(grupos, videos):
+    """Largos horizontales de la tanda: siempre el resumen de las últimas 4 horas; y, si hay una noticia muy importante,
+    otro a fondo sobre ella. Devuelve los slugs grabados."""
+    hora = datetime.now(ZONA).strftime("%d/%m/%Y %H:%M")
+    pedidos = [("«Las noticias de las últimas 4 horas»: las 5-8 más importantes, de más a menos importante",
+                "\n".join(f"{i + 1}. [{len(g['medios'])} medios] " + " | ".join(g["titulares"][:5]) for i, g in enumerate(grupos[:10])),
+                {"titulares": [g["titulo"] for g in grupos[:3]], "enlaces": [], "medios_ppal": []}, "Últimas 4 horas")]
+    gordo = next((v for v in videos if v.get("muy_importante")), None)
+    if gordo:
+        g = grupos[max(0, min(len(grupos) - 1, int(gordo.get("noticia", 1)) - 1))]
+        relacionados = [x for x in grupos if x is not g and len(palabras(" ".join(x["titulares"])) & g["p0"]) >= 3][:3]
+        material = "Noticia principal (titulares de varios medios):\n" + "\n".join("- " + t for t in g["titulares"][:10]) + \
+            ("\nRelacionadas:\n" + "\n".join("- " + t for x in relacionados for t in x["titulares"][:3]) if relacionados else "")
+        pedidos.append(("«A fondo»: explica bien esta noticia muy importante (qué ha pasado, contexto que den los medios, "
+                        "reacciones y qué se sabe ahora)", material, g, "A fondo"))
+    hechos = []
+    for tipo, material, grupo, cabecera in pedidos:
+        try:
+            v = gemini(PROMPT_LARGO.format(hora=hora, tipo=tipo, material=material))
+        except (RuntimeError, SystemExit) as e:
+            aviso(f"    (largo «{cabecera}» sin guion: {str(e)[:100]})")
+            continue
+        v["slug"] = "largo-" + re.sub(r"[^a-z0-9-]+", "-", v.get("slug", cabecera).lower()).strip("-")
+        slug = montar(v, grupo, AQUI / "palitos", formato="horizontal", titulo_cine=cabecera)
+        if not slug:
+            continue
+        r = subprocess.run([sys.executable, "realista.py", "--tema", slug.replace("-", " ")], cwd=AQUI)
+        aviso(f"    largo «{v.get('titulo', '')[:60]}»: {'ok' if r.returncode == 0 else 'fallo'}")
+        if r.returncode == 0:
+            hechos.append((slug, v.get("titulo", "")))
+    return hechos
 
 
 # ------------------------------------------------------------------ resumen semanal (cada domingo, 20:00)
@@ -388,8 +452,13 @@ def main():
             slugs.append(slug)
             (rama / "extras_gta_hechos.json").write_text(json.dumps({"n": n + 1}), encoding="utf-8")
         aviso(f"Extra GTA VI {n + 1}: {'ok' if r.returncode == 0 else 'fallo'}")
+    aviso("3b/4 Vídeos largos (2-5 min)…")
+    hechos_largos = largos(grupos, videos)
     aviso("4/4 Encolando…")
+    encolar(rama, [x[0] for x in hechos_largos], carpeta="largos", desde_min=25)  # los largos, entre los Shorts
     encolar(rama, slugs)
+    for slug, titulo in hechos_largos:
+        hechas.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "titulo": titulo, "slug": slug})
     hechas_f.write_text(json.dumps(hechas[-200:], ensure_ascii=False, indent=1), encoding="utf-8")
     (rama / "registro.json").exists() or (rama / "registro.json").write_text("[]", encoding="utf-8")
     reg = json.loads((rama / "registro.json").read_text(encoding="utf-8"))
@@ -397,7 +466,7 @@ def main():
                 "texto": f"Noticias: {len(slugs)} vídeos nuevos ({', '.join(v['titulo'][:40] for v in videos[:6])})"})
     (rama / "registro.json").write_text(json.dumps(reg[-500:], ensure_ascii=False, indent=1), encoding="utf-8")
     (rama / "pase_equipo.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "de": "noticias", "para": "dueño", "texto": f"{len(slugs)} vídeos: " + " · ".join(v["titulo"][:38] for v in videos[:6]),
+        "de": "noticias", "para": "dueño", "texto": f"{len(slugs)} Shorts + {len(hechos_largos)} largos: " + " · ".join(v["titulo"][:38] for v in videos[:6]),
         **({"importante": True, "texto": f"⚠️ Solo salieron {len(slugs)} de {len(videos)} vídeos: mira el registro en GitHub (Noticias)"}
            if len(slugs) < len(videos) else {})},
         ensure_ascii=False), encoding="utf-8")  # el flujo lo añade a la conversación del equipo (rama «videos»)

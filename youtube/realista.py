@@ -162,10 +162,12 @@ def generar(tema):
         serie.crear_ass(subs, W, H, 1250 if vertical else H - 120, ass, estilo="serie")
         shutil.copytree(G.AQUI / "fuentes", tmp / "fuentes", dirs_exist_ok=True)
         G.aviso("3/3 Montando…")
+        # GitHub no acepta archivos de más de 100 MB: el vídeo entero ≤ ~85 MB (largos de 5 min a ~2,1 Mbit/s)
+        tasa = max(1500, min(6000, int(85 * 8 * 1000 / max(total, 1)) - 200))
         parcial = tmp / "final.mp4"
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", "planos.mp4", "-i", str(voz),
                         "-vf", (cine.final(W, H, guion.get("titulo", "")) + "," if de_cine else "") + "ass=subs.ass:fontsdir=fuentes", "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}",
-                        "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", f"{tasa}k", "-bufsize", f"{2 * tasa}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", "parcial.mp4"], cwd=tmp, check=True)
         shutil.move(str(tmp / "parcial.mp4"), final)
         # para la música y los efectos (cortes y palabras clave) y para la web

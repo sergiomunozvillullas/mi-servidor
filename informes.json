@@ -231,5 +231,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-27",
+  "hora": "02:18",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Filtraciones calculan 700.000 bajas rusas en Ucr» (22 vistas/h).",
+  "funciona": [
+   "«Filtraciones calculan 700.000 bajas rusas en Ucr»: 22 vistas/h, 72.2 % retención",
+   "«Rusia advierte a Estonia de riesgo de guerra abi»: 20 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Puede Una Bomba Nuclear Apagar Un Fuego?» (1.6 M)",
+   "«🦩 ¿Cómo se vuelven rosas los flamencos? 😱» (918 mil)"
+  ],
+  "mejorar": [
+   "«Venezuela desvela una deuda de 237.000 millones » va flojo (0.3 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 3 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

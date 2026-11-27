@@ -790,5 +790,82 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-11-26T08:10:24+00:00"
+ },
+ {
+  "ruta": "largos/1127-01-largo-noticias-mundo-4-horas-27-noviembre-2026",
+  "franja": "fijo",
+  "youtube": "xLNMwxzwAUI",
+  "url": "https://youtu.be/xLNMwxzwAUI",
+  "publicar_local": "2026-11-27T02:43:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1127-02-largo-ataque-drones-kuwait-iran-acusaciones",
+  "franja": "fijo",
+  "youtube": "bMhmA5o8kEg",
+  "url": "https://youtu.be/bMhmA5o8kEg",
+  "publicar_local": "2026-11-27T03:03:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos",
+  "franja": "fijo",
+  "youtube": "oK_tTXSGFbY",
+  "url": "https://youtu.be/oK_tTXSGFbY",
+  "publicar_local": "2026-11-27T02:33:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski",
+  "franja": "fijo",
+  "youtube": "27hOrDE9lFQ",
+  "url": "https://youtu.be/27hOrDE9lFQ",
+  "publicar_local": "2026-11-27T02:53:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-01-pablo-hernandez-de-cos-presidencia-bce",
+  "franja": "fijo",
+  "youtube": "eb9udDIXSQ8",
+  "url": "https://youtu.be/eb9udDIXSQ8",
+  "publicar_local": "2026-11-27T03:13:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos",
+  "franja": "fijo",
+  "youtube": "8Jm27NApZTM",
+  "url": "https://youtu.be/8Jm27NApZTM",
+  "publicar_local": "2026-11-27T03:33:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas",
+  "franja": "fijo",
+  "youtube": "WngD8R2-GK8",
+  "url": "https://youtu.be/WngD8R2-GK8",
+  "publicar_local": "2026-11-27T03:53:00+01:00",
+  "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

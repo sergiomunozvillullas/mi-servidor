@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Resaca",
+ "escenas": [
+  {
+   "texto": "Te metes en el mar y notas que *te alejas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51481/51481-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es una corriente de *resaca*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27196/27196-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¡NUNCA nades *contra ella*! Te agotarás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/38939/38939-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Nada *en paralelo* a la playa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25163/25163-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cuando salgas, *vuelve* a la orilla.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51481/51481-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si no puedes, *flota* y pide ayuda. Compártelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27196/27196-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

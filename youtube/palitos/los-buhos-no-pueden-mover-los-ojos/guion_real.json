@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Búho",
+ "escenas": [
+  {
+   "texto": "Un búho *no puede* mover los ojos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11176/11176-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los tiene en forma de *tubo*, clavados al cráneo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7323/7323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Para mirar, *gira la cabeza*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11183/11183-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Hasta unos *270 grados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11171/11171-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tiene *14 vértebras* en el cuello. Nosotros, 7.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11393/11393-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16155/16155-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

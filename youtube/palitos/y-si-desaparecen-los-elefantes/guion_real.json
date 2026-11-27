@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Elefantes",
+ "escenas": [
+  {
+   "texto": "¿Y si desaparecen *los elefantes*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Comen frutas y *siembran semillas* por kilómetros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16924/16924-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la sequía, *cavan pozos* con las patas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3683/3683-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y de esa agua beben *muchos otros animales*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sin ellos, el bosque y la sabana *cambian*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16950/16950-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Ya están *en peligro*. ¿Los protegerías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3662/3662-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

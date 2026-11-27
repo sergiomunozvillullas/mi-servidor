@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Diciembre de *1872*, océano Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un barco navega a la deriva: el *Mary Celeste*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34228/34228-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nadie a bordo. Ni capitán, ni *tripulación*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La carga, casi *intacta*. El bote salvavidas, *desaparecido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16017/16017-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Diez personas. Ninguna *volvió a aparecer*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25163/25163-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Nunca se resolvió. ¿Qué crees que pasó?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

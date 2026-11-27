@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tunguska",
+ "escenas": [
+  {
+   "texto": "30 de junio de *1908*, Siberia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34795/34795-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una *bola de fuego* cruza el cielo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14468/14468-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y *explota* antes de tocar el suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9704/9704-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Derriba unos *80 millones de árboles*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10086/10086-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En unos *2.000 kilómetros cuadrados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "No dejó *cráter*. ¿Qué fue?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34795/34795-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

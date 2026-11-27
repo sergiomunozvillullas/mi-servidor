@@ -800,7 +800,8 @@
   "subido": "2026-11-27T01:18:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
  },
  {
   "ruta": "largos/1127-02-largo-ataque-drones-kuwait-iran-acusaciones",
@@ -811,7 +812,8 @@
   "subido": "2026-11-27T01:18:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
  },
  {
   "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos",
@@ -822,7 +824,8 @@
   "subido": "2026-11-27T01:18:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
  },
  {
   "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski",
@@ -833,7 +836,8 @@
   "subido": "2026-11-27T01:18:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
  },
  {
   "ruta": "shorts/1127-01-pablo-hernandez-de-cos-presidencia-bce",
@@ -844,7 +848,8 @@
   "subido": "2026-11-27T01:18:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
  },
  {
   "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos",
@@ -855,7 +860,8 @@
   "subido": "2026-11-27T01:18:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
  },
  {
   "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas",
@@ -864,6 +870,40 @@
   "url": "https://youtu.be/WngD8R2-GK8",
   "publicar_local": "2026-11-27T03:53:00+01:00",
   "subido": "2026-11-27T01:18:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-27T14:08:34+00:00"
+ },
+ {
+  "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026",
+  "franja": "fijo",
+  "youtube": "HpOvcZ9bT08",
+  "url": "https://youtu.be/HpOvcZ9bT08",
+  "publicar_local": "2026-11-27T15:33:00+01:00",
+  "subido": "2026-11-27T14:08:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta",
+  "franja": "fijo",
+  "youtube": "XoRC_pgB7_A",
+  "url": "https://youtu.be/XoRC_pgB7_A",
+  "publicar_local": "2026-11-27T15:23:00+01:00",
+  "subido": "2026-11-27T14:08:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+  "franja": "fijo",
+  "youtube": "exmi6VWeqkw",
+  "url": "https://youtu.be/exmi6VWeqkw",
+  "publicar_local": "2026-11-27T15:43:00+01:00",
+  "subido": "2026-11-27T14:08:34+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

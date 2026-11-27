@@ -447,6 +447,36 @@
    "fecha": "2026-11-27",
    "hora": "03:53",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026",
+   "fecha": "2026-11-27",
+   "hora": "15:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta",
+   "fecha": "2026-11-27",
+   "hora": "15:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+   "fecha": "2026-11-27",
+   "hora": "15:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1127-14-microsoft-codigo-rojo-caida-servicios",
+   "fecha": "2026-11-27",
+   "hora": "16:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1127-14-esa-imagenes-crater-asteroide-dimorphos",
+   "fecha": "2026-11-27",
+   "hora": "16:23",
+   "ahora": true
   }
  ]
 }

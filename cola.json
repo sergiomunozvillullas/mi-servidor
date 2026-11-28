@@ -527,9 +527,27 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1128-08-giro-migratorio-dinamarca-fractura-socialdemocracia",
+   "ruta": "shorts/1128-17-tribunal-mar-rechaza-frenar-petroleo-malvinas",
    "fecha": "2026-11-28",
-   "hora": "10:18",
+   "hora": "18:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-18-explosion-escuela-este-afganistan",
+   "fecha": "2026-11-28",
+   "hora": "18:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-18-crisis-migratoria-desborda-el-hierro",
+   "fecha": "2026-11-28",
+   "hora": "19:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-18-protestas-violentas-albania-dimision-rama",
+   "fecha": "2026-11-28",
+   "hora": "19:36",
    "ahora": true
   }
  ]

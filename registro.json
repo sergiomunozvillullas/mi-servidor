@@ -1,191 +1,5 @@
 [
  {
-  "t": "2026-11-19T13:01:07+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1118-21-cara-a-cara-sanchez-feijoo-normas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas"
- },
- {
-  "t": "2026-11-19T17:35:08+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Ucrania ataca por tercera vez el puente , Por qué el puente de Crimea es vital par, Ataque hutí contra el rascacielos más al, La Comisión Europea sufre un ciberataque, Anthropic logra la mayor salida a bolsa )"
- },
- {
-  "t": "2026-11-19T17:35:11+00:00",
-  "tipo": "programado",
-  "texto": "«Ucrania ataca por tercera vez el puente de Crimea 💥 #Shorts» subido y programado para el 19/11/2026 a las 18:50",
-  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
-  "cuando": "2026-11-19T18:50:00+01:00",
-  "url": "https://youtu.be/CIDbtoGb8bg"
- },
- {
-  "t": "2026-11-19T17:35:14+00:00",
-  "tipo": "programado",
-  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉 #Shorts» subido y programado para el 19/11/2026 a las 19:10",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
-  "cuando": "2026-11-19T19:10:00+01:00",
-  "url": "https://youtu.be/YM6tj8Ijx00"
- },
- {
-  "t": "2026-11-19T17:35:17+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢 #Shorts» subido y programado para el 19/11/2026 a las 19:30",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
-  "cuando": "2026-11-19T19:30:00+01:00",
-  "url": "https://youtu.be/xcx0XorlQpI"
- },
- {
-  "t": "2026-11-19T17:35:20+00:00",
-  "tipo": "programado",
-  "texto": "«La Comisión Europea sufre un ciberataque con IA 🤖 #Shorts» subido y programado para el 19/11/2026 a las 19:50",
-  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
-  "cuando": "2026-11-19T19:50:00+01:00",
-  "url": "https://youtu.be/LiOahpz9jo8"
- },
- {
-  "t": "2026-11-19T17:35:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
-  "url": "https://youtu.be/cxUB4ZhWgBE"
- },
- {
-  "t": "2026-11-19T17:35:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea"
- },
- {
-  "t": "2026-11-19T17:35:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea"
- },
- {
-  "t": "2026-11-19T17:35:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi"
- },
- {
-  "t": "2026-11-19T17:35:25+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea"
- },
- {
-  "t": "2026-11-19T17:35:25+00:00",
-  "tipo": "alerta",
-  "texto": "«La ONU condena a Birmania por genocidio contra los rohinyás ⚖️» está despegando: +117 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
-  "url": "https://youtu.be/cxUB4ZhWgBE"
- },
- {
-  "t": "2026-11-19T17:35:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1119-13-onu-condena-birmania-genocidio-rohinyas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas"
- },
- {
-  "t": "2026-11-19T23:09:44+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Sánchez y Feijóo se enfrentan en el cara, Israel presiona a Estados Unidos para re, Condenados cuatro hombres por abusos a u, China da un frío recibimiento a la prime)"
- },
- {
-  "t": "2026-11-19T23:09:46+00:00",
-  "tipo": "programado",
-  "texto": "«Anthropic logra la mayor salida a bolsa de la historia 📈 #Shorts» subido y programado para el 20/11/2026 a las 00:21",
-  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
-  "cuando": "2026-11-20T00:21:44.550327+01:00",
-  "url": "https://youtu.be/VSZIFP9YuEA"
- },
- {
-  "t": "2026-11-19T23:09:49+00:00",
-  "tipo": "programado",
-  "texto": "«Sánchez y Feijóo se enfrentan en el cara a cara del 29-N #Shorts» subido y programado para el 20/11/2026 a las 00:24",
-  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n",
-  "cuando": "2026-11-20T00:24:00+01:00",
-  "url": "https://youtu.be/3MeFCsfOvIU"
- },
- {
-  "t": "2026-11-19T23:09:51+00:00",
-  "tipo": "programado",
-  "texto": "«Israel presiona a Estados Unidos para realizar nuevos ataques contra I #Shorts» subido y programado para el 20/11/2026 a las 00:44",
-  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran",
-  "cuando": "2026-11-20T00:44:00+01:00",
-  "url": "https://youtu.be/eckl12x3jPc"
- },
- {
-  "t": "2026-11-19T23:09:54+00:00",
-  "tipo": "programado",
-  "texto": "«Condenados cuatro hombres por abusos a una mujer drogada en Reino Unid #Shorts» subido y programado para el 20/11/2026 a las 01:04",
-  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido",
-  "cuando": "2026-11-20T01:04:00+01:00",
-  "url": "https://youtu.be/HngDVrhcQFQ"
- },
- {
-  "t": "2026-11-19T23:09:59+00:00",
-  "tipo": "programado",
-  "texto": "«China da un frío recibimiento a la primera ministra de Japón en la APE #Shorts» subido y programado para el 20/11/2026 a las 01:24",
-  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec",
-  "cuando": "2026-11-20T01:24:00+01:00",
-  "url": "https://youtu.be/N4jbLhYRKnE"
- },
- {
-  "t": "2026-11-19T23:09:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
-  "url": "https://youtu.be/CIDbtoGb8bg"
- },
- {
-  "t": "2026-11-19T23:09:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
-  "url": "https://youtu.be/YM6tj8Ijx00"
- },
- {
-  "t": "2026-11-19T23:09:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
-  "url": "https://youtu.be/xcx0XorlQpI"
- },
- {
-  "t": "2026-11-19T23:09:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
-  "url": "https://youtu.be/LiOahpz9jo8"
- },
- {
-  "t": "2026-11-19T23:10:00+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia"
- },
- {
-  "t": "2026-11-19T23:10:01+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n"
- },
- {
-  "t": "2026-11-19T23:10:02+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran"
- },
- {
-  "t": "2026-11-19T23:10:02+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido"
- },
- {
   "t": "2026-11-19T23:10:03+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3580,5 +3394,197 @@
   "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +90 vistas en la última hora (×6 su media)",
   "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
   "url": "https://youtu.be/exmi6VWeqkw"
+ },
+ {
+  "t": "2026-11-28T17:21:09+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Revés para Argentina por el petróleo en , Tragedia en Afganistán: explosión en una, La crisis migratoria desborda El Hierro , Violentas protestas sacuden la capital d)"
+ },
+ {
+  "t": "2026-11-28T17:21:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026",
+  "url": "https://youtu.be/ecZ-WnmgLqg"
+ },
+ {
+  "t": "2026-11-28T17:21:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
+  "url": "https://youtu.be/WAdHalncUr0"
+ },
+ {
+  "t": "2026-11-28T17:21:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
+  "url": "https://youtu.be/zjwzEggIUDU"
+ },
+ {
+  "t": "2026-11-28T17:21:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
+  "url": "https://youtu.be/Zt0qrEyrK6s"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+  "url": "https://youtu.be/aD0_UaBUDEc"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
+  "url": "https://youtu.be/8khuSmlmJDE"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026",
+  "url": "https://youtu.be/2lO_FpohtXE"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
+  "url": "https://youtu.be/ngW3zJiWgng"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
+  "url": "https://youtu.be/CYzQ6IqzULM"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
+  "url": "https://youtu.be/d-Fe1c7TpwA"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +154 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+  "url": "https://youtu.be/exmi6VWeqkw"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público» está despegando: +29 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
+  "url": "https://youtu.be/zjwzEggIUDU"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni» está despegando: +291 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
+  "url": "https://youtu.be/Zt0qrEyrK6s"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +156 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+  "url": "https://youtu.be/aD0_UaBUDEc"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +237 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
+  "url": "https://youtu.be/8khuSmlmJDE"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴» está despegando: +131 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
+  "url": "https://youtu.be/ngW3zJiWgng"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️» está despegando: +84 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
+  "url": "https://youtu.be/CYzQ6IqzULM"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +49 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
+  "url": "https://youtu.be/d-Fe1c7TpwA"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-01-costa-rica-deniega-entrada-relatora-onu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-01-rusia-pone-en-servicio-submarino-nuclear-perm» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-01-eeuu-inhabilita-barco-bloqueo-iran» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-01-contexto-bloqueo-naval-eeuu-puertos-iran» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea"
+ },
+ {
+  "t": "2026-11-28T17:21:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1128-08-taiwan-elecciones-locales-presion-militar-china» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china"
  }
 ]

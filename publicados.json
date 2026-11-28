@@ -910,5 +910,115 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-11-28T00:19:11+00:00"
+ },
+ {
+  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026",
+  "franja": "fijo",
+  "youtube": "ecZ-WnmgLqg",
+  "url": "https://youtu.be/ecZ-WnmgLqg",
+  "publicar_local": "2026-11-28T09:15:24.533050+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
+  "franja": "fijo",
+  "youtube": "WAdHalncUr0",
+  "url": "https://youtu.be/WAdHalncUr0",
+  "publicar_local": "2026-11-28T09:15:24.533050+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
+  "franja": "fijo",
+  "youtube": "zjwzEggIUDU",
+  "url": "https://youtu.be/zjwzEggIUDU",
+  "publicar_local": "2026-11-28T09:15:24.533050+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
+  "franja": "fijo",
+  "youtube": "Zt0qrEyrK6s",
+  "url": "https://youtu.be/Zt0qrEyrK6s",
+  "publicar_local": "2026-11-28T09:15:24.533050+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+  "franja": "fijo",
+  "youtube": "aD0_UaBUDEc",
+  "url": "https://youtu.be/aD0_UaBUDEc",
+  "publicar_local": "2026-11-28T09:15:24.533050+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
+  "franja": "fijo",
+  "youtube": "8khuSmlmJDE",
+  "url": "https://youtu.be/8khuSmlmJDE",
+  "publicar_local": "2026-11-28T09:15:24.533050+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026",
+  "franja": "fijo",
+  "youtube": "2lO_FpohtXE",
+  "url": "https://youtu.be/2lO_FpohtXE",
+  "publicar_local": "2026-11-28T09:28:00+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
+  "franja": "fijo",
+  "youtube": "ngW3zJiWgng",
+  "url": "https://youtu.be/ngW3zJiWgng",
+  "publicar_local": "2026-11-28T09:18:00+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
+  "franja": "fijo",
+  "youtube": "CYzQ6IqzULM",
+  "url": "https://youtu.be/CYzQ6IqzULM",
+  "publicar_local": "2026-11-28T09:38:00+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
+  "franja": "fijo",
+  "youtube": "d-Fe1c7TpwA",
+  "url": "https://youtu.be/d-Fe1c7TpwA",
+  "publicar_local": "2026-11-28T09:58:00+01:00",
+  "subido": "2026-11-28T08:03:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

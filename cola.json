@@ -501,6 +501,36 @@
    "fecha": "2026-11-28",
    "hora": "02:54",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026",
+   "fecha": "2026-11-28",
+   "hora": "09:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
+   "fecha": "2026-11-28",
+   "hora": "09:18",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
+   "fecha": "2026-11-28",
+   "hora": "09:38",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
+   "fecha": "2026-11-28",
+   "hora": "09:58",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-08-giro-migratorio-dinamarca-fractura-socialdemocracia",
+   "fecha": "2026-11-28",
+   "hora": "10:18",
+   "ahora": true
   }
  ]
 }

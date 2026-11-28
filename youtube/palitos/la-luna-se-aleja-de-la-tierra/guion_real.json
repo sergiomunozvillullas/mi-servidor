@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Luna",
+ "escenas": [
+  {
+   "texto": "La Luna *se está yendo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada año se aleja unos *3,8 centímetros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48025/48025-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo sabemos por *láseres* y espejos de las misiones Apolo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47299/47299-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Es lo que crece tu *uña* en un año.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45585/45585-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No te preocupes: es *muy* lento.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30316/30316-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Dime en *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9603/9603-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

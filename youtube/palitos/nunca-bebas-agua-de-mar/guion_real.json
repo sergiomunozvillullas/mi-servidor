@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Agua de mar",
+ "escenas": [
+  {
+   "texto": "Estás en el mar y tienes *sed*. *No* bebas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51502/51502-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El agua de mar es muy *salada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31746/31746-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tus riñones necesitan *más agua* para sacar esa sal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31746/31746-720.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Resultado: te *deshidratas* más.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51502/51502-1080.mp4",
+    "desde": 4,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Busca *agua dulce* o pide ayuda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6734/6734-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Dímelo en *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20425/20425-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

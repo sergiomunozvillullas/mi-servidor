@@ -884,7 +884,8 @@
   "subido": "2026-11-27T14:08:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-28T00:19:11+00:00"
  },
  {
   "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta",
@@ -895,7 +896,8 @@
   "subido": "2026-11-27T14:08:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-28T00:19:11+00:00"
  },
  {
   "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
@@ -906,6 +908,7 @@
   "subido": "2026-11-27T14:08:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-28T00:19:11+00:00"
  }
 ]

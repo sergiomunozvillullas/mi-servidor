@@ -467,15 +467,39 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1127-14-microsoft-codigo-rojo-caida-servicios",
-   "fecha": "2026-11-27",
-   "hora": "16:03",
+   "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026",
+   "fecha": "2026-11-28",
+   "hora": "01:44",
    "ahora": true
   },
   {
-   "ruta": "shorts/1127-14-esa-imagenes-crater-asteroide-dimorphos",
-   "fecha": "2026-11-27",
-   "hora": "16:23",
+   "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
+   "fecha": "2026-11-28",
+   "hora": "01:34",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
+   "fecha": "2026-11-28",
+   "hora": "01:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
+   "fecha": "2026-11-28",
+   "hora": "02:14",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+   "fecha": "2026-11-28",
+   "hora": "02:34",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
+   "fecha": "2026-11-28",
+   "hora": "02:54",
    "ahora": true
   }
  ]

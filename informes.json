@@ -258,5 +258,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "hora": "01:19",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Alerta en Europa por el aumento de sabotajes rus» (83 vistas/h).",
+  "funciona": [
+   "«Alerta en Europa por el aumento de sabotajes rus»: 83 vistas/h",
+   "«Marc Márquez anuncia su retirada de MotoGP 🏁»: 20 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Cómo logró esta torre sobrevivir al desafío del terremoto? » (3.3 M)",
+   "«🦩 ¿Cómo se vuelven rosas los flamencos? 😱» (1.0 M)"
+  ],
+  "mejorar": [
+   "«Ataque con drones en Kuwait: tensión entre Irán » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

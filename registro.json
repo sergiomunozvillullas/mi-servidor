@@ -1,81 +1,5 @@
 [
  {
-  "t": "2026-11-18T20:39:33+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Trump, Xi y Putin se reúnen en China por, Las claves de la cumbre entre Trump, Xi , EE. UU. y Venezuela firman un acuerdo mi, Tanques de Israel cruzan la línea de alt, Las curiosas reglas del cara a cara entr)"
- },
- {
-  "t": "2026-11-18T20:39:36+00:00",
-  "tipo": "programado",
-  "texto": "«Trump, Xi y Putin se reúnen en China por primera vez 🤝 #Shorts» subido y programado para el 18/11/2026 a las 21:54",
-  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
-  "cuando": "2026-11-18T21:54:00+01:00",
-  "url": "https://youtu.be/UuM994rUUAU"
- },
- {
-  "t": "2026-11-18T20:39:38+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐 #Shorts» subido y programado para el 18/11/2026 a las 22:14",
-  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
-  "cuando": "2026-11-18T22:14:00+01:00",
-  "url": "https://youtu.be/P4JdLeGF2dU"
- },
- {
-  "t": "2026-11-18T20:39:41+00:00",
-  "tipo": "programado",
-  "texto": "«EE. UU. y Venezuela firman un acuerdo militar histórico 🪖 #Shorts» subido y programado para el 18/11/2026 a las 22:34",
-  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
-  "cuando": "2026-11-18T22:34:00+01:00",
-  "url": "https://youtu.be/WdMZESzROGM"
- },
- {
-  "t": "2026-11-18T20:39:43+00:00",
-  "tipo": "programado",
-  "texto": "«Tanques de Israel cruzan la línea de alto el fuego en Gaza 🛑 #Shorts» subido y programado para el 18/11/2026 a las 22:54",
-  "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego",
-  "cuando": "2026-11-18T22:54:00+01:00",
-  "url": "https://youtu.be/Xq_paOCtzl4"
- },
- {
-  "t": "2026-11-18T20:39:46+00:00",
-  "tipo": "programado",
-  "texto": "«Las curiosas reglas del cara a cara entre Sánchez y Feijóo 📺 #Shorts» subido y programado para el 18/11/2026 a las 23:14",
-  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas",
-  "cuando": "2026-11-18T23:14:00+01:00",
-  "url": "https://youtu.be/ajOMtkoaIMI"
- },
- {
-  "t": "2026-11-18T20:39:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania"
- },
- {
-  "t": "2026-11-18T20:39:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin"
- },
- {
-  "t": "2026-11-18T20:39:51+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar"
- },
- {
-  "t": "2026-11-18T20:39:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1118-21-israel-tanques-gaza-alto-el-fuego"
- },
- {
-  "t": "2026-11-18T20:39:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1118-21-cara-a-cara-sanchez-feijoo-normas"
- },
- {
   "t": "2026-11-18T20:39:59+00:00",
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
@@ -3466,5 +3390,119 @@
   "tipo": "borrado",
   "texto": "MP4 de «1127-01-elecciones-29n-campana-debate-propuestas» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas"
+ },
+ {
+  "t": "2026-11-28T00:19:11+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Costa Rica prohíbe la entrada a la relat, Canadá avala la prohibición de símbolos , Rusia pone en servicio el submarino nucl, EE. UU. inhabilita en el golfo de Omán u, Las claves del bloqueo naval de EE. UU. )"
+ },
+ {
+  "t": "2026-11-28T00:19:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026",
+  "url": "https://youtu.be/HpOvcZ9bT08"
+ },
+ {
+  "t": "2026-11-28T00:19:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta",
+  "url": "https://youtu.be/XoRC_pgB7_A"
+ },
+ {
+  "t": "2026-11-28T00:19:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+  "url": "https://youtu.be/exmi6VWeqkw"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque con drones en la capital de Arabia Saudí 🚀» está despegando: +22 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad",
+  "url": "https://youtu.be/CEov7-T4bsI"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia advierte a Estonia de riesgo de guerra abierta ⚠️» está despegando: +95 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta",
+  "url": "https://youtu.be/WzmlkKaKTUc"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque con drones en Kuwait deja dos italianos muertos 💥» está despegando: +25 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos",
+  "url": "https://youtu.be/oK_tTXSGFbY"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves del ataque en Kuwait y el cruce de acusaciones» está despegando: +141 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski",
+  "url": "https://youtu.be/27hOrDE9lFQ"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Pablo Hernández de Cos presidirá el Banco Central Europeo 🇪🇺» está despegando: +21 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1127-01-pablo-hernandez-de-cos-presidencia-bce",
+  "url": "https://youtu.be/eb9udDIXSQ8"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Gran tormenta en EE. UU.: más de 1.000 vuelos cancelados ✈️» está despegando: +32 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos",
+  "url": "https://youtu.be/8Jm27NApZTM"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Recta final del 29N: promesas, recortes y resaca del debate 🗳️» está despegando: +145 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas",
+  "url": "https://youtu.be/WngD8R2-GK8"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Alerta en Europa por el aumento de sabotajes rusos ⚠️» está despegando: +822 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta",
+  "url": "https://youtu.be/XoRC_pgB7_A"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +190 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+  "url": "https://youtu.be/exmi6VWeqkw"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1127-14-rusia-sabotajes-europa-iiss-alerta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta"
+ },
+ {
+  "t": "2026-11-28T00:19:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1127-14-marc-marquez-retirada-motogp» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp"
  }
 ]

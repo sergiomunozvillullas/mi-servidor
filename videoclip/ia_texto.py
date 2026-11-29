@@ -24,11 +24,28 @@ def _gemini(textos, sistema, ejemplos):
               + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos)))
     cuerpo = {"contents": [{"parts": [{"text": prompt}]}],
               "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}}
-    for m in ("gemini-3.7-flash", "gemini-3-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"):
+    base = "https://generativelanguage.googleapis.com/v1beta/models"
+    try:  # los nombres de los modelos cambian: se pregunta cuáles hay (flash primero, como en las noticias)
+        ms = imagenes.requests.get(base + "?pageSize=200", headers={"x-goog-api-key": clave}, timeout=20).json()["models"]
+        malos = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview", "thinking", "robotics", "gemma")
+        nombres = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+        nombres = [n for n in nombres if n.startswith("gemini") and not any(x in n for x in malos)]
+
+        def nota(n):
+            v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+            return (0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2, -(float(v.group(1)) if v else 0))
+        modelos = sorted(nombres, key=nota)[:4] or ["gemini-2.5-flash"]
+    except Exception as e:  # noqa: BLE001
+        print(f"[ia] No pude listar los modelos de Gemini: {str(e)[:100]}", flush=True)
+        modelos = ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
+    for m in modelos:
         try:
-            r = imagenes.requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                                       json=cuerpo, headers={"x-goog-api-key": clave}, timeout=120)
-            lista = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+            r = imagenes.requests.post(f"{base}/{m}:generateContent", json=cuerpo, headers={"x-goog-api-key": clave},
+                                       timeout=45)
+            datos = r.json()
+            if "candidates" not in datos:
+                raise RuntimeError(str(datos.get("error", datos))[:120])
+            lista = json.loads(datos["candidates"][0]["content"]["parts"][0]["text"])
             lista = [str(x).strip() for x in lista]
             if len(lista) >= len(textos):
                 return lista[:len(textos)]
@@ -101,10 +118,12 @@ def _local(textos, sistema, ejemplos, max_tokens, aviso):
     return salida
 
 
-def por_linea(textos, sistema, ejemplos=(), max_tokens=24, aviso="La IA está leyendo tu letra"):
-    for nombre, pedir in (("Gemini", lambda: _gemini(textos, sistema, ejemplos)),
-                          ("Hugging Face (Qwen 72B)", lambda: _hf(textos, sistema, ejemplos)),
-                          ("Qwen 2.5 en local", lambda: _local(textos, sistema, ejemplos, max_tokens, aviso))):
+def por_linea(textos, sistema, ejemplos=(), max_tokens=24, aviso="La IA está leyendo tu letra", local=True):
+    opciones = [("Gemini", lambda: _gemini(textos, sistema, ejemplos)),
+                ("Hugging Face (Qwen 72B)", lambda: _hf(textos, sistema, ejemplos))]
+    if local:  # la IA pequeña en el propio ordenador tarda: algunos estilos prefieren no esperarla
+        opciones.append(("Qwen 2.5 en local", lambda: _local(textos, sistema, ejemplos, max_tokens, aviso)))
+    for nombre, pedir in opciones:
         try:
             r = pedir()
             if r and sum(1 for x in r if x) >= max(1, len(textos) // 2):

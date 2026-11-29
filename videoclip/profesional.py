@@ -53,6 +53,8 @@ def _buscar_mixkit(q, rng, cuantos=3):
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "youtube"))
     import mixkit
     _, clips = mixkit.buscar(q, maximo=8)
+    if not clips and len(q.split()) > 2:  # búsqueda más corta si no hay nada
+        _, clips = mixkit.buscar(" ".join(q.split()[:2]), maximo=8)
     salida = [(f"mk{vid}", url.replace("-1080.mp4", "-720.mp4")) for vid, _, url in clips]
     rng.shuffle(salida)
     return salida[:cuantos]
@@ -75,7 +77,8 @@ def material(lineas, analisis, destino, semilla=0, tematica=""):
     rng = random.Random(semilla)
     grupos = objetos._agrupar(lineas, analisis.duracion, min_dur=3.0, max_grupos=14) if lineas else []
     textos = [" ".join(l.texto for l in g) for g in grupos]
-    consultas = ia_texto.por_linea(textos, SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos") if textos else None
+    consultas = ia_texto.por_linea(textos, SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos",
+                                   local=bool(clave)) if textos else None
     consultas = [c or RESERVA[k % len(RESERVA)] for k, c in enumerate(consultas or [None] * len(grupos))]
     if not grupos:
         consultas = RESERVA[:4]

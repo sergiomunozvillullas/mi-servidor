@@ -89,3 +89,8 @@ Patrones de los Shorts en español con 1M+ vistas esta semana (`tendencias.json`
 - Terror corto con reglas/leyendas («4 reglas para sobrevivir al…») y estacional (Navidad, Luna) también despega.
 - Lo nuestro que más se acerca: animales «¿Y si desaparecen…?» (61 vistas/h, ~900 vistas). Para llegar a 10k: más cuerpo humano y «¿Por qué…?» cotidianos, gancho en 1 s, final que invite a ver otra vez.
 - Menos vídeos y mejores: priorizar los tipos con más vistas/h; recortar GTA, misterio y largos.
+
+## Tendencias en directo (desde 29/11)
+Ejecuta `python youtube/tendencias_vivo.py "tema1" "tema2"` (YouTube sin clave; el entorno ya lo permite). Úsalo antes de decidir los «probar».
+Visto el 29/11: lo que más se ve en español son animales con historia emocional (rescates, «mamá pata preocupada…»: 500k en 2 días,
+canales We Love Animals y Snuggle Buddies). Los Shorts de datos/ciencia sueltos casi no pasan de 100 vistas. Idea: «¿Y si…?» de animales + gancho emocional.

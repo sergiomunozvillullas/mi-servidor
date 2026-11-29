@@ -171,17 +171,18 @@ def cortes(analisis, objetivo=2.4):
 class Fuente:
     """Da fotogramas de un clip (vídeo o foto) ya recortados a GWxGH."""
 
-    def __init__(self, ruta, inicio, duracion, fps):
+    def __init__(self, ruta, inicio, duracion, fps, velocidad=1.0):
         self.foto = None
         self.proc = None
         self.ultimo = None
         if ruta.lower().endswith(EXT_FOTO):
             self.foto = ImageOps.fit(Image.open(ruta).convert("RGB"), (GW, GH))
         else:
-            vf = (f"scale={GW}:{GH}:force_original_aspect_ratio=increase,crop={GW}:{GH},fps={fps}")
+            vf = (("" if velocidad == 1 else f"setpts=PTS/{velocidad:.2f},")
+                  + f"scale={GW}:{GH}:force_original_aspect_ratio=increase,crop={GW}:{GH},fps={fps}")
             self.proc = subprocess.Popen(
                 ["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", f"{inicio:.2f}", "-i", ruta,
-                 "-t", f"{duracion + 0.5:.2f}", "-an", "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                 "-t", f"{duracion * velocidad + 0.5:.2f}", "-an", "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                 stdout=subprocess.PIPE)
 
     def siguiente(self):
@@ -201,7 +202,9 @@ class Fuente:
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
                  modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False,
-                 objetos=None, dir_objetos=None, pro=False, juego=False, portada=None, artista=""):
+                 objetos=None, dir_objetos=None, pro=False, juego=False, portada=None, artista="", cine=False):
+        self.cine = cine  # «de película»: clips acelerados, cámara con mucho movimiento, barridos y bandas negras
+        self.velocidad = 1.35 if cine else 1.0
         self.juego = juego  # un solo vídeo de fondo (p. ej. un juego) que corre seguido, sin cortes ni filtros
         self.a = analisis
         self.lineas = lineas
@@ -279,6 +282,8 @@ class Estetico:
         if self.juego:  # vídeo seguido: sin zoom que se reinicie ni paneo; solo un empujón con el beat
             avance, direccion, extra = 0.5, 0, None
         z = (1.04 if self.juego else 1 + 0.07 * avance) + 0.025 * golpe
+        if self.cine:  # cámara viva: acercar o alejar rápido según el plano, con empujón fuerte al beat
+            z = (1.05 + 0.16 * avance if direccion > 0 else 1.21 - 0.16 * avance) + 0.06 * golpe
         if extra:
             z *= max(0.9, min(1.25, extra[2]))
         z = max(1.0, min(z, MARGEN - 0.001))
@@ -288,8 +293,14 @@ class Estetico:
             dx = libre_x + max(-libre_x, min(libre_x, extra[0]))
             dy = libre_y + max(-libre_y, min(libre_y, extra[1]))
         else:
-            dx = libre_x + direccion * libre_x * (avance - 0.5)
+            dx = libre_x + direccion * libre_x * (avance - 0.5) * (1.8 if self.cine else 1)
             dy = libre_y
+        if self.cine and golpe > 0.4:  # temblor de cámara en los golpes
+            r = random.Random(int(avance * 1000) + int(golpe * 97))
+            dx += r.uniform(-1, 1) * 18 * golpe
+            dy += r.uniform(-1, 1) * 18 * golpe
+        dx = max(0.0, min(GW - cw, dx))
+        dy = max(0.0, min(GH - ch, dy))
         return img.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
 
     def _color(self, img, i):
@@ -473,7 +484,7 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
             plano = movimiento.Plano(ruta, n, est.semilla)
             fuente = _SinClip()
         else:
-            fuente = Fuente(ruta, offset, fin - ini, fps) if ruta else _SinClip()
+            fuente = Fuente(ruta, offset, fin - ini, fps, est.velocidad) if ruta else _SinClip()
         direccion = 1 if n % 2 else -1
         f_ini, f_fin = int(round(ini * fps)), min(total, int(round(fin * fps)))
         try:
@@ -491,7 +502,20 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                     img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
                     img = est._color(img, i)
                 desde_corte = i - f_ini
-                if est.pro and n > 0 and anterior is not None:
+                if est.cine and n > 0 and anterior is not None and desde_corte < 4:
+                    # barrido de cámara (whip): el plano anterior sale volando y el nuevo entra con desenfoque
+                    lado = 1 if n % 2 else -1
+                    k = 1 - desde_corte / 4
+                    capas = [img] + [ImageChops.offset(img, int(lado * s * 90 * k), 0) for s in (1, 2, 3)]
+                    if desde_corte < 2:
+                        capas += [ImageChops.offset(anterior, int(-lado * s * 120 * k), 0) for s in (1, 2)]
+                    mezcla = capas[0]
+                    for j, c in enumerate(capas[1:], 2):
+                        mezcla = Image.blend(mezcla, c, 1 / j)
+                    img = Image.blend(img, mezcla, k)
+                    if analisis.golpe[f_ini] > 0.8 and desde_corte < 2:
+                        img = Image.blend(img, Image.new("RGB", (W, H), (255, 246, 236)), 0.25 * k)
+                elif est.pro and n > 0 and anterior is not None:
                     golpe_corte = analisis.golpe[f_ini]
                     if golpe_corte > 0.45 and desde_corte < 7:  # corte con «punch»: entra con un zoom rápido
                         k = (1 - desde_corte / 7) ** 2
@@ -509,6 +533,9 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                     img = Image.blend(anterior, img, suave_fundido(desde_corte / 12))
                 elif n > 0 and desde_corte < 4 and not est.escena and not est.pro and not est.juego:  # destello en cada corte
                     img = Image.blend(img, Image.new("RGB", (W, H), (255, 244, 235)), 0.22 * (1 - desde_corte / 4))
+                if est.cine:  # bandas negras de cine (después de los barridos)
+                    img.paste((0, 0, 0), (0, 0, W, 150))
+                    img.paste((0, 0, 0), (0, H - 150, W, H))
                 if (est.fundido or est.pro) and f_fin - i <= 1:
                     anterior = img.copy()  # último fotograma (sin letra) para fundirlo con la siguiente imagen
                 img = est.efectos.aplicar(img, i / fps, analisis.golpe[i])

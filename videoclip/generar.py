@@ -197,7 +197,7 @@ def main(carpeta):
                 progreso.informar(56, "Buscando planos de vídeo reales para tu letra…", forzar=True)
                 try:
                     clips_pro, puntos_pro = profesional.material(lineas, a, os.path.join(carpeta, "_clips"), semilla,
-                                                                 cfg.get("tematica", ""))
+                                                                 cfg.get("tematica", ""), cine=escena == "realista")
                     resultado["material"] = ("vídeos reales (" + ("Pexels" if os.environ.get("PEXELS_API_KEY")
                                                                     else "Mixkit") + ")") if clips_pro else ""
                 except Exception as e:  # noqa: BLE001
@@ -232,7 +232,7 @@ def main(carpeta):
             estetico.renderizar(a, lineas, clip, video, clips_pro, titulo=cfg.get("titulo", ""),
                                 minusculas=cfg.get("minusculas", False), modo_letra=modo_letra,
                                 modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
-                                puntos=puntos_pro, pro=True)
+                                puntos=puntos_pro, pro=True, cine=escena == "realista")
             shutil.rmtree(os.path.join(carpeta, "_clips"), ignore_errors=True)
         elif escena in ("historia", "pro"):  # imágenes hechas por IA de lo que dice la letra
             import imagenes

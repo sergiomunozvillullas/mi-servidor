@@ -47,14 +47,21 @@ def _buscar(clave, q, rng, cuantos=3):
     return salida[:cuantos]
 
 
+SISTEMA_CINE = (
+    "You are the editor of a cinematic music video. For each line of a Spanish song, write the search query for a "
+    "REAL stock video shot that looks like a MOVIE scene and matches what the line says or feels: dynamic camera "
+    "movement, action, dramatic light, slow motion or fast motion (e.g. 'car drifting night city', 'running in rain "
+    "slow motion', 'drone flying over cliffs', 'neon street walking camera'). 3 to 6 English words. No text, no logos.")
+
+
 def _buscar_mixkit(q, rng, cuantos=3):
     """Mixkit: vídeos reales gratis y sin clave (lo mismo que usa el canal de noticias)."""
     import sys
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "youtube"))
     import mixkit
-    _, clips = mixkit.buscar(q, maximo=8)
+    _, clips = mixkit.buscar(q, maximo=max(8, cuantos + 2))
     if not clips and len(q.split()) > 2:  # búsqueda más corta si no hay nada
-        _, clips = mixkit.buscar(" ".join(q.split()[:2]), maximo=8)
+        _, clips = mixkit.buscar(" ".join(q.split()[:2]), maximo=max(8, cuantos + 2))
     salida = [(f"mk{vid}", url.replace("-1080.mp4", "-720.mp4")) for vid, _, url in clips]
     rng.shuffle(salida)
     return salida[:cuantos]
@@ -69,15 +76,16 @@ def _bajar(url, ruta):
     return ruta
 
 
-def material(lineas, analisis, destino, semilla=0, tematica=""):
+def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
     """Devuelve (clips, puntos): un clip por cada corte del montaje, y el segundo en que empieza cada corte."""
     clave = os.environ.get("PEXELS_API_KEY")
-    buscar = (lambda c, q, r: _buscar(c, q, r)) if clave else (lambda c, q, r: _buscar_mixkit(q, r))
+    cuantos = 6 if cine else 3  # de película: muchos planos distintos (cortes cada 1-2 beats)
+    buscar = (lambda c, q, r: _buscar(c, q, r, cuantos)) if clave else (lambda c, q, r: _buscar_mixkit(q, r, cuantos))
     print(f"[pro] Vídeos de {'Pexels' if clave else 'Mixkit (gratis, sin clave)'}", flush=True)
     rng = random.Random(semilla)
     grupos = objetos._agrupar(lineas, analisis.duracion, min_dur=3.0, max_grupos=14) if lineas else []
     textos = [" ".join(l.texto for l in g) for g in grupos]
-    consultas = ia_texto.por_linea(textos, SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos",
+    consultas = ia_texto.por_linea(textos, SISTEMA_CINE if cine else SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos",
                                    local=bool(clave)) if textos else None
     consultas = [c or RESERVA[k % len(RESERVA)] for k, c in enumerate(consultas or [None] * len(grupos))]
     if not grupos:
@@ -105,7 +113,8 @@ def material(lineas, analisis, destino, semilla=0, tematica=""):
         return None, None
     # cortes al ritmo: más seguidos si la canción tiene energía
     energia = float(np.mean(analisis.energia)) if len(analisis.energia) else 0.5
-    puntos = estetico.cortes(analisis, objetivo=1.7 if energia > 0.55 else 2.3)[:-1]
+    objetivo = (0.7 if energia > 0.5 else 1.1) if cine else (1.7 if energia > 0.55 else 2.3)
+    puntos = estetico.cortes(analisis, objetivo=objetivo)[:-1]
     inicios = [g[0].inicio for g in grupos] if grupos else [0.0]
     clips, uso = [], {}
     for t in puntos:

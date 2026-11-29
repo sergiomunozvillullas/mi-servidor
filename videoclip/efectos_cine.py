@@ -10,12 +10,14 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-TIPOS = ("vhs", "neon", "luces", "pinterest")
+TIPOS = ("vhs", "neon", "luces", "pinterest", "hyperpop", "gotico", "focos")
 # qué efectos pegan con cada ánimo (se repiten para dar más peso)
 POR_ANIMO = {"triste": ["pinterest", "pinterest", "vhs", "luces"],
              "sexy": ["neon", "neon", "luces", "vhs"],
              "fiesta": ["neon", "vhs", "luces", "luces"],
-             "romantica": ["pinterest", "luces", "luces", "vhs"]}
+             "romantica": ["pinterest", "luces", "luces", "vhs"],
+             # estética «Chicas»: hyperpop, gótico, Pinterest y luces potentes
+             "chicas": ["hyperpop", "hyperpop", "gotico", "gotico", "focos", "focos", "pinterest", "neon"]}
 
 _cache = {}
 
@@ -119,8 +121,74 @@ def _pinterest(a, t, i, golpe):
     return Image.fromarray(cv2.add(a, _brillo(a, 170, 0.5)))
 
 
+def _hyperpop(a, t, i, golpe):
+    """Saturado rosa/cian, colores corridos, brillitos y algún destello invertido en los golpes fuertes."""
+    hsv = cv2.cvtColor(a, cv2.COLOR_RGB2HSV)
+    hsv[..., 1] = cv2.add(hsv[..., 1], hsv[..., 1] // 2 + 30)
+    a = cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB)
+    gris = cv2.cvtColor(a, cv2.COLOR_RGB2GRAY)
+    tinte = _luts()["neon"][gris, 0]
+    a = cv2.addWeighted(a, 0.75, tinte, 0.35, 0)
+    k = 10 + int(14 * golpe)
+    a[..., 0] = np.roll(a[..., 0], k, axis=1)
+    a[..., 2] = np.roll(a[..., 2], -k, axis=1)
+    img = Image.fromarray(cv2.add(a, _brillo(a, 160, 0.8 + 0.6 * golpe)))
+    d = ImageDraw.Draw(img)
+    r = random.Random(i // 2)
+    for _ in range(int(10 + 25 * golpe)):  # brillitos de 4 puntas
+        x, y, s = r.uniform(0, img.width), r.uniform(0, img.height), r.uniform(6, 22)
+        col = r.choice(((255, 255, 255), (255, 160, 230), (160, 240, 255)))
+        d.polygon([(x, y - s), (x + s * 0.22, y), (x, y + s), (x - s * 0.22, y)], fill=col)
+        d.polygon([(x - s, y), (x, y + s * 0.22), (x + s, y), (x, y - s * 0.22)], fill=col)
+    if golpe > 0.9 and i % 3 == 0:
+        img = Image.fromarray(255 - np.asarray(img))
+    return img
+
+
+def _gotico(a, t, i, golpe):
+    """Casi blanco y negro, negros profundos, mucho contraste y solo el rojo conserva el color."""
+    f = a.astype(np.int16)
+    rojo = np.clip((f[..., 0] - np.maximum(f[..., 1], f[..., 2])) * 3, 0, 255).astype(np.uint8)
+    gris = cv2.cvtColor(a, cv2.COLOR_RGB2GRAY)
+    gris = cv2.convertScaleAbs(gris, alpha=1.35, beta=-45)
+    g3 = cv2.merge([gris, gris, gris])
+    m = (rojo.astype(np.float32) / 255)[..., None]
+    a = (g3 * (1 - m) + a * m).astype(np.uint8)
+    a = cv2.addWeighted(a, 1.0, np.full_like(a, (18, 0, 6)), 0.25, 0)
+    h, w = a.shape[:2]
+    if not hasattr(_gotico, "vin") or _gotico.vin.shape[:2] != (h, w):
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        dd = ((xx - w / 2) / (w * 0.55)) ** 2 + ((yy - h / 2) / (h * 0.55)) ** 2
+        _gotico.vin = np.clip(1.15 - dd, 0.15, 1)[..., None]
+    a = (a * _gotico.vin).astype(np.uint8)
+    ruido = np.random.default_rng(i).integers(0, 22, (h // 3, w // 3, 1), dtype=np.uint8)
+    return Image.fromarray(cv2.add(a, cv2.resize(np.repeat(ruido, 3, axis=2), (w, h), interpolation=cv2.INTER_NEAREST)))
+
+
+def _focos(a, t, i, golpe):
+    """Focos de discoteca: haces de luz de colores que barren desde arriba y fogonazos al ritmo."""
+    h, w = a.shape[:2]
+    capa = np.zeros((h // 4, w // 4, 3), np.uint8)
+    hh, ww = h // 4, w // 4
+    for k, col in enumerate(((255, 60, 200), (80, 200, 255), (255, 255, 255))):
+        ang = math.sin(t * (1.1 + 0.4 * k) + k * 2) * 0.7
+        ox = ww * (0.2 + 0.3 * k)
+        largo = hh * 1.3
+        ex, ey = ox + math.sin(ang) * largo, math.cos(ang) * largo
+        ancho = ww * 0.12
+        pts = np.array([[ox, -5], [ex - ancho, ey], [ex + ancho, ey]], np.int32)
+        cv2.fillConvexPoly(capa, pts, col)
+    capa = cv2.GaussianBlur(capa, (0, 0), ww * 0.03)
+    a = cv2.addWeighted(a, 0.8, cv2.resize(capa, (w, h)), 0.35 + 0.35 * golpe, 0)
+    a = cv2.add(a, _brillo(a, 170, 0.9 + golpe))
+    if golpe > 0.75:  # fogonazo de estrobo
+        a = cv2.addWeighted(a, 1 - 0.35 * golpe, np.full_like(a, 255), 0.35 * golpe, 0)
+    return Image.fromarray(a)
+
+
 def aplicar(img, tipo, t, i, golpe=0.0):
     if tipo not in TIPOS:
         return img
     a = np.asarray(img).copy()
-    return {"vhs": _vhs, "neon": _neon, "luces": _luces, "pinterest": _pinterest}[tipo](a, t, i, golpe)
+    return {"vhs": _vhs, "neon": _neon, "luces": _luces, "pinterest": _pinterest, "hyperpop": _hyperpop,
+            "gotico": _gotico, "focos": _focos}[tipo](a, t, i, golpe)

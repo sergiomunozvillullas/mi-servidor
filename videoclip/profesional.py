@@ -25,6 +25,8 @@ SISTEMA = (
 EJEMPLOS = [("Me ahogo en tu recuerdo", "underwater light rays slow motion"),
             ("Las luces de la ciudad no me dejan dormir", "city lights night window bokeh"),
             ("Tú y yo bailando bajo la lluvia", "couple dancing in the rain night")]
+RESERVA_CHICAS = ["woman neon lights portrait", "goth girl dark", "model posing club lights", "girl pink hair neon",
+                  "woman dancing strobe lights", "beautiful woman face colored lights"]
 RESERVA = ["neon city night rain", "sunset clouds timelapse", "girl walking alone street night",
            "ocean waves slow motion", "car driving night highway lights", "smoke dark aesthetic",
            "candle flame dark", "forest fog morning"]
@@ -56,6 +58,12 @@ SISTEMA_CINE = (
     "night street'; sexy: 'woman dancing neon club night', 'confident woman red light portrait'; romantic: 'couple "
     "hugging sunset golden hour'), mixed with atmospheric shots (city lights, rain, car at night). 3 to 6 English "
     "words. No text, no logos.")
+SISTEMA_CHICAS = (
+    "You are the editor of a hyperpop / goth / Pinterest aesthetic music video. For each line of a Spanish song, write "
+    "the search query for a REAL stock video shot: mostly BEAUTIFUL YOUNG WOMEN (fashion model, goth girl in black, "
+    "alt girl, e-girl, woman with pink hair, model posing under neon, woman dancing with strobe lights, girl in club "
+    "lasers, close-up beautiful face colored lights), matching the feeling of the line. Strong lights, night, neon, "
+    "club, dark aesthetic. 3 to 6 English words. No text, no logos.")
 SISTEMA_ANIMO = ("Read the lyrics of a Spanish song and answer with ONE word describing its mood: "
                  "triste, sexy, fiesta or romantica.")
 
@@ -82,7 +90,7 @@ def _bajar(url, ruta):
     return ruta
 
 
-def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
+def material(lineas, analisis, destino, semilla=0, tematica="", cine=False, estetica=""):
     """Devuelve (clips, puntos, efectos): un clip por cada corte del montaje, el segundo en que empieza cada corte
     y el «look» de cada plano (vhs, neon, luces, pinterest) según el ánimo de la canción (solo con cine=True)."""
     clave = os.environ.get("PEXELS_API_KEY")
@@ -92,11 +100,12 @@ def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
     rng = random.Random(semilla)
     grupos = objetos._agrupar(lineas, analisis.duracion, min_dur=3.0, max_grupos=14) if lineas else []
     textos = [" ".join(l.texto for l in g) for g in grupos]
-    consultas = ia_texto.por_linea(textos, SISTEMA_CINE if cine else SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos",
+    consultas = ia_texto.por_linea(textos, SISTEMA_CHICAS if estetica == "chicas" else SISTEMA_CINE if cine else SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos",
                                    local=bool(clave)) if textos else None
-    consultas = [c or RESERVA[k % len(RESERVA)] for k, c in enumerate(consultas or [None] * len(grupos))]
+    reserva = RESERVA_CHICAS if estetica == "chicas" else RESERVA
+    consultas = [c or reserva[k % len(reserva)] for k, c in enumerate(consultas or [None] * len(grupos))]
     if not grupos:
-        consultas = RESERVA[:4]
+        consultas = reserva[:4]
     if tematica:
         print(f"[pro] Temática pedida: {tematica}", flush=True)
     os.makedirs(destino, exist_ok=True)
@@ -104,7 +113,7 @@ def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
     for k, q in enumerate(consultas):
         lista = [(i, u) for i, u in buscar(clave, q, rng) if i not in vistos]
         if not lista:
-            lista = [(i, u) for i, u in buscar(clave, RESERVA[(k + semilla) % len(RESERVA)], rng) if i not in vistos]
+            lista = [(i, u) for i, u in buscar(clave, reserva[(k + semilla) % len(reserva)], rng) if i not in vistos]
         vistos.update(i for i, _ in lista)
         rutas = [os.path.join(destino, f"clip-{i}.mp4") for i, _ in lista]
         descargas += [(u, r) for (_, u), r in zip(lista, rutas)]
@@ -121,8 +130,11 @@ def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
     efecto_grupo = [None] * len(por_grupo)
     if cine:  # ánimo de la canción → qué efectos se mezclan (una misma frase lleva el mismo efecto)
         import efectos_cine
-        animo = (ia_texto.por_linea([" / ".join(textos)[:3000]], SISTEMA_ANIMO, [], local=False) or ["triste"])[0]
-        animo = next((a for a in efectos_cine.POR_ANIMO if a in (animo or "").lower()), "triste")
+        if estetica in efectos_cine.POR_ANIMO:
+            animo = estetica
+        else:
+            animo = (ia_texto.por_linea([" / ".join(textos)[:3000]], SISTEMA_ANIMO, [], local=False) or ["triste"])[0]
+            animo = next((a for a in efectos_cine.POR_ANIMO if a in (animo or "").lower()), "triste")
         print(f"[pro] Ánimo de la canción: {animo}", flush=True)
         efecto_grupo = [rng.choice(efectos_cine.POR_ANIMO[animo]) for _ in por_grupo]
     # cortes al ritmo: más seguidos si la canción tiene energía

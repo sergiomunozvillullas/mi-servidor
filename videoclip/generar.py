@@ -187,6 +187,9 @@ def main(carpeta):
         resultado["escena"] = escena
         resultado["letra_animada"] = cfg.get("letra_animada", "mezcla")
         print(f"      Escenario: {escena} · letra: {resultado['letra_animada']}", flush=True)
+        estetica = "chicas" if escena == "chicas" else cfg.get("estetica", "")
+        if escena == "chicas":  # «Chicas»: el realista con chicas, hyperpop, gótico, Pinterest y focos
+            escena = "realista"
         pro = escena in ("pro", "realista")  # editor profesional: vídeo real según la letra, montado al ritmo
         clips_pro = puntos_pro = efectos_pro = None
         if pro:
@@ -197,7 +200,8 @@ def main(carpeta):
                 progreso.informar(56, "Buscando planos de vídeo reales para tu letra…", forzar=True)
                 try:
                     clips_pro, puntos_pro, efectos_pro = profesional.material(lineas, a, os.path.join(carpeta, "_clips"), semilla,
-                                                                 cfg.get("tematica", ""), cine=escena == "realista")
+                                                                 cfg.get("tematica", ""), cine=escena == "realista",
+                                                                 estetica=estetica)
                     resultado["material"] = ("vídeos reales (" + ("Pexels" if os.environ.get("PEXELS_API_KEY")
                                                                     else "Mixkit") + ")") if clips_pro else ""
                 except Exception as e:  # noqa: BLE001

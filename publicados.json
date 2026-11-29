@@ -1040,7 +1040,8 @@
   "subido": "2026-11-29T13:37:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T17:21:00+00:00"
  },
  {
   "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
@@ -1051,7 +1052,8 @@
   "subido": "2026-11-29T13:37:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T17:21:00+00:00"
  },
  {
   "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
@@ -1062,7 +1064,8 @@
   "subido": "2026-11-29T13:37:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T17:21:00+00:00"
  },
  {
   "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
@@ -1073,7 +1076,8 @@
   "subido": "2026-11-29T13:37:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T17:21:00+00:00"
  },
  {
   "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
@@ -1084,7 +1088,8 @@
   "subido": "2026-11-29T13:37:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T17:21:00+00:00"
  },
  {
   "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
@@ -1093,6 +1098,84 @@
   "url": "https://youtu.be/76WQQYfDkhk",
   "publicar_local": "2026-11-29T16:12:00+01:00",
   "subido": "2026-11-29T13:37:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-29T17:21:00+00:00"
+ },
+ {
+  "ruta": "largos/1129-17-largo-noticias-espana-elecciones-ormuz-ebola-2026",
+  "franja": "fijo",
+  "youtube": "bUu5SUwNe64",
+  "url": "https://youtu.be/bUu5SUwNe64",
+  "publicar_local": "2026-11-29T18:46:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1129-18-largo-incendios-petroleros-minas-estrecho-ormuz",
+  "franja": "fijo",
+  "youtube": "RYd6AKhDXwE",
+  "url": "https://youtu.be/RYd6AKhDXwE",
+  "publicar_local": "2026-11-29T19:06:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
+  "franja": "fijo",
+  "youtube": "plm5f8aguE4",
+  "url": "https://youtu.be/plm5f8aguE4",
+  "publicar_local": "2026-11-29T18:36:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
+  "franja": "fijo",
+  "youtube": "IVj9pz303QU",
+  "url": "https://youtu.be/IVj9pz303QU",
+  "publicar_local": "2026-11-29T18:56:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
+  "franja": "fijo",
+  "youtube": "_2mvLfqiKcg",
+  "url": "https://youtu.be/_2mvLfqiKcg",
+  "publicar_local": "2026-11-29T19:16:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
+  "franja": "fijo",
+  "youtube": "59ikRV-gWXY",
+  "url": "https://youtu.be/59ikRV-gWXY",
+  "publicar_local": "2026-11-29T19:36:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
+  "franja": "fijo",
+  "youtube": "G-deOMDRt50",
+  "url": "https://youtu.be/G-deOMDRt50",
+  "publicar_local": "2026-11-29T19:56:00+01:00",
+  "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

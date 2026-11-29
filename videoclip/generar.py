@@ -188,7 +188,7 @@ def main(carpeta):
         resultado["letra_animada"] = cfg.get("letra_animada", "mezcla")
         print(f"      Escenario: {escena} · letra: {resultado['letra_animada']}", flush=True)
         pro = escena in ("pro", "realista")  # editor profesional: vídeo real según la letra, montado al ritmo
-        clips_pro = puntos_pro = None
+        clips_pro = puntos_pro = efectos_pro = None
         if pro:
             import profesional
             clips_pro = estetico.clips_propios(fuente_dir) or None
@@ -196,7 +196,7 @@ def main(carpeta):
             if not clips_pro:
                 progreso.informar(56, "Buscando planos de vídeo reales para tu letra…", forzar=True)
                 try:
-                    clips_pro, puntos_pro = profesional.material(lineas, a, os.path.join(carpeta, "_clips"), semilla,
+                    clips_pro, puntos_pro, efectos_pro = profesional.material(lineas, a, os.path.join(carpeta, "_clips"), semilla,
                                                                  cfg.get("tematica", ""), cine=escena == "realista")
                     resultado["material"] = ("vídeos reales (" + ("Pexels" if os.environ.get("PEXELS_API_KEY")
                                                                     else "Mixkit") + ")") if clips_pro else ""
@@ -232,7 +232,7 @@ def main(carpeta):
             estetico.renderizar(a, lineas, clip, video, clips_pro, titulo=cfg.get("titulo", ""),
                                 minusculas=cfg.get("minusculas", False), modo_letra=modo_letra,
                                 modos_mezcla=cfg.get("modos_mezcla") or None, semilla=semilla,
-                                puntos=puntos_pro, pro=True, cine=escena == "realista")
+                                puntos=puntos_pro, pro=True, cine=escena == "realista", efectos_plano=efectos_pro)
             shutil.rmtree(os.path.join(carpeta, "_clips"), ignore_errors=True)
         elif escena in ("historia", "pro"):  # imágenes hechas por IA de lo que dice la letra
             import imagenes

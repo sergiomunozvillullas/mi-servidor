@@ -202,7 +202,8 @@ class Fuente:
 class Estetico:
     def __init__(self, analisis, lineas, clips, titulo="", filtro="calido", minusculas=True, semilla=0,
                  modo_letra="clasica", modos_mezcla=None, escena=None, puntos=None, mov3d=False,
-                 objetos=None, dir_objetos=None, pro=False, juego=False, portada=None, artista="", cine=False):
+                 objetos=None, dir_objetos=None, pro=False, juego=False, portada=None, artista="", cine=False, efectos_plano=None):
+        self.efectos_plano = efectos_plano or []  # «look» de cada plano (vhs, neon, luces, pinterest)
         self.cine = cine  # «de película»: clips acelerados, cámara con mucho movimiento, barridos y bandas negras
         self.velocidad = 1.35 if cine else 1.0
         self.juego = juego  # un solo vídeo de fondo (p. ej. un juego) que corre seguido, sin cortes ni filtros
@@ -501,6 +502,9 @@ def _dibujar_tramo(est, analisis, desde, hasta, salida, contador=None):
                     extra = est.anim.fondo(i / fps, ini) if est.anim else None
                     img = est._encuadre(fuente.siguiente(), prog, analisis.golpe[i], direccion, extra)
                     img = est._color(img, i)
+                    if n < len(est.efectos_plano) and est.efectos_plano[n]:
+                        import efectos_cine
+                        img = efectos_cine.aplicar(img, est.efectos_plano[n], i / fps, i, analisis.golpe[i])
                 desde_corte = i - f_ini
                 if est.cine and n > 0 and anterior is not None and desde_corte < 4:
                     # barrido de cámara (whip): el plano anterior sale volando y el nuevo entra con desenfoque

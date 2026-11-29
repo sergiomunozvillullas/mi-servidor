@@ -51,7 +51,13 @@ SISTEMA_CINE = (
     "You are the editor of a cinematic music video. For each line of a Spanish song, write the search query for a "
     "REAL stock video shot that looks like a MOVIE scene and matches what the line says or feels: dynamic camera "
     "movement, action, dramatic light, slow motion or fast motion (e.g. 'car drifting night city', 'running in rain "
-    "slow motion', 'drone flying over cliffs', 'neon street walking camera'). 3 to 6 English words. No text, no logos.")
+    "slow motion', 'drone flying over cliffs', 'neon street walking camera'). Pinterest aesthetic: most shots should "
+    "show a WOMAN whose attitude fits the song's mood (sad: 'sad woman crying by window rain', 'lonely girl walking "
+    "night street'; sexy: 'woman dancing neon club night', 'confident woman red light portrait'; romantic: 'couple "
+    "hugging sunset golden hour'), mixed with atmospheric shots (city lights, rain, car at night). 3 to 6 English "
+    "words. No text, no logos.")
+SISTEMA_ANIMO = ("Read the lyrics of a Spanish song and answer with ONE word describing its mood: "
+                 "triste, sexy, fiesta or romantica.")
 
 
 def _buscar_mixkit(q, rng, cuantos=3):
@@ -77,7 +83,8 @@ def _bajar(url, ruta):
 
 
 def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
-    """Devuelve (clips, puntos): un clip por cada corte del montaje, y el segundo en que empieza cada corte."""
+    """Devuelve (clips, puntos, efectos): un clip por cada corte del montaje, el segundo en que empieza cada corte
+    y el «look» de cada plano (vhs, neon, luces, pinterest) según el ánimo de la canción (solo con cine=True)."""
     clave = os.environ.get("PEXELS_API_KEY")
     cuantos = 6 if cine else 3  # de película: muchos planos distintos (cortes cada 1-2 beats)
     buscar = (lambda c, q, r: _buscar(c, q, r, cuantos)) if clave else (lambda c, q, r: _buscar_mixkit(q, r, cuantos))
@@ -110,13 +117,20 @@ def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
                 hechos.add(ruta)
     por_grupo = [[r for r in g if r in hechos] for g in por_grupo]
     if not any(por_grupo):
-        return None, None
+        return None, None, None
+    efecto_grupo = [None] * len(por_grupo)
+    if cine:  # ánimo de la canción → qué efectos se mezclan (una misma frase lleva el mismo efecto)
+        import efectos_cine
+        animo = (ia_texto.por_linea([" / ".join(textos)[:3000]], SISTEMA_ANIMO, [], local=False) or ["triste"])[0]
+        animo = next((a for a in efectos_cine.POR_ANIMO if a in (animo or "").lower()), "triste")
+        print(f"[pro] Ánimo de la canción: {animo}", flush=True)
+        efecto_grupo = [rng.choice(efectos_cine.POR_ANIMO[animo]) for _ in por_grupo]
     # cortes al ritmo: más seguidos si la canción tiene energía
     energia = float(np.mean(analisis.energia)) if len(analisis.energia) else 0.5
     objetivo = (0.7 if energia > 0.5 else 1.1) if cine else (1.7 if energia > 0.55 else 2.3)
     puntos = estetico.cortes(analisis, objetivo=objetivo)[:-1]
     inicios = [g[0].inicio for g in grupos] if grupos else [0.0]
-    clips, uso = [], {}
+    clips, uso, efectos = [], {}, []
     for t in puntos:
         k = max([j for j, ini in enumerate(inicios) if ini - 0.3 <= t] or [0])
         # si esa frase se quedó sin planos, se usa la más cercana que sí tenga
@@ -125,7 +139,8 @@ def material(lineas, analisis, destino, semilla=0, tematica="", cine=False):
         n = uso.get(k, 0)
         uso[k] = n + 1
         clips.append(por_grupo[k][n % len(por_grupo[k])])
-    return clips, puntos
+        efectos.append(efecto_grupo[k])
+    return clips, puntos, efectos
 
 
 def _intentar(url, ruta):

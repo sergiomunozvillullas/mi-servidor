@@ -1196,7 +1196,8 @@
   "subido": "2026-11-29T22:58:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T23:08:18+00:00"
  },
  {
   "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha",
@@ -1207,7 +1208,8 @@
   "subido": "2026-11-29T22:58:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T23:08:18+00:00"
  },
  {
   "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico",
@@ -1218,7 +1220,8 @@
   "subido": "2026-11-29T22:58:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T23:08:18+00:00"
  },
  {
   "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza",
@@ -1229,7 +1232,8 @@
   "subido": "2026-11-29T22:58:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T23:08:18+00:00"
  },
  {
   "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
@@ -1240,7 +1244,8 @@
   "subido": "2026-11-29T22:58:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T23:08:18+00:00"
  },
  {
   "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
@@ -1249,6 +1254,18 @@
   "url": "https://youtu.be/o_nJx-cGoxg",
   "publicar_local": "2026-11-30T01:33:00+01:00",
   "subido": "2026-11-29T22:58:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-29T23:08:18+00:00"
+ },
+ {
+  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026",
+  "franja": "fijo",
+  "youtube": "M9zy-Uwul_4",
+  "url": "https://youtu.be/M9zy-Uwul_4",
+  "publicar_local": "2026-11-30T20:00:00+01:00",
+  "subido": "2026-11-29T23:08:18+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

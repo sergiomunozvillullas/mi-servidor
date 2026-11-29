@@ -3635,5 +3635,55 @@
   "tipo": "borrado",
   "texto": "MP4 de «1129-17-tropas-el-salvador-desplegadas-haiti» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti"
+ },
+ {
+  "t": "2026-11-29T23:08:20+00:00",
+  "tipo": "programado",
+  "texto": "«Resumen semanal: Cambio político en España, tensión global y BCE 🌍» subido y programado para el 30/11/2026 a las 20:00",
+  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026",
+  "cuando": "2026-11-30T20:00:00+01:00",
+  "url": "https://youtu.be/M9zy-Uwul_4"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1129-23-contexto-elecciones-espana-nuevo-escenario-politico» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia"
+ },
+ {
+  "t": "2026-11-29T23:08:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo"
  }
 ]

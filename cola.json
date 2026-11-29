@@ -527,57 +527,39 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1128-17-tribunal-mar-rechaza-frenar-petroleo-malvinas",
-   "fecha": "2026-11-28",
-   "hora": "18:36",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1128-18-explosion-escuela-este-afganistan",
-   "fecha": "2026-11-28",
-   "hora": "18:56",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1128-18-crisis-migratoria-desborda-el-hierro",
-   "fecha": "2026-11-28",
-   "hora": "19:16",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1128-18-protestas-violentas-albania-dimision-rama",
-   "fecha": "2026-11-28",
-   "hora": "19:36",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1129-02-largo-resumen-noticias-mundo-cuatro-horas-29-noviemb",
+   "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion",
    "fecha": "2026-11-29",
-   "hora": "02:58",
+   "hora": "15:02",
    "ahora": true
   },
   {
-   "ruta": "shorts/1129-02-netanyahu-ofrece-gobierno-unidad-eisenkot",
+   "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
    "fecha": "2026-11-29",
-   "hora": "02:48",
+   "hora": "14:52",
    "ahora": true
   },
   {
-   "ruta": "shorts/1129-02-ucrania-ataca-buques-rusos-en-libia",
+   "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
    "fecha": "2026-11-29",
-   "hora": "03:08",
+   "hora": "15:12",
    "ahora": true
   },
   {
-   "ruta": "shorts/1129-02-eeuu-repele-drones-base-britanica",
+   "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
    "fecha": "2026-11-29",
-   "hora": "03:28",
+   "hora": "15:32",
    "ahora": true
   },
   {
-   "ruta": "shorts/1129-02-tiroteo-fiesta-airbnb-florida-thanksgiving",
+   "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
    "fecha": "2026-11-29",
-   "hora": "03:48",
+   "hora": "15:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
+   "fecha": "2026-11-29",
+   "hora": "16:12",
    "ahora": true
   }
  ]

@@ -1,85 +1,5 @@
 [
  {
-  "t": "2026-11-20T17:14:09+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia bombardea Kiev y daña tres puentes clave 💥 #Shorts» subido y programado para el 20/11/2026 a las 18:26",
-  "ruta": "shorts/1120-08-rusia-bombardea-kiev-puentes",
-  "cuando": "2026-11-20T18:26:07.355161+01:00",
-  "url": "https://youtu.be/IZk8VexhVSQ"
- },
- {
-  "t": "2026-11-20T17:14:10+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1120-08-rusia-bombardea-kiev-puentes"
- },
- {
-  "t": "2026-11-20T17:14:11+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐» está despegando: +127 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
-  "url": "https://youtu.be/P4JdLeGF2dU"
- },
- {
-  "t": "2026-11-20T17:14:11+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. y Venezuela firman un acuerdo militar histórico 🪖» está despegando: +85 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1118-21-eeuu-venezuela-acuerdo-militar",
-  "url": "https://youtu.be/WdMZESzROGM"
- },
- {
-  "t": "2026-11-20T17:14:11+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉» está despegando: +140 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
-  "url": "https://youtu.be/YM6tj8Ijx00"
- },
- {
-  "t": "2026-11-20T17:14:11+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢» está despegando: +29 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
-  "url": "https://youtu.be/xcx0XorlQpI"
- },
- {
-  "t": "2026-11-21T01:39:23+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Más de un millón de personas protestan e, Bolsonaro es hospitalizado de urgencia e, Irak entra en el feudo de Kataib Hezbolá, Dinamarca expulsa a un diplomático ruso )"
- },
- {
-  "t": "2026-11-21T01:39:26+00:00",
-  "tipo": "programado",
-  "texto": "«Bukele inscribe su candidatura para un tercer mandato 🗳️ #Shorts» subido y programado para el 21/11/2026 a las 02:51",
-  "ruta": "shorts/1120-08-bukele-inscribe-tercer-mandato",
-  "cuando": "2026-11-21T02:51:23.587314+01:00",
-  "url": "https://youtu.be/CzTMeSpdzkA"
- },
- {
-  "t": "2026-11-21T01:39:28+00:00",
-  "tipo": "programado",
-  "texto": "«La Voyager 1 supera un día luz de distancia de la Tierra 🚀 #Shorts» subido y programado para el 21/11/2026 a las 02:51",
-  "ruta": "shorts/1120-08-voyager-1-un-dia-luz",
-  "cuando": "2026-11-21T02:51:23.587314+01:00",
-  "url": "https://youtu.be/ZcWpw8qmI7s"
- },
- {
-  "t": "2026-11-21T01:39:31+00:00",
-  "tipo": "programado",
-  "texto": "«Debate en España por los centros de deportación en Ruanda ✈️ #Shorts» subido y programado para el 21/11/2026 a las 02:51",
-  "ruta": "shorts/1120-08-debate-deportaciones-ruanda-espana",
-  "cuando": "2026-11-21T02:51:23.587314+01:00",
-  "url": "https://youtu.be/973uMdl8Vko"
- },
- {
-  "t": "2026-11-21T01:39:34+00:00",
-  "tipo": "programado",
-  "texto": "«Dos misiles rusos caen en Polonia 🚨 #Shorts» subido y programado para el 21/11/2026 a las 02:51",
-  "ruta": "shorts/1120-17-misiles-rusos-impactan-polonia-alerta-otan",
-  "cuando": "2026-11-21T02:51:23.587314+01:00",
-  "url": "https://youtu.be/1F0dJpE1NVw"
- },
- {
   "t": "2026-11-21T01:39:36+00:00",
   "tipo": "programado",
   "texto": "«Qué significa la caída de misiles en Polonia 🌐 #Shorts» subido y programado para el 21/11/2026 a las 02:51",
@@ -3471,5 +3391,158 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-11-29T13:37:11+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (España vota este 29N con alta participac, Paquistán despliega tropas en Arabia Sau, Las claves del despliegue paquistaní en , Agreden a la periodista Laura de Chiclan, Murcia acude a los tribunales por el buq)"
+ },
+ {
+  "t": "2026-11-29T13:37:14+00:00",
+  "tipo": "programado",
+  "texto": "«España vota este 29N con alta participación electoral 🗳️» subido y programado para el 29/11/2026 a las 15:02",
+  "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion",
+  "cuando": "2026-11-29T15:02:00+01:00",
+  "url": "https://youtu.be/Ho2-DVc-KGQ"
+ },
+ {
+  "t": "2026-11-29T13:37:16+00:00",
+  "tipo": "programado",
+  "texto": "«España vota este 29N con alta participación 🗳️ #Shorts» subido y programado para el 29/11/2026 a las 14:52",
+  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
+  "cuando": "2026-11-29T14:52:00+01:00",
+  "url": "https://youtu.be/ZXV-PYkCcJc"
+ },
+ {
+  "t": "2026-11-29T13:37:18+00:00",
+  "tipo": "programado",
+  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦 #Shorts» subido y programado para el 29/11/2026 a las 15:12",
+  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
+  "cuando": "2026-11-29T15:12:00+01:00",
+  "url": "https://youtu.be/srs6vMCVgfU"
+ },
+ {
+  "t": "2026-11-29T13:37:20+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️ #Shorts» subido y programado para el 29/11/2026 a las 15:32",
+  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
+  "cuando": "2026-11-29T15:32:00+01:00",
+  "url": "https://youtu.be/rV-A1MKBiLU"
+ },
+ {
+  "t": "2026-11-29T13:37:22+00:00",
+  "tipo": "programado",
+  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤 #Shorts» subido y programado para el 29/11/2026 a las 15:52",
+  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
+  "cuando": "2026-11-29T15:52:00+01:00",
+  "url": "https://youtu.be/baQpF1j5HBI"
+ },
+ {
+  "t": "2026-11-29T13:37:24+00:00",
+  "tipo": "programado",
+  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢 #Shorts» subido y programado para el 29/11/2026 a las 16:12",
+  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
+  "cuando": "2026-11-29T16:12:00+01:00",
+  "url": "https://youtu.be/76WQQYfDkhk"
+ },
+ {
+  "t": "2026-11-29T13:37:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion"
+ },
+ {
+  "t": "2026-11-29T13:37:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n"
+ },
+ {
+  "t": "2026-11-29T13:37:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi"
+ },
+ {
+  "t": "2026-11-29T13:37:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi"
+ },
+ {
+  "t": "2026-11-29T13:37:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania"
+ },
+ {
+  "t": "2026-11-29T13:37:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +68 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+  "url": "https://youtu.be/exmi6VWeqkw"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +179 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
+  "url": "https://youtu.be/WAdHalncUr0"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público» está despegando: +41 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
+  "url": "https://youtu.be/zjwzEggIUDU"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni» está despegando: +286 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
+  "url": "https://youtu.be/Zt0qrEyrK6s"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +229 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+  "url": "https://youtu.be/aD0_UaBUDEc"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +275 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
+  "url": "https://youtu.be/8khuSmlmJDE"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴» está despegando: +88 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
+  "url": "https://youtu.be/ngW3zJiWgng"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️» está despegando: +187 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
+  "url": "https://youtu.be/CYzQ6IqzULM"
+ },
+ {
+  "t": "2026-11-29T13:37:30+00:00",
+  "tipo": "alerta",
+  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +36 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
+  "url": "https://youtu.be/d-Fe1c7TpwA"
  }
 ]

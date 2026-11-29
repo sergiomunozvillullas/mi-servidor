@@ -285,5 +285,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "hora": "02:33",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Rusia pone en servicio el submarino nuclear Perm» (43 vistas/h).",
+  "funciona": [
+   "«Rusia pone en servicio el submarino nuclear Perm»: 43 vistas/h",
+   "«Las claves del bloqueo naval de EE. UU. a los pu»: 36 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué te pica la boca cuando comes piña? 🍍» (1.3 M)",
+   "«🦩 ¿Cómo se vuelven rosas los flamencos? 😱» (1.1 M)"
+  ],
+  "mejorar": [
+   "«Ataque con drones en Kuwait: tensión entre Irán » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

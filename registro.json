@@ -1,195 +1,5 @@
 [
  {
-  "t": "2026-11-19T23:10:03+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump, Xi y Putin se reúnen en China por primera vez 🤝» está despegando: +363 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1118-21-trump-xi-putin-cumbre-china-ukrania",
-  "url": "https://youtu.be/UuM994rUUAU"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐» está despegando: +205 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
-  "url": "https://youtu.be/P4JdLeGF2dU"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania ataca por tercera vez el puente de Crimea 💥» está despegando: +910 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
-  "url": "https://youtu.be/CIDbtoGb8bg"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉» está despegando: +373 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
-  "url": "https://youtu.be/YM6tj8Ijx00"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1119-18-tercer-ataque-ucrania-puente-crimea» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1119-18-claves-ataque-puente-kerch-crimea» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1119-18-ataque-huti-rascacielos-riad-arabia-saudi» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi"
- },
- {
-  "t": "2026-11-19T23:10:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1119-18-ciberataque-con-ia-comision-europea» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea"
- },
- {
-  "t": "2026-11-20T07:19:21+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Rusia bombardea Kiev y daña tres puentes, Bukele inscribe su candidatura para un t, La Voyager 1 supera un día luz de distan, Debate en España por los centros de depo)"
- },
- {
-  "t": "2026-11-20T07:19:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
-  "url": "https://youtu.be/VSZIFP9YuEA"
- },
- {
-  "t": "2026-11-20T07:19:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n",
-  "url": "https://youtu.be/3MeFCsfOvIU"
- },
- {
-  "t": "2026-11-20T07:19:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran",
-  "url": "https://youtu.be/eckl12x3jPc"
- },
- {
-  "t": "2026-11-20T07:19:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido",
-  "url": "https://youtu.be/HngDVrhcQFQ"
- },
- {
-  "t": "2026-11-20T07:19:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec",
-  "url": "https://youtu.be/N4jbLhYRKnE"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves de la cumbre entre Trump, Xi y Putin 🌐» está despegando: +421 vistas en la última hora (×20 su media)",
-  "ruta": "shorts/1118-21-contexto-cumbre-trump-xi-putin",
-  "url": "https://youtu.be/P4JdLeGF2dU"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«La ONU condena a Birmania por genocidio contra los rohinyás ⚖️» está despegando: +322 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1119-13-onu-condena-birmania-genocidio-rohinyas",
-  "url": "https://youtu.be/cxUB4ZhWgBE"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania ataca por tercera vez el puente de Crimea 💥» está despegando: +301 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1119-18-tercer-ataque-ucrania-puente-crimea",
-  "url": "https://youtu.be/CIDbtoGb8bg"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué el puente de Crimea es vital para Putin 🌉» está despegando: +327 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1119-18-claves-ataque-puente-kerch-crimea",
-  "url": "https://youtu.be/YM6tj8Ijx00"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢» está despegando: +32 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
-  "url": "https://youtu.be/xcx0XorlQpI"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«Condenados cuatro hombres por abusos a una mujer drogada en Reino Unid» está despegando: +55 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido",
-  "url": "https://youtu.be/HngDVrhcQFQ"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "alerta",
-  "texto": "«China da un frío recibimiento a la primera ministra de Japón en la APE» está despegando: +1193 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec",
-  "url": "https://youtu.be/N4jbLhYRKnE"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-00-debate-cara-a-cara-sanchez-feijoo-29n» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-00-debate-cara-a-cara-sanchez-feijoo-29n"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-00-israel-eeuu-estudian-nuevos-ataques-iran» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-00-israel-eeuu-estudian-nuevos-ataques-iran"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido"
- },
- {
-  "t": "2026-11-20T07:19:28+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-00-frio-recibimiento-china-primera-ministra-japon-apec» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-00-frio-recibimiento-china-primera-ministra-japon-apec"
- },
- {
-  "t": "2026-11-20T17:14:07+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 6 vídeos nuevos (Dos misiles rusos caen en Polonia 🚨, Qué significa la caída de misiles en Pol, El Reino Unido y la UE resetean sus rela, La misión BepiColombo llega a Mercurio 🚀, El Ibex 35 pierde los 19.000 puntos 📉)"
- },
- {
   "t": "2026-11-20T17:14:09+00:00",
   "tipo": "programado",
   "texto": "«Rusia bombardea Kiev y daña tres puentes clave 💥 #Shorts» subido y programado para el 20/11/2026 a las 18:26",
@@ -3586,5 +3396,80 @@
   "tipo": "borrado",
   "texto": "MP4 de «1128-08-taiwan-elecciones-locales-presion-militar-china» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china"
+ },
+ {
+  "t": "2026-11-29T01:33:38+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Netanyahu propone ceder el poder a Eisen, Ucrania ataca buques rusos en Libia 🚢, EE. UU. repele un enjambre de drones en , Un muerto y seis heridos en una fiesta e)"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +89 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
+  "url": "https://youtu.be/exmi6VWeqkw"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +172 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
+  "url": "https://youtu.be/WAdHalncUr0"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público» está despegando: +60 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
+  "url": "https://youtu.be/zjwzEggIUDU"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni» está despegando: +448 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
+  "url": "https://youtu.be/Zt0qrEyrK6s"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +186 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+  "url": "https://youtu.be/aD0_UaBUDEc"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +391 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
+  "url": "https://youtu.be/8khuSmlmJDE"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴» está despegando: +99 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
+  "url": "https://youtu.be/ngW3zJiWgng"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️» está despegando: +312 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
+  "url": "https://youtu.be/CYzQ6IqzULM"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +96 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
+  "url": "https://youtu.be/d-Fe1c7TpwA"
+ },
+ {
+  "t": "2026-11-29T01:33:46+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

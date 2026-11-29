@@ -549,6 +549,36 @@
    "fecha": "2026-11-28",
    "hora": "19:36",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1129-02-largo-resumen-noticias-mundo-cuatro-horas-29-noviemb",
+   "fecha": "2026-11-29",
+   "hora": "02:58",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-02-netanyahu-ofrece-gobierno-unidad-eisenkot",
+   "fecha": "2026-11-29",
+   "hora": "02:48",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-02-ucrania-ataca-buques-rusos-en-libia",
+   "fecha": "2026-11-29",
+   "hora": "03:08",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-02-eeuu-repele-drones-base-britanica",
+   "fecha": "2026-11-29",
+   "hora": "03:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-02-tiroteo-fiesta-airbnb-florida-thanksgiving",
+   "fecha": "2026-11-29",
+   "hora": "03:48",
+   "ahora": true
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "carpeta": "curiosidades",
+ "tema": "y si desaparecen los elefantes",
+ "titulo": "¿Y si desaparecen los elefantes? 🐘",
+ "descripcion": "Los elefantes modelan su ecosistema: abren caminos, cavan pozos y dispersan semillas. Un estudio de 2019 en Science Advances estima que perder al elefante de bosque reduciría el carbono almacenado en los bosques centroafricanos. Imágenes reales de Mixkit.",
+ "fuentes": [
+  "Berzaghi et al. (2019) Carbon stocks in central African forests enhanced by elephant disturbance. Nature Geoscience https://www.nature.com/articles/s41561-019-0395-6",
+  "WWF – Elephants https://www.worldwildlife.org/species/african-elephant"
+ ],
+ "hashtags": [
+  "#elefantes",
+  "#animales",
+  "#naturaleza",
+  "#curiosidades"
+ ],
+ "miniatura": "¿Y SI DESAPARECEN LOS *ELEFANTES*?",
+ "estilo": "cine",
+ "prueba": "MÍO: animales cine «¿Y si desaparecen…?», gancho pregunta, 30 s",
+ "ambiente_forzado": "lofi"
+}

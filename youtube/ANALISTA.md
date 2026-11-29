@@ -81,3 +81,11 @@ y crea al Guionista pasándole tus 3 «probar».
 - Ten en cuenta las horas de subida de las franjas de `cola.json` al decidir la `hora` de cada vídeo.
 - Horas de subida: cuando veas qué horas dan más audiencia, escríbelas en tu pase (`estado.py pase analista productor …`)
   con la franja y la hora recomendadas, para que quien sube los vídeos ajuste la `hora` de esas franjas en `cola.json`.
+
+## Objetivo del dueño (29/11): pasar de ~1k a 10k+ vistas por vídeo
+Patrones de los Shorts en español con 1M+ vistas esta semana (`tendencias.json`):
+- Muy cortos: 14-45 s. Título = pregunta cotidiana o intriga («¿Por qué te pica la boca con la piña?», «Ya se sabe dónde está el Leviatán», «Trucos raros del cuerpo humano»).
+- Temas que casi todo el mundo se ha preguntado: cuerpo humano, animales, objetos de casa, la Luna. Los misterios históricos y el GTA van mal (<3 vistas/h).
+- Terror corto con reglas/leyendas («4 reglas para sobrevivir al…») y estacional (Navidad, Luna) también despega.
+- Lo nuestro que más se acerca: animales «¿Y si desaparecen…?» (61 vistas/h, ~900 vistas). Para llegar a 10k: más cuerpo humano y «¿Por qué…?» cotidianos, gancho en 1 s, final que invite a ver otra vez.
+- Menos vídeos y mejores: priorizar los tipos con más vistas/h; recortar GTA, misterio y largos.

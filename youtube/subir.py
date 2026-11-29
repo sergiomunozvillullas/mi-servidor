@@ -470,7 +470,8 @@ def miniaturas_pendientes(rama, acceso):
 
 
 BUSQUEDAS = ["curiosidades", "datos curiosos", "misterio sin resolver", "historia de terror", "ciencia explicada",
-             "sabías que", "espacio universo", "supervivencia"]
+             "sabías que", "espacio universo", "supervivencia",
+             "cuerpo humano por qué", "animales increíbles", "qué pasaría si", "por qué", "naturaleza rara", "navidad curiosidades"]
 
 
 def tendencias(rama, acceso, ahora_utc):

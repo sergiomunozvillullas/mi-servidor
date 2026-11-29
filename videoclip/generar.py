@@ -187,7 +187,7 @@ def main(carpeta):
         resultado["escena"] = escena
         resultado["letra_animada"] = cfg.get("letra_animada", "mezcla")
         print(f"      Escenario: {escena} · letra: {resultado['letra_animada']}", flush=True)
-        pro = escena == "pro"  # editor profesional: vídeo real según la letra, montado al ritmo
+        pro = escena in ("pro", "realista")  # editor profesional: vídeo real según la letra, montado al ritmo
         clips_pro = puntos_pro = None
         if pro:
             import profesional
@@ -198,13 +198,16 @@ def main(carpeta):
                 try:
                     clips_pro, puntos_pro = profesional.material(lineas, a, os.path.join(carpeta, "_clips"), semilla,
                                                                  cfg.get("tematica", ""))
-                    resultado["material"] = "vídeos reales (Pexels)" if clips_pro else ""
+                    resultado["material"] = ("vídeos reales (" + ("Pexels" if os.environ.get("PEXELS_API_KEY")
+                                                                    else "Mixkit") + ")") if clips_pro else ""
                 except Exception as e:  # noqa: BLE001
                     print(f"[pro] No pude traer vídeos: {e}", flush=True)
             if not clips_pro:  # sin vídeos: fotos realistas hechas por IA, con movimiento de cámara
                 print("[pro] Sin PEXELS_API_KEY: uso imágenes realistas de IA con movimiento de cámara.", flush=True)
                 resultado["material"] = "imágenes de IA con movimiento"
         modo_letra = cfg.get("letra_animada", "pro" if pro else "mezcla")
+        if escena == "realista":  # como las noticias: vídeo real y la letra limpia y sincronizada
+            modo_letra = "pro"
         if cfg.get("estilo", "estetico") == "musica":
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,

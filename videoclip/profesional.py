@@ -47,6 +47,17 @@ def _buscar(clave, q, rng, cuantos=3):
     return salida[:cuantos]
 
 
+def _buscar_mixkit(q, rng, cuantos=3):
+    """Mixkit: vídeos reales gratis y sin clave (lo mismo que usa el canal de noticias)."""
+    import sys
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "youtube"))
+    import mixkit
+    _, clips = mixkit.buscar(q, maximo=8)
+    salida = [(f"mk{vid}", url.replace("-1080.mp4", "-720.mp4")) for vid, _, url in clips]
+    rng.shuffle(salida)
+    return salida[:cuantos]
+
+
 def _bajar(url, ruta):
     with requests.get(url, stream=True, timeout=120) as r:
         r.raise_for_status()
@@ -59,8 +70,8 @@ def _bajar(url, ruta):
 def material(lineas, analisis, destino, semilla=0, tematica=""):
     """Devuelve (clips, puntos): un clip por cada corte del montaje, y el segundo en que empieza cada corte."""
     clave = os.environ.get("PEXELS_API_KEY")
-    if not clave:
-        return None, None
+    buscar = (lambda c, q, r: _buscar(c, q, r)) if clave else (lambda c, q, r: _buscar_mixkit(q, r))
+    print(f"[pro] Vídeos de {'Pexels' if clave else 'Mixkit (gratis, sin clave)'}", flush=True)
     rng = random.Random(semilla)
     grupos = objetos._agrupar(lineas, analisis.duracion, min_dur=3.0, max_grupos=14) if lineas else []
     textos = [" ".join(l.texto for l in g) for g in grupos]
@@ -73,11 +84,11 @@ def material(lineas, analisis, destino, semilla=0, tematica=""):
     os.makedirs(destino, exist_ok=True)
     vistos, por_grupo, descargas = set(), [], []
     for k, q in enumerate(consultas):
-        lista = [(i, u) for i, u in _buscar(clave, q, rng) if i not in vistos]
+        lista = [(i, u) for i, u in buscar(clave, q, rng) if i not in vistos]
         if not lista:
-            lista = [(i, u) for i, u in _buscar(clave, RESERVA[(k + semilla) % len(RESERVA)], rng) if i not in vistos]
+            lista = [(i, u) for i, u in buscar(clave, RESERVA[(k + semilla) % len(RESERVA)], rng) if i not in vistos]
         vistos.update(i for i, _ in lista)
-        rutas = [os.path.join(destino, f"pexels-{i}.mp4") for i, _ in lista]
+        rutas = [os.path.join(destino, f"clip-{i}.mp4") for i, _ in lista]
         descargas += [(u, r) for (_, u), r in zip(lista, rutas)]
         por_grupo.append(rutas)
         print(f"[pro] «{textos[k][:40] if k < len(textos) else ''}» → {q} ({len(rutas)} planos)", flush=True)

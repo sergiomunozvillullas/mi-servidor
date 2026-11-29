@@ -14,6 +14,29 @@ import imagenes
 import progreso
 
 
+def _gemini(textos, sistema, ejemplos):
+    """Gemini gratis (la misma clave que el canal de noticias: secreto GOOGLE_AI_KEY)."""
+    clave = os.environ.get("GOOGLE_AI_KEY")
+    if not clave:
+        return None
+    ej = "\n".join(f"{i + 1}. {e} -> {s}" for i, (e, s) in enumerate(ejemplos))
+    prompt = (f"{sistema}\n\nEjemplos:\n{ej}\n\nAnswer ONLY with a JSON array of strings, one per line, same order.\n\n"
+              + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos)))
+    cuerpo = {"contents": [{"parts": [{"text": prompt}]}],
+              "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}}
+    for m in ("gemini-3.7-flash", "gemini-3-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"):
+        try:
+            r = imagenes.requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                       json=cuerpo, headers={"x-goog-api-key": clave}, timeout=120)
+            lista = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+            lista = [str(x).strip() for x in lista]
+            if len(lista) >= len(textos):
+                return lista[:len(textos)]
+        except Exception as e:  # noqa: BLE001
+            print(f"[ia] Gemini {m} no pudo: {str(e)[:100]}", flush=True)
+    return None
+
+
 def _hf(textos, sistema, ejemplos):
     token = os.environ.get("HF_TOKEN")
     if not token:
@@ -79,7 +102,8 @@ def _local(textos, sistema, ejemplos, max_tokens, aviso):
 
 
 def por_linea(textos, sistema, ejemplos=(), max_tokens=24, aviso="La IA está leyendo tu letra"):
-    for nombre, pedir in (("Hugging Face (Qwen 72B)", lambda: _hf(textos, sistema, ejemplos)),
+    for nombre, pedir in (("Gemini", lambda: _gemini(textos, sistema, ejemplos)),
+                          ("Hugging Face (Qwen 72B)", lambda: _hf(textos, sistema, ejemplos)),
                           ("Qwen 2.5 en local", lambda: _local(textos, sistema, ejemplos, max_tokens, aviso))):
         try:
             r = pedir()

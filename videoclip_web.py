@@ -47,7 +47,8 @@ ESTILOS_LETRA = {
     "pantalla": "🔠 Pantalla completa palabra a palabra", "camara": "🎥 La cámara viaja entre frases"}
 LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_LETRA,
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
-ESCENARIOS = {"pro": "🎬 Editor profesional: vídeos reales según tu letra",
+ESCENARIOS = {"realista": "🎥 Realista: vídeos reales según tu letra (como las noticias)",
+              "pro": "🎬 Editor profesional: vídeos reales según tu letra",
               "app": "📱 App de música en 3D (reproductor, tarjeta Lyrics, chat…)",
               "poster": "🟩 Póster verde (letras gigantes de revista, duotono, cortes rápidos)",
               "tipografia": "📝 Notas tipográficas (serif en fondo blanco, palabra a palabra)",

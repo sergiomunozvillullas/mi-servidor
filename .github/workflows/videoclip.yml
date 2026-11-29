@@ -77,7 +77,7 @@ jobs:
               if cfg.get("solo_letra") or not tiene_letra:
                   voz = True
               escena = cfg.get("escena") or "clips"
-              if not cfg.get("solo_letra") and escena in ("mundo3d", "historia", "pro", "sorpresa"):
+              if not cfg.get("solo_letra") and escena in ("mundo3d", "historia", "pro", "realista", "sorpresa"):
                   ia = True
           print(f"pesado={str(pesado).lower()}\nvoz={str(voz).lower()}\nia={str(ia).lower()}")
           EOF
@@ -184,6 +184,7 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           LISTA: ${{ steps.cuales.outputs.lista }}
         run: |
           fallos=0

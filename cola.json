@@ -603,6 +603,42 @@
    "fecha": "2026-11-29",
    "hora": "19:56",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31",
+   "fecha": "2026-11-30",
+   "hora": "00:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha",
+   "fecha": "2026-11-30",
+   "hora": "00:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico",
+   "fecha": "2026-11-30",
+   "hora": "00:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza",
+   "fecha": "2026-11-30",
+   "hora": "00:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
+   "fecha": "2026-11-30",
+   "hora": "01:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
+   "fecha": "2026-11-30",
+   "hora": "01:33",
+   "ahora": true
   }
  ]
 }

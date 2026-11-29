@@ -1112,7 +1112,8 @@
   "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
  },
  {
   "ruta": "largos/1129-18-largo-incendios-petroleros-minas-estrecho-ormuz",
@@ -1123,7 +1124,8 @@
   "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
  },
  {
   "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
@@ -1134,7 +1136,8 @@
   "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
  },
  {
   "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
@@ -1145,7 +1148,8 @@
   "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
  },
  {
   "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
@@ -1156,7 +1160,8 @@
   "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
  },
  {
   "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
@@ -1167,7 +1172,8 @@
   "subido": "2026-11-29T17:21:00+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
  },
  {
   "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
@@ -1176,6 +1182,73 @@
   "url": "https://youtu.be/G-deOMDRt50",
   "publicar_local": "2026-11-29T19:56:00+01:00",
   "subido": "2026-11-29T17:21:00+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-11-29T22:58:02+00:00"
+ },
+ {
+  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31",
+  "franja": "fijo",
+  "youtube": "40EebOE6DCY",
+  "url": "https://youtu.be/40EebOE6DCY",
+  "publicar_local": "2026-11-30T00:23:00+01:00",
+  "subido": "2026-11-29T22:58:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha",
+  "franja": "fijo",
+  "youtube": "SuOPqTf5AP8",
+  "url": "https://youtu.be/SuOPqTf5AP8",
+  "publicar_local": "2026-11-30T00:13:00+01:00",
+  "subido": "2026-11-29T22:58:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico",
+  "franja": "fijo",
+  "youtube": "VVpLrtFc-fs",
+  "url": "https://youtu.be/VVpLrtFc-fs",
+  "publicar_local": "2026-11-30T00:33:00+01:00",
+  "subido": "2026-11-29T22:58:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza",
+  "franja": "fijo",
+  "youtube": "qYbGzvXmXZE",
+  "url": "https://youtu.be/qYbGzvXmXZE",
+  "publicar_local": "2026-11-30T00:53:00+01:00",
+  "subido": "2026-11-29T22:58:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
+  "franja": "fijo",
+  "youtube": "oYXOvEW-XT0",
+  "url": "https://youtu.be/oYXOvEW-XT0",
+  "publicar_local": "2026-11-30T01:13:00+01:00",
+  "subido": "2026-11-29T22:58:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
+  "franja": "fijo",
+  "youtube": "o_nJx-cGoxg",
+  "url": "https://youtu.be/o_nJx-cGoxg",
+  "publicar_local": "2026-11-30T01:33:00+01:00",
+  "subido": "2026-11-29T22:58:02+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

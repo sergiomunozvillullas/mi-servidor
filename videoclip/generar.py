@@ -210,8 +210,8 @@ def main(carpeta):
                 print("[pro] Sin PEXELS_API_KEY: uso imágenes realistas de IA con movimiento de cámara.", flush=True)
                 resultado["material"] = "imágenes de IA con movimiento"
         modo_letra = cfg.get("letra_animada", "pro" if pro else "mezcla")
-        if escena == "realista":  # como las noticias: vídeo real y la letra limpia y sincronizada
-            modo_letra = "pro"
+        if escena == "realista":  # vídeo real; la letra combina estilos (uno distinto en cada frase)
+            modo_letra = "combinado"
         if cfg.get("estilo", "estetico") == "musica":
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,

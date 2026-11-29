@@ -64,6 +64,11 @@ SISTEMA_CHICAS = (
     "alt girl, e-girl, woman with pink hair, model posing under neon, woman dancing with strobe lights, girl in club "
     "lasers, close-up beautiful face colored lights), matching the feeling of the line. Strong lights, night, neon, "
     "club, dark aesthetic. 3 to 6 English words. No text, no logos.")
+LITERAL = (" MOST IMPORTANT RULE: if the line names something concrete (an object, animal, place, body part, colour, "
+           "action, weather, vehicle, drink, money, fire, demons, angels, a scar, pink hair, the moon…), the shot MUST "
+           "show exactly that thing (e.g. 'tiene el pelo rosa' -> 'woman with pink hair', 'una cicatriz' -> 'close up "
+           "scar skin', 'veo demonios' -> 'dark figure red light demon', 'champán' -> 'champagne glass toast'). Only "
+           "when the line is abstract use the default style.")
 SISTEMA_ANIMO = ("Read the lyrics of a Spanish song and answer with ONE word describing its mood: "
                  "triste, sexy, fiesta or romantica.")
 
@@ -98,9 +103,11 @@ def material(lineas, analisis, destino, semilla=0, tematica="", cine=False, este
     buscar = (lambda c, q, r: _buscar(c, q, r, cuantos)) if clave else (lambda c, q, r: _buscar_mixkit(q, r, cuantos))
     print(f"[pro] Vídeos de {'Pexels' if clave else 'Mixkit (gratis, sin clave)'}", flush=True)
     rng = random.Random(semilla)
-    grupos = objetos._agrupar(lineas, analisis.duracion, min_dur=3.0, max_grupos=14) if lineas else []
+    grupos = objetos._agrupar(lineas, analisis.duracion, min_dur=1.8 if cine else 3.0,
+                              max_grupos=20 if cine else 14) if lineas else []
     textos = [" ".join(l.texto for l in g) for g in grupos]
-    consultas = ia_texto.por_linea(textos, SISTEMA_CHICAS if estetica == "chicas" else SISTEMA_CINE if cine else SISTEMA, EJEMPLOS, aviso="La IA está eligiendo los planos",
+    sistema = (SISTEMA_CHICAS if estetica == "chicas" else SISTEMA_CINE if cine else SISTEMA) + LITERAL
+    consultas = ia_texto.por_linea(textos, sistema, EJEMPLOS, aviso="La IA está eligiendo los planos",
                                    local=bool(clave)) if textos else None
     reserva = RESERVA_CHICAS if estetica == "chicas" else RESERVA
     consultas = [c or reserva[k % len(reserva)] for k, c in enumerate(consultas or [None] * len(grupos))]

@@ -2190,10 +2190,41 @@ class Poster(App):
         return self._efectos(img.convert("RGB"), t, golpe)
 
 
+class Combinado(App):
+    """Para poner encima de vídeo real: cada frase con un estilo distinto de los vídeos de referencia
+    (subtítulos palabra a palabra, palabras gigantes que golpean, chat, texto condensado con la última en cursiva,
+    tarjeta «Lyrics», notificaciones y palabras-tarjeta). No pinta fondo: el vídeo se ve siempre."""
+    ESCENAS = ["pro", "golpe", "chat", "grande", "tarjeta", "pro", "notificacion", "golpe", "pila"]
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self._pro = Pro(lineas, **op)
+
+    def poner_color(self, acento):
+        super().poner_color(acento)
+        self._pro.poner_color(acento)
+
+    def dibujar(self, img, t, golpe):
+        k = linea_activa(self.lineas, t, antes=0.4, despues=0.5) if self.lineas else None
+        if k is None:
+            return img
+        escena = self.plan[k]
+        if escena == "pro":
+            return self._pro.dibujar(img, t, golpe)
+        l = self.lineas[k]
+        sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
+        fin = min(sig - 0.08, l.fin + 0.5)
+        local = t - (l.inicio - 0.4)
+        salida = _lim((t - (fin - 0.16)) / 0.16)
+        img = img.convert("RGBA")
+        getattr(self, "_esc_" + escena)(img, l, t, golpe, local, salida)
+        return img.convert("RGB")
+
+
 class Mezcla(Base):
     def __init__(self, lineas, modos=None, **op):
         super().__init__(lineas, **op)
-        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster")]
+        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado")]
         self.rng.shuffle(disponibles)
         cola = []
         self.bloques = []
@@ -2244,13 +2275,13 @@ class Mezcla(Base):
 MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
          "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
          "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "pro": Pro, "app": App,
-         "tipografia": Tipografia, "poster": Poster, "mezcla": Mezcla}
+         "tipografia": Tipografia, "poster": Poster, "combinado": Combinado, "mezcla": Mezcla}
 
 
 def crear(modo, lineas, **opciones):
     if not lineas or modo in (None, "", "clasica"):
         return None
     if modo == "aleatorio":
-        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster")]
+        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado")]
         modo = random.Random(opciones.get("semilla", 0)).choice(posibles)
     return MODOS.get(modo, Mezcla)(lineas, **opciones)

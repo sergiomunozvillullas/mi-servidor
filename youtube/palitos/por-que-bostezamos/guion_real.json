@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El bostezo",
+ "escenas": [
+  {"texto": "¿Por qué *bostezamos*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/51324/51324-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Se creía que era *falta de oxígeno*. Es falso.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33743/33743-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Respirar más oxígeno *no lo evita*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/5598/5598-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "La hipótesis más fuerte: *enfriar el cerebro*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/51401/51401-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Aire fresco y *sangre fría* hacia la cabeza.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/7007/7007-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Y es *contagioso*. ¿Has bostezado leyendo esto?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/5595/5595-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}}
+ ]
+}

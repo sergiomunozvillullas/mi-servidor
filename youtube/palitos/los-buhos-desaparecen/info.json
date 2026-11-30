@@ -1,0 +1,10 @@
+{
+ "carpeta": "animales", "tema": "y si desaparecen los búhos",
+ "titulo": "¿Y si desaparecen los búhos? 🦉",
+ "descripcion": "Búhos y lechuzas son depredadores clave de roedores: una sola lechuza común come cientos al año y se usa como control natural de plagas en cultivos. Sin ellos, las poblaciones de ratones crecerían. Imágenes reales de Mixkit (licencia gratuita). Vídeo hecho con IA.",
+ "fuentes": ["The Barn Owl Trust – Barn owl diet https://www.barnowltrust.org.uk",
+             "Cornell Lab of Ornithology – Barn Owl https://www.allaboutbirds.org/guide/Barn_Owl"],
+ "hashtags": ["#buhos", "#animales", "#ecosistema", "#naturaleza"],
+ "miniatura": "¿Y SI NO HAY *BÚHOS*?",
+ "prueba": "MÍO: animales cine «¿Y si desaparecen…?», pregunta + final abierto, 30 s"
+}

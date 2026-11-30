@@ -1,303 +1,5 @@
 [
  {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "alerta",
-  "texto": "«El Reino Unido y la UE resetean sus relaciones 🤝» está despegando: +90 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1120-18-reino-unido-ue-acuerdo-movilidad-brexit",
-  "url": "https://youtu.be/oE8Lzpf35vY"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "alerta",
-  "texto": "«La misión BepiColombo llega a Mercurio 🚀» está despegando: +244 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1120-18-sonda-bepicolombo-llega-orbita-mercurio",
-  "url": "https://youtu.be/QGemcKhRobw"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "alerta",
-  "texto": "«El Ibex 35 pierde los 19.000 puntos 📉» está despegando: +47 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia",
-  "url": "https://youtu.be/HcnxPhHypRk"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "alerta",
-  "texto": "«GTA VI: cuántas copias se estiman el primer día 🎮» está despegando: +940 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1120-18-gta-vi-cifras-primeros-dias",
-  "url": "https://youtu.be/zMjtbmgzpVo"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-08-voyager-1-un-dia-luz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-08-voyager-1-un-dia-luz"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-08-debate-deportaciones-ruanda-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-08-debate-deportaciones-ruanda-espana"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-17-misiles-rusos-impactan-polonia-alerta-otan» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-17-misiles-rusos-impactan-polonia-alerta-otan"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-18-clave-polonia-impacto-misiles-frontera-otan» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-18-clave-polonia-impacto-misiles-frontera-otan"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-18-reino-unido-ue-acuerdo-movilidad-brexit» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-18-reino-unido-ue-acuerdo-movilidad-brexit"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-18-sonda-bepicolombo-llega-orbita-mercurio» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-18-sonda-bepicolombo-llega-orbita-mercurio"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-18-ibex-35-pierde-19000-caida-ia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia"
- },
- {
-  "t": "2026-11-21T12:50:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1120-18-gta-vi-cifras-primeros-dias» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1120-18-gta-vi-cifras-primeros-dias"
- },
- {
-  "t": "2026-11-21T21:51:13+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Un carguero ruso arde en el Báltico tras, Irán ataca tres petroleros y desvela una, México detiene a 'El Chapo Isidro', fugi, GTA VI bate récord histórico: 3.790 mill)"
- },
- {
-  "t": "2026-11-21T21:51:16+00:00",
-  "tipo": "programado",
-  "texto": "«Más de un millón de personas protestan en Italia contra Meloni 🪧 #Shorts» subido y programado para el 21/11/2026 a las 23:03",
-  "ruta": "shorts/1121-02-huelga-general-protestas-italia-meloni",
-  "cuando": "2026-11-21T23:03:13.726227+01:00",
-  "url": "https://youtu.be/-KJU_nKsnzo"
- },
- {
-  "t": "2026-11-21T21:51:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-02-huelga-general-protestas-italia-meloni"
- },
- {
-  "t": "2026-11-21T21:51:17+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque hutí contra el rascacielos más alto de Riad 🏢» está despegando: +65 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1119-18-ataque-huti-rascacielos-riad-arabia-saudi",
-  "url": "https://youtu.be/xcx0XorlQpI"
- },
- {
-  "t": "2026-11-21T21:51:17+00:00",
-  "tipo": "alerta",
-  "texto": "«La Comisión Europea sufre un ciberataque con IA 🤖» está despegando: +33 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1119-18-ciberataque-con-ia-comision-europea",
-  "url": "https://youtu.be/LiOahpz9jo8"
- },
- {
-  "t": "2026-11-22T06:47:19+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (España prorrogará el impuesto a la banca, Ucrania impulsa su industria militar en , California en alerta por mareas vivas ré, La cápsula Dragon regresa con éxito a la)"
- },
- {
-  "t": "2026-11-22T06:47:23+00:00",
-  "tipo": "programado",
-  "texto": "«Bolsonaro es hospitalizado de urgencia en Brasilia 🏥 #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/tbyHRNXn3hg"
- },
- {
-  "t": "2026-11-22T06:47:25+00:00",
-  "tipo": "programado",
-  "texto": "«Irak entra en el feudo de Kataib Hezbolá tras 12 años 🇮🇶 #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/y6MpzaUPYgY"
- },
- {
-  "t": "2026-11-22T06:47:27+00:00",
-  "tipo": "programado",
-  "texto": "«Dinamarca expulsa a un diplomático ruso por un complot 🇩🇰 #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/DBe3lJPTpdI"
- },
- {
-  "t": "2026-11-22T06:47:29+00:00",
-  "tipo": "programado",
-  "texto": "«GTA VI: los problemas del lanzamiento 🎮 #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-02-gta-vi-problemas-lanzamiento",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/EiLrfO1zrT4"
- },
- {
-  "t": "2026-11-22T06:47:31+00:00",
-  "tipo": "programado",
-  "texto": "«🌍 Bloqueo total en la COP31 por los combustibles fósiles #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/kh4Pjtz_xC8"
- },
- {
-  "t": "2026-11-22T06:47:32+00:00",
-  "tipo": "programado",
-  "texto": "«🤖 La ONU concluye sin prohibir los 'robots asesinos' de IA #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/RmiW9lChOMQ"
- },
- {
-  "t": "2026-11-22T06:47:34+00:00",
-  "tipo": "programado",
-  "texto": "«💶 La UE plantea recortar su presupuesto y gravar a las Big Tech #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/Aq7LHimis0s"
- },
- {
-  "t": "2026-11-22T06:47:36+00:00",
-  "tipo": "programado",
-  "texto": "«🎓 Europa aprueba 5.300 millones para el Erasmus+ de 2027 #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-13-europa-aprueba-5300-millones-erasmus-2027",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/4JZF4hCzVLQ"
- },
- {
-  "t": "2026-11-22T06:47:39+00:00",
-  "tipo": "programado",
-  "texto": "«GTA VI: qué opinan los críticos y los jugadores 🗣️ #Shorts» subido y programado para el 22/11/2026 a las 07:59",
-  "ruta": "shorts/1121-13-gta-vi-opiniones-criticos-jugadores",
-  "cuando": "2026-11-22T07:59:20.044968+01:00",
-  "url": "https://youtu.be/IF475AfOTf0"
- },
- {
-  "t": "2026-11-22T06:47:40+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1121-02-huelga-general-protestas-italia-meloni",
-  "url": "https://youtu.be/-KJU_nKsnzo"
- },
- {
-  "t": "2026-11-22T06:47:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal"
- },
- {
-  "t": "2026-11-22T06:47:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola"
- },
- {
-  "t": "2026-11-22T06:47:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato"
- },
- {
-  "t": "2026-11-22T06:47:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-02-gta-vi-problemas-lanzamiento"
- },
- {
-  "t": "2026-11-22T06:47:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles"
- },
- {
-  "t": "2026-11-22T06:47:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia"
- },
- {
-  "t": "2026-11-22T06:47:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech"
- },
- {
-  "t": "2026-11-22T06:47:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-13-europa-aprueba-5300-millones-erasmus-2027"
- },
- {
-  "t": "2026-11-22T06:47:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-13-gta-vi-opiniones-criticos-jugadores"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Anthropic logra la mayor salida a bolsa de la historia 📈» está despegando: +35 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia",
-  "url": "https://youtu.be/VSZIFP9YuEA"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia bombardea Kiev y daña tres puentes clave 💥» está despegando: +427 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1120-08-rusia-bombardea-kiev-puentes",
-  "url": "https://youtu.be/IZk8VexhVSQ"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«La Voyager 1 supera un día luz de distancia de la Tierra 🚀» está despegando: +538 vistas en la última hora (×17 su media)",
-  "ruta": "shorts/1120-08-voyager-1-un-dia-luz",
-  "url": "https://youtu.be/ZcWpw8qmI7s"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Debate en España por los centros de deportación en Ruanda ✈️» está despegando: +404 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1120-08-debate-deportaciones-ruanda-espana",
-  "url": "https://youtu.be/973uMdl8Vko"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Dos misiles rusos caen en Polonia 🚨» está despegando: +532 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1120-17-misiles-rusos-impactan-polonia-alerta-otan",
-  "url": "https://youtu.be/1F0dJpE1NVw"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«El Reino Unido y la UE resetean sus relaciones 🤝» está despegando: +884 vistas en la última hora (×26 su media)",
-  "ruta": "shorts/1120-18-reino-unido-ue-acuerdo-movilidad-brexit",
-  "url": "https://youtu.be/oE8Lzpf35vY"
- },
- {
-  "t": "2026-11-22T06:47:53+00:00",
-  "tipo": "alerta",
-  "texto": "«La misión BepiColombo llega a Mercurio 🚀» está despegando: +695 vistas en la última hora (×21 su media)",
-  "ruta": "shorts/1120-18-sonda-bepicolombo-llega-orbita-mercurio",
-  "url": "https://youtu.be/QGemcKhRobw"
- },
- {
   "t": "2026-11-22T06:47:53+00:00",
   "tipo": "alerta",
   "texto": "«El Ibex 35 pierde los 19.000 puntos 📉» está despegando: +285 vistas en la última hora (×25 su media)",
@@ -3685,5 +3387,163 @@
   "tipo": "borrado",
   "texto": "MP4 de «1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo"
+ },
+ {
+  "t": "2026-11-30T08:29:06+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Un terremoto de 7,4 sacude Alaska y acti, Israel acusa a Irán de desarrollar armas, La OPEP+ mantendrá su producción de petr, Los Ángeles en alerta por una tormenta d)"
+ },
+ {
+  "t": "2026-11-30T08:29:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31",
+  "url": "https://youtu.be/40EebOE6DCY"
+ },
+ {
+  "t": "2026-11-30T08:29:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha",
+  "url": "https://youtu.be/SuOPqTf5AP8"
+ },
+ {
+  "t": "2026-11-30T08:29:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico",
+  "url": "https://youtu.be/VVpLrtFc-fs"
+ },
+ {
+  "t": "2026-11-30T08:29:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza",
+  "url": "https://youtu.be/qYbGzvXmXZE"
+ },
+ {
+  "t": "2026-11-30T08:29:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
+  "url": "https://youtu.be/oYXOvEW-XT0"
+ },
+ {
+  "t": "2026-11-30T08:29:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
+  "url": "https://youtu.be/o_nJx-cGoxg"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +101 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
+  "url": "https://youtu.be/WAdHalncUr0"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +118 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
+  "url": "https://youtu.be/aD0_UaBUDEc"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«España vota este 29N con alta participación 🗳️» está despegando: +191 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
+  "url": "https://youtu.be/ZXV-PYkCcJc"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦» está despegando: +276 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
+  "url": "https://youtu.be/srs6vMCVgfU"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️» está despegando: +206 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
+  "url": "https://youtu.be/rV-A1MKBiLU"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +74 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
+  "url": "https://youtu.be/baQpF1j5HBI"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢» está despegando: +94 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
+  "url": "https://youtu.be/76WQQYfDkhk"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨» está despegando: +80 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
+  "url": "https://youtu.be/plm5f8aguE4"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué es crucial la crisis en Ormuz 🌍» está despegando: +74 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
+  "url": "https://youtu.be/IVj9pz303QU"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Más de 6.000 muertos por ébola en el Congo ⚠️» está despegando: +44 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
+  "url": "https://youtu.be/_2mvLfqiKcg"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Suiza vota relajar la venta de armas 🇨🇭» está despegando: +83 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
+  "url": "https://youtu.be/59ikRV-gWXY"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Soldados salvadoreños patrullan Haití 🪖» está despegando: +560 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
+  "url": "https://youtu.be/G-deOMDRt50"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania lanza un ataque masivo con más de mil drones contra Rusia 🛸» está despegando: +349 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
+  "url": "https://youtu.be/oYXOvEW-XT0"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "alerta",
+  "texto": "«La cumbre del clima COP31 termina en rotundo fracaso sin acuerdo 🌍» está despegando: +31 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
+  "url": "https://youtu.be/o_nJx-cGoxg"
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-11-30T08:29:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1130-00-resumen-resumen-semana-29-noviembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026"
  }
 ]

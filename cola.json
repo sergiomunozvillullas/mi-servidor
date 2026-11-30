@@ -644,6 +644,36 @@
    "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026",
    "fecha": "2026-11-30",
    "hora": "20:00"
+  },
+  {
+   "ruta": "largos/1130-09-largo-noticias-mundo-4-horas-30-noviembre-2026",
+   "fecha": "2026-11-30",
+   "hora": "09:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1130-09-terremoto-magnitud-7-4-alaska-alerta-tsunami",
+   "fecha": "2026-11-30",
+   "hora": "09:44",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1130-09-israel-presiona-eeuu-tension-iran-armas-quimicas",
+   "fecha": "2026-11-30",
+   "hora": "10:04",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1130-09-opep-mantiene-produccion-petroleo-primer-trimestre-2",
+   "fecha": "2026-11-30",
+   "hora": "10:24",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1130-09-los-angeles-alerta-tormenta-historica-inundaciones",
+   "fecha": "2026-11-30",
+   "hora": "10:44",
+   "ahora": true
   }
  ]
 }

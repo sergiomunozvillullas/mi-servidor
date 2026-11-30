@@ -312,5 +312,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "09:29",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Soldados salvadoreños patrullan Haití 🪖» (69 vistas/h).",
+  "funciona": [
+   "«Soldados salvadoreños patrullan Haití 🪖»: 69 vistas/h",
+   "«Ucrania lanza un ataque masivo con más de mil dr»: 42 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué te pica la boca cuando comes piña? 🍍» (1.7 M)",
+   "«🦩 ¿Cómo se vuelven rosas los flamencos? 😱» (1.2 M)"
+  ],
+  "mejorar": [
+   "«Elecciones en España, tensión en Ormuz y brote d» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: por qué, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de por qué, lo que más sube esta semana"
+  ]
  }
 ]

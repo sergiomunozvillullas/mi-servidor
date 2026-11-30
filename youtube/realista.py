@@ -139,6 +139,7 @@ def generar(tema):
     final.parent.mkdir(parents=True, exist_ok=True)
     cache = carpeta / "voz"
     cache.mkdir(parents=True, exist_ok=True)
+    G.VOZ = guion.get("voz") or G.VOZ  # voz edge-tts opcional por guion (p. ej. "es-ES-ElviraNeural")
     G.aviso(f"\n=== {tema} · realista · {W}x{H} ===")
     with tempfile.TemporaryDirectory(prefix="real_") as t:
         tmp = Path(t)

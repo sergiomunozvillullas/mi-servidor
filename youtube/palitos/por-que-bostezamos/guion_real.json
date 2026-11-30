@@ -2,6 +2,7 @@
  "formato": "vertical",
  "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
  "cine": true,
+ "voz": "es-ES-ElviraNeural",
  "titulo": "El bostezo",
  "escenas": [
   {"texto": "¿Por qué *bostezamos*?",

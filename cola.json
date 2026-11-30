@@ -646,33 +646,39 @@
    "hora": "20:00"
   },
   {
-   "ruta": "largos/1130-09-largo-noticias-mundo-4-horas-30-noviembre-2026",
+   "ruta": "largos/1130-22-largo-resumen-noticias-30-noviembre-2026",
    "fecha": "2026-11-30",
-   "hora": "09:54",
+   "hora": "23:04",
    "ahora": true
   },
   {
-   "ruta": "shorts/1130-09-terremoto-magnitud-7-4-alaska-alerta-tsunami",
+   "ruta": "shorts/1130-22-duterte-se-declara-no-culpable-en-la-haya",
    "fecha": "2026-11-30",
-   "hora": "09:44",
+   "hora": "22:54",
    "ahora": true
   },
   {
-   "ruta": "shorts/1130-09-israel-presiona-eeuu-tension-iran-armas-quimicas",
+   "ruta": "shorts/1130-22-claves-juicio-rodrigo-duterte-cpi",
    "fecha": "2026-11-30",
-   "hora": "10:04",
+   "hora": "23:14",
    "ahora": true
   },
   {
-   "ruta": "shorts/1130-09-opep-mantiene-produccion-petroleo-primer-trimestre-2",
+   "ruta": "shorts/1130-22-ciberataque-con-ia-golpea-servicios-sociales-reino-u",
    "fecha": "2026-11-30",
-   "hora": "10:24",
+   "hora": "23:34",
    "ahora": true
   },
   {
-   "ruta": "shorts/1130-09-los-angeles-alerta-tormenta-historica-inundaciones",
+   "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
    "fecha": "2026-11-30",
-   "hora": "10:44",
+   "hora": "23:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1130-22-detenido-en-colombia-fuga-pique-m30-madrid",
+   "fecha": "2026-12-01",
+   "hora": "00:14",
    "ahora": true
   }
  ]

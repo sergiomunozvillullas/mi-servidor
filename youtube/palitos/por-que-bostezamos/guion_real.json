@@ -1,0 +1,62 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: Mixkit (licencia libre). Imágenes ilustrativas",
+ "titulo": "BOSTEZO",
+ "escenas": [
+  {
+   "texto": "¿Por qué bostezamos? Aún *nadie lo sabe seguro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47572/47572-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un bostezo dura de media unos *seis segundos*. Y lo hacemos hasta antes de nacer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51324/51324-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La idea más conocida dice que sirve para *enfriar el cerebro*, con el aire fresco que entra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51385/51385-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero no está probado del todo. Otras teorías hablan de despertarnos o de regular la presión del oído.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51393/51393-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y además es *contagioso*: ver a alguien bostezar puede bastar para que tú también lo hagas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51402/51402-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te ha tocado bostezar mientras veías esto?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51396/51396-1080.mp4",
+    "desde": 1
+   }
+  }
+ ]
+}

@@ -339,5 +339,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de por qué, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-01",
+  "hora": "17:06",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Cae en Colombia el fugado por el mortal pique de» (25 vistas/h).",
+  "funciona": [
+   "«Cae en Colombia el fugado por el mortal pique de»: 25 vistas/h",
+   "«Soldados salvadoreños patrullan Haití 🪖»: 22 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué este robot no agarra el lápiz? 😱🤖» (1.9 M)",
+   "«¿Por qué a los niños les duele hacerse trenzas africanas?» (1.3 M)"
+  ],
+  "mejorar": [
+   "«Dimisión de Sánchez, juicio a Duterte y fuerza d» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: por qué, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de por qué, lo que más sube esta semana"
+  ]
  }
 ]

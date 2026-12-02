@@ -1342,5 +1342,71 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-01T16:06:55+00:00"
+ },
+ {
+  "ruta": "largos/1202-15-largo-noticias-4-horas-2-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "S_z_DWddA3c",
+  "url": "https://youtu.be/S_z_DWddA3c",
+  "publicar_local": "2026-12-02T15:36:00+01:00",
+  "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
+  "franja": "fijo",
+  "youtube": "3N_LmAPVtaI",
+  "url": "https://youtu.be/3N_LmAPVtaI",
+  "publicar_local": "2026-12-02T15:26:00+01:00",
+  "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
+  "franja": "fijo",
+  "youtube": "05DiobXjLF4",
+  "url": "https://youtu.be/05DiobXjLF4",
+  "publicar_local": "2026-12-02T15:46:00+01:00",
+  "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana",
+  "franja": "fijo",
+  "youtube": "T1LhqCpgjpA",
+  "url": "https://youtu.be/T1LhqCpgjpA",
+  "publicar_local": "2026-12-02T16:06:00+01:00",
+  "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial",
+  "franja": "fijo",
+  "youtube": "8OLjpCPRWVw",
+  "url": "https://youtu.be/8OLjpCPRWVw",
+  "publicar_local": "2026-12-02T16:26:00+01:00",
+  "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele",
+  "franja": "fijo",
+  "youtube": "_FrW5nwlUj0",
+  "url": "https://youtu.be/_FrW5nwlUj0",
+  "publicar_local": "2026-12-02T16:46:00+01:00",
+  "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

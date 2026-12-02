@@ -1,350 +1,5 @@
 [
  {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "alerta",
-  "texto": "«💶 La UE plantea recortar su presupuesto y gravar a las Big Tech» está despegando: +98 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech",
-  "url": "https://youtu.be/Aq7LHimis0s"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "alerta",
-  "texto": "«🎓 Europa aprueba 5.300 millones para el Erasmus+ de 2027» está despegando: +80 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1121-13-europa-aprueba-5300-millones-erasmus-2027",
-  "url": "https://youtu.be/4JZF4hCzVLQ"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "alerta",
-  "texto": "«GTA VI: qué opinan los críticos y los jugadores 🗣️» está despegando: +334 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1121-13-gta-vi-opiniones-criticos-jugadores",
-  "url": "https://youtu.be/IF475AfOTf0"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-02-gta-vi-problemas-lanzamiento» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-02-gta-vi-problemas-lanzamiento"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-13-cop31-bloqueo-combustibles-fosiles» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-13-onu-sin-prohibicion-robots-asesinos-ia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-13-europa-aprueba-5300-millones-erasmus-2027» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-13-europa-aprueba-5300-millones-erasmus-2027"
- },
- {
-  "t": "2026-11-22T16:26:06+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-13-gta-vi-opiniones-criticos-jugadores» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-13-gta-vi-opiniones-criticos-jugadores"
- },
- {
-  "t": "2026-11-22T22:10:50+00:00",
-  "tipo": "programado",
-  "texto": "«Un carguero ruso arde en el Báltico tras ser atacado con drones 🚢 #Shorts» subido y programado para el 22/11/2026 a las 23:22",
-  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones",
-  "cuando": "2026-11-22T23:22:48.363304+01:00",
-  "url": "https://youtu.be/htTRU45Aq3g"
- },
- {
-  "t": "2026-11-22T22:10:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones"
- },
- {
-  "t": "2026-11-23T01:05:10+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Ataque con drones hunde un buque ruso en, Por qué el ataque en Libia cambia la gue, Apagones masivos en Ucrania tras ataques, Caos aéreo en EE. UU. por un fallo infor, Fuerte rebote en Wall Street tras el des)"
- },
- {
-  "t": "2026-11-23T01:05:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones",
-  "url": "https://youtu.be/htTRU45Aq3g"
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "alerta",
-  "texto": "«El Ibex 35 pierde los 19.000 puntos 📉» está despegando: +45 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1120-18-ibex-35-pierde-19000-caida-ia",
-  "url": "https://youtu.be/HcnxPhHypRk"
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "alerta",
-  "texto": "«Bolsonaro es hospitalizado de urgencia en Brasilia 🏥» está despegando: +61 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal",
-  "url": "https://youtu.be/tbyHRNXn3hg"
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "alerta",
-  "texto": "«Irak entra en el feudo de Kataib Hezbolá tras 12 años 🇮🇶» está despegando: +112 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola",
-  "url": "https://youtu.be/y6MpzaUPYgY"
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "alerta",
-  "texto": "«🌍 Bloqueo total en la COP31 por los combustibles fósiles» está despegando: +85 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles",
-  "url": "https://youtu.be/kh4Pjtz_xC8"
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "alerta",
-  "texto": "«🤖 La ONU concluye sin prohibir los 'robots asesinos' de IA» está despegando: +40 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia",
-  "url": "https://youtu.be/RmiW9lChOMQ"
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-11-23T01:05:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-22-carguero-ruso-en-llamas-baltico-drones» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones"
- },
- {
-  "t": "2026-11-23T14:32:18+00:00",
-  "tipo": "programado",
-  "texto": "«Irán ataca tres petroleros y desvela una 'ciudad de misiles' 🚀 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/d9HhWANGnZc"
- },
- {
-  "t": "2026-11-23T14:32:21+00:00",
-  "tipo": "programado",
-  "texto": "«México detiene a 'El Chapo Isidro', fugitivo clave del FBI 🚨 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1121-22-captura-chapo-isidro-mexico-fbi",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/5xrv2iL-m0Q"
- },
- {
-  "t": "2026-11-23T14:32:23+00:00",
-  "tipo": "programado",
-  "texto": "«GTA VI bate récord histórico: 3.790 millones en 24 horas 🎮 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1121-22-gta-6-record-ventas-lanzamiento-historico",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/-uWGxAYMOgs"
- },
- {
-  "t": "2026-11-23T14:32:26+00:00",
-  "tipo": "programado",
-  "texto": "«España prorrogará el impuesto a la banca para vivienda 🏦 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1122-07-espana-prorroga-impuesto-banca-vivienda-2027",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/bUMx6nHzPus"
- },
- {
-  "t": "2026-11-23T14:32:28+00:00",
-  "tipo": "programado",
-  "texto": "«Ucrania impulsa su industria militar en la UE 🇪🇺 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/aaB1AxCk1OY"
- },
- {
-  "t": "2026-11-23T14:32:31+00:00",
-  "tipo": "programado",
-  "texto": "«California en alerta por mareas vivas récord 🌊 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/SF-YPG74x7Y"
- },
- {
-  "t": "2026-11-23T14:32:34+00:00",
-  "tipo": "programado",
-  "texto": "«La cápsula Dragon regresa con éxito a la Tierra 🚀 #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/dm4alABA6d4"
- },
- {
-  "t": "2026-11-23T14:32:36+00:00",
-  "tipo": "programado",
-  "texto": "«Corea del Norte intensifica su programa nuclear y rechaza hablar con E #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/RrhgQoLHXdw"
- },
- {
-  "t": "2026-11-23T14:32:39+00:00",
-  "tipo": "programado",
-  "texto": "«Marc Márquez hace historia y conquista su décimo título mundial #Shorts» subido y programado para el 23/11/2026 a las 15:44",
-  "ruta": "shorts/1122-17-marc-marquez-decimo-titulo-mundial-motogp",
-  "cuando": "2026-11-23T15:44:15.080139+01:00",
-  "url": "https://youtu.be/V9uu4Ki4c4g"
- },
- {
-  "t": "2026-11-23T14:32:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles"
- },
- {
-  "t": "2026-11-23T14:32:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-22-captura-chapo-isidro-mexico-fbi"
- },
- {
-  "t": "2026-11-23T14:32:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1121-22-gta-6-record-ventas-lanzamiento-historico"
- },
- {
-  "t": "2026-11-23T14:32:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-07-espana-prorroga-impuesto-banca-vivienda-2027"
- },
- {
-  "t": "2026-11-23T14:32:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue"
- },
- {
-  "t": "2026-11-23T14:32:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas"
- },
- {
-  "t": "2026-11-23T14:32:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei"
- },
- {
-  "t": "2026-11-23T14:32:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un"
- },
- {
-  "t": "2026-11-23T14:32:50+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-17-marc-marquez-decimo-titulo-mundial-motogp"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Bolsonaro es hospitalizado de urgencia en Brasilia 🏥» está despegando: +238 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal",
-  "url": "https://youtu.be/tbyHRNXn3hg"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Irak entra en el feudo de Kataib Hezbolá tras 12 años 🇮🇶» está despegando: +324 vistas en la última hora (×17 su media)",
-  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola",
-  "url": "https://youtu.be/y6MpzaUPYgY"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Dinamarca expulsa a un diplomático ruso por un complot 🇩🇰» está despegando: +188 vistas en la última hora (×21 su media)",
-  "ruta": "shorts/1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato",
-  "url": "https://youtu.be/DBe3lJPTpdI"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«GTA VI: los problemas del lanzamiento 🎮» está despegando: +139 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1121-02-gta-vi-problemas-lanzamiento",
-  "url": "https://youtu.be/EiLrfO1zrT4"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«🌍 Bloqueo total en la COP31 por los combustibles fósiles» está despegando: +263 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles",
-  "url": "https://youtu.be/kh4Pjtz_xC8"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«🤖 La ONU concluye sin prohibir los 'robots asesinos' de IA» está despegando: +156 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia",
-  "url": "https://youtu.be/RmiW9lChOMQ"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«💶 La UE plantea recortar su presupuesto y gravar a las Big Tech» está despegando: +47 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech",
-  "url": "https://youtu.be/Aq7LHimis0s"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«🎓 Europa aprueba 5.300 millones para el Erasmus+ de 2027» está despegando: +53 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1121-13-europa-aprueba-5300-millones-erasmus-2027",
-  "url": "https://youtu.be/4JZF4hCzVLQ"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«GTA VI: qué opinan los críticos y los jugadores 🗣️» está despegando: +158 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1121-13-gta-vi-opiniones-criticos-jugadores",
-  "url": "https://youtu.be/IF475AfOTf0"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Un carguero ruso arde en el Báltico tras ser atacado con drones 🚢» está despegando: +354 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1121-22-carguero-ruso-en-llamas-baltico-drones",
-  "url": "https://youtu.be/htTRU45Aq3g"
- },
- {
   "t": "2026-11-23T14:32:51+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles» borrado de GitHub (ya está en YouTube)",
@@ -3736,5 +3391,129 @@
   "tipo": "borrado",
   "texto": "MP4 de «1130-22-detenido-en-colombia-fuga-pique-m30-madrid» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1130-22-detenido-en-colombia-fuga-pique-m30-madrid"
+ },
+ {
+  "t": "2026-12-02T14:11:40+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE.UU. advierte que la guerra de Ucrania, ¿Qué significa la alerta sobre la extens, José Félix Tezanos dimite como president, EE.UU. acusa a China de probar un arma e, El Salvador juzga a más de 500 presuntos)"
+ },
+ {
+  "t": "2026-12-02T14:11:44+00:00",
+  "tipo": "programado",
+  "texto": "«Guerra en Ucrania, dimisiones y Zapatero investigado 📰» subido y programado para el 02/12/2026 a las 15:36",
+  "ruta": "largos/1202-15-largo-noticias-4-horas-2-diciembre-2026",
+  "cuando": "2026-12-02T15:36:00+01:00",
+  "url": "https://youtu.be/S_z_DWddA3c"
+ },
+ {
+  "t": "2026-12-02T14:11:46+00:00",
+  "tipo": "programado",
+  "texto": "«EE.UU. advierte que la guerra de Ucrania puede extenderse #Shorts» subido y programado para el 02/12/2026 a las 15:26",
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
+  "cuando": "2026-12-02T15:26:00+01:00",
+  "url": "https://youtu.be/3N_LmAPVtaI"
+ },
+ {
+  "t": "2026-12-02T14:11:47+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué significa la alerta sobre la extensión de la guerra? #Shorts» subido y programado para el 02/12/2026 a las 15:46",
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
+  "cuando": "2026-12-02T15:46:00+01:00",
+  "url": "https://youtu.be/05DiobXjLF4"
+ },
+ {
+  "t": "2026-12-02T14:11:50+00:00",
+  "tipo": "programado",
+  "texto": "«José Félix Tezanos dimite como presidente del CIS #Shorts» subido y programado para el 02/12/2026 a las 16:06",
+  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana",
+  "cuando": "2026-12-02T16:06:00+01:00",
+  "url": "https://youtu.be/T1LhqCpgjpA"
+ },
+ {
+  "t": "2026-12-02T14:11:54+00:00",
+  "tipo": "programado",
+  "texto": "«EE.UU. acusa a China de probar un arma espacial antisatélite #Shorts» subido y programado para el 02/12/2026 a las 16:26",
+  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial",
+  "cuando": "2026-12-02T16:26:00+01:00",
+  "url": "https://youtu.be/8OLjpCPRWVw"
+ },
+ {
+  "t": "2026-12-02T14:11:56+00:00",
+  "tipo": "programado",
+  "texto": "«El Salvador juzga a más de 500 presuntos líderes pandilleros #Shorts» subido y programado para el 02/12/2026 a las 16:46",
+  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele",
+  "cuando": "2026-12-02T16:46:00+01:00",
+  "url": "https://youtu.be/_FrW5nwlUj0"
+ },
+ {
+  "t": "2026-12-02T14:11:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1202-15-largo-noticias-4-horas-2-diciembre-2026"
+ },
+ {
+  "t": "2026-12-02T14:12:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa"
+ },
+ {
+  "t": "2026-12-02T14:12:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania"
+ },
+ {
+  "t": "2026-12-02T14:12:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana"
+ },
+ {
+  "t": "2026-12-02T14:12:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial"
+ },
+ {
+  "t": "2026-12-02T14:12:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele"
+ },
+ {
+  "t": "2026-12-02T14:12:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Duterte se declara no culpable en La Haya ⚖️» está despegando: +35 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/1130-22-duterte-se-declara-no-culpable-en-la-haya",
+  "url": "https://youtu.be/--kgU5eRzrI"
+ },
+ {
+  "t": "2026-12-02T14:12:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Hackers usan IA para vulnerar pensiones en Reino Unido 💻» está despegando: +24 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/1130-22-ciberataque-con-ia-golpea-servicios-sociales-reino-u",
+  "url": "https://youtu.be/lFFWSut46I0"
+ },
+ {
+  "t": "2026-12-02T14:12:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Detienen a exgeneral sirio acusado de ataques químicos 🛑» está despegando: +404 vistas en la última hora (×32 su media)",
+  "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
+  "url": "https://youtu.be/bcnyhbQd_3s"
+ },
+ {
+  "t": "2026-12-02T14:12:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Cae en Colombia el fugado por el mortal pique de la M-30 🚔» está despegando: +552 vistas en la última hora (×22 su media)",
+  "ruta": "shorts/1130-22-detenido-en-colombia-fuga-pique-m30-madrid",
+  "url": "https://youtu.be/lNxIxV-kdpw"
+ },
+ {
+  "t": "2026-12-02T14:12:11+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

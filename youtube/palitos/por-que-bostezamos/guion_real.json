@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El bostezo",
+ "escenas": [
+  {"texto": "¿Por qué *bostezamos*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33743/33743-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Nadie lo sabe del todo. Pero hay una pista: el *cerebro se enfría*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/51324/51324-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Al bostezar entra aire fresco y *baja la temperatura* de la cabeza.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/28399/28399-720.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}},
+  {"texto": "Y es *contagioso*. Ver a alguien bostezar casi te obliga.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/6809/6809-720.mp4", "desde": 1}},
+  {"texto": "Incluso a los *perros* se les pega nuestro bostezo.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "¿Has bostezado *leyendo esto*? Cuéntamelo abajo.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/51385/51385-1080.mp4", "desde": 1, "velocidad": 0.8}}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tu perro",
+ "escenas": [
+  {"texto": "¿Y si tu perro te mira a los ojos... *por algo más*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Los científicos lo midieron: cuando *os miráis*, sube la oxitocina.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/42736/42736-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Es la hormona del *cariño*. Y sube en los dos.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}},
+  {"texto": "Solo pasa entre humanos y perros. Los lobos *no lo hacen*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Así que cada mirada es un *abrazo* sin brazos.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/4839/4839-1080.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}},
+  {"texto": "Hoy, míralo un rato. Él lleva *todo el día* esperándote.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4", "desde": 1, "velocidad": 0.7}}
+ ]
+}

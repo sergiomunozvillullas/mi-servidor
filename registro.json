@@ -1,128 +1,5 @@
 [
  {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles"
- },
- {
-  "t": "2026-11-23T14:32:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-22-gta-6-record-ventas-lanzamiento-historico» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-22-gta-6-record-ventas-lanzamiento-historico"
- },
- {
-  "t": "2026-11-24T03:10:15+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Rusia planea desplegar armas nucleares e, ¿Qué implica un satélite nuclear en órbi, Tenso debate a ocho de cara a las elecci, Filtraciones calculan 700.000 bajas rusa, EE. UU. veta a la firma Megaspeed por es)"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "programado",
-  "texto": "«Choque entre el Gobierno y Madrid por las aulas escolares #Shorts» subido y programado para el 24/11/2026 a las 04:22",
-  "ruta": "shorts/1122-17-choque-gobierno-ayuso-instrucciones-profesorado-madr",
-  "cuando": "2026-11-24T04:22:16.094264+01:00",
-  "url": "https://youtu.be/D3K-tPGJqZw"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles",
-  "url": "https://youtu.be/d9HhWANGnZc"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1121-22-captura-chapo-isidro-mexico-fbi",
-  "url": "https://youtu.be/5xrv2iL-m0Q"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1121-22-gta-6-record-ventas-lanzamiento-historico",
-  "url": "https://youtu.be/-uWGxAYMOgs"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-07-espana-prorroga-impuesto-banca-vivienda-2027",
-  "url": "https://youtu.be/bUMx6nHzPus"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue",
-  "url": "https://youtu.be/aaB1AxCk1OY"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas",
-  "url": "https://youtu.be/SF-YPG74x7Y"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei",
-  "url": "https://youtu.be/dm4alABA6d4"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un",
-  "url": "https://youtu.be/RrhgQoLHXdw"
- },
- {
-  "t": "2026-11-24T03:10:19+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-17-marc-marquez-decimo-titulo-mundial-motogp",
-  "url": "https://youtu.be/V9uu4Ki4c4g"
- },
- {
-  "t": "2026-11-24T03:10:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1122-17-choque-gobierno-ayuso-instrucciones-profesorado-madr"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Bolsonaro es hospitalizado de urgencia en Brasilia 🏥» está despegando: +441 vistas en la última hora (×21 su media)",
-  "ruta": "shorts/1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal",
-  "url": "https://youtu.be/tbyHRNXn3hg"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Irak entra en el feudo de Kataib Hezbolá tras 12 años 🇮🇶» está despegando: +286 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola",
-  "url": "https://youtu.be/y6MpzaUPYgY"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Dinamarca expulsa a un diplomático ruso por un complot 🇩🇰» está despegando: +383 vistas en la última hora (×26 su media)",
-  "ruta": "shorts/1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato",
-  "url": "https://youtu.be/DBe3lJPTpdI"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«🌍 Bloqueo total en la COP31 por los combustibles fósiles» está despegando: +153 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1121-13-cop31-bloqueo-combustibles-fosiles",
-  "url": "https://youtu.be/kh4Pjtz_xC8"
- },
- {
   "t": "2026-11-24T03:10:25+00:00",
   "tipo": "alerta",
   "texto": "«🤖 La ONU concluye sin prohibir los 'robots asesinos' de IA» está despegando: +57 vistas en la última hora (×7 su media)",
@@ -3515,5 +3392,200 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-03T18:20:37+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Rusia eleva la tensión con Europa por Ka, El Vaticano denuncia abusos a monjas y f, Revelan el mayor mapa 3D de la Vía Lácte, Imputan a la número dos de Interior por )"
+ },
+ {
+  "t": "2026-12-03T18:20:40+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia eleva la tensión con Europa por Kaliningrado 🇷🇺 #Shorts» subido y programado para el 03/12/2026 a las 19:35",
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
+  "cuando": "2026-12-03T19:35:00+01:00",
+  "url": "https://youtu.be/dyFW_lepO94"
+ },
+ {
+  "t": "2026-12-03T18:20:41+00:00",
+  "tipo": "programado",
+  "texto": "«El Vaticano denuncia abusos a monjas y frailes 🇻🇦 #Shorts» subido y programado para el 03/12/2026 a las 19:55",
+  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
+  "cuando": "2026-12-03T19:55:00+01:00",
+  "url": "https://youtu.be/w4znWKiJbis"
+ },
+ {
+  "t": "2026-12-03T18:20:43+00:00",
+  "tipo": "programado",
+  "texto": "«Revelan el mayor mapa 3D de la Vía Láctea 🌌 #Shorts» subido y programado para el 03/12/2026 a las 20:15",
+  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
+  "cuando": "2026-12-03T20:15:00+01:00",
+  "url": "https://youtu.be/cp9JGWRuhRc"
+ },
+ {
+  "t": "2026-12-03T18:20:45+00:00",
+  "tipo": "programado",
+  "texto": "«Imputan a la número dos de Interior por Ceuta 🇪🇸 #Shorts» subido y programado para el 03/12/2026 a las 20:35",
+  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
+  "cuando": "2026-12-03T20:35:00+01:00",
+  "url": "https://youtu.be/Jm-g8PzgF9o"
+ },
+ {
+  "t": "2026-12-03T18:20:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1202-15-largo-noticias-4-horas-2-diciembre-2026",
+  "url": "https://youtu.be/S_z_DWddA3c"
+ },
+ {
+  "t": "2026-12-03T18:20:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
+  "url": "https://youtu.be/3N_LmAPVtaI"
+ },
+ {
+  "t": "2026-12-03T18:20:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
+  "url": "https://youtu.be/05DiobXjLF4"
+ },
+ {
+  "t": "2026-12-03T18:20:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana",
+  "url": "https://youtu.be/T1LhqCpgjpA"
+ },
+ {
+  "t": "2026-12-03T18:20:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial",
+  "url": "https://youtu.be/8OLjpCPRWVw"
+ },
+ {
+  "t": "2026-12-03T18:20:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele",
+  "url": "https://youtu.be/_FrW5nwlUj0"
+ },
+ {
+  "t": "2026-12-03T18:20:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado"
+ },
+ {
+  "t": "2026-12-03T18:20:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos"
+ },
+ {
+  "t": "2026-12-03T18:20:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia"
+ },
+ {
+  "t": "2026-12-03T18:20:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +21 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
+  "url": "https://youtu.be/baQpF1j5HBI"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«Detienen a exgeneral sirio acusado de ataques químicos 🛑» está despegando: +40 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
+  "url": "https://youtu.be/bcnyhbQd_3s"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«EE.UU. advierte que la guerra de Ucrania puede extenderse» está despegando: +582 vistas en la última hora (×28 su media)",
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
+  "url": "https://youtu.be/3N_LmAPVtaI"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué significa la alerta sobre la extensión de la guerra?» está despegando: +585 vistas en la última hora (×28 su media)",
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
+  "url": "https://youtu.be/05DiobXjLF4"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«José Félix Tezanos dimite como presidente del CIS» está despegando: +980 vistas en la última hora (×27 su media)",
+  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana",
+  "url": "https://youtu.be/T1LhqCpgjpA"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«EE.UU. acusa a China de probar un arma espacial antisatélite» está despegando: +983 vistas en la última hora (×27 su media)",
+  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial",
+  "url": "https://youtu.be/8OLjpCPRWVw"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "alerta",
+  "texto": "«El Salvador juzga a más de 500 presuntos líderes pandilleros» está despegando: +945 vistas en la última hora (×27 su media)",
+  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele",
+  "url": "https://youtu.be/_FrW5nwlUj0"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1202-15-largo-noticias-4-horas-2-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1202-15-largo-noticias-4-horas-2-diciembre-2026"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1202-14-marco-rubio-guerra-ucrania-europa» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1202-14-contexto-alerta-expansion-guerra-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1202-14-tezanos-dimite-presidente-cis-espana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1202-14-eeuu-acusa-china-prueba-arma-espacial» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial"
+ },
+ {
+  "t": "2026-12-03T18:21:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1202-14-el-salvador-juicio-masivo-pandilleros-bukele» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele"
  }
 ]

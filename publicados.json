@@ -1352,7 +1352,8 @@
   "subido": "2026-12-02T14:11:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-03T18:20:37+00:00"
  },
  {
   "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
@@ -1363,7 +1364,8 @@
   "subido": "2026-12-02T14:11:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-03T18:20:37+00:00"
  },
  {
   "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
@@ -1374,7 +1376,8 @@
   "subido": "2026-12-02T14:11:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-03T18:20:37+00:00"
  },
  {
   "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana",
@@ -1385,7 +1388,8 @@
   "subido": "2026-12-02T14:11:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-03T18:20:37+00:00"
  },
  {
   "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial",
@@ -1396,7 +1400,8 @@
   "subido": "2026-12-02T14:11:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-03T18:20:37+00:00"
  },
  {
   "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele",
@@ -1405,6 +1410,51 @@
   "url": "https://youtu.be/_FrW5nwlUj0",
   "publicar_local": "2026-12-02T16:46:00+01:00",
   "subido": "2026-12-02T14:11:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-03T18:20:37+00:00"
+ },
+ {
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
+  "franja": "fijo",
+  "youtube": "dyFW_lepO94",
+  "url": "https://youtu.be/dyFW_lepO94",
+  "publicar_local": "2026-12-03T19:35:00+01:00",
+  "subido": "2026-12-03T18:20:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
+  "franja": "fijo",
+  "youtube": "w4znWKiJbis",
+  "url": "https://youtu.be/w4znWKiJbis",
+  "publicar_local": "2026-12-03T19:55:00+01:00",
+  "subido": "2026-12-03T18:20:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
+  "franja": "fijo",
+  "youtube": "cp9JGWRuhRc",
+  "url": "https://youtu.be/cp9JGWRuhRc",
+  "publicar_local": "2026-12-03T20:15:00+01:00",
+  "subido": "2026-12-03T18:20:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
+  "franja": "fijo",
+  "youtube": "Jm-g8PzgF9o",
+  "url": "https://youtu.be/Jm-g8PzgF9o",
+  "publicar_local": "2026-12-03T20:35:00+01:00",
+  "subido": "2026-12-03T18:20:37+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

@@ -1,0 +1,22 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Su mirada",
+ "escenas": [
+  {"texto": "¿Y si cada vez que tu perro te mira, *te está queriendo*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "En dos mil quince, científicos japoneses midieron algo *increíble*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/42736/42736-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Cuando perro y dueño se miran a los ojos, ambos liberan *oxitocina*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}},
+  {"texto": "La misma hormona del *vínculo* entre una madre y su bebé.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Y cuanto más se miran, *más sube* en los dos.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Así que hoy, cuando te mire, *no mires el móvil*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Mírale tú también. Para él, *eres su mundo*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}}
+ ]
+}

@@ -1,0 +1,38 @@
+name: "YouTube: buscar nichos"
+
+# Analiza youtube/nichos/nichos.txt con la API de YouTube (3 filtros: demanda, competencia, prueba).
+# Resultado en la rama «videos»: nichos/resultado.json. Si se acaba la cuota, vuelve a lanzarlo otro día y sigue.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  nichos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: videos
+          path: rama-videos
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          mkdir -p rama-videos/nichos
+          python youtube/nichos/nichos.py --salida rama-videos/nichos/resultado.json
+      - if: always()
+        working-directory: rama-videos
+        run: |
+          git config user.name "nichos" && git config user.email "nichos@users.noreply.github.com"
+          git add nichos && (git diff --cached --quiet || git commit -qm "Nichos: resultado")
+          for i in 1 2 3 4; do git push -q origin HEAD:videos && exit 0; git pull -q --rebase origin videos || true; sleep $((i*5)); done

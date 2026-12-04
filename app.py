@@ -9,6 +9,7 @@ from flask import Flask, jsonify, redirect, request, session, url_for
 import almacen
 import comun
 import despertador
+import programador
 import proxy
 import terminal
 import videoclip_web
@@ -24,6 +25,7 @@ app.register_blueprint(videoclip_web.bp)
 app.register_blueprint(youtube_web.bp)
 almacen.arrancar()
 despertador.arrancar()
+programador.arrancar()
 
 
 ARRANQUE = datetime.now(timezone.utc)
@@ -36,7 +38,8 @@ TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 def estado():
     ahora = datetime.now(timezone.utc)
     return jsonify(ok=True, hora_servidor=ahora.isoformat(), encendida_desde=ARRANQUE.isoformat(),
-                   segundos_encendida=int((ahora - ARRANQUE).total_seconds()))
+                   segundos_encendida=int((ahora - ARRANQUE).total_seconds()),
+                   tareas_lanzadas=[{"t": h["t"], "flujo": h["flujo"], "ok": h["resultado"] == "ok"} for h in programador.historial[-10:]])
 
 
 # --- Página de la canción "me blokea y me desblokea" (pública) ------------------

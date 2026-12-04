@@ -3,9 +3,7 @@ name: "Caja Negra (aviación)"
 # Canal 3. Dos tandas al día (gratis: Wikipedia + Gemini + Mixkit): por la mañana 3 Shorts + 1 largo para la tarde,
 # y a media tarde otros 3 Shorts + 1 largo para la noche. Datos en la rama «aviacion».
 on:
-  schedule:
-    - cron: "17 7 * * *"    # 08:17 Madrid → Shorts 12:30, 15:00, 17:30 · largo 14:00
-    - cron: "17 14 * * *"   # 15:17 Madrid → Shorts 19:30, 21:00, 22:30 · largo 20:30
+  # lo lanza programador.py (servidor de Render) a su hora: el reloj de GitHub se retrasaba horas
   workflow_dispatch:
     inputs:
       sin_subir:

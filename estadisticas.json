@@ -3,10 +3,10 @@
   "titulo": "Caja Negra",
   "foto": "https://yt3.ggpht.com/aFtLjpOgaF7b7w5q1FWnO65q94F8zv5yeR9F_qG3W4RwqksJ7PtNjcCdjAzo5yG8uLh_BgyJ=s88-c-k-c0x00ffffff-no-rj",
   "suscriptores": 1,
-  "vistas": 0,
+  "vistas": 61,
   "vistas_youtube": 0,
-  "vistas_suma_videos": 0,
-  "videos": 2,
+  "vistas_suma_videos": 61,
+  "videos": 4,
   "ocultos": false
  },
  "videos": {
@@ -21,13 +21,18 @@
      "t": "2026-12-04T13:17+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
+     "vistas": 25,
+     "megusta": 0
     }
    ],
-   "vistas": 0,
+   "vistas": 25,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-04T14:00:00Z",
+   "privacidad": "public",
+   "publicar": null,
    "estado_subida": "processed",
    "duracion": "PT33S"
   },
@@ -40,6 +45,11 @@
     },
     {
      "t": "2026-12-04T13:17+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -63,6 +73,11 @@
      "t": "2026-12-04T13:17+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -84,13 +99,18 @@
      "t": "2026-12-04T13:17+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
+     "vistas": 36,
+     "megusta": 1
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
+   "vistas": 36,
+   "megusta": 1,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-04T14:00:00Z",
+   "privacidad": "public",
+   "publicar": null,
    "estado_subida": "processed",
    "duracion": "PT36S"
   },
@@ -103,6 +123,11 @@
     },
     {
      "t": "2026-12-04T13:17+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -126,6 +151,11 @@
      "t": "2026-12-04T13:17+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -142,6 +172,11 @@
      "t": "2026-12-04T13:17+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -149,13 +184,18 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-04T18:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT41S"
   },
   "y4z5tPboEG8": {
    "historial": [
     {
      "t": "2026-12-04T13:17+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -165,13 +205,18 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-04T20:00:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT34S"
   },
   "XoRP4Iu1qgA": {
    "historial": [
     {
      "t": "2026-12-04T13:17+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -181,13 +226,18 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-04T21:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT34S"
   },
   "0IUkTbiQXuQ": {
    "historial": [
     {
      "t": "2026-12-04T13:17+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-04T14:33+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -197,8 +247,8 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-04T19:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT2M46S"
   }
  },
  "historial_canal": [
@@ -211,7 +261,12 @@
    "t": "2026-12-04T13:17+00:00",
    "vistas": 0,
    "suscriptores": 1
+  },
+  {
+   "t": "2026-12-04T14:33+00:00",
+   "vistas": 61,
+   "suscriptores": 1
   }
  ],
- "actualizado": "2026-12-04T13:17:25+00:00"
+ "actualizado": "2026-12-04T14:33:19+00:00"
 }

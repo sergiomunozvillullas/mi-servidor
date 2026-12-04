@@ -62,6 +62,21 @@
    "ruta": "largos/cn-vuelo-5022-spanair-accidente",
    "fecha": "2026-12-04",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-tragedia-andes-vuelo-571",
+   "fecha": "2026-12-04",
+   "hora": "20:00"
+  },
+  {
+   "ruta": "shorts/cn-boeing-747-reina-de-los-aires",
+   "fecha": "2026-12-04",
+   "hora": "21:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-123-japan-airlines",
+   "fecha": "2026-12-04",
+   "hora": "23:00"
   }
  ]
 }

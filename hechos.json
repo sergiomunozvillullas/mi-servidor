@@ -82,5 +82,26 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-5022-spanair-accidente",
   "titulo": "La tragedia del vuelo 5022 de Spanair: el error mortal ✈️"
+ },
+ {
+  "t": "2026-12-04T14:22+00:00",
+  "tema": "Vuelo 571 de la Fuerza Aérea Uruguaya",
+  "formato": "vertical",
+  "slug": "cn-tragedia-andes-vuelo-571",
+  "titulo": "El trágico error del Vuelo 571 ✈️"
+ },
+ {
+  "t": "2026-12-04T14:26+00:00",
+  "tema": "Boeing 747",
+  "formato": "vertical",
+  "slug": "cn-boeing-747-reina-de-los-aires",
+  "titulo": "El secreto del legendario Boeing 747 ✈️"
+ },
+ {
+  "t": "2026-12-04T14:31+00:00",
+  "tema": "Vuelo 123 de Japan Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-123-japan-airlines",
+  "titulo": "El peor desastre de un solo avión ✈️"
  }
 ]

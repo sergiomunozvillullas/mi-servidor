@@ -3,7 +3,7 @@
   "largos/cn-vuelo-447-air-france-tragedia-atlantico": {
    "titulo": "La caída del vuelo 447 de Air France en el Atlántico 🌊",
    "youtube": "7J23ig0KKh8",
-   "horas": 1.0,
+   "horas": 1.6,
    "vistas": 0,
    "ultima_hora": 0,
    "media_h": 0.0,
@@ -14,16 +14,38 @@
   "largos/cn-desastre-aereo-tenerife-1977": {
    "titulo": "El Desastre de Tenerife: La Mayor Tragedia de la Aviación ✈️",
    "youtube": "ejcK-kOnvKM",
-   "horas": 1.0,
+   "horas": 1.6,
    "vistas": 0,
    "ultima_hora": 0,
    "media_h": 0.0,
    "tendencia": "=",
    "megusta": 0,
    "comentarios": 0
+  },
+  "shorts/cn-el-mito-del-sr-71": {
+   "titulo": "El secreto del SR-71 Blackbird ✈️",
+   "youtube": "dK8pLDKon0Q",
+   "horas": 1.0,
+   "vistas": 25,
+   "ultima_hora": 25,
+   "media_h": 25.0,
+   "tendencia": "↑",
+   "megusta": 0,
+   "comentarios": 0
+  },
+  "shorts/cn-el-fin-del-concorde": {
+   "titulo": "El ocaso del Concorde: gloria y tragedia ✈️",
+   "youtube": "TobC2SZJSCQ",
+   "horas": 1.0,
+   "vistas": 36,
+   "ultima_hora": 36,
+   "media_h": 36.0,
+   "tendencia": "↑",
+   "megusta": 1,
+   "comentarios": 0
   }
  },
  "alertas": [],
- "actualizado": "2026-12-04T13:17:25+00:00",
+ "actualizado": "2026-12-04T14:33:19+00:00",
  "con_retencion": false
 }

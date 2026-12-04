@@ -80,7 +80,8 @@
   "subido": "2026-12-04T13:17:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T14:33:19+00:00"
  },
  {
   "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
@@ -91,7 +92,8 @@
   "subido": "2026-12-04T13:17:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T14:33:19+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
@@ -102,7 +104,8 @@
   "subido": "2026-12-04T13:17:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T14:33:19+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-5022-spanair-accidente",
@@ -113,6 +116,7 @@
   "subido": "2026-12-04T13:17:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T14:33:19+00:00"
  }
 ]

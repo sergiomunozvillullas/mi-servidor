@@ -176,5 +176,43 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-desastre-aereo-tenerife-1977» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-desastre-aereo-tenerife-1977"
+ },
+ {
+  "t": "2026-12-04T14:33:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-mito-del-sr-71",
+  "url": "https://youtu.be/dK8pLDKon0Q"
+ },
+ {
+  "t": "2026-12-04T14:33:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-fin-del-concorde",
+  "url": "https://youtu.be/TobC2SZJSCQ"
+ },
+ {
+  "t": "2026-12-04T14:33:20+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-9525-germanwings» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-9525-germanwings"
+ },
+ {
+  "t": "2026-12-04T14:33:20+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-airbus-a380-el-gigante-de-los-cielos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos"
+ },
+ {
+  "t": "2026-12-04T14:33:20+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-370-malaysia-airlines-desaparicion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion"
+ },
+ {
+  "t": "2026-12-04T14:33:20+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-5022-spanair-accidente» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-5022-spanair-accidente"
  }
 ]

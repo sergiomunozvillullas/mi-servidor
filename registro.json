@@ -76,5 +76,105 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-04T13:17:28+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en los Alpes: el vuelo 9525 ✈️ #Shorts» subido y programado para el 04/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-9525-germanwings",
+  "cuando": "2026-12-04T19:30:00+01:00",
+  "url": "https://youtu.be/KpYSFweBZUg"
+ },
+ {
+  "t": "2026-12-04T13:17:31+00:00",
+  "tipo": "programado",
+  "texto": "«El Airbus A380: ¿el gigante fracasado de la aviación? ✈️ #Shorts» subido y programado para el 04/12/2026 a las 21:00",
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+  "cuando": "2026-12-04T21:00:00+01:00",
+  "url": "https://youtu.be/y4z5tPboEG8"
+ },
+ {
+  "t": "2026-12-04T13:17:33+00:00",
+  "tipo": "programado",
+  "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️ #Shorts» subido y programado para el 04/12/2026 a las 22:30",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+  "cuando": "2026-12-04T22:30:00+01:00",
+  "url": "https://youtu.be/XoRP4Iu1qgA"
+ },
+ {
+  "t": "2026-12-04T13:17:36+00:00",
+  "tipo": "programado",
+  "texto": "«La tragedia del vuelo 5022 de Spanair: el error mortal ✈️» subido y programado para el 04/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-5022-spanair-accidente",
+  "cuando": "2026-12-04T20:30:00+01:00",
+  "url": "https://youtu.be/0IUkTbiQXuQ"
+ },
+ {
+  "t": "2026-12-04T13:17:37+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico",
+  "url": "https://youtu.be/7J23ig0KKh8"
+ },
+ {
+  "t": "2026-12-04T13:17:37+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-desastre-aereo-tenerife-1977",
+  "url": "https://youtu.be/ejcK-kOnvKM"
+ },
+ {
+  "t": "2026-12-04T13:17:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-9525-germanwings"
+ },
+ {
+  "t": "2026-12-04T13:17:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos"
+ },
+ {
+  "t": "2026-12-04T13:17:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion"
+ },
+ {
+  "t": "2026-12-04T13:17:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-mito-del-sr-71» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-mito-del-sr-71"
+ },
+ {
+  "t": "2026-12-04T13:17:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-desastre-aereo-tenerife-1977» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-desastre-aereo-tenerife-1977"
+ },
+ {
+  "t": "2026-12-04T13:17:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-447-air-france-tragedia-atlantico» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico"
+ },
+ {
+  "t": "2026-12-04T13:17:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-fin-del-concorde» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-fin-del-concorde"
+ },
+ {
+  "t": "2026-12-04T13:17:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-1549-us-airways» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-1549-us-airways"
+ },
+ {
+  "t": "2026-12-04T13:17:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-desastre-aereo-tenerife-1977» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-desastre-aereo-tenerife-1977"
  }
 ]

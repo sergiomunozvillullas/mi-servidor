@@ -42,6 +42,26 @@
    "ruta": "largos/cn-desastre-aereo-tenerife-1977",
    "fecha": "2026-12-04",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-9525-germanwings",
+   "fecha": "2026-12-04",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+   "fecha": "2026-12-04",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+   "fecha": "2026-12-04",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-5022-spanair-accidente",
+   "fecha": "2026-12-04",
+   "hora": "20:30"
   }
  ]
 }

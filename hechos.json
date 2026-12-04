@@ -54,5 +54,33 @@
   "formato": "horizontal",
   "slug": "cn-desastre-aereo-tenerife-1977",
   "titulo": "El Desastre de Tenerife: La Mayor Tragedia de la Aviación ✈️"
+ },
+ {
+  "t": "2026-12-04T12:50+00:00",
+  "tema": "Vuelo 9525 de Germanwings",
+  "formato": "vertical",
+  "slug": "cn-vuelo-9525-germanwings",
+  "titulo": "Tragedia en los Alpes: el vuelo 9525 ✈️"
+ },
+ {
+  "t": "2026-12-04T12:55+00:00",
+  "tema": "Airbus A380",
+  "formato": "vertical",
+  "slug": "cn-airbus-a380-el-gigante-de-los-cielos",
+  "titulo": "El Airbus A380: ¿el gigante fracasado de la aviación? ✈️"
+ },
+ {
+  "t": "2026-12-04T12:59+00:00",
+  "tema": "Vuelo 370 de Malaysia Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-370-malaysia-airlines-desaparicion",
+  "titulo": "El mayor misterio de la aviación: Vuelo 370 ✈️"
+ },
+ {
+  "t": "2026-12-04T13:17+00:00",
+  "tema": "Vuelo 5022 de Spanair",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-5022-spanair-accidente",
+  "titulo": "La tragedia del vuelo 5022 de Spanair: el error mortal ✈️"
  }
 ]

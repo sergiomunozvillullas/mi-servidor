@@ -8,7 +8,8 @@
   "subido": "2026-12-04T11:28:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:17:25+00:00"
  },
  {
   "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
@@ -19,7 +20,8 @@
   "subido": "2026-12-04T11:28:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:17:25+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico",
@@ -30,7 +32,8 @@
   "subido": "2026-12-04T11:28:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:17:25+00:00"
  },
  {
   "ruta": "shorts/cn-el-fin-del-concorde",
@@ -41,7 +44,8 @@
   "subido": "2026-12-04T11:28:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:17:25+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-1549-us-airways",
@@ -52,7 +56,8 @@
   "subido": "2026-12-04T11:28:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:17:25+00:00"
  },
  {
   "ruta": "largos/cn-desastre-aereo-tenerife-1977",
@@ -61,6 +66,51 @@
   "url": "https://youtu.be/ejcK-kOnvKM",
   "publicar_local": "2026-12-04T14:00:00+01:00",
   "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:17:25+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-9525-germanwings",
+  "franja": "fijo",
+  "youtube": "KpYSFweBZUg",
+  "url": "https://youtu.be/KpYSFweBZUg",
+  "publicar_local": "2026-12-04T19:30:00+01:00",
+  "subido": "2026-12-04T13:17:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+  "franja": "fijo",
+  "youtube": "y4z5tPboEG8",
+  "url": "https://youtu.be/y4z5tPboEG8",
+  "publicar_local": "2026-12-04T21:00:00+01:00",
+  "subido": "2026-12-04T13:17:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+  "franja": "fijo",
+  "youtube": "XoRP4Iu1qgA",
+  "url": "https://youtu.be/XoRP4Iu1qgA",
+  "publicar_local": "2026-12-04T22:30:00+01:00",
+  "subido": "2026-12-04T13:17:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-5022-spanair-accidente",
+  "franja": "fijo",
+  "youtube": "0IUkTbiQXuQ",
+  "url": "https://youtu.be/0IUkTbiQXuQ",
+  "publicar_local": "2026-12-04T20:30:00+01:00",
+  "subido": "2026-12-04T13:17:25+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

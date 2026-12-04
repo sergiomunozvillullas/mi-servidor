@@ -60,6 +60,12 @@ def responder(rama, cab, canal_id, registrar=None):
         "part": "snippet", "allThreadsRelatedToChannelId": canal_id, "maxResults": 50, "order": "time", "textFormat": "plainText"})
     if r.status_code != 200:
         print(f"Comentarios: no pude leerlos ({r.status_code}) {r.text[:300]}")
+        try:  # qué permisos tiene de verdad la llave guardada (para saber si hay que reconectar)
+            tok = cab.get("Authorization", "").split()[-1]
+            info = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": tok}, timeout=20).json()
+            print("Comentarios: permisos de la llave →", info.get("scope", info))
+        except Exception:
+            pass
         if r.status_code == 403 and registrar and not est.get("avisado_permiso"):
             registrar("aviso", "Para responder comentarios hay que reconectar el canal: web → Studio → Ajustes → Reconectar")
             est["avisado_permiso"] = True

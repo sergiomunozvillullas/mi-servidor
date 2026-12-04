@@ -740,6 +740,36 @@
    "fecha": "2026-12-03",
    "hora": "20:35",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026",
+   "fecha": "2026-12-04",
+   "hora": "12:06",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
+   "fecha": "2026-12-04",
+   "hora": "11:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
+   "fecha": "2026-12-04",
+   "hora": "12:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
+   "fecha": "2026-12-04",
+   "hora": "12:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
+   "fecha": "2026-12-04",
+   "hora": "12:56",
+   "ahora": true
   }
  ]
 }

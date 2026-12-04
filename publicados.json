@@ -1424,7 +1424,8 @@
   "subido": "2026-12-03T18:20:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T10:41:30+00:00"
  },
  {
   "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
@@ -1435,7 +1436,8 @@
   "subido": "2026-12-03T18:20:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T10:41:30+00:00"
  },
  {
   "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
@@ -1446,7 +1448,8 @@
   "subido": "2026-12-03T18:20:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T10:41:30+00:00"
  },
  {
   "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
@@ -1455,6 +1458,62 @@
   "url": "https://youtu.be/Jm-g8PzgF9o",
   "publicar_local": "2026-12-03T20:35:00+01:00",
   "subido": "2026-12-03T18:20:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-04T10:41:30+00:00"
+ },
+ {
+  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "QjSJu36RaNI",
+  "url": "https://youtu.be/QjSJu36RaNI",
+  "publicar_local": "2026-12-04T12:06:00+01:00",
+  "subido": "2026-12-04T10:41:30+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
+  "franja": "fijo",
+  "youtube": "zRP117LBuiU",
+  "url": "https://youtu.be/zRP117LBuiU",
+  "publicar_local": "2026-12-04T11:56:00+01:00",
+  "subido": "2026-12-04T10:41:30+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
+  "franja": "fijo",
+  "youtube": "nLK4Fhed2RE",
+  "url": "https://youtu.be/nLK4Fhed2RE",
+  "publicar_local": "2026-12-04T12:16:00+01:00",
+  "subido": "2026-12-04T10:41:30+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
+  "franja": "fijo",
+  "youtube": "SGQxh85scbs",
+  "url": "https://youtu.be/SGQxh85scbs",
+  "publicar_local": "2026-12-04T12:36:00+01:00",
+  "subido": "2026-12-04T10:41:30+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
+  "franja": "fijo",
+  "youtube": "sudP3Lk6600",
+  "url": "https://youtu.be/sudP3Lk6600",
+  "publicar_local": "2026-12-04T12:56:00+01:00",
+  "subido": "2026-12-04T10:41:30+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

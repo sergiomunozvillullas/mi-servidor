@@ -1,209 +1,5 @@
 [
  {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«🤖 La ONU concluye sin prohibir los 'robots asesinos' de IA» está despegando: +57 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1121-13-onu-sin-prohibicion-robots-asesinos-ia",
-  "url": "https://youtu.be/RmiW9lChOMQ"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«💶 La UE plantea recortar su presupuesto y gravar a las Big Tech» está despegando: +149 vistas en la última hora (×21 su media)",
-  "ruta": "shorts/1121-13-ue-propone-recorte-presupuesto-impuesto-big-tech",
-  "url": "https://youtu.be/Aq7LHimis0s"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«🎓 Europa aprueba 5.300 millones para el Erasmus+ de 2027» está despegando: +189 vistas en la última hora (×25 su media)",
-  "ruta": "shorts/1121-13-europa-aprueba-5300-millones-erasmus-2027",
-  "url": "https://youtu.be/4JZF4hCzVLQ"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Irán ataca tres petroleros y desvela una 'ciudad de misiles' 🚀» está despegando: +146 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1121-22-iran-ataca-petroleros-ciudad-subterranea-misiles",
-  "url": "https://youtu.be/d9HhWANGnZc"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«México detiene a 'El Chapo Isidro', fugitivo clave del FBI 🚨» está despegando: +26 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1121-22-captura-chapo-isidro-mexico-fbi",
-  "url": "https://youtu.be/5xrv2iL-m0Q"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«España prorrogará el impuesto a la banca para vivienda 🏦» está despegando: +64 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1122-07-espana-prorroga-impuesto-banca-vivienda-2027",
-  "url": "https://youtu.be/bUMx6nHzPus"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania impulsa su industria militar en la UE 🇪🇺» está despegando: +396 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue",
-  "url": "https://youtu.be/aaB1AxCk1OY"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«California en alerta por mareas vivas récord 🌊» está despegando: +199 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas",
-  "url": "https://youtu.be/SF-YPG74x7Y"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«La cápsula Dragon regresa con éxito a la Tierra 🚀» está despegando: +109 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei",
-  "url": "https://youtu.be/dm4alABA6d4"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Corea del Norte intensifica su programa nuclear y rechaza hablar con E» está despegando: +168 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un",
-  "url": "https://youtu.be/RrhgQoLHXdw"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "alerta",
-  "texto": "«Marc Márquez hace historia y conquista su décimo título mundial» está despegando: +192 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1122-17-marc-marquez-decimo-titulo-mundial-motogp",
-  "url": "https://youtu.be/V9uu4Ki4c4g"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1121-22-captura-chapo-isidro-mexico-fbi» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1121-22-captura-chapo-isidro-mexico-fbi"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1122-07-espana-prorroga-impuesto-banca-vivienda-2027» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1122-07-espana-prorroga-impuesto-banca-vivienda-2027"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1122-07-ucrania-busca-integrar-industria-defensa-ue» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1122-07-ucrania-busca-integrar-industria-defensa-ue"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1122-07-california-alerta-inundaciones-mareas-vivas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1122-07-california-alerta-inundaciones-mareas-vivas"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1122-07-spacex-dragon-regresa-tierra-desde-eei» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1122-07-spacex-dragon-regresa-tierra-desde-eei"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un"
- },
- {
-  "t": "2026-11-24T03:10:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1122-17-marc-marquez-decimo-titulo-mundial-motogp» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1122-17-marc-marquez-decimo-titulo-mundial-motogp"
- },
- {
-  "t": "2026-11-24T14:49:28+00:00",
-  "tipo": "programado",
-  "texto": "«El Teatro Real es coronado de nuevo como la mejor ópera del mundo #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1122-17-teatro-real-mejor-teatro-opera-mundo-international-o",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/NPmBtGKjMXQ"
- },
- {
-  "t": "2026-11-24T14:49:30+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque con drones hunde un buque ruso en Libia 🚢 #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1123-01-buque-ruso-hundido-libia-dron",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/O5KQZ3gSx58"
- },
- {
-  "t": "2026-11-24T14:49:33+00:00",
-  "tipo": "programado",
-  "texto": "«Por qué el ataque en Libia cambia la guerra 🌍 #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1123-01-clave-ataque-buque-ruso-libia",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/YOJVs3TfEgQ"
- },
- {
-  "t": "2026-11-24T14:49:36+00:00",
-  "tipo": "programado",
-  "texto": "«Apagones masivos en Ucrania tras ataques rusos ⚡ #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1123-01-rusia-destruye-red-electrica-ucrania",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/vA_Bg6J49wk"
- },
- {
-  "t": "2026-11-24T14:49:38+00:00",
-  "tipo": "programado",
-  "texto": "«Caos aéreo en EE. UU. por un fallo informático ✈️ #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1123-02-fallo-informatico-retrasa-mil-vuelos-eeuu",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/pbZsggK6fUE"
- },
- {
-  "t": "2026-11-24T14:49:39+00:00",
-  "tipo": "programado",
-  "texto": "«Fuerte rebote en Wall Street tras el desplome 📈 #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1123-02-wall-street-rebota-tras-caida-tecnologica",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/Q1aHjd7BiX4"
- },
- {
-  "t": "2026-11-24T14:49:42+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia planea desplegar armas nucleares en el espacio 🚀 #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1124-03-rusia-armas-nucleares-espacio-otan",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/ZsguQuqy_is"
- },
- {
-  "t": "2026-11-24T14:49:45+00:00",
-  "tipo": "programado",
-  "texto": "«¿Qué implica un satélite nuclear en órbita? 🌌 #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1124-03-que-implica-satelite-nuclear-ruso",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/DS4YvS-wQ24"
- },
- {
-  "t": "2026-11-24T14:49:47+00:00",
-  "tipo": "programado",
-  "texto": "«Tenso debate a ocho de cara a las elecciones del 29N 🇪🇸 #Shorts» subido y programado para el 24/11/2026 a las 16:01",
-  "ruta": "shorts/1124-04-debate-electoral-a-ocho-elecciones-29n",
-  "cuando": "2026-11-24T16:01:25.731781+01:00",
-  "url": "https://youtu.be/qVBJ1TYUsk4"
- },
- {
-  "t": "2026-11-24T14:49:49+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1122-17-choque-gobierno-ayuso-instrucciones-profesorado-madr",
-  "url": "https://youtu.be/D3K-tPGJqZw"
- },
- {
   "t": "2026-11-24T14:49:49+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3587,5 +3383,181 @@
   "tipo": "borrado",
   "texto": "MP4 de «1202-14-el-salvador-juicio-masivo-pandilleros-bukele» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele"
+ },
+ {
+  "t": "2026-12-04T10:41:30+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Cinco muertos en un centro nuclear de in, Al menos 62 muertos en disturbios en Pap, Noruega aparta al jefe del Comité del No, Granada será Capital Europea de la Cultu)"
+ },
+ {
+  "t": "2026-12-04T10:41:33+00:00",
+  "tipo": "programado",
+  "texto": "«Cinco muertos en centro nuclear de Rusia y 62 víctimas en Indonesia 🚨» subido y programado para el 04/12/2026 a las 12:06",
+  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026",
+  "cuando": "2026-12-04T12:06:00+01:00",
+  "url": "https://youtu.be/QjSJu36RaNI"
+ },
+ {
+  "t": "2026-12-04T10:41:35+00:00",
+  "tipo": "programado",
+  "texto": "«Cinco muertos en un centro nuclear de investigación en Rusia ☢️ #Shorts» subido y programado para el 04/12/2026 a las 11:56",
+  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
+  "cuando": "2026-12-04T11:56:00+01:00",
+  "url": "https://youtu.be/zRP117LBuiU"
+ },
+ {
+  "t": "2026-12-04T10:41:37+00:00",
+  "tipo": "programado",
+  "texto": "«Al menos 62 muertos en disturbios en Papúa, Indonesia 🚨 #Shorts» subido y programado para el 04/12/2026 a las 12:16",
+  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
+  "cuando": "2026-12-04T12:16:00+01:00",
+  "url": "https://youtu.be/nLK4Fhed2RE"
+ },
+ {
+  "t": "2026-12-04T10:41:38+00:00",
+  "tipo": "programado",
+  "texto": "«Noruega aparta al jefe del Comité del Nobel de la Paz 🕊️ #Shorts» subido y programado para el 04/12/2026 a las 12:36",
+  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
+  "cuando": "2026-12-04T12:36:00+01:00",
+  "url": "https://youtu.be/SGQxh85scbs"
+ },
+ {
+  "t": "2026-12-04T10:41:40+00:00",
+  "tipo": "programado",
+  "texto": "«Granada será Capital Europea de la Cultura en 2031 🏛️ #Shorts» subido y programado para el 04/12/2026 a las 12:56",
+  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
+  "cuando": "2026-12-04T12:56:00+01:00",
+  "url": "https://youtu.be/sudP3Lk6600"
+ },
+ {
+  "t": "2026-12-04T10:41:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
+  "url": "https://youtu.be/dyFW_lepO94"
+ },
+ {
+  "t": "2026-12-04T10:41:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
+  "url": "https://youtu.be/w4znWKiJbis"
+ },
+ {
+  "t": "2026-12-04T10:41:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
+  "url": "https://youtu.be/cp9JGWRuhRc"
+ },
+ {
+  "t": "2026-12-04T10:41:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
+  "url": "https://youtu.be/Jm-g8PzgF9o"
+ },
+ {
+  "t": "2026-12-04T10:41:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026"
+ },
+ {
+  "t": "2026-12-04T10:41:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov"
+ },
+ {
+  "t": "2026-12-04T10:41:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos"
+ },
+ {
+  "t": "2026-12-04T10:41:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz"
+ },
+ {
+  "t": "2026-12-04T10:41:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "alerta",
+  "texto": "«EE.UU. advierte que la guerra de Ucrania puede extenderse» está despegando: +284 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
+  "url": "https://youtu.be/3N_LmAPVtaI"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué significa la alerta sobre la extensión de la guerra?» está despegando: +358 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
+  "url": "https://youtu.be/05DiobXjLF4"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia eleva la tensión con Europa por Kaliningrado 🇷🇺» está despegando: +489 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
+  "url": "https://youtu.be/dyFW_lepO94"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "alerta",
+  "texto": "«El Vaticano denuncia abusos a monjas y frailes 🇻🇦» está despegando: +242 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
+  "url": "https://youtu.be/w4znWKiJbis"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "alerta",
+  "texto": "«Revelan el mayor mapa 3D de la Vía Láctea 🌌» está despegando: +260 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
+  "url": "https://youtu.be/cp9JGWRuhRc"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "alerta",
+  "texto": "«Imputan a la número dos de Interior por Ceuta 🇪🇸» está despegando: +666 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
+  "url": "https://youtu.be/Jm-g8PzgF9o"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1203-19-rusia-amenaza-europa-kaliningrado» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1203-19-vaticano-informe-abusos-religiosos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1203-19-mapa-3d-via-lactea-gaia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia"
+ },
+ {
+  "t": "2026-12-04T10:41:51+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1203-19-jueza-imputa-numero-dos-marlaska-ceuta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta"
  }
 ]

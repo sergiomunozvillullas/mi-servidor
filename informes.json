@@ -420,5 +420,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "hora": "11:41",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Imputan a la número dos de Interior por Ceuta 🇪🇸» (44 vistas/h).",
+  "funciona": [
+   "«Imputan a la número dos de Interior por Ceuta 🇪🇸»: 44 vistas/h",
+   "«Rusia eleva la tensión con Europa por Kaliningra»: 30 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Sabías que Dios lleva la cuenta de cada lágrima que lloras » (1.1 M)",
+   "«¿Quién Llegaría Primero a la Luna?  🌕🚀» (885 mil)"
+  ],
+  "mejorar": [
+   "«Guerra en Ucrania, dimisiones y Zapatero investi» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: navidad curiosidades, sabías que"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

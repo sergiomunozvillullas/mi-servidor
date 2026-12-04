@@ -770,6 +770,48 @@
    "fecha": "2026-12-04",
    "hora": "12:56",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1204-13-largo-noticias-4-horas-4-diciembre-2026",
+   "fecha": "2026-12-04",
+   "hora": "14:33",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1204-13-largo-muere-warren-buffett-legado-capitalista",
+   "fecha": "2026-12-04",
+   "hora": "14:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
+   "fecha": "2026-12-04",
+   "hora": "14:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion",
+   "fecha": "2026-12-04",
+   "hora": "14:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
+   "fecha": "2026-12-04",
+   "hora": "15:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet",
+   "fecha": "2026-12-04",
+   "hora": "15:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-13-alemania-recluta-soldados-gamers-influencers-rearme",
+   "fecha": "2026-12-04",
+   "hora": "15:43",
+   "ahora": true
   }
  ]
 }

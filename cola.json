@@ -812,6 +812,36 @@
    "fecha": "2026-12-04",
    "hora": "15:43",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1204-14-largo-noticias-4-horas-4-diciembre-2026",
+   "fecha": "2026-12-04",
+   "hora": "15:02",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia",
+   "fecha": "2026-12-04",
+   "hora": "14:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
+   "fecha": "2026-12-04",
+   "hora": "15:12",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-14-ocde-mejora-previsiones-espana-alerta-inflacion",
+   "fecha": "2026-12-04",
+   "hora": "15:32",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1204-14-detenidos-alcasec-andaloussi-narcotrafico",
+   "fecha": "2026-12-04",
+   "hora": "15:52",
+   "ahora": true
   }
  ]
 }

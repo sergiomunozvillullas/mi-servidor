@@ -1472,7 +1472,8 @@
   "subido": "2026-12-04T10:41:30+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
  },
  {
   "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
@@ -1483,7 +1484,8 @@
   "subido": "2026-12-04T10:41:30+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
  },
  {
   "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
@@ -1494,7 +1496,8 @@
   "subido": "2026-12-04T10:41:30+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
  },
  {
   "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
@@ -1505,7 +1508,8 @@
   "subido": "2026-12-04T10:41:30+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
  },
  {
   "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
@@ -1514,6 +1518,130 @@
   "url": "https://youtu.be/sudP3Lk6600",
   "publicar_local": "2026-12-04T12:56:00+01:00",
   "subido": "2026-12-04T10:41:30+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
+ },
+ {
+  "ruta": "largos/1204-13-largo-noticias-4-horas-4-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "7JWMHshh1YE",
+  "url": "https://youtu.be/7JWMHshh1YE",
+  "publicar_local": "2026-12-04T14:49:06.392545+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
+ },
+ {
+  "ruta": "largos/1204-13-largo-muere-warren-buffett-legado-capitalista",
+  "franja": "fijo",
+  "youtube": "SKJtYuveK3A",
+  "url": "https://youtu.be/SKJtYuveK3A",
+  "publicar_local": "2026-12-04T14:53:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-04T13:37:06+00:00"
+ },
+ {
+  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
+  "franja": "fijo",
+  "youtube": "318X26FOv6s",
+  "url": "https://youtu.be/318X26FOv6s",
+  "publicar_local": "2026-12-04T14:49:06.392545+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion",
+  "franja": "fijo",
+  "youtube": "YGog0MwB3RE",
+  "url": "https://youtu.be/YGog0MwB3RE",
+  "publicar_local": "2026-12-04T14:49:06.392545+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
+  "franja": "fijo",
+  "youtube": "m6TB1KaEVQ8",
+  "url": "https://youtu.be/m6TB1KaEVQ8",
+  "publicar_local": "2026-12-04T15:03:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet",
+  "franja": "fijo",
+  "youtube": "ob6rJhRm-rY",
+  "url": "https://youtu.be/ob6rJhRm-rY",
+  "publicar_local": "2026-12-04T15:23:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-13-alemania-recluta-soldados-gamers-influencers-rearme",
+  "franja": "fijo",
+  "youtube": "yckp5BrQph8",
+  "url": "https://youtu.be/yckp5BrQph8",
+  "publicar_local": "2026-12-04T15:43:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1204-14-largo-noticias-4-horas-4-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "MKK5ugj2Aqo",
+  "url": "https://youtu.be/MKK5ugj2Aqo",
+  "publicar_local": "2026-12-04T15:02:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia",
+  "franja": "fijo",
+  "youtube": "EV5kxyVQlHE",
+  "url": "https://youtu.be/EV5kxyVQlHE",
+  "publicar_local": "2026-12-04T14:52:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
+  "franja": "fijo",
+  "youtube": "9ZUZE8C5Qmo",
+  "url": "https://youtu.be/9ZUZE8C5Qmo",
+  "publicar_local": "2026-12-04T15:12:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1204-14-ocde-mejora-previsiones-espana-alerta-inflacion",
+  "franja": "fijo",
+  "youtube": "GqVxfJHG8ms",
+  "url": "https://youtu.be/GqVxfJHG8ms",
+  "publicar_local": "2026-12-04T15:32:00+01:00",
+  "subido": "2026-12-04T13:37:06+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

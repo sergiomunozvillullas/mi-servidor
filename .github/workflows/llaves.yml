@@ -1,0 +1,32 @@
+name: "YouTube: comprobar llaves"
+
+# Dice de qué canal es cada llave guardada (YT_, YT2_, YT3_) y qué permisos tiene. Se lanza a mano.
+on:
+  workflow_dispatch:
+
+jobs:
+  llaves:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          ID: ${{ secrets.YT_CLIENT_ID }}
+          SEC: ${{ secrets.YT_CLIENT_SECRET }}
+          T1: ${{ secrets.YT_REFRESH_TOKEN }}
+          T2: ${{ secrets.YT2_REFRESH_TOKEN }}
+          T3: ${{ secrets.YT3_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          for hueco, var in (("1 Universo Curioso", "T1"), ("2 El Mundo en 4 Horas", "T2"), ("3 Caja Negra", "T3")):
+              try:
+                  d = urllib.parse.urlencode({"client_id": os.environ["ID"], "client_secret": os.environ["SEC"],
+                                              "refresh_token": os.environ[var], "grant_type": "refresh_token"}).encode()
+                  t = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))
+                  r = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",
+                                             headers={"Authorization": "Bearer " + t["access_token"]})
+                  titulo = json.load(urllib.request.urlopen(r))["items"][0]["snippet"]["title"]
+                  print(f"Hueco {hueco}: canal «{titulo}» · comentarios: {'SÍ' if 'force-ssl' in t.get('scope', '') else 'NO'}")
+              except Exception as e:
+                  print(f"Hueco {hueco}: ERROR {e}")
+          PY

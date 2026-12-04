@@ -183,6 +183,32 @@ def armar_prompt(grupos, hechas, n=4, max_extra=1):
 
 
 # ------------------------------------------------------------------ 4. vídeo real
+def recortar(t, n=28):
+    """Rótulo de como mucho n letras, cortado por palabras enteras."""
+    t = t.strip()
+    return t if len(t) <= n else (t[:n].rsplit(" ", 1)[0] or t[:n])
+
+
+def palabras_guion(v):
+    return sum(len(e.get("texto", "").split()) for e in v.get("escenas", []))
+
+
+def con_largo_minimo(prompt, minimo, intentos=2):
+    """Pide el guion y, si sale corto (Gemini suele quedarse corto en los largos), le pide que lo alargue."""
+    v = gemini(prompt)
+    for _ in range(intentos):
+        n = palabras_guion(v)
+        if n >= minimo:
+            break
+        aviso(f"    (guion corto: {n} palabras; pido que lo alargue a {minimo}+)")
+        v2 = gemini(prompt + f"\n\nIMPORTANTE: tu primera versión tenía solo {n} palabras. Escribe la versión COMPLETA con "
+                    f"{minimo}-{int(minimo * 1.5)} palabras y {max(18, minimo // 25)}-30 escenas, usando muchos más detalles "
+                    "del material (sin inventar nada). Mismo formato JSON.")
+        if palabras_guion(v2) > n:
+            v = v2
+    return v
+
+
 def clip_para(busqueda, usados):
     for q in (busqueda, " ".join(busqueda.split()[:1]), "world news", "city night"):
         try:
@@ -210,7 +236,7 @@ def montar(v, grupo, carpeta_palitos, formato="vertical", titulo_cine=None):
             continue
         clip = {"tipo": "video", "url": url, "desde": 1, "velocidad": 0.85}
         if e.get("rotulo"):
-            clip["rotulo"] = e["rotulo"][:28]
+            clip["rotulo"] = recortar(e["rotulo"])
             clip["rotulo_color"] = "0xc8102e"  # rojo informativo
         if i in (0, len(v["escenas"]) - 1):
             clip["fundido"] = True
@@ -316,7 +342,7 @@ def largos(grupos, videos):
     hechos = []
     for tipo, material, grupo, cabecera in pedidos:
         try:
-            v = gemini(PROMPT_LARGO.format(hora=hora, tipo=tipo, material=material))
+            v = con_largo_minimo(PROMPT_LARGO.format(hora=hora, tipo=tipo, material=material), 380)
         except (RuntimeError, SystemExit) as e:
             aviso(f"    (largo «{cabecera}» sin guion: {str(e)[:100]})")
             continue

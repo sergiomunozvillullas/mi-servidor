@@ -58,6 +58,7 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           YT_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
           CANAL_NOMBRE: "El Mundo en 4 Horas"
           CANAL_PIE: "🔔 Suscríbete a El Mundo en 4 Horas 🌍: lo más importante del mundo, cada 4 horas."

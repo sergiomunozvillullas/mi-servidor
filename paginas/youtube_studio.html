@@ -514,7 +514,7 @@
 </head>
 <body>
 <header class="barra" id="barra"><div class="wrap">
-  <a class="volver" href="/panel">‹ Panel</a><span class="mini" id="mini">Studio</span><span class="barra-bot"><button class="redondo" id="otro-canal" aria-label="Cambiar de canal" title="Cambiar de canal"><img id="otro-logo" src="/youtube/logo?canal=2" alt=""></button><button class="redondo" id="refrescar" aria-label="Actualizar" title="Actualizar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button></span>
+  <a class="volver" href="/panel">‹ Panel</a><span class="mini" id="mini">Studio</span><span class="barra-bot"><button class="redondo" id="otro-canal" aria-label="Cambiar de canal" title="Cambiar de canal"><img id="otro-logo" src="/youtube/logo?canal=2" alt=""></button><button class="redondo" id="otro-canal2" aria-label="Cambiar de canal" title="Cambiar de canal"><img id="otro-logo2" src="/youtube/logo?canal=3" alt=""></button><button class="redondo" id="refrescar" aria-label="Actualizar" title="Actualizar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button></span>
 </div></header>
 
 <main class="wrap">
@@ -1027,8 +1027,10 @@
   $("selector").addEventListener("click", function (e) { var b = e.target.closest("[data-c]"); if (b) elegirCanal(b.dataset.c); });
   var SIG = { "1": "2", "2": "3", "3": "1" };
   $("otro-canal").addEventListener("click", function () { elegirCanal(SIG[CANAL]); });
+  $("otro-canal2").addEventListener("click", function () { elegirCanal(SIG[SIG[CANAL]]); });
   function elegirCanal(c) {
-    CANAL = c; $("otro-logo").src = "/youtube/logo?canal=" + SIG[c]; $("otro-canal").title = "Ir a " + NOMBRES[SIG[c]]; try { localStorage.setItem("yt-canal", c); } catch (e) {}
+    CANAL = c; $("otro-logo").src = "/youtube/logo?canal=" + SIG[c]; $("otro-canal").title = "Ir a " + NOMBRES[SIG[c]];
+    $("otro-logo2").src = "/youtube/logo?canal=" + SIG[SIG[c]]; $("otro-canal2").title = "Ir a " + NOMBRES[SIG[SIG[c]]]; try { localStorage.setItem("yt-canal", c); } catch (e) {}
     document.querySelectorAll("#selector [data-c]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.c === c)); });
     document.querySelectorAll("form[method=post]").forEach(function (f) { var h = f.querySelector("input[name=canal]");
       if (!h) { h = document.createElement("input"); h.type = "hidden"; h.name = "canal"; f.appendChild(h); } h.value = c; });

@@ -49,7 +49,8 @@ def _cid():
 def _rama():
     return CANALES[_cid()]["rama"]
 ALCANCE = ("https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload "
-           "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly")
+           "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly "
+           "https://www.googleapis.com/auth/youtube.force-ssl")  # force-ssl: responder comentarios
 _pendientes = {}  # estado -> (client_id, client_secret, caduca): solo vive en memoria unos minutos
 _lock = threading.Lock()
 ARCHIVO_CANAL = f"{comun.CONFIG}/youtube_canal.json"

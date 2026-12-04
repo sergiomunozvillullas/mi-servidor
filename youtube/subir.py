@@ -749,6 +749,14 @@ def main():
             estadisticas(rama, ahora)
         except Exception as e:  # las cifras nunca deben romper la publicación
             print("Estadísticas no disponibles:", e)
+        try:  # responder comentarios nuevos (desde el 04/12/2026) con la IA gratis
+            import comentarios
+            cab = {"Authorization": f"Bearer {token()}"}
+            canal_id = requests.get(f"{API}/channels?part=id&mine=true", headers=cab, timeout=30).json()["items"][0]["id"]
+            n = comentarios.responder(rama, cab, canal_id, lambda tipo, texto: registrar(rama, tipo, texto))
+            print(f"Comentarios respondidos: {n}")
+        except Exception as e:  # nunca rompe la publicación
+            print("Comentarios no disponibles:", e)
     borrados = limpiar(rama, args.simular, ahora)
     print(f"MP4 borrados: {len(borrados)}")
     out = os.environ.get("GITHUB_OUTPUT")

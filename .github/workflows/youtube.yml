@@ -38,6 +38,7 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ]; then
@@ -56,6 +57,7 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ] || [ -f rama-videos/canal_ok ]; then exit 0; fi

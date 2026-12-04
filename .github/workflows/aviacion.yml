@@ -50,6 +50,7 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           YT_REFRESH_TOKEN: ${{ secrets.YT3_REFRESH_TOKEN }}
           CANAL_NOMBRE: "Caja Negra"
           CANAL_PIE: "🔔 Suscríbete a Caja Negra ✈️: accidentes aéreos explicados e historias de aviación."

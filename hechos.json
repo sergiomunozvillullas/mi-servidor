@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "t": "2026-12-04T09:57+00:00",
+  "tema": "Vuelo 447 de Air France",
+  "formato": "vertical",
+  "slug": "cn-tragedia-vuelo-447-air-france",
+  "titulo": "La peor TRAGEDIA de Air France: Vuelo 447 ✈️"
+ },
+ {
+  "t": "2026-12-04T10:00+00:00",
+  "tema": "Lockheed SR-71 Blackbird",
+  "formato": "vertical",
+  "slug": "cn-el-mito-del-sr-71",
+  "titulo": "El secreto del SR-71 Blackbird ✈️"
+ },
+ {
+  "t": "2026-12-04T10:07+00:00",
+  "tema": "Desastre aéreo de Los Rodeos",
+  "formato": "vertical",
+  "slug": "cn-desastre-aereo-tenerife-1977",
+  "titulo": "El accidente más mortal de la historia ✈️"
+ },
+ {
+  "t": "2026-12-04T10:15+00:00",
+  "tema": "Vuelo 447 de Air France",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-447-air-france-tragedia-atlantico",
+  "titulo": "La caída del vuelo 447 de Air France en el Atlántico 🌊"
+ }
+]

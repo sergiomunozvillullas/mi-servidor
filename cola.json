@@ -2,5 +2,26 @@
  "zona": "Europe/Madrid",
  "limite_diario": 10,
  "franjas": [],
- "fijos": []
+ "fijos": [
+  {
+   "ruta": "shorts/cn-tragedia-vuelo-447-air-france",
+   "fecha": "2026-12-04",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-el-mito-del-sr-71",
+   "fecha": "2026-12-04",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
+   "fecha": "2026-12-04",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico",
+   "fecha": "2026-12-04",
+   "hora": "14:00"
+  }
+ ]
 }

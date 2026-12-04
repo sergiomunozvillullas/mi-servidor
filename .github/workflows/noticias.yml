@@ -3,9 +3,7 @@ name: "Noticias: El Mundo en 4 Horas"
 # Canal 2. Cada 4 horas (01:07, 05:07, 09:07, 13:07, 17:07, 21:07 hora de Madrid en invierno): lee Google Noticias,
 # la IA gratuita (Gemini) elige las noticias más importantes, se graban Shorts con vídeo real (Mixkit) y se suben.
 on:
-  schedule:
-    - cron: "7 0,4,8,12,16,20 * * *"
-    - cron: "37 16 * * 0"   # domingos 17:37 (Madrid): resumen de la semana, se publica a las 20:00
+  # lo lanza programador.py (servidor de Render) a su hora: el reloj de GitHub se retrasaba horas
   workflow_dispatch:
     inputs:
       maximo:

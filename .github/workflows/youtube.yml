@@ -3,8 +3,7 @@ name: YouTube automático
 # Programa en YouTube los vídeos de la cola (rama «videos») para hoy y mañana a su hora (10 franjas al día), los mete
 # en sus listas, borra el MP4 en cuanto YouTube lo ha procesado y guarda estadísticas y tendencias. Gratis.
 on:
-  schedule:
-    - cron: "23 * * * *"   # cada hora: programa lo pendiente, sigue la evolución de cada vídeo y actualiza las estadísticas
+  # lo lanza programador.py (servidor de Render) a su hora: el reloj de GitHub se retrasaba horas
   workflow_dispatch:
     inputs:
       simular:

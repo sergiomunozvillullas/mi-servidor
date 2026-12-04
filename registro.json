@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "t": "2026-12-04T11:28:55+00:00",
+  "tipo": "programado",
+  "texto": "«El secreto del SR-71 Blackbird ✈️ #Shorts» subido y programado para el 04/12/2026 a las 15:00",
+  "ruta": "shorts/cn-el-mito-del-sr-71",
+  "cuando": "2026-12-04T15:00:00+01:00",
+  "url": "https://youtu.be/dK8pLDKon0Q"
+ },
+ {
+  "t": "2026-12-04T11:28:57+00:00",
+  "tipo": "programado",
+  "texto": "«El accidente más mortal de la historia ✈️ #Shorts» subido y programado para el 04/12/2026 a las 17:30",
+  "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
+  "cuando": "2026-12-04T17:30:00+01:00",
+  "url": "https://youtu.be/VWyRHVm8PgI"
+ },
+ {
+  "t": "2026-12-04T11:28:59+00:00",
+  "tipo": "programado",
+  "texto": "«La caída del vuelo 447 de Air France en el Atlántico 🌊» subido y programado para el 04/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico",
+  "cuando": "2026-12-04T14:00:00+01:00",
+  "url": "https://youtu.be/7J23ig0KKh8"
+ },
+ {
+  "t": "2026-12-04T11:29:02+00:00",
+  "tipo": "programado",
+  "texto": "«El ocaso del Concorde: gloria y tragedia ✈️ #Shorts» subido y programado para el 04/12/2026 a las 15:00",
+  "ruta": "shorts/cn-el-fin-del-concorde",
+  "cuando": "2026-12-04T15:00:00+01:00",
+  "url": "https://youtu.be/TobC2SZJSCQ"
+ },
+ {
+  "t": "2026-12-04T11:29:03+00:00",
+  "tipo": "programado",
+  "texto": "«El amerizaje perfecto del vuelo 1549 ✈️ #Shorts» subido y programado para el 04/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-1549-us-airways",
+  "cuando": "2026-12-04T17:30:00+01:00",
+  "url": "https://youtu.be/n-Ypk5bQbUU"
+ },
+ {
+  "t": "2026-12-04T11:29:06+00:00",
+  "tipo": "programado",
+  "texto": "«El Desastre de Tenerife: La Mayor Tragedia de la Aviación ✈️» subido y programado para el 04/12/2026 a las 14:00",
+  "ruta": "largos/cn-desastre-aereo-tenerife-1977",
+  "cuando": "2026-12-04T14:00:00+01:00",
+  "url": "https://youtu.be/ejcK-kOnvKM"
+ },
+ {
+  "t": "2026-12-04T11:29:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-mito-del-sr-71"
+ },
+ {
+  "t": "2026-12-04T11:29:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-desastre-aereo-tenerife-1977"
+ },
+ {
+  "t": "2026-12-04T11:29:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-fin-del-concorde"
+ },
+ {
+  "t": "2026-12-04T11:29:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-1549-us-airways"
+ },
+ {
+  "t": "2026-12-04T11:29:14+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ }
+]

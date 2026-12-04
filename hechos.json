@@ -26,5 +26,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-447-air-france-tragedia-atlantico",
   "titulo": "La caída del vuelo 447 de Air France en el Atlántico 🌊"
+ },
+ {
+  "t": "2026-12-04T11:09+00:00",
+  "tema": "Vuelo 5022 de Spanair",
+  "formato": "vertical",
+  "slug": "cn-vuelo-5022-spanair-accidente",
+  "titulo": "El trágico desastre del vuelo 5022 de Spanair ✈️"
+ },
+ {
+  "t": "2026-12-04T11:14+00:00",
+  "tema": "Concorde",
+  "formato": "vertical",
+  "slug": "cn-el-fin-del-concorde",
+  "titulo": "El ocaso del Concorde: gloria y tragedia ✈️"
+ },
+ {
+  "t": "2026-12-04T11:18+00:00",
+  "tema": "Vuelo 1549 de US Airways",
+  "formato": "vertical",
+  "slug": "cn-vuelo-1549-us-airways",
+  "titulo": "El amerizaje perfecto del vuelo 1549 ✈️"
+ },
+ {
+  "t": "2026-12-04T11:28+00:00",
+  "tema": "Desastre aéreo de Los Rodeos",
+  "formato": "horizontal",
+  "slug": "cn-desastre-aereo-tenerife-1977",
+  "titulo": "El Desastre de Tenerife: La Mayor Tragedia de la Aviación ✈️"
  }
 ]

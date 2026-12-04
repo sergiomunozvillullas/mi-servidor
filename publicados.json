@@ -1,1 +1,68 @@
-[]
+[
+ {
+  "ruta": "shorts/cn-el-mito-del-sr-71",
+  "franja": "fijo",
+  "youtube": "dK8pLDKon0Q",
+  "url": "https://youtu.be/dK8pLDKon0Q",
+  "publicar_local": "2026-12-04T15:00:00+01:00",
+  "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
+  "franja": "fijo",
+  "youtube": "VWyRHVm8PgI",
+  "url": "https://youtu.be/VWyRHVm8PgI",
+  "publicar_local": "2026-12-04T17:30:00+01:00",
+  "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico",
+  "franja": "fijo",
+  "youtube": "7J23ig0KKh8",
+  "url": "https://youtu.be/7J23ig0KKh8",
+  "publicar_local": "2026-12-04T14:00:00+01:00",
+  "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-fin-del-concorde",
+  "franja": "fijo",
+  "youtube": "TobC2SZJSCQ",
+  "url": "https://youtu.be/TobC2SZJSCQ",
+  "publicar_local": "2026-12-04T15:00:00+01:00",
+  "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-1549-us-airways",
+  "franja": "fijo",
+  "youtube": "n-Ypk5bQbUU",
+  "url": "https://youtu.be/n-Ypk5bQbUU",
+  "publicar_local": "2026-12-04T17:30:00+01:00",
+  "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-desastre-aereo-tenerife-1977",
+  "franja": "fijo",
+  "youtube": "ejcK-kOnvKM",
+  "url": "https://youtu.be/ejcK-kOnvKM",
+  "publicar_local": "2026-12-04T14:00:00+01:00",
+  "subido": "2026-12-04T11:28:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ }
+]

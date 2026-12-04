@@ -22,6 +22,26 @@
    "ruta": "largos/cn-vuelo-447-air-france-tragedia-atlantico",
    "fecha": "2026-12-04",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-5022-spanair-accidente",
+   "fecha": "2026-12-04",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-el-fin-del-concorde",
+   "fecha": "2026-12-04",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-1549-us-airways",
+   "fecha": "2026-12-04",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-desastre-aereo-tenerife-1977",
+   "fecha": "2026-12-04",
+   "hora": "14:00"
   }
  ]
 }

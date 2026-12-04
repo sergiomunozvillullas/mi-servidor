@@ -384,6 +384,13 @@ y crea estos tres secretos, uno a uno (nombre exacto y valor). No se los enseñe
             json.dump({"titulo": titulo, "conectado": datetime.now().isoformat(timespec="seconds")}, f, ensure_ascii=False)
     except OSError:
         pass
+    if "force-ssl" not in tok.get("scope", ""):
+        return vc._pagina(f"""<div class=card><h2>⚠️ Conectado, pero falta un permiso</h2>
+<p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b> · las subidas funcionan.</p>
+<p class=err>No se marcó el permiso de <b>comentarios</b>, así que no podrá responderlos.</p>
+<p>Vuelve a <a href="/youtube?canal={canal}">Studio</a> → Ajustes → <b>Reconectar</b> y, en la pantalla de Google,
+<b>marca todas las casillas</b> (también «Ver, editar y eliminar… comentarios») antes de pulsar Continuar.</p></div>""",
+                          "YouTube: falta un permiso")
     return vc._pagina(f"""<div class=card><h2>✅ YouTube conectado</h2>
 <p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b></p>
 <p>Canal de la web: <b>{html.escape(CANALES[canal]["nombre"])}</b> ({CANALES[canal]["ritmo"]}). Puedes verlo y pausarlo en <a href="/youtube?canal={canal}">Studio</a>.</p></div>""",

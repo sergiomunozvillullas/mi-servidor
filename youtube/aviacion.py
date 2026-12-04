@@ -95,7 +95,7 @@ def montar(v, tipo, formato, titulo_wiki):
             continue
         clip = {"tipo": "video", "url": url, "desde": 1, "velocidad": 0.8}
         if e.get("rotulo"):
-            clip["rotulo"] = e["rotulo"][:28]
+            clip["rotulo"] = N.recortar(e["rotulo"])
             clip["rotulo_color"] = "0xd97706"  # ámbar de cabina
         if i in (0, len(v["escenas"]) - 1):
             clip["fundido"] = True
@@ -152,8 +152,9 @@ def main():
         cierre = "Sígueme para más historias de aviación" if formato == "vertical" else \
             "Esto es Caja Negra. Suscríbete para más historias de aviación"
         try:
-            v = N.gemini(PROMPT.format(formato="corto" if formato == "vertical" else "largo", titulo=titulo_wiki, texto=texto,
-                                       instrucciones=instr, cierre=cierre))
+            pr = PROMPT.format(formato="corto" if formato == "vertical" else "largo", titulo=titulo_wiki, texto=texto,
+                               instrucciones=instr, cierre=cierre)
+            v = N.gemini(pr) if formato == "vertical" else N.con_largo_minimo(pr, 450)
         except (RuntimeError, SystemExit) as e:
             N.aviso(f"  (Gemini falló en {titulo}: {str(e)[:100]})")
             continue

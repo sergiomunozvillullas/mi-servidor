@@ -209,18 +209,26 @@ def con_largo_minimo(prompt, minimo, intentos=2):
     return v
 
 
-def clip_para(busqueda, usados):
-    for q in (busqueda, " ".join(busqueda.split()[:1]), "world news", "city night"):
-        try:
-            _, clips = mixkit.buscar(q, maximo=8)
-        except Exception:
-            clips = []
+_CACHE_MIXKIT = {}
+
+
+def clip_para(busqueda, usados, reserva=("world news", "city night")):
+    """Un clip de Mixkit para la escena. Si no queda ninguno sin usar, repite uno (mejor repetir plano que perder la frase)."""
+    vistos = []
+    for q in (busqueda, " ".join(busqueda.split()[:1]), *reserva):
+        if q not in _CACHE_MIXKIT:
+            try:
+                _CACHE_MIXKIT[q] = mixkit.buscar(q, maximo=8)[1]
+            except Exception:
+                _CACHE_MIXKIT[q] = []
+        clips = _CACHE_MIXKIT[q]
+        vistos += clips
         libres = [c for c in clips if c[0] not in usados]
         if libres:
             c = random.choice(libres[:4])
             usados.add(c[0])
             return c[2]
-    return None
+    return random.choice(vistos)[2] if vistos else None
 
 
 def montar(v, grupo, carpeta_palitos, formato="vertical", titulo_cine=None):

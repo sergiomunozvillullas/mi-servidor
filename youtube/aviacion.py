@@ -90,7 +90,7 @@ def montar(v, tipo, formato, titulo_wiki):
     c.mkdir(parents=True, exist_ok=True)
     usados, escenas = set(), []
     for i, e in enumerate(v.get("escenas", [])):
-        url = N.clip_para(e.get("busqueda", "airplane"), usados) or N.clip_para("airplane", usados)
+        url = N.clip_para(e.get("busqueda", "airplane"), usados, reserva=("airplane", "airport", "clouds from plane"))
         if not url:
             continue
         clip = {"tipo": "video", "url": url, "desde": 1, "velocidad": 0.8}
@@ -114,6 +114,19 @@ def montar(v, tipo, formato, titulo_wiki):
             "estilo": "cine", "ambiente_forzado": "misterio" if tipo == "accidente" else "aventura"}
     (c / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
     return slug
+
+
+def hueco_libre(fijos, fecha, hora):
+    """La hora pedida si está libre y falta ≥ 50 min; si no, la siguiente media hora libre (10:00-23:30, si no, mañana)."""
+    from datetime import timedelta
+    ocupadas = {(f["fecha"], f["hora"]) for f in fijos}
+    t = datetime.strptime(f"{fecha} {hora}", "%Y-%m-%d %H:%M").replace(tzinfo=N.ZONA)
+    minimo = datetime.now(N.ZONA) + timedelta(minutes=50)
+    for _ in range(96):
+        if t >= minimo and (t.strftime("%Y-%m-%d"), t.strftime("%H:%M")) not in ocupadas and 10 <= t.hour <= 23:
+            return t.strftime("%Y-%m-%d"), t.strftime("%H:%M")
+        t += timedelta(minutes=30)
+    return t.strftime("%Y-%m-%d"), t.strftime("%H:%M")
 
 
 def main():
@@ -172,7 +185,8 @@ def main():
             (rama / carpeta / f.name).write_bytes(f.read_bytes())
         hora = a.hora_largo if formato == "horizontal" else horas[min(k, len(horas) - 1)]
         k += formato == "vertical"
-        fijos.append({"ruta": f"{carpeta}/{slug}", "fecha": hoy, "hora": hora})
+        fecha, hora = hueco_libre(fijos, hoy, hora)
+        fijos.append({"ruta": f"{carpeta}/{slug}", "fecha": fecha, "hora": hora})
         hechos.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tema": titulo, "formato": formato,
                        "slug": slug, "titulo": v.get("titulo", "")})
         hechos_ok.append(v.get("titulo", ""))

@@ -32,13 +32,16 @@ CANALES = {
           "logo": "/youtube/logo?canal=1", "ritmo": "10 al día"},
     "2": {"rama": "noticias", "secreto": "YT2_REFRESH_TOKEN", "nombre": "El Mundo en 4 Horas", "flujo": "noticias.yml",
           "logo": "/youtube/logo?canal=2", "ritmo": "cada 4 horas"},
+    "3": {"rama": "aviacion", "secreto": "YT3_REFRESH_TOKEN", "nombre": "Caja Negra", "flujo": "aviacion.yml",
+          "logo": "/youtube/logo?canal=3", "ritmo": "8 al día"},
 }
 
 
 def _cid():
     """Canal elegido en la web (?canal=2 → El Mundo en 4 Horas; si no, Universo Curioso ES)."""
     try:
-        return "2" if request.values.get("canal") == "2" else "1"
+        c = request.values.get("canal")
+        return c if c in CANALES else "1"
     except RuntimeError:  # fuera de una petición
         return "1"
 
@@ -270,7 +273,7 @@ def _datos():
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe(CANALES[_cid()]["secreto"]), "canal_id": _cid(),
             "canales": [{"id": k, "nombre": v["nombre"], "logo": v["logo"], "ritmo": v["ritmo"]} for k, v in CANALES.items()],
-            "ia_noticias": _secreto_existe("GOOGLE_AI_KEY") if _cid() == "2" else None, "videos": videos,
+            "ia_noticias": _secreto_existe("GOOGLE_AI_KEY") if _cid() in ("2", "3") else None, "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"], "tema": f.get("tema", ""),
                          "activa": f.get("desde", "0000") <= ahora.date().isoformat() <= f.get("hasta", "9999"),
                          "desde": f.get("desde"), "hasta": f.get("hasta"),
@@ -288,7 +291,7 @@ def api_datos():
 @comun.requiere_login
 def logo():
     """Logo de cada canal (el diseño de youtube/canal*/logo.png)."""
-    carpeta = "canal2" if _cid() == "2" else "canal"
+    carpeta = {"2": "canal2", "3": "canal3"}.get(_cid(), "canal")
     return send_file(os.path.join(os.path.dirname(os.path.abspath(__file__)), "youtube", carpeta, "logo.png"), mimetype="image/png", max_age=3600)
 
 

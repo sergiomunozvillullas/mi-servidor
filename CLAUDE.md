@@ -35,3 +35,8 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Cada tanda también 1 largo horizontal 2-5 min («Últimas 4 horas»; +1 «A fondo» si hay bombazo). Noticias sin subir >8 h se descartan.
 - Domingos 17:37: resumen de la semana (`noticias.py --semanal`, largo horizontal 2-5 min) para las 20:00.
 - Web Studio con selector de canal (`?canal=2`) y un cuadrado por canal abajo. No gasta plan de Claude.
+
+## Canal 3 «Caja Negra» (aviación, gratis, sin Claude)
+- Nicho elegido con `youtube/nichos/` (pasa demanda + competencia + prueba). `youtube/aviacion.py` + `.github/workflows/aviacion.yml`
+  (08:17 y 15:17): tema de `youtube/canal3/temas.txt` → artículo de Wikipedia ES → Gemini escribe solo con eso → Mixkit + `realista.py`.
+  3 Shorts + 1 largo por tanda, programados a horas fijas. Rama `aviacion`; llave `YT3_REFRESH_TOKEN`; identidad `youtube/canal3/`.

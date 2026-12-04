@@ -59,8 +59,13 @@ def responder(rama, cab, canal_id, registrar=None):
     r = requests.get(f"{API}/commentThreads", headers=cab, timeout=30, params={
         "part": "snippet", "allThreadsRelatedToChannelId": canal_id, "maxResults": 50, "order": "time", "textFormat": "plainText"})
     if r.status_code != 200:
-        print(f"Comentarios: no pude leerlos ({r.status_code}) {r.text[:150]}")
+        print(f"Comentarios: no pude leerlos ({r.status_code}) {r.text[:300]}")
+        if r.status_code == 403 and registrar and not est.get("avisado_permiso"):
+            registrar("aviso", "Para responder comentarios hay que reconectar el canal: web → Studio → Ajustes → Reconectar")
+            est["avisado_permiso"] = True
+            est_f.write_text(json.dumps(est, ensure_ascii=False, indent=1), encoding="utf-8")
         return 0
+    est.pop("avisado_permiso", None)
     titulos = {}
     nuevos = 0
     for th in r.json().get("items", []):

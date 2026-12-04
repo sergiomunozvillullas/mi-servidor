@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El océano",
+ "escenas": [
+  {
+   "texto": "Respiras. Y *la mitad* de ese aire viene del mar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44482/44482-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Según *NOAA*, al menos la mitad del oxígeno viene del océano.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo fabrican *algas microscópicas*, el fitoplancton.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Hacen la fotosíntesis... igual que *los árboles*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Aunque vivas lejos, *le debes* cada respiración.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2164/2164-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

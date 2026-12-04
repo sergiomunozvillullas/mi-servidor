@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Hoy, hace *ciento cincuenta y cuatro años*, apareció un barco vacío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Era el *Mary Celeste*, a la deriva en el Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Estaba *en buen estado*, con comida y carga.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2164/2164-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero *nadie* a bordo. Diez personas, *desaparecidas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7491/7491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Faltaba el *bote salvavidas*. Nunca supimos qué pasó.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34363/34363-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  }
+ ]
+}

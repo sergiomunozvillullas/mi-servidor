@@ -1712,7 +1712,8 @@
   "subido": "2026-12-05T12:30:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T16:49:27+00:00"
  },
  {
   "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana",
@@ -1723,7 +1724,8 @@
   "subido": "2026-12-05T12:30:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T16:49:27+00:00"
  },
  {
   "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan",
@@ -1734,7 +1736,8 @@
   "subido": "2026-12-05T12:30:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T16:49:27+00:00"
  },
  {
   "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros",
@@ -1745,7 +1748,8 @@
   "subido": "2026-12-05T12:30:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T16:49:27+00:00"
  },
  {
   "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania",
@@ -1754,6 +1758,128 @@
   "url": "https://youtu.be/zNcprgmaLH0",
   "publicar_local": "2026-12-05T13:42:51.712763+01:00",
   "subido": "2026-12-05T12:30:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-05T16:49:27+00:00"
+ },
+ {
+  "ruta": "largos/1205-09-largo-resumen-noticias-ultimas-cuatro-horas",
+  "franja": "fijo",
+  "youtube": "3pY2Dwvf_Vc",
+  "url": "https://youtu.be/3pY2Dwvf_Vc",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1205-09-largo-edmundo-gonzalez-regreso-venezuela",
+  "franja": "fijo",
+  "youtube": "c_PSA6MZYhg",
+  "url": "https://youtu.be/c_PSA6MZYhg",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-09-edmundo-gonzalez-regresa-a-venezuela",
+  "franja": "fijo",
+  "youtube": "AIgUhvMtlls",
+  "url": "https://youtu.be/AIgUhvMtlls",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-09-claves-regreso-edmundo-gonzalez-venezuela",
+  "franja": "fijo",
+  "youtube": "nmFyhU7MP-Y",
+  "url": "https://youtu.be/nmFyhU7MP-Y",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-09-misiles-rusos-impactan-en-kiev",
+  "franja": "fijo",
+  "youtube": "jwrTRDTXYuw",
+  "url": "https://youtu.be/jwrTRDTXYuw",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-09-lluvias-torrenciales-arrasan-tiendas-en-gaza",
+  "franja": "fijo",
+  "youtube": "H_xtk6tv0_c",
+  "url": "https://youtu.be/H_xtk6tv0_c",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-09-escandalo-nvidia-chips-china-trump",
+  "franja": "fijo",
+  "youtube": "4QUzZevqrvw",
+  "url": "https://youtu.be/4QUzZevqrvw",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1205-13-largo-noticias-urgentes-pakistan-china-kiev",
+  "franja": "fijo",
+  "youtube": "aUWd-1IGLqE",
+  "url": "https://youtu.be/aUWd-1IGLqE",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-13-incendio-tunel-autopista-china-muertos",
+  "franja": "fijo",
+  "youtube": "VIn3A_1bZto",
+  "url": "https://youtu.be/VIn3A_1bZto",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-13-nueva-variante-covid-perijove-europa",
+  "franja": "fijo",
+  "youtube": "NBRG4OvNkeU",
+  "url": "https://youtu.be/NBRG4OvNkeU",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-13-espana-rebaja-cargos-peajes-factura-luz",
+  "franja": "fijo",
+  "youtube": "lk9z0S-Fgx0",
+  "url": "https://youtu.be/lk9z0S-Fgx0",
+  "publicar_local": "2026-12-05T18:01:27.572636+01:00",
+  "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

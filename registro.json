@@ -1,87 +1,6 @@
 [
  {
   "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Tenso debate a ocho de cara a las elecciones del 29N 🇪🇸» está despegando: +40 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1124-04-debate-electoral-a-ocho-elecciones-29n",
-  "url": "https://youtu.be/qVBJ1TYUsk4"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. veta a la firma Megaspeed por espionaje a Nvidia 💻» está despegando: +26 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia",
-  "url": "https://youtu.be/vY_slQISQ1Y"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Hombres armados toman rehenes en Cartagena 🚨» está despegando: +84 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-01-rehenes-cartagena-colombia",
-  "url": "https://youtu.be/8z5LbVT-vV4"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque con drones en la capital de Arabia Saudí 🚀» está despegando: +94 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad",
-  "url": "https://youtu.be/CEov7-T4bsI"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Por qué los hutíes atacan la capital saudí? 🌍» está despegando: +68 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-01-contexto-ataque-huties-arabia-saudi",
-  "url": "https://youtu.be/Fz017Rot9cA"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia advierte a Estonia de riesgo de guerra abierta ⚠️» está despegando: +153 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta",
-  "url": "https://youtu.be/WzmlkKaKTUc"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. propone aranceles de hasta el 20% a la UE y China 📈» está despegando: +90 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-15-eeuu-anuncia-nuevos-aranceles-globales",
-  "url": "https://youtu.be/8fmpyQ7pH_w"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Qué suponen los nuevos aranceles de EE. UU. 🌍» está despegando: +148 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-15-claves-nuevos-aranceles-eeuu",
-  "url": "https://youtu.be/28IYdw1aCW8"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Puigdemont anuncia su regreso a Barcelona el 12 de diciembre 🏛️» está despegando: +52 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre",
-  "url": "https://youtu.be/5Bcj46bhjlE"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1125-01-rehenes-cartagena-colombia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1125-01-rehenes-cartagena-colombia"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1125-01-ataque-huti-rascacielos-riad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1125-01-contexto-ataque-huties-arabia-saudi» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1125-01-contexto-ataque-huties-arabia-saudi"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1125-01-rusia-advierte-estonia-guerra-abierta» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta"
@@ -3459,5 +3378,230 @@
   "texto": "«Tensión diplomática por una supuesta llamada secreta de Macron» está despegando: +82 vistas en la última hora (×3 su media)",
   "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
   "url": "https://youtu.be/318X26FOv6s"
+ },
+ {
+  "t": "2026-12-05T16:49:27+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Misil hutí alcanza el centro de Riad 🇸🇦, MI6: Más de 600.000 soldados rusos muert, El PP exige neutralidad al Gobierno en f, Trump indulta a Billie Holiday y Anuel A)"
+ },
+ {
+  "t": "2026-12-05T16:49:31+00:00",
+  "tipo": "programado",
+  "texto": "«Misiles en Kiev, caza caído en Ormuz e inundaciones en Gaza 🌍» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "largos/1205-09-largo-resumen-noticias-ultimas-cuatro-horas",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/3pY2Dwvf_Vc"
+ },
+ {
+  "t": "2026-12-05T16:49:34+00:00",
+  "tipo": "programado",
+  "texto": "«Edmundo González vuelve a Venezuela tras dos años de exilio 🇻🇪» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "largos/1205-09-largo-edmundo-gonzalez-regreso-venezuela",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/c_PSA6MZYhg"
+ },
+ {
+  "t": "2026-12-05T16:49:37+00:00",
+  "tipo": "programado",
+  "texto": "«Edmundo González regresa a Venezuela tras dos años de exilio 🇻🇪 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-09-edmundo-gonzalez-regresa-a-venezuela",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/AIgUhvMtlls"
+ },
+ {
+  "t": "2026-12-05T16:49:39+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué significa el regreso de Edmundo González a Venezuela? 🇻🇪 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-09-claves-regreso-edmundo-gonzalez-venezuela",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/nmFyhU7MP-Y"
+ },
+ {
+  "t": "2026-12-05T16:49:41+00:00",
+  "tipo": "programado",
+  "texto": "«Misiles balísticos rusos impactan en Kiev y dejan víctimas 🇺🇦 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-09-misiles-rusos-impactan-en-kiev",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/jwrTRDTXYuw"
+ },
+ {
+  "t": "2026-12-05T16:49:44+00:00",
+  "tipo": "programado",
+  "texto": "«Temporal histórico inunda 20.000 tiendas de campaña en Gaza ⛈️ #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-09-lluvias-torrenciales-arrasan-tiendas-en-gaza",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/H_xtk6tv0_c"
+ },
+ {
+  "t": "2026-12-05T16:49:46+00:00",
+  "tipo": "programado",
+  "texto": "«Escándalo en EE. UU. por el contrabando de chips a China 💻 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-09-escandalo-nvidia-chips-china-trump",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/4QUzZevqrvw"
+ },
+ {
+  "t": "2026-12-05T16:49:49+00:00",
+  "tipo": "programado",
+  "texto": "«Asalto en Pakistán y tragedia en China 🔴» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "largos/1205-13-largo-noticias-urgentes-pakistan-china-kiev",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/aUWd-1IGLqE"
+ },
+ {
+  "t": "2026-12-05T16:49:51+00:00",
+  "tipo": "programado",
+  "texto": "«Al menos 26 muertos en el incendio de un túnel en China 🔥 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-13-incendio-tunel-autopista-china-muertos",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/VIn3A_1bZto"
+ },
+ {
+  "t": "2026-12-05T16:49:53+00:00",
+  "tipo": "programado",
+  "texto": "«Perijove: la nueva variante de covid vigilada por la OMS 🦠 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-13-nueva-variante-covid-perijove-europa",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/NBRG4OvNkeU"
+ },
+ {
+  "t": "2026-12-05T16:49:56+00:00",
+  "tipo": "programado",
+  "texto": "«Proponen rebajar los peajes y cargos de la luz en España 💡 #Shorts» subido y programado para el 05/12/2026 a las 18:01",
+  "ruta": "shorts/1205-13-espana-rebaja-cargos-peajes-factura-luz",
+  "cuando": "2026-12-05T18:01:27.572636+01:00",
+  "url": "https://youtu.be/lk9z0S-Fgx0"
+ },
+ {
+  "t": "2026-12-05T16:49:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols",
+  "url": "https://youtu.be/5rGtn8yqDxI"
+ },
+ {
+  "t": "2026-12-05T16:49:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana",
+  "url": "https://youtu.be/yY5ZideDE94"
+ },
+ {
+  "t": "2026-12-05T16:49:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan",
+  "url": "https://youtu.be/yV-NF2C7iXo"
+ },
+ {
+  "t": "2026-12-05T16:49:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros",
+  "url": "https://youtu.be/FAsWTFMjTns"
+ },
+ {
+  "t": "2026-12-05T16:49:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania",
+  "url": "https://youtu.be/zNcprgmaLH0"
+ },
+ {
+  "t": "2026-12-05T16:49:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1205-09-largo-resumen-noticias-ultimas-cuatro-horas"
+ },
+ {
+  "t": "2026-12-05T16:49:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1205-09-largo-edmundo-gonzalez-regreso-venezuela"
+ },
+ {
+  "t": "2026-12-05T16:50:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-09-edmundo-gonzalez-regresa-a-venezuela"
+ },
+ {
+  "t": "2026-12-05T16:50:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-09-claves-regreso-edmundo-gonzalez-venezuela"
+ },
+ {
+  "t": "2026-12-05T16:50:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-09-misiles-rusos-impactan-en-kiev"
+ },
+ {
+  "t": "2026-12-05T16:50:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-09-lluvias-torrenciales-arrasan-tiendas-en-gaza"
+ },
+ {
+  "t": "2026-12-05T16:50:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-09-escandalo-nvidia-chips-china-trump"
+ },
+ {
+  "t": "2026-12-05T16:50:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1205-13-largo-noticias-urgentes-pakistan-china-kiev"
+ },
+ {
+  "t": "2026-12-05T16:50:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-13-incendio-tunel-autopista-china-muertos"
+ },
+ {
+  "t": "2026-12-05T16:50:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-13-nueva-variante-covid-perijove-europa"
+ },
+ {
+  "t": "2026-12-05T16:50:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-13-espana-rebaja-cargos-peajes-factura-luz"
+ },
+ {
+  "t": "2026-12-05T16:50:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols"
+ },
+ {
+  "t": "2026-12-05T16:50:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-05-avioneta-lanza-panfletos-sobre-la-habana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana"
+ },
+ {
+  "t": "2026-12-05T16:50:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan"
+ },
+ {
+  "t": "2026-12-05T16:50:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-05-ataque-mina-pakistan-rehenes-extranjeros» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros"
+ },
+ {
+  "t": "2026-12-05T16:50:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania"
  }
 ]

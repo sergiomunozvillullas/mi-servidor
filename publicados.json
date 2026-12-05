@@ -1772,7 +1772,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "largos/1205-09-largo-edmundo-gonzalez-regreso-venezuela",
@@ -1783,7 +1784,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-09-edmundo-gonzalez-regresa-a-venezuela",
@@ -1794,7 +1796,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-09-claves-regreso-edmundo-gonzalez-venezuela",
@@ -1805,7 +1808,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-09-misiles-rusos-impactan-en-kiev",
@@ -1816,7 +1820,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-09-lluvias-torrenciales-arrasan-tiendas-en-gaza",
@@ -1827,7 +1832,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-09-escandalo-nvidia-chips-china-trump",
@@ -1838,7 +1844,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "largos/1205-13-largo-noticias-urgentes-pakistan-china-kiev",
@@ -1849,7 +1856,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-13-incendio-tunel-autopista-china-muertos",
@@ -1860,7 +1868,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-13-nueva-variante-covid-perijove-europa",
@@ -1871,7 +1880,8 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  },
  {
   "ruta": "shorts/1205-13-espana-rebaja-cargos-peajes-factura-luz",
@@ -1882,6 +1892,7 @@
   "subido": "2026-12-05T16:49:27+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-05T20:34:42+00:00"
  }
 ]

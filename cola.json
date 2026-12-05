@@ -992,6 +992,36 @@
    "fecha": "2026-12-05",
    "hora": "19:04",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1205-21-largo-resumen-noticias-internacionales-05-diciembre",
+   "fecha": "2026-12-05",
+   "hora": "21:59",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-21-mi6-alerta-riesgos-ia-ciberataques",
+   "fecha": "2026-12-05",
+   "hora": "21:49",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-21-eeuu-fusila-nidal-hasan-fort-hood",
+   "fecha": "2026-12-05",
+   "hora": "22:09",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-21-luigi-mangione-pide-limitar-condena",
+   "fecha": "2026-12-05",
+   "hora": "22:29",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-21-gambia-elecciones-presidenciales-canicas",
+   "fecha": "2026-12-05",
+   "hora": "22:49",
+   "ahora": true
   }
  ]
 }

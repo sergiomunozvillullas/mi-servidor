@@ -1702,5 +1702,60 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-05T00:38:27+00:00"
+ },
+ {
+  "ruta": "largos/1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols",
+  "franja": "fijo",
+  "youtube": "5rGtn8yqDxI",
+  "url": "https://youtu.be/5rGtn8yqDxI",
+  "publicar_local": "2026-12-05T13:42:51.712763+01:00",
+  "subido": "2026-12-05T12:30:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana",
+  "franja": "fijo",
+  "youtube": "yY5ZideDE94",
+  "url": "https://youtu.be/yY5ZideDE94",
+  "publicar_local": "2026-12-05T13:42:51.712763+01:00",
+  "subido": "2026-12-05T12:30:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan",
+  "franja": "fijo",
+  "youtube": "yV-NF2C7iXo",
+  "url": "https://youtu.be/yV-NF2C7iXo",
+  "publicar_local": "2026-12-05T13:42:51.712763+01:00",
+  "subido": "2026-12-05T12:30:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros",
+  "franja": "fijo",
+  "youtube": "FAsWTFMjTns",
+  "url": "https://youtu.be/FAsWTFMjTns",
+  "publicar_local": "2026-12-05T13:42:51.712763+01:00",
+  "subido": "2026-12-05T12:30:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania",
+  "franja": "fijo",
+  "youtube": "zNcprgmaLH0",
+  "url": "https://youtu.be/zNcprgmaLH0",
+  "publicar_local": "2026-12-05T13:42:51.712763+01:00",
+  "subido": "2026-12-05T12:30:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

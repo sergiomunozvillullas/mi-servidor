@@ -1,27 +1,6 @@
 [
  {
   "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre",
-  "url": "https://youtu.be/5Bcj46bhjlE"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Apagones masivos en Ucrania tras ataques rusos ⚡» está despegando: +85 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1123-01-rusia-destruye-red-electrica-ucrania",
-  "url": "https://youtu.be/vA_Bg6J49wk"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Caos aéreo en EE. UU. por un fallo informático ✈️» está despegando: +103 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1123-02-fallo-informatico-retrasa-mil-vuelos-eeuu",
-  "url": "https://youtu.be/pbZsggK6fUE"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
   "tipo": "alerta",
   "texto": "«Tenso debate a ocho de cara a las elecciones del 29N 🇪🇸» está despegando: +40 vistas en la última hora (×6 su media)",
   "ruta": "shorts/1124-04-debate-electoral-a-ocho-elecciones-29n",
@@ -3397,5 +3376,88 @@
   "texto": "«¿Qué representa la muerte de Warren Buffett para la economía?» está despegando: +30 vistas en la última hora (×6 su media)",
   "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
   "url": "https://youtu.be/m6TB1KaEVQ8"
+ },
+ {
+  "t": "2026-12-05T12:30:51+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Al menos 26 muertos en el incendio de un, Perijove: la nueva variante de covid vig, Proponen rebajar los peajes y cargos de , Ciudades de EE. UU. en alerta por recort)"
+ },
+ {
+  "t": "2026-12-05T12:30:55+00:00",
+  "tipo": "programado",
+  "texto": "«Avioneta sobre Cuba, fusilamiento militar en EE. UU. y bolsas en vilo» subido y programado para el 05/12/2026 a las 13:42",
+  "ruta": "largos/1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols",
+  "cuando": "2026-12-05T13:42:51.712763+01:00",
+  "url": "https://youtu.be/5rGtn8yqDxI"
+ },
+ {
+  "t": "2026-12-05T12:30:57+00:00",
+  "tipo": "programado",
+  "texto": "«Una avioneta burla la defensa aérea y lanza panfletos en Cuba 🇨🇺 #Shorts» subido y programado para el 05/12/2026 a las 13:42",
+  "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana",
+  "cuando": "2026-12-05T13:42:51.712763+01:00",
+  "url": "https://youtu.be/yY5ZideDE94"
+ },
+ {
+  "t": "2026-12-05T12:30:59+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. autoriza su primer fusilamiento militar en 80 años ⚖️ #Shorts» subido y programado para el 05/12/2026 a las 13:42",
+  "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan",
+  "cuando": "2026-12-05T13:42:51.712763+01:00",
+  "url": "https://youtu.be/yV-NF2C7iXo"
+ },
+ {
+  "t": "2026-12-05T12:31:02+00:00",
+  "tipo": "programado",
+  "texto": "«Asaltan una mina en Pakistán y capturan rehenes extranjeros 🚨 #Shorts» subido y programado para el 05/12/2026 a las 13:42",
+  "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros",
+  "cuando": "2026-12-05T13:42:51.712763+01:00",
+  "url": "https://youtu.be/FAsWTFMjTns"
+ },
+ {
+  "t": "2026-12-05T12:31:04+00:00",
+  "tipo": "programado",
+  "texto": "«La OTAN y Europa urgen a Rusia a negociar la paz sobre Ucrania 🕊️ #Shorts» subido y programado para el 05/12/2026 a las 13:42",
+  "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania",
+  "cuando": "2026-12-05T13:42:51.712763+01:00",
+  "url": "https://youtu.be/zNcprgmaLH0"
+ },
+ {
+  "t": "2026-12-05T12:31:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols"
+ },
+ {
+  "t": "2026-12-05T12:31:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana"
+ },
+ {
+  "t": "2026-12-05T12:31:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan"
+ },
+ {
+  "t": "2026-12-05T12:31:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros"
+ },
+ {
+  "t": "2026-12-05T12:31:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania"
+ },
+ {
+  "t": "2026-12-05T12:31:11+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión diplomática por una supuesta llamada secreta de Macron» está despegando: +82 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
+  "url": "https://youtu.be/318X26FOv6s"
  }
 ]

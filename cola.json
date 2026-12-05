@@ -77,6 +77,26 @@
    "ruta": "shorts/cn-vuelo-123-japan-airlines",
    "fecha": "2026-12-04",
    "hora": "23:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-143-air-canada-planeador-gimli",
+   "fecha": "2026-12-05",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-antonov-an-225-mriya",
+   "fecha": "2026-12-05",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-236-air-transat",
+   "fecha": "2026-12-05",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-1549-us-airways-hudson",
+   "fecha": "2026-12-05",
+   "hora": "14:00"
   }
  ]
 }

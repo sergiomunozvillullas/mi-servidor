@@ -103,5 +103,33 @@
   "formato": "vertical",
   "slug": "cn-vuelo-123-japan-airlines",
   "titulo": "El peor desastre de un solo avión ✈️"
+ },
+ {
+  "t": "2026-12-05T07:24+00:00",
+  "tema": "Vuelo 143 de Air Canada",
+  "formato": "vertical",
+  "slug": "cn-vuelo-143-air-canada-planeador-gimli",
+  "titulo": "El avión comercial que se convirtió en planeador ✈️"
+ },
+ {
+  "t": "2026-12-05T07:30+00:00",
+  "tema": "Antonov An-225",
+  "formato": "vertical",
+  "slug": "cn-antonov-an-225-mriya",
+  "titulo": "El trágico final del avión más grande de la historia ✈️"
+ },
+ {
+  "t": "2026-12-05T07:34+00:00",
+  "tema": "Vuelo 236 de Air Transat",
+  "formato": "vertical",
+  "slug": "cn-vuelo-236-air-transat",
+  "titulo": "¡El planeo sin motores más largo de la historia! ✈️"
+ },
+ {
+  "t": "2026-12-05T07:56+00:00",
+  "tema": "Vuelo 1549 de US Airways",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-1549-us-airways-hudson",
+  "titulo": "El milagro del río Hudson: el Vuelo 1549 ✈️"
  }
 ]

@@ -19,5 +19,25 @@
    "MÍO: repetir el estilo propio con más vistas por hora",
    "OTROS: Short de por qué, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "hora": "08:56",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El secreto del SR-71 Blackbird ✈️» (86 vistas/h).",
+  "funciona": [
+   "«El secreto del SR-71 Blackbird ✈️»: 86 vistas/h",
+   "«El amerizaje perfecto del vuelo 1549 ✈️»: 57 vistas/h"
+  ],
+  "ganchos": [],
+  "mejorar": [
+   "«La tragedia del vuelo 5022 de Spanair: el error » va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: títulos en pregunta, como los Shorts que más funcionan"
+  ]
  }
 ]

@@ -283,5 +283,69 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-05T14:52:28+00:00",
+  "tipo": "programado",
+  "texto": "«¡El planeo sin motores más largo de la historia! ✈️ #Shorts» subido y programado para el 05/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-236-air-transat",
+  "cuando": "2026-12-05T17:30:00+01:00",
+  "url": "https://youtu.be/Qg-4iIXaILk"
+ },
+ {
+  "t": "2026-12-05T14:52:31+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que perdió el techo en pleno vuelo ✈️ #Shorts» subido y programado para el 05/12/2026 a las 19:30",
+  "ruta": "shorts/cn-aloha-airlines-243-descompresion",
+  "cuando": "2026-12-05T19:30:00+01:00",
+  "url": "https://youtu.be/ve47GpAxrHU"
+ },
+ {
+  "t": "2026-12-05T14:52:33+00:00",
+  "tipo": "programado",
+  "texto": "«El caza supersónico diseñado sin cañón 🚀 #Shorts» subido y programado para el 05/12/2026 a las 21:00",
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+  "cuando": "2026-12-05T21:00:00+01:00",
+  "url": "https://youtu.be/dA1woXbkyZo"
+ },
+ {
+  "t": "2026-12-05T14:52:36+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué pasa si se apagan los 4 motores? 🌋 #Shorts» subido y programado para el 05/12/2026 a las 22:30",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+  "cuando": "2026-12-05T22:30:00+01:00",
+  "url": "https://youtu.be/hiSB2N8j4Ew"
+ },
+ {
+  "t": "2026-12-05T14:52:39+00:00",
+  "tipo": "programado",
+  "texto": "«La tragedia del vuelo 9525 de Germanwings ✈️» subido y programado para el 05/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-9525-germanwings",
+  "cuando": "2026-12-05T20:30:00+01:00",
+  "url": "https://youtu.be/wGVdzztLhIQ"
+ },
+ {
+  "t": "2026-12-05T14:52:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-236-air-transat"
+ },
+ {
+  "t": "2026-12-05T14:52:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-aloha-airlines-243-descompresion"
+ },
+ {
+  "t": "2026-12-05T14:52:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon"
+ },
+ {
+  "t": "2026-12-05T14:52:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica"
  }
 ]

@@ -131,5 +131,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-1549-us-airways-hudson",
   "titulo": "El milagro del río Hudson: el Vuelo 1549 ✈️"
+ },
+ {
+  "t": "2026-12-05T14:24+00:00",
+  "tema": "Vuelo 243 de Aloha Airlines",
+  "formato": "vertical",
+  "slug": "cn-aloha-airlines-243-descompresion",
+  "titulo": "El avión que perdió el techo en pleno vuelo ✈️"
+ },
+ {
+  "t": "2026-12-05T14:33+00:00",
+  "tema": "McDonnell Douglas F-4 Phantom II",
+  "formato": "vertical",
+  "slug": "cn-f4-phantom-ii-caza-sin-canon",
+  "titulo": "El caza supersónico diseñado sin cañón 🚀"
+ },
+ {
+  "t": "2026-12-05T14:37+00:00",
+  "tema": "Vuelo 9 de British Airways",
+  "formato": "vertical",
+  "slug": "cn-vuelo-9-british-airways-ceniza-volcanica",
+  "titulo": "¿Qué pasa si se apagan los 4 motores? 🌋"
+ },
+ {
+  "t": "2026-12-05T14:52+00:00",
+  "tema": "Vuelo 9525 de Germanwings",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-9525-germanwings",
+  "titulo": "La tragedia del vuelo 9525 de Germanwings ✈️"
  }
 ]

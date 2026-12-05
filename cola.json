@@ -97,6 +97,26 @@
    "ruta": "largos/cn-vuelo-1549-us-airways-hudson",
    "fecha": "2026-12-05",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-aloha-airlines-243-descompresion",
+   "fecha": "2026-12-05",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+   "fecha": "2026-12-05",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+   "fecha": "2026-12-05",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-9525-germanwings",
+   "fecha": "2026-12-05",
+   "hora": "20:30"
   }
  ]
 }

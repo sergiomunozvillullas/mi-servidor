@@ -118,5 +118,60 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-04T14:33:19+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-236-air-transat",
+  "franja": "fijo",
+  "youtube": "Qg-4iIXaILk",
+  "url": "https://youtu.be/Qg-4iIXaILk",
+  "publicar_local": "2026-12-05T17:30:00+01:00",
+  "subido": "2026-12-05T14:52:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-aloha-airlines-243-descompresion",
+  "franja": "fijo",
+  "youtube": "ve47GpAxrHU",
+  "url": "https://youtu.be/ve47GpAxrHU",
+  "publicar_local": "2026-12-05T19:30:00+01:00",
+  "subido": "2026-12-05T14:52:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+  "franja": "fijo",
+  "youtube": "dA1woXbkyZo",
+  "url": "https://youtu.be/dA1woXbkyZo",
+  "publicar_local": "2026-12-05T21:00:00+01:00",
+  "subido": "2026-12-05T14:52:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+  "franja": "fijo",
+  "youtube": "hiSB2N8j4Ew",
+  "url": "https://youtu.be/hiSB2N8j4Ew",
+  "publicar_local": "2026-12-05T22:30:00+01:00",
+  "subido": "2026-12-05T14:52:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-9525-germanwings",
+  "franja": "fijo",
+  "youtube": "wGVdzztLhIQ",
+  "url": "https://youtu.be/wGVdzztLhIQ",
+  "publicar_local": "2026-12-05T20:30:00+01:00",
+  "subido": "2026-12-05T14:52:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

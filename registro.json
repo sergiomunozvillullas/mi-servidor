@@ -1,74 +1,5 @@
 [
  {
-  "t": "2026-11-26T08:10:24+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Hernández de Cos, a un paso de presidir , Un muerto tras el hundimiento de un buqu, La OTAN y EE. UU. piden a Rusia que no e, Al menos 13 muertos al inundarse una min)"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia",
-  "url": "https://youtu.be/vY_slQISQ1Y"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-01-rehenes-cartagena-colombia",
-  "url": "https://youtu.be/8z5LbVT-vV4"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad",
-  "url": "https://youtu.be/CEov7-T4bsI"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-01-contexto-ataque-huties-arabia-saudi",
-  "url": "https://youtu.be/Fz017Rot9cA"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta",
-  "url": "https://youtu.be/WzmlkKaKTUc"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-01-venezuela-revela-deuda-237-mil-millones",
-  "url": "https://youtu.be/Rp79-UGl72E"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-15-eeuu-anuncia-nuevos-aranceles-globales",
-  "url": "https://youtu.be/8fmpyQ7pH_w"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-15-claves-nuevos-aranceles-eeuu",
-  "url": "https://youtu.be/28IYdw1aCW8"
- },
- {
-  "t": "2026-11-26T08:10:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1125-15-fracaso-y-atasco-climatico-en-cop31",
-  "url": "https://youtu.be/dqwadusJiKY"
- },
- {
   "t": "2026-11-26T08:10:26+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3446,5 +3377,25 @@
   "texto": "«Las acciones de IA se hunden por el frenazo de OpenAI 📉» está despegando: +52 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
   "url": "https://youtu.be/9ZUZE8C5Qmo"
+ },
+ {
+  "t": "2026-12-05T08:50:41+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Edmundo González regresa a Venezuela tra, ¿Qué significa el regreso de Edmundo Gon, Misiles balísticos rusos impactan en Kie, Temporal histórico inunda 20.000 tiendas, Escándalo en EE. UU. por el contrabando )"
+ },
+ {
+  "t": "2026-12-05T08:50:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia eleva la tensión con Europa por Kaliningrado 🇷🇺» está despegando: +79 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
+  "url": "https://youtu.be/dyFW_lepO94"
+ },
+ {
+  "t": "2026-12-05T08:50:43+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué representa la muerte de Warren Buffett para la economía?» está despegando: +30 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
+  "url": "https://youtu.be/m6TB1KaEVQ8"
  }
 ]

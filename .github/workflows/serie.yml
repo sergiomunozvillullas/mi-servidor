@@ -1,0 +1,37 @@
+name: "Series: grabar un capítulo"
+
+# Graba un vídeo de youtube/palitos/<slug> con las voces con emoción (IA de Google, gratis con GOOGLE_AI_KEY) y lo deja
+# en la rama «pruebas» (pruebas/<slug>.mp4) para revisarlo antes de publicarlo.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Carpeta del guion (youtube/palitos/<slug>)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q edge-tts numpy pillow requests
+      - name: Grabar
+        env:
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+        run: cd youtube && python realista.py --tema "$(echo '${{ inputs.slug }}' | tr '-' ' ')"
+      - name: Dejarlo en la rama «pruebas»
+        run: |
+          f=$(ls youtube/output/*/${{ inputs.slug }}.mp4 | head -1)
+          git clone -q --depth 1 --branch pruebas "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/p 2>/dev/null \
+            || (mkdir /tmp/p && cd /tmp/p && git init -q -b pruebas && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}")
+          cp "$f" /tmp/p/ && cd /tmp/p && git config user.name series && git config user.email series@users.noreply.github.com
+          git add -A && git commit -qm "Prueba: ${{ inputs.slug }}" && git push -q origin HEAD:pruebas

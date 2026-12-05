@@ -16,7 +16,9 @@
     "velocidad": 0.6,
     "fundido": true
    },
-   "extra": 0.5
+   "extra": 0.5,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler de cine, grave, lento y solemne"
   },
   {
    "texto": "En una sola mañana.",
@@ -29,7 +31,9 @@
     "desde": 1,
     "velocidad": 0.5
    },
-   "extra": 0.4
+   "extra": 0.4,
+   "voz_ia": "Charon",
+   "emocion": "en voz baja y grave, con pesar"
   },
   {
    "texto": "Los pocos que llegaron a tiempo bajaron… y cerraron la *puerta*.",
@@ -42,7 +46,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.4
+   "extra": 0.4,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, misterioso, con una pausa antes de «puerta»"
   },
   {
    "texto": "Nadie abre la Compuerta. Nadie sube. Es la única ley de la *Colmena*.",
@@ -55,7 +61,9 @@
     "desde": 1,
     "velocidad": 0.8
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Gacrux",
+   "emocion": "con autoridad fría, firme y amenazante"
   },
   {
    "texto": "Papá… ¿qué hay ahí arriba?",
@@ -68,7 +76,9 @@
     "desde": 1,
     "velocidad": 0.8
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Leda",
+   "emocion": "en voz baja, con curiosidad y algo de miedo, casi un susurro"
   },
   {
    "texto": "Nada que debas ver, Lucía. Nada que siga *vivo*.",
@@ -81,7 +91,9 @@
     "desde": 1,
     "velocidad": 0.8
    },
-   "extra": 0.6
+   "extra": 0.6,
+   "voz_ia": "Orus",
+   "emocion": "con ternura pero cansado y triste, protegiéndola"
   },
   {
    "texto": "Pero una noche… la Compuerta se abrió *desde fuera*.",
@@ -95,7 +107,9 @@
     "velocidad": 0.7,
     "fundido": true
    },
-   "extra": 0.4
+   "extra": 0.4,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, en tensión creciente"
   },
   {
    "texto": "¡Intrusos en el nivel tres! ¡Repito, intrusos en el nivel *tres*!",
@@ -107,7 +121,9 @@
     "url": "https://assets.mixkit.co/videos/32773/32773-1080.mp4",
     "desde": 1,
     "velocidad": 1.0
-   }
+   },
+   "voz_ia": "Fenrir",
+   "emocion": "gritando por una radio, con pánico y urgencia"
   },
   {
    "texto": "¡Lucía, corre! ¡No mires *atrás*!",
@@ -120,7 +136,9 @@
     "desde": 1,
     "velocidad": 1.2
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Orus",
+   "emocion": "gritando desesperado, sin aliento"
   },
   {
    "texto": "Se llevaron a su padre a la *superficie*.",
@@ -133,7 +151,9 @@
     "desde": 1,
     "velocidad": 0.6
    },
-   "extra": 0.5
+   "extra": 0.5,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, grave y dramático"
   },
   {
    "texto": "Si sales, no podrás volver a entrar. Lo sabes.",
@@ -146,7 +166,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Gacrux",
+   "emocion": "seria, con frialdad y un punto de lástima"
   },
   {
    "texto": "Entonces cerrad bien la puerta *detrás de mí*.",
@@ -159,7 +181,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.6
+   "extra": 0.6,
+   "voz_ia": "Leda",
+   "emocion": "decidida y desafiante, conteniendo las lágrimas"
   },
   {
    "texto": "Doscientos años después…",
@@ -173,7 +197,9 @@
     "velocidad": 0.6,
     "fundido": true
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, en susurro grave"
   },
   {
    "texto": "…alguien vuelve a pisar el *exterior*.",
@@ -186,7 +212,9 @@
     "desde": 1,
     "velocidad": 0.6
    },
-   "extra": 0.6
+   "extra": 0.6,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, épico y lento"
   },
   {
    "texto": "¿Hola? ¿Hay alguien?",
@@ -199,7 +227,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.5
+   "extra": 0.5,
+   "voz_ia": "Leda",
+   "emocion": "asustada, en voz baja, con eco, insegura"
   },
   {
    "texto": "Hace mucho que nadie de abajo pregunta eso, *niña*.",
@@ -212,7 +242,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Algenib",
+   "emocion": "con voz rasgada y una risa cansada, burlón"
   },
   {
    "texto": "Aquí arriba no hay leyes. Solo hay *hambre*.",
@@ -225,7 +257,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.4
+   "extra": 0.4,
+   "voz_ia": "Algenib",
+   "emocion": "rasgado y amenazante, despacio"
   },
   {
    "texto": "Busco a mi padre. Se lo llevaron hace tres días.",
@@ -238,7 +272,9 @@
     "desde": 1,
     "velocidad": 0.8
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Leda",
+   "emocion": "con determinación pero la voz temblando"
   },
   {
    "texto": "Entonces ya lo tienen los *Quemados*.",
@@ -251,7 +287,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.2
+   "extra": 0.2,
+   "voz_ia": "Algenib",
+   "emocion": "rasgado, sombrío, en voz baja"
   },
   {
    "texto": "¿Los qué?",
@@ -264,7 +302,9 @@
     "desde": 1,
     "velocidad": 0.8
    },
-   "extra": 0.3
+   "extra": 0.3,
+   "voz_ia": "Leda",
+   "emocion": "desconcertada y asustada"
   },
   {
    "texto": "Reza para no *averiguarlo*.",
@@ -277,7 +317,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.6
+   "extra": 0.6,
+   "voz_ia": "Algenib",
+   "emocion": "susurrando, muy serio, como una advertencia"
   },
   {
    "texto": "Una ciudad en *ruinas*.",
@@ -289,7 +331,9 @@
     "url": "https://assets.mixkit.co/videos/18051/18051-720.mp4",
     "desde": 1,
     "velocidad": 1.0
-   }
+   },
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, intenso y rápido"
   },
   {
    "texto": "Un ejército que no debería *existir*.",
@@ -301,7 +345,9 @@
     "url": "https://assets.mixkit.co/videos/23811/23811-720.mp4",
     "desde": 1,
     "velocidad": 1.0
-   }
+   },
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, intenso"
   },
   {
    "texto": "Y un secreto que la Colmena lleva dos siglos *escondiendo*.",
@@ -314,7 +360,9 @@
     "desde": 1,
     "velocidad": 0.8
    },
-   "extra": 0.4
+   "extra": 0.4,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, lento, revelando un secreto"
   },
   {
    "texto": "Lucía… si me oyes… no confíes en el *Consejo*.",
@@ -327,7 +375,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.6
+   "extra": 0.6,
+   "voz_ia": "Orus",
+   "emocion": "débil, entrecortado, como un mensaje de radio desesperado"
   },
   {
    "texto": "Aguanta, papá. Voy a por *ti*.",
@@ -340,7 +390,9 @@
     "desde": 1,
     "velocidad": 0.7
    },
-   "extra": 0.8
+   "extra": 0.8,
+   "voz_ia": "Leda",
+   "emocion": "con lágrimas pero firme, decidida"
   },
   {
    "texto": "Superficie. Capítulo uno. *Muy pronto*.",
@@ -356,7 +408,9 @@
     "rotulo": "PRÓXIMAMENTE",
     "rotulo_color": "0x111111"
    },
-   "extra": 1.2
+   "extra": 1.2,
+   "voz_ia": "Charon",
+   "emocion": "como narrador de tráiler, solemne, cerrando con fuerza"
   }
  ]
 }

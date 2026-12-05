@@ -15,8 +15,7 @@ import urllib.request
 import wave
 from pathlib import Path
 
-ESTILO = ("Interpreta como un actor de doblaje de cine español: entonación natural y expresiva, nada plana, "
-          "acento de España.")
+# OJO: instrucción corta («Dilo …: texto»). Con instrucciones largas la IA las leía en voz alta.
 _modelo = None
 _agotado = False
 
@@ -48,7 +47,7 @@ def generar(texto, voz, emocion, destino_wav):
                 return False
             _modelo = opciones[0]
             print(f"  (voces con emoción: {_modelo})", flush=True)
-        pedido = f"{ESTILO} Dilo {emocion}:\n{texto}" if emocion else f"{ESTILO}\n{texto}"
+        pedido = f"Dilo {emocion}: {texto}" if emocion else texto
         cuerpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
                              "generationConfig": {"responseModalities": ["AUDIO"],
                                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}).encode()
@@ -59,11 +58,17 @@ def generar(texto, voz, emocion, destino_wav):
                 datos = json.load(urllib.request.urlopen(r, timeout=120))
                 parte = datos["candidates"][0]["content"]["parts"][0]["inlineData"]
                 pcm = base64.b64decode(parte["data"])
+                dur = len(pcm) / 2 / 24000
+                tope = 2.5 + 0.75 * len(texto.split())  # ~0,75 s por palabra como mucho (lento y dramático)
+                if dur > tope:  # ha leído también la instrucción o se ha enrollado: mejor la voz normal
+                    print(f"  (voz IA descartada: {dur:.1f}s para {len(texto.split())} palabras)", flush=True)
+                    return False
                 with wave.open(str(destino_wav), "wb") as w:
                     w.setnchannels(1)
                     w.setsampwidth(2)
                     w.setframerate(24000)
                     w.writeframes(pcm)
+                time.sleep(21)  # la capa gratuita deja ~3 frases por minuto: así no choca con el límite
                 return True
             except urllib.error.HTTPError as e:
                 cuerpo_err = e.read().decode("utf-8", "ignore")[:200]

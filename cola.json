@@ -872,6 +872,48 @@
    "fecha": "2026-12-04",
    "hora": "22:50",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1205-01-largo-noticias-resumen-4-horas-5-diciembre",
+   "fecha": "2026-12-05",
+   "hora": "02:03",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1205-01-largo-golpe-flota-fantasma-rusa",
+   "fecha": "2026-12-05",
+   "hora": "02:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-01-cuarenta-paises-presion-flota-fantasma-rusa",
+   "fecha": "2026-12-05",
+   "hora": "01:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-01-que-es-la-flota-fantasma-rusa-y-por-que-la-bloquean",
+   "fecha": "2026-12-05",
+   "hora": "02:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-01-tsmc-inversion-cien-mil-millones-eeuu",
+   "fecha": "2026-12-05",
+   "hora": "02:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-01-caza-f16-eeuu-cae-estrecho-ormuz",
+   "fecha": "2026-12-05",
+   "hora": "02:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-01-christine-lagarde-presidencia-foro-davos-2027",
+   "fecha": "2026-12-05",
+   "hora": "03:13",
+   "ahora": true
   }
  ]
 }

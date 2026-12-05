@@ -447,5 +447,26 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "hora": "01:38",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Imputan a la número dos de Interior por Ceuta 🇪🇸» (39 vistas/h).",
+  "funciona": [
+   "«Imputan a la número dos de Interior por Ceuta 🇪🇸»: 39 vistas/h",
+   "«Cinco muertos en un centro nuclear de investigac»: 36 vistas/h"
+  ],
+  "ganchos": [],
+  "mejorar": [
+   "«Condenan a seis meses de cárcel a John Bolton, e» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: títulos en pregunta, como los Shorts que más funcionan"
+  ]
  }
 ]

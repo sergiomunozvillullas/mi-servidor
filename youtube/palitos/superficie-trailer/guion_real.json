@@ -1,0 +1,362 @@
+{
+ "formato": "horizontal",
+ "cine": true,
+ "titulo": "Superficie",
+ "creditos": "Imágenes de archivo: Mixkit (licencia gratuita). Historia original.",
+ "escenas": [
+  {
+   "texto": "Hace doscientos años, el mundo *ardió*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48288/48288-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   },
+   "extra": 0.5
+  },
+  {
+   "texto": "En una sola mañana.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48305/48305-720.mp4",
+    "desde": 1,
+    "velocidad": 0.5
+   },
+   "extra": 0.4
+  },
+  {
+   "texto": "Los pocos que llegaron a tiempo bajaron… y cerraron la *puerta*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9898/9898-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.4
+  },
+  {
+   "texto": "Nadie abre la Compuerta. Nadie sube. Es la única ley de la *Colmena*.",
+   "voz": "es-ES-ElviraNeural",
+   "velocidad_voz": "-8%",
+   "tono": "-6Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17396/17396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Papá… ¿qué hay ahí arriba?",
+   "voz": "es-ES-XimenaNeural",
+   "velocidad_voz": "-4%",
+   "tono": "+0Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44310/44310-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Nada que debas ver, Lucía. Nada que siga *vivo*.",
+   "voz": "es-ES-AlvaroNeural",
+   "velocidad_voz": "-8%",
+   "tono": "-14Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44293/44293-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "extra": 0.6
+  },
+  {
+   "texto": "Pero una noche… la Compuerta se abrió *desde fuera*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3925/3925-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   },
+   "extra": 0.4
+  },
+  {
+   "texto": "¡Intrusos en el nivel tres! ¡Repito, intrusos en el nivel *tres*!",
+   "voz": "es-CL-LorenzoNeural",
+   "velocidad_voz": "+6%",
+   "tono": "-4Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32773/32773-1080.mp4",
+    "desde": 1,
+    "velocidad": 1.0
+   }
+  },
+  {
+   "texto": "¡Lucía, corre! ¡No mires *atrás*!",
+   "voz": "es-ES-AlvaroNeural",
+   "velocidad_voz": "-8%",
+   "tono": "-14Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41808/41808-1080.mp4",
+    "desde": 1,
+    "velocidad": 1.2
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Se llevaron a su padre a la *superficie*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1960/1960-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   },
+   "extra": 0.5
+  },
+  {
+   "texto": "Si sales, no podrás volver a entrar. Lo sabes.",
+   "voz": "es-ES-ElviraNeural",
+   "velocidad_voz": "-8%",
+   "tono": "-6Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47950/47950-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Entonces cerrad bien la puerta *detrás de mí*.",
+   "voz": "es-ES-XimenaNeural",
+   "velocidad_voz": "-4%",
+   "tono": "+0Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47951/47951-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.6
+  },
+  {
+   "texto": "Doscientos años después…",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32901/32901-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "…alguien vuelve a pisar el *exterior*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9592/9592-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   },
+   "extra": 0.6
+  },
+  {
+   "texto": "¿Hola? ¿Hay alguien?",
+   "voz": "es-ES-XimenaNeural",
+   "velocidad_voz": "-4%",
+   "tono": "+0Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/404/404-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.5
+  },
+  {
+   "texto": "Hace mucho que nadie de abajo pregunta eso, *niña*.",
+   "voz": "es-AR-TomasNeural",
+   "velocidad_voz": "-16%",
+   "tono": "-22Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2001/2001-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Aquí arriba no hay leyes. Solo hay *hambre*.",
+   "voz": "es-AR-TomasNeural",
+   "velocidad_voz": "-16%",
+   "tono": "-22Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47158/47158-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.4
+  },
+  {
+   "texto": "Busco a mi padre. Se lo llevaron hace tres días.",
+   "voz": "es-ES-XimenaNeural",
+   "velocidad_voz": "-4%",
+   "tono": "+0Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5167/5167-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Entonces ya lo tienen los *Quemados*.",
+   "voz": "es-AR-TomasNeural",
+   "velocidad_voz": "-16%",
+   "tono": "-22Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41807/41807-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.2
+  },
+  {
+   "texto": "¿Los qué?",
+   "voz": "es-ES-XimenaNeural",
+   "velocidad_voz": "-4%",
+   "tono": "+0Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41751/41751-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "extra": 0.3
+  },
+  {
+   "texto": "Reza para no *averiguarlo*.",
+   "voz": "es-AR-TomasNeural",
+   "velocidad_voz": "-16%",
+   "tono": "-22Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47161/47161-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.6
+  },
+  {
+   "texto": "Una ciudad en *ruinas*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18051/18051-720.mp4",
+    "desde": 1,
+    "velocidad": 1.0
+   }
+  },
+  {
+   "texto": "Un ejército que no debería *existir*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/23811/23811-720.mp4",
+    "desde": 1,
+    "velocidad": 1.0
+   }
+  },
+  {
+   "texto": "Y un secreto que la Colmena lleva dos siglos *escondiendo*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5165/5165-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "extra": 0.4
+  },
+  {
+   "texto": "Lucía… si me oyes… no confíes en el *Consejo*.",
+   "voz": "es-ES-AlvaroNeural",
+   "velocidad_voz": "-8%",
+   "tono": "-14Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/23253/23253-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.6
+  },
+  {
+   "texto": "Aguanta, papá. Voy a por *ti*.",
+   "voz": "es-ES-XimenaNeural",
+   "velocidad_voz": "-4%",
+   "tono": "+0Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41767/41767-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "extra": 0.8
+  },
+  {
+   "texto": "Superficie. Capítulo uno. *Muy pronto*.",
+   "voz": "es-MX-JorgeNeural",
+   "velocidad_voz": "-14%",
+   "tono": "-10Hz",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4096/4096-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.5,
+    "fundido": true,
+    "rotulo": "PRÓXIMAMENTE",
+    "rotulo_color": "0x111111"
+   },
+   "extra": 1.2
+  }
+ ]
+}

@@ -63,7 +63,12 @@ def preparar(guion, cache, tmp):
     for i, sc in enumerate(escenas):
         G.guardar_progreso(fase=f"voz {i + 1}/{len(escenas)}", **G._ctx)
         marcado = sc["texto"].strip()
-        mp3, palabras = G.voz_escena(serie.limpiar(marcado), cache)
+        antes = (G.VOZ, G.VELOCIDAD, G.TONO)  # cada escena puede tener su personaje: voz, velocidad y tono propios
+        G.VOZ, G.VELOCIDAD, G.TONO = sc.get("voz", G.VOZ), sc.get("velocidad_voz", G.VELOCIDAD), sc.get("tono", G.TONO)
+        try:
+            mp3, palabras = G.voz_escena(serie.limpiar(marcado), cache)
+        finally:
+            G.VOZ, G.VELOCIDAD, G.TONO = antes
         limpio, palabras = G.quitar_silencios(G.leer_audio(mp3), palabras)
         extra = float(sc.get("extra", 0))
         pista = np.concatenate([np.zeros(int(round(G.ANTES * G.SR)), np.float32), limpio,

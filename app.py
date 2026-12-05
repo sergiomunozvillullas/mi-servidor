@@ -206,7 +206,7 @@ def panel():
                   f"<td><div class=acciones-app><a class=btn href='/videoclip'>Abrir</a>{copiar(base + '/videoclip')}"
                   "</div></td></tr>")
     yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
-          "<span class=muted>🔒 2 canales: Universo Curioso ES (10 al día) y El Mundo en 4 Horas (noticias cada 4 h)</span></td>"
+          "<span class=muted>🔒 3 canales: Universo Curioso ES (20 al día), El Mundo en 4 Horas (noticias cada 4 h) y Caja Negra (aviación, 8 al día)</span></td>"
           f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
     filas = videoclips + yt + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()

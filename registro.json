@@ -1,77 +1,5 @@
 [
  {
-  "t": "2026-11-26T00:33:51+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1125-15-claves-nuevos-aranceles-eeuu"
- },
- {
-  "t": "2026-11-26T00:33:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1125-15-fracaso-y-atasco-climatico-en-cop31"
- },
- {
-  "t": "2026-11-26T00:33:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque con drones hunde un buque ruso en Libia 🚢» está despegando: +273 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1123-01-buque-ruso-hundido-libia-dron",
-  "url": "https://youtu.be/O5KQZ3gSx58"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué el ataque en Libia cambia la guerra 🌍» está despegando: +102 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1123-01-clave-ataque-buque-ruso-libia",
-  "url": "https://youtu.be/YOJVs3TfEgQ"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Apagones masivos en Ucrania tras ataques rusos ⚡» está despegando: +76 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1123-01-rusia-destruye-red-electrica-ucrania",
-  "url": "https://youtu.be/vA_Bg6J49wk"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Caos aéreo en EE. UU. por un fallo informático ✈️» está despegando: +54 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1123-02-fallo-informatico-retrasa-mil-vuelos-eeuu",
-  "url": "https://youtu.be/pbZsggK6fUE"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Tenso debate a ocho de cara a las elecciones del 29N 🇪🇸» está despegando: +27 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1124-04-debate-electoral-a-ocho-elecciones-29n",
-  "url": "https://youtu.be/qVBJ1TYUsk4"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Filtraciones calculan 700.000 bajas rusas en Ucrania 🪖» está despegando: +178 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1124-04-mas-de-700000-bajas-rusas-ucrania",
-  "url": "https://youtu.be/PNjh3ut9H3c"
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-11-26T00:33:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia"
- },
- {
   "t": "2026-11-26T08:10:24+00:00",
   "tipo": "cola",
   "ruta": null,
@@ -3449,5 +3377,74 @@
   "tipo": "borrado",
   "texto": "MP4 de «1204-21-john-bolton-condenado-prision» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1204-21-john-bolton-condenado-prision"
+ },
+ {
+  "t": "2026-12-05T04:28:41+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Una avioneta burla la defensa aérea y la, EE. UU. autoriza su primer fusilamiento , Asaltan una mina en Pakistán y capturan , La OTAN y Europa urgen a Rusia a negocia)"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Cinco muertos en un centro nuclear de investigación en Rusia ☢️» está despegando: +229 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
+  "url": "https://youtu.be/zRP117LBuiU"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Al menos 62 muertos en disturbios en Papúa, Indonesia 🚨» está despegando: +102 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
+  "url": "https://youtu.be/nLK4Fhed2RE"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Noruega aparta al jefe del Comité del Nobel de la Paz 🕊️» está despegando: +110 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
+  "url": "https://youtu.be/SGQxh85scbs"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Granada será Capital Europea de la Cultura en 2031 🏛️» está despegando: +59 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
+  "url": "https://youtu.be/sudP3Lk6600"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión diplomática por una supuesta llamada secreta de Macron» está despegando: +201 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
+  "url": "https://youtu.be/318X26FOv6s"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Muere el magnate e inversor Warren Buffett 📉» está despegando: +82 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion",
+  "url": "https://youtu.be/YGog0MwB3RE"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. pide frenar la IA en criptografía por riesgos de seguridad» está despegando: +191 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet",
+  "url": "https://youtu.be/ob6rJhRm-rY"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Ulf Kristersson es reelegido primer ministro en Suecia 🇸🇪» está despegando: +29 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia",
+  "url": "https://youtu.be/EV5kxyVQlHE"
+ },
+ {
+  "t": "2026-12-05T04:28:44+00:00",
+  "tipo": "alerta",
+  "texto": "«Las acciones de IA se hunden por el frenazo de OpenAI 📉» está despegando: +52 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
+  "url": "https://youtu.be/9ZUZE8C5Qmo"
  }
 ]

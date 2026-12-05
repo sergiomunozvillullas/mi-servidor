@@ -914,6 +914,36 @@
    "fecha": "2026-12-05",
    "hora": "03:13",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1205-05-largo-incursion-en-cuba-fusilamiento-eeuu-caida-bols",
+   "fecha": "2026-12-05",
+   "hora": "05:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-05-avioneta-lanza-panfletos-sobre-la-habana",
+   "fecha": "2026-12-05",
+   "hora": "05:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan",
+   "fecha": "2026-12-05",
+   "hora": "06:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-05-ataque-mina-pakistan-rehenes-extranjeros",
+   "fecha": "2026-12-05",
+   "hora": "06:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1205-05-otan-ue-exigen-rusia-negociar-paz-ucrania",
+   "fecha": "2026-12-05",
+   "hora": "06:43",
+   "ahora": true
   }
  ]
 }

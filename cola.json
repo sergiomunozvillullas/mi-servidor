@@ -982,12 +982,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1205-17-trump-indulta-billie-holiday-anuel-aa",
-   "fecha": "2026-12-05",
-   "hora": "19:04",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1205-21-largo-resumen-noticias-internacionales-05-diciembre",
    "fecha": "2026-12-05",
    "hora": "21:59",
@@ -1045,6 +1039,36 @@
    "ruta": "shorts/1206-01-trump-mike-waltz-portavoz-casa-blanca",
    "fecha": "2026-12-06",
    "hora": "02:48",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1206-05-largo-mundo-en-4-horas-06-diciembre-2026",
+   "fecha": "2026-12-06",
+   "hora": "05:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-05-ataque-mortal-metro-nueva-york",
+   "fecha": "2026-12-06",
+   "hora": "05:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-05-nuevo-mapa-3d-via-lactea-gaia",
+   "fecha": "2026-12-06",
+   "hora": "06:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
+   "fecha": "2026-12-06",
+   "hora": "06:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
+   "fecha": "2026-12-06",
+   "hora": "06:40",
    "ahora": true
   }
  ]

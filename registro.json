@@ -1,69 +1,5 @@
 [
  {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-01-ataque-dron-kuwait-muertos-italianos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-01-claves-tension-kuwait-iran-zelenski» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-01-pablo-hernandez-de-cos-presidencia-bce» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-01-pablo-hernandez-de-cos-presidencia-bce"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-01-temporal-accion-de-gracias-eeuu-vuelos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-01-elecciones-29n-campana-debate-propuestas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas"
- },
- {
-  "t": "2026-11-28T00:19:11+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Costa Rica prohíbe la entrada a la relat, Canadá avala la prohibición de símbolos , Rusia pone en servicio el submarino nucl, EE. UU. inhabilita en el golfo de Omán u, Las claves del bloqueo naval de EE. UU. )"
- },
- {
-  "t": "2026-11-28T00:19:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026",
-  "url": "https://youtu.be/HpOvcZ9bT08"
- },
- {
-  "t": "2026-11-28T00:19:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta",
-  "url": "https://youtu.be/XoRC_pgB7_A"
- },
- {
-  "t": "2026-11-28T00:19:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
-  "url": "https://youtu.be/exmi6VWeqkw"
- },
- {
-  "t": "2026-11-28T00:19:18+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque con drones en la capital de Arabia Saudí 🚀» está despegando: +22 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad",
-  "url": "https://youtu.be/CEov7-T4bsI"
- },
- {
   "t": "2026-11-28T00:19:18+00:00",
   "tipo": "alerta",
   "texto": "«Rusia advierte a Estonia de riesgo de guerra abierta ⚠️» está despegando: +95 vistas en la última hora (×6 su media)",
@@ -3439,5 +3375,63 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-06T04:25:05+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Conmoción en Nueva York por un ataque mo, Crean el mayor mapa en 3D de la Vía Láct, Wall Street estrena la cotización de 23 , Investigación a ICE tras disparar a un m)"
+ },
+ {
+  "t": "2026-12-06T04:25:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde",
+  "url": "https://youtu.be/2-m2iMU_XT0"
+ },
+ {
+  "t": "2026-12-06T04:25:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita",
+  "url": "https://youtu.be/G4bqM9NUMbU"
+ },
+ {
+  "t": "2026-12-06T04:25:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000",
+  "url": "https://youtu.be/UZu-zl4sNrc"
+ },
+ {
+  "t": "2026-12-06T04:25:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes",
+  "url": "https://youtu.be/jbrkt0n-jms"
+ },
+ {
+  "t": "2026-12-06T04:25:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde"
+ },
+ {
+  "t": "2026-12-06T04:25:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-17-misil-huti-alcanza-riad-arabia-saudita» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita"
+ },
+ {
+  "t": "2026-12-06T04:25:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-17-mi6-bajas-rusas-ucrania-600000» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000"
+ },
+ {
+  "t": "2026-12-06T04:25:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes"
  }
 ]

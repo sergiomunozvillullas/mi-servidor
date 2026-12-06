@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-19T17:28+00:00",
-  "titulo": "Ataque hutí contra el rascacielos más alto de Riad 🏢",
-  "slug": "1119-18-ataque-huti-rascacielos-riad-arabia-saudi"
- },
- {
-  "t": "2026-11-19T17:31+00:00",
-  "titulo": "La Comisión Europea sufre un ciberataque con IA 🤖",
-  "slug": "1119-18-ciberataque-con-ia-comision-europea"
- },
- {
-  "t": "2026-11-19T17:35+00:00",
-  "titulo": "Anthropic logra la mayor salida a bolsa de la historia 📈",
-  "slug": "1119-18-anthropic-mayor-salida-a-bolsa-de-la-historia"
- },
- {
-  "t": "2026-11-19T23:04+00:00",
-  "titulo": "Sánchez y Feijóo se enfrentan en el cara a cara del 29-N",
-  "slug": "1120-00-debate-cara-a-cara-sanchez-feijoo-29n"
- },
- {
-  "t": "2026-11-19T23:06+00:00",
-  "titulo": "Israel presiona a Estados Unidos para realizar nuevos ataques contra Irán",
-  "slug": "1120-00-israel-eeuu-estudian-nuevos-ataques-iran"
- },
- {
   "t": "2026-11-19T23:07+00:00",
   "titulo": "Condenados cuatro hombres por abusos a una mujer drogada en Reino Unido",
   "slug": "1120-00-condenados-cuatro-hombres-abuso-droga-reino-unido"
@@ -998,5 +973,30 @@
   "t": "2026-12-06T00:33+00:00",
   "titulo": "Explosión nuclear en Rusia y máxima tensión en Venezuela 🚨",
   "slug": "1206-01-largo-noticias-mundo-cuatro-horas-6-diciembre-2026"
+ },
+ {
+  "t": "2026-12-06T04:10+00:00",
+  "titulo": "Conmoción en Nueva York por un ataque mortal en el metro 🚇",
+  "slug": "1206-05-ataque-mortal-metro-nueva-york"
+ },
+ {
+  "t": "2026-12-06T04:13+00:00",
+  "titulo": "Crean el mayor mapa en 3D de la Vía Láctea 🌌",
+  "slug": "1206-05-nuevo-mapa-3d-via-lactea-gaia"
+ },
+ {
+  "t": "2026-12-06T04:15+00:00",
+  "titulo": "Wall Street estrena la cotización de 23 horas al día 📈",
+  "slug": "1206-05-wall-street-negociacion-23-horas"
+ },
+ {
+  "t": "2026-12-06T04:16+00:00",
+  "titulo": "Investigación a ICE tras disparar a un migrante en Texas 🚨",
+  "slug": "1206-05-tiroteo-agente-ice-texas-hondureno"
+ },
+ {
+  "t": "2026-12-06T04:25+00:00",
+  "titulo": "Claves del Mundo: Brutal ataque en NY y ejecución en Texas 🌍",
+  "slug": "1206-05-largo-mundo-en-4-horas-06-diciembre-2026"
  }
 ]

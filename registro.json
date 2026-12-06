@@ -1,227 +1,5 @@
 [
  {
-  "t": "2026-11-28T08:03:42+00:00",
-  "tipo": "programado",
-  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️ #Shorts» subido y programado para el 28/11/2026 a las 09:38",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
-  "cuando": "2026-11-28T09:38:00+01:00",
-  "url": "https://youtu.be/CYzQ6IqzULM"
- },
- {
-  "t": "2026-11-28T08:03:44+00:00",
-  "tipo": "programado",
-  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️ #Shorts» subido y programado para el 28/11/2026 a las 09:58",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
-  "cuando": "2026-11-28T09:58:00+01:00",
-  "url": "https://youtu.be/d-Fe1c7TpwA"
- },
- {
-  "t": "2026-11-28T08:03:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026"
- },
- {
-  "t": "2026-11-28T08:03:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu"
- },
- {
-  "t": "2026-11-28T08:03:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos"
- },
- {
-  "t": "2026-11-28T08:03:50+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm"
- },
- {
-  "t": "2026-11-28T08:03:51+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran"
- },
- {
-  "t": "2026-11-28T08:03:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran"
- },
- {
-  "t": "2026-11-28T08:03:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026"
- },
- {
-  "t": "2026-11-28T08:03:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza"
- },
- {
-  "t": "2026-11-28T08:03:55+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea"
- },
- {
-  "t": "2026-11-28T08:03:56+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china"
- },
- {
-  "t": "2026-11-28T08:03:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque con drones en Kuwait deja dos italianos muertos 💥» está despegando: +92 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos",
-  "url": "https://youtu.be/oK_tTXSGFbY"
- },
- {
-  "t": "2026-11-28T08:03:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del ataque en Kuwait y el cruce de acusaciones» está despegando: +189 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski",
-  "url": "https://youtu.be/27hOrDE9lFQ"
- },
- {
-  "t": "2026-11-28T08:03:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Pablo Hernández de Cos presidirá el Banco Central Europeo 🇪🇺» está despegando: +30 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/1127-01-pablo-hernandez-de-cos-presidencia-bce",
-  "url": "https://youtu.be/eb9udDIXSQ8"
- },
- {
-  "t": "2026-11-28T08:03:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Gran tormenta en EE. UU.: más de 1.000 vuelos cancelados ✈️» está despegando: +48 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos",
-  "url": "https://youtu.be/8Jm27NApZTM"
- },
- {
-  "t": "2026-11-28T08:03:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Recta final del 29N: promesas, recortes y resaca del debate 🗳️» está despegando: +45 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas",
-  "url": "https://youtu.be/WngD8R2-GK8"
- },
- {
-  "t": "2026-11-28T08:03:57+00:00",
-  "tipo": "alerta",
-  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +90 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
-  "url": "https://youtu.be/exmi6VWeqkw"
- },
- {
-  "t": "2026-11-28T17:21:09+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Revés para Argentina por el petróleo en , Tragedia en Afganistán: explosión en una, La crisis migratoria desborda El Hierro , Violentas protestas sacuden la capital d)"
- },
- {
-  "t": "2026-11-28T17:21:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026",
-  "url": "https://youtu.be/ecZ-WnmgLqg"
- },
- {
-  "t": "2026-11-28T17:21:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
-  "url": "https://youtu.be/WAdHalncUr0"
- },
- {
-  "t": "2026-11-28T17:21:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
-  "url": "https://youtu.be/zjwzEggIUDU"
- },
- {
-  "t": "2026-11-28T17:21:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
-  "url": "https://youtu.be/Zt0qrEyrK6s"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
-  "url": "https://youtu.be/aD0_UaBUDEc"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
-  "url": "https://youtu.be/8khuSmlmJDE"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026",
-  "url": "https://youtu.be/2lO_FpohtXE"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
-  "url": "https://youtu.be/ngW3zJiWgng"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
-  "url": "https://youtu.be/CYzQ6IqzULM"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
-  "url": "https://youtu.be/d-Fe1c7TpwA"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +154 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
-  "url": "https://youtu.be/exmi6VWeqkw"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público» está despegando: +29 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
-  "url": "https://youtu.be/zjwzEggIUDU"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni» está despegando: +291 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
-  "url": "https://youtu.be/Zt0qrEyrK6s"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +156 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
-  "url": "https://youtu.be/aD0_UaBUDEc"
- },
- {
   "t": "2026-11-28T17:21:12+00:00",
   "tipo": "alerta",
   "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +237 vistas en la última hora (×9 su media)",
@@ -3589,6 +3367,155 @@
   "t": "2026-12-06T16:57:45+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente"
+ },
+ {
+  "t": "2026-12-06T20:44:11+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Ascienden a 80 los muertos por ataques a, Detienen a Sito Miñanco con cinco tonela, Descubren que una proteína de iguana blo, Donald Trump indulta a Billie Holiday y )"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio",
+  "url": "https://youtu.be/QOkv1obiFJ0"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz",
+  "url": "https://youtu.be/MEyTyNa011U"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-09-argentina-recesion-economica-milei",
+  "url": "https://youtu.be/2A0B99QxHvI"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini",
+  "url": "https://youtu.be/a-6jzV3pimw"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026",
+  "url": "https://youtu.be/hT48xH7fzVU"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza",
+  "url": "https://youtu.be/fYIvS5Uor3s"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza",
+  "url": "https://youtu.be/cJaFQVvWeIo"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza",
+  "url": "https://youtu.be/_C5_qXBd49I"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos",
+  "url": "https://youtu.be/PzccT5XiKRc"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar",
+  "url": "https://youtu.be/nzD3a8XCMBQ"
+ },
+ {
+  "t": "2026-12-06T20:44:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente",
+  "url": "https://youtu.be/K5eWCOo0ur0"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-claves-condena-myanmar-genocidio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-iran-afirma-ataques-petroleros-ormuz» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-argentina-recesion-economica-milei» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-09-argentina-recesion-economica-milei"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-cuadro-olvidado-almacen-viena-bernini» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-largo-israel-mata-jefe-militar-hamas-gaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-israel-mata-jefe-militar-hamas-gaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-claves-muerte-jefe-militar-hamas-gaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-tragedia-en-canarias-migrantes-desaparecidos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-cumbre-nobel-papa-inteligencia-artificial-militar» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar"
+ },
+ {
+  "t": "2026-12-06T20:44:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-13-identifican-56-genes-depresion-adolescente» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente"
  }
 ]

@@ -188,7 +188,8 @@
   "subido": "2026-12-06T07:43:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T15:18:14+00:00"
  },
  {
   "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
@@ -199,7 +200,8 @@
   "subido": "2026-12-06T07:43:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T15:18:14+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
@@ -210,7 +212,8 @@
   "subido": "2026-12-06T07:43:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T15:18:14+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
@@ -219,6 +222,51 @@
   "url": "https://youtu.be/U-BuWi3IXjI",
   "publicar_local": "2026-12-06T14:00:00+01:00",
   "subido": "2026-12-06T07:43:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-06T15:18:14+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
+  "franja": "fijo",
+  "youtube": "SYjSkxlUROc",
+  "url": "https://youtu.be/SYjSkxlUROc",
+  "publicar_local": "2026-12-06T19:30:00+01:00",
+  "subido": "2026-12-06T15:18:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose",
+  "franja": "fijo",
+  "youtube": "9GeK5HCwvkk",
+  "url": "https://youtu.be/9GeK5HCwvkk",
+  "publicar_local": "2026-12-06T21:00:00+01:00",
+  "subido": "2026-12-06T15:18:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17",
+  "franja": "fijo",
+  "youtube": "WsU_0Jt0ulw",
+  "url": "https://youtu.be/WsU_0Jt0ulw",
+  "publicar_local": "2026-12-06T22:30:00+01:00",
+  "subido": "2026-12-06T15:18:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya",
+  "franja": "fijo",
+  "youtube": "cXHZaFqAms8",
+  "url": "https://youtu.be/cXHZaFqAms8",
+  "publicar_local": "2026-12-06T20:30:00+01:00",
+  "subido": "2026-12-06T15:18:14+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

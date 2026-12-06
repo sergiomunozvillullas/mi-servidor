@@ -187,5 +187,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-370-malaysia-airlines-mh370",
   "titulo": "El vuelo que desapareció sin dejar rastro: MH370 ✈️"
+ },
+ {
+  "t": "2026-12-06T14:32+00:00",
+  "tema": "Vuelo 610 de Lion Air",
+  "formato": "vertical",
+  "slug": "cn-vuelo-610-lion-air-tragedia-mcas",
+  "titulo": "El sistema oculto del 737 MAX: Lion Air 610 ⚠️"
+ },
+ {
+  "t": "2026-12-06T14:38+00:00",
+  "tema": "Hughes H-4 Hercules",
+  "formato": "vertical",
+  "slug": "cn-hughes-h-4-hercules-spruce-goose",
+  "titulo": "El avión gigante de madera que solo voló una vez ✈️"
+ },
+ {
+  "t": "2026-12-06T14:57+00:00",
+  "tema": "Vuelo 17 de Malaysia Airlines",
+  "formato": "vertical",
+  "slug": "cn-el-derribo-del-vuelo-mh17",
+  "titulo": "El trágico derribo del vuelo MH17 ✈️"
+ },
+ {
+  "t": "2026-12-06T15:18+00:00",
+  "tema": "Vuelo 571 de la Fuerza Aérea Uruguaya",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-571-fuerza-aerea-uruguaya",
+  "titulo": "El Trágico Error del Vuelo 571 en los Andes ✈️"
  }
 ]

@@ -137,6 +137,26 @@
    "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
    "fecha": "2026-12-06",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
+   "fecha": "2026-12-06",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose",
+   "fecha": "2026-12-06",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-el-derribo-del-vuelo-mh17",
+   "fecha": "2026-12-06",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya",
+   "fecha": "2026-12-06",
+   "hora": "20:30"
   }
  ]
 }

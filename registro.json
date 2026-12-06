@@ -538,5 +538,142 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-9525-germanwings» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-9525-germanwings"
+ },
+ {
+  "t": "2026-12-06T15:18:17+00:00",
+  "tipo": "programado",
+  "texto": "«El sistema oculto del 737 MAX: Lion Air 610 ⚠️ #Shorts» subido y programado para el 06/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
+  "cuando": "2026-12-06T19:30:00+01:00",
+  "url": "https://youtu.be/SYjSkxlUROc"
+ },
+ {
+  "t": "2026-12-06T15:18:20+00:00",
+  "tipo": "programado",
+  "texto": "«El avión gigante de madera que solo voló una vez ✈️ #Shorts» subido y programado para el 06/12/2026 a las 21:00",
+  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose",
+  "cuando": "2026-12-06T21:00:00+01:00",
+  "url": "https://youtu.be/9GeK5HCwvkk"
+ },
+ {
+  "t": "2026-12-06T15:18:22+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico derribo del vuelo MH17 ✈️ #Shorts» subido y programado para el 06/12/2026 a las 22:30",
+  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17",
+  "cuando": "2026-12-06T22:30:00+01:00",
+  "url": "https://youtu.be/WsU_0Jt0ulw"
+ },
+ {
+  "t": "2026-12-06T15:18:25+00:00",
+  "tipo": "programado",
+  "texto": "«El Trágico Error del Vuelo 571 en los Andes ✈️» subido y programado para el 06/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya",
+  "cuando": "2026-12-06T20:30:00+01:00",
+  "url": "https://youtu.be/cXHZaFqAms8"
+ },
+ {
+  "t": "2026-12-06T15:18:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-232-united-airlines",
+  "url": "https://youtu.be/yQWF8ZfFE30"
+ },
+ {
+  "t": "2026-12-06T15:18:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
+  "url": "https://youtu.be/kx7N--oesEg"
+ },
+ {
+  "t": "2026-12-06T15:18:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
+  "url": "https://youtu.be/U-BuWi3IXjI"
+ },
+ {
+  "t": "2026-12-06T15:18:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas"
+ },
+ {
+  "t": "2026-12-06T15:18:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose"
+ },
+ {
+  "t": "2026-12-06T15:18:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17"
+ },
+ {
+  "t": "2026-12-06T15:18:29+00:00",
+  "tipo": "alerta",
+  "texto": "«El accidente más mortal de la historia ✈️» está despegando: +615 vistas en la última hora (×28 su media)",
+  "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
+  "url": "https://youtu.be/VWyRHVm8PgI"
+ },
+ {
+  "t": "2026-12-06T15:18:29+00:00",
+  "tipo": "alerta",
+  "texto": "«Tragedia en los Alpes: el vuelo 9525 ✈️» está despegando: +365 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-9525-germanwings",
+  "url": "https://youtu.be/KpYSFweBZUg"
+ },
+ {
+  "t": "2026-12-06T15:18:29+00:00",
+  "tipo": "alerta",
+  "texto": "«El Airbus A380: ¿el gigante fracasado de la aviación? ✈️» está despegando: +533 vistas en la última hora (×26 su media)",
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+  "url": "https://youtu.be/y4z5tPboEG8"
+ },
+ {
+  "t": "2026-12-06T15:18:29+00:00",
+  "tipo": "alerta",
+  "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️» está despegando: +320 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+  "url": "https://youtu.be/XoRP4Iu1qgA"
+ },
+ {
+  "t": "2026-12-06T15:18:29+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué pasa si se apagan los 4 motores? 🌋» está despegando: +314 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+  "url": "https://youtu.be/hiSB2N8j4Ew"
+ },
+ {
+  "t": "2026-12-06T15:18:29+00:00",
+  "tipo": "alerta",
+  "texto": "«El aterrizaje imposible del DC-10 ✈️» está despegando: +307 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-232-united-airlines",
+  "url": "https://youtu.be/yQWF8ZfFE30"
+ },
+ {
+  "t": "2026-12-06T15:18:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-232-united-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-232-united-airlines"
+ },
+ {
+  "t": "2026-12-06T15:18:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-b52-stratofortress-el-bombardero-eterno» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno"
+ },
+ {
+  "t": "2026-12-06T15:18:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-302-ethiopian-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines"
+ },
+ {
+  "t": "2026-12-06T15:18:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-370-malaysia-airlines-mh370» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370"
  }
 ]

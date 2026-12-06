@@ -982,48 +982,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1205-21-largo-resumen-noticias-internacionales-05-diciembre",
-   "fecha": "2026-12-05",
-   "hora": "21:59",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1205-21-mi6-alerta-riesgos-ia-ciberataques",
-   "fecha": "2026-12-05",
-   "hora": "21:49",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1205-21-eeuu-fusila-nidal-hasan-fort-hood",
-   "fecha": "2026-12-05",
-   "hora": "22:09",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1205-21-luigi-mangione-pide-limitar-condena",
-   "fecha": "2026-12-05",
-   "hora": "22:29",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1205-21-gambia-elecciones-presidenciales-canicas",
-   "fecha": "2026-12-05",
-   "hora": "22:49",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1206-01-largo-noticias-mundo-cuatro-horas-6-diciembre-2026",
-   "fecha": "2026-12-06",
-   "hora": "01:58",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-01-explosion-centro-nuclear-rusia-sarov",
-   "fecha": "2026-12-06",
-   "hora": "01:48",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1206-01-china-muestras-asteroide-tianwen-2",
    "fecha": "2026-12-06",
    "hora": "02:08",
@@ -1069,6 +1027,48 @@
    "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
    "fecha": "2026-12-06",
    "hora": "06:40",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
+   "fecha": "2026-12-06",
+   "hora": "10:23",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
+   "fecha": "2026-12-06",
+   "hora": "10:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
+   "fecha": "2026-12-06",
+   "hora": "10:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio",
+   "fecha": "2026-12-06",
+   "hora": "10:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz",
+   "fecha": "2026-12-06",
+   "hora": "10:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-09-argentina-recesion-economica-milei",
+   "fecha": "2026-12-06",
+   "hora": "11:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini",
+   "fecha": "2026-12-06",
+   "hora": "11:33",
    "ahora": true
   }
  ]

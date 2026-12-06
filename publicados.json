@@ -1942,5 +1942,60 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-06T04:25:05+00:00"
+ },
+ {
+  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
+  "franja": "fijo",
+  "youtube": "W0EVIymDaME",
+  "url": "https://youtu.be/W0EVIymDaME",
+  "publicar_local": "2026-12-06T14:23:50.030009+01:00",
+  "subido": "2026-12-06T13:11:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
+  "franja": "fijo",
+  "youtube": "5LQNFnoRu3Y",
+  "url": "https://youtu.be/5LQNFnoRu3Y",
+  "publicar_local": "2026-12-06T14:23:50.030009+01:00",
+  "subido": "2026-12-06T13:11:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "x-3qXnl3i0g",
+  "url": "https://youtu.be/x-3qXnl3i0g",
+  "publicar_local": "2026-12-06T14:23:50.030009+01:00",
+  "subido": "2026-12-06T13:11:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
+  "franja": "fijo",
+  "youtube": "ymXsoM2qPjY",
+  "url": "https://youtu.be/ymXsoM2qPjY",
+  "publicar_local": "2026-12-06T14:23:50.030009+01:00",
+  "subido": "2026-12-06T13:11:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
+  "franja": "fijo",
+  "youtube": "NfHJ8A1OUDg",
+  "url": "https://youtu.be/NfHJ8A1OUDg",
+  "publicar_local": "2026-12-06T14:23:50.030009+01:00",
+  "subido": "2026-12-06T13:11:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-11-20T17:03+00:00",
-  "titulo": "Qué significa la caída de misiles en Polonia 🌐",
-  "slug": "1120-18-clave-polonia-impacto-misiles-frontera-otan"
- },
- {
-  "t": "2026-11-20T17:06+00:00",
-  "titulo": "El Reino Unido y la UE resetean sus relaciones 🤝",
-  "slug": "1120-18-reino-unido-ue-acuerdo-movilidad-brexit"
- },
- {
-  "t": "2026-11-20T17:08+00:00",
-  "titulo": "La misión BepiColombo llega a Mercurio 🚀",
-  "slug": "1120-18-sonda-bepicolombo-llega-orbita-mercurio"
- },
- {
-  "t": "2026-11-20T17:11+00:00",
-  "titulo": "El Ibex 35 pierde los 19.000 puntos 📉",
-  "slug": "1120-18-ibex-35-pierde-19000-caida-ia"
- },
- {
-  "t": "2026-11-21T01:30+00:00",
-  "titulo": "Más de un millón de personas protestan en Italia contra Meloni 🪧",
-  "slug": "1121-02-huelga-general-protestas-italia-meloni"
- },
- {
-  "t": "2026-11-21T01:32+00:00",
-  "titulo": "Bolsonaro es hospitalizado de urgencia en Brasilia 🏥",
-  "slug": "1121-02-hospitalizado-jair-bolsonaro-dolor-abdominal"
- },
- {
-  "t": "2026-11-21T01:35+00:00",
-  "titulo": "Irak entra en el feudo de Kataib Hezbolá tras 12 años 🇮🇶",
-  "slug": "1121-02-fuerzas-iraquies-entran-baston-kataib-hezbola"
- },
- {
   "t": "2026-11-21T01:37+00:00",
   "titulo": "Dinamarca expulsa a un diplomático ruso por un complot 🇩🇰",
   "slug": "1121-02-dinamarca-expulsa-diplomatico-ruso-complot-asesinato"
@@ -998,5 +963,40 @@
   "t": "2026-12-06T08:58+00:00",
   "titulo": "Myanmar, primer Estado condenado por genocidio ⚖️",
   "slug": "1206-09-largo-myanmar-primer-estado-condenado-genocidio"
+ },
+ {
+  "t": "2026-12-06T12:13+00:00",
+  "titulo": "Israel mata al jefe militar de Hamás en Gaza 🔴",
+  "slug": "1206-13-israel-mata-jefe-militar-hamas-gaza"
+ },
+ {
+  "t": "2026-12-06T12:17+00:00",
+  "titulo": "Las claves tras la muerte del jefe militar de Hamás 🔍",
+  "slug": "1206-13-claves-muerte-jefe-militar-hamas-gaza"
+ },
+ {
+  "t": "2026-12-06T12:19+00:00",
+  "titulo": "Tragedia en Canarias: buscan a migrantes desaparecidos 🌊",
+  "slug": "1206-13-tragedia-en-canarias-migrantes-desaparecidos"
+ },
+ {
+  "t": "2026-12-06T12:23+00:00",
+  "titulo": "Premios Nobel y el Papa exigen frenar la IA militar 🕊️",
+  "slug": "1206-13-cumbre-nobel-papa-inteligencia-artificial-militar"
+ },
+ {
+  "t": "2026-12-06T12:26+00:00",
+  "titulo": "Identifican 56 genes ligados a la depresión adolescente 🧬",
+  "slug": "1206-13-identifican-56-genes-depresion-adolescente"
+ },
+ {
+  "t": "2026-12-06T13:11+00:00",
+  "titulo": "Muerte en Gaza, tensión en Ormuz y rescate en Canarias 🗞️",
+  "slug": "1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026"
+ },
+ {
+  "t": "2026-12-06T13:11+00:00",
+  "titulo": "Israel mata al jefe militar de Hamás y EE.UU. fusila a Nidal Hasan",
+  "slug": "1206-13-largo-israel-mata-jefe-militar-hamas-gaza"
  }
 ]

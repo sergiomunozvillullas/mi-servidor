@@ -2,12 +2,6 @@
  {
   "t": "2026-11-28T00:19:18+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026"
- },
- {
-  "t": "2026-11-28T00:19:18+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «1127-14-rusia-sabotajes-europa-iiss-alerta» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta"
  },
@@ -3377,5 +3371,81 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 5 vídeos nuevos (Fallo histórico: Myanmar, condenado por , Las claves de la condena a Myanmar por g, Irán asegura haber alcanzado cinco petro, La recesión vuelve a golpear a Argentina, Descubren en un almacén de Viena un cuad)"
+ },
+ {
+  "t": "2026-12-06T13:11:49+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Israel mata al jefe militar de Hamás en , Las claves tras la muerte del jefe milit, Tragedia en Canarias: buscan a migrantes, Premios Nobel y el Papa exigen frenar la, Identifican 56 genes ligados a la depres)"
+ },
+ {
+  "t": "2026-12-06T13:11:53+00:00",
+  "tipo": "programado",
+  "texto": "«Wall Street estrena la cotización de 23 horas al día 📈 #Shorts» subido y programado para el 06/12/2026 a las 14:23",
+  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
+  "cuando": "2026-12-06T14:23:50.030009+01:00",
+  "url": "https://youtu.be/W0EVIymDaME"
+ },
+ {
+  "t": "2026-12-06T13:11:54+00:00",
+  "tipo": "programado",
+  "texto": "«Investigación a ICE tras disparar a un migrante en Texas 🚨 #Shorts» subido y programado para el 06/12/2026 a las 14:23",
+  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
+  "cuando": "2026-12-06T14:23:50.030009+01:00",
+  "url": "https://youtu.be/5LQNFnoRu3Y"
+ },
+ {
+  "t": "2026-12-06T13:11:57+00:00",
+  "tipo": "programado",
+  "texto": "«Fallo histórico contra Myanmar y ataques a petroleros en Ormuz 🌐» subido y programado para el 06/12/2026 a las 14:23",
+  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
+  "cuando": "2026-12-06T14:23:50.030009+01:00",
+  "url": "https://youtu.be/x-3qXnl3i0g"
+ },
+ {
+  "t": "2026-12-06T13:12:00+00:00",
+  "tipo": "programado",
+  "texto": "«Myanmar, primer Estado condenado por genocidio ⚖️» subido y programado para el 06/12/2026 a las 14:23",
+  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
+  "cuando": "2026-12-06T14:23:50.030009+01:00",
+  "url": "https://youtu.be/ymXsoM2qPjY"
+ },
+ {
+  "t": "2026-12-06T13:12:03+00:00",
+  "tipo": "programado",
+  "texto": "«Fallo histórico: Myanmar, condenado por genocidio ⚖️ #Shorts» subido y programado para el 06/12/2026 a las 14:23",
+  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
+  "cuando": "2026-12-06T14:23:50.030009+01:00",
+  "url": "https://youtu.be/NfHJ8A1OUDg"
+ },
+ {
+  "t": "2026-12-06T13:12:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas"
+ },
+ {
+  "t": "2026-12-06T13:12:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno"
+ },
+ {
+  "t": "2026-12-06T13:12:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026"
+ },
+ {
+  "t": "2026-12-06T13:12:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio"
+ },
+ {
+  "t": "2026-12-06T13:12:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy"
  }
 ]

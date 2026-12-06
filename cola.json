@@ -982,42 +982,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1206-01-china-muestras-asteroide-tianwen-2",
-   "fecha": "2026-12-06",
-   "hora": "02:08",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-01-meloni-abascal-le-pen-roma-2027",
-   "fecha": "2026-12-06",
-   "hora": "02:28",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-01-trump-mike-waltz-portavoz-casa-blanca",
-   "fecha": "2026-12-06",
-   "hora": "02:48",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1206-05-largo-mundo-en-4-horas-06-diciembre-2026",
-   "fecha": "2026-12-06",
-   "hora": "05:50",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-05-ataque-mortal-metro-nueva-york",
-   "fecha": "2026-12-06",
-   "hora": "05:40",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-05-nuevo-mapa-3d-via-lactea-gaia",
-   "fecha": "2026-12-06",
-   "hora": "06:00",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
    "fecha": "2026-12-06",
    "hora": "06:20",
@@ -1069,6 +1033,48 @@
    "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini",
    "fecha": "2026-12-06",
    "hora": "11:33",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026",
+   "fecha": "2026-12-06",
+   "hora": "14:36",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza",
+   "fecha": "2026-12-06",
+   "hora": "14:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza",
+   "fecha": "2026-12-06",
+   "hora": "14:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza",
+   "fecha": "2026-12-06",
+   "hora": "14:46",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos",
+   "fecha": "2026-12-06",
+   "hora": "15:06",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar",
+   "fecha": "2026-12-06",
+   "hora": "15:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente",
+   "fecha": "2026-12-06",
+   "hora": "15:46",
    "ahora": true
   }
  ]

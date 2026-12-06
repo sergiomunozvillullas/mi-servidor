@@ -1952,7 +1952,8 @@
   "subido": "2026-12-06T13:11:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T16:34:38+00:00"
  },
  {
   "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
@@ -1963,7 +1964,8 @@
   "subido": "2026-12-06T13:11:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T16:34:38+00:00"
  },
  {
   "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
@@ -1974,7 +1976,8 @@
   "subido": "2026-12-06T13:11:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T16:34:38+00:00"
  },
  {
   "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
@@ -1985,7 +1988,8 @@
   "subido": "2026-12-06T13:11:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T16:34:38+00:00"
  },
  {
   "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
@@ -1996,6 +2000,7 @@
   "subido": "2026-12-06T13:11:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T16:34:38+00:00"
  }
 ]

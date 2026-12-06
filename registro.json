@@ -1,87 +1,5 @@
 [
  {
-  "t": "2026-11-28T00:19:18+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-14-rusia-sabotajes-europa-iiss-alerta» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta"
- },
- {
-  "t": "2026-11-28T00:19:18+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-14-marc-marquez-retirada-motogp» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp"
- },
- {
-  "t": "2026-11-28T08:03:24+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Ataque israelí a una clínica de MSF en G, Polémica en la ONU por un cargo ruso en , Taiwán vota en elecciones locales bajo p, El giro migratorio de Dinamarca divide a)"
- },
- {
-  "t": "2026-11-28T08:03:27+00:00",
-  "tipo": "programado",
-  "texto": "«Vetada una relatora de la ONU y finaliza la campaña en España» subido y programado para el 28/11/2026 a las 09:15",
-  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026",
-  "cuando": "2026-11-28T09:15:24.533050+01:00",
-  "url": "https://youtu.be/ecZ-WnmgLqg"
- },
- {
-  "t": "2026-11-28T08:03:28+00:00",
-  "tipo": "programado",
-  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane #Shorts» subido y programado para el 28/11/2026 a las 09:15",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
-  "cuando": "2026-11-28T09:15:24.533050+01:00",
-  "url": "https://youtu.be/WAdHalncUr0"
- },
- {
-  "t": "2026-11-28T08:03:30+00:00",
-  "tipo": "programado",
-  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público #Shorts» subido y programado para el 28/11/2026 a las 09:15",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
-  "cuando": "2026-11-28T09:15:24.533050+01:00",
-  "url": "https://youtu.be/zjwzEggIUDU"
- },
- {
-  "t": "2026-11-28T08:03:32+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni #Shorts» subido y programado para el 28/11/2026 a las 09:15",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
-  "cuando": "2026-11-28T09:15:24.533050+01:00",
-  "url": "https://youtu.be/Zt0qrEyrK6s"
- },
- {
-  "t": "2026-11-28T08:03:33+00:00",
-  "tipo": "programado",
-  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo #Shorts» subido y programado para el 28/11/2026 a las 09:15",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
-  "cuando": "2026-11-28T09:15:24.533050+01:00",
-  "url": "https://youtu.be/aD0_UaBUDEc"
- },
- {
-  "t": "2026-11-28T08:03:35+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán #Shorts» subido y programado para el 28/11/2026 a las 09:15",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
-  "cuando": "2026-11-28T09:15:24.533050+01:00",
-  "url": "https://youtu.be/8khuSmlmJDE"
- },
- {
-  "t": "2026-11-28T08:03:38+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque a MSF en Gaza y tensión nuclear en la ONU 🌍» subido y programado para el 28/11/2026 a las 09:28",
-  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026",
-  "cuando": "2026-11-28T09:28:00+01:00",
-  "url": "https://youtu.be/2lO_FpohtXE"
- },
- {
-  "t": "2026-11-28T08:03:41+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴 #Shorts» subido y programado para el 28/11/2026 a las 09:18",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
-  "cuando": "2026-11-28T09:18:00+01:00",
-  "url": "https://youtu.be/ngW3zJiWgng"
- },
- {
   "t": "2026-11-28T08:03:42+00:00",
   "tipo": "programado",
   "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️ #Shorts» subido y programado para el 28/11/2026 a las 09:38",
@@ -3446,6 +3364,77 @@
   "t": "2026-12-06T13:12:10+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy"
+ },
+ {
+  "t": "2026-12-06T16:34:38+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Reanudan la búsqueda del vuelo MH370 tra, China presenta robots soldado y exoesque, Israel: Eisenkot busca formar gobierno c, Chuck Schumer anuncia su retirada políti)"
+ },
+ {
+  "t": "2026-12-06T16:34:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
+  "url": "https://youtu.be/W0EVIymDaME"
+ },
+ {
+  "t": "2026-12-06T16:34:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
+  "url": "https://youtu.be/5LQNFnoRu3Y"
+ },
+ {
+  "t": "2026-12-06T16:34:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
+  "url": "https://youtu.be/x-3qXnl3i0g"
+ },
+ {
+  "t": "2026-12-06T16:34:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
+  "url": "https://youtu.be/ymXsoM2qPjY"
+ },
+ {
+  "t": "2026-12-06T16:34:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
+  "url": "https://youtu.be/NfHJ8A1OUDg"
+ },
+ {
+  "t": "2026-12-06T16:34:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-05-wall-street-negociacion-23-horas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas"
+ },
+ {
+  "t": "2026-12-06T16:34:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-05-tiroteo-agente-ice-texas-hondureno» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno"
+ },
+ {
+  "t": "2026-12-06T16:34:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026"
+ },
+ {
+  "t": "2026-12-06T16:34:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-largo-myanmar-primer-estado-condenado-genocidio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio"
+ },
+ {
+  "t": "2026-12-06T16:34:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-09-myanmar-condenado-genocidio-ciy» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy"
  }
 ]

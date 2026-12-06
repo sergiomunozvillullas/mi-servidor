@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes: Mixkit (ilustrativas)",
+ "cine": true,
+ "titulo": "Top 3 extremos",
+ "escenas": [
+  {
+   "texto": "Top 3 de los animales *más extremos*. El tercero te va a sorprender.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1706/1706-1080.mp4",
+    "desde": 0,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tres. El tiburón de Groenlandia: puede vivir *más de 250 años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4406/4406-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Dos. El rugido del león se oye a *unos 8 kilómetros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6760/6760-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Uno. El halcón peregrino se lanza en picado a *más de 300 km/h*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1706/1706-1080.mp4",
+    "desde": 2,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Es el animal más rápido del planeta. ¿Cuál te ha dolido más?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6825/6825-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

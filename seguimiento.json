@@ -3,7 +3,7 @@
   "largos/cn-vuelo-447-air-france-tragedia-atlantico": {
    "titulo": "La caída del vuelo 447 de Air France en el Atlántico 🌊",
    "youtube": "7J23ig0KKh8",
-   "horas": 25.9,
+   "horas": 42.7,
    "vistas": 0,
    "ultima_hora": 0,
    "media_h": 0.0,
@@ -14,95 +14,150 @@
   "largos/cn-desastre-aereo-tenerife-1977": {
    "titulo": "El Desastre de Tenerife: La Mayor Tragedia de la Aviación ✈️",
    "youtube": "ejcK-kOnvKM",
-   "horas": 25.9,
-   "vistas": 3,
+   "horas": 42.7,
+   "vistas": 4,
    "ultima_hora": 1,
    "media_h": 0.1,
-   "tendencia": "↓",
+   "tendencia": "=",
    "megusta": 0,
    "comentarios": 0
   },
   "shorts/cn-el-mito-del-sr-71": {
    "titulo": "El secreto del SR-71 Blackbird ✈️",
    "youtube": "dK8pLDKon0Q",
-   "horas": 24.9,
-   "vistas": 1650,
-   "ultima_hora": 107,
-   "media_h": 66.3,
-   "tendencia": "↓",
-   "megusta": 33,
+   "horas": 41.7,
+   "vistas": 2053,
+   "ultima_hora": 403,
+   "media_h": 49.2,
+   "tendencia": "↑",
+   "megusta": 37,
    "comentarios": 0
   },
   "shorts/cn-el-fin-del-concorde": {
    "titulo": "El ocaso del Concorde: gloria y tragedia ✈️",
    "youtube": "TobC2SZJSCQ",
-   "horas": 24.9,
-   "vistas": 957,
-   "ultima_hora": 11,
-   "media_h": 38.5,
-   "tendencia": "↓",
-   "megusta": 13,
+   "horas": 41.7,
+   "vistas": 1369,
+   "ultima_hora": 412,
+   "media_h": 32.8,
+   "tendencia": "↑",
+   "megusta": 19,
    "comentarios": 0
   },
   "shorts/cn-desastre-aereo-tenerife-1977": {
    "titulo": "El accidente más mortal de la historia ✈️",
    "youtube": "VWyRHVm8PgI",
-   "horas": 22.4,
-   "vistas": 8,
-   "ultima_hora": 4,
-   "media_h": 0.4,
-   "tendencia": "=",
-   "megusta": 0,
+   "horas": 39.2,
+   "vistas": 397,
+   "ultima_hora": 389,
+   "media_h": 10.1,
+   "tendencia": "↑",
+   "megusta": 11,
    "comentarios": 0
   },
   "shorts/cn-vuelo-1549-us-airways": {
    "titulo": "El amerizaje perfecto del vuelo 1549 ✈️",
    "youtube": "n-Ypk5bQbUU",
-   "horas": 22.4,
-   "vistas": 910,
-   "ultima_hora": 24,
-   "media_h": 40.7,
-   "tendencia": "↓",
+   "horas": 39.2,
+   "vistas": 961,
+   "ultima_hora": 51,
+   "media_h": 24.5,
+   "tendencia": "↑",
    "megusta": 20,
    "comentarios": 0
   },
   "shorts/cn-vuelo-9525-germanwings": {
    "titulo": "Tragedia en los Alpes: el vuelo 9525 ✈️",
    "youtube": "KpYSFweBZUg",
-   "horas": 20.4,
-   "vistas": 11,
-   "ultima_hora": 0,
-   "media_h": 0.5,
-   "tendencia": "↓",
-   "megusta": 0,
+   "horas": 37.2,
+   "vistas": 716,
+   "ultima_hora": 705,
+   "media_h": 19.2,
+   "tendencia": "↑",
+   "megusta": 21,
    "comentarios": 0
   },
   "shorts/cn-airbus-a380-el-gigante-de-los-cielos": {
    "titulo": "El Airbus A380: ¿el gigante fracasado de la aviación? ✈️",
    "youtube": "y4z5tPboEG8",
-   "horas": 18.9,
-   "vistas": 13,
-   "ultima_hora": 5,
-   "media_h": 0.7,
-   "tendencia": "↓",
-   "megusta": 0,
+   "horas": 35.7,
+   "vistas": 338,
+   "ultima_hora": 325,
+   "media_h": 9.5,
+   "tendencia": "↑",
+   "megusta": 6,
    "comentarios": 0
   },
   "shorts/cn-vuelo-370-malaysia-airlines-desaparicion": {
    "titulo": "El mayor misterio de la aviación: Vuelo 370 ✈️",
    "youtube": "XoRP4Iu1qgA",
-   "horas": 17.4,
-   "vistas": 5,
-   "ultima_hora": 0,
-   "media_h": 0.3,
-   "tendencia": "↓",
-   "megusta": 0,
+   "horas": 34.2,
+   "vistas": 693,
+   "ultima_hora": 688,
+   "media_h": 20.2,
+   "tendencia": "↑",
+   "megusta": 14,
    "comentarios": 0
   },
   "largos/cn-vuelo-5022-spanair-accidente": {
    "titulo": "La tragedia del vuelo 5022 de Spanair: el error mortal ✈️",
    "youtube": "0IUkTbiQXuQ",
-   "horas": 19.4,
+   "horas": 36.2,
+   "vistas": 0,
+   "ultima_hora": 0,
+   "media_h": 0.0,
+   "tendencia": "=",
+   "megusta": 0,
+   "comentarios": 0
+  },
+  "shorts/cn-vuelo-236-air-transat": {
+   "titulo": "¡El planeo sin motores más largo de la historia! ✈️",
+   "youtube": "Qg-4iIXaILk",
+   "horas": 15.2,
+   "vistas": 858,
+   "ultima_hora": 858,
+   "media_h": 56.3,
+   "tendencia": "=",
+   "megusta": 13,
+   "comentarios": 0
+  },
+  "shorts/cn-aloha-airlines-243-descompresion": {
+   "titulo": "El avión que perdió el techo en pleno vuelo ✈️",
+   "youtube": "ve47GpAxrHU",
+   "horas": 13.2,
+   "vistas": 1060,
+   "ultima_hora": 1060,
+   "media_h": 80.1,
+   "tendencia": "=",
+   "megusta": 20,
+   "comentarios": 0
+  },
+  "shorts/cn-f4-phantom-ii-caza-sin-canon": {
+   "titulo": "El caza supersónico diseñado sin cañón 🚀",
+   "youtube": "dA1woXbkyZo",
+   "horas": 11.7,
+   "vistas": 850,
+   "ultima_hora": 850,
+   "media_h": 72.5,
+   "tendencia": "=",
+   "megusta": 10,
+   "comentarios": 0
+  },
+  "shorts/cn-vuelo-9-british-airways-ceniza-volcanica": {
+   "titulo": "¿Qué pasa si se apagan los 4 motores? 🌋",
+   "youtube": "hiSB2N8j4Ew",
+   "horas": 10.2,
+   "vistas": 589,
+   "ultima_hora": 589,
+   "media_h": 57.6,
+   "tendencia": "=",
+   "megusta": 18,
+   "comentarios": 0
+  },
+  "largos/cn-vuelo-9525-germanwings": {
+   "titulo": "La tragedia del vuelo 9525 de Germanwings ✈️",
+   "youtube": "wGVdzztLhIQ",
+   "horas": 12.2,
    "vistas": 0,
    "ultima_hora": 0,
    "media_h": 0.0,
@@ -126,8 +181,58 @@
    "t": "2026-12-05T07:56:19+00:00",
    "ruta": "shorts/cn-vuelo-1549-us-airways",
    "texto": "«El amerizaje perfecto del vuelo 1549 ✈️» está despegando: +886 vistas en la última hora (×15 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-el-mito-del-sr-71",
+   "texto": "«El secreto del SR-71 Blackbird ✈️» está despegando: +403 vistas en la última hora (×8 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
+   "texto": "«El accidente más mortal de la historia ✈️» está despegando: +389 vistas en la última hora (×38 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-el-fin-del-concorde",
+   "texto": "«El ocaso del Concorde: gloria y tragedia ✈️» está despegando: +412 vistas en la última hora (×13 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-vuelo-9525-germanwings",
+   "texto": "«Tragedia en los Alpes: el vuelo 9525 ✈️» está despegando: +705 vistas en la última hora (×37 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+   "texto": "«El Airbus A380: ¿el gigante fracasado de la aviación? ✈️» está despegando: +325 vistas en la última hora (×34 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+   "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️» está despegando: +688 vistas en la última hora (×34 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-vuelo-236-air-transat",
+   "texto": "«¡El planeo sin motores más largo de la historia! ✈️» está despegando: +858 vistas en la última hora (×15 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-aloha-airlines-243-descompresion",
+   "texto": "«El avión que perdió el techo en pleno vuelo ✈️» está despegando: +1060 vistas en la última hora (×13 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+   "texto": "«El caza supersónico diseñado sin cañón 🚀» está despegando: +850 vistas en la última hora (×12 su media)"
+  },
+  {
+   "t": "2026-12-06T07:43:42+00:00",
+   "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+   "texto": "«¿Qué pasa si se apagan los 4 motores? 🌋» está despegando: +589 vistas en la última hora (×10 su media)"
   }
  ],
- "actualizado": "2026-12-05T14:52:25+00:00",
+ "actualizado": "2026-12-06T07:43:42+00:00",
  "con_retencion": false
 }

@@ -117,6 +117,26 @@
    "ruta": "largos/cn-vuelo-9525-germanwings",
    "fecha": "2026-12-05",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-232-united-airlines",
+   "fecha": "2026-12-06",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
+   "fecha": "2026-12-06",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
+   "fecha": "2026-12-06",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
+   "fecha": "2026-12-06",
+   "hora": "14:00"
   }
  ]
 }

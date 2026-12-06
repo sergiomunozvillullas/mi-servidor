@@ -347,5 +347,196 @@
   "tipo": "lista",
   "texto": "Añadido a Shorts ⚡",
   "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica"
+ },
+ {
+  "t": "2026-12-06T07:43:44+00:00",
+  "tipo": "programado",
+  "texto": "«El aterrizaje imposible del DC-10 ✈️ #Shorts» subido y programado para el 06/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-232-united-airlines",
+  "cuando": "2026-12-06T12:30:00+01:00",
+  "url": "https://youtu.be/yQWF8ZfFE30"
+ },
+ {
+  "t": "2026-12-06T07:43:46+00:00",
+  "tipo": "programado",
+  "texto": "«El bombardero nuclear que nunca lanzó una atómica ✈️ #Shorts» subido y programado para el 06/12/2026 a las 15:00",
+  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
+  "cuando": "2026-12-06T15:00:00+01:00",
+  "url": "https://youtu.be/kx7N--oesEg"
+ },
+ {
+  "t": "2026-12-06T07:43:49+00:00",
+  "tipo": "programado",
+  "texto": "«El vuelo que nadie pudo detener ✈️ #Shorts» subido y programado para el 06/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
+  "cuando": "2026-12-06T17:30:00+01:00",
+  "url": "https://youtu.be/FzdHB5p5K4s"
+ },
+ {
+  "t": "2026-12-06T07:43:51+00:00",
+  "tipo": "programado",
+  "texto": "«El vuelo que desapareció sin dejar rastro: MH370 ✈️» subido y programado para el 06/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
+  "cuando": "2026-12-06T14:00:00+01:00",
+  "url": "https://youtu.be/U-BuWi3IXjI"
+ },
+ {
+  "t": "2026-12-06T07:43:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-236-air-transat",
+  "url": "https://youtu.be/Qg-4iIXaILk"
+ },
+ {
+  "t": "2026-12-06T07:43:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-aloha-airlines-243-descompresion",
+  "url": "https://youtu.be/ve47GpAxrHU"
+ },
+ {
+  "t": "2026-12-06T07:43:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+  "url": "https://youtu.be/dA1woXbkyZo"
+ },
+ {
+  "t": "2026-12-06T07:43:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+  "url": "https://youtu.be/hiSB2N8j4Ew"
+ },
+ {
+  "t": "2026-12-06T07:43:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-9525-germanwings",
+  "url": "https://youtu.be/wGVdzztLhIQ"
+ },
+ {
+  "t": "2026-12-06T07:43:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-232-united-airlines"
+ },
+ {
+  "t": "2026-12-06T07:43:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno"
+ },
+ {
+  "t": "2026-12-06T07:43:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El secreto del SR-71 Blackbird ✈️» está despegando: +403 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-el-mito-del-sr-71",
+  "url": "https://youtu.be/dK8pLDKon0Q"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El accidente más mortal de la historia ✈️» está despegando: +389 vistas en la última hora (×38 su media)",
+  "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
+  "url": "https://youtu.be/VWyRHVm8PgI"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El ocaso del Concorde: gloria y tragedia ✈️» está despegando: +412 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-el-fin-del-concorde",
+  "url": "https://youtu.be/TobC2SZJSCQ"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«Tragedia en los Alpes: el vuelo 9525 ✈️» está despegando: +705 vistas en la última hora (×37 su media)",
+  "ruta": "shorts/cn-vuelo-9525-germanwings",
+  "url": "https://youtu.be/KpYSFweBZUg"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El Airbus A380: ¿el gigante fracasado de la aviación? ✈️» está despegando: +325 vistas en la última hora (×34 su media)",
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+  "url": "https://youtu.be/y4z5tPboEG8"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️» está despegando: +688 vistas en la última hora (×34 su media)",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+  "url": "https://youtu.be/XoRP4Iu1qgA"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«¡El planeo sin motores más largo de la historia! ✈️» está despegando: +858 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-236-air-transat",
+  "url": "https://youtu.be/Qg-4iIXaILk"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que perdió el techo en pleno vuelo ✈️» está despegando: +1060 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-aloha-airlines-243-descompresion",
+  "url": "https://youtu.be/ve47GpAxrHU"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El caza supersónico diseñado sin cañón 🚀» está despegando: +850 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+  "url": "https://youtu.be/dA1woXbkyZo"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué pasa si se apagan los 4 motores? 🌋» está despegando: +589 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+  "url": "https://youtu.be/hiSB2N8j4Ew"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-236-air-transat» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-236-air-transat"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-aloha-airlines-243-descompresion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-aloha-airlines-243-descompresion"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-f4-phantom-ii-caza-sin-canon» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-9-british-airways-ceniza-volcanica» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica"
+ },
+ {
+  "t": "2026-12-06T07:44:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-9525-germanwings» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-9525-germanwings"
  }
 ]

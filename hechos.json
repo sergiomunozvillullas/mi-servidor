@@ -159,5 +159,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-9525-germanwings",
   "titulo": "La tragedia del vuelo 9525 de Germanwings ✈️"
+ },
+ {
+  "t": "2026-12-06T07:22+00:00",
+  "tema": "Vuelo 232 de United Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-232-united-airlines",
+  "titulo": "El aterrizaje imposible del DC-10 ✈️"
+ },
+ {
+  "t": "2026-12-06T07:25+00:00",
+  "tema": "Boeing B-52 Stratofortress",
+  "formato": "vertical",
+  "slug": "cn-b52-stratofortress-el-bombardero-eterno",
+  "titulo": "El bombardero nuclear que nunca lanzó una atómica ✈️"
+ },
+ {
+  "t": "2026-12-06T07:29+00:00",
+  "tema": "Vuelo 302 de Ethiopian Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-302-ethiopian-airlines",
+  "titulo": "El vuelo que nadie pudo detener ✈️"
+ },
+ {
+  "t": "2026-12-06T07:43+00:00",
+  "tema": "Vuelo 370 de Malaysia Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-370-malaysia-airlines-mh370",
+  "titulo": "El vuelo que desapareció sin dejar rastro: MH370 ✈️"
  }
 ]

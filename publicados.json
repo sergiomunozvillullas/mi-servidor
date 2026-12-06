@@ -128,7 +128,8 @@
   "subido": "2026-12-05T14:52:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T07:43:42+00:00"
  },
  {
   "ruta": "shorts/cn-aloha-airlines-243-descompresion",
@@ -139,7 +140,8 @@
   "subido": "2026-12-05T14:52:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T07:43:42+00:00"
  },
  {
   "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
@@ -150,7 +152,8 @@
   "subido": "2026-12-05T14:52:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T07:43:42+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
@@ -161,7 +164,8 @@
   "subido": "2026-12-05T14:52:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-06T07:43:42+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-9525-germanwings",
@@ -170,6 +174,51 @@
   "url": "https://youtu.be/wGVdzztLhIQ",
   "publicar_local": "2026-12-05T20:30:00+01:00",
   "subido": "2026-12-05T14:52:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-06T07:43:42+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-232-united-airlines",
+  "franja": "fijo",
+  "youtube": "yQWF8ZfFE30",
+  "url": "https://youtu.be/yQWF8ZfFE30",
+  "publicar_local": "2026-12-06T12:30:00+01:00",
+  "subido": "2026-12-06T07:43:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
+  "franja": "fijo",
+  "youtube": "kx7N--oesEg",
+  "url": "https://youtu.be/kx7N--oesEg",
+  "publicar_local": "2026-12-06T15:00:00+01:00",
+  "subido": "2026-12-06T07:43:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
+  "franja": "fijo",
+  "youtube": "FzdHB5p5K4s",
+  "url": "https://youtu.be/FzdHB5p5K4s",
+  "publicar_local": "2026-12-06T17:30:00+01:00",
+  "subido": "2026-12-06T07:43:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
+  "franja": "fijo",
+  "youtube": "U-BuWi3IXjI",
+  "url": "https://youtu.be/U-BuWi3IXjI",
+  "publicar_local": "2026-12-06T14:00:00+01:00",
+  "subido": "2026-12-06T07:43:42+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

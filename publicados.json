@@ -1894,5 +1894,49 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-05T20:34:42+00:00"
+ },
+ {
+  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde",
+  "franja": "fijo",
+  "youtube": "2-m2iMU_XT0",
+  "url": "https://youtu.be/2-m2iMU_XT0",
+  "publicar_local": "2026-12-06T01:45:16.008001+01:00",
+  "subido": "2026-12-06T00:33:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita",
+  "franja": "fijo",
+  "youtube": "G4bqM9NUMbU",
+  "url": "https://youtu.be/G4bqM9NUMbU",
+  "publicar_local": "2026-12-06T01:45:16.008001+01:00",
+  "subido": "2026-12-06T00:33:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000",
+  "franja": "fijo",
+  "youtube": "UZu-zl4sNrc",
+  "url": "https://youtu.be/UZu-zl4sNrc",
+  "publicar_local": "2026-12-06T01:45:16.008001+01:00",
+  "subido": "2026-12-06T00:33:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes",
+  "franja": "fijo",
+  "youtube": "jbrkt0n-jms",
+  "url": "https://youtu.be/jbrkt0n-jms",
+  "publicar_local": "2026-12-06T01:45:16.008001+01:00",
+  "subido": "2026-12-06T00:33:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

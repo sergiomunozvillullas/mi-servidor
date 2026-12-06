@@ -1,162 +1,5 @@
 [
  {
-  "t": "2026-11-27T14:08:41+00:00",
-  "tipo": "programado",
-  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁 #Shorts» subido y programado para el 27/11/2026 a las 15:43",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
-  "cuando": "2026-11-27T15:43:00+01:00",
-  "url": "https://youtu.be/exmi6VWeqkw"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1127-01-largo-noticias-mundo-4-horas-27-noviembre-2026",
-  "url": "https://youtu.be/xLNMwxzwAUI"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1127-02-largo-ataque-drones-kuwait-iran-acusaciones",
-  "url": "https://youtu.be/bMhmA5o8kEg"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos",
-  "url": "https://youtu.be/oK_tTXSGFbY"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski",
-  "url": "https://youtu.be/27hOrDE9lFQ"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-01-pablo-hernandez-de-cos-presidencia-bce",
-  "url": "https://youtu.be/eb9udDIXSQ8"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos",
-  "url": "https://youtu.be/8Jm27NApZTM"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas",
-  "url": "https://youtu.be/WngD8R2-GK8"
- },
- {
-  "t": "2026-11-27T14:08:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026"
- },
- {
-  "t": "2026-11-27T14:08:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1127-14-rusia-sabotajes-europa-iiss-alerta"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. veta a la firma Megaspeed por espionaje a Nvidia 💻» está despegando: +100 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/1124-04-eeuu-lista-negra-megaspeed-espionaje-nvidia",
-  "url": "https://youtu.be/vY_slQISQ1Y"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Hombres armados toman rehenes en Cartagena 🚨» está despegando: +88 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1125-01-rehenes-cartagena-colombia",
-  "url": "https://youtu.be/8z5LbVT-vV4"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque con drones en la capital de Arabia Saudí 🚀» está despegando: +52 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1125-01-ataque-huti-rascacielos-riad",
-  "url": "https://youtu.be/CEov7-T4bsI"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Por qué los hutíes atacan la capital saudí? 🌍» está despegando: +78 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1125-01-contexto-ataque-huties-arabia-saudi",
-  "url": "https://youtu.be/Fz017Rot9cA"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia advierte a Estonia de riesgo de guerra abierta ⚠️» está despegando: +188 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1125-01-rusia-advierte-estonia-guerra-abierta",
-  "url": "https://youtu.be/WzmlkKaKTUc"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. propone aranceles de hasta el 20% a la UE y China 📈» está despegando: +37 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1125-15-eeuu-anuncia-nuevos-aranceles-globales",
-  "url": "https://youtu.be/8fmpyQ7pH_w"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque con drones en Kuwait deja dos italianos muertos 💥» está despegando: +88 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/1127-01-ataque-dron-kuwait-muertos-italianos",
-  "url": "https://youtu.be/oK_tTXSGFbY"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del ataque en Kuwait y el cruce de acusaciones» está despegando: +283 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1127-01-claves-tension-kuwait-iran-zelenski",
-  "url": "https://youtu.be/27hOrDE9lFQ"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Gran tormenta en EE. UU.: más de 1.000 vuelos cancelados ✈️» está despegando: +109 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1127-01-temporal-accion-de-gracias-eeuu-vuelos",
-  "url": "https://youtu.be/8Jm27NApZTM"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "alerta",
-  "texto": "«Recta final del 29N: promesas, recortes y resaca del debate 🗳️» está despegando: +211 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1127-01-elecciones-29n-campana-debate-propuestas",
-  "url": "https://youtu.be/WngD8R2-GK8"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-01-largo-noticias-mundo-4-horas-27-noviembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1127-01-largo-noticias-mundo-4-horas-27-noviembre-2026"
- },
- {
-  "t": "2026-11-27T14:08:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1127-02-largo-ataque-drones-kuwait-iran-acusaciones» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1127-02-largo-ataque-drones-kuwait-iran-acusaciones"
- },
- {
   "t": "2026-11-27T14:08:45+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1127-01-ataque-dron-kuwait-muertos-italianos» borrado de GitHub (ya está en YouTube)",
@@ -3528,5 +3371,73 @@
   "tipo": "borrado",
   "texto": "MP4 de «1205-13-espana-rebaja-cargos-peajes-factura-luz» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1205-13-espana-rebaja-cargos-peajes-factura-luz"
+ },
+ {
+  "t": "2026-12-06T00:33:15+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Explosión en un centro nuclear de Rusia:, China logra recoger muestras de un aster, Meloni reúne a Le Pen y Abascal en Roma , Trump elige a Mike Waltz como portavoz d)"
+ },
+ {
+  "t": "2026-12-06T00:33:20+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques en Kiev, tragedia en China y rehenes en Pakistán» subido y programado para el 06/12/2026 a las 01:45",
+  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde",
+  "cuando": "2026-12-06T01:45:16.008001+01:00",
+  "url": "https://youtu.be/2-m2iMU_XT0"
+ },
+ {
+  "t": "2026-12-06T00:33:22+00:00",
+  "tipo": "programado",
+  "texto": "«Misil hutí alcanza el centro de Riad 🇸🇦 #Shorts» subido y programado para el 06/12/2026 a las 01:45",
+  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita",
+  "cuando": "2026-12-06T01:45:16.008001+01:00",
+  "url": "https://youtu.be/G4bqM9NUMbU"
+ },
+ {
+  "t": "2026-12-06T00:33:24+00:00",
+  "tipo": "programado",
+  "texto": "«MI6: Más de 600.000 soldados rusos muertos 🇺🇦 #Shorts» subido y programado para el 06/12/2026 a las 01:45",
+  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000",
+  "cuando": "2026-12-06T01:45:16.008001+01:00",
+  "url": "https://youtu.be/UZu-zl4sNrc"
+ },
+ {
+  "t": "2026-12-06T00:33:26+00:00",
+  "tipo": "programado",
+  "texto": "«El PP exige neutralidad al Gobierno en funciones 🇪🇸 #Shorts» subido y programado para el 06/12/2026 a las 01:45",
+  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes",
+  "cuando": "2026-12-06T01:45:16.008001+01:00",
+  "url": "https://youtu.be/jbrkt0n-jms"
+ },
+ {
+  "t": "2026-12-06T00:33:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde"
+ },
+ {
+  "t": "2026-12-06T00:33:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita"
+ },
+ {
+  "t": "2026-12-06T00:33:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000"
+ },
+ {
+  "t": "2026-12-06T00:33:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes"
+ },
+ {
+  "t": "2026-12-06T00:33:40+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

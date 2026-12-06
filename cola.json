@@ -958,12 +958,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1205-13-ciudades-eeuu-alerta-recortes-medicaid",
-   "fecha": "2026-12-05",
-   "hora": "14:45",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde",
    "fecha": "2026-12-05",
    "hora": "18:14",
@@ -1021,6 +1015,36 @@
    "ruta": "shorts/1205-21-gambia-elecciones-presidenciales-canicas",
    "fecha": "2026-12-05",
    "hora": "22:49",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1206-01-largo-noticias-mundo-cuatro-horas-6-diciembre-2026",
+   "fecha": "2026-12-06",
+   "hora": "01:58",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-01-explosion-centro-nuclear-rusia-sarov",
+   "fecha": "2026-12-06",
+   "hora": "01:48",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-01-china-muestras-asteroide-tianwen-2",
+   "fecha": "2026-12-06",
+   "hora": "02:08",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-01-meloni-abascal-le-pen-roma-2027",
+   "fecha": "2026-12-06",
+   "hora": "02:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1206-01-trump-mike-waltz-portavoz-casa-blanca",
+   "fecha": "2026-12-06",
+   "hora": "02:48",
    "ahora": true
   }
  ]

@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-19T13:00+00:00",
-  "titulo": "Alemania y UniCredit pactan la compra de Commerzbank 🏦",
-  "slug": "1119-14-alemania-unicredit-acuerdo-commerzbank-gigante-bancario"
- },
- {
-  "t": "2026-11-19T13:00+00:00",
-  "titulo": "El salario mínimo subirá a 1.286 euros sin IRPF en España 💶",
-  "slug": "1119-14-espana-subida-salario-minimo-1286-euros-sin-irpf"
- },
- {
-  "t": "2026-11-19T13:00+00:00",
-  "titulo": "Google rechaza la petición de Reino Unido de retirar un vídeo 📱",
-  "slug": "1119-14-google-rechaza-peticion-reino-unido-video-russell-brand"
- },
- {
-  "t": "2026-11-19T17:22+00:00",
-  "titulo": "Ucrania ataca por tercera vez el puente de Crimea 💥",
-  "slug": "1119-18-tercer-ataque-ucrania-puente-crimea"
- },
- {
-  "t": "2026-11-19T17:25+00:00",
-  "titulo": "Por qué el puente de Crimea es vital para Putin 🌉",
-  "slug": "1119-18-claves-ataque-puente-kerch-crimea"
- },
- {
   "t": "2026-11-19T17:28+00:00",
   "titulo": "Ataque hutí contra el rascacielos más alto de Riad 🏢",
   "slug": "1119-18-ataque-huti-rascacielos-riad-arabia-saudi"
@@ -998,5 +973,30 @@
   "t": "2026-12-05T20:34+00:00",
   "titulo": "Ejecución histórica en EE.UU. y alerta por IA: noticias clave 🚨",
   "slug": "1205-21-largo-resumen-noticias-internacionales-05-diciembre"
+ },
+ {
+  "t": "2026-12-06T00:12+00:00",
+  "titulo": "Explosión en un centro nuclear de Rusia: cinco muertos ☢️",
+  "slug": "1206-01-explosion-centro-nuclear-rusia-sarov"
+ },
+ {
+  "t": "2026-12-06T00:14+00:00",
+  "titulo": "China logra recoger muestras de un asteroide lejano 🚀",
+  "slug": "1206-01-china-muestras-asteroide-tianwen-2"
+ },
+ {
+  "t": "2026-12-06T00:16+00:00",
+  "titulo": "Meloni reúne a Le Pen y Abascal en Roma 🇪🇺",
+  "slug": "1206-01-meloni-abascal-le-pen-roma-2027"
+ },
+ {
+  "t": "2026-12-06T00:18+00:00",
+  "titulo": "Trump elige a Mike Waltz como portavoz de la Casa Blanca 🇺🇸",
+  "slug": "1206-01-trump-mike-waltz-portavoz-casa-blanca"
+ },
+ {
+  "t": "2026-12-06T00:33+00:00",
+  "titulo": "Explosión nuclear en Rusia y máxima tensión en Venezuela 🚨",
+  "slug": "1206-01-largo-noticias-mundo-cuatro-horas-6-diciembre-2026"
  }
 ]

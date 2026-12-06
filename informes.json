@@ -468,5 +468,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: títulos en pregunta, como los Shorts que más funcionan"
   ]
+ },
+ {
+  "fecha": "2026-12-06",
+  "hora": "01:33",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Cinco muertos en un centro nuclear de investigac» (26 vistas/h).",
+  "funciona": [
+   "«Cinco muertos en un centro nuclear de investigac»: 26 vistas/h",
+   "«Imputan a la número dos de Interior por Ceuta 🇪🇸»: 21 vistas/h, 62.5 % retención"
+  ],
+  "ganchos": [
+   "«¿Por qué el árbol de Navidad va dentro de la casa? 🎄» (3.3 M)",
+   "«¿Sabes por qué puede salir sangre por los ojos? 👀🩸» (3.2 M)"
+  ],
+  "mejorar": [
+   "«Proponen rebajar los peajes y cargos de la luz e» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

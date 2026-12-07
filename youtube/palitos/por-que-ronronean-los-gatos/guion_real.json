@@ -1,0 +1,18 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Ronroneo",
+ "escenas": [
+  {"texto": "Tu gato ronronea, y no siempre es *por felicidad*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Vibra entre veinticinco y *ciento cincuenta veces por segundo*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/38824/38824-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "También ronronean cuando están *asustados, heridos* o enfermos.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Se cree que esa vibración les ayuda a *calmarse* y a recuperarse.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Y los gatitos lo usan desde recién nacidos para *llamar a su madre*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}}
+ ]
+}

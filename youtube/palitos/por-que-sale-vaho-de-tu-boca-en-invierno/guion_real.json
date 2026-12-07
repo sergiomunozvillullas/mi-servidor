@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Vaho",
+ "escenas": [
+  {"texto": "¿Por qué sale *vaho* de tu boca cuando hace frío?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/24668/24668-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "No es humo: es el aire de tus pulmones, *caliente y húmedo*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/41964/41964-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Al salir, se mezcla con aire frío que *no puede guardar* tanta humedad.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/34963/34963-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "El vapor se condensa en miles de *gotitas diminutas*. Eso es lo que ves.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/3404/3404-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Es lo mismo que *empaña* un espejo del baño.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/18308/18308-1080.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Esta Navidad, sal a la calle y *respira fuerte*. Ya sabes por qué.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/41964/41964-1080.mp4", "desde": 4, "velocidad": 0.7}}
+ ]
+}

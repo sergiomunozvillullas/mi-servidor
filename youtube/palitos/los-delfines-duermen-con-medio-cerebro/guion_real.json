@@ -1,0 +1,18 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Delfines",
+ "escenas": [
+  {"texto": "Los delfines *nunca duermen del todo*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/4133/4133-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Respiran de forma consciente: si se durmieran enteros, *se ahogarían*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11058/11058-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Así que duermen con *medio cerebro*, mientras el otro medio vigila.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11032/11032-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Y mientras, mantienen *un ojo abierto*, el del lado despierto.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/10983/10983-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Después cambian de lado. *Descansan sin parar de nadar*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/10986/10986-720.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}}
+ ]
+}

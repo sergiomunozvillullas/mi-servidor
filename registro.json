@@ -846,5 +846,92 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-571-fuerza-aerea-uruguaya» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya"
+ },
+ {
+  "t": "2026-12-07T14:55:09+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico error del vuelo 593 de Aeroflot ✈️ #Shorts» subido y programado para el 07/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-593-aeroflot",
+  "cuando": "2026-12-07T19:30:00+01:00",
+  "url": "https://youtu.be/5ca_ad8XtAs"
+ },
+ {
+  "t": "2026-12-07T14:55:13+00:00",
+  "tipo": "programado",
+  "texto": "«El secreto del F-117 Nighthawk ✈️ #Shorts» subido y programado para el 07/12/2026 a las 21:00",
+  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
+  "cuando": "2026-12-07T21:00:00+01:00",
+  "url": "https://youtu.be/IdOMH_1hCPA"
+ },
+ {
+  "t": "2026-12-07T14:55:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+  "url": "https://youtu.be/XD5wAYcJfbE"
+ },
+ {
+  "t": "2026-12-07T14:55:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
+  "url": "https://youtu.be/aLbVUPusnME"
+ },
+ {
+  "t": "2026-12-07T14:55:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
+  "url": "https://youtu.be/L8zR31BHo7c"
+ },
+ {
+  "t": "2026-12-07T14:55:15+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-593-aeroflot"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El caza supersónico diseñado sin cañón 🚀» está despegando: +133 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
+  "url": "https://youtu.be/dA1woXbkyZo"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El TRÁGICO final del Concorde ✈️» está despegando: +405 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+  "url": "https://youtu.be/XD5wAYcJfbE"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-4590-air-france-concorde» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-accidente-mas-caro-de-la-historia-b2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-5390-british-airways» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-5390-british-airways"
+ },
+ {
+  "t": "2026-12-07T14:55:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-123-japan-airlines-desastre-osutaka» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka"
  }
 ]

@@ -177,6 +177,26 @@
    "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
    "fecha": "2026-12-07",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-593-aeroflot",
+   "fecha": "2026-12-07",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
+   "fecha": "2026-12-07",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-colision-aerea-uberlingen-2002",
+   "fecha": "2026-12-07",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-143-air-canada-gimli",
+   "fecha": "2026-12-07",
+   "hora": "20:30"
   }
  ]
 }

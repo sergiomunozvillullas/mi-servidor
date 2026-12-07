@@ -284,7 +284,8 @@
   "subido": "2026-12-07T07:48:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T14:55:05+00:00"
  },
  {
   "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
@@ -295,7 +296,8 @@
   "subido": "2026-12-07T07:48:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T14:55:05+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-5390-british-airways",
@@ -306,7 +308,8 @@
   "subido": "2026-12-07T07:48:25+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T14:55:05+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
@@ -315,6 +318,29 @@
   "url": "https://youtu.be/L8zR31BHo7c",
   "publicar_local": "2026-12-07T14:00:00+01:00",
   "subido": "2026-12-07T07:48:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-07T14:55:05+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-593-aeroflot",
+  "franja": "fijo",
+  "youtube": "5ca_ad8XtAs",
+  "url": "https://youtu.be/5ca_ad8XtAs",
+  "publicar_local": "2026-12-07T19:30:00+01:00",
+  "subido": "2026-12-07T14:55:05+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
+  "franja": "fijo",
+  "youtube": "IdOMH_1hCPA",
+  "url": "https://youtu.be/IdOMH_1hCPA",
+  "publicar_local": "2026-12-07T21:00:00+01:00",
+  "subido": "2026-12-07T14:55:05+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

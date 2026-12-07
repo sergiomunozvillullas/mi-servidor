@@ -157,6 +157,26 @@
    "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya",
    "fecha": "2026-12-06",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+   "fecha": "2026-12-07",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
+   "fecha": "2026-12-07",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-5390-british-airways",
+   "fecha": "2026-12-07",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
+   "fecha": "2026-12-07",
+   "hora": "14:00"
   }
  ]
 }

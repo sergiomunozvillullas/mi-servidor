@@ -236,7 +236,8 @@
   "subido": "2026-12-06T15:18:14+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T07:48:25+00:00"
  },
  {
   "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose",
@@ -247,7 +248,8 @@
   "subido": "2026-12-06T15:18:14+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T07:48:25+00:00"
  },
  {
   "ruta": "shorts/cn-el-derribo-del-vuelo-mh17",
@@ -258,7 +260,8 @@
   "subido": "2026-12-06T15:18:14+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T07:48:25+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya",
@@ -267,6 +270,51 @@
   "url": "https://youtu.be/cXHZaFqAms8",
   "publicar_local": "2026-12-06T20:30:00+01:00",
   "subido": "2026-12-06T15:18:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-07T07:48:25+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+  "franja": "fijo",
+  "youtube": "XD5wAYcJfbE",
+  "url": "https://youtu.be/XD5wAYcJfbE",
+  "publicar_local": "2026-12-07T12:30:00+01:00",
+  "subido": "2026-12-07T07:48:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
+  "franja": "fijo",
+  "youtube": "aLbVUPusnME",
+  "url": "https://youtu.be/aLbVUPusnME",
+  "publicar_local": "2026-12-07T15:00:00+01:00",
+  "subido": "2026-12-07T07:48:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-5390-british-airways",
+  "franja": "fijo",
+  "youtube": "U4aJ4NLEHRE",
+  "url": "https://youtu.be/U4aJ4NLEHRE",
+  "publicar_local": "2026-12-07T17:30:00+01:00",
+  "subido": "2026-12-07T07:48:25+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
+  "franja": "fijo",
+  "youtube": "L8zR31BHo7c",
+  "url": "https://youtu.be/L8zR31BHo7c",
+  "publicar_local": "2026-12-07T14:00:00+01:00",
+  "subido": "2026-12-07T07:48:25+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

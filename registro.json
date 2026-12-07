@@ -675,5 +675,176 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-370-malaysia-airlines-mh370» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370"
+ },
+ {
+  "t": "2026-12-07T07:48:28+00:00",
+  "tipo": "programado",
+  "texto": "«El TRÁGICO final del Concorde ✈️ #Shorts» subido y programado para el 07/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+  "cuando": "2026-12-07T12:30:00+01:00",
+  "url": "https://youtu.be/XD5wAYcJfbE"
+ },
+ {
+  "t": "2026-12-07T07:48:30+00:00",
+  "tipo": "programado",
+  "texto": "«El accidente más caro de la aviación ✈️ #Shorts» subido y programado para el 07/12/2026 a las 15:00",
+  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
+  "cuando": "2026-12-07T15:00:00+01:00",
+  "url": "https://youtu.be/aLbVUPusnME"
+ },
+ {
+  "t": "2026-12-07T07:48:33+00:00",
+  "tipo": "programado",
+  "texto": "«Succionado fuera del avión a 5000 metros ✈️ #Shorts» subido y programado para el 07/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-5390-british-airways",
+  "cuando": "2026-12-07T17:30:00+01:00",
+  "url": "https://youtu.be/U4aJ4NLEHRE"
+ },
+ {
+  "t": "2026-12-07T07:48:36+00:00",
+  "tipo": "programado",
+  "texto": "«El peor desastre aéreo de un solo avión: Vuelo 123 ✈️» subido y programado para el 07/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
+  "cuando": "2026-12-07T14:00:00+01:00",
+  "url": "https://youtu.be/L8zR31BHo7c"
+ },
+ {
+  "t": "2026-12-07T07:48:36+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
+  "url": "https://youtu.be/FzdHB5p5K4s"
+ },
+ {
+  "t": "2026-12-07T07:48:36+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
+  "url": "https://youtu.be/SYjSkxlUROc"
+ },
+ {
+  "t": "2026-12-07T07:48:36+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose",
+  "url": "https://youtu.be/9GeK5HCwvkk"
+ },
+ {
+  "t": "2026-12-07T07:48:36+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17",
+  "url": "https://youtu.be/WsU_0Jt0ulw"
+ },
+ {
+  "t": "2026-12-07T07:48:36+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya",
+  "url": "https://youtu.be/cXHZaFqAms8"
+ },
+ {
+  "t": "2026-12-07T07:48:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde"
+ },
+ {
+  "t": "2026-12-07T07:48:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2"
+ },
+ {
+  "t": "2026-12-07T07:48:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-5390-british-airways"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El Airbus A380: ¿el gigante fracasado de la aviación? ✈️» está despegando: +136 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
+  "url": "https://youtu.be/y4z5tPboEG8"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué pasa si se apagan los 4 motores? 🌋» está despegando: +111 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
+  "url": "https://youtu.be/hiSB2N8j4Ew"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El aterrizaje imposible del DC-10 ✈️» está despegando: +142 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-232-united-airlines",
+  "url": "https://youtu.be/yQWF8ZfFE30"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El bombardero nuclear que nunca lanzó una atómica ✈️» está despegando: +347 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
+  "url": "https://youtu.be/kx7N--oesEg"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El vuelo que nadie pudo detener ✈️» está despegando: +599 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
+  "url": "https://youtu.be/FzdHB5p5K4s"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El sistema oculto del 737 MAX: Lion Air 610 ⚠️» está despegando: +628 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
+  "url": "https://youtu.be/SYjSkxlUROc"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión gigante de madera que solo voló una vez ✈️» está despegando: +632 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose",
+  "url": "https://youtu.be/9GeK5HCwvkk"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico derribo del vuelo MH17 ✈️» está despegando: +496 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17",
+  "url": "https://youtu.be/WsU_0Jt0ulw"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-610-lion-air-tragedia-mcas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-hughes-h-4-hercules-spruce-goose» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-derribo-del-vuelo-mh17» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17"
+ },
+ {
+  "t": "2026-12-07T07:48:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-571-fuerza-aerea-uruguaya» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya"
  }
 ]

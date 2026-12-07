@@ -65,5 +65,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "hora": "08:48",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El avión gigante de madera que solo voló una vez» (54 vistas/h).",
+  "funciona": [
+   "«El avión gigante de madera que solo voló una vez»: 54 vistas/h",
+   "«El trágico derribo del vuelo MH17 ✈️»: 48 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Sabes por qué puede salir sangre por los ojos? 👀🩸» (3.5 M)",
+   "«¿Por qué los aviones no vuelan en línea recta?» (1.5 M)"
+  ],
+  "mejorar": [
+   "«El Trágico Error del Vuelo 571 en los Andes ✈️» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El accidente más mortal de la historia ✈️» (20.7 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

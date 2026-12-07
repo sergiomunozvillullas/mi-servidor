@@ -215,5 +215,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-571-fuerza-aerea-uruguaya",
   "titulo": "El Trágico Error del Vuelo 571 en los Andes ✈️"
+ },
+ {
+  "t": "2026-12-07T07:25+00:00",
+  "tema": "Vuelo 4590 de Air France",
+  "formato": "vertical",
+  "slug": "cn-vuelo-4590-air-france-concorde",
+  "titulo": "El TRÁGICO final del Concorde ✈️"
+ },
+ {
+  "t": "2026-12-07T07:28+00:00",
+  "tema": "Northrop Grumman B-2 Spirit",
+  "formato": "vertical",
+  "slug": "cn-el-accidente-mas-caro-de-la-historia-b2",
+  "titulo": "El accidente más caro de la aviación ✈️"
+ },
+ {
+  "t": "2026-12-07T07:32+00:00",
+  "tema": "Vuelo 5390 de British Airways",
+  "formato": "vertical",
+  "slug": "cn-vuelo-5390-british-airways",
+  "titulo": "Succionado fuera del avión a 5000 metros ✈️"
+ },
+ {
+  "t": "2026-12-07T07:48+00:00",
+  "tema": "Vuelo 123 de Japan Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-123-japan-airlines-desastre-osutaka",
+  "titulo": "El peor desastre aéreo de un solo avión: Vuelo 123 ✈️"
  }
 ]

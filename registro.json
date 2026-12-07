@@ -3368,5 +3368,75 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (Zelenski advierte de que Rusia quiere de, Roberta Metsola busca un histórico terce, Bruselas facilitará las fusiones para cr, Wall Street inicia la negociación de acc)"
+ },
+ {
+  "t": "2026-12-07T16:12:06+00:00",
+  "tipo": "programado",
+  "texto": "«Retirada en Líbano, giros políticos y examen en el BCE 🌍» subido y programado para el 07/12/2026 a las 17:24",
+  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho",
+  "cuando": "2026-12-07T17:24:02.830828+01:00",
+  "url": "https://youtu.be/W0dl9MPenPw"
+ },
+ {
+  "t": "2026-12-07T16:12:09+00:00",
+  "tipo": "programado",
+  "texto": "«Líbano despide a cascos azules y tensión política en Alemania 🌍» subido y programado para el 07/12/2026 a las 17:24",
+  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
+  "cuando": "2026-12-07T17:24:02.830828+01:00",
+  "url": "https://youtu.be/dys_1PZWkmk"
+ },
+ {
+  "t": "2026-12-07T16:12:12+00:00",
+  "tipo": "programado",
+  "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧 #Shorts» subido y programado para el 07/12/2026 a las 17:24",
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
+  "cuando": "2026-12-07T17:24:02.830828+01:00",
+  "url": "https://youtu.be/87OkmoHkHG8"
+ },
+ {
+  "t": "2026-12-07T16:12:15+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué implica la marcha de la ONU en Líbano? 🌐 #Shorts» subido y programado para el 07/12/2026 a las 17:24",
+  "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
+  "cuando": "2026-12-07T17:24:02.830828+01:00",
+  "url": "https://youtu.be/oSUU1kHn2eI"
+ },
+ {
+  "t": "2026-12-07T16:12:18+00:00",
+  "tipo": "programado",
+  "texto": "«La ultraderecha acaricia el poder en Alemania 🇩🇪 #Shorts» subido y programado para el 07/12/2026 a las 17:24",
+  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
+  "cuando": "2026-12-07T17:24:02.830828+01:00",
+  "url": "https://youtu.be/Fh9jjN1RtEE"
+ },
+ {
+  "t": "2026-12-07T16:12:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho"
+ },
+ {
+  "t": "2026-12-07T16:12:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd"
+ },
+ {
+  "t": "2026-12-07T16:12:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano"
+ },
+ {
+  "t": "2026-12-07T16:12:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-09-claves-retirada-unifil-libano"
+ },
+ {
+  "t": "2026-12-07T16:12:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia"
  }
 ]

@@ -2182,5 +2182,60 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-07T08:57:20+00:00"
+ },
+ {
+  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho",
+  "franja": "fijo",
+  "youtube": "W0dl9MPenPw",
+  "url": "https://youtu.be/W0dl9MPenPw",
+  "publicar_local": "2026-12-07T17:24:02.830828+01:00",
+  "subido": "2026-12-07T16:12:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
+  "franja": "fijo",
+  "youtube": "dys_1PZWkmk",
+  "url": "https://youtu.be/dys_1PZWkmk",
+  "publicar_local": "2026-12-07T17:24:02.830828+01:00",
+  "subido": "2026-12-07T16:12:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
+  "franja": "fijo",
+  "youtube": "87OkmoHkHG8",
+  "url": "https://youtu.be/87OkmoHkHG8",
+  "publicar_local": "2026-12-07T17:24:02.830828+01:00",
+  "subido": "2026-12-07T16:12:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
+  "franja": "fijo",
+  "youtube": "oSUU1kHn2eI",
+  "url": "https://youtu.be/oSUU1kHn2eI",
+  "publicar_local": "2026-12-07T17:24:02.830828+01:00",
+  "subido": "2026-12-07T16:12:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
+  "franja": "fijo",
+  "youtube": "Fh9jjN1RtEE",
+  "url": "https://youtu.be/Fh9jjN1RtEE",
+  "publicar_local": "2026-12-07T17:24:02.830828+01:00",
+  "subido": "2026-12-07T16:12:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

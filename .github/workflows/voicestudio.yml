@@ -1,0 +1,35 @@
+name: "Series: prueba Voice Studio (Qwen3-TTS)"
+
+# Instala el motor Qwen3-TTS de Voice Studio (github.com/msrbuilds/voice-studio) en CPU y graba
+# una escena de 10 s (madre + hijo). Los vídeos quedan en la rama «pruebas».
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar Voice Studio e instalar su motor Qwen
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsox-dev >/dev/null
+          git clone -q --depth 1 https://github.com/msrbuilds/voice-studio.git /tmp/voice-studio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q -r /tmp/voice-studio/backend/requirements-qwen.txt soundfile numpy
+      - name: Grabar la escena (versiones A y B)
+        run: python youtube/prueba_voicestudio.py
+      - name: Dejarla en la rama «pruebas»
+        if: always()
+        run: |
+          ls -la prueba_voz_*.mp4 pruebas_voz || true
+          git clone -q --depth 1 --branch pruebas "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/p
+          cp prueba_voz_*.mp4 /tmp/p/ 2>/dev/null || true; mkdir -p /tmp/p/pruebas_voz && cp pruebas_voz/*.wav /tmp/p/pruebas_voz/ 2>/dev/null || true
+          cd /tmp/p && git config user.name series && git config user.email series@users.noreply.github.com
+          git add -A && (git diff --cached --quiet || git commit -qm "Prueba Voice Studio") && git push -q origin HEAD:pruebas

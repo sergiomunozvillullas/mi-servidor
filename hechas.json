@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-11-25T00:44+00:00",
-  "titulo": "¿Por qué los hutíes atacan la capital saudí? 🌍",
-  "slug": "1125-01-contexto-ataque-huties-arabia-saudi"
- },
- {
-  "t": "2026-11-25T00:46+00:00",
-  "titulo": "Rusia advierte a Estonia de riesgo de guerra abierta ⚠️",
-  "slug": "1125-01-rusia-advierte-estonia-guerra-abierta"
- },
- {
-  "t": "2026-11-25T00:48+00:00",
-  "titulo": "Venezuela desvela una deuda de 237.000 millones 💵",
-  "slug": "1125-01-venezuela-revela-deuda-237-mil-millones"
- },
- {
-  "t": "2026-11-25T14:17+00:00",
-  "titulo": "EE. UU. propone aranceles de hasta el 20% a la UE y China 📈",
-  "slug": "1125-15-eeuu-anuncia-nuevos-aranceles-globales"
- },
- {
-  "t": "2026-11-25T14:19+00:00",
-  "titulo": "Qué suponen los nuevos aranceles de EE. UU. 🌍",
-  "slug": "1125-15-claves-nuevos-aranceles-eeuu"
- },
- {
-  "t": "2026-11-25T14:21+00:00",
-  "titulo": "El papa León XIV califica de preocupante el fracaso de la COP31 🌿",
-  "slug": "1125-15-fracaso-y-atasco-climatico-en-cop31"
- },
- {
-  "t": "2026-11-25T14:23+00:00",
-  "titulo": "Puigdemont anuncia su regreso a Barcelona el 12 de diciembre 🏛️",
-  "slug": "1125-15-puigdemont-anuncia-regreso-barcelona-12-diciembre"
- },
- {
   "t": "2026-11-25T14:25+00:00",
   "titulo": "Descubren cómo bloquear la resistencia del cáncer a la quimioterapia 🔬",
   "slug": "1125-15-cnio-stanford-descubren-talon-aquiles-cancer"
@@ -998,5 +963,40 @@
   "t": "2026-12-07T12:22+00:00",
   "titulo": "Búsqueda del MH370, Zelenski advierte al Reino Unido y cae Miñanco 🚨",
   "slug": "1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026"
+ },
+ {
+  "t": "2026-12-07T20:10+00:00",
+  "titulo": "Trump amenaza con retirar tropas de Europa y la OTAN 🇺🇸",
+  "slug": "1207-21-trump-amenaza-retirar-tropas-cierre-gobierno"
+ },
+ {
+  "t": "2026-12-07T20:12+00:00",
+  "titulo": "¿Qué implicaría el repliegue militar de EE. UU.? 🌍",
+  "slug": "1207-21-contexto-retirada-tropas-trump-eeuu"
+ },
+ {
+  "t": "2026-12-07T20:14+00:00",
+  "titulo": "Abofetean al multimillonario Vincent Bolloré 🇫🇷",
+  "slug": "1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion"
+ },
+ {
+  "t": "2026-12-07T20:16+00:00",
+  "titulo": "Se cancelan las conversaciones para fusionar Tesla y SpaceX 🚗",
+  "slug": "1207-21-fracasa-fusion-tesla-spacex-elon-musk"
+ },
+ {
+  "t": "2026-12-07T20:17+00:00",
+  "titulo": "La UE prohibirá dos peligrosos opiáceos sintéticos 🇪🇺",
+  "slug": "1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
+ },
+ {
+  "t": "2026-12-07T20:41+00:00",
+  "titulo": "Trump amenaza con retirar tropas y cae la fusión Tesla-SpaceX 🚨",
+  "slug": "1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026"
+ },
+ {
+  "t": "2026-12-07T20:41+00:00",
+  "titulo": "Trump amenaza con retirar tropas de Europa y cortar ayuda a Ucrania ⚠️",
+  "slug": "1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran"
  }
 ]

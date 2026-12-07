@@ -2192,7 +2192,8 @@
   "subido": "2026-12-07T16:12:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
  },
  {
   "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
@@ -2203,7 +2204,8 @@
   "subido": "2026-12-07T16:12:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
  },
  {
   "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
@@ -2214,7 +2216,8 @@
   "subido": "2026-12-07T16:12:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
  },
  {
   "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
@@ -2225,7 +2228,8 @@
   "subido": "2026-12-07T16:12:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
  },
  {
   "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
@@ -2234,6 +2238,131 @@
   "url": "https://youtu.be/Fh9jjN1RtEE",
   "publicar_local": "2026-12-07T17:24:02.830828+01:00",
   "subido": "2026-12-07T16:12:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
+ },
+ {
+  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "AFplUmnb44E",
+  "url": "https://youtu.be/AFplUmnb44E",
+  "publicar_local": "2026-12-07T21:53:24.394853+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
+ },
+ {
+  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
+  "franja": "fijo",
+  "youtube": "Fa7vG-LlZwo",
+  "url": "https://youtu.be/Fa7vG-LlZwo",
+  "publicar_local": "2026-12-07T21:53:24.394853+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
+ },
+ {
+  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales",
+  "franja": "fijo",
+  "youtube": "XDXxnO5LRtM",
+  "url": "https://youtu.be/XDXxnO5LRtM",
+  "publicar_local": "2026-12-07T21:53:24.394853+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-07T20:41:24+00:00"
+ },
+ {
+  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia",
+  "franja": "fijo",
+  "youtube": "9zFWU4tBm5A",
+  "url": "https://youtu.be/9zFWU4tBm5A",
+  "publicar_local": "2026-12-07T21:53:24.394853+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "fNGyHKTu02M",
+  "url": "https://youtu.be/fNGyHKTu02M",
+  "publicar_local": "2026-12-07T22:06:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
+  "franja": "fijo",
+  "youtube": "SHTLaVIVY6o",
+  "url": "https://youtu.be/SHTLaVIVY6o",
+  "publicar_local": "2026-12-07T22:26:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
+  "franja": "fijo",
+  "youtube": "n_s30Py4pkU",
+  "url": "https://youtu.be/n_s30Py4pkU",
+  "publicar_local": "2026-12-07T21:56:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
+  "franja": "fijo",
+  "youtube": "IOdClepiTYc",
+  "url": "https://youtu.be/IOdClepiTYc",
+  "publicar_local": "2026-12-07T22:16:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
+  "franja": "fijo",
+  "youtube": "EzSEdVMdbos",
+  "url": "https://youtu.be/EzSEdVMdbos",
+  "publicar_local": "2026-12-07T22:36:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
+  "franja": "fijo",
+  "youtube": "hJzxGk5l0qI",
+  "url": "https://youtu.be/hJzxGk5l0qI",
+  "publicar_local": "2026-12-07T22:56:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
+  "franja": "fijo",
+  "youtube": "eEK9-s86s_Y",
+  "url": "https://youtu.be/eEK9-s86s_Y",
+  "publicar_local": "2026-12-07T23:16:00+01:00",
+  "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

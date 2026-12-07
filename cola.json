@@ -1137,27 +1137,9 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1207-09-crisis-onu-sin-sucesor-guterres",
-   "fecha": "2026-12-07",
-   "hora": "11:12",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1207-09-china-exhibe-poder-militar-airshow",
-   "fecha": "2026-12-07",
-   "hora": "11:32",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026",
    "fecha": "2026-12-07",
    "hora": "13:47",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1207-13-zelenski-reino-unido-paraguas-nuclear",
-   "fecha": "2026-12-07",
-   "hora": "13:37",
    "ahora": true
   },
   {
@@ -1176,6 +1158,48 @@
    "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia",
    "fecha": "2026-12-07",
    "hora": "14:37",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
+   "fecha": "2026-12-07",
+   "hora": "22:06",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
+   "fecha": "2026-12-07",
+   "hora": "22:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
+   "fecha": "2026-12-07",
+   "hora": "21:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
+   "fecha": "2026-12-07",
+   "hora": "22:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
+   "fecha": "2026-12-07",
+   "hora": "22:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
+   "fecha": "2026-12-07",
+   "hora": "22:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
+   "fecha": "2026-12-07",
+   "hora": "23:16",
    "ahora": true
   }
  ]

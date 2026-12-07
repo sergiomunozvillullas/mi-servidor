@@ -1,86 +1,5 @@
 [
  {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +229 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
-  "url": "https://youtu.be/aD0_UaBUDEc"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +275 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
-  "url": "https://youtu.be/8khuSmlmJDE"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴» está despegando: +88 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
-  "url": "https://youtu.be/ngW3zJiWgng"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️» está despegando: +187 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
-  "url": "https://youtu.be/CYzQ6IqzULM"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +36 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
-  "url": "https://youtu.be/d-Fe1c7TpwA"
- },
- {
-  "t": "2026-11-29T17:21:00+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Incendio de petroleros en el estrecho de, Por qué es crucial la crisis en Ormuz 🌍, Más de 6.000 muertos por ébola en el Con, Suiza vota relajar la venta de armas 🇨🇭, Soldados salvadoreños patrullan Haití 🪖)"
- },
- {
-  "t": "2026-11-29T17:21:04+00:00",
-  "tipo": "programado",
-  "texto": "«Elecciones en España, tensión en Ormuz y brote de ébola 🗳️» subido y programado para el 29/11/2026 a las 18:46",
-  "ruta": "largos/1129-17-largo-noticias-espana-elecciones-ormuz-ebola-2026",
-  "cuando": "2026-11-29T18:46:00+01:00",
-  "url": "https://youtu.be/bUu5SUwNe64"
- },
- {
-  "t": "2026-11-29T17:21:07+00:00",
-  "tipo": "programado",
-  "texto": "«Tensión en Ormuz: petroleros arden y EE.UU. niega robos 🚨» subido y programado para el 29/11/2026 a las 19:06",
-  "ruta": "largos/1129-18-largo-incendios-petroleros-minas-estrecho-ormuz",
-  "cuando": "2026-11-29T19:06:00+01:00",
-  "url": "https://youtu.be/RYd6AKhDXwE"
- },
- {
-  "t": "2026-11-29T17:21:10+00:00",
-  "tipo": "programado",
-  "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨 #Shorts» subido y programado para el 29/11/2026 a las 18:36",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
-  "cuando": "2026-11-29T18:36:00+01:00",
-  "url": "https://youtu.be/plm5f8aguE4"
- },
- {
-  "t": "2026-11-29T17:21:12+00:00",
-  "tipo": "programado",
-  "texto": "«Por qué es crucial la crisis en Ormuz 🌍 #Shorts» subido y programado para el 29/11/2026 a las 18:56",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
-  "cuando": "2026-11-29T18:56:00+01:00",
-  "url": "https://youtu.be/IVj9pz303QU"
- },
- {
-  "t": "2026-11-29T17:21:15+00:00",
-  "tipo": "programado",
-  "texto": "«Más de 6.000 muertos por ébola en el Congo ⚠️ #Shorts» subido y programado para el 29/11/2026 a las 19:16",
-  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
-  "cuando": "2026-11-29T19:16:00+01:00",
-  "url": "https://youtu.be/_2mvLfqiKcg"
- },
- {
   "t": "2026-11-29T17:21:16+00:00",
   "tipo": "programado",
   "texto": "«Suiza vota relajar la venta de armas 🇨🇭 #Shorts» subido y programado para el 29/11/2026 a las 19:36",
@@ -3438,5 +3357,255 @@
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
   "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia"
+ },
+ {
+  "t": "2026-12-07T20:41:24+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Trump amenaza con retirar tropas de Euro, ¿Qué implicaría el repliegue militar de , Abofetean al multimillonario Vincent Bol, Se cancelan las conversaciones para fusi, La UE prohibirá dos peligrosos opiáceos )"
+ },
+ {
+  "t": "2026-12-07T20:41:27+00:00",
+  "tipo": "programado",
+  "texto": "«Búsqueda del MH370, Zelenski advierte al Reino Unido y cae Miñanco 🚨» subido y programado para el 07/12/2026 a las 21:53",
+  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026",
+  "cuando": "2026-12-07T21:53:24.394853+01:00",
+  "url": "https://youtu.be/AFplUmnb44E"
+ },
+ {
+  "t": "2026-12-07T20:41:29+00:00",
+  "tipo": "programado",
+  "texto": "«Roberta Metsola busca un histórico tercer mandato en la Eurocámara 🇪🇺 #Shorts» subido y programado para el 07/12/2026 a las 21:53",
+  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
+  "cuando": "2026-12-07T21:53:24.394853+01:00",
+  "url": "https://youtu.be/Fa7vG-LlZwo"
+ },
+ {
+  "t": "2026-12-07T20:41:32+00:00",
+  "tipo": "programado",
+  "texto": "«Bruselas facilitará las fusiones para crear gigantes empresariales 🇪🇺 #Shorts» subido y programado para el 07/12/2026 a las 21:53",
+  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales",
+  "cuando": "2026-12-07T21:53:24.394853+01:00",
+  "url": "https://youtu.be/XDXxnO5LRtM"
+ },
+ {
+  "t": "2026-12-07T20:41:34+00:00",
+  "tipo": "programado",
+  "texto": "«Wall Street inicia la negociación de acciones durante 23 horas al día #Shorts» subido y programado para el 07/12/2026 a las 21:53",
+  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia",
+  "cuando": "2026-12-07T21:53:24.394853+01:00",
+  "url": "https://youtu.be/9zFWU4tBm5A"
+ },
+ {
+  "t": "2026-12-07T20:41:36+00:00",
+  "tipo": "programado",
+  "texto": "«Trump amenaza con retirar tropas y cae la fusión Tesla-SpaceX 🚨» subido y programado para el 07/12/2026 a las 22:06",
+  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
+  "cuando": "2026-12-07T22:06:00+01:00",
+  "url": "https://youtu.be/fNGyHKTu02M"
+ },
+ {
+  "t": "2026-12-07T20:41:39+00:00",
+  "tipo": "programado",
+  "texto": "«Trump amenaza con retirar tropas de Europa y cortar ayuda a Ucrania ⚠️» subido y programado para el 07/12/2026 a las 22:26",
+  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
+  "cuando": "2026-12-07T22:26:00+01:00",
+  "url": "https://youtu.be/SHTLaVIVY6o"
+ },
+ {
+  "t": "2026-12-07T20:41:42+00:00",
+  "tipo": "programado",
+  "texto": "«Trump amenaza con retirar tropas de Europa y la OTAN 🇺🇸 #Shorts» subido y programado para el 07/12/2026 a las 21:56",
+  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
+  "cuando": "2026-12-07T21:56:00+01:00",
+  "url": "https://youtu.be/n_s30Py4pkU"
+ },
+ {
+  "t": "2026-12-07T20:41:44+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué implicaría el repliegue militar de EE. UU.? 🌍 #Shorts» subido y programado para el 07/12/2026 a las 22:16",
+  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
+  "cuando": "2026-12-07T22:16:00+01:00",
+  "url": "https://youtu.be/IOdClepiTYc"
+ },
+ {
+  "t": "2026-12-07T20:41:47+00:00",
+  "tipo": "programado",
+  "texto": "«Abofetean al multimillonario Vincent Bolloré 🇫🇷 #Shorts» subido y programado para el 07/12/2026 a las 22:36",
+  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
+  "cuando": "2026-12-07T22:36:00+01:00",
+  "url": "https://youtu.be/EzSEdVMdbos"
+ },
+ {
+  "t": "2026-12-07T20:41:49+00:00",
+  "tipo": "programado",
+  "texto": "«Se cancelan las conversaciones para fusionar Tesla y SpaceX 🚗 #Shorts» subido y programado para el 07/12/2026 a las 22:56",
+  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
+  "cuando": "2026-12-07T22:56:00+01:00",
+  "url": "https://youtu.be/hJzxGk5l0qI"
+ },
+ {
+  "t": "2026-12-07T20:41:52+00:00",
+  "tipo": "programado",
+  "texto": "«La UE prohibirá dos peligrosos opiáceos sintéticos 🇪🇺 #Shorts» subido y programado para el 07/12/2026 a las 23:16",
+  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
+  "cuando": "2026-12-07T23:16:00+01:00",
+  "url": "https://youtu.be/eEK9-s86s_Y"
+ },
+ {
+  "t": "2026-12-07T20:41:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho",
+  "url": "https://youtu.be/W0dl9MPenPw"
+ },
+ {
+  "t": "2026-12-07T20:41:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
+  "url": "https://youtu.be/dys_1PZWkmk"
+ },
+ {
+  "t": "2026-12-07T20:41:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
+  "url": "https://youtu.be/87OkmoHkHG8"
+ },
+ {
+  "t": "2026-12-07T20:41:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
+  "url": "https://youtu.be/oSUU1kHn2eI"
+ },
+ {
+  "t": "2026-12-07T20:41:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
+  "url": "https://youtu.be/Fh9jjN1RtEE"
+ },
+ {
+  "t": "2026-12-07T20:41:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026"
+ },
+ {
+  "t": "2026-12-07T20:41:57+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara"
+ },
+ {
+  "t": "2026-12-07T20:41:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales"
+ },
+ {
+  "t": "2026-12-07T20:41:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia"
+ },
+ {
+  "t": "2026-12-07T20:41:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026"
+ },
+ {
+  "t": "2026-12-07T20:41:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran"
+ },
+ {
+  "t": "2026-12-07T20:42:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno"
+ },
+ {
+  "t": "2026-12-07T20:42:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu"
+ },
+ {
+  "t": "2026-12-07T20:42:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion"
+ },
+ {
+  "t": "2026-12-07T20:42:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk"
+ },
+ {
+  "t": "2026-12-07T20:42:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
+ },
+ {
+  "t": "2026-12-07T20:42:03+00:00",
+  "tipo": "alerta",
+  "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧» está despegando: +77 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
+  "url": "https://youtu.be/87OkmoHkHG8"
+ },
+ {
+  "t": "2026-12-07T20:42:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho"
+ },
+ {
+  "t": "2026-12-07T20:42:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-09-largo-cascos-azules-libano-retirada-alemania-afd» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd"
+ },
+ {
+  "t": "2026-12-07T20:42:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-09-cascos-azules-retirada-sur-libano» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano"
+ },
+ {
+  "t": "2026-12-07T20:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-09-claves-retirada-unifil-libano» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-09-claves-retirada-unifil-libano"
+ },
+ {
+  "t": "2026-12-07T20:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-09-cordon-sanitario-alemania-afd-sajonia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia"
+ },
+ {
+  "t": "2026-12-07T20:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026"
+ },
+ {
+  "t": "2026-12-07T20:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-13-roberta-metsola-tercer-mandato-eurocamara» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara"
+ },
+ {
+  "t": "2026-12-07T20:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-13-bruselas-cambia-normas-fusiones-empresariales» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales"
  }
 ]

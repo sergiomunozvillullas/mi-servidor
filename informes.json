@@ -495,5 +495,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "hora": "01:44",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Cinco muertos en un centro nuclear de investigac» (16 vistas/h).",
+  "funciona": [
+   "«Cinco muertos en un centro nuclear de investigac»: 16 vistas/h, 48.7 % retención",
+   "«Imputan a la número dos de Interior por Ceuta 🇪🇸»: 15 vistas/h, 63.0 % retención"
+  ],
+  "ganchos": [
+   "«¿Sabes por qué puede salir sangre por los ojos? 👀🩸» (3.3 M)",
+   "«¿Por qué los aviones no vuelan en línea recta?» (1.4 M)"
+  ],
+  "mejorar": [
+   "«La recesión vuelve a golpear a Argentina 📉» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (34.1 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

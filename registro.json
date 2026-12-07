@@ -1,155 +1,5 @@
 [
  {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +237 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
-  "url": "https://youtu.be/8khuSmlmJDE"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴» está despegando: +131 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
-  "url": "https://youtu.be/ngW3zJiWgng"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️» está despegando: +84 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
-  "url": "https://youtu.be/CYzQ6IqzULM"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +49 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
-  "url": "https://youtu.be/d-Fe1c7TpwA"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-01-costa-rica-deniega-entrada-relatora-onu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-01-rusia-pone-en-servicio-submarino-nuclear-perm» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-01-eeuu-inhabilita-barco-bloqueo-iran» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-01-contexto-bloqueo-naval-eeuu-puertos-iran» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea"
- },
- {
-  "t": "2026-11-28T17:21:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1128-08-taiwan-elecciones-locales-presion-militar-china» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china"
- },
- {
-  "t": "2026-11-29T01:33:38+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Netanyahu propone ceder el poder a Eisen, Ucrania ataca buques rusos en Libia 🚢, EE. UU. repele un enjambre de drones en , Un muerto y seis heridos en una fiesta e)"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +89 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
-  "url": "https://youtu.be/exmi6VWeqkw"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +172 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
-  "url": "https://youtu.be/WAdHalncUr0"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público» está despegando: +60 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
-  "url": "https://youtu.be/zjwzEggIUDU"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni» está despegando: +448 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
-  "url": "https://youtu.be/Zt0qrEyrK6s"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +186 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
-  "url": "https://youtu.be/aD0_UaBUDEc"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del bloqueo naval de EE. UU. a los puertos de Irán» está despegando: +391 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1128-01-contexto-bloqueo-naval-eeuu-puertos-iran",
-  "url": "https://youtu.be/8khuSmlmJDE"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴» está despegando: +99 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza",
-  "url": "https://youtu.be/ngW3zJiWgng"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️» está despegando: +312 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea",
-  "url": "https://youtu.be/CYzQ6IqzULM"
- },
- {
   "t": "2026-11-29T01:33:46+00:00",
   "tipo": "alerta",
   "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +96 vistas en la última hora (×11 su media)",
@@ -3517,5 +3367,73 @@
   "tipo": "borrado",
   "texto": "MP4 de «1206-13-identifican-56-genes-depresion-adolescente» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente"
+ },
+ {
+  "t": "2026-12-07T00:44:02+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE. UU. derriba por error su propio caza, Las claves tras el derribo por fuego ami, Un dron ataca un conocido rascacielos en, China intercepta un misil desde el espac, Alerta naranja en Málaga por fuertes llu)"
+ },
+ {
+  "t": "2026-12-07T00:44:06+00:00",
+  "tipo": "programado",
+  "texto": "«Última hora: Ataque en Gaza y ultimátum político en Israel 🔴» subido y programado para el 07/12/2026 a las 01:56",
+  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre",
+  "cuando": "2026-12-07T01:56:02.211435+01:00",
+  "url": "https://youtu.be/jDd4QYDxb3E"
+ },
+ {
+  "t": "2026-12-07T00:44:08+00:00",
+  "tipo": "programado",
+  "texto": "«Reanudan la búsqueda del vuelo MH370 tras doce años ✈️ #Shorts» subido y programado para el 07/12/2026 a las 01:56",
+  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370",
+  "cuando": "2026-12-07T01:56:02.211435+01:00",
+  "url": "https://youtu.be/yf81hfZ2k-A"
+ },
+ {
+  "t": "2026-12-07T00:44:10+00:00",
+  "tipo": "programado",
+  "texto": "«China presenta robots soldado y exoesqueletos militares 🤖 #Shorts» subido y programado para el 07/12/2026 a las 01:56",
+  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto",
+  "cuando": "2026-12-07T01:56:02.211435+01:00",
+  "url": "https://youtu.be/56VXFU33FlY"
+ },
+ {
+  "t": "2026-12-07T00:44:13+00:00",
+  "tipo": "programado",
+  "texto": "«Israel: Eisenkot busca formar gobierno contra reloj 🇮🇱 #Shorts» subido y programado para el 07/12/2026 a las 01:56",
+  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno",
+  "cuando": "2026-12-07T01:56:02.211435+01:00",
+  "url": "https://youtu.be/gL7YxqZPVeg"
+ },
+ {
+  "t": "2026-12-07T00:44:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre"
+ },
+ {
+  "t": "2026-12-07T00:44:17+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370"
+ },
+ {
+  "t": "2026-12-07T00:44:18+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto"
+ },
+ {
+  "t": "2026-12-07T00:44:20+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno"
+ },
+ {
+  "t": "2026-12-07T00:44:28+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

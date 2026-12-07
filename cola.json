@@ -1141,6 +1141,48 @@
    "fecha": "2026-12-06",
    "hora": "22:59",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1207-01-largo-noticias-golfo-persico-israel-fuego-amigo-2026",
+   "fecha": "2026-12-07",
+   "hora": "02:09",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1207-01-largo-eeuu-f16-fuego-amigo-ormuz",
+   "fecha": "2026-12-07",
+   "hora": "02:29",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-01-eeuu-derriba-por-error-su-propio-caza-f16-en-ormuz",
+   "fecha": "2026-12-07",
+   "hora": "01:59",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-01-claves-derribo-f16-eeuu-estrecho-ormuz",
+   "fecha": "2026-12-07",
+   "hora": "02:19",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-01-dron-hutie-impacta-rascacielos-en-riad-arabia-saudi",
+   "fecha": "2026-12-07",
+   "hora": "02:39",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-01-china-intercepta-misil-desde-el-espacio-con-satelite",
+   "fecha": "2026-12-07",
+   "hora": "02:59",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-01-alerta-naranja-malaga-dana-lluvias-granizo",
+   "fecha": "2026-12-07",
+   "hora": "03:19",
+   "ahora": true
   }
  ]
 }

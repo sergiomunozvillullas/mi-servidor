@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-11-22T06:45+00:00",
-  "titulo": "California en alerta por mareas vivas récord 🌊",
-  "slug": "1122-07-california-alerta-inundaciones-mareas-vivas"
- },
- {
-  "t": "2026-11-22T06:47+00:00",
-  "titulo": "La cápsula Dragon regresa con éxito a la Tierra 🚀",
-  "slug": "1122-07-spacex-dragon-regresa-tierra-desde-eei"
- },
- {
-  "t": "2026-11-22T16:20+00:00",
-  "titulo": "Corea del Norte intensifica su programa nuclear y rechaza hablar con EE. UU.",
-  "slug": "1122-17-corea-del-norte-programa-nuclear-trump-kim-jong-un"
- },
- {
-  "t": "2026-11-22T16:22+00:00",
-  "titulo": "Marc Márquez hace historia y conquista su décimo título mundial",
-  "slug": "1122-17-marc-marquez-decimo-titulo-mundial-motogp"
- },
- {
-  "t": "2026-11-22T16:24+00:00",
-  "titulo": "Choque entre el Gobierno y Madrid por las aulas escolares",
-  "slug": "1122-17-choque-gobierno-ayuso-instrucciones-profesorado-madr"
- },
- {
-  "t": "2026-11-22T16:26+00:00",
-  "titulo": "El Teatro Real es coronado de nuevo como la mejor ópera del mundo",
-  "slug": "1122-17-teatro-real-mejor-teatro-opera-mundo-international-o"
- },
- {
-  "t": "2026-11-22T22:10+00:00",
-  "titulo": "Cumbre en China, alerta en Polonia y condena a Birmania 🌍",
-  "slug": "1122-23-resumen-resumen-semana-22-noviembre-2026"
- },
- {
   "t": "2026-11-23T00:55+00:00",
   "titulo": "Ataque con drones hunde un buque ruso en Libia 🚢",
   "slug": "1123-01-buque-ruso-hundido-libia-dron"
@@ -998,5 +963,40 @@
   "t": "2026-12-06T20:44+00:00",
   "titulo": "Pacto en Israel, alianza europea y cae Sito Miñanco 🚨",
   "slug": "1206-21-largo-alianza-extrema-derecha-pacto-israel-feijoo-mi"
+ },
+ {
+  "t": "2026-12-07T00:11+00:00",
+  "titulo": "EE. UU. derriba por error su propio caza F-16 🇺🇸",
+  "slug": "1207-01-eeuu-derriba-por-error-su-propio-caza-f16-en-ormuz"
+ },
+ {
+  "t": "2026-12-07T00:13+00:00",
+  "titulo": "Las claves tras el derribo por fuego amigo en Ormuz ⚠️",
+  "slug": "1207-01-claves-derribo-f16-eeuu-estrecho-ormuz"
+ },
+ {
+  "t": "2026-12-07T00:14+00:00",
+  "titulo": "Un dron ataca un conocido rascacielos en Riad 🇸🇦",
+  "slug": "1207-01-dron-hutie-impacta-rascacielos-en-riad-arabia-saudi"
+ },
+ {
+  "t": "2026-12-07T00:17+00:00",
+  "titulo": "China intercepta un misil desde el espacio 🌌",
+  "slug": "1207-01-china-intercepta-misil-desde-el-espacio-con-satelite"
+ },
+ {
+  "t": "2026-12-07T00:19+00:00",
+  "titulo": "Alerta naranja en Málaga por fuertes lluvias de una DANA 🌧️",
+  "slug": "1207-01-alerta-naranja-malaga-dana-lluvias-granizo"
+ },
+ {
+  "t": "2026-12-07T00:44+00:00",
+  "titulo": "Fuego amigo en Ormuz y nuevo gobierno en Israel 🌍",
+  "slug": "1207-01-largo-noticias-golfo-persico-israel-fuego-amigo-2026"
+ },
+ {
+  "t": "2026-12-07T00:44+00:00",
+  "titulo": "EE.UU. confirma que un F-16 fue derribado por fuego amigo ✈️",
+  "slug": "1207-01-largo-eeuu-f16-fuego-amigo-ormuz"
  }
 ]

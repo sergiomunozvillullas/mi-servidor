@@ -2134,5 +2134,49 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-06T20:44:11+00:00"
+ },
+ {
+  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre",
+  "franja": "fijo",
+  "youtube": "jDd4QYDxb3E",
+  "url": "https://youtu.be/jDd4QYDxb3E",
+  "publicar_local": "2026-12-07T01:56:02.211435+01:00",
+  "subido": "2026-12-07T00:44:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370",
+  "franja": "fijo",
+  "youtube": "yf81hfZ2k-A",
+  "url": "https://youtu.be/yf81hfZ2k-A",
+  "publicar_local": "2026-12-07T01:56:02.211435+01:00",
+  "subido": "2026-12-07T00:44:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto",
+  "franja": "fijo",
+  "youtube": "56VXFU33FlY",
+  "url": "https://youtu.be/56VXFU33FlY",
+  "publicar_local": "2026-12-07T01:56:02.211435+01:00",
+  "subido": "2026-12-07T00:44:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno",
+  "franja": "fijo",
+  "youtube": "gL7YxqZPVeg",
+  "url": "https://youtu.be/gL7YxqZPVeg",
+  "publicar_local": "2026-12-07T01:56:02.211435+01:00",
+  "subido": "2026-12-07T00:44:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

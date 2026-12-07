@@ -2144,7 +2144,8 @@
   "subido": "2026-12-07T00:44:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T08:57:20+00:00"
  },
  {
   "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370",
@@ -2155,7 +2156,8 @@
   "subido": "2026-12-07T00:44:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T08:57:20+00:00"
  },
  {
   "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto",
@@ -2166,7 +2168,8 @@
   "subido": "2026-12-07T00:44:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T08:57:20+00:00"
  },
  {
   "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno",
@@ -2177,6 +2180,7 @@
   "subido": "2026-12-07T00:44:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-07T08:57:20+00:00"
  }
 ]

@@ -1102,45 +1102,9 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1206-17-chuck-schumer-anuncia-retirada-senado-eeuu",
-   "fecha": "2026-12-06",
-   "hora": "18:49",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1206-17-resumen-resumen-semana-condena-myanmar-tension-globa",
    "fecha": "2026-12-06",
    "hora": "20:00"
-  },
-  {
-   "ruta": "largos/1206-21-largo-alianza-extrema-derecha-pacto-israel-feijoo-mi",
-   "fecha": "2026-12-06",
-   "hora": "22:09",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-21-ataques-mortales-en-nigeria-80-muertos",
-   "fecha": "2026-12-06",
-   "hora": "21:59",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-21-detenido-sito-minanco-galicia-cocaina",
-   "fecha": "2026-12-06",
-   "hora": "22:19",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-21-proteina-iguana-frena-virus-dengue",
-   "fecha": "2026-12-06",
-   "hora": "22:39",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1206-21-trump-indulta-billie-holiday-anuel-aa",
-   "fecha": "2026-12-06",
-   "hora": "22:59",
-   "ahora": true
   },
   {
    "ruta": "largos/1207-01-largo-noticias-golfo-persico-israel-fuego-amigo-2026",
@@ -1182,6 +1146,48 @@
    "ruta": "shorts/1207-01-alerta-naranja-malaga-dana-lluvias-granizo",
    "fecha": "2026-12-07",
    "hora": "03:19",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho",
+   "fecha": "2026-12-07",
+   "hora": "10:22",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
+   "fecha": "2026-12-07",
+   "hora": "10:42",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
+   "fecha": "2026-12-07",
+   "hora": "10:12",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
+   "fecha": "2026-12-07",
+   "hora": "10:32",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
+   "fecha": "2026-12-07",
+   "hora": "10:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-09-crisis-onu-sin-sucesor-guterres",
+   "fecha": "2026-12-07",
+   "hora": "11:12",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1207-09-china-exhibe-poder-militar-airshow",
+   "fecha": "2026-12-07",
+   "hora": "11:32",
    "ahora": true
   }
  ]

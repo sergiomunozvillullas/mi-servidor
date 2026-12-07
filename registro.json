@@ -1,78 +1,5 @@
 [
  {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "alerta",
-  "texto": "«Taiwán vota en elecciones locales bajo presión militar china 🗳️» está despegando: +96 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1128-08-taiwan-elecciones-locales-presion-militar-china",
-  "url": "https://youtu.be/d-Fe1c7TpwA"
- },
- {
-  "t": "2026-11-29T01:33:46+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-11-29T13:37:11+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (España vota este 29N con alta participac, Paquistán despliega tropas en Arabia Sau, Las claves del despliegue paquistaní en , Agreden a la periodista Laura de Chiclan, Murcia acude a los tribunales por el buq)"
- },
- {
-  "t": "2026-11-29T13:37:14+00:00",
-  "tipo": "programado",
-  "texto": "«España vota este 29N con alta participación electoral 🗳️» subido y programado para el 29/11/2026 a las 15:02",
-  "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion",
-  "cuando": "2026-11-29T15:02:00+01:00",
-  "url": "https://youtu.be/Ho2-DVc-KGQ"
- },
- {
-  "t": "2026-11-29T13:37:16+00:00",
-  "tipo": "programado",
-  "texto": "«España vota este 29N con alta participación 🗳️ #Shorts» subido y programado para el 29/11/2026 a las 14:52",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
-  "cuando": "2026-11-29T14:52:00+01:00",
-  "url": "https://youtu.be/ZXV-PYkCcJc"
- },
- {
-  "t": "2026-11-29T13:37:18+00:00",
-  "tipo": "programado",
-  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦 #Shorts» subido y programado para el 29/11/2026 a las 15:12",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
-  "cuando": "2026-11-29T15:12:00+01:00",
-  "url": "https://youtu.be/srs6vMCVgfU"
- },
- {
-  "t": "2026-11-29T13:37:20+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️ #Shorts» subido y programado para el 29/11/2026 a las 15:32",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
-  "cuando": "2026-11-29T15:32:00+01:00",
-  "url": "https://youtu.be/rV-A1MKBiLU"
- },
- {
-  "t": "2026-11-29T13:37:22+00:00",
-  "tipo": "programado",
-  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤 #Shorts» subido y programado para el 29/11/2026 a las 15:52",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "cuando": "2026-11-29T15:52:00+01:00",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-11-29T13:37:24+00:00",
-  "tipo": "programado",
-  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢 #Shorts» subido y programado para el 29/11/2026 a las 16:12",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
-  "cuando": "2026-11-29T16:12:00+01:00",
-  "url": "https://youtu.be/76WQQYfDkhk"
- },
- {
-  "t": "2026-11-29T13:37:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion"
- },
- {
   "t": "2026-11-29T13:37:27+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3435,5 +3362,63 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-07T08:57:20+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Los cascos azules se retiran del sur de , ¿Qué implica la marcha de la ONU en Líba, La ultraderecha acaricia el poder en Ale, La ONU, bloqueada sin nuevo Secretario G, China presume de su nuevo arsenal milita)"
+ },
+ {
+  "t": "2026-12-07T08:57:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre",
+  "url": "https://youtu.be/jDd4QYDxb3E"
+ },
+ {
+  "t": "2026-12-07T08:57:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370",
+  "url": "https://youtu.be/yf81hfZ2k-A"
+ },
+ {
+  "t": "2026-12-07T08:57:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto",
+  "url": "https://youtu.be/56VXFU33FlY"
+ },
+ {
+  "t": "2026-12-07T08:57:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno",
+  "url": "https://youtu.be/gL7YxqZPVeg"
+ },
+ {
+  "t": "2026-12-07T08:57:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre"
+ },
+ {
+  "t": "2026-12-07T08:57:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-17-reanudan-busqueda-vuelo-mh370» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370"
+ },
+ {
+  "t": "2026-12-07T08:57:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-17-china-presenta-soldados-robot-y-exoesqueleto» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto"
+ },
+ {
+  "t": "2026-12-07T08:57:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1206-17-israel-eisenkot-horas-clave-formar-gobierno» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno"
  }
 ]

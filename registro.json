@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-11-29T13:37:27+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n"
- },
- {
-  "t": "2026-11-29T13:37:27+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi"
- },
- {
-  "t": "2026-11-29T13:37:28+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi"
- },
- {
-  "t": "2026-11-29T13:37:29+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania"
- },
- {
-  "t": "2026-11-29T13:37:29+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Marc Márquez anuncia su retirada de MotoGP 🏁» está despegando: +68 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1127-14-marc-marquez-retirada-motogp",
-  "url": "https://youtu.be/exmi6VWeqkw"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +179 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
-  "url": "https://youtu.be/WAdHalncUr0"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Canadá avala la prohibición de símbolos religiosos a empleados público» está despegando: +41 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos",
-  "url": "https://youtu.be/zjwzEggIUDU"
- },
- {
-  "t": "2026-11-29T13:37:30+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia pone en servicio el submarino nuclear Perm con misiles hipersóni» está despegando: +286 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1128-01-rusia-pone-en-servicio-submarino-nuclear-perm",
-  "url": "https://youtu.be/Zt0qrEyrK6s"
- },
- {
   "t": "2026-11-29T13:37:30+00:00",
   "tipo": "alerta",
   "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +229 vistas en la última hora (×12 su media)",
@@ -3420,5 +3362,11 @@
   "tipo": "borrado",
   "texto": "MP4 de «1206-17-israel-eisenkot-horas-clave-formar-gobierno» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno"
+ },
+ {
+  "t": "2026-12-07T12:22:26+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Zelenski advierte de que Rusia quiere de, Roberta Metsola busca un histórico terce, Bruselas facilitará las fusiones para cr, Wall Street inicia la negociación de acc)"
  }
 ]

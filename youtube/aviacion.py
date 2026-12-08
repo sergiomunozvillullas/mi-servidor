@@ -72,10 +72,13 @@ ni marcas) y un «rotulo» corto en MAYÚSCULAS (2-5 palabras: fecha, lugar, cif
 Responde SOLO con JSON:
 {{"slug": "minusculas-con-guiones", "titulo": "≤70 caracteres, gancho con 1 emoji como mucho",
   "descripcion": "3-4 frases con los hechos", "hashtags": ["#aviacion", "..."], "miniatura": "2-4 PALABRAS con *una* resaltada",
-  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "..."}}]}}"""
+  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "...", "destello": false}}]}}"""
 
-CORTO = ("Short vertical de 30-50 segundos (70-120 palabras, 6-9 escenas): el dato o el momento más impactante, "
-         "con una pregunta o giro final que enganche.")
+CORTO = ("Short vertical de 40-60 segundos (110-150 palabras, 8-11 escenas) contado como MINI HISTORIA, no como dato suelto: "
+         "1) GANCHO en la 1.ª frase (pregunta o hecho que sorprende: «¿Sabías que…?», «Este avión…»); "
+         "2) la historia en orden: quiénes (tripulación, pasajeros), dónde y el momento en que todo cambia, con tensión; "
+         "3) GIRO o revelación (la causa, el detalle que nadie esperaba), marcada con \"destello\": true en esa escena; "
+         "4) cierre que vuelve a la historia y deja una pregunta. Todo sacado del artículo, nada inventado.")
 LARGO = ("Vídeo largo horizontal de 3 a 5 minutos (450-750 palabras, 18-30 escenas): "
          "{guia}")
 GUIA = {"accidente": "contexto del vuelo, qué pasó minuto a minuto, causa según la investigación, víctimas y "
@@ -97,6 +100,8 @@ def montar(v, tipo, formato, titulo_wiki):
         if e.get("rotulo"):
             clip["rotulo"] = N.recortar(e["rotulo"])
             clip["rotulo_color"] = "0xd97706"  # ámbar de cabina
+        if e.get("destello"):
+            clip["destello"] = True
         if i in (0, len(v["escenas"]) - 1):
             clip["fundido"] = True
         escenas.append({"texto": e["texto"], "clip": clip})

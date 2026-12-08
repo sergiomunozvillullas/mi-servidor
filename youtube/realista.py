@@ -19,6 +19,7 @@ Guion en palitos/<slug>/guion_real.json:
 - foto: zoom lento tipo documental (in / out), centrado en «foco» (x, y de 0 a 1).
 - video: se corta desde «desde» (segundos) el trozo que dure la frase (× velocidad: 2 = rápido, 0.6 = cámara lenta).
 - «fundido»: true en un plano = entra desde negro (en 2-4 momentos clave, no en todos).
+- «destello»: true = entra con un flash blanco (1-2 por vídeo: el giro o la revelación).
 Los archivos se descargan una vez a palitos/<slug>/clips/. Solo material con licencia libre (y créditos en la descripción).
 """
 import argparse
@@ -65,6 +66,8 @@ ACABADO = cine.color()  # por defecto, color de película como los vídeos de re
 
 def fundido(clip):
     """«fundido»: true → el plano entra desde negro (como en los vídeos de cine); úsalo en 2-4 cambios clave."""
+    if clip.get("destello"):  # flash blanco en el giro o la revelación (como los Shorts que enganchan)
+        return ",fade=in:st=0:d=0.18:color=white"
     return ",fade=in:st=0:d=0.4" if clip.get("fundido") else ""
 
 

@@ -162,8 +162,11 @@ TAREA:
    atentado grave, muerte de un líder mundial, decisión histórica…). Como mucho {max_extra}. Para esas, añade un 2.º vídeo
    de contexto: qué significa, por qué importa o qué puede pasar ahora (sin especular: solo lo que dicen los medios).
 3. Escribe cada guion SOLO con datos de los titulares dados. Nada inventado: si no sabes una cifra, no la pongas.
-   Tono serio y neutral, frases cortas para leer en voz alta (números en letra si son pequeños). 5-7 escenas, 30-45 s.
-   Empieza con un gancho fuerte (lo más impactante primero). Termina con «Esto es El Mundo en 4 Horas».
+   Tono serio y neutral, frases cortas para leer en voz alta (números en letra si son pequeños). 7-10 escenas, 40-55 s.
+   ESTRUCTURA (que no sea solo el dato y corte): 1) GANCHO en la 1.ª frase (pregunta o hecho que sorprende);
+   2) MINI HISTORIA: cuéntalo como un relato (dónde, quién, qué momento clave, qué pasó después), solo con lo de los
+   titulares; 3) POR QUÉ IMPORTA o qué viene ahora (según los medios); 4) CIERRE con una pregunta al espectador y
+   «Esto es El Mundo en 4 Horas». Marca "destello": true en la escena del dato más fuerte (solo una).
 4. Para cada escena da una búsqueda EN INGLÉS de 1-3 palabras para encontrar vídeo de stock REAL y genérico que ilustre
    la frase (p. ej. «parliament», «missiles night», «flood rescue», «stock market», «hospital», «protest crowd»,
    «world map», «oil tanker»). Nunca nombres de personas ni marcas. Y un «rotulo» corto en MAYÚSCULAS (2-5 palabras).
@@ -172,7 +175,7 @@ Responde SOLO con JSON:
 {{"videos": [{{"noticia": <número de la lista>, "muy_importante": false, "tipo": "noticia" | "contexto",
   "slug": "minusculas-con-guiones-max-60", "titulo": "≤70 caracteres, claro, 1 emoji como mucho",
   "descripcion": "2-3 frases con los hechos", "hashtags": ["#noticias", "..."], "miniatura": "2-4 PALABRAS con *una* resaltada",
-  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "..."}}]}}]}}"""
+  "escenas": [{{"texto": "...", "busqueda": "...", "rotulo": "...", "destello": false}}]}}]}}"""
 
 
 def armar_prompt(grupos, hechas, n=4, max_extra=1):
@@ -248,6 +251,8 @@ def montar(v, grupo, carpeta_palitos, formato="vertical", titulo_cine=None):
             clip["rotulo_color"] = "0xc8102e"  # rojo informativo
         if i in (0, len(v["escenas"]) - 1):
             clip["fundido"] = True
+        if e.get("destello"):
+            clip["destello"] = True
         escenas.append({"texto": e["texto"], "clip": clip})
     if not escenas:  # sin ningún clip real: no se puede grabar, mejor saltarla que romper la tanda
         return None

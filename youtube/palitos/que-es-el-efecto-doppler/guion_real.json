@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Doppler",
+ "escenas": [
+  {
+   "texto": "¿Por qué una sirena *cambia de sonido* al pasar a tu lado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26834/26834-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Se llama *efecto Doppler*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14089/14089-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al acercarse, las ondas del sonido se *comprimen* delante. El tono suena *más agudo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26833/26833-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Al alejarse, se *estiran*. El tono suena *más grave*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6778/6778-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo describió *Christian Doppler* en 1842.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1622/1622-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Con la luz, los astrónomos lo usan para saber *cómo se mueven las galaxias*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Petricor",
+ "escenas": [
+  {
+   "texto": "¿Por qué la lluvia *huele tan bien*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ese olor se llama *petricor*. Lo bautizaron en 1964.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21144/21144-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Viene de *aceites de plantas* que se acumulan en la tierra seca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2209/2209-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y de la *geosmina*, una sustancia que producen bacterias del suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2716/2716-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al caer, las gotas sueltan *burbujitas* que llevan el olor al aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28096/28096-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tu nariz la detecta *en cantidades minúsculas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -817,7 +817,13 @@
         b.disabled = false; caja.scrollTop = caja.scrollHeight;
       });
   }
-  (function () { var f = $("of-preg-f"); if (f) f.addEventListener("submit", preguntar); })();
+  (function () {
+    var f = $("of-preg-f"), listo = 0; if (!f) return;
+    f.addEventListener("submit", preguntar);
+    $("of-preg").addEventListener("focus", function () {  // prepara los datos mientras escribes
+      if (Date.now() - listo > 150e3) { listo = Date.now(); fetch("/youtube/api/preparar_chat", { credentials: "same-origin" }); }
+    });
+  })();
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
   var PRODUCTOR = ["03:04"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
   function chatEquipo() {

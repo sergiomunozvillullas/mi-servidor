@@ -466,24 +466,31 @@ def _modelos_gemini(clave):
 def _contexto_chat():
     """Lo que la IA necesita saber para contestar: conversación del equipo y últimas ejecuciones de GitHub."""
     partes = ["CONVERSACIÓN DEL EQUIPO (más reciente al final):"]
-    for m in _equipo():
+    for m in _cacheado("equipo_chat", 120, _equipo):
         partes.append(f"- {m.get('t', '')[:16]} {m.get('de')}→{m.get('para')}{' [IMPORTANTE]' if m.get('importante') else ''}: {m.get('texto', '')[:300]}")
     partes.append("\nÚLTIMAS EJECUCIONES EN GITHUB (hora UTC):")
-    for flujo, nombre in FLUJOS.items():
+
+    def ejecuciones(flujo, nombre):  # las 3 consultas a GitHub van a la vez (antes, una detrás de otra)
         try:
-            runs = vc._gh("GET", f"/actions/workflows/{flujo}/runs?per_page=4", timeout=20).json().get("workflow_runs", [])
+            runs = vc._gh("GET", f"/actions/workflows/{flujo}/runs?per_page=4", timeout=15).json().get("workflow_runs", [])
         except Exception:
-            runs = []
+            return [f"- {nombre}: no pude leerlo ahora"]
+        lineas = []
         for r in runs:
             linea = f"- {nombre}: {r.get('created_at', '')[:16]} {r.get('status')} {r.get('conclusion') or ''}"
-            if r.get("conclusion") == "failure":
+            if r.get("conclusion") == "failure" and r is runs[0]:  # el detalle solo del último fallo (es lo que importa)
                 try:
-                    jobs = vc._gh("GET", f"/actions/runs/{r['id']}/jobs", timeout=20).json().get("jobs", [])
-                    malos = [s["name"] for j in jobs for s in j.get("steps", []) if s.get("conclusion") == "failure"]
+                    jobs = vc._gh("GET", f"/actions/runs/{r['id']}/jobs", timeout=15).json().get("jobs", [])
+                    malos = [x["name"] for j in jobs for x in j.get("steps", []) if x.get("conclusion") == "failure"]
                     linea += f" (falló el paso: {', '.join(malos)[:150]})"
                 except Exception:
                     pass
-            partes.append(linea)
+            lineas.append(linea)
+        return lineas
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        for lineas in ex.map(lambda fn: ejecuciones(*fn), FLUJOS.items()):
+            partes += lineas
     return "\n".join(partes)
 
 
@@ -507,17 +514,33 @@ def api_preguntar():
               f"(una ejecución posterior salió bien), dilo claramente.\n\n"
               + "".join(f"{'Dueño' if h.get('de') == 'yo' else 'Asistente'}: {str(h.get('texto', ''))[:400]}\n" for h in hist)
               + f"Dueño: {pregunta}\nAsistente:")
-    cuerpo = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.3}}
+    # sin «pensar» y respuesta corta: contesta en 1-3 s en vez de 10-20
+    cuerpo = {"contents": [{"parts": [{"text": prompt}]}],
+              "generationConfig": {"temperature": 0.3, "maxOutputTokens": 350, "thinkingConfig": {"thinkingBudget": 0}}}
     for m in _modelos_gemini(clave):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", json=cuerpo,
                               headers={"x-goog-api-key": clave}, timeout=60)
             if r.ok:
                 return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
+            if r.status_code == 400 and "thinking" in r.text.lower():  # modelo que no admite apagar el «pensar»
+                cuerpo["generationConfig"].pop("thinkingConfig", None)
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", json=cuerpo,
+                                  headers={"x-goog-api-key": clave}, timeout=60)
+                if r.ok:
+                    return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
         except Exception:
             continue
     return jsonify({"respuesta": "La IA gratis no responde ahora mismo. Prueba en un rato."})
 
 
 def _cache_contexto():
-    return _cacheado("contexto_chat", 90, _contexto_chat)
+    return _cacheado("contexto_chat", 180, _contexto_chat)
+
+
+@bp.route("/youtube/api/preparar_chat")
+@comun.requiere_login
+def api_preparar_chat():
+    """La web lo llama al escribir en la caja: los datos ya están listos cuando le das a «Preguntar»."""
+    threading.Thread(target=lambda: (_cache_contexto(), _modelos_gemini(os.environ.get("GOOGLE_AI_KEY", ""))), daemon=True).start()
+    return jsonify({"ok": True})

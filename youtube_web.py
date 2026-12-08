@@ -437,3 +437,87 @@ incluidos los requisitos de uso limitado. La herramienta usa también los
 <p>En cualquier momento desde <a href="https://myaccount.google.com/permissions" target=_blank>myaccount.google.com/permissions</a>.</p>
 <h2>Contacto</h2>
 <p>A través del canal de YouTube Universo Curioso ES.</p>""")
+
+
+# ------------------------------------------------------------------ mini chat de la oficina (IA gratis de Google)
+_modelos_ia = {"t": 0, "lista": []}
+FLUJOS = {"youtube.yml": "Subidas (canal 1)", "noticias.yml": "Noticias (canal 2)", "aviacion.yml": "Caja Negra (canal 3)"}
+
+
+def _modelos_gemini(clave):
+    if time.time() - _modelos_ia["t"] < 6 * 3600 and _modelos_ia["lista"]:
+        return _modelos_ia["lista"]
+    try:
+        ms = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", timeout=20,
+                          headers={"x-goog-api-key": clave}).json().get("models", [])
+        malos = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview", "thinking", "robotics", "learnlm", "gemma")
+        nombres = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+        buenos = [n for n in nombres if n.startswith("gemini") and not any(x in n for x in malos)]
+
+        def nota(n):
+            v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+            return (0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2, -(float(v.group(1)) if v else 0))
+        _modelos_ia.update(t=time.time(), lista=sorted(buenos, key=nota)[:3])
+    except Exception:
+        pass
+    return _modelos_ia["lista"] or ["gemini-2.5-flash"]
+
+
+def _contexto_chat():
+    """Lo que la IA necesita saber para contestar: conversación del equipo y últimas ejecuciones de GitHub."""
+    partes = ["CONVERSACIÓN DEL EQUIPO (más reciente al final):"]
+    for m in _equipo():
+        partes.append(f"- {m.get('t', '')[:16]} {m.get('de')}→{m.get('para')}{' [IMPORTANTE]' if m.get('importante') else ''}: {m.get('texto', '')[:300]}")
+    partes.append("\nÚLTIMAS EJECUCIONES EN GITHUB (hora UTC):")
+    for flujo, nombre in FLUJOS.items():
+        try:
+            runs = vc._gh("GET", f"/actions/workflows/{flujo}/runs?per_page=4", timeout=20).json().get("workflow_runs", [])
+        except Exception:
+            runs = []
+        for r in runs:
+            linea = f"- {nombre}: {r.get('created_at', '')[:16]} {r.get('status')} {r.get('conclusion') or ''}"
+            if r.get("conclusion") == "failure":
+                try:
+                    jobs = vc._gh("GET", f"/actions/runs/{r['id']}/jobs", timeout=20).json().get("jobs", [])
+                    malos = [s["name"] for j in jobs for s in j.get("steps", []) if s.get("conclusion") == "failure"]
+                    linea += f" (falló el paso: {', '.join(malos)[:150]})"
+                except Exception:
+                    pass
+            partes.append(linea)
+    return "\n".join(partes)
+
+
+@bp.route("/youtube/api/preguntar", methods=["POST"])
+@comun.requiere_login
+def api_preguntar():
+    datos = request.get_json(silent=True) or {}
+    pregunta = (datos.get("pregunta") or "").strip()[:500]
+    if not pregunta:
+        return jsonify({"respuesta": "Escribe una pregunta."})
+    clave = os.environ.get("GOOGLE_AI_KEY", "")
+    if not clave:
+        return jsonify({"respuesta": "Falta la IA gratis (GOOGLE_AI_KEY en Render)."})
+    hist = [h for h in (datos.get("historial") or [])[-6:] if isinstance(h, dict)]
+    ahora = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y %H:%M")
+    prompt = (f"Eres el asistente de la oficina de 3 canales de YouTube automáticos del dueño (no es programador). "
+              f"Canales: 1 «Universo Curioso ES», 2 «El Mundo en 4 Horas» (noticias cada 4 h), 3 «Caja Negra» (aviación, "
+              f"tandas 08:17 y 15:17 hora de Madrid). Ahora en Madrid: {ahora} (GitHub da horas UTC: Madrid = UTC+1 en invierno, UTC+2 en verano).\n\n"
+              f"{_cache_contexto()}\n\nResponde en español, muy corto (2-4 frases simples, sin tecnicismos), SOLO con lo que dicen "
+              f"estos datos; si no se puede saber, dilo y sugiere preguntárselo a Claude. Si un aviso ya se ha resuelto "
+              f"(una ejecución posterior salió bien), dilo claramente.\n\n"
+              + "".join(f"{'Dueño' if h.get('de') == 'yo' else 'Asistente'}: {str(h.get('texto', ''))[:400]}\n" for h in hist)
+              + f"Dueño: {pregunta}\nAsistente:")
+    cuerpo = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.3}}
+    for m in _modelos_gemini(clave):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", json=cuerpo,
+                              headers={"x-goog-api-key": clave}, timeout=60)
+            if r.ok:
+                return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
+        except Exception:
+            continue
+    return jsonify({"respuesta": "La IA gratis no responde ahora mismo. Prueba en un rato."})
+
+
+def _cache_contexto():
+    return _cacheado("contexto_chat", 90, _contexto_chat)

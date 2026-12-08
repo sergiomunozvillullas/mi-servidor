@@ -292,5 +292,33 @@
   "formato": "vertical",
   "slug": "cn-vuelo-3142-lapa",
   "titulo": "La ALARMA que sonó 52 SEGUNDOS sin ser escuchada ✈️"
+ },
+ {
+  "t": "2026-12-08T14:24+00:00",
+  "tema": "Vuelo 3054 de TAM",
+  "formato": "vertical",
+  "slug": "cn-vuelo-3054-tam",
+  "titulo": "El trágico desastre del vuelo 3054 de TAM ✈️"
+ },
+ {
+  "t": "2026-12-08T14:30+00:00",
+  "tema": "North American X-15",
+  "formato": "vertical",
+  "slug": "cn-x-15-avion-cohete-espacio",
+  "titulo": "El avión cohete que tocó el espacio 🚀"
+ },
+ {
+  "t": "2026-12-08T14:36+00:00",
+  "tema": "Vuelo 1907 de Gol Transportes Aéreos",
+  "formato": "vertical",
+  "slug": "cn-choque-gol-1907-brasil",
+  "titulo": "El choque aéreo que paralizó a Brasil ✈️"
+ },
+ {
+  "t": "2026-12-08T14:55+00:00",
+  "tema": "Vuelo 236 de Air Transat",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-236-air-transat-planeo-azores",
+  "titulo": "¡El MAYOR planeo de la historia! Vuelo 236 de Air Transat ✈️"
  }
 ]

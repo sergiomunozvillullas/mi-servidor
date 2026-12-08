@@ -212,6 +212,26 @@
    "ruta": "shorts/cn-vuelo-3142-lapa",
    "fecha": "2026-12-08",
    "hora": "17:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-3054-tam",
+   "fecha": "2026-12-08",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-x-15-avion-cohete-espacio",
+   "fecha": "2026-12-08",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-choque-gol-1907-brasil",
+   "fecha": "2026-12-08",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
+   "fecha": "2026-12-08",
+   "hora": "20:30"
   }
  ]
 }

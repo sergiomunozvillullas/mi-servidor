@@ -356,7 +356,8 @@
   "subido": "2026-12-08T07:44:33+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T14:55:42+00:00"
  },
  {
   "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
@@ -367,7 +368,8 @@
   "subido": "2026-12-08T07:44:33+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T14:55:42+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-3142-lapa",
@@ -376,6 +378,51 @@
   "url": "https://youtu.be/_UzXTfjafJk",
   "publicar_local": "2026-12-08T17:30:00+01:00",
   "subido": "2026-12-08T07:44:33+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-08T14:55:42+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-3054-tam",
+  "franja": "fijo",
+  "youtube": "RoX_DJcYGc0",
+  "url": "https://youtu.be/RoX_DJcYGc0",
+  "publicar_local": "2026-12-08T19:30:00+01:00",
+  "subido": "2026-12-08T14:55:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-x-15-avion-cohete-espacio",
+  "franja": "fijo",
+  "youtube": "ZS9poV6wCW8",
+  "url": "https://youtu.be/ZS9poV6wCW8",
+  "publicar_local": "2026-12-08T21:00:00+01:00",
+  "subido": "2026-12-08T14:55:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-choque-gol-1907-brasil",
+  "franja": "fijo",
+  "youtube": "hXxre3c7yWQ",
+  "url": "https://youtu.be/hXxre3c7yWQ",
+  "publicar_local": "2026-12-08T22:30:00+01:00",
+  "subido": "2026-12-08T14:55:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
+  "franja": "fijo",
+  "youtube": "JNLs4MMqqzQ",
+  "url": "https://youtu.be/JNLs4MMqqzQ",
+  "publicar_local": "2026-12-08T20:30:00+01:00",
+  "subido": "2026-12-08T14:55:42+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

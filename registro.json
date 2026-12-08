@@ -1063,5 +1063,94 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-lockheed-f117-nighthawk-secreto» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto"
+ },
+ {
+  "t": "2026-12-08T14:55:46+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico desastre del vuelo 3054 de TAM ✈️ #Shorts» subido y programado para el 08/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-3054-tam",
+  "cuando": "2026-12-08T19:30:00+01:00",
+  "url": "https://youtu.be/RoX_DJcYGc0"
+ },
+ {
+  "t": "2026-12-08T14:55:48+00:00",
+  "tipo": "programado",
+  "texto": "«El avión cohete que tocó el espacio 🚀 #Shorts» subido y programado para el 08/12/2026 a las 21:00",
+  "ruta": "shorts/cn-x-15-avion-cohete-espacio",
+  "cuando": "2026-12-08T21:00:00+01:00",
+  "url": "https://youtu.be/ZS9poV6wCW8"
+ },
+ {
+  "t": "2026-12-08T14:55:50+00:00",
+  "tipo": "programado",
+  "texto": "«El choque aéreo que paralizó a Brasil ✈️ #Shorts» subido y programado para el 08/12/2026 a las 22:30",
+  "ruta": "shorts/cn-choque-gol-1907-brasil",
+  "cuando": "2026-12-08T22:30:00+01:00",
+  "url": "https://youtu.be/hXxre3c7yWQ"
+ },
+ {
+  "t": "2026-12-08T14:55:52+00:00",
+  "tipo": "programado",
+  "texto": "«¡El MAYOR planeo de la historia! Vuelo 236 de Air Transat ✈️» subido y programado para el 08/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
+  "cuando": "2026-12-08T20:30:00+01:00",
+  "url": "https://youtu.be/JNLs4MMqqzQ"
+ },
+ {
+  "t": "2026-12-08T14:55:53+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
+  "url": "https://youtu.be/YQ0OLO_YYsA"
+ },
+ {
+  "t": "2026-12-08T14:55:53+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
+  "url": "https://youtu.be/BH16eQGTMvY"
+ },
+ {
+  "t": "2026-12-08T14:55:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-3054-tam"
+ },
+ {
+  "t": "2026-12-08T14:55:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-x-15-avion-cohete-espacio"
+ },
+ {
+  "t": "2026-12-08T14:55:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-choque-gol-1907-brasil"
+ },
+ {
+  "t": "2026-12-08T14:55:55+00:00",
+  "tipo": "alerta",
+  "texto": "«LaMia 2933: La tragedia del Chapecoense ✈️» está despegando: +310 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
+  "url": "https://youtu.be/YQ0OLO_YYsA"
+ },
+ {
+  "t": "2026-12-08T14:55:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-2933-lamia-chapecoense» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense"
+ },
+ {
+  "t": "2026-12-08T14:55:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-bell-x1-barrera-del-sonido» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-bell-x1-barrera-del-sonido"
+ },
+ {
+  "t": "2026-12-08T14:55:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-3142-lapa» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-3142-lapa"
  }
 ]

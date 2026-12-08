@@ -3505,5 +3505,68 @@
   "tipo": "borrado",
   "texto": "MP4 de «1207-21-ue-prohibira-opiaceos-sinteticos-mortales» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
+ },
+ {
+  "t": "2026-12-08T04:10:27+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión política en Israel y giro inédito en Alemania 🌍» subido y programado para el 08/12/2026 a las 05:22",
+  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026",
+  "cuando": "2026-12-08T05:22:22.587608+01:00",
+  "url": "https://youtu.be/YFxJnUVQZS4"
+ },
+ {
+  "t": "2026-12-08T04:10:30+00:00",
+  "tipo": "programado",
+  "texto": "«Aparece con vida el piloto que lanzó octavillas sobre Cuba ✈️ #Shorts» subido y programado para el 08/12/2026 a las 05:22",
+  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
+  "cuando": "2026-12-08T05:22:22.587608+01:00",
+  "url": "https://youtu.be/6hpzAZEkGk0"
+ },
+ {
+  "t": "2026-12-08T04:10:33+00:00",
+  "tipo": "programado",
+  "texto": "«La NASA revela las primeras imágenes del telescopio Roman 🌌 #Shorts» subido y programado para el 08/12/2026 a las 05:22",
+  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
+  "cuando": "2026-12-08T05:22:22.587608+01:00",
+  "url": "https://youtu.be/pIOcHZARomc"
+ },
+ {
+  "t": "2026-12-08T04:10:35+00:00",
+  "tipo": "programado",
+  "texto": "«Escándalo por el pacto secreto de Nvidia con China 💻 #Shorts» subido y programado para el 08/12/2026 a las 05:22",
+  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
+  "cuando": "2026-12-08T05:22:22.587608+01:00",
+  "url": "https://youtu.be/zbZEaCjlL0I"
+ },
+ {
+  "t": "2026-12-08T04:10:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026"
+ },
+ {
+  "t": "2026-12-08T04:10:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida"
+ },
+ {
+  "t": "2026-12-08T04:10:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman"
+ },
+ {
+  "t": "2026-12-08T04:10:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china"
+ },
+ {
+  "t": "2026-12-08T04:10:42+00:00",
+  "tipo": "alerta",
+  "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧» está despegando: +46 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
+  "url": "https://youtu.be/87OkmoHkHG8"
  }
 ]

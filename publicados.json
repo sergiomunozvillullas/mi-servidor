@@ -2374,5 +2374,49 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-08T00:40:04+00:00"
+ },
+ {
+  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "YFxJnUVQZS4",
+  "url": "https://youtu.be/YFxJnUVQZS4",
+  "publicar_local": "2026-12-08T05:22:22.587608+01:00",
+  "subido": "2026-12-08T04:10:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
+  "franja": "fijo",
+  "youtube": "6hpzAZEkGk0",
+  "url": "https://youtu.be/6hpzAZEkGk0",
+  "publicar_local": "2026-12-08T05:22:22.587608+01:00",
+  "subido": "2026-12-08T04:10:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
+  "franja": "fijo",
+  "youtube": "pIOcHZARomc",
+  "url": "https://youtu.be/pIOcHZARomc",
+  "publicar_local": "2026-12-08T05:22:22.587608+01:00",
+  "subido": "2026-12-08T04:10:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
+  "franja": "fijo",
+  "youtube": "zbZEaCjlL0I",
+  "url": "https://youtu.be/zbZEaCjlL0I",
+  "publicar_local": "2026-12-08T05:22:22.587608+01:00",
+  "subido": "2026-12-08T04:10:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

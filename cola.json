@@ -1257,12 +1257,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1208-09-ciberataque-obliga-a-eeuu-a-desconectar-su-sistema-d",
-   "fecha": "2026-12-08",
-   "hora": "11:47",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h",
    "fecha": "2026-12-08",
    "hora": "14:21",
@@ -1332,6 +1326,30 @@
    "ruta": "shorts/1208-18-china-tecnologia-antisubmarina-dron-sigiloso",
    "fecha": "2026-12-08",
    "hora": "20:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
+   "fecha": "2026-12-08",
+   "hora": "21:57",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v",
+   "fecha": "2026-12-08",
+   "hora": "22:17",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante",
+   "fecha": "2026-12-08",
+   "hora": "22:37",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city",
+   "fecha": "2026-12-08",
+   "hora": "22:57",
    "ahora": true
   }
  ]

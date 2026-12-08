@@ -1,81 +1,5 @@
 [
  {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué es crucial la crisis en Ormuz 🌍» está despegando: +74 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
-  "url": "https://youtu.be/IVj9pz303QU"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Más de 6.000 muertos por ébola en el Congo ⚠️» está despegando: +44 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
-  "url": "https://youtu.be/_2mvLfqiKcg"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Suiza vota relajar la venta de armas 🇨🇭» está despegando: +83 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
-  "url": "https://youtu.be/59ikRV-gWXY"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Soldados salvadoreños patrullan Haití 🪖» está despegando: +560 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
-  "url": "https://youtu.be/G-deOMDRt50"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania lanza un ataque masivo con más de mil drones contra Rusia 🛸» está despegando: +349 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
-  "url": "https://youtu.be/oYXOvEW-XT0"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«La cumbre del clima COP31 termina en rotundo fracaso sin acuerdo 🌍» está despegando: +31 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
-  "url": "https://youtu.be/o_nJx-cGoxg"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1130-00-resumen-resumen-semana-29-noviembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026"
- },
- {
-  "t": "2026-11-30T21:39:28+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Duterte se declara no culpable en La Hay, Las claves del juicio a Rodrigo Duterte, Hackers usan IA para vulnerar pensiones , Detienen a exgeneral sirio acusado de at, Cae en Colombia el fugado por el mortal )"
- },
- {
-  "t": "2026-11-30T21:39:32+00:00",
-  "tipo": "programado",
-  "texto": "«Dimisión de Sánchez, juicio a Duterte y fuerza de paz en Gaza 📰» subido y programado para el 30/11/2026 a las 23:04",
-  "ruta": "largos/1130-22-largo-resumen-noticias-30-noviembre-2026",
-  "cuando": "2026-11-30T23:04:00+01:00",
-  "url": "https://youtu.be/igMpZk-waAE"
- },
- {
-  "t": "2026-11-30T21:39:34+00:00",
-  "tipo": "programado",
-  "texto": "«Duterte se declara no culpable en La Haya ⚖️ #Shorts» subido y programado para el 30/11/2026 a las 22:54",
-  "ruta": "shorts/1130-22-duterte-se-declara-no-culpable-en-la-haya",
-  "cuando": "2026-11-30T22:54:00+01:00",
-  "url": "https://youtu.be/--kgU5eRzrI"
- },
- {
   "t": "2026-11-30T21:39:36+00:00",
   "tipo": "programado",
   "texto": "«Las claves del juicio a Rodrigo Duterte #Shorts» subido y programado para el 30/11/2026 a las 23:14",
@@ -3434,5 +3358,255 @@
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
   "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d"
+ },
+ {
+  "t": "2026-12-08T20:42:02+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (🇬🇧 Reino Unido enviará más misiles de la, 🇧🇷 Evacúan la Cancillería de Brasil por , 📈 Los bancos centrales vuelven a subir l, 🖤 Muere a los 69 años Frank Miller, leye)"
+ },
+ {
+  "t": "2026-12-08T20:42:06+00:00",
+  "tipo": "programado",
+  "texto": "«Temporal trágico en Gaza y veto digital en Reino Unido 🌍» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/leOwzkY3mi8"
+ },
+ {
+  "t": "2026-12-08T20:42:09+00:00",
+  "tipo": "programado",
+  "texto": "«Gaza sufre un temporal mortal y Barcelona promueve el voto extranjero» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/RUCwUt95JYI"
+ },
+ {
+  "t": "2026-12-08T20:42:12+00:00",
+  "tipo": "programado",
+  "texto": "«El frío y las lluvias causan trece muertos en Gaza 🌧️ #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/pNvjK7fjXkw"
+ },
+ {
+  "t": "2026-12-08T20:42:15+00:00",
+  "tipo": "programado",
+  "texto": "«Por qué el temporal es tan devastador en Gaza #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/lzY-0HTg94A"
+ },
+ {
+  "t": "2026-12-08T20:42:18+00:00",
+  "tipo": "programado",
+  "texto": "«El precio de los billetes de avión subirá en 2027 ✈️ #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/0tQk-McWYfU"
+ },
+ {
+  "t": "2026-12-08T20:42:21+00:00",
+  "tipo": "programado",
+  "texto": "«Siria cumple dos años sin Asad entre hambre y tensión 🏛️ #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/blyxzbZ9jvQ"
+ },
+ {
+  "t": "2026-12-08T20:42:24+00:00",
+  "tipo": "programado",
+  "texto": "«Nature elige a las diez figuras de la ciencia en 2026 🧪 #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/XzLu_UcGAN4"
+ },
+ {
+  "t": "2026-12-08T20:42:28+00:00",
+  "tipo": "programado",
+  "texto": "«Giro histórico en Alemania: la ultraderecha asume su primer Gobierno #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/jGwcRAf3XX0"
+ },
+ {
+  "t": "2026-12-08T20:42:32+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del inédito Gobierno de la ultraderecha en Alemania #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/KlKC7wxh9h8"
+ },
+ {
+  "t": "2026-12-08T20:42:35+00:00",
+  "tipo": "programado",
+  "texto": "«Ocasio-Cortez optará al Senado en 2028 y descarta la Casa Blanca #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/QMCS3UzRtx4"
+ },
+ {
+  "t": "2026-12-08T20:42:38+00:00",
+  "tipo": "programado",
+  "texto": "«Una asesina se fuga de una cárcel belga vestida como su hija #Shorts» subido y programado para el 08/12/2026 a las 21:54",
+  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
+  "cuando": "2026-12-08T21:54:02.529932+01:00",
+  "url": "https://youtu.be/Kh-cLseElYQ"
+ },
+ {
+  "t": "2026-12-08T20:42:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026",
+  "url": "https://youtu.be/LnsORDi-SiQ"
+ },
+ {
+  "t": "2026-12-08T20:42:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu",
+  "url": "https://youtu.be/eIhJBpTmqIc"
+ },
+ {
+  "t": "2026-12-08T20:42:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal",
+  "url": "https://youtu.be/wxdoxFjCxME"
+ },
+ {
+  "t": "2026-12-08T20:42:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
+  "url": "https://youtu.be/T6rKbeVnNgQ"
+ },
+ {
+  "t": "2026-12-08T20:42:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d",
+  "url": "https://youtu.be/V7hwVzxX09I"
+ },
+ {
+  "t": "2026-12-08T20:42:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h"
+ },
+ {
+  "t": "2026-12-08T20:42:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
+ },
+ {
+  "t": "2026-12-08T20:42:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones"
+ },
+ {
+  "t": "2026-12-08T20:42:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
+ },
+ {
+  "t": "2026-12-08T20:42:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille"
+ },
+ {
+  "t": "2026-12-08T20:42:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion"
+ },
+ {
+  "t": "2026-12-08T20:42:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026"
+ },
+ {
+  "t": "2026-12-08T20:42:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania"
+ },
+ {
+  "t": "2026-12-08T20:42:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania"
+ },
+ {
+  "t": "2026-12-08T20:42:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028"
+ },
+ {
+  "t": "2026-12-08T20:42:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa"
+ },
+ {
+  "t": "2026-12-08T20:42:52+00:00",
+  "tipo": "alerta",
+  "texto": "«El Supremo de EE. UU. evalúa deportaciones a terceros países» está despegando: +140 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
+  "url": "https://youtu.be/T6rKbeVnNgQ"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-largo-gaza-temporal-lluvias-voto-extranjeros» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-gaza-temporal-muertes-refugios-inundaciones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones"
+ },
+ {
+  "t": "2026-12-08T20:42:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
  }
 ]

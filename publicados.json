@@ -2432,7 +2432,8 @@
   "subido": "2026-12-08T17:28:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
  },
  {
   "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu",
@@ -2443,7 +2444,8 @@
   "subido": "2026-12-08T17:28:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
  },
  {
   "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal",
@@ -2454,7 +2456,8 @@
   "subido": "2026-12-08T17:28:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
  },
  {
   "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
@@ -2465,7 +2468,8 @@
   "subido": "2026-12-08T17:28:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
  },
  {
   "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d",
@@ -2474,6 +2478,131 @@
   "url": "https://youtu.be/V7hwVzxX09I",
   "publicar_local": "2026-12-08T18:40:53.609557+01:00",
   "subido": "2026-12-08T17:28:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
+ },
+ {
+  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h",
+  "franja": "fijo",
+  "youtube": "leOwzkY3mi8",
+  "url": "https://youtu.be/leOwzkY3mi8",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros",
+  "franja": "fijo",
+  "youtube": "RUCwUt95JYI",
+  "url": "https://youtu.be/RUCwUt95JYI",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
+ },
+ {
+  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones",
+  "franja": "fijo",
+  "youtube": "pNvjK7fjXkw",
+  "url": "https://youtu.be/pNvjK7fjXkw",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
+ },
+ {
+  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados",
+  "franja": "fijo",
+  "youtube": "lzY-0HTg94A",
+  "url": "https://youtu.be/lzY-0HTg94A",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-08T20:42:02+00:00"
+ },
+ {
+  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille",
+  "franja": "fijo",
+  "youtube": "0tQk-McWYfU",
+  "url": "https://youtu.be/0tQk-McWYfU",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
+  "franja": "fijo",
+  "youtube": "blyxzbZ9jvQ",
+  "url": "https://youtu.be/blyxzbZ9jvQ",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
+  "franja": "fijo",
+  "youtube": "XzLu_UcGAN4",
+  "url": "https://youtu.be/XzLu_UcGAN4",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania",
+  "franja": "fijo",
+  "youtube": "jGwcRAf3XX0",
+  "url": "https://youtu.be/jGwcRAf3XX0",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania",
+  "franja": "fijo",
+  "youtube": "KlKC7wxh9h8",
+  "url": "https://youtu.be/KlKC7wxh9h8",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
+  "franja": "fijo",
+  "youtube": "QMCS3UzRtx4",
+  "url": "https://youtu.be/QMCS3UzRtx4",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
+  "franja": "fijo",
+  "youtube": "Kh-cLseElYQ",
+  "url": "https://youtu.be/Kh-cLseElYQ",
+  "publicar_local": "2026-12-08T21:54:02.529932+01:00",
+  "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

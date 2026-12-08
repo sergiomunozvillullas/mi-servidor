@@ -1,25 +1,5 @@
 [
  {
-  "t": "2026-11-28T00:07+00:00",
-  "titulo": "Rusia pone en servicio el submarino nuclear Perm con misiles hipersónicos",
-  "slug": "1128-01-rusia-pone-en-servicio-submarino-nuclear-perm"
- },
- {
-  "t": "2026-11-28T00:09+00:00",
-  "titulo": "EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo a Irán",
-  "slug": "1128-01-eeuu-inhabilita-barco-bloqueo-iran"
- },
- {
-  "t": "2026-11-28T00:11+00:00",
-  "titulo": "Las claves del bloqueo naval de EE. UU. a los puertos de Irán",
-  "slug": "1128-01-contexto-bloqueo-naval-eeuu-puertos-iran"
- },
- {
-  "t": "2026-11-28T00:19+00:00",
-  "titulo": "Vetada una relatora de la ONU y finaliza la campaña en España",
-  "slug": "1128-01-largo-noticias-ultimas-4-horas-28-noviembre-2026"
- },
- {
   "t": "2026-11-28T07:45+00:00",
   "titulo": "Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴",
   "slug": "1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza"
@@ -998,5 +978,25 @@
   "t": "2026-12-08T17:22+00:00",
   "titulo": "China exhibe cazasubmarinos y drones sigilosos en su feria militar",
   "slug": "1208-18-china-tecnologia-antisubmarina-dron-sigiloso"
+ },
+ {
+  "t": "2026-12-08T20:20+00:00",
+  "titulo": "🇬🇧 Reino Unido enviará más misiles de largo alcance a Ucrania",
+  "slug": "1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran"
+ },
+ {
+  "t": "2026-12-08T20:25+00:00",
+  "titulo": "🇧🇷 Evacúan la Cancillería de Brasil por una amenaza con bomba",
+  "slug": "1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v"
+ },
+ {
+  "t": "2026-12-08T20:32+00:00",
+  "titulo": "📈 Los bancos centrales vuelven a subir los tipos de interés",
+  "slug": "1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante"
+ },
+ {
+  "t": "2026-12-08T20:38+00:00",
+  "titulo": "🖤 Muere a los 69 años Frank Miller, leyenda del cómic",
+  "slug": "1208-21-muere-frank-miller-creador-de-300-y-sin-city"
  }
 ]

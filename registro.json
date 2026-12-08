@@ -1,89 +1,5 @@
 [
  {
-  "t": "2026-11-30T08:29:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha",
-  "url": "https://youtu.be/SuOPqTf5AP8"
- },
- {
-  "t": "2026-11-30T08:29:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico",
-  "url": "https://youtu.be/VVpLrtFc-fs"
- },
- {
-  "t": "2026-11-30T08:29:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza",
-  "url": "https://youtu.be/qYbGzvXmXZE"
- },
- {
-  "t": "2026-11-30T08:29:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
-  "url": "https://youtu.be/oYXOvEW-XT0"
- },
- {
-  "t": "2026-11-30T08:29:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
-  "url": "https://youtu.be/o_nJx-cGoxg"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +101 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
-  "url": "https://youtu.be/WAdHalncUr0"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. inhabilita en el golfo de Omán un buque que desafió el bloqueo» está despegando: +118 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1128-01-eeuu-inhabilita-barco-bloqueo-iran",
-  "url": "https://youtu.be/aD0_UaBUDEc"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«España vota este 29N con alta participación 🗳️» está despegando: +191 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
-  "url": "https://youtu.be/ZXV-PYkCcJc"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦» está despegando: +276 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
-  "url": "https://youtu.be/srs6vMCVgfU"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️» está despegando: +206 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
-  "url": "https://youtu.be/rV-A1MKBiLU"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +74 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢» está despegando: +94 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
-  "url": "https://youtu.be/76WQQYfDkhk"
- },
- {
   "t": "2026-11-30T08:29:14+00:00",
   "tipo": "alerta",
   "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨» está despegando: +80 vistas en la última hora (×10 su media)",
@@ -3443,5 +3359,11 @@
   "tipo": "borrado",
   "texto": "MP4 de «1208-01-escandalo-nvidia-congreso-acuerdo-china» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china"
+ },
+ {
+  "t": "2026-12-08T12:56:16+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (El frío y las lluvias causan trece muert, Por qué el temporal es tan devastador en, El precio de los billetes de avión subir, Siria cumple dos años sin Asad entre ham, Nature elige a las diez figuras de la ci)"
  }
 ]

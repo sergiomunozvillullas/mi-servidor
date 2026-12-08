@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-11-27T00:46+00:00",
-  "titulo": "Pablo Hernández de Cos presidirá el Banco Central Europeo 🇪🇺",
-  "slug": "1127-01-pablo-hernandez-de-cos-presidencia-bce"
- },
- {
-  "t": "2026-11-27T00:50+00:00",
-  "titulo": "Gran tormenta en EE. UU.: más de 1.000 vuelos cancelados ✈️",
-  "slug": "1127-01-temporal-accion-de-gracias-eeuu-vuelos"
- },
- {
-  "t": "2026-11-27T00:55+00:00",
-  "titulo": "Recta final del 29N: promesas, recortes y resaca del debate 🗳️",
-  "slug": "1127-01-elecciones-29n-campana-debate-propuestas"
- },
- {
-  "t": "2026-11-27T01:18+00:00",
-  "titulo": "Hernández de Cos presidirá el BCE y temporal en EE.UU. 🌍",
-  "slug": "1127-01-largo-noticias-mundo-4-horas-27-noviembre-2026"
- },
- {
-  "t": "2026-11-27T01:18+00:00",
-  "titulo": "Ataque con drones en Kuwait: tensión entre Irán y Europa 🔴",
-  "slug": "1127-02-largo-ataque-drones-kuwait-iran-acusaciones"
- },
- {
-  "t": "2026-11-27T13:50+00:00",
-  "titulo": "Alerta en Europa por el aumento de sabotajes rusos ⚠️",
-  "slug": "1127-14-rusia-sabotajes-europa-iiss-alerta"
- },
- {
-  "t": "2026-11-27T13:53+00:00",
-  "titulo": "Marc Márquez anuncia su retirada de MotoGP 🏁",
-  "slug": "1127-14-marc-marquez-retirada-motogp"
- },
- {
   "t": "2026-11-27T13:56+00:00",
   "titulo": "Microsoft declara código rojo tras caer 24 horas 💻",
   "slug": "1127-14-microsoft-codigo-rojo-caida-servicios"
@@ -998,5 +963,40 @@
   "t": "2026-12-08T09:12+00:00",
   "titulo": "Nepal declara muertas a casi 4.000 personas desaparecidas",
   "slug": "1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu"
+ },
+ {
+  "t": "2026-12-08T12:14+00:00",
+  "titulo": "El frío y las lluvias causan trece muertos en Gaza 🌧️",
+  "slug": "1208-13-gaza-temporal-muertes-refugios-inundaciones"
+ },
+ {
+  "t": "2026-12-08T12:16+00:00",
+  "titulo": "Por qué el temporal es tan devastador en Gaza",
+  "slug": "1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
+ },
+ {
+  "t": "2026-12-08T12:19+00:00",
+  "titulo": "El precio de los billetes de avión subirá en 2027 ✈️",
+  "slug": "1208-13-aerolineas-caida-beneficios-precio-combustible-bille"
+ },
+ {
+  "t": "2026-12-08T12:21+00:00",
+  "titulo": "Siria cumple dos años sin Asad entre hambre y tensión 🏛️",
+  "slug": "1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion"
+ },
+ {
+  "t": "2026-12-08T12:23+00:00",
+  "titulo": "Nature elige a las diez figuras de la ciencia en 2026 🧪",
+  "slug": "1208-13-nature-diez-cientificos-mas-influyentes-2026"
+ },
+ {
+  "t": "2026-12-08T12:56+00:00",
+  "titulo": "Temporal trágico en Gaza y veto digital en Reino Unido 🌍",
+  "slug": "1208-13-largo-resumen-noticias-8-diciembre-2026-13h"
+ },
+ {
+  "t": "2026-12-08T12:56+00:00",
+  "titulo": "Gaza sufre un temporal mortal y Barcelona promueve el voto extranjero 🌧️",
+  "slug": "1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
  }
 ]

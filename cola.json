@@ -1227,12 +1227,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1208-01-lula-impuestos-banca-tecnologicas-brasil",
-   "fecha": "2026-12-08",
-   "hora": "02:55",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026",
    "fecha": "2026-12-08",
    "hora": "10:37",
@@ -1272,6 +1266,48 @@
    "ruta": "shorts/1208-09-ciberataque-obliga-a-eeuu-a-desconectar-su-sistema-d",
    "fecha": "2026-12-08",
    "hora": "11:47",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h",
+   "fecha": "2026-12-08",
+   "hora": "14:21",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros",
+   "fecha": "2026-12-08",
+   "hora": "14:41",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones",
+   "fecha": "2026-12-08",
+   "hora": "14:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados",
+   "fecha": "2026-12-08",
+   "hora": "14:31",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille",
+   "fecha": "2026-12-08",
+   "hora": "14:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
+   "fecha": "2026-12-08",
+   "hora": "15:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
+   "fecha": "2026-12-08",
+   "hora": "15:31",
    "ahora": true
   }
  ]

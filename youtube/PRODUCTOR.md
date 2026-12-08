@@ -46,9 +46,19 @@ separadas al empezar, música y efectos. Lo hacen solos `"cine": true` (por defe
   fondo marino). Para ciudad, gente, coches o naturaleza que no sea NASA/NOAA: Mixkit (`mixkit.py`). Usa trozos sin rótulos de la fuente; `"rotulo"` en listas; `"encuadre": "completo"` si es de baja resolución.
 - **Sticklore** (`storyboard_short|largo.json`) y **serie** (`storyboard_serie.json` + `extras_serie.json`): ver `README.md`.
 - **Motor 3D** (`guion3d.json`): `ps2`, `plano`, `explicativo`; modelos en `palitos/_series/*.py`.
-- **Canal «Universo Curioso ES» 🌙** (desde el 18/11): 9 Shorts verticales de 20-50 s y **1 solo largo al día** (franja `noche`,
+- **Canal «Universo Curioso ES» 🌙** (desde el 18/11): 9 Shorts verticales de 40-60 s (gancho + mini historia, ver abajo) y **1 solo largo al día** (franja `noche`,
   21:30, 3-10 min, misterio o recopilación «para ver antes de dormir»): los largos sacaban 1-2 vistas y los Shorts 600-1.100.
   Lo que más funciona: series de misterio/terror (Brote Z, Niebla) y datos impactantes. 
+
+## Shorts: gancho + mini historia (lo pidió el dueño el 08/12; antes «solo decían el dato y se cortaban»)
+Referencia: Short de «faktas01» (tiquismiquis con la comida). Cada Short de 40-60 s (110-150 palabras) sigue:
+1. **Gancho** en la 1.ª frase (≤2 s): «¿Sabías que si…?», una afirmación que choca o una pregunta directa.
+2. **Mini historia**: un personaje con nombre (ficticio y marcado como ejemplo, o real si es historia comprobada) en una
+   situación cotidiana; 3-5 escenas con tensión o humor («Lucas, un domingo, ve el brócoli…»).
+3. **Giro / explicación**: el dato comprobado que explica la historia (nombre científico, cifra), con `"destello": true`.
+4. **Cierre**: vuelve al personaje con el remate y una pregunta al espectador.
+Edición: planos cortos (1,5-3 s), `"destello": true` en 1-2 momentos, palabras de efecto en el texto que disparan
+sonidos (grito, explosión, latidos, alarma…). Música y efectos se ponen solos y ya suenan más fuertes en los Shorts.
 
 ## Reglas que no se saltan
 - Nunca pagar nada. No subir a YouTube directamente. No ocultar que es IA (lo marca `subir.py`).

@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-27T13:56+00:00",
-  "titulo": "Microsoft declara código rojo tras caer 24 horas 💻",
-  "slug": "1127-14-microsoft-codigo-rojo-caida-servicios"
- },
- {
-  "t": "2026-11-27T13:59+00:00",
-  "titulo": "Primeras imágenes de la cicatriz en el asteroide ☄️",
-  "slug": "1127-14-esa-imagenes-crater-asteroide-dimorphos"
- },
- {
-  "t": "2026-11-27T14:08+00:00",
-  "titulo": "Las noticias de las últimas 4 horas: España y actualidad global",
-  "slug": "1127-15-largo-noticias-mundo-4-horas-27-noviembre-2026"
- },
- {
-  "t": "2026-11-28T00:03+00:00",
-  "titulo": "Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albanese",
-  "slug": "1128-01-costa-rica-deniega-entrada-relatora-onu"
- },
- {
-  "t": "2026-11-28T00:05+00:00",
-  "titulo": "Canadá avala la prohibición de símbolos religiosos a empleados públicos",
-  "slug": "1128-01-canada-supremo-avala-prohibicion-simbolos-religiosos"
- },
- {
   "t": "2026-11-28T00:07+00:00",
   "titulo": "Rusia pone en servicio el submarino nuclear Perm con misiles hipersónicos",
   "slug": "1128-01-rusia-pone-en-servicio-submarino-nuclear-perm"
@@ -998,5 +973,30 @@
   "t": "2026-12-08T12:56+00:00",
   "titulo": "Gaza sufre un temporal mortal y Barcelona promueve el voto extranjero 🌧️",
   "slug": "1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
+ },
+ {
+  "t": "2026-12-08T16:28+00:00",
+  "titulo": "Giro histórico en Alemania: la ultraderecha asume su primer Gobierno",
+  "slug": "1208-17-afd-llega-al-poder-estatal-alemania"
+ },
+ {
+  "t": "2026-12-08T16:42+00:00",
+  "titulo": "Las claves del inédito Gobierno de la ultraderecha en Alemania",
+  "slug": "1208-17-claves-triunfo-ultraderecha-alemania"
+ },
+ {
+  "t": "2026-12-08T16:55+00:00",
+  "titulo": "Ocasio-Cortez optará al Senado en 2028 y descarta la Casa Blanca",
+  "slug": "1208-17-aoc-candidatura-senado-2028"
+ },
+ {
+  "t": "2026-12-08T17:08+00:00",
+  "titulo": "Una asesina se fuga de una cárcel belga vestida como su hija",
+  "slug": "1208-17-fuga-carcel-belgica-intercambio-ropa"
+ },
+ {
+  "t": "2026-12-08T17:22+00:00",
+  "titulo": "China exhibe cazasubmarinos y drones sigilosos en su feria militar",
+  "slug": "1208-18-china-tecnologia-antisubmarina-dron-sigiloso"
  }
 ]

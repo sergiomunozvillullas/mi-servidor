@@ -1239,12 +1239,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1208-09-nepal-declara-muertos-a-cuatro-mil-desaparecidos-por",
-   "fecha": "2026-12-08",
-   "hora": "10:27",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal",
    "fecha": "2026-12-08",
    "hora": "10:47",
@@ -1308,6 +1302,36 @@
    "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
    "fecha": "2026-12-08",
    "hora": "15:31",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania",
+   "fecha": "2026-12-08",
+   "hora": "18:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania",
+   "fecha": "2026-12-08",
+   "hora": "19:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
+   "fecha": "2026-12-08",
+   "hora": "19:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
+   "fecha": "2026-12-08",
+   "hora": "19:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-18-china-tecnologia-antisubmarina-dron-sigiloso",
+   "fecha": "2026-12-08",
+   "hora": "20:03",
    "ahora": true
   }
  ]

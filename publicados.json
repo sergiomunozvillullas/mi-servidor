@@ -2422,5 +2422,60 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-08T09:12:06+00:00"
+ },
+ {
+  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "LnsORDi-SiQ",
+  "url": "https://youtu.be/LnsORDi-SiQ",
+  "publicar_local": "2026-12-08T18:40:53.609557+01:00",
+  "subido": "2026-12-08T17:28:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu",
+  "franja": "fijo",
+  "youtube": "eIhJBpTmqIc",
+  "url": "https://youtu.be/eIhJBpTmqIc",
+  "publicar_local": "2026-12-08T18:40:53.609557+01:00",
+  "subido": "2026-12-08T17:28:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal",
+  "franja": "fijo",
+  "youtube": "wxdoxFjCxME",
+  "url": "https://youtu.be/wxdoxFjCxME",
+  "publicar_local": "2026-12-08T18:40:53.609557+01:00",
+  "subido": "2026-12-08T17:28:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
+  "franja": "fijo",
+  "youtube": "T6rKbeVnNgQ",
+  "url": "https://youtu.be/T6rKbeVnNgQ",
+  "publicar_local": "2026-12-08T18:40:53.609557+01:00",
+  "subido": "2026-12-08T17:28:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d",
+  "franja": "fijo",
+  "youtube": "V7hwVzxX09I",
+  "url": "https://youtu.be/V7hwVzxX09I",
+  "publicar_local": "2026-12-08T18:40:53.609557+01:00",
+  "subido": "2026-12-08T17:28:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

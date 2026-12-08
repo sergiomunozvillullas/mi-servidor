@@ -2,13 +2,6 @@
  {
   "t": "2026-11-30T08:29:14+00:00",
   "tipo": "alerta",
-  "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨» está despegando: +80 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
-  "url": "https://youtu.be/plm5f8aguE4"
- },
- {
-  "t": "2026-11-30T08:29:14+00:00",
-  "tipo": "alerta",
   "texto": "«Por qué es crucial la crisis en Ormuz 🌍» está despegando: +74 vistas en la última hora (×12 su media)",
   "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
   "url": "https://youtu.be/IVj9pz303QU"
@@ -3365,5 +3358,81 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 5 vídeos nuevos (El frío y las lluvias causan trece muert, Por qué el temporal es tan devastador en, El precio de los billetes de avión subir, Siria cumple dos años sin Asad entre ham, Nature elige a las diez figuras de la ci)"
+ },
+ {
+  "t": "2026-12-08T17:28:53+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Giro histórico en Alemania: la ultradere, Las claves del inédito Gobierno de la ul, Ocasio-Cortez optará al Senado en 2028 y, Una asesina se fuga de una cárcel belga , China exhibe cazasubmarinos y drones sig)"
+ },
+ {
+  "t": "2026-12-08T17:28:58+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: Aseo en Donbás, AfD en Alemania y la Fed 🗞️» subido y programado para el 08/12/2026 a las 18:40",
+  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026",
+  "cuando": "2026-12-08T18:40:53.609557+01:00",
+  "url": "https://youtu.be/LnsORDi-SiQ"
+ },
+ {
+  "t": "2026-12-08T17:29:09+00:00",
+  "tipo": "programado",
+  "texto": "«Nepal declara muertas a casi 4.000 personas desaparecidas» subido y programado para el 08/12/2026 a las 18:40",
+  "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu",
+  "cuando": "2026-12-08T18:40:53.609557+01:00",
+  "url": "https://youtu.be/eIhJBpTmqIc"
+ },
+ {
+  "t": "2026-12-08T17:29:16+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves de la tragedia por las inundaciones en Nepal #Shorts» subido y programado para el 08/12/2026 a las 18:40",
+  "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal",
+  "cuando": "2026-12-08T18:40:53.609557+01:00",
+  "url": "https://youtu.be/wxdoxFjCxME"
+ },
+ {
+  "t": "2026-12-08T17:29:19+00:00",
+  "tipo": "programado",
+  "texto": "«El Supremo de EE. UU. evalúa deportaciones a terceros países #Shorts» subido y programado para el 08/12/2026 a las 18:40",
+  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
+  "cuando": "2026-12-08T18:40:53.609557+01:00",
+  "url": "https://youtu.be/T6rKbeVnNgQ"
+ },
+ {
+  "t": "2026-12-08T17:29:26+00:00",
+  "tipo": "programado",
+  "texto": "«Reino Unido prohibirá las redes sociales a menores de 16 años #Shorts» subido y programado para el 08/12/2026 a las 18:40",
+  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d",
+  "cuando": "2026-12-08T18:40:53.609557+01:00",
+  "url": "https://youtu.be/V7hwVzxX09I"
+ },
+ {
+  "t": "2026-12-08T17:29:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026"
+ },
+ {
+  "t": "2026-12-08T17:29:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu"
+ },
+ {
+  "t": "2026-12-08T17:29:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal"
+ },
+ {
+  "t": "2026-12-08T17:29:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer"
+ },
+ {
+  "t": "2026-12-08T17:29:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d"
  }
 ]

@@ -18,7 +18,7 @@ REPARTO = [
     ("ryan", "voz enérgica y segura, con ritmo", "es-ES-AlvaroNeural"),
     ("vivian", "voz joven y expresiva, con chispa", "es-ES-XimenaNeural"),
     ("aiden", "voz joven y animada, sorprendida", "es-MX-JorgeNeural"),
-    ("eric", "voz grave y pausada, de documental", "es-ES-AlvaroNeural"),
+    ("eric", "voz grave de documental, pero con ritmo ágil", "es-ES-AlvaroNeural"),
     ("dylan", "voz desenfadada y divertida", "es-MX-JorgeNeural"),
 ]
 _modelo = None
@@ -37,7 +37,7 @@ def disponible():
 
 
 def clave_cache(texto, voz, matiz):
-    return hashlib.sha1(f"studio|{MODELO}|{voz}|{matiz}|{texto}".encode()).hexdigest()[:16]
+    return hashlib.sha1(f"studio2|{MODELO}|{voz}|{matiz}|{texto}".encode()).hexdigest()[:16]
 
 
 def generar(texto, voz, matiz, destino_wav):
@@ -62,7 +62,16 @@ def generar(texto, voz, matiz, destino_wav):
         if dur < 0.3 or dur > 2.5 + 0.8 * len(texto.split()):  # vacío o se ha enrollado: mejor la voz normal
             print(f"  (voz Studio descartada: {dur:.1f}s para {len(texto.split())} palabras)", flush=True)
             return False
-        sf.write(str(destino_wav), a, sr, subtype="PCM_16")
+        # ritmo de Short: ~3 palabras por segundo (estas voces hablan pausado); atempo no cambia el tono
+        ritmo = min(1.45, max(1.0, 3.0 / (len(texto.split()) / max(dur, 0.1))))
+        if ritmo > 1.02:
+            import subprocess
+            crudo = str(destino_wav) + ".crudo.wav"
+            sf.write(crudo, a, sr, subtype="PCM_16")
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", crudo, "-af", f"atempo={ritmo:.3f}", str(destino_wav)], check=True)
+            os.remove(crudo)
+        else:
+            sf.write(str(destino_wav), a, sr, subtype="PCM_16")
         return True
     except Exception as e:
         print(f"  (voz Studio no disponible: {str(e)[:150]})", flush=True)

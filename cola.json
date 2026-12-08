@@ -1231,6 +1231,48 @@
    "fecha": "2026-12-08",
    "hora": "02:55",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026",
+   "fecha": "2026-12-08",
+   "hora": "10:37",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu",
+   "fecha": "2026-12-08",
+   "hora": "10:57",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-09-nepal-declara-muertos-a-cuatro-mil-desaparecidos-por",
+   "fecha": "2026-12-08",
+   "hora": "10:27",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal",
+   "fecha": "2026-12-08",
+   "hora": "10:47",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
+   "fecha": "2026-12-08",
+   "hora": "11:07",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d",
+   "fecha": "2026-12-08",
+   "hora": "11:27",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-09-ciberataque-obliga-a-eeuu-a-desconectar-su-sistema-d",
+   "fecha": "2026-12-08",
+   "hora": "11:47",
+   "ahora": true
   }
  ]
 }

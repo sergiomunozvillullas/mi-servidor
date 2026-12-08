@@ -1,209 +1,5 @@
 [
  {
-  "t": "2026-11-29T22:58:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31"
- },
- {
-  "t": "2026-11-29T22:58:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha"
- },
- {
-  "t": "2026-11-29T22:58:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico"
- },
- {
-  "t": "2026-11-29T22:58:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza"
- },
- {
-  "t": "2026-11-29T22:58:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Costa Rica prohíbe la entrada a la relatora de la ONU Francesca Albane» está despegando: +51 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1128-01-costa-rica-deniega-entrada-relatora-onu",
-  "url": "https://youtu.be/WAdHalncUr0"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️» está despegando: +112 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
-  "url": "https://youtu.be/rV-A1MKBiLU"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +78 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢» está despegando: +159 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
-  "url": "https://youtu.be/76WQQYfDkhk"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨» está despegando: +59 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
-  "url": "https://youtu.be/plm5f8aguE4"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué es crucial la crisis en Ormuz 🌍» está despegando: +24 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
-  "url": "https://youtu.be/IVj9pz303QU"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Más de 6.000 muertos por ébola en el Congo ⚠️» está despegando: +32 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
-  "url": "https://youtu.be/_2mvLfqiKcg"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Suiza vota relajar la venta de armas 🇨🇭» está despegando: +26 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
-  "url": "https://youtu.be/59ikRV-gWXY"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "alerta",
-  "texto": "«Soldados salvadoreños patrullan Haití 🪖» está despegando: +357 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
-  "url": "https://youtu.be/G-deOMDRt50"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-17-largo-noticias-espana-elecciones-ormuz-ebola-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1129-17-largo-noticias-espana-elecciones-ormuz-ebola-2026"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-18-largo-incendios-petroleros-minas-estrecho-ormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1129-18-largo-incendios-petroleros-minas-estrecho-ormuz"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-17-petroleros-incendiados-estrecho-ormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-17-contexto-crisis-estrecho-ormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-17-brote-ebola-republica-democratica-congo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-17-suiza-referendum-exportacion-armas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas"
- },
- {
-  "t": "2026-11-29T22:58:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-17-tropas-el-salvador-desplegadas-haiti» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti"
- },
- {
-  "t": "2026-11-29T23:08:20+00:00",
-  "tipo": "programado",
-  "texto": "«Resumen semanal: Cambio político en España, tensión global y BCE 🌍» subido y programado para el 30/11/2026 a las 20:00",
-  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026",
-  "cuando": "2026-11-30T20:00:00+01:00",
-  "url": "https://youtu.be/M9zy-Uwul_4"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-23-contexto-elecciones-espana-nuevo-escenario-politico» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia"
- },
- {
-  "t": "2026-11-29T23:08:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo"
- },
- {
-  "t": "2026-11-30T08:29:06+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Un terremoto de 7,4 sacude Alaska y acti, Israel acusa a Irán de desarrollar armas, La OPEP+ mantendrá su producción de petr, Los Ángeles en alerta por una tormenta d)"
- },
- {
-  "t": "2026-11-30T08:29:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31",
-  "url": "https://youtu.be/40EebOE6DCY"
- },
- {
   "t": "2026-11-30T08:29:08+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3568,5 +3364,84 @@
   "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧» está despegando: +46 vistas en la última hora (×3 su media)",
   "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
   "url": "https://youtu.be/87OkmoHkHG8"
+ },
+ {
+  "t": "2026-12-08T09:12:06+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Nepal declara muertas a cuatro mil perso, Las claves de la tragedia por las inunda, El Supremo de EE. UU. evalúa deportacion, Reino Unido prohibirá las redes sociales, Ciberataque obliga a EE. UU. a desconect)"
+ },
+ {
+  "t": "2026-12-08T09:12:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026",
+  "url": "https://youtu.be/YFxJnUVQZS4"
+ },
+ {
+  "t": "2026-12-08T09:12:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
+  "url": "https://youtu.be/6hpzAZEkGk0"
+ },
+ {
+  "t": "2026-12-08T09:12:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
+  "url": "https://youtu.be/pIOcHZARomc"
+ },
+ {
+  "t": "2026-12-08T09:12:09+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
+  "url": "https://youtu.be/zbZEaCjlL0I"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "alerta",
+  "texto": "«Aparece con vida el piloto que lanzó octavillas sobre Cuba ✈️» está despegando: +164 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
+  "url": "https://youtu.be/6hpzAZEkGk0"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "alerta",
+  "texto": "«La NASA revela las primeras imágenes del telescopio Roman 🌌» está despegando: +1026 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
+  "url": "https://youtu.be/pIOcHZARomc"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "alerta",
+  "texto": "«Escándalo por el pacto secreto de Nvidia con China 💻» está despegando: +88 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
+  "url": "https://youtu.be/zbZEaCjlL0I"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-01-largo-noticias-4-horas-8-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-01-piloto-octavillas-cuba-reaparece-florida» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-01-nasa-primeras-imagenes-telescopio-roman» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman"
+ },
+ {
+  "t": "2026-12-08T09:12:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-01-escandalo-nvidia-congreso-acuerdo-china» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china"
  }
 ]

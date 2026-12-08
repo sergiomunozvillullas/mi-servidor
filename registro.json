@@ -933,5 +933,135 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-123-japan-airlines-desastre-osutaka» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka"
+ },
+ {
+  "t": "2026-12-08T07:44:37+00:00",
+  "tipo": "programado",
+  "texto": "«LaMia 2933: La tragedia del Chapecoense ✈️ #Shorts» subido y programado para el 08/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
+  "cuando": "2026-12-08T12:30:00+01:00",
+  "url": "https://youtu.be/YQ0OLO_YYsA"
+ },
+ {
+  "t": "2026-12-08T07:44:39+00:00",
+  "tipo": "programado",
+  "texto": "«El primer vuelo supersónico de la historia 🚀 #Shorts» subido y programado para el 08/12/2026 a las 15:00",
+  "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
+  "cuando": "2026-12-08T15:00:00+01:00",
+  "url": "https://youtu.be/BH16eQGTMvY"
+ },
+ {
+  "t": "2026-12-08T07:44:41+00:00",
+  "tipo": "programado",
+  "texto": "«La ALARMA que sonó 52 SEGUNDOS sin ser escuchada ✈️ #Shorts» subido y programado para el 08/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-3142-lapa",
+  "cuando": "2026-12-08T17:30:00+01:00",
+  "url": "https://youtu.be/_UzXTfjafJk"
+ },
+ {
+  "t": "2026-12-08T07:44:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-5390-british-airways",
+  "url": "https://youtu.be/U4aJ4NLEHRE"
+ },
+ {
+  "t": "2026-12-08T07:44:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-593-aeroflot",
+  "url": "https://youtu.be/5ca_ad8XtAs"
+ },
+ {
+  "t": "2026-12-08T07:44:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
+  "url": "https://youtu.be/IdOMH_1hCPA"
+ },
+ {
+  "t": "2026-12-08T07:44:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense"
+ },
+ {
+  "t": "2026-12-08T07:44:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-bell-x1-barrera-del-sonido"
+ },
+ {
+  "t": "2026-12-08T07:44:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-3142-lapa"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️» está despegando: +292 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+  "url": "https://youtu.be/XoRP4Iu1qgA"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«El sistema oculto del 737 MAX: Lion Air 610 ⚠️» está despegando: +65 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
+  "url": "https://youtu.be/SYjSkxlUROc"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«El TRÁGICO final del Concorde ✈️» está despegando: +165 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+  "url": "https://youtu.be/XD5wAYcJfbE"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«El accidente más caro de la aviación ✈️» está despegando: +448 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
+  "url": "https://youtu.be/aLbVUPusnME"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«Succionado fuera del avión a 5000 metros ✈️» está despegando: +536 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-5390-british-airways",
+  "url": "https://youtu.be/U4aJ4NLEHRE"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico error del vuelo 593 de Aeroflot ✈️» está despegando: +446 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-593-aeroflot",
+  "url": "https://youtu.be/5ca_ad8XtAs"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "alerta",
+  "texto": "«El secreto del F-117 Nighthawk ✈️» está despegando: +492 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
+  "url": "https://youtu.be/IdOMH_1hCPA"
+ },
+ {
+  "t": "2026-12-08T07:44:50+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-08T07:44:51+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-593-aeroflot» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-593-aeroflot"
+ },
+ {
+  "t": "2026-12-08T07:44:51+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-lockheed-f117-nighthawk-secreto» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto"
  }
 ]

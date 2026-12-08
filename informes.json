@@ -92,5 +92,30 @@
    "MÍO: aviones en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-08",
+  "hora": "08:44",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El secreto del F-117 Nighthawk ✈️» (42 vistas/h).",
+  "funciona": [
+   "«El secreto del F-117 Nighthawk ✈️»: 42 vistas/h",
+   "«Succionado fuera del avión a 5000 metros ✈️»: 35 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué Pasaría Si Un Pájaro Construyera un Nido en Tu Barba» (2.5 M)",
+   "«¿Qué Pasa Si Viajas Hasta el Final de Minecraft? 🤯» (1.4 M)"
+  ],
+  "mejorar": [
+   "«El peor desastre aéreo de un solo avión: Vuelo 1» va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

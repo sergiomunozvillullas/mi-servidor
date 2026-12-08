@@ -271,5 +271,26 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-143-air-canada-gimli",
   "titulo": "El Boeing 767 que se convirtió en planeador ✈️"
+ },
+ {
+  "t": "2026-12-08T07:24+00:00",
+  "tema": "Vuelo 2933 de LaMia",
+  "formato": "vertical",
+  "slug": "cn-vuelo-2933-lamia-chapecoense",
+  "titulo": "LaMia 2933: La tragedia del Chapecoense ✈️"
+ },
+ {
+  "t": "2026-12-08T07:35+00:00",
+  "tema": "Bell X-1",
+  "formato": "vertical",
+  "slug": "cn-bell-x1-barrera-del-sonido",
+  "titulo": "El primer vuelo supersónico de la historia 🚀"
+ },
+ {
+  "t": "2026-12-08T07:42+00:00",
+  "tema": "Vuelo 3142 de LAPA",
+  "formato": "vertical",
+  "slug": "cn-vuelo-3142-lapa",
+  "titulo": "La ALARMA que sonó 52 SEGUNDOS sin ser escuchada ✈️"
  }
 ]

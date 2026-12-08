@@ -197,6 +197,21 @@
    "ruta": "largos/cn-vuelo-143-air-canada-gimli",
    "fecha": "2026-12-07",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
+   "fecha": "2026-12-08",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
+   "fecha": "2026-12-08",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-3142-lapa",
+   "fecha": "2026-12-08",
+   "hora": "17:30"
   }
  ]
 }

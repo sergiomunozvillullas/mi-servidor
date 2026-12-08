@@ -332,7 +332,8 @@
   "subido": "2026-12-07T14:55:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T07:44:33+00:00"
  },
  {
   "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
@@ -341,6 +342,40 @@
   "url": "https://youtu.be/IdOMH_1hCPA",
   "publicar_local": "2026-12-07T21:00:00+01:00",
   "subido": "2026-12-07T14:55:05+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-08T07:44:33+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
+  "franja": "fijo",
+  "youtube": "YQ0OLO_YYsA",
+  "url": "https://youtu.be/YQ0OLO_YYsA",
+  "publicar_local": "2026-12-08T12:30:00+01:00",
+  "subido": "2026-12-08T07:44:33+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
+  "franja": "fijo",
+  "youtube": "BH16eQGTMvY",
+  "url": "https://youtu.be/BH16eQGTMvY",
+  "publicar_local": "2026-12-08T15:00:00+01:00",
+  "subido": "2026-12-08T07:44:33+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-3142-lapa",
+  "franja": "fijo",
+  "youtube": "_UzXTfjafJk",
+  "url": "https://youtu.be/_UzXTfjafJk",
+  "publicar_local": "2026-12-08T17:30:00+01:00",
+  "subido": "2026-12-08T07:44:33+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

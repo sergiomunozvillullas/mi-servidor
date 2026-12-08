@@ -1,258 +1,5 @@
 [
  {
-  "t": "2026-11-29T17:21:16+00:00",
-  "tipo": "programado",
-  "texto": "«Suiza vota relajar la venta de armas 🇨🇭 #Shorts» subido y programado para el 29/11/2026 a las 19:36",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
-  "cuando": "2026-11-29T19:36:00+01:00",
-  "url": "https://youtu.be/59ikRV-gWXY"
- },
- {
-  "t": "2026-11-29T17:21:18+00:00",
-  "tipo": "programado",
-  "texto": "«Soldados salvadoreños patrullan Haití 🪖 #Shorts» subido y programado para el 29/11/2026 a las 19:56",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
-  "cuando": "2026-11-29T19:56:00+01:00",
-  "url": "https://youtu.be/G-deOMDRt50"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion",
-  "url": "https://youtu.be/Ho2-DVc-KGQ"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
-  "url": "https://youtu.be/ZXV-PYkCcJc"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
-  "url": "https://youtu.be/srs6vMCVgfU"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
-  "url": "https://youtu.be/rV-A1MKBiLU"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
-  "url": "https://youtu.be/76WQQYfDkhk"
- },
- {
-  "t": "2026-11-29T17:21:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1129-17-largo-noticias-espana-elecciones-ormuz-ebola-2026"
- },
- {
-  "t": "2026-11-29T17:21:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1129-18-largo-incendios-petroleros-minas-estrecho-ormuz"
- },
- {
-  "t": "2026-11-29T17:21:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz"
- },
- {
-  "t": "2026-11-29T17:21:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz"
- },
- {
-  "t": "2026-11-29T17:21:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo"
- },
- {
-  "t": "2026-11-29T17:21:25+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "alerta",
-  "texto": "«España vota este 29N con alta participación 🗳️» está despegando: +90 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
-  "url": "https://youtu.be/ZXV-PYkCcJc"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "alerta",
-  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦» está despegando: +44 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
-  "url": "https://youtu.be/srs6vMCVgfU"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-14-largo-elecciones-generales-espana-29n-participacion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1129-14-largo-elecciones-generales-espana-29n-participacion"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-14-espana-vota-elecciones-generales-29n» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-14-paquistan-despliega-tropas-arabia-saudi» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-14-contexto-pacto-defensa-paquistan-arabia-saudi» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-14-agredida-periodista-laura-de-chiclana-cisjordania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania"
- },
- {
-  "t": "2026-11-29T17:21:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1129-14-murcia-frena-traslado-buque-med-emre» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre"
- },
- {
-  "t": "2026-11-29T22:58:01+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (La derecha logra la mayoría absoluta en , El nuevo escenario político que afronta , Israel aprueba el despliegue de una fuer, Ucrania lanza un ataque masivo con más d, La cumbre del clima COP31 termina en rot)"
- },
- {
-  "t": "2026-11-29T22:58:04+00:00",
-  "tipo": "programado",
-  "texto": "«🗳️ Elecciones España 2026: Mayoría de la derecha y avance en Gaza» subido y programado para el 30/11/2026 a las 00:23",
-  "ruta": "largos/1129-23-largo-noticias-espana-elecciones-29n-gaza-cop31",
-  "cuando": "2026-11-30T00:23:00+01:00",
-  "url": "https://youtu.be/40EebOE6DCY"
- },
- {
-  "t": "2026-11-29T22:58:06+00:00",
-  "tipo": "programado",
-  "texto": "«La derecha logra la mayoría absoluta en España y Sánchez admite la der #Shorts» subido y programado para el 30/11/2026 a las 00:13",
-  "ruta": "shorts/1129-23-elecciones-espana-derrota-sanchez-mayoria-derecha",
-  "cuando": "2026-11-30T00:13:00+01:00",
-  "url": "https://youtu.be/SuOPqTf5AP8"
- },
- {
-  "t": "2026-11-29T22:58:07+00:00",
-  "tipo": "programado",
-  "texto": "«El nuevo escenario político que afronta España tras el 29N 🏛️ #Shorts» subido y programado para el 30/11/2026 a las 00:33",
-  "ruta": "shorts/1129-23-contexto-elecciones-espana-nuevo-escenario-politico",
-  "cuando": "2026-11-30T00:33:00+01:00",
-  "url": "https://youtu.be/VVpLrtFc-fs"
- },
- {
-  "t": "2026-11-29T22:58:10+00:00",
-  "tipo": "programado",
-  "texto": "«Israel aprueba el despliegue de una fuerza internacional en Gaza 🕊️ #Shorts» subido y programado para el 30/11/2026 a las 00:53",
-  "ruta": "shorts/1129-23-israel-aprueba-fuerza-internacional-despliegue-gaza",
-  "cuando": "2026-11-30T00:53:00+01:00",
-  "url": "https://youtu.be/qYbGzvXmXZE"
- },
- {
-  "t": "2026-11-29T22:58:12+00:00",
-  "tipo": "programado",
-  "texto": "«Ucrania lanza un ataque masivo con más de mil drones contra Rusia 🛸 #Shorts» subido y programado para el 30/11/2026 a las 01:13",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
-  "cuando": "2026-11-30T01:13:00+01:00",
-  "url": "https://youtu.be/oYXOvEW-XT0"
- },
- {
-  "t": "2026-11-29T22:58:13+00:00",
-  "tipo": "programado",
-  "texto": "«La cumbre del clima COP31 termina en rotundo fracaso sin acuerdo 🌍 #Shorts» subido y programado para el 30/11/2026 a las 01:33",
-  "ruta": "shorts/1129-23-cumbre-clima-cop31-antanya-fracaso-sin-acuerdo",
-  "cuando": "2026-11-30T01:33:00+01:00",
-  "url": "https://youtu.be/o_nJx-cGoxg"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1129-17-largo-noticias-espana-elecciones-ormuz-ebola-2026",
-  "url": "https://youtu.be/bUu5SUwNe64"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1129-18-largo-incendios-petroleros-minas-estrecho-ormuz",
-  "url": "https://youtu.be/RYd6AKhDXwE"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
-  "url": "https://youtu.be/plm5f8aguE4"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
-  "url": "https://youtu.be/IVj9pz303QU"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-17-brote-ebola-republica-democratica-congo",
-  "url": "https://youtu.be/_2mvLfqiKcg"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
-  "url": "https://youtu.be/59ikRV-gWXY"
- },
- {
-  "t": "2026-11-29T22:58:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
-  "url": "https://youtu.be/G-deOMDRt50"
- },
- {
   "t": "2026-11-29T22:58:16+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍",
@@ -3607,5 +3354,156 @@
   "tipo": "borrado",
   "texto": "MP4 de «1207-13-bruselas-cambia-normas-fusiones-empresariales» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales"
+ },
+ {
+  "t": "2026-12-08T00:40:04+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Aparece con vida el piloto que lanzó oct, La NASA revela las primeras imágenes del, Escándalo por el pacto secreto de Nvidia, Brasil subirá impuestos a la banca y a l)"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026",
+  "url": "https://youtu.be/AFplUmnb44E"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
+  "url": "https://youtu.be/Fa7vG-LlZwo"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales",
+  "url": "https://youtu.be/XDXxnO5LRtM"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia",
+  "url": "https://youtu.be/9zFWU4tBm5A"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
+  "url": "https://youtu.be/fNGyHKTu02M"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
+  "url": "https://youtu.be/SHTLaVIVY6o"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
+  "url": "https://youtu.be/n_s30Py4pkU"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
+  "url": "https://youtu.be/IOdClepiTYc"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
+  "url": "https://youtu.be/EzSEdVMdbos"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
+  "url": "https://youtu.be/hJzxGk5l0qI"
+ },
+ {
+  "t": "2026-12-08T00:40:10+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
+  "url": "https://youtu.be/eEK9-s86s_Y"
+ },
+ {
+  "t": "2026-12-08T00:40:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Roberta Metsola busca un histórico tercer mandato en la Eurocámara 🇪🇺» está despegando: +156 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
+  "url": "https://youtu.be/Fa7vG-LlZwo"
+ },
+ {
+  "t": "2026-12-08T00:40:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump amenaza con retirar tropas de Europa y la OTAN 🇺🇸» está despegando: +109 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
+  "url": "https://youtu.be/n_s30Py4pkU"
+ },
+ {
+  "t": "2026-12-08T00:40:21+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-13-wall-street-opera-23-horas-al-dia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-trump-amenaza-retirar-tropas-cierre-gobierno» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-contexto-retirada-tropas-trump-eeuu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-fracasa-fusion-tesla-spacex-elon-musk» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk"
+ },
+ {
+  "t": "2026-12-08T00:40:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1207-21-ue-prohibira-opiaceos-sinteticos-mortales» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
  }
 ]

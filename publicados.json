@@ -2288,7 +2288,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
@@ -2299,7 +2300,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
@@ -2310,7 +2312,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
@@ -2321,7 +2324,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
@@ -2332,7 +2336,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
@@ -2343,7 +2348,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
@@ -2354,7 +2360,8 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  },
  {
   "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
@@ -2365,6 +2372,7 @@
   "subido": "2026-12-07T20:41:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-08T00:40:04+00:00"
  }
 ]

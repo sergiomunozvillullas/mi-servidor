@@ -1201,6 +1201,36 @@
    "fecha": "2026-12-07",
    "hora": "23:16",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026",
+   "fecha": "2026-12-08",
+   "hora": "02:05",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
+   "fecha": "2026-12-08",
+   "hora": "01:55",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
+   "fecha": "2026-12-08",
+   "hora": "02:15",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
+   "fecha": "2026-12-08",
+   "hora": "02:35",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1208-01-lula-impuestos-banca-tecnologicas-brasil",
+   "fecha": "2026-12-08",
+   "hora": "02:55",
+   "ahora": true
   }
  ]
 }

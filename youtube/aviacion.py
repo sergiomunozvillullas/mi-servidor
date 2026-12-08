@@ -161,6 +161,10 @@ def main():
     fijos = cola.setdefault("fijos", [])
     hoy = datetime.now(N.ZONA).strftime("%Y-%m-%d")
     hechos_ok, k = [], 0
+    # respaldo: si Gemini falla 3 veces, el guion lo escribe Claude (tarea programada) a partir de pendiente.json
+    guiones_f, pendiente_f = rama / "guiones_claude.json", rama / "pendiente.json"
+    guiones = json.loads(guiones_f.read_text(encoding="utf-8")) if guiones_f.exists() else []
+    pendientes = []
     for (tipo, titulo), formato in trabajos:
         titulo_wiki, texto = wikipedia(titulo)
         if not texto:
@@ -169,13 +173,22 @@ def main():
         instr = CORTO if formato == "vertical" else LARGO.format(guia=GUIA[tipo])
         cierre = "Sígueme para más historias de aviación" if formato == "vertical" else \
             "Esto es Caja Negra. Suscríbete para más historias de aviación"
+        pr = PROMPT.format(formato="corto" if formato == "vertical" else "largo", titulo=titulo_wiki, texto=texto,
+                           instrucciones=instr, cierre=cierre)
         try:
-            pr = PROMPT.format(formato="corto" if formato == "vertical" else "largo", titulo=titulo_wiki, texto=texto,
-                               instrucciones=instr, cierre=cierre)
             v = N.gemini(pr) if formato == "vertical" else N.con_largo_minimo(pr, 450)
         except (RuntimeError, SystemExit) as e:
             N.aviso(f"  (Gemini falló en {titulo}: {str(e)[:100]})")
-            continue
+            escrito = next((g for g in guiones if g.get("tema") == titulo and g.get("formato") == formato), None)
+            if escrito:
+                v = escrito["guion"]
+                guiones.remove(escrito)
+                N.aviso("  Usando el guion escrito por Claude.")
+            else:
+                pendientes.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tema": titulo,
+                                   "formato": formato, "prompt": pr})
+                N.aviso("  Guion pendiente: lo escribe Claude en la próxima ejecución.")
+                continue
         slug = montar(v, tipo, formato, titulo_wiki)
         if not slug:
             continue
@@ -197,6 +210,12 @@ def main():
         hechos_ok.append(v.get("titulo", ""))
     cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     hechos_f.write_text(json.dumps(hechos, ensure_ascii=False, indent=1), encoding="utf-8")
+    if guiones or guiones_f.exists():
+        guiones_f.write_text(json.dumps(guiones, ensure_ascii=False, indent=1), encoding="utf-8")
+    if pendientes:
+        pendiente_f.write_text(json.dumps(pendientes, ensure_ascii=False, indent=1), encoding="utf-8")
+    elif pendiente_f.exists():
+        pendiente_f.unlink()
     (rama / "pase_equipo.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "de": "aviacion", "para": "dueño", "texto": f"Caja Negra: {len(hechos_ok)} vídeos: " + " · ".join(t[:35] for t in hechos_ok),
         **({"importante": True, "texto": f"⚠️ Caja Negra: solo {len(hechos_ok)} de {len(trabajos)} vídeos (mira GitHub)"}

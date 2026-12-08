@@ -146,6 +146,13 @@ def generar(tema):
     with tempfile.TemporaryDirectory(prefix="real_") as t:
         tmp = Path(t)
         G.aviso("1/3 Voz…")
+        if vertical and not guion.get("narrador_fijo"):  # cada Short con un narrador distinto, rotando (el dueño, 08/12)
+            import voces_studio
+            vs, matiz, edge = voces_studio.narrador(G.slug(tema))
+            for sc in guion["escenas"]:
+                if not any(k in sc for k in ("voz", "voz_ia", "voz_studio")):
+                    sc.update({"voz_studio": vs, "matiz": matiz, "voz": edge})
+            G.aviso(f"    narrador: {vs} (respaldo {edge})")
         palabras, voz, total = G3.preparar(guion, cache, tmp)
         voz = G.normalizar(voz, tmp)
         G.aviso(f"    {total:.1f} s, {len(guion['escenas'])} escenas")

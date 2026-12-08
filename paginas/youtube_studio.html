@@ -116,6 +116,16 @@
   .of-chat .msg b { display: block; font-size: 11px; color: #9aa3dd; font-weight: 600; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .of-chat .msg span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .of-chat .msg.imp { border-color: #ff2d2d; background: rgba(255,45,45,.12); }
+  .of-pregunta { padding: 0 18px 10px; }
+  .of-pregunta form { display: flex; gap: 8px; }
+  .of-pregunta input { flex: 1; min-width: 0; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); color: #e6e8ff;
+    border-radius: 10px; padding: 8px 12px; font: inherit; font-size: 13px; }
+  .of-pregunta button { background: #5b6cff; color: #fff; border: 0; border-radius: 10px; padding: 8px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+  .of-pregunta button:disabled { opacity: .5; cursor: wait; }
+  .of-resp { margin-top: 8px; display: grid; gap: 6px; max-height: 220px; overflow-y: auto; }
+  .of-resp div { font-size: 13px; line-height: 1.4; padding: 7px 10px; border-radius: 10px; color: #e6e8ff; white-space: pre-wrap; }
+  .of-resp .yo { background: rgba(91,108,255,.25); justify-self: end; max-width: 85%; }
+  .of-resp .ia { background: rgba(255,255,255,.07); justify-self: start; max-width: 95%; }
   .cargando-c { position: fixed; z-index: 90; left: 50%; top: 70px; transform: translate(-50%, -20px); opacity: 0; pointer-events: none;
     display: flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; background: rgba(20,22,40,.92); color: #fff;
     font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,.35); transition: opacity .2s, transform .2s; backdrop-filter: blur(10px); }
@@ -532,6 +542,9 @@
       <span class="of-info"><span id="of-hoy">hoy: –</span><span class="of-reloj" id="of-reloj">--:--</span></span></div>
     <div class="of-plantas" id="of-plantas"></div>
     <div class="of-chat" id="of-chat" hidden></div>
+    <div class="of-pregunta"><form id="of-preg-f"><input id="of-preg" maxlength="500" autocomplete="off"
+      placeholder="Pregunta al equipo: ¿se ha solucionado lo de Caja Negra?"><button id="of-preg-b">Preguntar</button></form>
+      <div class="of-resp" id="of-resp"></div></div>
     <div class="cinta"><span class="cafe" title="máquina de café"></span><div class="rodillo"></div><div class="paquetes" id="paquetes"></div><small id="of-cola">– en cola</small></div>
     <div class="of-pie"><span>Cada bichito es un proceso real del canal: teclea cuando está trabajando y se echa la siesta cuando espera su turno.</span><span id="of-prox"></span></div>
   </section>
@@ -787,6 +800,24 @@
   function proximaActions() { var d = new Date(), sig = new Date(d); sig.setUTCMinutes(23, 0, 0); if (d.getUTCMinutes() >= 23) sig.setUTCHours(sig.getUTCHours() + 1);
     return sig.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: TZ }); }
   function ultimo(tipo) { return (D.actividad || []).filter(function (a) { return a.tipo === tipo; })[0]; }
+  var HIST = [];
+  function preguntar(ev) {
+    ev.preventDefault();
+    var q = $("of-preg").value.trim(); if (!q) return;
+    var caja = $("of-resp"), b = $("of-preg-b");
+    caja.insertAdjacentHTML("beforeend", '<div class="yo">' + esc(q) + '</div><div class="ia" id="of-pensando">Pensando…</div>');
+    caja.scrollTop = caja.scrollHeight; $("of-preg").value = ""; b.disabled = true;
+    fetch("/youtube/api/preguntar", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ pregunta: q, historial: HIST }) })
+      .then(function (r) { return r.ok ? r.json() : { respuesta: "No he podido preguntar (error " + r.status + ")." }; })
+      .catch(function () { return { respuesta: "Sin conexión. Prueba otra vez." }; })
+      .then(function (d) {
+        var p = $("of-pensando"); if (p) { p.removeAttribute("id"); p.textContent = d.respuesta; }
+        HIST.push({ de: "yo", texto: q }, { de: "ia", texto: d.respuesta }); HIST = HIST.slice(-6);
+        b.disabled = false; caja.scrollTop = caja.scrollHeight;
+      });
+  }
+  (function () { var f = $("of-preg-f"); if (f) f.addEventListener("submit", preguntar); })();
   function titulo(a) { var m = a && a.texto.match(/«([^»]+)»/); return m ? m[1] : (a && a.titulo) || ""; }
   var PRODUCTOR = ["03:04"], TANDAS_NOTICIAS = ["01:07", "05:07", "09:07", "13:07", "17:07", "21:07"];
   function chatEquipo() {

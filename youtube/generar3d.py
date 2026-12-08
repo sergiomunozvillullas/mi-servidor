@@ -76,6 +76,16 @@ def preparar(guion, cache, tmp):
                     with wave.open(str(wav)) as w:
                         durw = w.getnframes() / w.getframerate()
                     mp3, palabras = wav, voces_ia.palabras_aprox(frase, durw)
+            if mp3 is None and sc.get("voz_studio"):  # voz de Voice Studio (Qwen3-TTS); si no se puede, la normal
+                import voces_studio
+                import wave
+                frase = serie.limpiar(marcado)
+                wav = cache / f"{voces_studio.clave_cache(frase, sc['voz_studio'], sc.get('matiz', ''))}.wav"
+                if wav.exists() or voces_studio.generar(frase, sc["voz_studio"], sc.get("matiz", ""), wav):
+                    with wave.open(str(wav)) as w:
+                        durw = w.getnframes() / w.getframerate()
+                    import voces_ia
+                    mp3, palabras = wav, voces_ia.palabras_aprox(frase, durw)
             if mp3 is None:
                 mp3, palabras = G.voz_escena(serie.limpiar(marcado), cache)
         finally:

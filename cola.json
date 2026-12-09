@@ -252,6 +252,21 @@
    "ruta": "largos/cn-vuelo-243-aloha-airlines",
    "fecha": "2026-12-09",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia",
+   "fecha": "2026-12-09",
+   "hora": "13:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-3407-colgan-air",
+   "fecha": "2026-12-09",
+   "hora": "15:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-9-british-airways",
+   "fecha": "2026-12-09",
+   "hora": "14:30"
   }
  ]
 }

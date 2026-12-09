@@ -1330,5 +1330,57 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-236-air-transat-planeo-azores» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores"
+ },
+ {
+  "t": "2026-12-09T08:35:27+00:00",
+  "tipo": "programado",
+  "texto": "«El helicóptero más grande y su mayor tragedia 💥 #Shorts» subido y programado para el 09/12/2026 a las 13:00",
+  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia",
+  "cuando": "2026-12-09T13:00:00+01:00",
+  "url": "https://youtu.be/qOCAT0Qc1Hs"
+ },
+ {
+  "t": "2026-12-09T08:35:30+00:00",
+  "tipo": "programado",
+  "texto": "«La fatiga oculta del Vuelo 3407 ✈️ #Shorts» subido y programado para el 09/12/2026 a las 15:30",
+  "ruta": "shorts/cn-vuelo-3407-colgan-air",
+  "cuando": "2026-12-09T15:30:00+01:00",
+  "url": "https://youtu.be/aNwy-Kpqng8"
+ },
+ {
+  "t": "2026-12-09T08:35:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia"
+ },
+ {
+  "t": "2026-12-09T08:35:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-3407-colgan-air"
+ },
+ {
+  "t": "2026-12-09T08:35:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-52-avianca-combustible» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-52-avianca-combustible"
+ },
+ {
+  "t": "2026-12-09T08:35:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-tupolev-tu-144-el-supersonico-sovietico» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico"
+ },
+ {
+  "t": "2026-12-09T08:35:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-261-alaska-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-261-alaska-airlines"
+ },
+ {
+  "t": "2026-12-09T08:35:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-243-aloha-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-243-aloha-airlines"
  }
 ]

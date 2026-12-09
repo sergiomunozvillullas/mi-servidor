@@ -440,7 +440,8 @@
   "subido": "2026-12-09T07:55:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T08:35:23+00:00"
  },
  {
   "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
@@ -451,7 +452,8 @@
   "subido": "2026-12-09T07:55:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T08:35:23+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-261-alaska-airlines",
@@ -462,7 +464,8 @@
   "subido": "2026-12-09T07:55:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T08:35:23+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-243-aloha-airlines",
@@ -471,6 +474,29 @@
   "url": "https://youtu.be/UiOc1OQOFk0",
   "publicar_local": "2026-12-09T14:00:00+01:00",
   "subido": "2026-12-09T07:55:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-09T08:35:23+00:00"
+ },
+ {
+  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia",
+  "franja": "fijo",
+  "youtube": "qOCAT0Qc1Hs",
+  "url": "https://youtu.be/qOCAT0Qc1Hs",
+  "publicar_local": "2026-12-09T13:00:00+01:00",
+  "subido": "2026-12-09T08:35:23+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-3407-colgan-air",
+  "franja": "fijo",
+  "youtube": "aNwy-Kpqng8",
+  "url": "https://youtu.be/aNwy-Kpqng8",
+  "publicar_local": "2026-12-09T15:30:00+01:00",
+  "subido": "2026-12-09T08:35:23+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

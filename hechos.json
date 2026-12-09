@@ -348,5 +348,26 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-243-aloha-airlines",
   "titulo": "El MILAGRO del Vuelo 243 de Aloha Airlines ✈️"
+ },
+ {
+  "t": "2026-12-09T08:08+00:00",
+  "tema": "Mil Mi-26",
+  "formato": "vertical",
+  "slug": "cn-tragedia-mil-mi-26-chechenia",
+  "titulo": "El helicóptero más grande y su mayor tragedia 💥"
+ },
+ {
+  "t": "2026-12-09T08:15+00:00",
+  "tema": "Vuelo 3407 de Colgan Air",
+  "formato": "vertical",
+  "slug": "cn-vuelo-3407-colgan-air",
+  "titulo": "La fatiga oculta del Vuelo 3407 ✈️"
+ },
+ {
+  "t": "2026-12-09T08:35+00:00",
+  "tema": "Vuelo 9 de British Airways",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-9-british-airways",
+  "titulo": "¡Los 4 motores cayeron a la vez! El Vuelo 009 de British Airways ✈️"
  }
 ]

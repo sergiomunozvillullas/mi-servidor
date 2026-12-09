@@ -39,13 +39,21 @@ def _lanzar(flujo, entradas):
         r = vc._gh("POST", f"/actions/workflows/{flujo}/dispatches", timeout=30,
                    json={"ref": "main", **({"inputs": entradas} if entradas else {})})
         ok = r.status_code == 204
-        texto = "ok" if ok else f"{r.status_code} {r.text[:150]}"
+        texto = "ok" if ok else f"{r.status_code} {' '.join(r.text.split())[:200]}"
     except Exception as e:  # sin red un momento: se apunta y se sigue
         ok, texto = False, str(e)[:150]
     historial.append({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "flujo": flujo, "resultado": texto})
     del historial[:-30]
     print(f"[programador] {flujo} {entradas or ''} -> {texto}", flush=True)
     return ok
+
+
+def _lanzar_con_reintentos(flujo, entradas):
+    """Si GitHub falla un momento (p. ej. 403 por límite de peticiones), lo intenta otra vez: el 09/12 se perdió una subida."""
+    for espera in (0, 60, 180, 600):
+        time.sleep(espera)
+        if _lanzar(flujo, entradas):
+            return
 
 
 def _bucle():
@@ -59,8 +67,8 @@ def _bucle():
             if ultimo.get(clave) == marca:
                 continue
             # el resumen del domingo sustituye a la tanda normal de esa misma hora (no hay a las 16:37, así que no chocan)
-            if _lanzar(flujo, entradas) or True:
-                ultimo[clave] = marca
+            ultimo[clave] = marca
+            threading.Thread(target=_lanzar_con_reintentos, args=(flujo, entradas), daemon=True).start()
         time.sleep(30)
 
 

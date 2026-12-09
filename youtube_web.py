@@ -517,10 +517,14 @@ def api_preguntar():
     # sin «pensar» y respuesta corta: contesta en 1-3 s en vez de 10-20
     cuerpo = {"contents": [{"parts": [{"text": prompt}]}],
               "generationConfig": {"temperature": 0.3, "maxOutputTokens": 350, "thinkingConfig": {"thinkingBudget": 0}}}
+    fallos = []
     for m in _modelos_gemini(clave):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", json=cuerpo,
                               headers={"x-goog-api-key": clave}, timeout=60)
+            if not r.ok:
+                fallos.append(f"{m}: {r.status_code}")
+                print(f"[chat] {m} {r.status_code} {r.text[:300]}", flush=True)
             if r.ok:
                 return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
             if r.status_code == 400 and "thinking" in r.text.lower():  # modelo que no admite apagar el «pensar»
@@ -529,9 +533,14 @@ def api_preguntar():
                                   headers={"x-goog-api-key": clave}, timeout=60)
                 if r.ok:
                     return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
-        except Exception:
+        except Exception as e:
+            fallos.append(f"{m}: {type(e).__name__}")
+            print(f"[chat] {m} error {e}", flush=True)
             continue
-    return jsonify({"respuesta": "La IA gratis no responde ahora mismo. Prueba en un rato."})
+    cuota = any(":" in f and f.endswith("429") for f in fallos)
+    return jsonify({"respuesta": ("Se ha gastado la cuota gratis de la IA por hoy (la usan también las noticias y los comentarios). "
+                                  "Vuelve a estar mañana." if cuota else "La IA gratis no responde ahora mismo. Prueba en un rato.")
+                    + f" ({', '.join(fallos)[:120]})"})
 
 
 def _cache_contexto():
@@ -544,3 +553,23 @@ def api_preparar_chat():
     """La web lo llama al escribir en la caja: los datos ya están listos cuando le das a «Preguntar»."""
     threading.Thread(target=lambda: (_cache_contexto(), _modelos_gemini(os.environ.get("GOOGLE_AI_KEY", ""))), daemon=True).start()
     return jsonify({"ok": True})
+
+
+def _prueba_chat():  # al arrancar: deja en el registro de Render si la IA del chat contesta (para diagnosticar)
+    clave = os.environ.get("GOOGLE_AI_KEY", "")
+    if not clave:
+        print("[chat] prueba: sin GOOGLE_AI_KEY", flush=True)
+        return
+    ms = _modelos_gemini(clave)
+    print(f"[chat] prueba: modelos {ms}", flush=True)
+    for m in ms:
+        for gc in ({"maxOutputTokens": 20, "thinkingConfig": {"thinkingBudget": 0}}, {"maxOutputTokens": 20}):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", timeout=40,
+                                  json={"contents": [{"parts": [{"text": "Di OK"}]}], "generationConfig": gc}, headers={"x-goog-api-key": clave})
+                print(f"[chat] prueba {m} {list(gc)}: {r.status_code} {r.text[:250]}", flush=True)
+            except Exception as e:
+                print(f"[chat] prueba {m}: {e}", flush=True)
+
+
+threading.Thread(target=_prueba_chat, daemon=True).start()

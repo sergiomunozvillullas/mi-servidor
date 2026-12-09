@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-28T07:45+00:00",
-  "titulo": "Ataque israelí a una clínica de MSF en Gaza deja dos muertos 🔴",
-  "slug": "1128-08-ataque-israeli-clinica-medicos-sin-fronteras-gaza"
- },
- {
-  "t": "2026-11-28T07:47+00:00",
-  "titulo": "Polémica en la ONU por un cargo ruso en la agencia nuclear ⚛️",
-  "slug": "1128-08-ucrania-protesta-nombramiento-ruso-sancionado-oiea"
- },
- {
-  "t": "2026-11-28T07:50+00:00",
-  "titulo": "Taiwán vota en elecciones locales bajo presión militar china 🗳️",
-  "slug": "1128-08-taiwan-elecciones-locales-presion-militar-china"
- },
- {
-  "t": "2026-11-28T07:52+00:00",
-  "titulo": "El giro migratorio de Dinamarca divide al socialismo europeo 🇩🇰",
-  "slug": "1128-08-giro-migratorio-dinamarca-fractura-socialdemocracia"
- },
- {
-  "t": "2026-11-28T08:03+00:00",
-  "titulo": "Ataque a MSF en Gaza y tensión nuclear en la ONU 🌍",
-  "slug": "1128-08-largo-noticias-mundo-4-horas-28-noviembre-2026"
- },
- {
   "t": "2026-11-28T17:00+00:00",
   "titulo": "Revés para Argentina por el petróleo en Malvinas ⚖️",
   "slug": "1128-17-tribunal-mar-rechaza-frenar-petroleo-malvinas"
@@ -998,5 +973,30 @@
   "t": "2026-12-08T20:38+00:00",
   "titulo": "🖤 Muere a los 69 años Frank Miller, leyenda del cómic",
   "slug": "1208-21-muere-frank-miller-creador-de-300-y-sin-city"
+ },
+ {
+  "t": "2026-12-09T04:17+00:00",
+  "titulo": "Un ataque hutí golpea un rascacielos en Riad",
+  "slug": "1209-05-ataque-huti-rascacielos-riad-arabia-saudita"
+ },
+ {
+  "t": "2026-12-09T04:23+00:00",
+  "titulo": "Por qué el ataque a la Torre Kingdom alarma al mundo",
+  "slug": "1209-05-contexto-ataque-huti-simbolo-saudi"
+ },
+ {
+  "t": "2026-12-09T04:30+00:00",
+  "titulo": "Afganistán bombardea Pakistán en represalia",
+  "slug": "1209-05-afganistan-lanza-ataques-de-represalia-contra-pakist"
+ },
+ {
+  "t": "2026-12-09T04:34+00:00",
+  "titulo": "Hezbolá paraliza Líbano con huelga y protestas",
+  "slug": "1209-05-hezbola-intensifica-protestas-y-huelga-en-libano"
+ },
+ {
+  "t": "2026-12-09T04:41+00:00",
+  "titulo": "Bloquean ataques de IA contra el cifrado global",
+  "slug": "1209-05-anthropic-bloquea-claude-ataques-criptografia"
  }
 ]

@@ -2492,7 +2492,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros",
@@ -2539,7 +2540,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
@@ -2550,7 +2552,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
@@ -2561,7 +2564,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania",
@@ -2572,7 +2576,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania",
@@ -2583,7 +2588,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
@@ -2594,7 +2600,8 @@
   "subido": "2026-12-08T20:42:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
  },
  {
   "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
@@ -2603,6 +2610,51 @@
   "url": "https://youtu.be/Kh-cLseElYQ",
   "publicar_local": "2026-12-08T21:54:02.529932+01:00",
   "subido": "2026-12-08T20:42:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-09T04:50:29+00:00"
+ },
+ {
+  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
+  "franja": "fijo",
+  "youtube": "82aVmoVDj1o",
+  "url": "https://youtu.be/82aVmoVDj1o",
+  "publicar_local": "2026-12-09T06:02:29.905445+01:00",
+  "subido": "2026-12-09T04:50:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v",
+  "franja": "fijo",
+  "youtube": "vjkr0JkZ65Y",
+  "url": "https://youtu.be/vjkr0JkZ65Y",
+  "publicar_local": "2026-12-09T06:02:29.905445+01:00",
+  "subido": "2026-12-09T04:50:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante",
+  "franja": "fijo",
+  "youtube": "1gFZ5oPsO00",
+  "url": "https://youtu.be/1gFZ5oPsO00",
+  "publicar_local": "2026-12-09T06:02:29.905445+01:00",
+  "subido": "2026-12-09T04:50:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city",
+  "franja": "fijo",
+  "youtube": "iz-wIqYhk5o",
+  "url": "https://youtu.be/iz-wIqYhk5o",
+  "publicar_local": "2026-12-09T06:02:29.905445+01:00",
+  "subido": "2026-12-09T04:50:29+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

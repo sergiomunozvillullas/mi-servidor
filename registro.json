@@ -1,262 +1,5 @@
 [
  {
-  "t": "2026-11-30T21:39:36+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del juicio a Rodrigo Duterte #Shorts» subido y programado para el 30/11/2026 a las 23:14",
-  "ruta": "shorts/1130-22-claves-juicio-rodrigo-duterte-cpi",
-  "cuando": "2026-11-30T23:14:00+01:00",
-  "url": "https://youtu.be/cd3Qy2lceh8"
- },
- {
-  "t": "2026-11-30T21:39:38+00:00",
-  "tipo": "programado",
-  "texto": "«Hackers usan IA para vulnerar pensiones en Reino Unido 💻 #Shorts» subido y programado para el 30/11/2026 a las 23:34",
-  "ruta": "shorts/1130-22-ciberataque-con-ia-golpea-servicios-sociales-reino-u",
-  "cuando": "2026-11-30T23:34:00+01:00",
-  "url": "https://youtu.be/lFFWSut46I0"
- },
- {
-  "t": "2026-11-30T21:39:40+00:00",
-  "tipo": "programado",
-  "texto": "«Detienen a exgeneral sirio acusado de ataques químicos 🛑 #Shorts» subido y programado para el 30/11/2026 a las 23:54",
-  "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
-  "cuando": "2026-11-30T23:54:00+01:00",
-  "url": "https://youtu.be/bcnyhbQd_3s"
- },
- {
-  "t": "2026-11-30T21:39:42+00:00",
-  "tipo": "programado",
-  "texto": "«Cae en Colombia el fugado por el mortal pique de la M-30 🚔 #Shorts» subido y programado para el 01/12/2026 a las 00:14",
-  "ruta": "shorts/1130-22-detenido-en-colombia-fuga-pique-m30-madrid",
-  "cuando": "2026-12-01T00:14:00+01:00",
-  "url": "https://youtu.be/lNxIxV-kdpw"
- },
- {
-  "t": "2026-11-30T21:39:44+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1130-00-resumen-resumen-semana-29-noviembre-2026",
-  "url": "https://youtu.be/M9zy-Uwul_4"
- },
- {
-  "t": "2026-11-30T21:39:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1130-22-largo-resumen-noticias-30-noviembre-2026"
- },
- {
-  "t": "2026-11-30T21:39:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1130-22-duterte-se-declara-no-culpable-en-la-haya"
- },
- {
-  "t": "2026-11-30T21:39:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1130-22-claves-juicio-rodrigo-duterte-cpi"
- },
- {
-  "t": "2026-11-30T21:39:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1130-22-ciberataque-con-ia-golpea-servicios-sociales-reino-u"
- },
- {
-  "t": "2026-11-30T21:39:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1130-22-detenido-en-colombia-fuga-pique-m30-madrid"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«España vota este 29N con alta participación 🗳️» está despegando: +44 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
-  "url": "https://youtu.be/ZXV-PYkCcJc"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦» está despegando: +74 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
-  "url": "https://youtu.be/srs6vMCVgfU"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️» está despegando: +74 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
-  "url": "https://youtu.be/rV-A1MKBiLU"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +39 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢» está despegando: +47 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
-  "url": "https://youtu.be/76WQQYfDkhk"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨» está despegando: +35 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
-  "url": "https://youtu.be/plm5f8aguE4"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué es crucial la crisis en Ormuz 🌍» está despegando: +36 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
-  "url": "https://youtu.be/IVj9pz303QU"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Suiza vota relajar la venta de armas 🇨🇭» está despegando: +36 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
-  "url": "https://youtu.be/59ikRV-gWXY"
- },
- {
-  "t": "2026-11-30T21:39:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania lanza un ataque masivo con más de mil drones contra Rusia 🛸» está despegando: +245 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
-  "url": "https://youtu.be/oYXOvEW-XT0"
- },
- {
-  "t": "2026-12-01T16:06:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1130-22-largo-resumen-noticias-30-noviembre-2026",
-  "url": "https://youtu.be/igMpZk-waAE"
- },
- {
-  "t": "2026-12-01T16:06:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1130-22-duterte-se-declara-no-culpable-en-la-haya",
-  "url": "https://youtu.be/--kgU5eRzrI"
- },
- {
-  "t": "2026-12-01T16:06:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1130-22-claves-juicio-rodrigo-duterte-cpi",
-  "url": "https://youtu.be/cd3Qy2lceh8"
- },
- {
-  "t": "2026-12-01T16:06:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1130-22-ciberataque-con-ia-golpea-servicios-sociales-reino-u",
-  "url": "https://youtu.be/lFFWSut46I0"
- },
- {
-  "t": "2026-12-01T16:06:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
-  "url": "https://youtu.be/bcnyhbQd_3s"
- },
- {
-  "t": "2026-12-01T16:06:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1130-22-detenido-en-colombia-fuga-pique-m30-madrid",
-  "url": "https://youtu.be/lNxIxV-kdpw"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«España vota este 29N con alta participación 🗳️» está despegando: +47 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-14-espana-vota-elecciones-generales-29n",
-  "url": "https://youtu.be/ZXV-PYkCcJc"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Paquistán despliega tropas en Arabia Saudí 🇸🇦» está despegando: +31 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1129-14-paquistan-despliega-tropas-arabia-saudi",
-  "url": "https://youtu.be/srs6vMCVgfU"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves del despliegue paquistaní en Arabia Saudí 🛡️» está despegando: +135 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1129-14-contexto-pacto-defensa-paquistan-arabia-saudi",
-  "url": "https://youtu.be/rV-A1MKBiLU"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +55 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Murcia acude a los tribunales por el buque Med Emre 🚢» está despegando: +48 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1129-14-murcia-frena-traslado-buque-med-emre",
-  "url": "https://youtu.be/76WQQYfDkhk"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Incendio de petroleros en el estrecho de Ormuz 🚨» está despegando: +29 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1129-17-petroleros-incendiados-estrecho-ormuz",
-  "url": "https://youtu.be/plm5f8aguE4"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué es crucial la crisis en Ormuz 🌍» está despegando: +23 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1129-17-contexto-crisis-estrecho-ormuz",
-  "url": "https://youtu.be/IVj9pz303QU"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Suiza vota relajar la venta de armas 🇨🇭» está despegando: +26 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1129-17-suiza-referendum-exportacion-armas",
-  "url": "https://youtu.be/59ikRV-gWXY"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Soldados salvadoreños patrullan Haití 🪖» está despegando: +68 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1129-17-tropas-el-salvador-desplegadas-haiti",
-  "url": "https://youtu.be/G-deOMDRt50"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania lanza un ataque masivo con más de mil drones contra Rusia 🛸» está despegando: +94 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1129-23-ucrania-ataque-masivo-drones-planta-quimica-rusia",
-  "url": "https://youtu.be/oYXOvEW-XT0"
- },
- {
-  "t": "2026-12-01T16:07:06+00:00",
-  "tipo": "alerta",
-  "texto": "«Duterte se declara no culpable en La Haya ⚖️» está despegando: +44 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/1130-22-duterte-se-declara-no-culpable-en-la-haya",
-  "url": "https://youtu.be/--kgU5eRzrI"
- },
- {
   "t": "2026-12-01T16:07:06+00:00",
   "tipo": "alerta",
   "texto": "«Las claves del juicio a Rodrigo Duterte» está despegando: +42 vistas en la última hora (×18 su media)",
@@ -3608,5 +3351,219 @@
   "tipo": "borrado",
   "texto": "MP4 de «1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
+ },
+ {
+  "t": "2026-12-09T04:50:29+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Un ataque hutí golpea un rascacielos en , Por qué el ataque a la Torre Kingdom ala, Afganistán bombardea Pakistán en represa, Hezbolá paraliza Líbano con huelga y pro, Bloquean ataques de IA contra el cifrado)"
+ },
+ {
+  "t": "2026-12-09T04:50:33+00:00",
+  "tipo": "programado",
+  "texto": "«🇬🇧 Reino Unido enviará más misiles de largo alcance a Ucrania #Shorts» subido y programado para el 09/12/2026 a las 06:02",
+  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
+  "cuando": "2026-12-09T06:02:29.905445+01:00",
+  "url": "https://youtu.be/82aVmoVDj1o"
+ },
+ {
+  "t": "2026-12-09T04:50:36+00:00",
+  "tipo": "programado",
+  "texto": "«🇧🇷 Evacúan la Cancillería de Brasil por una amenaza con bomba #Shorts» subido y programado para el 09/12/2026 a las 06:02",
+  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v",
+  "cuando": "2026-12-09T06:02:29.905445+01:00",
+  "url": "https://youtu.be/vjkr0JkZ65Y"
+ },
+ {
+  "t": "2026-12-09T04:50:38+00:00",
+  "tipo": "programado",
+  "texto": "«📈 Los bancos centrales vuelven a subir los tipos de interés #Shorts» subido y programado para el 09/12/2026 a las 06:02",
+  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante",
+  "cuando": "2026-12-09T06:02:29.905445+01:00",
+  "url": "https://youtu.be/1gFZ5oPsO00"
+ },
+ {
+  "t": "2026-12-09T04:50:40+00:00",
+  "tipo": "programado",
+  "texto": "«🖤 Muere a los 69 años Frank Miller, leyenda del cómic #Shorts» subido y programado para el 09/12/2026 a las 06:02",
+  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city",
+  "cuando": "2026-12-09T06:02:29.905445+01:00",
+  "url": "https://youtu.be/iz-wIqYhk5o"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h",
+  "url": "https://youtu.be/leOwzkY3mi8"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros",
+  "url": "https://youtu.be/RUCwUt95JYI"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones",
+  "url": "https://youtu.be/pNvjK7fjXkw"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados",
+  "url": "https://youtu.be/lzY-0HTg94A"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille",
+  "url": "https://youtu.be/0tQk-McWYfU"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
+  "url": "https://youtu.be/blyxzbZ9jvQ"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
+  "url": "https://youtu.be/XzLu_UcGAN4"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania",
+  "url": "https://youtu.be/jGwcRAf3XX0"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania",
+  "url": "https://youtu.be/KlKC7wxh9h8"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
+  "url": "https://youtu.be/QMCS3UzRtx4"
+ },
+ {
+  "t": "2026-12-09T04:50:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
+  "url": "https://youtu.be/Kh-cLseElYQ"
+ },
+ {
+  "t": "2026-12-09T04:50:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran"
+ },
+ {
+  "t": "2026-12-09T04:50:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v"
+ },
+ {
+  "t": "2026-12-09T04:50:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante"
+ },
+ {
+  "t": "2026-12-09T04:50:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Siria cumple dos años sin Asad entre hambre y tensión 🏛️» está despegando: +49 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
+  "url": "https://youtu.be/blyxzbZ9jvQ"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Ocasio-Cortez optará al Senado en 2028 y descarta la Casa Blanca» está despegando: +58 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
+  "url": "https://youtu.be/QMCS3UzRtx4"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Una asesina se fuga de una cárcel belga vestida como su hija» está despegando: +349 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
+  "url": "https://youtu.be/Kh-cLseElYQ"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-largo-resumen-noticias-8-diciembre-2026-13h» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-aerolineas-caida-beneficios-precio-combustible-bille» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-13-nature-diez-cientificos-mas-influyentes-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-17-afd-llega-al-poder-estatal-alemania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-17-claves-triunfo-ultraderecha-alemania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-17-aoc-candidatura-senado-2028» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028"
+ },
+ {
+  "t": "2026-12-09T04:50:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1208-17-fuga-carcel-belgica-intercambio-ropa» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa"
  }
 ]

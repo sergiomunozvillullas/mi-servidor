@@ -1323,12 +1323,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1208-18-china-tecnologia-antisubmarina-dron-sigiloso",
-   "fecha": "2026-12-08",
-   "hora": "20:03",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
    "fecha": "2026-12-08",
    "hora": "21:57",
@@ -1350,6 +1344,36 @@
    "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city",
    "fecha": "2026-12-08",
    "hora": "22:57",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1209-05-ataque-huti-rascacielos-riad-arabia-saudita",
+   "fecha": "2026-12-09",
+   "hora": "06:05",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1209-05-contexto-ataque-huti-simbolo-saudi",
+   "fecha": "2026-12-09",
+   "hora": "06:25",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1209-05-afganistan-lanza-ataques-de-represalia-contra-pakist",
+   "fecha": "2026-12-09",
+   "hora": "06:45",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1209-05-hezbola-intensifica-protestas-y-huelga-en-libano",
+   "fecha": "2026-12-09",
+   "hora": "07:05",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1209-05-anthropic-bloquea-claude-ataques-criptografia",
+   "fecha": "2026-12-09",
+   "hora": "07:25",
    "ahora": true
   }
  ]

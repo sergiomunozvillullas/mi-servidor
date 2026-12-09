@@ -549,5 +549,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "hora": "05:50",
+  "auto": true,
+  "resumen": "Lo que mejor va: «La NASA revela las primeras imágenes del telesco» (45 vistas/h).",
+  "funciona": [
+   "«La NASA revela las primeras imágenes del telesco»: 45 vistas/h",
+   "«Una asesina se fuga de una cárcel belga vestida »: 44 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Sabes por qué puede salir sangre por los ojos? 👀🩸» (4.4 M)",
+   "«¿Por qué el árbol de Navidad va dentro de la casa? 🎄» (3.7 M)"
+  ],
+  "mejorar": [
+   "«El precio de los billetes de avión subirá en 202» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (34.7 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

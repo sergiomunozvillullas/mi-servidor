@@ -19,8 +19,22 @@ ultimo = {}      # (flujo, entradas) -> "AAAA-MM-DD HH:MM" de la última vez que
 historial = []   # últimas ejecuciones, para verlas en /estado
 
 
+def _ya_lanzado(vc, flujo):
+    """¿Ya hay una ejecución de ese flujo de hace menos de 5 min? (al reiniciar el servidor, el viejo y el nuevo
+    coinciden unos segundos y se lanzaba dos veces la misma tanda)."""
+    try:
+        runs = vc._gh("GET", f"/actions/workflows/{flujo}/runs?per_page=3&event=workflow_dispatch", timeout=20).json().get("workflow_runs", [])
+        ahora = datetime.now(timezone.utc)
+        return any((ahora - datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))).total_seconds() < 300 for r in runs)
+    except Exception:
+        return False
+
+
 def _lanzar(flujo, entradas):
     import videoclip_web as vc
+    if not entradas and _ya_lanzado(vc, flujo):
+        print(f"[programador] {flujo}: ya lanzado hace un momento, no lo repito", flush=True)
+        return True
     try:
         r = vc._gh("POST", f"/actions/workflows/{flujo}/dispatches", timeout=30,
                    json={"ref": "main", **({"inputs": entradas} if entradas else {})})

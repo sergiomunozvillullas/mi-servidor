@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-29T01:22+00:00",
-  "titulo": "Ucrania ataca buques rusos en Libia 🚢",
-  "slug": "1129-02-ucrania-ataca-buques-rusos-en-libia"
- },
- {
-  "t": "2026-11-29T01:24+00:00",
-  "titulo": "EE. UU. repele un enjambre de drones en Reino Unido 🛸",
-  "slug": "1129-02-eeuu-repele-drones-base-britanica"
- },
- {
-  "t": "2026-11-29T01:26+00:00",
-  "titulo": "Un muerto y seis heridos en una fiesta en Florida 🚨",
-  "slug": "1129-02-tiroteo-fiesta-airbnb-florida-thanksgiving"
- },
- {
-  "t": "2026-11-29T01:33+00:00",
-  "titulo": "Netanyahu ofrece el poder y tiroteo en Florida 🌍",
-  "slug": "1129-02-largo-resumen-noticias-mundo-cuatro-horas-29-noviemb"
- },
- {
-  "t": "2026-11-29T13:17+00:00",
-  "titulo": "España vota este 29N con alta participación 🗳️",
-  "slug": "1129-14-espana-vota-elecciones-generales-29n"
- },
- {
   "t": "2026-11-29T13:19+00:00",
   "titulo": "Paquistán despliega tropas en Arabia Saudí 🇸🇦",
   "slug": "1129-14-paquistan-despliega-tropas-arabia-saudi"
@@ -998,5 +973,30 @@
   "t": "2026-12-09T09:04+00:00",
   "titulo": "Ataque a un rascacielos en Riad y adiós de Pelosi 🌍",
   "slug": "1209-09-largo-ataque-en-riad-y-despedida-de-pelosi"
+ },
+ {
+  "t": "2026-12-09T12:21+00:00",
+  "titulo": "Reino Unido destapa cientos de redes globales de agresiones sexuales 🚨",
+  "slug": "1209-13-reino-unido-redes-globales-violaciones"
+ },
+ {
+  "t": "2026-12-09T12:27+00:00",
+  "titulo": "EE. UU. al borde del cierre de Gobierno antes de Navidad 🇺🇸",
+  "slug": "1209-13-eeuu-riesgo-cierre-gobierno-navidad"
+ },
+ {
+  "t": "2026-12-09T12:33+00:00",
+  "titulo": "Histórica maniobra espacial de Europa y Japón sobre Mercurio 🚀",
+  "slug": "1209-13-mision-bepicolombo-separacion-mercurio"
+ },
+ {
+  "t": "2026-12-09T12:40+00:00",
+  "titulo": "El Supremo confirma la absolución definitiva de Dani Alves ⚖️",
+  "slug": "1209-13-supremo-confirma-absolucion-dani-alves"
+ },
+ {
+  "t": "2026-12-09T12:49+00:00",
+  "titulo": "Alves absuelto, redes Pelicot y bloqueo a Claude 🔴",
+  "slug": "1209-13-largo-mundo-en-4-horas-09-diciembre-2026"
  }
 ]

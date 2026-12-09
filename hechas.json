@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-28T17:00+00:00",
-  "titulo": "Revés para Argentina por el petróleo en Malvinas ⚖️",
-  "slug": "1128-17-tribunal-mar-rechaza-frenar-petroleo-malvinas"
- },
- {
-  "t": "2026-11-28T17:02+00:00",
-  "titulo": "Tragedia en Afganistán: explosión en una escuela 💥",
-  "slug": "1128-18-explosion-escuela-este-afganistan"
- },
- {
-  "t": "2026-11-28T17:04+00:00",
-  "titulo": "La crisis migratoria desborda El Hierro 🚨",
-  "slug": "1128-18-crisis-migratoria-desborda-el-hierro"
- },
- {
-  "t": "2026-11-28T17:06+00:00",
-  "titulo": "Violentas protestas sacuden la capital de Albania 🔴",
-  "slug": "1128-18-protestas-violentas-albania-dimision-rama"
- },
- {
-  "t": "2026-11-29T01:19+00:00",
-  "titulo": "Netanyahu propone ceder el poder a Eisenkot 🇮🇱",
-  "slug": "1129-02-netanyahu-ofrece-gobierno-unidad-eisenkot"
- },
- {
   "t": "2026-11-29T01:22+00:00",
   "titulo": "Ucrania ataca buques rusos en Libia 🚢",
   "slug": "1129-02-ucrania-ataca-buques-rusos-en-libia"
@@ -998,5 +973,30 @@
   "t": "2026-12-09T04:41+00:00",
   "titulo": "Bloquean ataques de IA contra el cifrado global",
   "slug": "1209-05-anthropic-bloquea-claude-ataques-criptografia"
+ },
+ {
+  "t": "2026-12-09T08:20+00:00",
+  "titulo": "Nancy Pelosi se despide del Congreso de EE. UU. 🏛️",
+  "slug": "1209-09-nancy-pelosi-despedida-congreso-eeuu"
+ },
+ {
+  "t": "2026-12-09T08:32+00:00",
+  "titulo": "Europa abre la puerta a negociar la seguridad con Rusia 🕊️",
+  "slug": "1209-09-reuniones-bruselas-seguridad-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-09T08:42+00:00",
+  "titulo": "América Latina fue la región más letal para la prensa en 2026 📰",
+  "slug": "1209-09-rsf-informe-periodistas-asesinados-2026"
+ },
+ {
+  "t": "2026-12-09T08:51+00:00",
+  "titulo": "El Congreso acusa a la CIA por el síndrome de La Habana 🕵️",
+  "slug": "1209-09-congreso-eeuu-cia-sindrome-habana"
+ },
+ {
+  "t": "2026-12-09T09:04+00:00",
+  "titulo": "Ataque a un rascacielos en Riad y adiós de Pelosi 🌍",
+  "slug": "1209-09-largo-ataque-en-riad-y-despedida-de-pelosi"
  }
 ]

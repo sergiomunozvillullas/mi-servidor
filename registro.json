@@ -1152,5 +1152,183 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-3142-lapa» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-vuelo-3142-lapa"
+ },
+ {
+  "t": "2026-12-09T07:55:22+00:00",
+  "tipo": "programado",
+  "texto": "«El vuelo que cayó por no decir UNA palabra ✈️ #Shorts» subido y programado para el 09/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-52-avianca-combustible",
+  "cuando": "2026-12-09T12:30:00+01:00",
+  "url": "https://youtu.be/8m6w8igK9kc"
+ },
+ {
+  "t": "2026-12-09T07:55:25+00:00",
+  "tipo": "programado",
+  "texto": "«El Tu-144: El primer avión supersónico de la historia ✈️ #Shorts» subido y programado para el 09/12/2026 a las 15:00",
+  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
+  "cuando": "2026-12-09T15:00:00+01:00",
+  "url": "https://youtu.be/jop4PpuBjis"
+ },
+ {
+  "t": "2026-12-09T07:55:27+00:00",
+  "tipo": "programado",
+  "texto": "«La LUCHA del vuelo 261 de Alaska Airlines ✈️ #Shorts» subido y programado para el 09/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-261-alaska-airlines",
+  "cuando": "2026-12-09T17:30:00+01:00",
+  "url": "https://youtu.be/DFtz1NmVsiM"
+ },
+ {
+  "t": "2026-12-09T07:55:30+00:00",
+  "tipo": "programado",
+  "texto": "«El MILAGRO del Vuelo 243 de Aloha Airlines ✈️» subido y programado para el 09/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-243-aloha-airlines",
+  "cuando": "2026-12-09T14:00:00+01:00",
+  "url": "https://youtu.be/UiOc1OQOFk0"
+ },
+ {
+  "t": "2026-12-09T07:55:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-3142-lapa",
+  "url": "https://youtu.be/_UzXTfjafJk"
+ },
+ {
+  "t": "2026-12-09T07:55:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-3054-tam",
+  "url": "https://youtu.be/RoX_DJcYGc0"
+ },
+ {
+  "t": "2026-12-09T07:55:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-x-15-avion-cohete-espacio",
+  "url": "https://youtu.be/ZS9poV6wCW8"
+ },
+ {
+  "t": "2026-12-09T07:55:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-choque-gol-1907-brasil",
+  "url": "https://youtu.be/hXxre3c7yWQ"
+ },
+ {
+  "t": "2026-12-09T07:55:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
+  "url": "https://youtu.be/JNLs4MMqqzQ"
+ },
+ {
+  "t": "2026-12-09T07:55:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-52-avianca-combustible"
+ },
+ {
+  "t": "2026-12-09T07:55:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico"
+ },
+ {
+  "t": "2026-12-09T07:55:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-261-alaska-airlines"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️» está despegando: +225 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
+  "url": "https://youtu.be/XoRP4Iu1qgA"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«¡El planeo sin motores más largo de la historia! ✈️» está despegando: +52 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-236-air-transat",
+  "url": "https://youtu.be/Qg-4iIXaILk"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«El TRÁGICO final del Concorde ✈️» está despegando: +57 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
+  "url": "https://youtu.be/XD5wAYcJfbE"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«LaMia 2933: La tragedia del Chapecoense ✈️» está despegando: +70 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
+  "url": "https://youtu.be/YQ0OLO_YYsA"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«El primer vuelo supersónico de la historia 🚀» está despegando: +311 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
+  "url": "https://youtu.be/BH16eQGTMvY"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«La ALARMA que sonó 52 SEGUNDOS sin ser escuchada ✈️» está despegando: +338 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-3142-lapa",
+  "url": "https://youtu.be/_UzXTfjafJk"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico desastre del vuelo 3054 de TAM ✈️» está despegando: +376 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-3054-tam",
+  "url": "https://youtu.be/RoX_DJcYGc0"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión cohete que tocó el espacio 🚀» está despegando: +376 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-x-15-avion-cohete-espacio",
+  "url": "https://youtu.be/ZS9poV6wCW8"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "alerta",
+  "texto": "«El choque aéreo que paralizó a Brasil ✈️» está despegando: +439 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-choque-gol-1907-brasil",
+  "url": "https://youtu.be/hXxre3c7yWQ"
+ },
+ {
+  "t": "2026-12-09T07:55:41+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-09T07:55:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-3054-tam» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-3054-tam"
+ },
+ {
+  "t": "2026-12-09T07:55:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-x-15-avion-cohete-espacio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-x-15-avion-cohete-espacio"
+ },
+ {
+  "t": "2026-12-09T07:55:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-choque-gol-1907-brasil» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-choque-gol-1907-brasil"
+ },
+ {
+  "t": "2026-12-09T07:55:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-236-air-transat-planeo-azores» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores"
  }
 ]

@@ -117,5 +117,30 @@
    "MÍO: aviones en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "hora": "08:55",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El choque aéreo que paralizó a Brasil ✈️» (42 vistas/h).",
+  "funciona": [
+   "«El choque aéreo que paralizó a Brasil ✈️»: 42 vistas/h",
+   "«El avión cohete que tocó el espacio 🚀»: 32 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Sabes por qué puede salir sangre por los ojos? 👀🩸» (4.5 M)",
+   "«¿Por qué el árbol de Navidad va dentro de la casa? 🎄» (3.7 M)"
+  ],
+  "mejorar": [
+   "«¡El MAYOR planeo de la historia! Vuelo 236 de Ai» va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

@@ -232,6 +232,26 @@
    "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
    "fecha": "2026-12-08",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-52-avianca-combustible",
+   "fecha": "2026-12-09",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
+   "fecha": "2026-12-09",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-261-alaska-airlines",
+   "fecha": "2026-12-09",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-243-aloha-airlines",
+   "fecha": "2026-12-09",
+   "hora": "14:00"
   }
  ]
 }

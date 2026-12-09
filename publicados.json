@@ -392,7 +392,8 @@
   "subido": "2026-12-08T14:55:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T07:55:19+00:00"
  },
  {
   "ruta": "shorts/cn-x-15-avion-cohete-espacio",
@@ -403,7 +404,8 @@
   "subido": "2026-12-08T14:55:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T07:55:19+00:00"
  },
  {
   "ruta": "shorts/cn-choque-gol-1907-brasil",
@@ -414,7 +416,8 @@
   "subido": "2026-12-08T14:55:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-09T07:55:19+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
@@ -423,6 +426,51 @@
   "url": "https://youtu.be/JNLs4MMqqzQ",
   "publicar_local": "2026-12-08T20:30:00+01:00",
   "subido": "2026-12-08T14:55:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-09T07:55:19+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-52-avianca-combustible",
+  "franja": "fijo",
+  "youtube": "8m6w8igK9kc",
+  "url": "https://youtu.be/8m6w8igK9kc",
+  "publicar_local": "2026-12-09T12:30:00+01:00",
+  "subido": "2026-12-09T07:55:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
+  "franja": "fijo",
+  "youtube": "jop4PpuBjis",
+  "url": "https://youtu.be/jop4PpuBjis",
+  "publicar_local": "2026-12-09T15:00:00+01:00",
+  "subido": "2026-12-09T07:55:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-261-alaska-airlines",
+  "franja": "fijo",
+  "youtube": "DFtz1NmVsiM",
+  "url": "https://youtu.be/DFtz1NmVsiM",
+  "publicar_local": "2026-12-09T17:30:00+01:00",
+  "subido": "2026-12-09T07:55:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-243-aloha-airlines",
+  "franja": "fijo",
+  "youtube": "UiOc1OQOFk0",
+  "url": "https://youtu.be/UiOc1OQOFk0",
+  "publicar_local": "2026-12-09T14:00:00+01:00",
+  "subido": "2026-12-09T07:55:19+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

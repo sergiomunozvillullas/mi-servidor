@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Jason",
+ "escenas": [
+  {
+   "texto": "Ella es Lucía. Y él es *Jason*, el otro protagonista de GTA seis.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los dos juegan en *Leonida*, un estado inspirado en Florida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48358/48358-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su ciudad principal es *Vice City*, inspirada en Miami.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1235/1235-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se presentan como *pareja de criminales*, pero con un lado más humano.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/63/63-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y todo tiene *neón*, calor y problemas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41537/41537-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te quedas con Jason o con *Lucía*? Te leo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47491/47491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

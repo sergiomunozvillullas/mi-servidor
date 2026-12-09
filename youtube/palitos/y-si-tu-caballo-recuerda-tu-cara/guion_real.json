@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Caballo",
+ "escenas": [
+  {
+   "texto": "¿Y si tu caballo *te recuerda*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1157/1157-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los estudios dicen que reconoce *tu cara* aunque no vea más que una foto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1155/1155-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y sabe cuándo *sonríes* o cuándo estás enfadado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9840/9840-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Por eso se acerca más cuando estás *triste*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17790/17790-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hoy, míralo a los ojos. Él *te ve*. ¿Montas o cuidas caballos?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9861/9861-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

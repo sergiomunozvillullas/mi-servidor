@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Venus",
+ "escenas": [
+  {
+   "texto": "En Venus, un *día* dura más que un *año*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14540/14540-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Gira sobre sí misma en *doscientos cuarenta y tres* días terrestres.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14145/14145-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y da la vuelta al Sol en solo *doscientos veinticinco*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10011/10011-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Además gira *al revés* que casi todos los planetas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14151/14151-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Allí el Sol sale por el *oeste*. ¿Te irías a vivir?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19218/19218-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

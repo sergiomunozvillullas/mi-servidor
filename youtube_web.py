@@ -456,8 +456,9 @@ def _modelos_gemini(clave):
 
         def nota(n):
             v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
-            return (0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2, -(float(v.group(1)) if v else 0))
-        _modelos_ia.update(t=time.time(), lista=sorted(buenos, key=nota)[:3])
+            # el chat usa primero los «lite»: más cuota gratis y más rápidos (los «flash» los gastan noticias y comentarios)
+            return (0 if "lite" in n else 1 if "flash" in n else 2, -(float(v.group(1)) if v else 0))
+        _modelos_ia.update(t=time.time(), lista=sorted(buenos, key=nota)[:6])
     except Exception:
         pass
     return _modelos_ia["lista"] or ["gemini-2.5-flash"]
@@ -554,22 +555,3 @@ def api_preparar_chat():
     threading.Thread(target=lambda: (_cache_contexto(), _modelos_gemini(os.environ.get("GOOGLE_AI_KEY", ""))), daemon=True).start()
     return jsonify({"ok": True})
 
-
-def _prueba_chat():  # al arrancar: deja en el registro de Render si la IA del chat contesta (para diagnosticar)
-    clave = os.environ.get("GOOGLE_AI_KEY", "")
-    if not clave:
-        print("[chat] prueba: sin GOOGLE_AI_KEY", flush=True)
-        return
-    ms = _modelos_gemini(clave)
-    print(f"[chat] prueba: modelos {ms}", flush=True)
-    for m in ms:
-        for gc in ({"maxOutputTokens": 20, "thinkingConfig": {"thinkingBudget": 0}}, {"maxOutputTokens": 20}):
-            try:
-                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", timeout=40,
-                                  json={"contents": [{"parts": [{"text": "Di OK"}]}], "generationConfig": gc}, headers={"x-goog-api-key": clave})
-                print(f"[chat] prueba {m} {list(gc)}: {r.status_code} {r.text[:250]}", flush=True)
-            except Exception as e:
-                print(f"[chat] prueba {m}: {e}", flush=True)
-
-
-threading.Thread(target=_prueba_chat, daemon=True).start()

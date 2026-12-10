@@ -397,5 +397,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-232-united-airlines",
   "titulo": "Vuelo 232: El aterrizaje imposible del DC-10 ✈️"
+ },
+ {
+  "t": "2026-12-10T14:27+00:00",
+  "tema": "Vuelo 191 de American Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-191-american-airlines",
+  "titulo": "El trágico Vuelo 191 de American Airlines ✈️"
+ },
+ {
+  "t": "2026-12-10T14:32+00:00",
+  "tema": "Boeing 737 MAX",
+  "formato": "vertical",
+  "slug": "cn-el-escandalo-del-boeing-737-max",
+  "titulo": "El oscuro secreto del Boeing 737 MAX ✈️"
+ },
+ {
+  "t": "2026-12-10T14:38+00:00",
+  "tema": "Vuelo 587 de American Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-587-american-airlines",
+  "titulo": "El trágico secreto del vuelo 587 en Nueva York ✈️"
+ },
+ {
+  "t": "2026-12-10T14:46+00:00",
+  "tema": "Vuelo 302 de Ethiopian Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-302-ethiopian-airlines-mcas",
+  "titulo": "El fallo del 737 MAX que costó 157 vidas ✈️"
  }
 ]

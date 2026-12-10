@@ -1527,5 +1527,107 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-3407-colgan-air» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-vuelo-3407-colgan-air"
+ },
+ {
+  "t": "2026-12-10T14:46:22+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico Vuelo 191 de American Airlines ✈️ #Shorts» subido y programado para el 10/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-191-american-airlines",
+  "cuando": "2026-12-10T19:30:00+01:00",
+  "url": "https://youtu.be/zrXl39HX3xg"
+ },
+ {
+  "t": "2026-12-10T14:46:25+00:00",
+  "tipo": "programado",
+  "texto": "«El oscuro secreto del Boeing 737 MAX ✈️ #Shorts» subido y programado para el 10/12/2026 a las 21:00",
+  "ruta": "shorts/cn-el-escandalo-del-boeing-737-max",
+  "cuando": "2026-12-10T21:00:00+01:00",
+  "url": "https://youtu.be/GZ3tG138NGE"
+ },
+ {
+  "t": "2026-12-10T14:46:27+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico secreto del vuelo 587 en Nueva York ✈️ #Shorts» subido y programado para el 10/12/2026 a las 22:30",
+  "ruta": "shorts/cn-vuelo-587-american-airlines",
+  "cuando": "2026-12-10T22:30:00+01:00",
+  "url": "https://youtu.be/u2IxMF5cItg"
+ },
+ {
+  "t": "2026-12-10T14:46:30+00:00",
+  "tipo": "programado",
+  "texto": "«El fallo del 737 MAX que costó 157 vidas ✈️» subido y programado para el 10/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas",
+  "cuando": "2026-12-10T20:30:00+01:00",
+  "url": "https://youtu.be/cKpWkKDCJfE"
+ },
+ {
+  "t": "2026-12-10T14:46:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-asiana-214-san-francisco",
+  "url": "https://youtu.be/QIYsVS8jM7s"
+ },
+ {
+  "t": "2026-12-10T14:46:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes",
+  "url": "https://youtu.be/kQGRgpIczvQ"
+ },
+ {
+  "t": "2026-12-10T14:46:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-232-united-airlines",
+  "url": "https://youtu.be/5B7QpAe8MmM"
+ },
+ {
+  "t": "2026-12-10T14:46:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-191-american-airlines"
+ },
+ {
+  "t": "2026-12-10T14:46:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-escandalo-del-boeing-737-max"
+ },
+ {
+  "t": "2026-12-10T14:46:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-587-american-airlines"
+ },
+ {
+  "t": "2026-12-10T14:46:33+00:00",
+  "tipo": "alerta",
+  "texto": "«El primer accidente fatal del Boeing 777 ✈️» está despegando: +76 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-asiana-214-san-francisco",
+  "url": "https://youtu.be/QIYsVS8jM7s"
+ },
+ {
+  "t": "2026-12-10T14:46:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-asiana-214-san-francisco» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-asiana-214-san-francisco"
+ },
+ {
+  "t": "2026-12-10T14:46:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-lockheed-c5-galaxy-sobrecostes» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes"
+ },
+ {
+  "t": "2026-12-10T14:46:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-misterio-vuelo-800-twa» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-misterio-vuelo-800-twa"
+ },
+ {
+  "t": "2026-12-10T14:46:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-232-united-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-232-united-airlines"
  }
 ]

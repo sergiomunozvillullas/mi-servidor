@@ -512,7 +512,8 @@
   "subido": "2026-12-10T08:08:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T14:46:19+00:00"
  },
  {
   "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes",
@@ -523,7 +524,8 @@
   "subido": "2026-12-10T08:08:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T14:46:19+00:00"
  },
  {
   "ruta": "shorts/cn-misterio-vuelo-800-twa",
@@ -534,7 +536,8 @@
   "subido": "2026-12-10T08:08:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T14:46:19+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-232-united-airlines",
@@ -543,6 +546,51 @@
   "url": "https://youtu.be/5B7QpAe8MmM",
   "publicar_local": "2026-12-10T14:00:00+01:00",
   "subido": "2026-12-10T08:08:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-10T14:46:19+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-191-american-airlines",
+  "franja": "fijo",
+  "youtube": "zrXl39HX3xg",
+  "url": "https://youtu.be/zrXl39HX3xg",
+  "publicar_local": "2026-12-10T19:30:00+01:00",
+  "subido": "2026-12-10T14:46:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-escandalo-del-boeing-737-max",
+  "franja": "fijo",
+  "youtube": "GZ3tG138NGE",
+  "url": "https://youtu.be/GZ3tG138NGE",
+  "publicar_local": "2026-12-10T21:00:00+01:00",
+  "subido": "2026-12-10T14:46:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-587-american-airlines",
+  "franja": "fijo",
+  "youtube": "u2IxMF5cItg",
+  "url": "https://youtu.be/u2IxMF5cItg",
+  "publicar_local": "2026-12-10T22:30:00+01:00",
+  "subido": "2026-12-10T14:46:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas",
+  "franja": "fijo",
+  "youtube": "cKpWkKDCJfE",
+  "url": "https://youtu.be/cKpWkKDCJfE",
+  "publicar_local": "2026-12-10T20:30:00+01:00",
+  "subido": "2026-12-10T14:46:19+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

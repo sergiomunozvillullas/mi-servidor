@@ -287,6 +287,26 @@
    "ruta": "largos/cn-vuelo-232-united-airlines",
    "fecha": "2026-12-10",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-191-american-airlines",
+   "fecha": "2026-12-10",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-el-escandalo-del-boeing-737-max",
+   "fecha": "2026-12-10",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-587-american-airlines",
+   "fecha": "2026-12-10",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas",
+   "fecha": "2026-12-10",
+   "hora": "20:30"
   }
  ]
 }

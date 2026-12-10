@@ -1382,5 +1382,150 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-243-aloha-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-243-aloha-airlines"
+ },
+ {
+  "t": "2026-12-10T08:08:14+00:00",
+  "tipo": "programado",
+  "texto": "«El primer accidente fatal del Boeing 777 ✈️ #Shorts» subido y programado para el 10/12/2026 a las 12:30",
+  "ruta": "shorts/cn-asiana-214-san-francisco",
+  "cuando": "2026-12-10T12:30:00+01:00",
+  "url": "https://youtu.be/QIYsVS8jM7s"
+ },
+ {
+  "t": "2026-12-10T08:08:17+00:00",
+  "tipo": "programado",
+  "texto": "«¿El avión militar que casi arruina a su creador? ✈️ #Shorts» subido y programado para el 10/12/2026 a las 15:00",
+  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes",
+  "cuando": "2026-12-10T15:00:00+01:00",
+  "url": "https://youtu.be/kQGRgpIczvQ"
+ },
+ {
+  "t": "2026-12-10T08:08:19+00:00",
+  "tipo": "programado",
+  "texto": "«La chispa que destruyó este Boeing 747 ✈️ #Shorts» subido y programado para el 10/12/2026 a las 17:30",
+  "ruta": "shorts/cn-misterio-vuelo-800-twa",
+  "cuando": "2026-12-10T17:30:00+01:00",
+  "url": "https://youtu.be/7HnLVyeAb5E"
+ },
+ {
+  "t": "2026-12-10T08:08:22+00:00",
+  "tipo": "programado",
+  "texto": "«Vuelo 232: El aterrizaje imposible del DC-10 ✈️» subido y programado para el 10/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-232-united-airlines",
+  "cuando": "2026-12-10T14:00:00+01:00",
+  "url": "https://youtu.be/5B7QpAe8MmM"
+ },
+ {
+  "t": "2026-12-10T08:08:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-52-avianca-combustible",
+  "url": "https://youtu.be/8m6w8igK9kc"
+ },
+ {
+  "t": "2026-12-10T08:08:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
+  "url": "https://youtu.be/jop4PpuBjis"
+ },
+ {
+  "t": "2026-12-10T08:08:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-261-alaska-airlines",
+  "url": "https://youtu.be/DFtz1NmVsiM"
+ },
+ {
+  "t": "2026-12-10T08:08:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-243-aloha-airlines",
+  "url": "https://youtu.be/UiOc1OQOFk0"
+ },
+ {
+  "t": "2026-12-10T08:08:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia",
+  "url": "https://youtu.be/qOCAT0Qc1Hs"
+ },
+ {
+  "t": "2026-12-10T08:08:23+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-3407-colgan-air",
+  "url": "https://youtu.be/aNwy-Kpqng8"
+ },
+ {
+  "t": "2026-12-10T08:08:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-asiana-214-san-francisco"
+ },
+ {
+  "t": "2026-12-10T08:08:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes"
+ },
+ {
+  "t": "2026-12-10T08:08:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-misterio-vuelo-800-twa"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "alerta",
+  "texto": "«El vuelo que cayó por no decir UNA palabra ✈️» está despegando: +425 vistas en la última hora (×21 su media)",
+  "ruta": "shorts/cn-vuelo-52-avianca-combustible",
+  "url": "https://youtu.be/8m6w8igK9kc"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "alerta",
+  "texto": "«El Tu-144: El primer avión supersónico de la historia ✈️» está despegando: +265 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
+  "url": "https://youtu.be/jop4PpuBjis"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "alerta",
+  "texto": "«La LUCHA del vuelo 261 de Alaska Airlines ✈️» está despegando: +148 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/cn-vuelo-261-alaska-airlines",
+  "url": "https://youtu.be/DFtz1NmVsiM"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "alerta",
+  "texto": "«El helicóptero más grande y su mayor tragedia 💥» está despegando: +304 vistas en la última hora (×20 su media)",
+  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia",
+  "url": "https://youtu.be/qOCAT0Qc1Hs"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "alerta",
+  "texto": "«La fatiga oculta del Vuelo 3407 ✈️» está despegando: +246 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-vuelo-3407-colgan-air",
+  "url": "https://youtu.be/aNwy-Kpqng8"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-tragedia-mil-mi-26-chechenia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia"
+ },
+ {
+  "t": "2026-12-10T08:08:32+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-3407-colgan-air» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-3407-colgan-air"
  }
 ]

@@ -488,7 +488,8 @@
   "subido": "2026-12-09T08:35:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:08:11+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-3407-colgan-air",
@@ -497,6 +498,51 @@
   "url": "https://youtu.be/aNwy-Kpqng8",
   "publicar_local": "2026-12-09T15:30:00+01:00",
   "subido": "2026-12-09T08:35:23+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:08:11+00:00"
+ },
+ {
+  "ruta": "shorts/cn-asiana-214-san-francisco",
+  "franja": "fijo",
+  "youtube": "QIYsVS8jM7s",
+  "url": "https://youtu.be/QIYsVS8jM7s",
+  "publicar_local": "2026-12-10T12:30:00+01:00",
+  "subido": "2026-12-10T08:08:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes",
+  "franja": "fijo",
+  "youtube": "kQGRgpIczvQ",
+  "url": "https://youtu.be/kQGRgpIczvQ",
+  "publicar_local": "2026-12-10T15:00:00+01:00",
+  "subido": "2026-12-10T08:08:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-misterio-vuelo-800-twa",
+  "franja": "fijo",
+  "youtube": "7HnLVyeAb5E",
+  "url": "https://youtu.be/7HnLVyeAb5E",
+  "publicar_local": "2026-12-10T17:30:00+01:00",
+  "subido": "2026-12-10T08:08:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-232-united-airlines",
+  "franja": "fijo",
+  "youtube": "5B7QpAe8MmM",
+  "url": "https://youtu.be/5B7QpAe8MmM",
+  "publicar_local": "2026-12-10T14:00:00+01:00",
+  "subido": "2026-12-10T08:08:11+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

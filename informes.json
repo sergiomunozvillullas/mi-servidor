@@ -142,5 +142,30 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "hora": "09:08",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El vuelo que cayó por no decir UNA palabra ✈️» (21 vistas/h).",
+  "funciona": [
+   "«El vuelo que cayó por no decir UNA palabra ✈️»: 21 vistas/h",
+   "«El helicóptero más grande y su mayor tragedia 💥»: 15 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué las invitadas no van de blanco a una boda? 🤍» (8.9 M)",
+   "«¿Qué Pasaría Si Un Pájaro Construyera un Nido en Tu Barba» (2.8 M)"
+  ],
+  "mejorar": [
+   "«El MILAGRO del Vuelo 243 de Aloha Airlines ✈️» va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

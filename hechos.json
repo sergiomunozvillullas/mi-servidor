@@ -369,5 +369,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-9-british-airways",
   "titulo": "¡Los 4 motores cayeron a la vez! El Vuelo 009 de British Airways ✈️"
+ },
+ {
+  "t": "2026-12-10T07:31+00:00",
+  "tema": "Vuelo 214 de Asiana Airlines",
+  "formato": "vertical",
+  "slug": "cn-asiana-214-san-francisco",
+  "titulo": "El primer accidente fatal del Boeing 777 ✈️"
+ },
+ {
+  "t": "2026-12-10T07:43+00:00",
+  "tema": "Lockheed C-5 Galaxy",
+  "formato": "vertical",
+  "slug": "cn-lockheed-c5-galaxy-sobrecostes",
+  "titulo": "¿El avión militar que casi arruina a su creador? ✈️"
+ },
+ {
+  "t": "2026-12-10T07:55+00:00",
+  "tema": "Vuelo 800 de TWA",
+  "formato": "vertical",
+  "slug": "cn-misterio-vuelo-800-twa",
+  "titulo": "La chispa que destruyó este Boeing 747 ✈️"
+ },
+ {
+  "t": "2026-12-10T08:08+00:00",
+  "tema": "Vuelo 232 de United Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-232-united-airlines",
+  "titulo": "Vuelo 232: El aterrizaje imposible del DC-10 ✈️"
  }
 ]

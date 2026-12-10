@@ -267,6 +267,26 @@
    "ruta": "largos/cn-vuelo-9-british-airways",
    "fecha": "2026-12-09",
    "hora": "14:30"
+  },
+  {
+   "ruta": "shorts/cn-asiana-214-san-francisco",
+   "fecha": "2026-12-10",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes",
+   "fecha": "2026-12-10",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-misterio-vuelo-800-twa",
+   "fecha": "2026-12-10",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-232-united-airlines",
+   "fecha": "2026-12-10",
+   "hora": "14:00"
   }
  ]
 }

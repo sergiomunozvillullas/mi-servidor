@@ -2684,7 +2684,8 @@
   "subido": "2026-12-10T01:02:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T04:58:15+00:00"
  },
  {
   "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto",
@@ -2695,7 +2696,8 @@
   "subido": "2026-12-10T01:02:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T04:58:15+00:00"
  },
  {
   "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia",
@@ -2706,7 +2708,8 @@
   "subido": "2026-12-10T01:02:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T04:58:15+00:00"
  },
  {
   "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog",
@@ -2717,7 +2720,8 @@
   "subido": "2026-12-10T01:02:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T04:58:15+00:00"
  },
  {
   "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp",
@@ -2728,7 +2732,8 @@
   "subido": "2026-12-10T01:02:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T04:58:15+00:00"
  },
  {
   "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump",
@@ -2737,6 +2742,62 @@
   "url": "https://youtu.be/t0T3Xg6dluw",
   "publicar_local": "2026-12-10T03:37:00+01:00",
   "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-10T04:58:15+00:00"
+ },
+ {
+  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "vsGI4s8ud-o",
+  "url": "https://youtu.be/vsGI4s8ud-o",
+  "publicar_local": "2026-12-10T06:23:00+01:00",
+  "subido": "2026-12-10T04:58:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n",
+  "franja": "fijo",
+  "youtube": "oPRuOR6nxCc",
+  "url": "https://youtu.be/oPRuOR6nxCc",
+  "publicar_local": "2026-12-10T06:13:00+01:00",
+  "subido": "2026-12-10T04:58:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
+  "franja": "fijo",
+  "youtube": "S-jsTQ3vMos",
+  "url": "https://youtu.be/S-jsTQ3vMos",
+  "publicar_local": "2026-12-10T06:33:00+01:00",
+  "subido": "2026-12-10T04:58:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
+  "franja": "fijo",
+  "youtube": "HAiVxErp2fE",
+  "url": "https://youtu.be/HAiVxErp2fE",
+  "publicar_local": "2026-12-10T06:53:00+01:00",
+  "subido": "2026-12-10T04:58:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u",
+  "franja": "fijo",
+  "youtube": "Yy4r3JUMEFI",
+  "url": "https://youtu.be/Yy4r3JUMEFI",
+  "publicar_local": "2026-12-10T07:13:00+01:00",
+  "subido": "2026-12-10T04:58:15+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

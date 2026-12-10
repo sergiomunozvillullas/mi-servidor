@@ -1,119 +1,5 @@
 [
  {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
-  "texto": "«Detienen a exgeneral sirio acusado de ataques químicos 🛑» está despegando: +40 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
-  "url": "https://youtu.be/bcnyhbQd_3s"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
-  "texto": "«EE.UU. advierte que la guerra de Ucrania puede extenderse» está despegando: +582 vistas en la última hora (×28 su media)",
-  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
-  "url": "https://youtu.be/3N_LmAPVtaI"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Qué significa la alerta sobre la extensión de la guerra?» está despegando: +585 vistas en la última hora (×28 su media)",
-  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
-  "url": "https://youtu.be/05DiobXjLF4"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
-  "texto": "«José Félix Tezanos dimite como presidente del CIS» está despegando: +980 vistas en la última hora (×27 su media)",
-  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana",
-  "url": "https://youtu.be/T1LhqCpgjpA"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
-  "texto": "«EE.UU. acusa a China de probar un arma espacial antisatélite» está despegando: +983 vistas en la última hora (×27 su media)",
-  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial",
-  "url": "https://youtu.be/8OLjpCPRWVw"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
-  "texto": "«El Salvador juzga a más de 500 presuntos líderes pandilleros» está despegando: +945 vistas en la última hora (×27 su media)",
-  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele",
-  "url": "https://youtu.be/_FrW5nwlUj0"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1202-15-largo-noticias-4-horas-2-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1202-15-largo-noticias-4-horas-2-diciembre-2026"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1202-14-marco-rubio-guerra-ucrania-europa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1202-14-contexto-alerta-expansion-guerra-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1202-14-tezanos-dimite-presidente-cis-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1202-14-tezanos-dimite-presidente-cis-espana"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1202-14-eeuu-acusa-china-prueba-arma-espacial» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1202-14-eeuu-acusa-china-prueba-arma-espacial"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1202-14-el-salvador-juicio-masivo-pandilleros-bukele» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1202-14-el-salvador-juicio-masivo-pandilleros-bukele"
- },
- {
-  "t": "2026-12-04T10:41:30+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Cinco muertos en un centro nuclear de in, Al menos 62 muertos en disturbios en Pap, Noruega aparta al jefe del Comité del No, Granada será Capital Europea de la Cultu)"
- },
- {
-  "t": "2026-12-04T10:41:33+00:00",
-  "tipo": "programado",
-  "texto": "«Cinco muertos en centro nuclear de Rusia y 62 víctimas en Indonesia 🚨» subido y programado para el 04/12/2026 a las 12:06",
-  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026",
-  "cuando": "2026-12-04T12:06:00+01:00",
-  "url": "https://youtu.be/QjSJu36RaNI"
- },
- {
-  "t": "2026-12-04T10:41:35+00:00",
-  "tipo": "programado",
-  "texto": "«Cinco muertos en un centro nuclear de investigación en Rusia ☢️ #Shorts» subido y programado para el 04/12/2026 a las 11:56",
-  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
-  "cuando": "2026-12-04T11:56:00+01:00",
-  "url": "https://youtu.be/zRP117LBuiU"
- },
- {
-  "t": "2026-12-04T10:41:37+00:00",
-  "tipo": "programado",
-  "texto": "«Al menos 62 muertos en disturbios en Papúa, Indonesia 🚨 #Shorts» subido y programado para el 04/12/2026 a las 12:16",
-  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
-  "cuando": "2026-12-04T12:16:00+01:00",
-  "url": "https://youtu.be/nLK4Fhed2RE"
- },
- {
   "t": "2026-12-04T10:41:38+00:00",
   "tipo": "programado",
   "texto": "«Noruega aparta al jefe del Comité del Nobel de la Paz 🕊️ #Shorts» subido y programado para el 04/12/2026 a las 12:36",
@@ -3461,5 +3347,173 @@
   "tipo": "borrado",
   "texto": "MP4 de «1210-01-largo-atentado-colombia-supremo-eeuu-nvidia» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia"
+ },
+ {
+  "t": "2026-12-10T04:58:15+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (La Tierra supera por primera vez el lími, La Cámara de EE. UU. aprueba vetar la co, Zelenski alerta de una amenaza rusa sobr, Nvidia rebaja el sueldo de su jefe a un )"
+ },
+ {
+  "t": "2026-12-10T04:58:19+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques en Colombia y Riad, bloqueo en EE. UU. y récord de calor 🌍» subido y programado para el 10/12/2026 a las 06:23",
+  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026",
+  "cuando": "2026-12-10T06:23:00+01:00",
+  "url": "https://youtu.be/vsGI4s8ud-o"
+ },
+ {
+  "t": "2026-12-10T04:58:21+00:00",
+  "tipo": "programado",
+  "texto": "«La Tierra supera por primera vez el límite de los dos grados 🌍 #Shorts» subido y programado para el 10/12/2026 a las 06:13",
+  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n",
+  "cuando": "2026-12-10T06:13:00+01:00",
+  "url": "https://youtu.be/oPRuOR6nxCc"
+ },
+ {
+  "t": "2026-12-10T04:58:24+00:00",
+  "tipo": "programado",
+  "texto": "«La Cámara de EE. UU. aprueba vetar la compra de acciones a políticos 🏛 #Shorts» subido y programado para el 10/12/2026 a las 06:33",
+  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
+  "cuando": "2026-12-10T06:33:00+01:00",
+  "url": "https://youtu.be/S-jsTQ3vMos"
+ },
+ {
+  "t": "2026-12-10T04:58:26+00:00",
+  "tipo": "programado",
+  "texto": "«Zelenski alerta de una amenaza rusa sobre suelo de EE. UU. ⚠️ #Shorts» subido y programado para el 10/12/2026 a las 06:53",
+  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
+  "cuando": "2026-12-10T06:53:00+01:00",
+  "url": "https://youtu.be/HAiVxErp2fE"
+ },
+ {
+  "t": "2026-12-10T04:58:29+00:00",
+  "tipo": "programado",
+  "texto": "«Nvidia rebaja el sueldo de su jefe a un dólar tras un escándalo 📉 #Shorts» subido y programado para el 10/12/2026 a las 07:13",
+  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u",
+  "cuando": "2026-12-10T07:13:00+01:00",
+  "url": "https://youtu.be/Yy4r3JUMEFI"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia",
+  "url": "https://youtu.be/ql0t8vS4W2Y"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella",
+  "url": "https://youtu.be/L_ux6wpwWLk"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto",
+  "url": "https://youtu.be/9qtakNQrPI4"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia",
+  "url": "https://youtu.be/H7NuJg4YOC4"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog",
+  "url": "https://youtu.be/-qeKYG_wXeA"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp",
+  "url": "https://youtu.be/Yyr6g7vVCos"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump",
+  "url": "https://youtu.be/t0T3Xg6dluw"
+ },
+ {
+  "t": "2026-12-10T04:58:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026"
+ },
+ {
+  "t": "2026-12-10T04:58:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n"
+ },
+ {
+  "t": "2026-12-10T04:58:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic"
+ },
+ {
+  "t": "2026-12-10T04:58:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu"
+ },
+ {
+  "t": "2026-12-10T04:58:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u"
+ },
+ {
+  "t": "2026-12-10T04:58:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque con dron contra helicóptero presidencial en Colombia 🚁» está despegando: +96 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto",
+  "url": "https://youtu.be/9qtakNQrPI4"
+ },
+ {
+  "t": "2026-12-10T04:58:37+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-largo-atentados-dron-colombia-presidente-espriella» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella"
+ },
+ {
+  "t": "2026-12-10T04:58:37+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-colombia-atentado-dron-presidente-pasto» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto"
+ },
+ {
+  "t": "2026-12-10T04:58:37+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-claves-ataque-dron-helicoptero-colombia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia"
+ },
+ {
+  "t": "2026-12-10T04:58:37+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-ucrania-ataque-masivo-rostov-taganrog» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog"
+ },
+ {
+  "t": "2026-12-10T04:58:37+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp"
+ },
+ {
+  "t": "2026-12-10T04:58:37+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-supremo-eeuu-cuestiona-deportaciones-trump» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump"
  }
 ]

@@ -2,13 +2,6 @@
  {
   "t": "2026-12-03T18:21:03+00:00",
   "tipo": "alerta",
-  "texto": "«Agreden a la periodista Laura de Chiclana en Cisjordania 🎤» está despegando: +21 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1129-14-agredida-periodista-laura-de-chiclana-cisjordania",
-  "url": "https://youtu.be/baQpF1j5HBI"
- },
- {
-  "t": "2026-12-03T18:21:03+00:00",
-  "tipo": "alerta",
   "texto": "«Detienen a exgeneral sirio acusado de ataques químicos 🛑» está despegando: +40 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1130-22-detenido-en-libano-general-sirio-por-ataques-quimico",
   "url": "https://youtu.be/bcnyhbQd_3s"
@@ -3352,5 +3345,121 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (Reino Unido destapa cientos de redes glo, EE. UU. al borde del cierre de Gobierno , Histórica maniobra espacial de Europa y , El Supremo confirma la absolución defini)"
+ },
+ {
+  "t": "2026-12-10T01:02:02+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ataque con dron contra helicóptero presi, Las claves del ataque con dron en Colomb, Ataque masivo de Ucrania en Rostov deja , Aplazan la votación sobre Gibraltar en l, El Supremo de EE. UU. cuestiona las depo)"
+ },
+ {
+  "t": "2026-12-10T01:02:06+00:00",
+  "tipo": "programado",
+  "texto": "«Atentado en Colombia y revés judicial para Trump 🔴» subido y programado para el 10/12/2026 a las 02:27",
+  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia",
+  "cuando": "2026-12-10T02:27:00+01:00",
+  "url": "https://youtu.be/ql0t8vS4W2Y"
+ },
+ {
+  "t": "2026-12-10T01:02:18+00:00",
+  "tipo": "programado",
+  "texto": "«Atentados con dron en Colombia: presidente y Espriella denuncian 🚨» subido y programado para el 10/12/2026 a las 02:47",
+  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella",
+  "cuando": "2026-12-10T02:47:00+01:00",
+  "url": "https://youtu.be/L_ux6wpwWLk"
+ },
+ {
+  "t": "2026-12-10T01:02:21+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque con dron contra helicóptero presidencial en Colombia 🚁 #Shorts» subido y programado para el 10/12/2026 a las 02:17",
+  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto",
+  "cuando": "2026-12-10T02:17:00+01:00",
+  "url": "https://youtu.be/9qtakNQrPI4"
+ },
+ {
+  "t": "2026-12-10T01:02:23+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del ataque con dron en Colombia ⚠️ #Shorts» subido y programado para el 10/12/2026 a las 02:37",
+  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia",
+  "cuando": "2026-12-10T02:37:00+01:00",
+  "url": "https://youtu.be/H7NuJg4YOC4"
+ },
+ {
+  "t": "2026-12-10T01:02:25+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque masivo de Ucrania en Rostov deja ocho muertos 💥 #Shorts» subido y programado para el 10/12/2026 a las 02:57",
+  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog",
+  "cuando": "2026-12-10T02:57:00+01:00",
+  "url": "https://youtu.be/-qeKYG_wXeA"
+ },
+ {
+  "t": "2026-12-10T01:02:27+00:00",
+  "tipo": "programado",
+  "texto": "«Aplazan la votación sobre Gibraltar en la Eurocámara 🇪🇺 #Shorts» subido y programado para el 10/12/2026 a las 03:17",
+  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp",
+  "cuando": "2026-12-10T03:17:00+01:00",
+  "url": "https://youtu.be/Yyr6g7vVCos"
+ },
+ {
+  "t": "2026-12-10T01:02:29+00:00",
+  "tipo": "programado",
+  "texto": "«El Supremo de EE. UU. cuestiona las deportaciones de Trump ⚖️ #Shorts» subido y programado para el 10/12/2026 a las 03:37",
+  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump",
+  "cuando": "2026-12-10T03:37:00+01:00",
+  "url": "https://youtu.be/t0T3Xg6dluw"
+ },
+ {
+  "t": "2026-12-10T01:02:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia"
+ },
+ {
+  "t": "2026-12-10T01:02:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella"
+ },
+ {
+  "t": "2026-12-10T01:02:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto"
+ },
+ {
+  "t": "2026-12-10T01:02:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia"
+ },
+ {
+  "t": "2026-12-10T01:02:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog"
+ },
+ {
+  "t": "2026-12-10T01:02:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp"
+ },
+ {
+  "t": "2026-12-10T01:02:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump"
+ },
+ {
+  "t": "2026-12-10T01:02:48+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-10T01:02:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-01-largo-atentado-colombia-supremo-eeuu-nvidia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia"
  }
 ]

@@ -2662,5 +2662,83 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-09T09:04:25+00:00"
+ },
+ {
+  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia",
+  "franja": "fijo",
+  "youtube": "ql0t8vS4W2Y",
+  "url": "https://youtu.be/ql0t8vS4W2Y",
+  "publicar_local": "2026-12-10T02:27:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-10T01:02:02+00:00"
+ },
+ {
+  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella",
+  "franja": "fijo",
+  "youtube": "L_ux6wpwWLk",
+  "url": "https://youtu.be/L_ux6wpwWLk",
+  "publicar_local": "2026-12-10T02:47:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto",
+  "franja": "fijo",
+  "youtube": "9qtakNQrPI4",
+  "url": "https://youtu.be/9qtakNQrPI4",
+  "publicar_local": "2026-12-10T02:17:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia",
+  "franja": "fijo",
+  "youtube": "H7NuJg4YOC4",
+  "url": "https://youtu.be/H7NuJg4YOC4",
+  "publicar_local": "2026-12-10T02:37:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog",
+  "franja": "fijo",
+  "youtube": "-qeKYG_wXeA",
+  "url": "https://youtu.be/-qeKYG_wXeA",
+  "publicar_local": "2026-12-10T02:57:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp",
+  "franja": "fijo",
+  "youtube": "Yyr6g7vVCos",
+  "url": "https://youtu.be/Yyr6g7vVCos",
+  "publicar_local": "2026-12-10T03:17:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump",
+  "franja": "fijo",
+  "youtube": "t0T3Xg6dluw",
+  "url": "https://youtu.be/t0T3Xg6dluw",
+  "publicar_local": "2026-12-10T03:37:00+01:00",
+  "subido": "2026-12-10T01:02:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

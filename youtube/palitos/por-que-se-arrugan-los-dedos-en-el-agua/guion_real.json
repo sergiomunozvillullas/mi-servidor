@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Dedos arrugados",
+ "escenas": [
+  {
+   "texto": "¿Por qué se *arrugan* tus dedos en el agua?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20718/20718-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No es que la piel se hinche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20685/20685-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tu sistema nervioso encoge los vasos de los dedos y la piel *se pliega*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42915/42915-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un estudio de dos mil trece vio que esas arrugas mejoran el *agarre* de objetos mojados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40522/40522-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Como los surcos de un *neumático* para la lluvia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20514/20514-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Hoy en la ducha, mírate los dedos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16428/16428-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Olor a lluvia",
+ "escenas": [
+  {
+   "texto": "¿Por qué la lluvia *huele* así?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Ese olor tiene nombre: *petricor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21144/21144-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Dos científicos australianos lo bautizaron en mil novecientos sesenta y cuatro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20311/20311-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Viene de aceites de las plantas y de *geosmina*, una sustancia que producen bacterias del suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33951/33951-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y tu nariz la detecta en cantidades *minúsculas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28085/28085-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "La próxima vez que llueva, abre la ventana.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33379/33379-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

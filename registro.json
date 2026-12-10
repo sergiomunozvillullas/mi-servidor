@@ -1,171 +1,5 @@
 [
  {
-  "t": "2026-12-04T10:41:38+00:00",
-  "tipo": "programado",
-  "texto": "«Noruega aparta al jefe del Comité del Nobel de la Paz 🕊️ #Shorts» subido y programado para el 04/12/2026 a las 12:36",
-  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
-  "cuando": "2026-12-04T12:36:00+01:00",
-  "url": "https://youtu.be/SGQxh85scbs"
- },
- {
-  "t": "2026-12-04T10:41:40+00:00",
-  "tipo": "programado",
-  "texto": "«Granada será Capital Europea de la Cultura en 2031 🏛️ #Shorts» subido y programado para el 04/12/2026 a las 12:56",
-  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
-  "cuando": "2026-12-04T12:56:00+01:00",
-  "url": "https://youtu.be/sudP3Lk6600"
- },
- {
-  "t": "2026-12-04T10:41:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
-  "url": "https://youtu.be/dyFW_lepO94"
- },
- {
-  "t": "2026-12-04T10:41:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
-  "url": "https://youtu.be/w4znWKiJbis"
- },
- {
-  "t": "2026-12-04T10:41:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
-  "url": "https://youtu.be/cp9JGWRuhRc"
- },
- {
-  "t": "2026-12-04T10:41:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
-  "url": "https://youtu.be/Jm-g8PzgF9o"
- },
- {
-  "t": "2026-12-04T10:41:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T10:41:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov"
- },
- {
-  "t": "2026-12-04T10:41:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos"
- },
- {
-  "t": "2026-12-04T10:41:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz"
- },
- {
-  "t": "2026-12-04T10:41:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "alerta",
-  "texto": "«EE.UU. advierte que la guerra de Ucrania puede extenderse» está despegando: +284 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/1202-14-marco-rubio-guerra-ucrania-europa",
-  "url": "https://youtu.be/3N_LmAPVtaI"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Qué significa la alerta sobre la extensión de la guerra?» está despegando: +358 vistas en la última hora (×17 su media)",
-  "ruta": "shorts/1202-14-contexto-alerta-expansion-guerra-ucrania",
-  "url": "https://youtu.be/05DiobXjLF4"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia eleva la tensión con Europa por Kaliningrado 🇷🇺» está despegando: +489 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
-  "url": "https://youtu.be/dyFW_lepO94"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "alerta",
-  "texto": "«El Vaticano denuncia abusos a monjas y frailes 🇻🇦» está despegando: +242 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos",
-  "url": "https://youtu.be/w4znWKiJbis"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Revelan el mayor mapa 3D de la Vía Láctea 🌌» está despegando: +260 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia",
-  "url": "https://youtu.be/cp9JGWRuhRc"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Imputan a la número dos de Interior por Ceuta 🇪🇸» está despegando: +666 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta",
-  "url": "https://youtu.be/Jm-g8PzgF9o"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1203-19-rusia-amenaza-europa-kaliningrado» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1203-19-vaticano-informe-abusos-religiosos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1203-19-vaticano-informe-abusos-religiosos"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1203-19-mapa-3d-via-lactea-gaia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1203-19-mapa-3d-via-lactea-gaia"
- },
- {
-  "t": "2026-12-04T10:41:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1203-19-jueza-imputa-numero-dos-marlaska-ceuta» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1203-19-jueza-imputa-numero-dos-marlaska-ceuta"
- },
- {
-  "t": "2026-12-04T13:08:21+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Tensión diplomática por una supuesta lla, Muere el magnate e inversor Warren Buffe, ¿Qué representa la muerte de Warren Buff, EE. UU. pide frenar la IA en criptografí, Alemania busca reclutar 70.000 soldados )"
- },
- {
-  "t": "2026-12-04T13:37:06+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Ulf Kristersson es reelegido primer mini, Las acciones de IA se hunden por el fren, La OCDE mejora la previsión de España pe, Detienen a 'Alcasec' y a un colaborador )"
- },
- {
-  "t": "2026-12-04T13:37:17+00:00",
-  "tipo": "programado",
-  "texto": "«Emergencia nuclear en Rusia y alerta por la IA 🚨» subido y programado para el 04/12/2026 a las 14:49",
-  "ruta": "largos/1204-13-largo-noticias-4-horas-4-diciembre-2026",
-  "cuando": "2026-12-04T14:49:06.392545+01:00",
-  "url": "https://youtu.be/7JWMHshh1YE"
- },
- {
   "t": "2026-12-04T13:37:20+00:00",
   "tipo": "programado",
   "texto": "«Muere Warren Buffett: el legado del último capitalista 📈» subido y programado para el 04/12/2026 a las 14:53",
@@ -3515,5 +3349,188 @@
   "tipo": "borrado",
   "texto": "MP4 de «1210-01-supremo-eeuu-cuestiona-deportaciones-trump» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump"
+ },
+ {
+  "t": "2026-12-10T08:58:45+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (El Parlamento de Israel vota el relevo d, Las claves del nuevo Gobierno de Israel , Australia multa a TikTok por su veto a m, Putin rinde cuentas con la guerra estanc, China exhibe drones fabricados en quince)"
+ },
+ {
+  "t": "2026-12-10T08:58:49+00:00",
+  "tipo": "programado",
+  "texto": "«Gadi Eisenkot a punto de gobernar en Israel y crisis en Alemania 🗳️» subido y programado para el 10/12/2026 a las 10:23",
+  "ruta": "largos/1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026",
+  "cuando": "2026-12-10T10:23:00+01:00",
+  "url": "https://youtu.be/1I5LWCLdXDs"
+ },
+ {
+  "t": "2026-12-10T08:58:52+00:00",
+  "tipo": "programado",
+  "texto": "«El Parlamento de Israel vota el nuevo Gobierno de Eisenkot 🗳️» subido y programado para el 10/12/2026 a las 10:43",
+  "ruta": "largos/1210-09-largo-eisenkot-pacto-votacion-parlamento-israel",
+  "cuando": "2026-12-10T10:43:00+01:00",
+  "url": "https://youtu.be/DhNqpMiGMcg"
+ },
+ {
+  "t": "2026-12-10T08:58:55+00:00",
+  "tipo": "programado",
+  "texto": "«El Parlamento de Israel vota el relevo de Netanyahu 🇮🇱 #Shorts» subido y programado para el 10/12/2026 a las 10:13",
+  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu",
+  "cuando": "2026-12-10T10:13:00+01:00",
+  "url": "https://youtu.be/RprSO7gE-Ew"
+ },
+ {
+  "t": "2026-12-10T08:58:57+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del nuevo Gobierno de Israel tras Netanyahu 🔍 #Shorts» subido y programado para el 10/12/2026 a las 10:33",
+  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu",
+  "cuando": "2026-12-10T10:33:00+01:00",
+  "url": "https://youtu.be/rfFQeclBxTc"
+ },
+ {
+  "t": "2026-12-10T08:58:59+00:00",
+  "tipo": "programado",
+  "texto": "«Australia multa a TikTok por su veto a menores 📱 #Shorts» subido y programado para el 10/12/2026 a las 10:53",
+  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores",
+  "cuando": "2026-12-10T10:53:00+01:00",
+  "url": "https://youtu.be/LwVtUabgvlY"
+ },
+ {
+  "t": "2026-12-10T08:59:02+00:00",
+  "tipo": "programado",
+  "texto": "«Putin rinde cuentas con la guerra estancada 🇷🇺 #Shorts» subido y programado para el 10/12/2026 a las 11:13",
+  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada",
+  "cuando": "2026-12-10T11:13:00+01:00",
+  "url": "https://youtu.be/zwx5JT0hm-E"
+ },
+ {
+  "t": "2026-12-10T08:59:05+00:00",
+  "tipo": "programado",
+  "texto": "«China exhibe drones fabricados en quince minutos 🇨🇳 #Shorts» subido y programado para el 10/12/2026 a las 11:33",
+  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches",
+  "cuando": "2026-12-10T11:33:00+01:00",
+  "url": "https://youtu.be/t0Zns4SQSuQ"
+ },
+ {
+  "t": "2026-12-10T08:59:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026",
+  "url": "https://youtu.be/vsGI4s8ud-o"
+ },
+ {
+  "t": "2026-12-10T08:59:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n",
+  "url": "https://youtu.be/oPRuOR6nxCc"
+ },
+ {
+  "t": "2026-12-10T08:59:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
+  "url": "https://youtu.be/S-jsTQ3vMos"
+ },
+ {
+  "t": "2026-12-10T08:59:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
+  "url": "https://youtu.be/HAiVxErp2fE"
+ },
+ {
+  "t": "2026-12-10T08:59:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u",
+  "url": "https://youtu.be/Yy4r3JUMEFI"
+ },
+ {
+  "t": "2026-12-10T08:59:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026"
+ },
+ {
+  "t": "2026-12-10T08:59:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1210-09-largo-eisenkot-pacto-votacion-parlamento-israel"
+ },
+ {
+  "t": "2026-12-10T08:59:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu"
+ },
+ {
+  "t": "2026-12-10T08:59:11+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu"
+ },
+ {
+  "t": "2026-12-10T08:59:12+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores"
+ },
+ {
+  "t": "2026-12-10T08:59:13+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada"
+ },
+ {
+  "t": "2026-12-10T08:59:14+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches"
+ },
+ {
+  "t": "2026-12-10T08:59:14+00:00",
+  "tipo": "alerta",
+  "texto": "«La Cámara de EE. UU. aprueba vetar la compra de acciones a políticos 🏛» está despegando: +70 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
+  "url": "https://youtu.be/S-jsTQ3vMos"
+ },
+ {
+  "t": "2026-12-10T08:59:14+00:00",
+  "tipo": "alerta",
+  "texto": "«Zelenski alerta de una amenaza rusa sobre suelo de EE. UU. ⚠️» está despegando: +64 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
+  "url": "https://youtu.be/HAiVxErp2fE"
+ },
+ {
+  "t": "2026-12-10T08:59:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-05-largo-mundo-en-4-horas-10-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026"
+ },
+ {
+  "t": "2026-12-10T08:59:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n"
+ },
+ {
+  "t": "2026-12-10T08:59:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic"
+ },
+ {
+  "t": "2026-12-10T08:59:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu"
+ },
+ {
+  "t": "2026-12-10T08:59:15+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u"
  }
 ]

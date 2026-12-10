@@ -2756,7 +2756,8 @@
   "subido": "2026-12-10T04:58:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:58:45+00:00"
  },
  {
   "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n",
@@ -2767,7 +2768,8 @@
   "subido": "2026-12-10T04:58:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:58:45+00:00"
  },
  {
   "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
@@ -2778,7 +2780,8 @@
   "subido": "2026-12-10T04:58:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:58:45+00:00"
  },
  {
   "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
@@ -2789,7 +2792,8 @@
   "subido": "2026-12-10T04:58:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:58:45+00:00"
  },
  {
   "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u",
@@ -2798,6 +2802,84 @@
   "url": "https://youtu.be/Yy4r3JUMEFI",
   "publicar_local": "2026-12-10T07:13:00+01:00",
   "subido": "2026-12-10T04:58:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-10T08:58:45+00:00"
+ },
+ {
+  "ruta": "largos/1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "1I5LWCLdXDs",
+  "url": "https://youtu.be/1I5LWCLdXDs",
+  "publicar_local": "2026-12-10T10:23:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1210-09-largo-eisenkot-pacto-votacion-parlamento-israel",
+  "franja": "fijo",
+  "youtube": "DhNqpMiGMcg",
+  "url": "https://youtu.be/DhNqpMiGMcg",
+  "publicar_local": "2026-12-10T10:43:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu",
+  "franja": "fijo",
+  "youtube": "RprSO7gE-Ew",
+  "url": "https://youtu.be/RprSO7gE-Ew",
+  "publicar_local": "2026-12-10T10:13:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu",
+  "franja": "fijo",
+  "youtube": "rfFQeclBxTc",
+  "url": "https://youtu.be/rfFQeclBxTc",
+  "publicar_local": "2026-12-10T10:33:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores",
+  "franja": "fijo",
+  "youtube": "LwVtUabgvlY",
+  "url": "https://youtu.be/LwVtUabgvlY",
+  "publicar_local": "2026-12-10T10:53:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada",
+  "franja": "fijo",
+  "youtube": "zwx5JT0hm-E",
+  "url": "https://youtu.be/zwx5JT0hm-E",
+  "publicar_local": "2026-12-10T11:13:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches",
+  "franja": "fijo",
+  "youtube": "t0Zns4SQSuQ",
+  "url": "https://youtu.be/t0Zns4SQSuQ",
+  "publicar_local": "2026-12-10T11:33:00+01:00",
+  "subido": "2026-12-10T08:58:45+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

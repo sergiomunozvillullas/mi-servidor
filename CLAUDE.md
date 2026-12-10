@@ -10,6 +10,10 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Ver vídeos: skill `/watch`.
   (no hay GPU y gastaban tokens); se reactivan con `git mv` si algún día hay GPU gratis.
 
+## Herramientas de vídeo (10/12)
+- Skills HyperFrames, ffmpeg-skill, animate, OpenMontage y Blender 3D con MCP: ver `herramientas/LEEME.md`
+  (Blender: `bash herramientas/blender/arrancar.sh`).
+
 ## YouTube sin cara «Universo Curioso ES» (detalle completo: `youtube/SISTEMA.md`)
 - Producción: **`youtube/PRODUCTOR.md`** (corto) + **`python youtube/tanda.py plan|grabar|encolar`**. Formatos:
   Sticklore (`generar.py`), serie (`serie.py`), motor 3D (`generar3d.py`: ps2/plano/explicativo) y **realista**

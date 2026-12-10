@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Cielo azul",
+ "escenas": [
+  {
+   "texto": "¿Por qué el cielo es *azul*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21574/21574-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La luz del Sol parece blanca, pero lleva *todos los colores*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32600/32600-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al entrar en la atmósfera choca con moléculas de aire y *se dispersa*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2408/2408-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La luz azul se dispersa mucho más que la roja: es la *dispersión de Rayleigh*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26112/26112-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Y el violeta? El Sol emite menos y nuestros ojos *lo ven peor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31459/31459-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Por eso el cielo es azul. Y al atardecer, rojo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21583/21583-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

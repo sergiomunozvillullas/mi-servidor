@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Vice City",
+ "tono": "neon",
+ "escenas": [
+  {
+   "texto": "Vice City no es inventada. Es *Miami*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "La ciudad de GTA nació inspirada en *Miami* en los años ochenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Neones, palmeras, coches deportivos y *noches interminables*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50435/50435-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Vice City apareció por primera vez en dos mil dos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Ahora vuelve a ser protagonista.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44555/44555-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Cuál es tu recuerdo de Vice City?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43180/43180-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

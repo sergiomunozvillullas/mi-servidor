@@ -14,7 +14,6 @@ import proxy
 import terminal
 import videoclip_web
 import youtube_web
-import gta6_web
 
 app = Flask(__name__, static_folder=None)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
@@ -24,7 +23,6 @@ app.config.update(SESSION_COOKIE_NAME="mi_servidor_sesion", SESSION_COOKIE_HTTPO
 terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
 app.register_blueprint(youtube_web.bp)
-app.register_blueprint(gta6_web.bp)
 almacen.arrancar()
 despertador.arrancar()
 programador.arrancar()

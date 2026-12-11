@@ -1489,6 +1489,36 @@
    "fecha": "2026-12-11",
    "hora": "03:02",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias",
+   "fecha": "2026-12-11",
+   "hora": "06:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-05-bruselas-escudo-comercial-china",
+   "fecha": "2026-12-11",
+   "hora": "06:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida",
+   "fecha": "2026-12-11",
+   "hora": "06:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-05-ciberataque-inteligencia-artificial-eeuu",
+   "fecha": "2026-12-11",
+   "hora": "06:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-05-condena-agresor-salman-rushdie",
+   "fecha": "2026-12-11",
+   "hora": "07:00",
+   "ahora": true
   }
  ]
 }

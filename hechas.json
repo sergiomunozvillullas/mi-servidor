@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-30T21:22+00:00",
-  "titulo": "Duterte se declara no culpable en La Haya ⚖️",
-  "slug": "1130-22-duterte-se-declara-no-culpable-en-la-haya"
- },
- {
-  "t": "2026-11-30T21:24+00:00",
-  "titulo": "Las claves del juicio a Rodrigo Duterte",
-  "slug": "1130-22-claves-juicio-rodrigo-duterte-cpi"
- },
- {
-  "t": "2026-11-30T21:26+00:00",
-  "titulo": "Hackers usan IA para vulnerar pensiones en Reino Unido 💻",
-  "slug": "1130-22-ciberataque-con-ia-golpea-servicios-sociales-reino-u"
- },
- {
-  "t": "2026-11-30T21:28+00:00",
-  "titulo": "Detienen a exgeneral sirio acusado de ataques químicos 🛑",
-  "slug": "1130-22-detenido-en-libano-general-sirio-por-ataques-quimico"
- },
- {
-  "t": "2026-11-30T21:30+00:00",
-  "titulo": "Cae en Colombia el fugado por el mortal pique de la M-30 🚔",
-  "slug": "1130-22-detenido-en-colombia-fuga-pique-m30-madrid"
- },
- {
   "t": "2026-11-30T21:39+00:00",
   "titulo": "Dimisión de Sánchez, juicio a Duterte y fuerza de paz en Gaza 📰",
   "slug": "1130-22-largo-resumen-noticias-30-noviembre-2026"
@@ -998,5 +973,30 @@
   "t": "2026-12-11T00:47+00:00",
   "titulo": "Eisenkot releva a Netanyahu y nuevo temblor sacude Venezuela 🔴",
   "slug": "1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene"
+ },
+ {
+  "t": "2026-12-11T04:17+00:00",
+  "titulo": "La Unión Europea lanza un escudo comercial contra China 🇪🇺",
+  "slug": "1211-05-bruselas-escudo-comercial-china"
+ },
+ {
+  "t": "2026-12-11T04:23+00:00",
+  "titulo": "El príncipe saudí cancela su viaje al G20 por los ataques hutíes 🇸🇦",
+  "slug": "1211-05-principe-saudi-cancela-g20-florida"
+ },
+ {
+  "t": "2026-12-11T04:30+00:00",
+  "titulo": "Un ciberataque con IA paraliza subsidios en doce estados de EE. UU. 💻",
+  "slug": "1211-05-ciberataque-inteligencia-artificial-eeuu"
+ },
+ {
+  "t": "2026-12-11T04:36+00:00",
+  "titulo": "El agresor de Salman Rushdie es condenado a más de 30 años ⚖️",
+  "slug": "1211-05-condena-agresor-salman-rushdie"
+ },
+ {
+  "t": "2026-12-11T04:45+00:00",
+  "titulo": "Eisenkot asume en Israel y alerta por tensión global",
+  "slug": "1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias"
  }
 ]

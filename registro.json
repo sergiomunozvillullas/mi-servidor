@@ -3,34 +3,6 @@
   "t": "2026-12-04T20:35:32+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion",
-  "url": "https://youtu.be/YGog0MwB3RE"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
-  "url": "https://youtu.be/m6TB1KaEVQ8"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet",
-  "url": "https://youtu.be/ob6rJhRm-rY"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-13-alemania-recluta-soldados-gamers-influencers-rearme",
-  "url": "https://youtu.be/yckp5BrQph8"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
   "ruta": "largos/1204-14-largo-noticias-4-horas-4-diciembre-2026",
   "url": "https://youtu.be/MKK5ugj2Aqo"
  },
@@ -3368,5 +3340,122 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-11T04:45:13+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (La Unión Europea lanza un escudo comerci, El príncipe saudí cancela su viaje al G2, Un ciberataque con IA paraliza subsidios, El agresor de Salman Rushdie es condenad)"
+ },
+ {
+  "t": "2026-12-11T04:45:16+00:00",
+  "tipo": "programado",
+  "texto": "«Un temblor de magnitud 4,3 sacude Caracas y desata el pánico 🫨 #Shorts» subido y programado para el 11/12/2026 a las 05:57",
+  "ruta": "shorts/1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade",
+  "cuando": "2026-12-11T05:57:13.575986+01:00",
+  "url": "https://youtu.be/CQyC4czqibw"
+ },
+ {
+  "t": "2026-12-11T04:45:19+00:00",
+  "tipo": "programado",
+  "texto": "«La Cámara de EE. UU. aprueba frenar las acciones de Trump en Irán 🏛️ #Shorts» subido y programado para el 11/12/2026 a las 05:57",
+  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
+  "cuando": "2026-12-11T05:57:13.575986+01:00",
+  "url": "https://youtu.be/CzABuL7MccM"
+ },
+ {
+  "t": "2026-12-11T04:45:21+00:00",
+  "tipo": "programado",
+  "texto": "«Militarizan el metro de Nueva York tras el asesinato de un chef 🚨 #Shorts» subido y programado para el 11/12/2026 a las 05:57",
+  "ruta": "shorts/1211-01-despliegan-la-guardia-nacional-en-el-metro-de-nueva",
+  "cuando": "2026-12-11T05:57:13.575986+01:00",
+  "url": "https://youtu.be/3eC57jVfE1w"
+ },
+ {
+  "t": "2026-12-11T04:45:24+00:00",
+  "tipo": "programado",
+  "texto": "«El Dow Jones cae casi 1.600 puntos tras un dato crítico de inflación 📉 #Shorts» subido y programado para el 11/12/2026 a las 05:57",
+  "ruta": "shorts/1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio",
+  "cuando": "2026-12-11T05:57:13.575986+01:00",
+  "url": "https://youtu.be/ikCP_-3PKfc"
+ },
+ {
+  "t": "2026-12-11T04:45:26+00:00",
+  "tipo": "programado",
+  "texto": "«Eisenkot asume en Israel y alerta por tensión global» subido y programado para el 11/12/2026 a las 06:10",
+  "ruta": "largos/1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias",
+  "cuando": "2026-12-11T06:10:00+01:00",
+  "url": "https://youtu.be/tzHkRoLTZ0E"
+ },
+ {
+  "t": "2026-12-11T04:45:30+00:00",
+  "tipo": "programado",
+  "texto": "«La Unión Europea lanza un escudo comercial contra China 🇪🇺 #Shorts» subido y programado para el 11/12/2026 a las 06:00",
+  "ruta": "shorts/1211-05-bruselas-escudo-comercial-china",
+  "cuando": "2026-12-11T06:00:00+01:00",
+  "url": "https://youtu.be/zsrXAjJitiw"
+ },
+ {
+  "t": "2026-12-11T04:45:32+00:00",
+  "tipo": "programado",
+  "texto": "«El príncipe saudí cancela su viaje al G20 por los ataques hutíes 🇸🇦 #Shorts» subido y programado para el 11/12/2026 a las 06:20",
+  "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida",
+  "cuando": "2026-12-11T06:20:00+01:00",
+  "url": "https://youtu.be/TNyIja6x6dw"
+ },
+ {
+  "t": "2026-12-11T04:45:36+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene",
+  "url": "https://youtu.be/3M_68aDfiiA"
+ },
+ {
+  "t": "2026-12-11T04:45:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade"
+ },
+ {
+  "t": "2026-12-11T04:45:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en"
+ },
+ {
+  "t": "2026-12-11T04:45:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1211-01-despliegan-la-guardia-nacional-en-el-metro-de-nueva"
+ },
+ {
+  "t": "2026-12-11T04:45:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio"
+ },
+ {
+  "t": "2026-12-11T04:45:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias"
+ },
+ {
+  "t": "2026-12-11T04:45:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1211-05-bruselas-escudo-comercial-china"
+ },
+ {
+  "t": "2026-12-11T04:45:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida"
+ },
+ {
+  "t": "2026-12-11T04:45:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene"
  }
 ]

@@ -2900,6 +2900,84 @@
   "subido": "2026-12-11T00:47:25+00:00",
   "estado": "private",
   "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-11T04:45:13+00:00"
+ },
+ {
+  "ruta": "shorts/1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade",
+  "franja": "fijo",
+  "youtube": "CQyC4czqibw",
+  "url": "https://youtu.be/CQyC4czqibw",
+  "publicar_local": "2026-12-11T05:57:13.575986+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
+  "franja": "fijo",
+  "youtube": "CzABuL7MccM",
+  "url": "https://youtu.be/CzABuL7MccM",
+  "publicar_local": "2026-12-11T05:57:13.575986+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-01-despliegan-la-guardia-nacional-en-el-metro-de-nueva",
+  "franja": "fijo",
+  "youtube": "3eC57jVfE1w",
+  "url": "https://youtu.be/3eC57jVfE1w",
+  "publicar_local": "2026-12-11T05:57:13.575986+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio",
+  "franja": "fijo",
+  "youtube": "ikCP_-3PKfc",
+  "url": "https://youtu.be/ikCP_-3PKfc",
+  "publicar_local": "2026-12-11T05:57:13.575986+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias",
+  "franja": "fijo",
+  "youtube": "tzHkRoLTZ0E",
+  "url": "https://youtu.be/tzHkRoLTZ0E",
+  "publicar_local": "2026-12-11T06:10:00+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-05-bruselas-escudo-comercial-china",
+  "franja": "fijo",
+  "youtube": "zsrXAjJitiw",
+  "url": "https://youtu.be/zsrXAjJitiw",
+  "publicar_local": "2026-12-11T06:00:00+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida",
+  "franja": "fijo",
+  "youtube": "TNyIja6x6dw",
+  "url": "https://youtu.be/TNyIja6x6dw",
+  "publicar_local": "2026-12-11T06:20:00+01:00",
+  "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
   "mini_ok": true
  }
 ]

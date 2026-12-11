@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "La nube",
+ "escenas": [
+  {
+   "texto": "¿Cuánto pesa una *nube*? Te va a sorprender.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34364/34364-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una nube normalita pesa unas *500 toneladas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21098/21098-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Eso son más de *cien elefantes* flotando sobre tu cabeza.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Y por qué no cae? Sus gotas son *minúsculas* y el aire caliente las sostiene.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12278/12278-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "La próxima vez que mires al cielo, *piensa en eso*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50160/50160-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

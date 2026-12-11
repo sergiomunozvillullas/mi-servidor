@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "La ballena",
+ "escenas": [
+  {
+   "texto": "¿Cuánto pesa una *ballena azul*? Prepárate.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44868/44868-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Unas *150 toneladas*. El animal más pesado que ha existido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un elefante africano pesa unas cinco. Ella pesa como *veinticinco o treinta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11059/11059-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Su corazón ronda los *180 kilos*. Como una moto pequeña.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46365/46365-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Con qué animal la comparabas tú? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

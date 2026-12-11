@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "El hormigueo",
+ "escenas": [
+  {
+   "texto": "¿Por qué se te *duerme el pie*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39572/39572-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Te sientas mal y *aplastas un nervio*. Su señal se corta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32636/32636-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Al moverte, el nervio *despierta* de golpe: ese hormigueo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/23055/23055-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "No se duerme de verdad. Es un *cortocircuito* temporal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4500/4500-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "¿Te ha pasado *hoy*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42896/42896-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

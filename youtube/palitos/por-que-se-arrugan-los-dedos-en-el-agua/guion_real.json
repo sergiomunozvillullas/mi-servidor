@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "Dedos",
+ "escenas": [
+  {
+   "texto": "¿Por qué se te arrugan los *dedos* en el agua?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3894/3894-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Casi todos creen que la piel se *hincha*. Pues no.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40108/40108-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Son tus *nervios*: contraen los vasos de los dedos y la piel se pliega.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3173/3173-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y quizá sea útil: un *mejor agarre* con las manos mojadas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46929/46929-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Cuánto tardas tú en *arrugarte*? Cuéntalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33192/33192-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

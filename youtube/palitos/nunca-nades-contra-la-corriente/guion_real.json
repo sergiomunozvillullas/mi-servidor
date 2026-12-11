@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "Nunca",
+ "escenas": [
+  {
+   "texto": "Te arrastra una *corriente*. Nunca nades contra ella.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45310/45310-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es lo que hace casi *todo el mundo*… y te agota.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46929/46929-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Lo correcto: nada *en paralelo* a la orilla, hasta salir de la corriente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1087/1087-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Luego, vuelve a la playa *en diagonal*. Y mantén la calma.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2175/2175-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si no puedes, *flota* y pide ayuda. Guárdalo antes del verano.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32659/32659-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -601,5 +601,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "hora": "01:47",
+  "auto": true,
+  "resumen": "Lo que mejor va: «La NASA revela las primeras imágenes del telesco» (16 vistas/h).",
+  "funciona": [
+   "«La NASA revela las primeras imágenes del telesco»: 16 vistas/h",
+   "«Una asesina se fuga de una cárcel belga vestida »: 8 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué las invitadas no van de blanco a una boda? 🤍» (9.3 M)",
+   "«¿Por qué el árbol de Navidad va dentro de la casa? 🎄» (3.9 M)"
+  ],
+  "mejorar": [
+   "«Putin rinde cuentas con la guerra estancada 🇷🇺» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (34.7 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

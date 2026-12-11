@@ -1,293 +1,5 @@
 [
  {
-  "t": "2026-12-04T13:37:20+00:00",
-  "tipo": "programado",
-  "texto": "«Muere Warren Buffett: el legado del último capitalista 📈» subido y programado para el 04/12/2026 a las 14:53",
-  "ruta": "largos/1204-13-largo-muere-warren-buffett-legado-capitalista",
-  "cuando": "2026-12-04T14:53:00+01:00",
-  "url": "https://youtu.be/SKJtYuveK3A"
- },
- {
-  "t": "2026-12-04T13:37:23+00:00",
-  "tipo": "programado",
-  "texto": "«Tensión diplomática por una supuesta llamada secreta de Macron #Shorts» subido y programado para el 04/12/2026 a las 14:49",
-  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
-  "cuando": "2026-12-04T14:49:06.392545+01:00",
-  "url": "https://youtu.be/318X26FOv6s"
- },
- {
-  "t": "2026-12-04T13:37:25+00:00",
-  "tipo": "programado",
-  "texto": "«Muere el magnate e inversor Warren Buffett 📉 #Shorts» subido y programado para el 04/12/2026 a las 14:49",
-  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion",
-  "cuando": "2026-12-04T14:49:06.392545+01:00",
-  "url": "https://youtu.be/YGog0MwB3RE"
- },
- {
-  "t": "2026-12-04T13:37:27+00:00",
-  "tipo": "programado",
-  "texto": "«¿Qué representa la muerte de Warren Buffett para la economía? #Shorts» subido y programado para el 04/12/2026 a las 15:03",
-  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
-  "cuando": "2026-12-04T15:03:00+01:00",
-  "url": "https://youtu.be/m6TB1KaEVQ8"
- },
- {
-  "t": "2026-12-04T13:37:29+00:00",
-  "tipo": "programado",
-  "texto": "«EE. UU. pide frenar la IA en criptografía por riesgos de seguridad #Shorts» subido y programado para el 04/12/2026 a las 15:23",
-  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet",
-  "cuando": "2026-12-04T15:23:00+01:00",
-  "url": "https://youtu.be/ob6rJhRm-rY"
- },
- {
-  "t": "2026-12-04T13:37:32+00:00",
-  "tipo": "programado",
-  "texto": "«Alemania busca reclutar 70.000 soldados entre gamers e influencers #Shorts» subido y programado para el 04/12/2026 a las 15:43",
-  "ruta": "shorts/1204-13-alemania-recluta-soldados-gamers-influencers-rearme",
-  "cuando": "2026-12-04T15:43:00+01:00",
-  "url": "https://youtu.be/yckp5BrQph8"
- },
- {
-  "t": "2026-12-04T13:37:36+00:00",
-  "tipo": "programado",
-  "texto": "«Noticias de las últimas 4 horas: Rusia, Suecia y España 🗞️» subido y programado para el 04/12/2026 a las 15:02",
-  "ruta": "largos/1204-14-largo-noticias-4-horas-4-diciembre-2026",
-  "cuando": "2026-12-04T15:02:00+01:00",
-  "url": "https://youtu.be/MKK5ugj2Aqo"
- },
- {
-  "t": "2026-12-04T13:37:38+00:00",
-  "tipo": "programado",
-  "texto": "«Ulf Kristersson es reelegido primer ministro en Suecia 🇸🇪 #Shorts» subido y programado para el 04/12/2026 a las 14:52",
-  "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia",
-  "cuando": "2026-12-04T14:52:00+01:00",
-  "url": "https://youtu.be/EV5kxyVQlHE"
- },
- {
-  "t": "2026-12-04T13:37:41+00:00",
-  "tipo": "programado",
-  "texto": "«Las acciones de IA se hunden por el frenazo de OpenAI 📉 #Shorts» subido y programado para el 04/12/2026 a las 15:12",
-  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
-  "cuando": "2026-12-04T15:12:00+01:00",
-  "url": "https://youtu.be/9ZUZE8C5Qmo"
- },
- {
-  "t": "2026-12-04T13:37:43+00:00",
-  "tipo": "programado",
-  "texto": "«La OCDE mejora la previsión de España pero alerta de inflación 📊 #Shorts» subido y programado para el 04/12/2026 a las 15:32",
-  "ruta": "shorts/1204-14-ocde-mejora-previsiones-espana-alerta-inflacion",
-  "cuando": "2026-12-04T15:32:00+01:00",
-  "url": "https://youtu.be/GqVxfJHG8ms"
- },
- {
-  "t": "2026-12-04T13:37:45+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026",
-  "url": "https://youtu.be/QjSJu36RaNI"
- },
- {
-  "t": "2026-12-04T13:37:45+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
-  "url": "https://youtu.be/zRP117LBuiU"
- },
- {
-  "t": "2026-12-04T13:37:45+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
-  "url": "https://youtu.be/nLK4Fhed2RE"
- },
- {
-  "t": "2026-12-04T13:37:45+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
-  "url": "https://youtu.be/SGQxh85scbs"
- },
- {
-  "t": "2026-12-04T13:37:45+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
-  "url": "https://youtu.be/sudP3Lk6600"
- },
- {
-  "t": "2026-12-04T13:37:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1204-13-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T13:37:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1204-13-largo-muere-warren-buffett-legado-capitalista"
- },
- {
-  "t": "2026-12-04T13:37:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica"
- },
- {
-  "t": "2026-12-04T13:37:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion"
- },
- {
-  "t": "2026-12-04T13:37:50+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett"
- },
- {
-  "t": "2026-12-04T13:37:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet"
- },
- {
-  "t": "2026-12-04T13:37:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-13-alemania-recluta-soldados-gamers-influencers-rearme"
- },
- {
-  "t": "2026-12-04T13:37:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1204-14-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T13:37:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia"
- },
- {
-  "t": "2026-12-04T13:37:55+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia"
- },
- {
-  "t": "2026-12-04T13:37:56+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1204-14-ocde-mejora-previsiones-espana-alerta-inflacion"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "aviso",
-  "texto": "Para responder comentarios hay que reconectar el canal: web → Studio → Ajustes → Reconectar",
-  "ruta": null
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-11-largo-noticias-4-horas-4-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1204-11-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-11-muertos-accidente-centro-nuclear-rusia-sarov» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-11-disturbios-papua-indonesia-62-muertos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-11-noruega-releva-jefe-comite-nobel-paz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-11-granada-capital-europea-cultura-2031» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-largo-noticias-4-horas-4-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1204-13-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T13:37:57+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-largo-muere-warren-buffett-legado-capitalista» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1204-13-largo-muere-warren-buffett-legado-capitalista"
- },
- {
-  "t": "2026-12-04T20:35:21+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (México confirma que Rusia recluta a sus , Condenan a seis meses de cárcel a John B, Fuertes enfrentamientos en Beirut tras l, Arqueóloga asegura haber hallado la tumb)"
- },
- {
-  "t": "2026-12-04T20:35:25+00:00",
-  "tipo": "programado",
-  "texto": "«Detienen a 'Alcasec' y a un colaborador de 'El Hormiguero' 🚨 #Shorts» subido y programado para el 04/12/2026 a las 21:47",
-  "ruta": "shorts/1204-14-detenidos-alcasec-andaloussi-narcotrafico",
-  "cuando": "2026-12-04T21:47:21.614385+01:00",
-  "url": "https://youtu.be/MlVILAq6CSg"
- },
- {
-  "t": "2026-12-04T20:35:27+00:00",
-  "tipo": "programado",
-  "texto": "«💥 Explosión en centro nuclear en Rusia y condena a John Bolton» subido y programado para el 04/12/2026 a las 22:00",
-  "ruta": "largos/1204-21-largo-explosion-nuclear-rusia-condena-john-bolton-am",
-  "cuando": "2026-12-04T22:00:00+01:00",
-  "url": "https://youtu.be/6j0CNVPok4I"
- },
- {
-  "t": "2026-12-04T20:35:28+00:00",
-  "tipo": "programado",
-  "texto": "«México confirma que Rusia recluta a sus ciudadanos para la guerra 🇲🇽 #Shorts» subido y programado para el 04/12/2026 a las 21:50",
-  "ruta": "shorts/1204-21-reclutamiento-mexicanos-guerra-ucrania",
-  "cuando": "2026-12-04T21:50:00+01:00",
-  "url": "https://youtu.be/x1uQN5zmQKw"
- },
- {
-  "t": "2026-12-04T20:35:30+00:00",
-  "tipo": "programado",
-  "texto": "«Condenan a seis meses de cárcel a John Bolton, exasesor de Trump ⚖️ #Shorts» subido y programado para el 04/12/2026 a las 22:10",
-  "ruta": "shorts/1204-21-john-bolton-condenado-prision",
-  "cuando": "2026-12-04T22:10:00+01:00",
-  "url": "https://youtu.be/iF8W4JNLKQA"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1204-13-largo-noticias-4-horas-4-diciembre-2026",
-  "url": "https://youtu.be/7JWMHshh1YE"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1204-13-largo-muere-warren-buffett-legado-capitalista",
-  "url": "https://youtu.be/SKJtYuveK3A"
- },
- {
-  "t": "2026-12-04T20:35:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
-  "url": "https://youtu.be/318X26FOv6s"
- },
- {
   "t": "2026-12-04T20:35:32+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3630,5 +3342,31 @@
   "texto": "«El Parlamento de Israel vota el relevo de Netanyahu 🇮🇱» está despegando: +45 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu",
   "url": "https://youtu.be/RprSO7gE-Ew"
+ },
+ {
+  "t": "2026-12-11T00:47:25+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Un temblor de magnitud 4,3 sacude Caraca, La Cámara de EE. UU. aprueba frenar las , Militarizan el metro de Nueva York tras , El Dow Jones cae casi 1.600 puntos tras )"
+ },
+ {
+  "t": "2026-12-11T00:47:29+00:00",
+  "tipo": "programado",
+  "texto": "«Eisenkot releva a Netanyahu y nuevo temblor sacude Venezuela 🔴» subido y programado para el 11/12/2026 a las 02:12",
+  "ruta": "largos/1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene",
+  "cuando": "2026-12-11T02:12:00+01:00",
+  "url": "https://youtu.be/3M_68aDfiiA"
+ },
+ {
+  "t": "2026-12-11T00:47:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene"
+ },
+ {
+  "t": "2026-12-11T00:47:40+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

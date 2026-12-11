@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-11-30T08:04+00:00",
-  "titulo": "Un terremoto de 7,4 sacude Alaska y activa alerta de tsunami 🌊",
-  "slug": "1130-09-terremoto-magnitud-7-4-alaska-alerta-tsunami"
- },
- {
-  "t": "2026-11-30T08:07+00:00",
-  "titulo": "Israel acusa a Irán de desarrollar armas químicas y eleva la tensión ⚠️",
-  "slug": "1130-09-israel-presiona-eeuu-tension-iran-armas-quimicas"
- },
- {
-  "t": "2026-11-30T08:09+00:00",
-  "titulo": "La OPEP+ mantendrá su producción de petróleo a inicios de 2027 🛢️",
-  "slug": "1130-09-opep-mantiene-produccion-petroleo-primer-trimestre-2"
- },
- {
-  "t": "2026-11-30T08:11+00:00",
-  "titulo": "Los Ángeles en alerta por una tormenta de alto riesgo ⛈️",
-  "slug": "1130-09-los-angeles-alerta-tormenta-historica-inundaciones"
- },
- {
-  "t": "2026-11-30T08:29+00:00",
-  "titulo": "Noticias en 4 Horas: Gaza, España 29N y Alerta en Alaska 🌍",
-  "slug": "1130-09-largo-noticias-mundo-4-horas-30-noviembre-2026"
- },
- {
   "t": "2026-11-30T21:22+00:00",
   "titulo": "Duterte se declara no culpable en La Haya ⚖️",
   "slug": "1130-22-duterte-se-declara-no-culpable-en-la-haya"
@@ -998,5 +973,30 @@
   "t": "2026-12-10T08:58+00:00",
   "titulo": "El Parlamento de Israel vota el nuevo Gobierno de Eisenkot 🗳️",
   "slug": "1210-09-largo-eisenkot-pacto-votacion-parlamento-israel"
+ },
+ {
+  "t": "2026-12-11T00:17+00:00",
+  "titulo": "Un temblor de magnitud 4,3 sacude Caracas y desata el pánico 🫨",
+  "slug": "1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade"
+ },
+ {
+  "t": "2026-12-11T00:23+00:00",
+  "titulo": "La Cámara de EE. UU. aprueba frenar las acciones de Trump en Irán 🏛️",
+  "slug": "1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en"
+ },
+ {
+  "t": "2026-12-11T00:30+00:00",
+  "titulo": "Militarizan el metro de Nueva York tras el asesinato de un chef 🚨",
+  "slug": "1211-01-despliegan-la-guardia-nacional-en-el-metro-de-nueva"
+ },
+ {
+  "t": "2026-12-11T00:36+00:00",
+  "titulo": "El Dow Jones cae casi 1.600 puntos tras un dato crítico de inflación 📉",
+  "slug": "1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio"
+ },
+ {
+  "t": "2026-12-11T00:47+00:00",
+  "titulo": "Eisenkot releva a Netanyahu y nuevo temblor sacude Venezuela 🔴",
+  "slug": "1211-01-largo-mundo-en-4-horas-investidura-israel-sismo-vene"
  }
 ]

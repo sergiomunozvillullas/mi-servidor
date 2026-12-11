@@ -49,6 +49,7 @@ PROGRESO = SALIDA / "progreso.json"
 
 VOZ = "es-ES-AlvaroNeural"
 VELOCIDAD = "+8%"
+TONO = "+0Hz"     # tono de la voz (las series usan uno por personaje)
 ANTES = 0.12      # segundos de aire antes de cada frase
 DESPUES = 0.28    # segundos de aire después de cada frase
 FPS = 30
@@ -125,7 +126,7 @@ def cargar_guion(carpeta, formato):
 async def _tts(texto, mp3_path):
     import edge_tts
     proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy") or None
-    com = edge_tts.Communicate(texto, VOZ, rate=VELOCIDAD, boundary="WordBoundary", proxy=proxy)
+    com = edge_tts.Communicate(texto, VOZ, rate=VELOCIDAD, pitch=TONO, boundary="WordBoundary", proxy=proxy)
     palabras, audio = [], bytearray()
     async for trozo in com.stream():
         if trozo["type"] == "audio":
@@ -142,7 +143,7 @@ async def _tts(texto, mp3_path):
 
 def voz_escena(texto, cache):
     """Genera (o reutiliza) la voz de una frase. Devuelve (mp3, palabras)."""
-    clave = hashlib.sha1(f"{VOZ}|{VELOCIDAD}|{texto}".encode()).hexdigest()[:16]
+    clave = hashlib.sha1(f"{VOZ}|{VELOCIDAD}|{TONO}|{texto}".encode()).hexdigest()[:16]
     mp3, js = cache / f"{clave}.mp3", cache / f"{clave}.json"
     if mp3.exists() and js.exists():
         return mp3, json.loads(js.read_text(encoding="utf-8"))

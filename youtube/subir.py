@@ -739,6 +739,21 @@ def main():
     args = ap.parse_args()
     rama = Path(args.rama)
     ahora = datetime.fromisoformat(args.ahora) if args.ahora else datetime.now(ZoneInfo("UTC"))
+    if not args.simular and os.environ.get("YT_REFRESH_TOKEN"):
+        # SEGURO: la llave tiene que ser de ESTE canal (si se reconectó en el hueco equivocado, no se sube nada)
+        try:
+            cab = {"Authorization": f"Bearer {token()}"}
+            titulo = requests.get(f"{API}/channels?part=snippet&mine=true", headers=cab, timeout=30).json()["items"][0]["snippet"]["title"]
+        except Exception as e:
+            titulo = None
+            print("No pude comprobar de qué canal es la llave:", e)
+        esperado = NOMBRE.lower().split()[0:2]
+        if titulo and [w for w in titulo.lower().split()[0:2]] != esperado:
+            print(f"⛔ La llave es del canal «{titulo}», pero esta tarea es de «{NOMBRE}». No subo nada.")
+            registrar(rama, "alerta", f"Llave equivocada: es de «{titulo}» y debería ser de «{NOMBRE}». "
+                      "Reconecta este canal en la web (Studio → elige el canal → Ajustes → Reconectar).")
+            return
+        print(f"✓ Llave del canal correcto: «{titulo}»")
     if (rama / "pausa").exists():
         print("⏸ Publicación en pausa (existe el archivo «pausa» en la rama videos). No se sube nada.")
     else:
@@ -749,6 +764,14 @@ def main():
             estadisticas(rama, ahora)
         except Exception as e:  # las cifras nunca deben romper la publicación
             print("Estadísticas no disponibles:", e)
+        try:  # responder comentarios nuevos (desde el 04/12/2026) con la IA gratis
+            import comentarios
+            cab = {"Authorization": f"Bearer {token()}"}
+            canal_id = requests.get(f"{API}/channels?part=id&mine=true", headers=cab, timeout=30).json()["items"][0]["id"]
+            n = comentarios.responder(rama, cab, canal_id, lambda tipo, texto: registrar(rama, tipo, texto))
+            print(f"Comentarios respondidos: {n}")
+        except Exception as e:  # nunca rompe la publicación
+            print("Comentarios no disponibles:", e)
     borrados = limpiar(rama, args.simular, ahora)
     print(f"MP4 borrados: {len(borrados)}")
     out = os.environ.get("GITHUB_OUTPUT")

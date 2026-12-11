@@ -1,0 +1,80 @@
+# accidentes (artículo de Wikipedia en español; se busca por el título)
+accidente|Vuelo 447 de Air France
+accidente|Desastre aéreo de Los Rodeos
+accidente|Vuelo 5022 de Spanair
+accidente|Vuelo 1549 de US Airways
+accidente|Vuelo 9525 de Germanwings
+accidente|Vuelo 370 de Malaysia Airlines
+accidente|Vuelo 571 de la Fuerza Aérea Uruguaya
+accidente|Vuelo 123 de Japan Airlines
+accidente|Vuelo 143 de Air Canada
+accidente|Vuelo 236 de Air Transat
+accidente|Vuelo 243 de Aloha Airlines
+accidente|Vuelo 9 de British Airways
+accidente|Vuelo 232 de United Airlines
+accidente|Vuelo 302 de Ethiopian Airlines
+accidente|Vuelo 610 de Lion Air
+accidente|Vuelo 17 de Malaysia Airlines
+accidente|Vuelo 4590 de Air France
+accidente|Vuelo 5390 de British Airways
+accidente|Vuelo 593 de Aeroflot
+accidente|Accidente aéreo de Überlingen
+accidente|Vuelo 2933 de LaMia
+accidente|Vuelo 3142 de LAPA
+accidente|Vuelo 3054 de TAM
+accidente|Vuelo 1907 de Gol Transportes Aéreos
+accidente|Vuelo 52 de Avianca
+accidente|Vuelo 261 de Alaska Airlines
+accidente|Vuelo 214 de Asiana Airlines
+accidente|Vuelo 3407 de Colgan Air
+accidente|Vuelo 800 de TWA
+accidente|Vuelo 191 de American Airlines
+accidente|Vuelo 587 de American Airlines
+accidente|Vuelo 007 de Korean Air Lines
+accidente|Vuelo 103 de Pan Am
+accidente|Vuelo 32 de Qantas
+accidente|Vuelo 72 de Qantas
+accidente|Vuelo 1380 de Southwest Airlines
+accidente|Vuelo 1282 de Alaska Airlines
+accidente|Vuelo 990 de EgyptAir
+accidente|Vuelo 611 de China Airlines
+accidente|Vuelo 006 de China Airlines
+accidente|Vuelo 255 de Northwest Airlines
+accidente|Vuelo 1420 de American Airlines
+accidente|Vuelo 427 de USAir
+accidente|Vuelo 585 de United Airlines
+# curiosidades de aviones y aviación
+avion|Lockheed SR-71 Blackbird
+avion|Concorde
+avion|Airbus A380
+avion|Boeing 747
+avion|Antonov An-225
+avion|McDonnell Douglas F-4 Phantom II
+avion|Boeing B-52 Stratofortress
+avion|Hughes H-4 Hercules
+avion|Northrop Grumman B-2 Spirit
+avion|Lockheed F-117 Nighthawk
+avion|Bell X-1
+avion|North American X-15
+avion|Tupolev Tu-144
+avion|Mil Mi-26
+avion|Lockheed C-5 Galaxy
+avion|Boeing 737 MAX
+avion|Lockheed Martin F-22 Raptor
+avion|Supermarine Spitfire
+avion|Harrier
+avion|Air Force One
+avion|Registrador de vuelo
+avion|Sistema anticolisión de tráfico aéreo
+avion|Turbulencia en aire claro
+avion|Piloto automático
+avion|Aeropuerto Tenzing-Hillary
+avion|Aeropuerto Internacional Princesa Juliana
+avion|Aeropuerto de Gibraltar
+avion|Hermanos Wright
+avion|Amelia Earhart
+avion|Charles Lindbergh
+avion|Barrera del sonido
+avion|Estela de condensación
+avion|Avión de pasajeros
+avion|Control de tránsito aéreo

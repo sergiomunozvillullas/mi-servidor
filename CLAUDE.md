@@ -10,6 +10,10 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Ver vídeos: skill `/watch`.
   (no hay GPU y gastaban tokens); se reactivan con `git mv` si algún día hay GPU gratis.
 
+## Herramientas de vídeo (10/12)
+- Skills HyperFrames, ffmpeg-skill, animate, OpenMontage y Blender 3D con MCP: ver `herramientas/LEEME.md`
+  (Blender: `bash herramientas/blender/arrancar.sh`).
+
 ## YouTube sin cara «Universo Curioso ES» (detalle completo: `youtube/SISTEMA.md`)
 - Producción: **`youtube/PRODUCTOR.md`** (corto) + **`python youtube/tanda.py plan|grabar|encolar`**. Formatos:
   Sticklore (`generar.py`), serie (`serie.py`), motor 3D (`generar3d.py`: ps2/plano/explicativo) y **realista**
@@ -22,6 +26,7 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
   que el usuario tenga el plan entero a las 8): productor diario 03:04 (hora límite 07:30) y análisis diario 02:58 (cada día manda 3 «probar»: 1 vídeo NUEVO estilo nunca probado, ≥1 MÍO que funciona, 1 de OTROS canales; el resto normal; y decide la `hora` de cada franja en `cola.json` según `analisis.py`)
   (`ANALISTA.md`), cadena de chats NUEVOS cada noche: el «🏭 Jefe de equipo» (02:58) crea «🧠 Analista · DD/MM» → «✍️ Guionista» → «🎬 Montador»
   (`youtube/equipo/*.md`; se pasan un resumen con `estado.py pase`, que la web enseña en la oficina).
+- Respuestas automáticas a comentarios desde el 04/12 (`youtube/comentarios.py`, Gemini, máx. 15/pasada, salta spam) en los 3 canales.
 - Web Studio (`/youtube`: `youtube_web.py` + `paginas/youtube_studio.html`): oficina de bichitos, cifras, actividad,
   informe, franjas, listas. Render (srv-dbpkhfqfngtc73fmj68g) despliega `main`.
 - GTA 6 (salió el 19/11/2026): franjas `gta_1`/`gta_2` hasta el 1/12, luego 1 al día; solo escenas 3D originales.
@@ -35,3 +40,8 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Cada tanda también 1 largo horizontal 2-5 min («Últimas 4 horas»; +1 «A fondo» si hay bombazo). Noticias sin subir >8 h se descartan.
 - Domingos 17:37: resumen de la semana (`noticias.py --semanal`, largo horizontal 2-5 min) para las 20:00.
 - Web Studio con selector de canal (`?canal=2`) y un cuadrado por canal abajo. No gasta plan de Claude.
+
+## Canal 3 «Caja Negra» (aviación, gratis, sin Claude)
+- Nicho elegido con `youtube/nichos/` (pasa demanda + competencia + prueba). `youtube/aviacion.py` + `.github/workflows/aviacion.yml`
+  (08:17 y 15:17): tema de `youtube/canal3/temas.txt` → artículo de Wikipedia ES → Gemini escribe solo con eso → Mixkit + `realista.py`.
+  3 Shorts + 1 largo por tanda, programados a horas fijas. Rama `aviacion`; llave `YT3_REFRESH_TOKEN`; identidad `youtube/canal3/`.

@@ -1,0 +1,28 @@
+name: "Series: prueba de voces Chatterbox"
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts edge-tts
+      - name: Prueba de 5 frases
+        run: python youtube/voces_chatterbox.py --prueba prueba_chatterbox.mp3
+      - name: Dejarla en la rama «pruebas»
+        run: |
+          git clone -q --depth 1 --branch pruebas "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/p
+          cp prueba_chatterbox.mp3 /tmp/p/ && cd /tmp/p && git config user.name series && git config user.email series@users.noreply.github.com
+          git add -A && git commit -qm "Prueba de voces Chatterbox" && git push -q origin HEAD:pruebas

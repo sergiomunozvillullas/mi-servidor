@@ -32,13 +32,16 @@ CANALES = {
           "logo": "/youtube/logo?canal=1", "ritmo": "10 al día"},
     "2": {"rama": "noticias", "secreto": "YT2_REFRESH_TOKEN", "nombre": "El Mundo en 4 Horas", "flujo": "noticias.yml",
           "logo": "/youtube/logo?canal=2", "ritmo": "cada 4 horas"},
+    "3": {"rama": "aviacion", "secreto": "YT3_REFRESH_TOKEN", "nombre": "Caja Negra", "flujo": "aviacion.yml",
+          "logo": "/youtube/logo?canal=3", "ritmo": "8 al día"},
 }
 
 
 def _cid():
     """Canal elegido en la web (?canal=2 → El Mundo en 4 Horas; si no, Universo Curioso ES)."""
     try:
-        return "2" if request.values.get("canal") == "2" else "1"
+        c = request.values.get("canal")
+        return c if c in CANALES else "1"
     except RuntimeError:  # fuera de una petición
         return "1"
 
@@ -46,7 +49,8 @@ def _cid():
 def _rama():
     return CANALES[_cid()]["rama"]
 ALCANCE = ("https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload "
-           "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly")
+           "https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly "
+           "https://www.googleapis.com/auth/youtube.force-ssl")  # force-ssl: responder comentarios
 _pendientes = {}  # estado -> (client_id, client_secret, caduca): solo vive en memoria unos minutos
 _lock = threading.Lock()
 ARCHIVO_CANAL = f"{comun.CONFIG}/youtube_canal.json"
@@ -270,7 +274,7 @@ def _datos():
             "playlists": _json_rama("playlists.json", {}), "carpetas": list(LISTAS_CARPETA.values()),
             "pausado": pausado, "conectado": _secreto_existe(CANALES[_cid()]["secreto"]), "canal_id": _cid(),
             "canales": [{"id": k, "nombre": v["nombre"], "logo": v["logo"], "ritmo": v["ritmo"]} for k, v in CANALES.items()],
-            "ia_noticias": _secreto_existe("GOOGLE_AI_KEY") if _cid() == "2" else None, "videos": videos,
+            "ia_noticias": _secreto_existe("GOOGLE_AI_KEY") if _cid() in ("2", "3") else None, "videos": videos,
             "franjas": [{"id": f["id"], "nombre": f.get("nombre", f["id"]), "hora": f["hora"], "tema": f.get("tema", ""),
                          "activa": f.get("desde", "0000") <= ahora.date().isoformat() <= f.get("hasta", "9999"),
                          "desde": f.get("desde"), "hasta": f.get("hasta"),
@@ -288,7 +292,7 @@ def api_datos():
 @comun.requiere_login
 def logo():
     """Logo de cada canal (el diseño de youtube/canal*/logo.png)."""
-    carpeta = "canal2" if _cid() == "2" else "canal"
+    carpeta = {"2": "canal2", "3": "canal3"}.get(_cid(), "canal")
     return send_file(os.path.join(os.path.dirname(os.path.abspath(__file__)), "youtube", carpeta, "logo.png"), mimetype="image/png", max_age=3600)
 
 
@@ -380,6 +384,13 @@ y crea estos tres secretos, uno a uno (nombre exacto y valor). No se los enseñe
             json.dump({"titulo": titulo, "conectado": datetime.now().isoformat(timespec="seconds")}, f, ensure_ascii=False)
     except OSError:
         pass
+    if "force-ssl" not in tok.get("scope", ""):
+        return vc._pagina(f"""<div class=card><h2>⚠️ Conectado, pero falta un permiso</h2>
+<p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b> · las subidas funcionan.</p>
+<p class=err>No se marcó el permiso de <b>comentarios</b>, así que no podrá responderlos.</p>
+<p>Vuelve a <a href="/youtube?canal={canal}">Studio</a> → Ajustes → <b>Reconectar</b> y, en la pantalla de Google,
+<b>marca todas las casillas</b> (también «Ver, editar y eliminar… comentarios») antes de pulsar Continuar.</p></div>""",
+                          "YouTube: falta un permiso")
     return vc._pagina(f"""<div class=card><h2>✅ YouTube conectado</h2>
 <p>Canal: <b>{html.escape(titulo or "(sin nombre)")}</b></p>
 <p>Canal de la web: <b>{html.escape(CANALES[canal]["nombre"])}</b> ({CANALES[canal]["ritmo"]}). Puedes verlo y pausarlo en <a href="/youtube?canal={canal}">Studio</a>.</p></div>""",
@@ -426,3 +437,121 @@ incluidos los requisitos de uso limitado. La herramienta usa también los
 <p>En cualquier momento desde <a href="https://myaccount.google.com/permissions" target=_blank>myaccount.google.com/permissions</a>.</p>
 <h2>Contacto</h2>
 <p>A través del canal de YouTube Universo Curioso ES.</p>""")
+
+
+# ------------------------------------------------------------------ mini chat de la oficina (IA gratis de Google)
+_modelos_ia = {"t": 0, "lista": []}
+FLUJOS = {"youtube.yml": "Subidas (canal 1)", "noticias.yml": "Noticias (canal 2)", "aviacion.yml": "Caja Negra (canal 3)"}
+
+
+def _modelos_gemini(clave):
+    if time.time() - _modelos_ia["t"] < 6 * 3600 and _modelos_ia["lista"]:
+        return _modelos_ia["lista"]
+    try:
+        ms = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", timeout=20,
+                          headers={"x-goog-api-key": clave}).json().get("models", [])
+        malos = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview", "thinking", "robotics", "learnlm", "gemma")
+        nombres = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+        buenos = [n for n in nombres if n.startswith("gemini") and not any(x in n for x in malos)]
+
+        def nota(n):
+            v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+            # el chat usa primero los «lite»: más cuota gratis y más rápidos (los «flash» los gastan noticias y comentarios)
+            return (0 if "lite" in n else 1 if "flash" in n else 2, -(float(v.group(1)) if v else 0))
+        _modelos_ia.update(t=time.time(), lista=sorted(buenos, key=nota)[:6])
+    except Exception:
+        pass
+    return _modelos_ia["lista"] or ["gemini-2.5-flash"]
+
+
+def _contexto_chat():
+    """Lo que la IA necesita saber para contestar: conversación del equipo y últimas ejecuciones de GitHub."""
+    partes = ["CONVERSACIÓN DEL EQUIPO (más reciente al final):"]
+    for m in _cacheado("equipo_chat", 120, _equipo):
+        partes.append(f"- {m.get('t', '')[:16]} {m.get('de')}→{m.get('para')}{' [IMPORTANTE]' if m.get('importante') else ''}: {m.get('texto', '')[:300]}")
+    partes.append("\nÚLTIMAS EJECUCIONES EN GITHUB (hora UTC):")
+
+    def ejecuciones(flujo, nombre):  # las 3 consultas a GitHub van a la vez (antes, una detrás de otra)
+        try:
+            runs = vc._gh("GET", f"/actions/workflows/{flujo}/runs?per_page=4", timeout=15).json().get("workflow_runs", [])
+        except Exception:
+            return [f"- {nombre}: no pude leerlo ahora"]
+        lineas = []
+        for r in runs:
+            linea = f"- {nombre}: {r.get('created_at', '')[:16]} {r.get('status')} {r.get('conclusion') or ''}"
+            if r.get("conclusion") == "failure" and r is runs[0]:  # el detalle solo del último fallo (es lo que importa)
+                try:
+                    jobs = vc._gh("GET", f"/actions/runs/{r['id']}/jobs", timeout=15).json().get("jobs", [])
+                    malos = [x["name"] for j in jobs for x in j.get("steps", []) if x.get("conclusion") == "failure"]
+                    linea += f" (falló el paso: {', '.join(malos)[:150]})"
+                except Exception:
+                    pass
+            lineas.append(linea)
+        return lineas
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        for lineas in ex.map(lambda fn: ejecuciones(*fn), FLUJOS.items()):
+            partes += lineas
+    return "\n".join(partes)
+
+
+@bp.route("/youtube/api/preguntar", methods=["POST"])
+@comun.requiere_login
+def api_preguntar():
+    datos = request.get_json(silent=True) or {}
+    pregunta = (datos.get("pregunta") or "").strip()[:500]
+    if not pregunta:
+        return jsonify({"respuesta": "Escribe una pregunta."})
+    clave = os.environ.get("GOOGLE_AI_KEY", "")
+    if not clave:
+        return jsonify({"respuesta": "Falta la IA gratis (GOOGLE_AI_KEY en Render)."})
+    hist = [h for h in (datos.get("historial") or [])[-6:] if isinstance(h, dict)]
+    ahora = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y %H:%M")
+    prompt = (f"Eres el asistente de la oficina de 3 canales de YouTube automáticos del dueño (no es programador). "
+              f"Canales: 1 «Universo Curioso ES», 2 «El Mundo en 4 Horas» (noticias cada 4 h), 3 «Caja Negra» (aviación, "
+              f"tandas 08:17 y 15:17 hora de Madrid). Ahora en Madrid: {ahora} (GitHub da horas UTC: Madrid = UTC+1 en invierno, UTC+2 en verano).\n\n"
+              f"{_cache_contexto()}\n\nResponde en español, muy corto (2-4 frases simples, sin tecnicismos), SOLO con lo que dicen "
+              f"estos datos; si no se puede saber, dilo y sugiere preguntárselo a Claude. Si un aviso ya se ha resuelto "
+              f"(una ejecución posterior salió bien), dilo claramente.\n\n"
+              + "".join(f"{'Dueño' if h.get('de') == 'yo' else 'Asistente'}: {str(h.get('texto', ''))[:400]}\n" for h in hist)
+              + f"Dueño: {pregunta}\nAsistente:")
+    # sin «pensar» y respuesta corta: contesta en 1-3 s en vez de 10-20
+    cuerpo = {"contents": [{"parts": [{"text": prompt}]}],
+              "generationConfig": {"temperature": 0.3, "maxOutputTokens": 350, "thinkingConfig": {"thinkingBudget": 0}}}
+    fallos = []
+    for m in _modelos_gemini(clave):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", json=cuerpo,
+                              headers={"x-goog-api-key": clave}, timeout=60)
+            if not r.ok:
+                fallos.append(f"{m}: {r.status_code}")
+                print(f"[chat] {m} {r.status_code} {r.text[:300]}", flush=True)
+            if r.ok:
+                return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
+            if r.status_code == 400 and "thinking" in r.text.lower():  # modelo que no admite apagar el «pensar»
+                cuerpo["generationConfig"].pop("thinkingConfig", None)
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", json=cuerpo,
+                                  headers={"x-goog-api-key": clave}, timeout=60)
+                if r.ok:
+                    return jsonify({"respuesta": r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()})
+        except Exception as e:
+            fallos.append(f"{m}: {type(e).__name__}")
+            print(f"[chat] {m} error {e}", flush=True)
+            continue
+    cuota = any(":" in f and f.endswith("429") for f in fallos)
+    return jsonify({"respuesta": ("Se ha gastado la cuota gratis de la IA por hoy (la usan también las noticias y los comentarios). "
+                                  "Vuelve a estar mañana." if cuota else "La IA gratis no responde ahora mismo. Prueba en un rato.")
+                    + f" ({', '.join(fallos)[:120]})"})
+
+
+def _cache_contexto():
+    return _cacheado("contexto_chat", 180, _contexto_chat)
+
+
+@bp.route("/youtube/api/preparar_chat")
+@comun.requiere_login
+def api_preparar_chat():
+    """La web lo llama al escribir en la caja: los datos ya están listos cuando le das a «Preguntar»."""
+    threading.Thread(target=lambda: (_cache_contexto(), _modelos_gemini(os.environ.get("GOOGLE_AI_KEY", ""))), daemon=True).start()
+    return jsonify({"ok": True})
+

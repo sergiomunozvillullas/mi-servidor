@@ -63,7 +63,7 @@ def main():
         est[quien] = e
         f.write_text(json.dumps(est, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         git("add", "estado.json", cwd=tmp)
-        git("-c", "user.name=equipo", "-c", "user.email=equipo@localhost", "commit", "-qm", f"Estado: {quien} {que} {paso or ''}".strip(), cwd=tmp)
+        git("-c", "user.name=equipo", "-c", "user.email=equipo-automatico@users.noreply.github.com", "commit", "-qm", f"Estado: {quien} {que} {paso or ''}".strip(), cwd=tmp)
         for _ in range(4):
             if git("push", "-q", "origin", "HEAD:videos", cwd=tmp).returncode == 0:
                 print(f"✓ web avisada: {quien} {que} {paso or ''}")
@@ -85,7 +85,7 @@ def guardar(nombre, cambiar, defecto, mensaje):
             datos = json.loads(f.read_text(encoding="utf-8")) if f.exists() else defecto
             f.write_text(json.dumps(cambiar(datos), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             git("add", nombre, cwd=tmp)
-            git("-c", "user.name=equipo", "-c", "user.email=equipo@localhost", "commit", "-qm", mensaje, cwd=tmp)
+            git("-c", "user.name=equipo", "-c", "user.email=equipo-automatico@users.noreply.github.com", "commit", "-qm", mensaje, cwd=tmp)
             if git("push", "-q", "origin", "HEAD:videos", cwd=tmp).returncode == 0:
                 print(f"✓ web avisada: {mensaje}")
                 return

@@ -63,7 +63,33 @@ def preparar(guion, cache, tmp):
     for i, sc in enumerate(escenas):
         G.guardar_progreso(fase=f"voz {i + 1}/{len(escenas)}", **G._ctx)
         marcado = sc["texto"].strip()
-        mp3, palabras = G.voz_escena(serie.limpiar(marcado), cache)
+        antes = (G.VOZ, G.VELOCIDAD, G.TONO)  # cada escena puede tener su personaje: voz, velocidad y tono propios
+        G.VOZ, G.VELOCIDAD, G.TONO = sc.get("voz", G.VOZ), sc.get("velocidad_voz", G.VELOCIDAD), sc.get("tono", G.TONO)
+        try:
+            mp3 = None
+            if sc.get("voz_ia"):  # voz con emoción (IA de Google); si no se puede, la normal
+                import voces_ia
+                import wave
+                frase = serie.limpiar(marcado)
+                wav = cache / f"{voces_ia.clave_cache(frase, sc['voz_ia'], sc.get('emocion', ''))}.wav"
+                if wav.exists() or (voces_ia.disponible() and voces_ia.generar(frase, sc["voz_ia"], sc.get("emocion", ""), wav)):
+                    with wave.open(str(wav)) as w:
+                        durw = w.getnframes() / w.getframerate()
+                    mp3, palabras = wav, voces_ia.palabras_aprox(frase, durw)
+            if mp3 is None and sc.get("voz_studio"):  # voz de Voice Studio (Qwen3-TTS); si no se puede, la normal
+                import voces_studio
+                import wave
+                frase = serie.limpiar(marcado)
+                wav = cache / f"{voces_studio.clave_cache(frase, sc['voz_studio'], sc.get('matiz', ''))}.wav"
+                if wav.exists() or voces_studio.generar(frase, sc["voz_studio"], sc.get("matiz", ""), wav):
+                    with wave.open(str(wav)) as w:
+                        durw = w.getnframes() / w.getframerate()
+                    import voces_ia
+                    mp3, palabras = wav, voces_ia.palabras_aprox(frase, durw)
+            if mp3 is None:
+                mp3, palabras = G.voz_escena(serie.limpiar(marcado), cache)
+        finally:
+            G.VOZ, G.VELOCIDAD, G.TONO = antes
         limpio, palabras = G.quitar_silencios(G.leer_audio(mp3), palabras)
         extra = float(sc.get("extra", 0))
         pista = np.concatenate([np.zeros(int(round(G.ANTES * G.SR)), np.float32), limpio,

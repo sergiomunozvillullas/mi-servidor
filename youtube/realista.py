@@ -19,6 +19,7 @@ Guion en palitos/<slug>/guion_real.json:
 - foto: zoom lento tipo documental (in / out), centrado en «foco» (x, y de 0 a 1).
 - video: se corta desde «desde» (segundos) el trozo que dure la frase (× velocidad: 2 = rápido, 0.6 = cámara lenta).
 - «fundido»: true en un plano = entra desde negro (en 2-4 momentos clave, no en todos).
+- «destello»: true = entra con un flash blanco (1-2 por vídeo: el giro o la revelación).
 Los archivos se descargan una vez a palitos/<slug>/clips/. Solo material con licencia libre (y créditos en la descripción).
 """
 import argparse
@@ -65,6 +66,8 @@ ACABADO = cine.color()  # por defecto, color de película como los vídeos de re
 
 def fundido(clip):
     """«fundido»: true → el plano entra desde negro (como en los vídeos de cine); úsalo en 2-4 cambios clave."""
+    if clip.get("destello"):  # flash blanco en el giro o la revelación (como los Shorts que enganchan)
+        return ",fade=in:st=0:d=0.18:color=white"
     return ",fade=in:st=0:d=0.4" if clip.get("fundido") else ""
 
 
@@ -143,6 +146,13 @@ def generar(tema):
     with tempfile.TemporaryDirectory(prefix="real_") as t:
         tmp = Path(t)
         G.aviso("1/3 Voz…")
+        if vertical and not guion.get("narrador_fijo"):  # cada Short con un narrador distinto, rotando (el dueño, 08/12)
+            import voces_studio
+            vs, matiz, edge = voces_studio.narrador(G.slug(tema))
+            for sc in guion["escenas"]:
+                if not any(k in sc for k in ("voz", "voz_ia", "voz_studio")):
+                    sc.update({"voz_studio": vs, "matiz": matiz, "voz": edge})
+            G.aviso(f"    narrador: {vs} (respaldo {edge})")
         palabras, voz, total = G3.preparar(guion, cache, tmp)
         voz = G.normalizar(voz, tmp)
         G.aviso(f"    {total:.1f} s, {len(guion['escenas'])} escenas")

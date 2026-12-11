@@ -625,6 +625,9 @@ def ambientar(video, ambiente=None, forzar=False):
     musica = componer(estilo, dur, rng)
     fx = efectos(estilo, dur, eventos(video, formato, dur), rng)
     nivel_musica = {"terror": 0.55, "misterio": 0.45, "synthwave": 0.42, "espacio": 0.45}.get(estilo, 0.38)
+    if formato == "short":  # el dueño quiere oír la música y los efectos (antes la voz los tapaba)
+        nivel_musica *= 1.5
+        fx = fx * 1.7
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
 
@@ -637,7 +640,7 @@ def ambientar(video, ambiente=None, forzar=False):
         # voz del vídeo (ya normalizada) + música que se agacha cuando habla la voz + efectos
         filtro_c = (f"[0:a]aresample={SR},aformat=channel_layouts=stereo,asplit=2[v][sc];"
                     f"[1:a]volume={nivel_musica}[m];"
-                    "[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=450:makeup=1[md];"
+                    "[m][sc]sidechaincompress=threshold=0.04:ratio=3:attack=15:release=350:makeup=1[md];"
                     "[v][md][2:a]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[mix]")
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(video), "-i", str(tmp / "musica.wav"), "-i", str(tmp / "fx.wav"),
                         "-filter_complex", filtro_c, "-map", "[mix]", "-ar", str(SR), str(tmp / "mezcla.wav")], check=True)

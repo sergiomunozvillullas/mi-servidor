@@ -560,7 +560,8 @@
   "subido": "2026-12-10T14:46:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T07:53:18+00:00"
  },
  {
   "ruta": "shorts/cn-el-escandalo-del-boeing-737-max",
@@ -571,7 +572,8 @@
   "subido": "2026-12-10T14:46:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T07:53:18+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-587-american-airlines",
@@ -582,7 +584,8 @@
   "subido": "2026-12-10T14:46:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T07:53:18+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas",
@@ -591,6 +594,29 @@
   "url": "https://youtu.be/cKpWkKDCJfE",
   "publicar_local": "2026-12-10T20:30:00+01:00",
   "subido": "2026-12-10T14:46:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-11T07:53:18+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-007-korean-air",
+  "franja": "fijo",
+  "youtube": "KFqkKf_W15E",
+  "url": "https://youtu.be/KFqkKf_W15E",
+  "publicar_local": "2026-12-11T12:30:00+01:00",
+  "subido": "2026-12-11T07:53:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor",
+  "franja": "fijo",
+  "youtube": "H7UQgGZYh3k",
+  "url": "https://youtu.be/H7UQgGZYh3k",
+  "publicar_local": "2026-12-11T15:00:00+01:00",
+  "subido": "2026-12-11T07:53:18+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

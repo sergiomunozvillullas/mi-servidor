@@ -425,5 +425,26 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-302-ethiopian-airlines-mcas",
   "titulo": "El fallo del 737 MAX que costó 157 vidas ✈️"
+ },
+ {
+  "t": "2026-12-11T07:29+00:00",
+  "tema": "Vuelo 007 de Korean Air Lines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-007-korean-air",
+  "titulo": "El trágico derribo del vuelo 007 de Korean Air ✈️"
+ },
+ {
+  "t": "2026-12-11T07:37+00:00",
+  "tema": "Lockheed Martin F-22 Raptor",
+  "formato": "vertical",
+  "slug": "cn-por-que-frenaron-al-f22-raptor",
+  "titulo": "Por qué frenaron al caza más temido ✈️"
+ },
+ {
+  "t": "2026-12-11T07:48+00:00",
+  "tema": "Vuelo 103 de Pan Am",
+  "formato": "vertical",
+  "slug": "cn-el-atentado-de-lockerbie-pan-am-103",
+  "titulo": "El peor desastre aéreo del Reino Unido: Vuelo 103 ✈️"
  }
 ]

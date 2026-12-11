@@ -167,5 +167,31 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "hora": "08:53",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El trágico secreto del vuelo 587 en Nueva York ✈» (26 vistas/h).",
+  "funciona": [
+   "«El trágico secreto del vuelo 587 en Nueva York ✈»: 26 vistas/h",
+   "«El oscuro secreto del Boeing 737 MAX ✈️»: 22 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué las invitadas no van de blanco a una boda? 🤍» (9.6 M)",
+   "«¿Por qué el árbol de Navidad va dentro de la casa? 🎄» (3.9 M)"
+  ],
+  "mejorar": [
+   "«Vuelo 232: El aterrizaje imposible del DC-10 ✈️» va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

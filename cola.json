@@ -307,6 +307,21 @@
    "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas",
    "fecha": "2026-12-10",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-007-korean-air",
+   "fecha": "2026-12-11",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor",
+   "fecha": "2026-12-11",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
+   "fecha": "2026-12-11",
+   "hora": "17:30"
   }
  ]
 }

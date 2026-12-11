@@ -1509,15 +1509,45 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1211-05-ciberataque-inteligencia-artificial-eeuu",
+   "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026",
    "fecha": "2026-12-11",
-   "hora": "06:40",
+   "hora": "18:18",
    "ahora": true
   },
   {
-   "ruta": "shorts/1211-05-condena-agresor-salman-rushdie",
+   "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia",
    "fecha": "2026-12-11",
-   "hora": "07:00",
+   "hora": "18:38",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
+   "fecha": "2026-12-11",
+   "hora": "18:08",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
+   "fecha": "2026-12-11",
+   "hora": "18:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
+   "fecha": "2026-12-11",
+   "hora": "18:48",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
+   "fecha": "2026-12-11",
+   "hora": "19:08",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed",
+   "fecha": "2026-12-11",
+   "hora": "19:28",
    "ahora": true
   }
  ]

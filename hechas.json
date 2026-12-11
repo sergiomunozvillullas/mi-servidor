@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-11-30T21:39+00:00",
-  "titulo": "Dimisión de Sánchez, juicio a Duterte y fuerza de paz en Gaza 📰",
-  "slug": "1130-22-largo-resumen-noticias-30-noviembre-2026"
- },
- {
-  "t": "2026-12-02T13:54+00:00",
-  "titulo": "EE.UU. advierte que la guerra de Ucrania puede extenderse",
-  "slug": "1202-14-marco-rubio-guerra-ucrania-europa"
- },
- {
-  "t": "2026-12-02T13:56+00:00",
-  "titulo": "¿Qué significa la alerta sobre la extensión de la guerra?",
-  "slug": "1202-14-contexto-alerta-expansion-guerra-ucrania"
- },
- {
-  "t": "2026-12-02T13:57+00:00",
-  "titulo": "José Félix Tezanos dimite como presidente del CIS",
-  "slug": "1202-14-tezanos-dimite-presidente-cis-espana"
- },
- {
-  "t": "2026-12-02T13:59+00:00",
-  "titulo": "EE.UU. acusa a China de probar un arma espacial antisatélite",
-  "slug": "1202-14-eeuu-acusa-china-prueba-arma-espacial"
- },
- {
-  "t": "2026-12-02T14:01+00:00",
-  "titulo": "El Salvador juzga a más de 500 presuntos líderes pandilleros",
-  "slug": "1202-14-el-salvador-juicio-masivo-pandilleros-bukele"
- },
- {
-  "t": "2026-12-02T14:11+00:00",
-  "titulo": "Guerra en Ucrania, dimisiones y Zapatero investigado 📰",
-  "slug": "1202-15-largo-noticias-4-horas-2-diciembre-2026"
- },
- {
   "t": "2026-12-03T18:07+00:00",
   "titulo": "Rusia eleva la tensión con Europa por Kaliningrado 🇷🇺",
   "slug": "1203-19-rusia-amenaza-europa-kaliningrado"
@@ -998,5 +963,40 @@
   "t": "2026-12-11T04:45+00:00",
   "titulo": "Eisenkot asume en Israel y alerta por tensión global",
   "slug": "1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias"
+ },
+ {
+  "t": "2026-12-11T16:17+00:00",
+  "titulo": "Coche bomba en Kyiv mata a un general ucraniano 💥",
+  "slug": "1211-17-coche-bomba-kyiv-muere-general-ucraniano"
+ },
+ {
+  "t": "2026-12-11T16:23+00:00",
+  "titulo": "Las claves del letal coche bomba en Kyiv 🔍",
+  "slug": "1211-17-claves-coche-bomba-kyiv-seguridad"
+ },
+ {
+  "t": "2026-12-11T16:27+00:00",
+  "titulo": "Lecornu salva su Gobierno con el apoyo de Le Pen 🇫🇷",
+  "slug": "1211-17-lecornu-supera-mociones-censura-francia"
+ },
+ {
+  "t": "2026-12-11T16:32+00:00",
+  "titulo": "Filtran pasaportes de magnates y líderes mundiales 💻",
+  "slug": "1211-17-hackeo-masivo-pasaportes-lideres-mundiales"
+ },
+ {
+  "t": "2026-12-11T16:37+00:00",
+  "titulo": "Las bolsas caen por dudas sobre la IA y tipos 📉",
+  "slug": "1211-17-caida-bolsas-mundiales-temores-ia-fed"
+ },
+ {
+  "t": "2026-12-11T16:53+00:00",
+  "titulo": "Atentado mortal en Kiev y relevo histórico en Israel 🌍",
+  "slug": "1211-17-largo-resumen-noticias-mundo-11-diciembre-2026"
+ },
+ {
+  "t": "2026-12-11T16:53+00:00",
+  "titulo": "Coche bomba en Kyiv y ataques en Zaporiyia 💥",
+  "slug": "1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia"
  }
 ]

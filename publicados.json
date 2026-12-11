@@ -2912,7 +2912,8 @@
   "subido": "2026-12-11T04:45:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
  },
  {
   "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
@@ -2923,7 +2924,8 @@
   "subido": "2026-12-11T04:45:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
  },
  {
   "ruta": "shorts/1211-01-despliegan-la-guardia-nacional-en-el-metro-de-nueva",
@@ -2934,7 +2936,8 @@
   "subido": "2026-12-11T04:45:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
  },
  {
   "ruta": "shorts/1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio",
@@ -2945,7 +2948,8 @@
   "subido": "2026-12-11T04:45:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
  },
  {
   "ruta": "largos/1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias",
@@ -2956,7 +2960,8 @@
   "subido": "2026-12-11T04:45:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
  },
  {
   "ruta": "shorts/1211-05-bruselas-escudo-comercial-china",
@@ -2967,7 +2972,8 @@
   "subido": "2026-12-11T04:45:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
  },
  {
   "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida",
@@ -2976,6 +2982,84 @@
   "url": "https://youtu.be/TNyIja6x6dw",
   "publicar_local": "2026-12-11T06:20:00+01:00",
   "subido": "2026-12-11T04:45:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-11T16:53:51+00:00"
+ },
+ {
+  "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "jWneoGEhYTU",
+  "url": "https://youtu.be/jWneoGEhYTU",
+  "publicar_local": "2026-12-11T18:18:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia",
+  "franja": "fijo",
+  "youtube": "kUh6WYBbTRM",
+  "url": "https://youtu.be/kUh6WYBbTRM",
+  "publicar_local": "2026-12-11T18:38:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
+  "franja": "fijo",
+  "youtube": "PhQKYlz5xmE",
+  "url": "https://youtu.be/PhQKYlz5xmE",
+  "publicar_local": "2026-12-11T18:08:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
+  "franja": "fijo",
+  "youtube": "ErkWnQkEZGg",
+  "url": "https://youtu.be/ErkWnQkEZGg",
+  "publicar_local": "2026-12-11T18:28:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
+  "franja": "fijo",
+  "youtube": "6TaahknOZ3g",
+  "url": "https://youtu.be/6TaahknOZ3g",
+  "publicar_local": "2026-12-11T18:48:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
+  "franja": "fijo",
+  "youtube": "y-BHaLIfy5I",
+  "url": "https://youtu.be/y-BHaLIfy5I",
+  "publicar_local": "2026-12-11T19:08:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed",
+  "franja": "fijo",
+  "youtube": "akXVaJCGCQc",
+  "url": "https://youtu.be/akXVaJCGCQc",
+  "publicar_local": "2026-12-11T19:28:00+01:00",
+  "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

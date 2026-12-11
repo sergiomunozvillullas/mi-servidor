@@ -608,7 +608,8 @@
   "subido": "2026-12-11T07:53:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-11T15:14:11+00:00"
  },
  {
   "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor",
@@ -617,6 +618,62 @@
   "url": "https://youtu.be/H7UQgGZYh3k",
   "publicar_local": "2026-12-11T15:00:00+01:00",
   "subido": "2026-12-11T07:53:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-11T15:14:11+00:00"
+ },
+ {
+  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
+  "franja": "fijo",
+  "youtube": "Ky4qt4lz55c",
+  "url": "https://youtu.be/Ky4qt4lz55c",
+  "publicar_local": "2026-12-11T17:30:00+01:00",
+  "subido": "2026-12-11T15:14:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-32-qantas-a380",
+  "franja": "fijo",
+  "youtube": "fOX5VpDbg2I",
+  "url": "https://youtu.be/fOX5VpDbg2I",
+  "publicar_local": "2026-12-11T19:30:00+01:00",
+  "subido": "2026-12-11T15:14:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
+  "franja": "fijo",
+  "youtube": "Z4gtiQPk9OI",
+  "url": "https://youtu.be/Z4gtiQPk9OI",
+  "publicar_local": "2026-12-11T21:00:00+01:00",
+  "subido": "2026-12-11T15:14:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
+  "franja": "fijo",
+  "youtube": "FMdqViD3FTE",
+  "url": "https://youtu.be/FMdqViD3FTE",
+  "publicar_local": "2026-12-11T22:30:00+01:00",
+  "subido": "2026-12-11T15:14:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-610-lion-air-boeing-737-max",
+  "franja": "fijo",
+  "youtube": "9MhYvCJGooo",
+  "url": "https://youtu.be/9MhYvCJGooo",
+  "publicar_local": "2026-12-11T20:30:00+01:00",
+  "subido": "2026-12-11T15:14:11+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

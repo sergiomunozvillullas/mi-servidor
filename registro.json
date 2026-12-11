@@ -1778,5 +1778,109 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-302-ethiopian-airlines-mcas» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas"
+ },
+ {
+  "t": "2026-12-11T15:14:14+00:00",
+  "tipo": "programado",
+  "texto": "«El peor desastre aéreo del Reino Unido: Vuelo 103 ✈️ #Shorts» subido y programado para el 11/12/2026 a las 17:30",
+  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
+  "cuando": "2026-12-11T17:30:00+01:00",
+  "url": "https://youtu.be/Ky4qt4lz55c"
+ },
+ {
+  "t": "2026-12-11T15:14:15+00:00",
+  "tipo": "programado",
+  "texto": "«El día que un A380 casi se estrella ✈️ #Shorts» subido y programado para el 11/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-32-qantas-a380",
+  "cuando": "2026-12-11T19:30:00+01:00",
+  "url": "https://youtu.be/fOX5VpDbg2I"
+ },
+ {
+  "t": "2026-12-11T15:14:19+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro oculto en el ala del Spitfire ✈️ #Shorts» subido y programado para el 11/12/2026 a las 21:00",
+  "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
+  "cuando": "2026-12-11T21:00:00+01:00",
+  "url": "https://youtu.be/Z4gtiQPk9OI"
+ },
+ {
+  "t": "2026-12-11T15:14:22+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que atacó a sus propios pilotos ✈️ #Shorts» subido y programado para el 11/12/2026 a las 22:30",
+  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
+  "cuando": "2026-12-11T22:30:00+01:00",
+  "url": "https://youtu.be/FMdqViD3FTE"
+ },
+ {
+  "t": "2026-12-11T15:14:24+00:00",
+  "tipo": "programado",
+  "texto": "«El fallo oculto del Boeing 737 MAX: Lion Air 610 ✈️» subido y programado para el 11/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-610-lion-air-boeing-737-max",
+  "cuando": "2026-12-11T20:30:00+01:00",
+  "url": "https://youtu.be/9MhYvCJGooo"
+ },
+ {
+  "t": "2026-12-11T15:14:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-007-korean-air",
+  "url": "https://youtu.be/KFqkKf_W15E"
+ },
+ {
+  "t": "2026-12-11T15:14:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor",
+  "url": "https://youtu.be/H7UQgGZYh3k"
+ },
+ {
+  "t": "2026-12-11T15:14:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103"
+ },
+ {
+  "t": "2026-12-11T15:14:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-32-qantas-a380"
+ },
+ {
+  "t": "2026-12-11T15:14:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-secreto-del-supermarine-spitfire"
+ },
+ {
+  "t": "2026-12-11T15:14:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330"
+ },
+ {
+  "t": "2026-12-11T15:14:28+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico Vuelo 191 de American Airlines ✈️» está despegando: +23 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-191-american-airlines",
+  "url": "https://youtu.be/zrXl39HX3xg"
+ },
+ {
+  "t": "2026-12-11T15:14:28+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico derribo del vuelo 007 de Korean Air ✈️» está despegando: +136 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-007-korean-air",
+  "url": "https://youtu.be/KFqkKf_W15E"
+ },
+ {
+  "t": "2026-12-11T15:14:29+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-007-korean-air» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-007-korean-air"
+ },
+ {
+  "t": "2026-12-11T15:14:29+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-por-que-frenaron-al-f22-raptor» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor"
  }
 ]

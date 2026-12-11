@@ -322,6 +322,26 @@
    "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
    "fecha": "2026-12-11",
    "hora": "17:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-32-qantas-a380",
+   "fecha": "2026-12-11",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
+   "fecha": "2026-12-11",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
+   "fecha": "2026-12-11",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-610-lion-air-boeing-737-max",
+   "fecha": "2026-12-11",
+   "hora": "20:30"
   }
  ]
 }

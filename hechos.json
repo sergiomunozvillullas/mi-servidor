@@ -446,5 +446,33 @@
   "formato": "vertical",
   "slug": "cn-el-atentado-de-lockerbie-pan-am-103",
   "titulo": "El peor desastre aéreo del Reino Unido: Vuelo 103 ✈️"
+ },
+ {
+  "t": "2026-12-11T14:32+00:00",
+  "tema": "Vuelo 32 de Qantas",
+  "formato": "vertical",
+  "slug": "cn-vuelo-32-qantas-a380",
+  "titulo": "El día que un A380 casi se estrella ✈️"
+ },
+ {
+  "t": "2026-12-11T14:48+00:00",
+  "tema": "Supermarine Spitfire",
+  "formato": "vertical",
+  "slug": "cn-secreto-del-supermarine-spitfire",
+  "titulo": "El peligro oculto en el ala del Spitfire ✈️"
+ },
+ {
+  "t": "2026-12-11T15:04+00:00",
+  "tema": "Vuelo 72 de Qantas",
+  "formato": "vertical",
+  "slug": "cn-vuelo-72-qantas-picada-a330",
+  "titulo": "El avión que atacó a sus propios pilotos ✈️"
+ },
+ {
+  "t": "2026-12-11T15:14+00:00",
+  "tema": "Vuelo 610 de Lion Air",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-610-lion-air-boeing-737-max",
+  "titulo": "El fallo oculto del Boeing 737 MAX: Lion Air 610 ✈️"
  }
 ]

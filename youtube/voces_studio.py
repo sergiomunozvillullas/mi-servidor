@@ -3,7 +3,8 @@ voces sintéticas incluidas en el modelo (no se clona a nadie). Gratis, en CPU (
 
 Cada Short lleva un narrador distinto, rotando (lo pidió el dueño el 08/12): `narrador(slug)` lo elige del reparto
 según el vídeo. Si el motor no está instalado (VOZ_STUDIO≠1), falla o se pasa del tiempo, se usa la voz edge-tts del
-mismo narrador: el vídeo nunca se queda sin voz.
+mismo narrador: el vídeo nunca se queda sin voz. Desde el 11/12 el narrador es fijo (VoxCPM2, `NARRADOR`);
+la rotación Qwen sigue disponible con VOZ_MOTOR=qwen.
 """
 import hashlib
 import os
@@ -27,9 +28,32 @@ _gastado = 0.0
 TOPE = float(os.environ.get("VOZ_STUDIO_MAX_MIN", "45")) * 60  # tiempo máximo de voces por ejecución
 
 
+# Narrador elegido por el dueño el 11/12: «hombre joven intrigante» (voz diseñada con VoxCPM2, Apache-2.0; no es de nadie).
+# Se clona NUESTRA propia muestra sintética (voces/narrador.wav) para que el timbre sea siempre el mismo.
+NARRADOR = ("narrador1", "", "es-ES-AlvaroNeural")
+REF_WAV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces", "narrador.wav")
+REF_TXT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces", "narrador.txt")
+_voxcpm = None
+
+
 def narrador(slug):
-    """Narrador fijo para ese vídeo, distinto entre vídeos seguidos."""
+    """Narrador del vídeo: el elegido (VoxCPM2) si el motor está; si no, rota el reparto Qwen."""
+    if os.environ.get("VOZ_MOTOR", "voxcpm") == "voxcpm":
+        return NARRADOR
     return REPARTO[zlib.crc32(slug.encode()) % len(REPARTO)]
+
+
+def _voz_voxcpm(texto):
+    global _voxcpm
+    if _voxcpm is None:
+        from voxcpm import VoxCPM
+        print("  (voz del narrador: VoxCPM2)", flush=True)
+        _voxcpm = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, optimize=False)
+    ref = open(REF_TXT, encoding="utf-8").read().strip()
+    a = _voxcpm.generate(text=texto, prompt_wav_path=REF_WAV, prompt_text=ref, reference_wav_path=REF_WAV,
+                         cfg_value=2.0, inference_timesteps=10, max_len=min(4096, max(256, len(texto) * 6)),
+                         retry_badcase=False, retry_badcase_max_times=1)
+    return a, getattr(getattr(_voxcpm, "tts_model", None), "sample_rate", 48000)
 
 
 def disponible():
@@ -37,7 +61,8 @@ def disponible():
 
 
 def clave_cache(texto, voz, matiz):
-    return hashlib.sha1(f"studio2|{MODELO}|{voz}|{matiz}|{texto}".encode()).hexdigest()[:16]
+    motor = "voxcpm2" if voz == NARRADOR[0] else MODELO
+    return hashlib.sha1(f"studio2|{motor}|{voz}|{matiz}|{texto}".encode()).hexdigest()[:16]
 
 
 def generar(texto, voz, matiz, destino_wav):
@@ -50,13 +75,16 @@ def generar(texto, voz, matiz, destino_wav):
         import numpy as np
         import soundfile as sf
         import torch
-        if _modelo is None:
+        if voz == NARRADOR[0]:
+            a, sr = _voz_voxcpm(texto)
+        elif _modelo is None:
             from qwen_tts import Qwen3TTSModel
             print(f"  (voces de Voice Studio: {MODELO})", flush=True)
             _modelo = Qwen3TTSModel.from_pretrained(MODELO, device_map="cpu", dtype=torch.bfloat16, attn_implementation="sdpa")
-        torch.manual_seed(zlib.crc32(voz.encode()))
-        wavs, sr = _modelo.generate_custom_voice(text=texto, language="spanish", speaker=voz, instruct=ESTILO + matiz)
-        a = wavs[0] if isinstance(wavs, (list, tuple)) else wavs
+        if voz != NARRADOR[0]:
+            torch.manual_seed(zlib.crc32(voz.encode()))
+            wavs, sr = _modelo.generate_custom_voice(text=texto, language="spanish", speaker=voz, instruct=ESTILO + matiz)
+            a = wavs[0] if isinstance(wavs, (list, tuple)) else wavs
         a = (a.detach().float().cpu().numpy() if hasattr(a, "detach") else np.asarray(a, dtype=np.float32)).reshape(-1)
         dur = len(a) / sr
         if dur < 0.3 or dur > 2.5 + 0.8 * len(texto.split()):  # vacío o se ha enrollado: mejor la voz normal

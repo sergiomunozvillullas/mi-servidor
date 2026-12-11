@@ -4,6 +4,10 @@ name: "Series: prueba VoxCPM2 (VoiceStudio)"
 # Graba 3 escenas de 10 s (chico pide ayuda, madre contesta) y las deja en la rama «pruebas».
 on:
   workflow_dispatch:
+    inputs:
+      guion:
+        description: "Script de youtube/ que se ejecuta"
+        default: "prueba_voxcpm.py"
 
 permissions:
   contents: write
@@ -26,12 +30,12 @@ jobs:
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio "voxcpm>=2.0.3" soundfile numpy
       - name: Grabar las 3 escenas
-        run: cd youtube && python prueba_voxcpm.py
+        run: cd youtube && python "${{ inputs.guion || 'prueba_voxcpm.py' }}"
       - name: Dejarlas en la rama «pruebas»
         if: always()
         run: |
           cd youtube; ls -la prueba_voxcpm_*.mp4 pruebas_voz || true
           git clone -q --depth 1 --branch pruebas "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/p
-          cp prueba_voxcpm_*.mp4 /tmp/p/ 2>/dev/null || true; mkdir -p /tmp/p/pruebas_voz && cp pruebas_voz/X*.wav /tmp/p/pruebas_voz/ 2>/dev/null || true
+          cp prueba_voxcpm_*.mp4 prueba_narrador_*.mp3 /tmp/p/ 2>/dev/null || true; mkdir -p /tmp/p/pruebas_voz && cp pruebas_voz/X*.wav /tmp/p/pruebas_voz/ 2>/dev/null || true
           cd /tmp/p && git config user.name series && git config user.email series@users.noreply.github.com
           git add -A && (git diff --cached --quiet || git commit -qm "Prueba VoxCPM2") && git push -q origin HEAD:pruebas

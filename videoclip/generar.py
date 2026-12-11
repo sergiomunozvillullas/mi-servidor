@@ -216,7 +216,7 @@ def main(carpeta):
             animacion.renderizar(a, lineas, clip, video, paleta=cfg.get("paleta", "neon"),
                                  titulo=cfg.get("titulo", ""), portada=portadas[0] if portadas else None,
                                  semilla=semilla)
-        elif escena in ("app", "tipografia", "poster"):  # estilos que pintan la pantalla entera con la letra
+        elif escena in ("app", "tipografia", "poster", "urbano"):  # estilos que pintan la pantalla entera con la letra
             estetico.renderizar(a, lineas, clip, video, [], titulo=cfg.get("titulo", ""), escena=escena,
                                 minusculas=cfg.get("minusculas", False), modo_letra=escena, semilla=semilla,
                                 portada=portadas[0] if portadas else None, artista=cfg.get("artista", ""))

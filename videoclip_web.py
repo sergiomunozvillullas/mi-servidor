@@ -38,6 +38,7 @@ PALETAS = ["neon", "atardecer", "oceano", "fuego", "verde", "rosa"]
 TEMATICAS = ["chica aesthetic", "noche y ciudad", "verano y playa", "romántico", "triste"]
 ESTILOS_LETRA = {
     "pro": "✨ Subtítulos de editor (palabra a palabra)",
+    "urbano": "🖤 Lyric urbano (cursiva de color, notas largas estiradas)",
     "app": "📱 App de música en 3D (tarjetas, chat, reproductor)",
     "letras3d": "🧊 Letras 3D que entran girando y deslizándose", "chat": "💬 Chat de móvil", "notificaciones": "🔔 Notificaciones en la pantalla de bloqueo",
     "notas": "📝 Se escribe en una nota del móvil", "buscador": "🔍 Se escribe en un buscador",
@@ -49,6 +50,7 @@ LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_L
           "aleatorio": "🎲 Un estilo distinto en cada vídeo", "clasica": "Subtítulos normales"}
 ESCENARIOS = {"realista": "🎥 Realista: vídeos reales según tu letra (como las noticias)",
               "chicas": "💖 Chicas: hyperpop, gótico, Pinterest y focos (vídeo real)",
+              "urbano": "🖤 Lyric urbano (palabras grandes y pequeñas, final en cursiva de color)",
               "pro": "🎬 Editor profesional: vídeos reales según tu letra",
               "app": "📱 App de música en 3D (reproductor, tarjeta Lyrics, chat…)",
               "poster": "🟩 Póster verde (letras gigantes de revista, duotono, cortes rápidos)",

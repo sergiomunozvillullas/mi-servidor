@@ -20,6 +20,7 @@ Cada modo convierte la letra en "algo" que pasa en pantalla:
 import glob
 import math
 import random
+import re
 from datetime import datetime
 from functools import lru_cache
 
@@ -2221,10 +2222,146 @@ class Combinado(App):
         return img.convert("RGB")
 
 
+class Urbano(Base):
+    """Lyric video urbano (referencia: adelanto de «unpocoloca»): texto a la izquierda, palabras cortas pequeñas y las
+    importantes grandes y gruesas, la última palabra de cada frase en cursiva de color; cada palabra entra justo al
+    cantarse deslizándose con desenfoque; las notas largas se estiran («amarteeee») y la frase sale con zoom y blur."""
+    con_titulo = False
+    PEQUENAS = {"a", "al", "de", "del", "el", "la", "las", "lo", "los", "un", "una", "y", "o", "que", "en", "no", "me",
+                "te", "se", "mi", "tu", "tú", "su", "si", "sí", "por", "con", "pa", "pa'", "ya", "es", "le", "les", "nos"}
+    AMOR = ("amor", "amar", "quiero", "coraz", "beso", "te amo", "cariño", "baby", "bebé")
+    COLORES = [(235, 30, 45), (60, 120, 255), (255, 70, 170)]
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self._cache = {}
+        self._parts = []
+        self._t_ant = 0.0
+
+    def _fuentes(self):
+        return fuente("negra", 104), fuente("seminegrita", 58), fuente("cursiva", 150)
+
+    def _disposicion(self, k):
+        """Posición de cada palabra (filas alineadas a la izquierda, con tamaños mezclados)."""
+        if k in self._cache:
+            return self._cache[k]
+        grande, chica, curs = self._fuentes()
+        l = self.lineas[k]
+        n = len(l.palabras)
+        x0, maxw = 90, W - 170
+        filas, fila, x = [], [], 0
+        for j, p in enumerate(l.palabras):
+            tx = self.tx(p)
+            ultima = j == n - 1 and n > 1
+            f = curs if ultima else (chica if tx.lower().strip(",.!?¿¡") in self.PEQUENAS else grande)
+            w = f.getlength(tx + ("eeeeee" if ultima else ""))
+            if ultima or (fila and x + w > maxw):
+                if fila:
+                    filas.append(fila)
+                fila, x = [], 0
+            fila.append((j, tx, f, x))
+            x += f.getlength(tx) + 22
+        filas.append(fila)
+        pos, y = {}, 0
+        for fila in filas:
+            alto = max(f.size for _, _, f, _ in fila)
+            y += alto * 0.95
+            for j, tx, f, xx in fila:
+                pos[j] = (x0 + xx, y, tx, f)
+            y += alto * 0.12
+        r = random.Random(self.semilla * 31 + k)
+        y_bloque = H * r.choice((0.24, 0.34, 0.44)) - 20
+        pos = {j: (x, yy + y_bloque, tx, f) for j, (x, yy, tx, f) in pos.items()}
+        self._cache[k] = (pos, self.COLORES[k % len(self.COLORES)] if k % 3 else self.COLORES[0],
+                          r.uniform(-3, 3), any(a in l.texto.lower() for a in self.AMOR))
+        if len(self._cache) > 6:
+            self._cache.pop(next(iter(self._cache)))
+        return self._cache[k]
+
+    def _corazon(self, d, x, y, s, a):
+        col = (235, 30, 45, a)
+        d.ellipse((x, y - s * 0.55, x + s * 0.55, y), fill=col)
+        d.ellipse((x + s * 0.45, y - s * 0.55, x + s, y), fill=col)
+        d.polygon([(x + s * 0.02, y - s * 0.25), (x + s * 0.98, y - s * 0.25), (x + s * 0.5, y + s * 0.4)], fill=col)
+
+    def _estirar(self, tx, p, t):
+        """Si la nota se alarga, la última vocal se repite mientras dura («amarteeee»)."""
+        dur = p.fin - p.inicio
+        if dur < 0.55:
+            return tx
+        m = re.search(r"([aeiouáéíóú])([^aeiouáéíóú]*)$", tx, re.I)
+        if not m:
+            return tx
+        extra = int(max(0.0, min(t, p.fin) - p.inicio - 0.3) / 0.09)
+        return tx[:m.end(1)] + m.group(1) * min(extra, 10) + m.group(2)
+
+    def dibujar(self, img, t, golpe):
+        k = linea_activa(self.lineas, t, antes=0.15, despues=0.5) if self.lineas else None
+        dt = max(0.0, min(0.1, t - self._t_ant))
+        self._t_ant = t
+        capa = Image.new("RGBA", (W, H))
+        if k is not None:
+            l = self.lineas[k]
+            sig = self.lineas[k + 1].inicio if k + 1 < len(self.lineas) else 1e9
+            fin = min(sig - 0.05, l.fin + 0.5)
+            salida = _lim((t - (fin - 0.22)) / 0.22)
+            pos, color, giro, amor = self._disposicion(k)
+            if abs(t - (l.inicio - 0.05)) < dt + 1e-3 and golpe > 0.6:  # explosión de letras en un golpe fuerte
+                letras_ = [c for c in l.texto if c.isalpha()] or ["*"]
+                for _ in range(40):
+                    self._parts.append([W * 0.5, H * 0.45, self.rng.uniform(-900, 900), self.rng.uniform(-900, 900),
+                                        1.0, self.rng.choice(letras_), self.rng.uniform(0, 6.28)])
+            n = len(l.palabras)
+            for j, p in enumerate(l.palabras):
+                if t < p.inicio - 0.06:
+                    break
+                x, y, tx, f = pos[j]
+                ultima = j == n - 1 and n > 1
+                if ultima:
+                    tx = self._estirar(tx, p, t)
+                e = _lim((t - (p.inicio - 0.06)) / 0.14)
+                col = (*color, 255) if ultima else (255, 255, 255, 255)
+                caja = f.getbbox(tx)
+                pal = Image.new("RGBA", (int(caja[2] - caja[0]) + 60, int(f.size * 1.5)))
+                ImageDraw.Draw(pal).text((30 - caja[0], f.size * 1.15), tx, font=f, anchor="ls", fill=col)
+                if e < 1:  # entra deslizándose con desenfoque
+                    pal = pal.filter(ImageFilter.GaussianBlur(9 * (1 - e)))
+                    x += 70 * (1 - suave(e))
+                a = _lim(e * 1.6) * (1 - salida)
+                if a < 0.999:
+                    pal.putalpha(pal.getchannel("A").point(lambda v, a=a: int(v * a)))
+                capa.alpha_composite(pal, (int(x - 30), int(y - f.size * 1.15)))
+                if ultima and amor and t >= p.inicio + 0.2:
+                    self._corazon(ImageDraw.Draw(capa), x + f.getlength(tx) + 20, y - f.size * 0.45, 90 * (1 + 0.1 * golpe),
+                                  int(255 * (1 - salida)))
+            # cámara: leve giro del bloque y zoom que crece; al salir, zoom fuerte con desenfoque
+            esc = 1 + 0.03 * _lim((t - l.inicio) / 3) + 0.25 * salida
+            capa = capa.rotate(giro, Image.BICUBIC, center=(W * 0.35, H * 0.4))
+            if esc > 1.001:
+                cw, ch = W / esc, H / esc
+                capa = capa.resize((W, H), Image.BILINEAR, box=((W - cw) * 0.35, (H - ch) * 0.4,
+                                                                 (W - cw) * 0.35 + cw, (H - ch) * 0.4 + ch))
+            if salida > 0:
+                capa = capa.filter(ImageFilter.GaussianBlur(10 * salida))
+        d = ImageDraw.Draw(capa)
+        vivas = []
+        for q in self._parts:  # letras que salen disparadas
+            q[0] += q[2] * dt
+            q[1] += q[3] * dt
+            q[4] -= dt * 1.6
+            if q[4] > 0:
+                d.text((q[0], q[1]), q[5], font=fuente("cursiva", 60), fill=(255, 255, 255, int(220 * q[4])), anchor="mm")
+                vivas.append(q)
+        self._parts = vivas[-200:]
+        img = img.convert("RGBA")
+        img.alpha_composite(capa)
+        return img.convert("RGB")
+
+
 class Mezcla(Base):
     def __init__(self, lineas, modos=None, **op):
         super().__init__(lineas, **op)
-        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado")]
+        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado", "urbano")]
         self.rng.shuffle(disponibles)
         cola = []
         self.bloques = []
@@ -2275,13 +2412,14 @@ class Mezcla(Base):
 MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
          "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
          "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "pro": Pro, "app": App,
-         "tipografia": Tipografia, "poster": Poster, "combinado": Combinado, "mezcla": Mezcla}
+         "tipografia": Tipografia, "poster": Poster, "combinado": Combinado, "urbano": Urbano,
+         "mezcla": Mezcla}
 
 
 def crear(modo, lineas, **opciones):
     if not lineas or modo in (None, "", "clasica"):
         return None
     if modo == "aleatorio":
-        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado")]
+        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado", "urbano")]
         modo = random.Random(opciones.get("semilla", 0)).choice(posibles)
     return MODOS.get(modo, Mezcla)(lineas, **opciones)

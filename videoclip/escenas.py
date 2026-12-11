@@ -1018,10 +1018,30 @@ class PosterFondo(Plano):
         super().__init__(semilla, analisis, "poster", (8, 8, 8))
 
 
+class UrbanoFondo(Escena):
+    """Fondo casi negro con una luz suave que se mueve (lyric video urbano)."""
+    nombre = "urbano"
+    acento = (235, 30, 45)
+    modos = ["urbano"]
+
+    def __init__(self, semilla=0, analisis=None):
+        super().__init__(semilla, analisis)
+        yy, xx = np.mgrid[0:H // 8, 0:W // 8].astype(np.float32)
+        self.yy, self.xx = yy, xx
+
+    def fotograma(self, i, t, golpe):
+        cx = W / 16 + W / 20 * math.sin(t * 0.25)
+        cy = H / 16 + H / 24 * math.cos(t * 0.19)
+        d = ((self.xx - cx) ** 2 + (self.yy - cy) ** 2) / (W / 8) ** 2
+        luz = np.exp(-d * 2.2)[..., None] * (0.6 + 0.2 * golpe)
+        img = np.full((H // 8, W // 8, 3), 12, np.float32) + luz * np.array([26, 24, 30], np.float32)
+        return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+
+
 JUEGOS = ["carrera", "corredor", "plataformas", "naves", "gemas"]
 
 ESCENAS = {"mundo3d": Mundo3D, "lago": Lago, "paisaje": Paisaje, "lluvia": Lluvia, "galaxia": Galaxia,
-           "app": AppFondo, "tipografia": TipografiaFondo, "poster": PosterFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
+           "app": AppFondo, "tipografia": TipografiaFondo, "poster": PosterFondo, "urbano": UrbanoFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
 
 
 def crear(nombre, semilla=0, analisis=None):

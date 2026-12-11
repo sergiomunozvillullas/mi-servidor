@@ -87,3 +87,11 @@ el nombre del estudio desenfocado (marca de agua).
   respuesta gris; palabra enorme semitransparente detrás («is i…», «PARTY?»).
 **Transiciones:** zooms suaves de cámara dentro de la interfaz, fundidos a blanco, desplazamientos verticales; muy
 limpio, ritmo medio. (Usar nombres inventados y avatares genéricos, no personas reales.)
+
+## 6. «Lyric urbano» — @dameunbesitopavelito (adelanto de «unpocoloca», #urbanoespaña) · 16 s · YA HECHO: `urbano`
+
+Fondo casi negro con una luz suave. Texto alineado a la izquierda, cada frase en otra altura y con un leve giro.
+Palabras cortas («la», «no», «que», «te») pequeñas y finas; las importantes grandes y gruesas (sans negrita).
+La última palabra de la frase en cursiva de color (rojo, azul) y más grande. Cada palabra aparece justo cuando se
+canta, deslizándose con desenfoque. Notas largas: la palabra se estira mientras dura («amarteeee») con un ❤️ si es
+de amor. La frase sale con zoom y desenfoque. En un golpe fuerte, explosión de letras. Logo/sello en un parón.

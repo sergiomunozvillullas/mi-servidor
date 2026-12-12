@@ -3200,7 +3200,8 @@
   "subido": "2026-12-12T13:00:21+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T17:16:29+00:00"
  },
  {
   "ruta": "shorts/1212-13-mas-de-mil-heridos-explosion-serbia",
@@ -3211,7 +3212,8 @@
   "subido": "2026-12-12T13:00:21+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T17:16:29+00:00"
  },
  {
   "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
@@ -3220,6 +3222,84 @@
   "url": "https://youtu.be/CSzrjl9MbLs",
   "publicar_local": "2026-12-12T14:35:00+01:00",
   "subido": "2026-12-12T13:00:21+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-12T17:16:29+00:00"
+ },
+ {
+  "ruta": "shorts/1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra",
+  "franja": "fijo",
+  "youtube": "4qOE-WCnzqI",
+  "url": "https://youtu.be/4qOE-WCnzqI",
+  "publicar_local": "2026-12-12T18:28:29.192136+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-13-china-prepara-ley-frenar-apego-robots-humanoides",
+  "franja": "fijo",
+  "youtube": "94jqZR7m1Ks",
+  "url": "https://youtu.be/94jqZR7m1Ks",
+  "publicar_local": "2026-12-12T18:28:29.192136+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1212-17-largo-noticias-12-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "1f9YHbPimKY",
+  "url": "https://youtu.be/1f9YHbPimKY",
+  "publicar_local": "2026-12-12T18:41:00+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania",
+  "franja": "fijo",
+  "youtube": "pKRF8fDbmNI",
+  "url": "https://youtu.be/pKRF8fDbmNI",
+  "publicar_local": "2026-12-12T19:01:00+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-17-tregua-navidena-rusia-ucrania-trump",
+  "franja": "fijo",
+  "youtube": "R7pLiOHmWRs",
+  "url": "https://youtu.be/R7pLiOHmWRs",
+  "publicar_local": "2026-12-12T18:31:00+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-17-contexto-tregua-ucrania-bruselas",
+  "franja": "fijo",
+  "youtube": "GTChVGukNsk",
+  "url": "https://youtu.be/GTChVGukNsk",
+  "publicar_local": "2026-12-12T18:51:00+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever",
+  "franja": "fijo",
+  "youtube": "9HhpYZk5ptY",
+  "url": "https://youtu.be/9HhpYZk5ptY",
+  "publicar_local": "2026-12-12T19:11:00+01:00",
+  "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

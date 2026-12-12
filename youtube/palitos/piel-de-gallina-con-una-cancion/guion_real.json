@@ -1,0 +1,7 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita).","cine":true,"titulo":"Escalofríos",
+"escenas":[
+{"texto":"Suena *tu canción* y se te pone la piel de gallina.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/48513/48513-720.mp4","desde":1,"velocidad":0.8}},
+{"texto":"¿Por qué? Tu cerebro libera *dopamina*, la del placer.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/48506/48506-720.mp4","desde":1,"velocidad":0.8,"destello":true}},
+{"texto":"Es como una *pequeña recompensa* por una sorpresa musical.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/42237/42237-1080.mp4","desde":1,"velocidad":0.8}},
+{"texto":"Y tu piel reacciona sola. ¿Qué canción *te lo hace*?","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/4643/4643-1080.mp4","desde":1,"velocidad":0.8,"fundido":true}}
+]}

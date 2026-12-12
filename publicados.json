@@ -692,7 +692,8 @@
   "subido": "2026-12-12T07:55:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T15:08:52+00:00"
  },
  {
   "ruta": "shorts/cn-el-peligroso-harrier",
@@ -703,7 +704,8 @@
   "subido": "2026-12-12T07:55:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T15:08:52+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-1282-alaska-airlines",
@@ -714,7 +716,8 @@
   "subido": "2026-12-12T07:55:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T15:08:52+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-17-malaysia-airlines",
@@ -723,6 +726,18 @@
   "url": "https://youtu.be/_Wa-BdVamuQ",
   "publicar_local": "2026-12-12T14:00:00+01:00",
   "subido": "2026-12-12T07:55:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-12T15:08:52+00:00"
+ },
+ {
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
+  "franja": "fijo",
+  "youtube": "fqSApWVWPDQ",
+  "url": "https://youtu.be/fqSApWVWPDQ",
+  "publicar_local": "2026-12-12T19:30:00+01:00",
+  "subido": "2026-12-12T15:08:52+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

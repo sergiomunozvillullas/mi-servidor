@@ -2059,5 +2059,78 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-610-lion-air-boeing-737-max» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-610-lion-air-boeing-737-max"
+ },
+ {
+  "t": "2026-12-12T15:08:56+00:00",
+  "tipo": "programado",
+  "texto": "«El misterio del vuelo 990 de EgyptAir ✈️ #Shorts» subido y programado para el 12/12/2026 a las 19:30",
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
+  "cuando": "2026-12-12T19:30:00+01:00",
+  "url": "https://youtu.be/fqSApWVWPDQ"
+ },
+ {
+  "t": "2026-12-12T15:08:57+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
+  "url": "https://youtu.be/eb_P1z5N7X4"
+ },
+ {
+  "t": "2026-12-12T15:08:57+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-peligroso-harrier",
+  "url": "https://youtu.be/cIY9DR4dfV4"
+ },
+ {
+  "t": "2026-12-12T15:08:57+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-17-malaysia-airlines",
+  "url": "https://youtu.be/_Wa-BdVamuQ"
+ },
+ {
+  "t": "2026-12-12T15:08:57+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair"
+ },
+ {
+  "t": "2026-12-12T15:08:58+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué frenaron al caza más temido ✈️» está despegando: +80 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor",
+  "url": "https://youtu.be/H7UQgGZYh3k"
+ },
+ {
+  "t": "2026-12-12T15:08:58+00:00",
+  "tipo": "alerta",
+  "texto": "«El aterrador incidente del vuelo 1380 ✈️» está despegando: +102 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
+  "url": "https://youtu.be/eb_P1z5N7X4"
+ },
+ {
+  "t": "2026-12-12T15:08:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-1380-southwest-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-1380-southwest-airlines"
+ },
+ {
+  "t": "2026-12-12T15:08:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-peligroso-harrier» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-peligroso-harrier"
+ },
+ {
+  "t": "2026-12-12T15:08:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-1282-alaska-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-1282-alaska-airlines"
+ },
+ {
+  "t": "2026-12-12T15:08:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-17-malaysia-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-17-malaysia-airlines"
  }
 ]

@@ -362,6 +362,26 @@
    "ruta": "largos/cn-vuelo-17-malaysia-airlines",
    "fecha": "2026-12-12",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
+   "fecha": "2026-12-12",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-origen-del-air-force-one",
+   "fecha": "2026-12-12",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-611-china-airlines",
+   "fecha": "2026-12-12",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-4590-air-france-accidente-concorde",
+   "fecha": "2026-12-12",
+   "hora": "20:30"
   }
  ]
 }

@@ -502,5 +502,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-17-malaysia-airlines",
   "titulo": "El derribo del vuelo MH17: la tragedia en Ucrania ✈️"
+ },
+ {
+  "t": "2026-12-12T14:33+00:00",
+  "tema": "Vuelo 990 de EgyptAir",
+  "formato": "vertical",
+  "slug": "cn-misterio-vuelo-990-egyptair",
+  "titulo": "El misterio del vuelo 990 de EgyptAir ✈️"
+ },
+ {
+  "t": "2026-12-12T14:46+00:00",
+  "tema": "Air Force One",
+  "formato": "vertical",
+  "slug": "cn-origen-del-air-force-one",
+  "titulo": "¿Por qué nació el indicativo Air Force One? ✈️"
+ },
+ {
+  "t": "2026-12-12T14:58+00:00",
+  "tema": "Vuelo 611 de China Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-611-china-airlines",
+  "titulo": "El vuelo que ocultó una falla mortal durante 22 años ✈️"
+ },
+ {
+  "t": "2026-12-12T15:08+00:00",
+  "tema": "Vuelo 4590 de Air France",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-4590-air-france-accidente-concorde",
+  "titulo": "La caída del Concorde: Vuelo 4590 de Air France ✈️"
  }
 ]

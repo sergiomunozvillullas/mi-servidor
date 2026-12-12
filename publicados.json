@@ -3080,7 +3080,8 @@
   "subido": "2026-12-12T04:54:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T10:26:07+00:00"
  },
  {
   "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
@@ -3091,7 +3092,8 @@
   "subido": "2026-12-12T04:54:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T10:26:07+00:00"
  },
  {
   "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
@@ -3102,7 +3104,8 @@
   "subido": "2026-12-12T04:54:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T10:26:07+00:00"
  },
  {
   "ruta": "shorts/1212-05-senado-eeuu-evita-cierre-gobierno-in-extremis",
@@ -3113,7 +3116,8 @@
   "subido": "2026-12-12T04:54:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T10:26:07+00:00"
  },
  {
   "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo",
@@ -3122,6 +3126,62 @@
   "url": "https://youtu.be/BFbPwTejUxg",
   "publicar_local": "2026-12-12T07:09:00+01:00",
   "subido": "2026-12-12T04:54:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-12T10:26:07+00:00"
+ },
+ {
+  "ruta": "largos/1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico",
+  "franja": "fijo",
+  "youtube": "bEyxZxcDqrg",
+  "url": "https://youtu.be/bEyxZxcDqrg",
+  "publicar_local": "2026-12-12T11:51:00+01:00",
+  "subido": "2026-12-12T10:26:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia",
+  "franja": "fijo",
+  "youtube": "OJ8H-BjUpmo",
+  "url": "https://youtu.be/OJ8H-BjUpmo",
+  "publicar_local": "2026-12-12T11:41:00+01:00",
+  "subido": "2026-12-12T10:26:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana",
+  "franja": "fijo",
+  "youtube": "KUVF7_vaDXI",
+  "url": "https://youtu.be/KUVF7_vaDXI",
+  "publicar_local": "2026-12-12T12:01:00+01:00",
+  "subido": "2026-12-12T10:26:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-10-trump-ultimatum-exilio-cuba",
+  "franja": "fijo",
+  "youtube": "a-34kbu3bGA",
+  "url": "https://youtu.be/a-34kbu3bGA",
+  "publicar_local": "2026-12-12T12:21:00+01:00",
+  "subido": "2026-12-12T10:26:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
+  "franja": "fijo",
+  "youtube": "Ii7e3dnIG-I",
+  "url": "https://youtu.be/Ii7e3dnIG-I",
+  "publicar_local": "2026-12-12T12:41:00+01:00",
+  "subido": "2026-12-12T10:26:07+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

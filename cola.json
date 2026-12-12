@@ -1579,6 +1579,36 @@
    "fecha": "2026-12-12",
    "hora": "07:09",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico",
+   "fecha": "2026-12-12",
+   "hora": "11:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia",
+   "fecha": "2026-12-12",
+   "hora": "11:41",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana",
+   "fecha": "2026-12-12",
+   "hora": "12:01",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-10-trump-ultimatum-exilio-cuba",
+   "fecha": "2026-12-12",
+   "hora": "12:21",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
+   "fecha": "2026-12-12",
+   "hora": "12:41",
+   "ahora": true
   }
  ]
 }

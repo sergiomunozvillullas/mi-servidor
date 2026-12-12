@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-04T10:26+00:00",
-  "titulo": "Al menos 62 muertos en disturbios en Papúa, Indonesia 🚨",
-  "slug": "1204-11-disturbios-papua-indonesia-62-muertos"
- },
- {
-  "t": "2026-12-04T10:29+00:00",
-  "titulo": "Noruega aparta al jefe del Comité del Nobel de la Paz 🕊️",
-  "slug": "1204-11-noruega-releva-jefe-comite-nobel-paz"
- },
- {
-  "t": "2026-12-04T10:32+00:00",
-  "titulo": "Granada será Capital Europea de la Cultura en 2031 🏛️",
-  "slug": "1204-11-granada-capital-europea-cultura-2031"
- },
- {
-  "t": "2026-12-04T10:41+00:00",
-  "titulo": "Cinco muertos en centro nuclear de Rusia y 62 víctimas en Indonesia 🚨",
-  "slug": "1204-11-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T12:11+00:00",
-  "titulo": "Tensión diplomática por una supuesta llamada secreta de Macron",
-  "slug": "1204-13-rusia-francia-reino-unido-tension-diplomatica"
- },
- {
   "t": "2026-12-04T12:15+00:00",
   "titulo": "Muere el magnate e inversor Warren Buffett 📉",
   "slug": "1204-13-muere-warren-buffett-leyenda-inversion"
@@ -998,5 +973,30 @@
   "t": "2026-12-12T04:54+00:00",
   "titulo": "Feijóo busca Gobierno, tiroteo en Milwaukee y Joshua vence 🌍",
   "slug": "1212-05-largo-noticias-ultimas-4-horas-12-diciembre"
+ },
+ {
+  "t": "2026-12-12T08:42+00:00",
+  "titulo": "Al menos 300 heridos tras explosiones en Serbia 💥",
+  "slug": "1212-09-explosion-fabrica-explosivos-serbia"
+ },
+ {
+  "t": "2026-12-12T09:13+00:00",
+  "titulo": "Puigdemont vuelve a España tras 9 años 🇪🇸",
+  "slug": "1212-09-regreso-carles-puigdemont-espana"
+ },
+ {
+  "t": "2026-12-12T09:44+00:00",
+  "titulo": "Trump da un ultimátum al Gobierno de Cuba ⚠️",
+  "slug": "1212-10-trump-ultimatum-exilio-cuba"
+ },
+ {
+  "t": "2026-12-12T10:17+00:00",
+  "titulo": "Estonia cierra su frontera con Rusia por seguridad 🇪🇪",
+  "slug": "1212-10-estonia-cierra-frontera-rusia"
+ },
+ {
+  "t": "2026-12-12T10:26+00:00",
+  "titulo": "Giro en Israel, Puigdemont regresa y tensión en el Báltico 🌍",
+  "slug": "1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico"
  }
 ]

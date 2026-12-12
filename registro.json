@@ -1,226 +1,5 @@
 [
  {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "alerta",
-  "texto": "«Las acciones de IA se hunden por el frenazo de OpenAI 📉» está despegando: +24 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
-  "url": "https://youtu.be/9ZUZE8C5Qmo"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-rusia-francia-reino-unido-tension-diplomatica» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-muere-warren-buffett-leyenda-inversion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-contexto-el-legado-de-warren-buffett» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-13-alemania-recluta-soldados-gamers-influencers-rearme» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-13-alemania-recluta-soldados-gamers-influencers-rearme"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-14-largo-noticias-4-horas-4-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1204-14-largo-noticias-4-horas-4-diciembre-2026"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-14-kristersson-reelegido-primer-ministro-suecia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia"
- },
- {
-  "t": "2026-12-04T20:35:37+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-14-ocde-mejora-previsiones-espana-alerta-inflacion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-14-ocde-mejora-previsiones-espana-alerta-inflacion"
- },
- {
-  "t": "2026-12-05T00:38:26+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Una fragata española aborda un petrolero, ¿Por qué persiguen a la flota fantasma r, TSMC invertirá 100.000 millones más en E, Un caza F-16 se estrella cerca de Irán 🛩, Lagarde presidirá el Foro de Davos en 20)"
- },
- {
-  "t": "2026-12-05T00:38:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-14-detenidos-alcasec-andaloussi-narcotrafico",
-  "url": "https://youtu.be/MlVILAq6CSg"
- },
- {
-  "t": "2026-12-05T00:38:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1204-21-largo-explosion-nuclear-rusia-condena-john-bolton-am",
-  "url": "https://youtu.be/6j0CNVPok4I"
- },
- {
-  "t": "2026-12-05T00:38:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-21-reclutamiento-mexicanos-guerra-ucrania",
-  "url": "https://youtu.be/x1uQN5zmQKw"
- },
- {
-  "t": "2026-12-05T00:38:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1204-21-john-bolton-condenado-prision",
-  "url": "https://youtu.be/iF8W4JNLKQA"
- },
- {
-  "t": "2026-12-05T00:38:33+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Qué representa la muerte de Warren Buffett para la economía?» está despegando: +25 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
-  "url": "https://youtu.be/m6TB1KaEVQ8"
- },
- {
-  "t": "2026-12-05T00:38:33+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-05T00:38:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-14-detenidos-alcasec-andaloussi-narcotrafico» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-14-detenidos-alcasec-andaloussi-narcotrafico"
- },
- {
-  "t": "2026-12-05T00:38:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-21-largo-explosion-nuclear-rusia-condena-john-bolton-am» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1204-21-largo-explosion-nuclear-rusia-condena-john-bolton-am"
- },
- {
-  "t": "2026-12-05T00:38:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-21-reclutamiento-mexicanos-guerra-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-21-reclutamiento-mexicanos-guerra-ucrania"
- },
- {
-  "t": "2026-12-05T00:38:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1204-21-john-bolton-condenado-prision» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1204-21-john-bolton-condenado-prision"
- },
- {
-  "t": "2026-12-05T04:28:41+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Una avioneta burla la defensa aérea y la, EE. UU. autoriza su primer fusilamiento , Asaltan una mina en Pakistán y capturan , La OTAN y Europa urgen a Rusia a negocia)"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Cinco muertos en un centro nuclear de investigación en Rusia ☢️» está despegando: +229 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1204-11-muertos-accidente-centro-nuclear-rusia-sarov",
-  "url": "https://youtu.be/zRP117LBuiU"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Al menos 62 muertos en disturbios en Papúa, Indonesia 🚨» está despegando: +102 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1204-11-disturbios-papua-indonesia-62-muertos",
-  "url": "https://youtu.be/nLK4Fhed2RE"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Noruega aparta al jefe del Comité del Nobel de la Paz 🕊️» está despegando: +110 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/1204-11-noruega-releva-jefe-comite-nobel-paz",
-  "url": "https://youtu.be/SGQxh85scbs"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Granada será Capital Europea de la Cultura en 2031 🏛️» está despegando: +59 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1204-11-granada-capital-europea-cultura-2031",
-  "url": "https://youtu.be/sudP3Lk6600"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensión diplomática por una supuesta llamada secreta de Macron» está despegando: +201 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1204-13-rusia-francia-reino-unido-tension-diplomatica",
-  "url": "https://youtu.be/318X26FOv6s"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Muere el magnate e inversor Warren Buffett 📉» está despegando: +82 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1204-13-muere-warren-buffett-leyenda-inversion",
-  "url": "https://youtu.be/YGog0MwB3RE"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. pide frenar la IA en criptografía por riesgos de seguridad» está despegando: +191 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1204-13-eeuu-pide-pausa-ia-criptografia-seguridad-internet",
-  "url": "https://youtu.be/ob6rJhRm-rY"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Ulf Kristersson es reelegido primer ministro en Suecia 🇸🇪» está despegando: +29 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1204-14-kristersson-reelegido-primer-ministro-suecia",
-  "url": "https://youtu.be/EV5kxyVQlHE"
- },
- {
-  "t": "2026-12-05T04:28:44+00:00",
-  "tipo": "alerta",
-  "texto": "«Las acciones de IA se hunden por el frenazo de OpenAI 📉» está despegando: +52 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1204-14-desaceleracion-ingresos-openai-hunde-acciones-ia",
-  "url": "https://youtu.be/9ZUZE8C5Qmo"
- },
- {
-  "t": "2026-12-05T08:50:41+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Edmundo González regresa a Venezuela tra, ¿Qué significa el regreso de Edmundo Gon, Misiles balísticos rusos impactan en Kie, Temporal histórico inunda 20.000 tiendas, Escándalo en EE. UU. por el contrabando )"
- },
- {
-  "t": "2026-12-05T08:50:43+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia eleva la tensión con Europa por Kaliningrado 🇷🇺» está despegando: +79 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1203-19-rusia-amenaza-europa-kaliningrado",
-  "url": "https://youtu.be/dyFW_lepO94"
- },
- {
-  "t": "2026-12-05T08:50:43+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Qué representa la muerte de Warren Buffett para la economía?» está despegando: +30 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1204-13-contexto-el-legado-de-warren-buffett",
-  "url": "https://youtu.be/m6TB1KaEVQ8"
- },
- {
   "t": "2026-12-05T12:30:51+00:00",
   "tipo": "cola",
   "ruta": null,
@@ -3572,5 +3351,241 @@
   "tipo": "borrado",
   "texto": "MP4 de «1211-05-principe-saudi-cancela-g20-florida» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida"
+ },
+ {
+  "t": "2026-12-12T04:54:37+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Feijóo fija el 15 de enero para gobernar, Ataque armado en un centro islámico de E, El Senado de EE. UU. evita el cierre de , Muere a los 117 años la persona más long)"
+ },
+ {
+  "t": "2026-12-12T04:54:40+00:00",
+  "tipo": "programado",
+  "texto": "«Feijóo busca Gobierno, tiroteo en Milwaukee y Joshua vence 🌍» subido y programado para el 12/12/2026 a las 06:19",
+  "ruta": "largos/1212-05-largo-noticias-ultimas-4-horas-12-diciembre",
+  "cuando": "2026-12-12T06:19:00+01:00",
+  "url": "https://youtu.be/ZqDakNLzHVA"
+ },
+ {
+  "t": "2026-12-12T04:54:45+00:00",
+  "tipo": "programado",
+  "texto": "«Feijóo fija el 15 de enero para gobernar con Vox 🇪🇸 #Shorts» subido y programado para el 12/12/2026 a las 06:09",
+  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
+  "cuando": "2026-12-12T06:09:00+01:00",
+  "url": "https://youtu.be/z6LqMr7Ocr8"
+ },
+ {
+  "t": "2026-12-12T04:54:47+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨 #Shorts» subido y programado para el 12/12/2026 a las 06:29",
+  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
+  "cuando": "2026-12-12T06:29:00+01:00",
+  "url": "https://youtu.be/9sovVd_W3Q0"
+ },
+ {
+  "t": "2026-12-12T04:54:50+00:00",
+  "tipo": "programado",
+  "texto": "«El Senado de EE. UU. evita el cierre de Gobierno 🏛️ #Shorts» subido y programado para el 12/12/2026 a las 06:49",
+  "ruta": "shorts/1212-05-senado-eeuu-evita-cierre-gobierno-in-extremis",
+  "cuando": "2026-12-12T06:49:00+01:00",
+  "url": "https://youtu.be/-4O5Yd0LoR8"
+ },
+ {
+  "t": "2026-12-12T04:54:52+00:00",
+  "tipo": "programado",
+  "texto": "«Muere a los 117 años la persona más longeva del mundo 🌍 #Shorts» subido y programado para el 12/12/2026 a las 07:09",
+  "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo",
+  "cuando": "2026-12-12T07:09:00+01:00",
+  "url": "https://youtu.be/BFbPwTejUxg"
+ },
+ {
+  "t": "2026-12-12T04:54:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026",
+  "url": "https://youtu.be/jWneoGEhYTU"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia",
+  "url": "https://youtu.be/kUh6WYBbTRM"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
+  "url": "https://youtu.be/PhQKYlz5xmE"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
+  "url": "https://youtu.be/ErkWnQkEZGg"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
+  "url": "https://youtu.be/6TaahknOZ3g"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
+  "url": "https://youtu.be/y-BHaLIfy5I"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed",
+  "url": "https://youtu.be/akXVaJCGCQc"
+ },
+ {
+  "t": "2026-12-12T04:54:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1212-05-largo-noticias-ultimas-4-horas-12-diciembre"
+ },
+ {
+  "t": "2026-12-12T04:54:57+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno"
+ },
+ {
+  "t": "2026-12-12T04:54:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee"
+ },
+ {
+  "t": "2026-12-12T04:54:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1212-05-senado-eeuu-evita-cierre-gobierno-in-extremis"
+ },
+ {
+  "t": "2026-12-12T04:54:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Un temblor de magnitud 4,3 sacude Caracas y desata el pánico 🫨» está despegando: +324 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade",
+  "url": "https://youtu.be/CQyC4czqibw"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«La Cámara de EE. UU. aprueba frenar las acciones de Trump en Irán 🏛️» está despegando: +256 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
+  "url": "https://youtu.be/CzABuL7MccM"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«El Dow Jones cae casi 1.600 puntos tras un dato crítico de inflación 📉» está despegando: +34 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio",
+  "url": "https://youtu.be/ikCP_-3PKfc"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«La Unión Europea lanza un escudo comercial contra China 🇪🇺» está despegando: +49 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/1211-05-bruselas-escudo-comercial-china",
+  "url": "https://youtu.be/zsrXAjJitiw"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«El príncipe saudí cancela su viaje al G20 por los ataques hutíes 🇸🇦» está despegando: +112 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida",
+  "url": "https://youtu.be/TNyIja6x6dw"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Coche bomba en Kyiv mata a un general ucraniano 💥» está despegando: +296 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
+  "url": "https://youtu.be/PhQKYlz5xmE"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves del letal coche bomba en Kyiv 🔍» está despegando: +231 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
+  "url": "https://youtu.be/ErkWnQkEZGg"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Lecornu salva su Gobierno con el apoyo de Le Pen 🇫🇷» está despegando: +420 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
+  "url": "https://youtu.be/6TaahknOZ3g"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Filtran pasaportes de magnates y líderes mundiales 💻» está despegando: +116 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
+  "url": "https://youtu.be/y-BHaLIfy5I"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-largo-resumen-noticias-mundo-11-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-coche-bomba-kyiv-muere-general-ucraniano» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-claves-coche-bomba-kyiv-seguridad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-lecornu-supera-mociones-censura-francia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-hackeo-masivo-pasaportes-lideres-mundiales» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales"
+ },
+ {
+  "t": "2026-12-12T04:55:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1211-17-caida-bolsas-mundiales-temores-ia-fed» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed"
  }
 ]

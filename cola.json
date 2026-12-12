@@ -1549,6 +1549,36 @@
    "fecha": "2026-12-11",
    "hora": "19:28",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1212-05-largo-noticias-ultimas-4-horas-12-diciembre",
+   "fecha": "2026-12-12",
+   "hora": "06:19",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
+   "fecha": "2026-12-12",
+   "hora": "06:09",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
+   "fecha": "2026-12-12",
+   "hora": "06:29",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-05-senado-eeuu-evita-cierre-gobierno-in-extremis",
+   "fecha": "2026-12-12",
+   "hora": "06:49",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo",
+   "fecha": "2026-12-12",
+   "hora": "07:09",
+   "ahora": true
   }
  ]
 }

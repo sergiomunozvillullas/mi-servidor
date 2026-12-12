@@ -2996,7 +2996,8 @@
   "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
  },
  {
   "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia",
@@ -3007,7 +3008,8 @@
   "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
  },
  {
   "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
@@ -3018,7 +3020,8 @@
   "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
  },
  {
   "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
@@ -3029,7 +3032,8 @@
   "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
  },
  {
   "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
@@ -3040,7 +3044,8 @@
   "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
  },
  {
   "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
@@ -3051,7 +3056,8 @@
   "subido": "2026-12-11T16:53:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
  },
  {
   "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed",
@@ -3060,6 +3066,62 @@
   "url": "https://youtu.be/akXVaJCGCQc",
   "publicar_local": "2026-12-11T19:28:00+01:00",
   "subido": "2026-12-11T16:53:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-12T04:54:37+00:00"
+ },
+ {
+  "ruta": "largos/1212-05-largo-noticias-ultimas-4-horas-12-diciembre",
+  "franja": "fijo",
+  "youtube": "ZqDakNLzHVA",
+  "url": "https://youtu.be/ZqDakNLzHVA",
+  "publicar_local": "2026-12-12T06:19:00+01:00",
+  "subido": "2026-12-12T04:54:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
+  "franja": "fijo",
+  "youtube": "z6LqMr7Ocr8",
+  "url": "https://youtu.be/z6LqMr7Ocr8",
+  "publicar_local": "2026-12-12T06:09:00+01:00",
+  "subido": "2026-12-12T04:54:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
+  "franja": "fijo",
+  "youtube": "9sovVd_W3Q0",
+  "url": "https://youtu.be/9sovVd_W3Q0",
+  "publicar_local": "2026-12-12T06:29:00+01:00",
+  "subido": "2026-12-12T04:54:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-05-senado-eeuu-evita-cierre-gobierno-in-extremis",
+  "franja": "fijo",
+  "youtube": "-4O5Yd0LoR8",
+  "url": "https://youtu.be/-4O5Yd0LoR8",
+  "publicar_local": "2026-12-12T06:49:00+01:00",
+  "subido": "2026-12-12T04:54:37+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo",
+  "franja": "fijo",
+  "youtube": "BFbPwTejUxg",
+  "url": "https://youtu.be/BFbPwTejUxg",
+  "publicar_local": "2026-12-12T07:09:00+01:00",
+  "subido": "2026-12-12T04:54:37+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

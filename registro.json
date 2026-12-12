@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-11-30T02:09:47+00:00",
-  "tipo": "cola",
-  "ruta": "shorts/los-buhos-desaparecen",
-  "texto": "«¿Y si desaparecen los búhos? 🦉» renderizado y en cola (manana_b, 08:15)"
- },
- {
   "t": "2026-11-30T02:10:02+00:00",
   "tipo": "cola",
   "ruta": "shorts/por-que-bostezamos",
@@ -3995,5 +3989,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/cuanto-pesa-una-ballena-azul",
   "url": "https://youtu.be/cC5UiX6-NFg"
+ },
+ {
+  "t": "2026-12-12T11:23:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares",
+  "url": "https://youtu.be/JiGDlzGuG1k"
  }
 ]

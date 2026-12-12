@@ -1,20 +1,6 @@
 [
  {
   "t": "2026-11-30T02:00:35+00:00",
-  "tipo": "alerta",
-  "texto": "«1986: el lago que mató sin avisar 🫧» está despegando: +213 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/el-lago-nyos-1986",
-  "url": "https://youtu.be/ESBwfiGfWGI"
- },
- {
-  "t": "2026-11-30T02:00:35+00:00",
-  "tipo": "alerta",
-  "texto": "«NUNCA explores una cueva solo 🕳️» está despegando: +98 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/nunca-explores-una-cueva-solo",
-  "url": "https://youtu.be/vpCnjHvJGts"
- },
- {
-  "t": "2026-11-30T02:00:35+00:00",
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
@@ -3993,5 +3979,19 @@
   "texto": "«¿Qué es el efecto Leidenfrost? 💧🔥» está despegando: +88 vistas en la última hora (×4 su media)",
   "ruta": "shorts/que-es-el-efecto-leidenfrost",
   "url": "https://youtu.be/FgSIvelFcUE"
+ },
+ {
+  "t": "2026-12-12T07:23:37+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-tenemos-hipo",
+  "url": "https://youtu.be/AmWSLj4-mRU"
+ },
+ {
+  "t": "2026-12-12T07:23:38+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se te pone la piel de gallina? 🥶» está despegando: +107 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-se-te-pone-la-piel-de-gallina",
+  "url": "https://youtu.be/32OTiqJbp24"
  }
 ]

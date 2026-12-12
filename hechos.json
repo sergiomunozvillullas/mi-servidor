@@ -474,5 +474,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-610-lion-air-boeing-737-max",
   "titulo": "El fallo oculto del Boeing 737 MAX: Lion Air 610 ✈️"
+ },
+ {
+  "t": "2026-12-12T07:28+00:00",
+  "tema": "Vuelo 1380 de Southwest Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-1380-southwest-airlines",
+  "titulo": "El aterrador incidente del vuelo 1380 ✈️"
+ },
+ {
+  "t": "2026-12-12T07:34+00:00",
+  "tema": "Harrier",
+  "formato": "vertical",
+  "slug": "cn-el-peligroso-harrier",
+  "titulo": "El caza que despegaba en vertical ✈️"
+ },
+ {
+  "t": "2026-12-12T07:41+00:00",
+  "tema": "Vuelo 1282 de Alaska Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-1282-alaska-airlines",
+  "titulo": "¿Por qué explotó esta puerta en pleno vuelo? ✈️"
+ },
+ {
+  "t": "2026-12-12T07:55+00:00",
+  "tema": "Vuelo 17 de Malaysia Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-17-malaysia-airlines",
+  "titulo": "El derribo del vuelo MH17: la tragedia en Ucrania ✈️"
  }
 ]

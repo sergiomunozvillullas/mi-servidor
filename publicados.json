@@ -632,7 +632,8 @@
   "subido": "2026-12-11T15:14:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T07:55:36+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-32-qantas-a380",
@@ -643,7 +644,8 @@
   "subido": "2026-12-11T15:14:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T07:55:36+00:00"
  },
  {
   "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
@@ -654,7 +656,8 @@
   "subido": "2026-12-11T15:14:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T07:55:36+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
@@ -665,7 +668,8 @@
   "subido": "2026-12-11T15:14:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T07:55:36+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-610-lion-air-boeing-737-max",
@@ -674,6 +678,51 @@
   "url": "https://youtu.be/9MhYvCJGooo",
   "publicar_local": "2026-12-11T20:30:00+01:00",
   "subido": "2026-12-11T15:14:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-12T07:55:36+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
+  "franja": "fijo",
+  "youtube": "eb_P1z5N7X4",
+  "url": "https://youtu.be/eb_P1z5N7X4",
+  "publicar_local": "2026-12-12T12:30:00+01:00",
+  "subido": "2026-12-12T07:55:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-peligroso-harrier",
+  "franja": "fijo",
+  "youtube": "cIY9DR4dfV4",
+  "url": "https://youtu.be/cIY9DR4dfV4",
+  "publicar_local": "2026-12-12T15:00:00+01:00",
+  "subido": "2026-12-12T07:55:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-1282-alaska-airlines",
+  "franja": "fijo",
+  "youtube": "C_IzcSSPltc",
+  "url": "https://youtu.be/C_IzcSSPltc",
+  "publicar_local": "2026-12-12T17:30:00+01:00",
+  "subido": "2026-12-12T07:55:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-17-malaysia-airlines",
+  "franja": "fijo",
+  "youtube": "_Wa-BdVamuQ",
+  "url": "https://youtu.be/_Wa-BdVamuQ",
+  "publicar_local": "2026-12-12T14:00:00+01:00",
+  "subido": "2026-12-12T07:55:36+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

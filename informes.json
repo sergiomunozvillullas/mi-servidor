@@ -193,5 +193,31 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "hora": "08:55",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El avión que atacó a sus propios pilotos ✈️» (43 vistas/h).",
+  "funciona": [
+   "«El avión que atacó a sus propios pilotos ✈️»: 43 vistas/h",
+   "«El día que un A380 casi se estrella ✈️»: 30 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué las invitadas no van de blanco a una boda? 🤍» (10.2 M)",
+   "«¿Qué pasaría si le pusieras un cuerno a un caballo?» (3.9 M)"
+  ],
+  "mejorar": [
+   "«El fallo oculto del Boeing 737 MAX: Lion Air 610» va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

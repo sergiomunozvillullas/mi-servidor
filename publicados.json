@@ -3236,7 +3236,8 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  },
  {
   "ruta": "shorts/1212-13-china-prepara-ley-frenar-apego-robots-humanoides",
@@ -3247,7 +3248,8 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  },
  {
   "ruta": "largos/1212-17-largo-noticias-12-diciembre-2026",
@@ -3258,7 +3260,8 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  },
  {
   "ruta": "largos/1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania",
@@ -3269,7 +3272,8 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  },
  {
   "ruta": "shorts/1212-17-tregua-navidena-rusia-ucrania-trump",
@@ -3280,7 +3284,8 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  },
  {
   "ruta": "shorts/1212-17-contexto-tregua-ucrania-bruselas",
@@ -3291,7 +3296,8 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  },
  {
   "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever",
@@ -3302,6 +3308,7 @@
   "subido": "2026-12-12T17:16:29+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-12T20:55:20+00:00"
  }
 ]

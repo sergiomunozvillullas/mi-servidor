@@ -1,192 +1,5 @@
 [
  {
-  "t": "2026-12-06T00:33:40+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-06T04:25:05+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Conmoción en Nueva York por un ataque mo, Crean el mayor mapa en 3D de la Vía Láct, Wall Street estrena la cotización de 23 , Investigación a ICE tras disparar a un m)"
- },
- {
-  "t": "2026-12-06T04:25:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde",
-  "url": "https://youtu.be/2-m2iMU_XT0"
- },
- {
-  "t": "2026-12-06T04:25:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita",
-  "url": "https://youtu.be/G4bqM9NUMbU"
- },
- {
-  "t": "2026-12-06T04:25:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000",
-  "url": "https://youtu.be/UZu-zl4sNrc"
- },
- {
-  "t": "2026-12-06T04:25:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes",
-  "url": "https://youtu.be/jbrkt0n-jms"
- },
- {
-  "t": "2026-12-06T04:25:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1205-17-largo-el-mundo-en-4-horas-5-diciembre-2026-tarde"
- },
- {
-  "t": "2026-12-06T04:25:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1205-17-misil-huti-alcanza-riad-arabia-saudita» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1205-17-misil-huti-alcanza-riad-arabia-saudita"
- },
- {
-  "t": "2026-12-06T04:25:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1205-17-mi6-bajas-rusas-ucrania-600000» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1205-17-mi6-bajas-rusas-ucrania-600000"
- },
- {
-  "t": "2026-12-06T04:25:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1205-17-pp-exige-neutralidad-gobierno-traspaso-poderes"
- },
- {
-  "t": "2026-12-06T08:58:36+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Fallo histórico: Myanmar, condenado por , Las claves de la condena a Myanmar por g, Irán asegura haber alcanzado cinco petro, La recesión vuelve a golpear a Argentina, Descubren en un almacén de Viena un cuad)"
- },
- {
-  "t": "2026-12-06T13:11:49+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Israel mata al jefe militar de Hamás en , Las claves tras la muerte del jefe milit, Tragedia en Canarias: buscan a migrantes, Premios Nobel y el Papa exigen frenar la, Identifican 56 genes ligados a la depres)"
- },
- {
-  "t": "2026-12-06T13:11:53+00:00",
-  "tipo": "programado",
-  "texto": "«Wall Street estrena la cotización de 23 horas al día 📈 #Shorts» subido y programado para el 06/12/2026 a las 14:23",
-  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
-  "cuando": "2026-12-06T14:23:50.030009+01:00",
-  "url": "https://youtu.be/W0EVIymDaME"
- },
- {
-  "t": "2026-12-06T13:11:54+00:00",
-  "tipo": "programado",
-  "texto": "«Investigación a ICE tras disparar a un migrante en Texas 🚨 #Shorts» subido y programado para el 06/12/2026 a las 14:23",
-  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
-  "cuando": "2026-12-06T14:23:50.030009+01:00",
-  "url": "https://youtu.be/5LQNFnoRu3Y"
- },
- {
-  "t": "2026-12-06T13:11:57+00:00",
-  "tipo": "programado",
-  "texto": "«Fallo histórico contra Myanmar y ataques a petroleros en Ormuz 🌐» subido y programado para el 06/12/2026 a las 14:23",
-  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
-  "cuando": "2026-12-06T14:23:50.030009+01:00",
-  "url": "https://youtu.be/x-3qXnl3i0g"
- },
- {
-  "t": "2026-12-06T13:12:00+00:00",
-  "tipo": "programado",
-  "texto": "«Myanmar, primer Estado condenado por genocidio ⚖️» subido y programado para el 06/12/2026 a las 14:23",
-  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
-  "cuando": "2026-12-06T14:23:50.030009+01:00",
-  "url": "https://youtu.be/ymXsoM2qPjY"
- },
- {
-  "t": "2026-12-06T13:12:03+00:00",
-  "tipo": "programado",
-  "texto": "«Fallo histórico: Myanmar, condenado por genocidio ⚖️ #Shorts» subido y programado para el 06/12/2026 a las 14:23",
-  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
-  "cuando": "2026-12-06T14:23:50.030009+01:00",
-  "url": "https://youtu.be/NfHJ8A1OUDg"
- },
- {
-  "t": "2026-12-06T13:12:07+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas"
- },
- {
-  "t": "2026-12-06T13:12:08+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno"
- },
- {
-  "t": "2026-12-06T13:12:09+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026"
- },
- {
-  "t": "2026-12-06T13:12:09+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio"
- },
- {
-  "t": "2026-12-06T13:12:10+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy"
- },
- {
-  "t": "2026-12-06T16:34:38+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Reanudan la búsqueda del vuelo MH370 tra, China presenta robots soldado y exoesque, Israel: Eisenkot busca formar gobierno c, Chuck Schumer anuncia su retirada políti)"
- },
- {
-  "t": "2026-12-06T16:34:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas",
-  "url": "https://youtu.be/W0EVIymDaME"
- },
- {
-  "t": "2026-12-06T16:34:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno",
-  "url": "https://youtu.be/5LQNFnoRu3Y"
- },
- {
-  "t": "2026-12-06T16:34:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026",
-  "url": "https://youtu.be/x-3qXnl3i0g"
- },
- {
-  "t": "2026-12-06T16:34:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio",
-  "url": "https://youtu.be/ymXsoM2qPjY"
- },
- {
-  "t": "2026-12-06T16:34:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy",
-  "url": "https://youtu.be/NfHJ8A1OUDg"
- },
- {
   "t": "2026-12-06T16:34:42+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1206-05-wall-street-negociacion-23-horas» borrado de GitHub (ya está en YouTube)",
@@ -3542,5 +3355,109 @@
   "tipo": "borrado",
   "texto": "MP4 de «1212-13-iran-captura-drones-estados-unidos-ormuz» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz"
+ },
+ {
+  "t": "2026-12-12T20:55:20+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Miles protestan en Alemania por el nuevo, Las claves del fin del cordón sanitario , Al menos 57 muertos en un bombardeo a un, Trump y Xi pactan una tregua comercial e, Maíllo resiste al frente de IU tras una )"
+ },
+ {
+  "t": "2026-12-12T20:55:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra",
+  "url": "https://youtu.be/4qOE-WCnzqI"
+ },
+ {
+  "t": "2026-12-12T20:55:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1212-13-china-prepara-ley-frenar-apego-robots-humanoides",
+  "url": "https://youtu.be/94jqZR7m1Ks"
+ },
+ {
+  "t": "2026-12-12T20:55:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1212-17-largo-noticias-12-diciembre-2026",
+  "url": "https://youtu.be/1f9YHbPimKY"
+ },
+ {
+  "t": "2026-12-12T20:55:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania",
+  "url": "https://youtu.be/pKRF8fDbmNI"
+ },
+ {
+  "t": "2026-12-12T20:55:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1212-17-tregua-navidena-rusia-ucrania-trump",
+  "url": "https://youtu.be/R7pLiOHmWRs"
+ },
+ {
+  "t": "2026-12-12T20:55:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1212-17-contexto-tregua-ucrania-bruselas",
+  "url": "https://youtu.be/GTChVGukNsk"
+ },
+ {
+  "t": "2026-12-12T20:55:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever",
+  "url": "https://youtu.be/9HhpYZk5ptY"
+ },
+ {
+  "t": "2026-12-12T20:55:25+00:00",
+  "tipo": "alerta",
+  "texto": "«Un temblor de magnitud 4,3 sacude Caracas y desata el pánico 🫨» está despegando: +66 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade",
+  "url": "https://youtu.be/CQyC4czqibw"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-13-china-prepara-ley-frenar-apego-robots-humanoides» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1212-13-china-prepara-ley-frenar-apego-robots-humanoides"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-17-largo-noticias-12-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1212-17-largo-noticias-12-diciembre-2026"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-17-tregua-navidena-rusia-ucrania-trump» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1212-17-tregua-navidena-rusia-ucrania-trump"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-17-contexto-tregua-ucrania-bruselas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1212-17-contexto-tregua-ucrania-bruselas"
+ },
+ {
+  "t": "2026-12-12T20:55:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1212-17-dimision-primer-ministro-belgica-de-wever» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever"
  }
 ]

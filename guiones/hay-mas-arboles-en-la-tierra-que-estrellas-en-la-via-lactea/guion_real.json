@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: Mixkit (licencia gratuita)",
+ "cine": true,
+ "titulo": "Dato",
+ "escenas": [
+  {
+   "texto": "Parece mentira, pero hay más *árboles* en la Tierra que estrellas en nuestra galaxia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5040/5040-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la Vía Láctea hay entre cien y cuatrocientos *mil millones* de estrellas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46119/46119-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y en la Tierra hay unos *tres billones* de árboles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5039/5039-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Eso es unas *diez veces más* que estrellas, como mínimo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41545/41545-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Aun así, cada año desaparecen unos quince mil millones de *árboles*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41574/41574-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te lo esperabas? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50847/50847-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

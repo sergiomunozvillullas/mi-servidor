@@ -1,0 +1,298 @@
+{
+ "title": "¿Por qué el hielo flota?",
+ "style": "whiteboard",
+ "scenes": [
+  {
+   "id": "gancho",
+   "duration": 6,
+   "caption": "Casi todo se hunde en su propio líquido al volverse sólido. El agua, no. ¿Por qué el hielo flota?",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 720,
+     "y": 470,
+     "w": 360,
+     "h": 140,
+     "appear": 0.1,
+     "label": "agua"
+    },
+    {
+     "type": "box",
+     "x": 720,
+     "y": 390,
+     "w": 110,
+     "h": 60,
+     "appear": 0.8,
+     "fill": true,
+     "label": "hielo"
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 720,
+     "y": 220,
+     "size": 120,
+     "appear": 2.5
+    }
+   ]
+  },
+  {
+   "id": "experimento",
+   "duration": 6,
+   "caption": "Mira este experimento: llenas una botella de agua hasta arriba, la cierras y la metes en el congelador.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 700,
+     "y": 400,
+     "w": 110,
+     "h": 260,
+     "appear": 0.3,
+     "label": "agua"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 920,
+     "y": 300,
+     "size": 120,
+     "appear": 2.5,
+     "spin": 8
+    }
+   ]
+  },
+  {
+   "id": "revienta",
+   "duration": 7,
+   "caption": "Al día siguiente está hinchada o reventada. El agua, al congelarse, ocupa alrededor de un nueve por ciento más.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 700,
+     "y": 400,
+     "w": 150,
+     "h": 270,
+     "appear": 0.2,
+     "label": "hielo"
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 220,
+     "text": "¡CRAC!",
+     "size": "l",
+     "appear": 1.0
+    },
+    {
+     "type": "text",
+     "x": 940,
+     "y": 400,
+     "text": "+9 %",
+     "size": "xl",
+     "appear": 3.2
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "duration": 7,
+   "caption": "La culpa es de los puentes de hidrógeno: al enfriarse, las moléculas se enganchan en una red con mucho hueco, como un panal.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 620,
+     "y": 300,
+     "r": 26,
+     "appear": 0.5
+    },
+    {
+     "type": "circle",
+     "x": 720,
+     "y": 250,
+     "r": 26,
+     "appear": 0.8
+    },
+    {
+     "type": "circle",
+     "x": 820,
+     "y": 300,
+     "r": 26,
+     "appear": 1.1
+    },
+    {
+     "type": "circle",
+     "x": 820,
+     "y": 410,
+     "r": 26,
+     "appear": 1.4
+    },
+    {
+     "type": "circle",
+     "x": 720,
+     "y": 460,
+     "r": 26,
+     "appear": 1.7
+    },
+    {
+     "type": "circle",
+     "x": 620,
+     "y": 410,
+     "r": 26,
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 355,
+     "text": "hueco",
+     "size": "m",
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "flota",
+   "duration": 7,
+   "caption": "Más volumen con la misma masa significa menos densidad. Por eso un cubito flota, y por eso solo vemos la punta de un iceberg.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "point_up",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 520,
+     "y": 380,
+     "x2": 1000,
+     "y2": 380,
+     "appear": 0.2
+    },
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 760,
+     "y": 400,
+     "size": 220,
+     "appear": 1.0
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 560,
+     "text": "90 % bajo el agua",
+     "size": "m",
+     "appear": 4.5
+    }
+   ]
+  },
+  {
+   "id": "peces",
+   "duration": 7,
+   "caption": "Y gracias a eso, los lagos se congelan por arriba y debajo los peces siguen vivos en agua a unos cuatro grados.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "explain",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 740,
+     "y": 300,
+     "w": 440,
+     "h": 40,
+     "appear": 0.3,
+     "fill": true,
+     "label": "hielo"
+    },
+    {
+     "type": "box",
+     "x": 740,
+     "y": 450,
+     "w": 440,
+     "h": 200,
+     "appear": 0.6,
+     "label": "agua a 4 °C"
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 740,
+     "y": 470,
+     "size": 70,
+     "appear": 2.5
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "duration": 6,
+   "caption": "Ojo: no lo pruebes con botellas de cristal, que estallan. ¿Sabías esto del agua? Te leo en comentarios.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "wave",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "x": 720,
+     "y": 320,
+     "size": 150,
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 520,
+     "text": "¿Lo sabías?",
+     "size": "l",
+     "appear": 2.6
+    }
+   ]
+  }
+ ]
+}

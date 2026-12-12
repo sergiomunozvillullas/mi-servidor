@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tiburones",
+ "escenas": [
+  {
+   "texto": "¿Y si desaparecen los *tiburones*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4406/4406-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Llevan en el mar más de *400 millones* de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22047/22047-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Existían antes que los *árboles*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12391/12391-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Vigilan que otras especies no *se disparen*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22048/22048-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Sin ellos, el equilibrio del mar se *rompería*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12392/12392-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te dan miedo o respeto? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22045/22045-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Sin búhos",
+ "escenas": [
+  {"texto": "¿Y si mañana *desaparecen los búhos*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11183/11183-720.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "De noche, ellos *vigilan* campos y graneros.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11176/11176-720.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Cada uno se come *cientos de roedores* al año.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/7323/7323-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Sin ellos, ratones y ratas *se disparan*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/16155/16155-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Más plagas, más *cosechas perdidas*, más enfermedades.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11171/11171-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Y entonces, ¿quién *vigilaría la noche*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11393/11393-720.mp4", "desde": 1, "velocidad": 0.7}}
+ ]
+}

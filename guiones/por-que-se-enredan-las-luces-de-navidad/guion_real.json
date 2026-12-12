@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes: Mixkit",
+ "cine": true,
+ "titulo": "Luces enredadas",
+ "escenas": [
+  {
+   "texto": "¿Por qué las luces de Navidad *siempre* aparecen enredadas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29431/29431-720.mp4",
+    "desde": 0,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Las guardas bien ordenadas. Un año después, *un nudo imposible*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18834/18834-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unos físicos lo probaron: metieron cuerdas en una caja y la *agitaron*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12550/12550-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En segundos, la mayoría se enredó solas. Cuanto más *larga*, más nudos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13207/13207-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Moverlas en la caja basta. Este año, guárdalas *enrolladas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46407/46407-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

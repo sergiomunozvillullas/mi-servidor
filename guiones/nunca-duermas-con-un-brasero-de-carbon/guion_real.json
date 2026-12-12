@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Brasero",
+ "escenas": [
+  {
+   "texto": "*NUNCA* duermas con un brasero de carbón encendido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2707/2707-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las brasas liberan *monóxido de carbono*. No tiene *olor ni color*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25027/25027-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se pega a la sangre y le *quita el oxígeno*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30252/30252-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Empieza con *dolor de cabeza y mareo*. Si duermes, *no lo notas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51393/51393-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Calienta con *ventilación*, apaga todo antes de dormir y pon un *detector*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42781/42781-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

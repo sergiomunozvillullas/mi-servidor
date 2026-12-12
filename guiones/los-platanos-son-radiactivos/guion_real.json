@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Plátanos",
+ "escenas": [
+  {
+   "texto": "¿Sabías que los *plátanos* son radiactivos?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1519/1519-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Contienen *potasio cuarenta*, un isótopo radiactivo natural.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3695/3695-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero la dosis de comer uno es *minúscula*: unas milésimas de lo de una radiografía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5075/5075-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tan pequeña que hasta se usa como *unidad de broma*: la dosis equivalente en plátano.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2692/2692-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "No pasa nada: tu cuerpo ya está lleno de potasio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3795/3795-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así que a comer plátanos tranquilo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3796/3796-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

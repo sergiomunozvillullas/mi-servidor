@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Pompa",
+ "escenas": [
+  {
+   "texto": "¿De dónde salen los *colores* de una pompa de jabón?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44799/44799-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No hay pintura. La pompa es *transparente*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44811/44811-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La luz rebota en *dos caras*: la de fuera y la de dentro de la película.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44834/44834-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las dos ondas se combinan. Es la *interferencia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44829/44829-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Según el *grosor*, se refuerza un color u otro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44799/44799-1080.mp4",
+    "desde": 4,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Se llama *iridiscencia*. Y cambia mientras la pompa se *adelgaza*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44811/44811-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

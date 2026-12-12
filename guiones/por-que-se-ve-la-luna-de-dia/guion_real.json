@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Luna",
+ "escenas": [
+  {
+   "texto": "¿Por qué a veces ves la *Luna de día*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9603/9603-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La Luna no se va cuando sale el Sol: *sigue ahí*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21583/21583-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tarda unos veintisiete días en dar la vuelta a la Tierra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34314/34314-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Por eso, según su fase, sale mientras aún es de día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y la luz azul del cielo no tapa del todo su *brillo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2408/2408-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Mira hacia arriba esta tarde.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31459/31459-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

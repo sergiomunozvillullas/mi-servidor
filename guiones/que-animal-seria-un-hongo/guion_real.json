@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Un hongo",
+ "escenas": [
+  {
+   "texto": "¿Qué animal sería un *hongo*? Te va a sorprender.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47357/47357-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Porque los hongos no son plantas. No hacen *fotosíntesis*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2640/2640-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se alimentan de lo que *descomponen*, igual que nosotros comemos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7979/7979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y su pared celular está hecha de *quitina*, el mismo material que el caparazón de un insecto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9456/9456-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Genéticamente, están más cerca de los *animales* que de las plantas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17176/17176-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Compartimos un antepasado que vivió hace más de *mil millones de años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50847/50847-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Así que un hongo sería… tu *primo lejano*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15447/15447-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

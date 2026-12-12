@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "youtube#video",
+  "etag": "znnvD9rwvf3_kak2UEisoABatIo",
+  "id": "b0UFrvWIv4c",
+  "snippet": {
+   "publishedAt": "2014-07-05T12:00:10Z",
+   "channelId": "UClf2K8X9yTshaK6hCgWFwxA",
+   "title": "VOCES EN IMÁGENES - resumen 20 minutos",
+   "description": "Resumen del largometraje documental \"VOCES EN IMÁGENES\". \n\nUn homenaje a los actores de doblaje del cine español.\n\nProducido y dirigido por Alfonso S. Suárez\nMontaje: Juan Tizón\nCámara: Rubén García\n\nUna producción VERITÉ DE CINEMATOGRAFÍA\n\nParticipan:\n\nVICTOR AGRAMUNT\nSALVADOR ALDEGUER\nSALVADOR ARIAS\nLORENZO BETETA\nJORDI BRAU\nCLORIA CÁMARA\nHÉCTOR CANTOLLA\nLUIS CARRILLO\nJOSE ANTONIO CEINOS\nLOLA CERVANTES\nMATILDE CONESA\nARSENIO CORSELLAS\nROBERTO CUENCA\nJUAN MIGUEL CUESTA\nRAFAEL DE PENAGOS\nMARÍA DEL PUY\nJOSE MARÍA DEL RÍO\nJOAQUÍN DÍAZ\nJAVIER DOTÚ\nANTONIO ESQUIVIAS\nELSA FÁBREGAS\nJUAN ANTONIO GALVEZ\nMANOLO GARCÍA\nCAMILO GARCÍA\nMARÍA DOLORES GISPERT\nANTONIO GÓMEZ DE VICENTE\nEDUARDO GUTIÉRREZ\nMIGUEL ANGEL JENNER\nANTONIO LARA\nDIONISIO MACÍAS\nMARTA MARTORELL\nNURIA MEDIAVILLA PEPE MEDIAVILLA\nGRACIELA MOLINA\nMERCEDES MONTALÁ\nJOAN PERA\nLUIS POSADA\nCLAUDIO RODRÍGUEZ\nMARÍA ROMERO\nRICARDO SOLANS\nMARÍA DEL MAR TAMARIT\nSELICA TORCAL",
+   "thumbnails": {
+    "default": {
+     "url": "https://i.ytimg.com/vi/b0UFrvWIv4c/default.jpg",
+     "width": 120,
+     "height": 90
+    },
+    "medium": {
+     "url": "https://i.ytimg.com/vi/b0UFrvWIv4c/mqdefault.jpg",
+     "width": 320,
+     "height": 180
+    },
+    "high": {
+     "url": "https://i.ytimg.com/vi/b0UFrvWIv4c/hqdefault.jpg",
+     "width": 480,
+     "height": 360
+    },
+    "standard": {
+     "url": "https://i.ytimg.com/vi/b0UFrvWIv4c/sddefault.jpg",
+     "width": 640,
+     "height": 480
+    }
+   },
+   "channelTitle": "veriteinc",
+   "categoryId": "1",
+   "liveBroadcastContent": "none",
+   "defaultLanguage": "es",
+   "localized": {
+    "title": "VOCES EN IMÁGENES - resumen 20 minutos",
+    "description": "Resumen del largometraje documental \"VOCES EN IMÁGENES\". \n\nUn homenaje a los actores de doblaje del cine español.\n\nProducido y dirigido por Alfonso S. Suárez\nMontaje: Juan Tizón\nCámara: Rubén García\n\nUna producción VERITÉ DE CINEMATOGRAFÍA\n\nParticipan:\n\nVICTOR AGRAMUNT\nSALVADOR ALDEGUER\nSALVADOR ARIAS\nLORENZO BETETA\nJORDI BRAU\nCLORIA CÁMARA\nHÉCTOR CANTOLLA\nLUIS CARRILLO\nJOSE ANTONIO CEINOS\nLOLA CERVANTES\nMATILDE CONESA\nARSENIO CORSELLAS\nROBERTO CUENCA\nJUAN MIGUEL CUESTA\nRAFAEL DE PENAGOS\nMARÍA DEL PUY\nJOSE MARÍA DEL RÍO\nJOAQUÍN DÍAZ\nJAVIER DOTÚ\nANTONIO ESQUIVIAS\nELSA FÁBREGAS\nJUAN ANTONIO GALVEZ\nMANOLO GARCÍA\nCAMILO GARCÍA\nMARÍA DOLORES GISPERT\nANTONIO GÓMEZ DE VICENTE\nEDUARDO GUTIÉRREZ\nMIGUEL ANGEL JENNER\nANTONIO LARA\nDIONISIO MACÍAS\nMARTA MARTORELL\nNURIA MEDIAVILLA PEPE MEDIAVILLA\nGRACIELA MOLINA\nMERCEDES MONTALÁ\nJOAN PERA\nLUIS POSADA\nCLAUDIO RODRÍGUEZ\nMARÍA ROMERO\nRICARDO SOLANS\nMARÍA DEL MAR TAMARIT\nSELICA TORCAL"
+   },
+   "defaultAudioLanguage": "es"
+  },
+  "contentDetails": {
+   "duration": "PT18M49S",
+   "dimension": "2d",
+   "definition": "sd",
+   "caption": "false",
+   "licensedContent": false,
+   "contentRating": {},
+   "projection": "rectangular"
+  },
+  "statistics": {
+   "viewCount": "2512712",
+   "favoriteCount": "0"
+  }
+ }
+]

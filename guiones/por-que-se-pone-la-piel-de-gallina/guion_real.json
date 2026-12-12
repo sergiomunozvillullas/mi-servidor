@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Gallina",
+ "escenas": [
+  {
+   "texto": "¿Por qué se te pone la *piel de gallina* con el frío?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada vello tiene un *minúsculo músculo* pegado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Con el frío, se contrae y *levanta el vello*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En nuestros ancestros peludos, eso *atrapaba aire caliente*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Hoy ya no abriga, pero *el reflejo sigue*. También con la emoción.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

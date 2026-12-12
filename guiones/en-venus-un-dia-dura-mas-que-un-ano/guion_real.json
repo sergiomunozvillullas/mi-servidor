@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Venus",
+ "escenas": [
+  {
+   "texto": "En Venus, un día dura *más que un año*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44969/44969-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Venus tarda unos doscientos veinticinco días terrestres en *dar la vuelta* al Sol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45033/45033-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero tarda unos *doscientos cuarenta y tres* en girar sobre sí mismo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Además gira *al revés*: el Sol saldría por el oeste.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34314/34314-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y su superficie supera los *cuatrocientos grados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44985/44985-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un lugar donde el tiempo se vuelve muy raro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44984/44984-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

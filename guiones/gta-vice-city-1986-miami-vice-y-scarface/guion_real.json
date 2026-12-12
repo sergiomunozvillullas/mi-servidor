@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Vice City",
+ "escenas": [
+  {
+   "texto": "Neón, palmeras y los *años ochenta*: así nació Vice City.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El GTA de *2002* se ambienta en el año *1986*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44544/44544-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se inspiró en la serie *Miami Vice* y en la película *Scarface*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27142/27142-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y la ciudad copia a *Miami*: playas, neón y mucho dinero.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Ahora vuelve en *GTA seis*, de noche y más real que nunca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Vice City antiguo o nuevo? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44557/44557-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

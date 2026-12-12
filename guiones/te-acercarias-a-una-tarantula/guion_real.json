@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Te acercarías?",
+ "escenas": [
+  {
+   "texto": "¿Te *acercarías* a una tarántula?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1477/1477-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Da miedo, pero su veneno suele ser *menos grave* que una picadura de avispa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1488/1488-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Su verdadero truco es otro: *pelos urticantes* en el abdomen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1482/1482-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si se siente en peligro, los *lanza* con las patas traseras.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45639/45639-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Irritan la piel, y sobre todo los *ojos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1477/1477-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Algunas viven más de *veinte años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1488/1488-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Así que mejor… *a distancia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45639/45639-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

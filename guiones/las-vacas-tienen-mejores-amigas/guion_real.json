@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Vacas",
+ "escenas": [
+  {
+   "texto": "¿Sabías que las vacas tienen *mejores amigas*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25114/25114-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los científicos han visto que prefieren pasar el tiempo con *ciertas compañeras*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9688/9688-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y que se estresan menos cuando *están juntas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31433/31433-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Además, aprenden, recuerdan y *muestran emociones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41404/41404-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Por eso aislarlas puede ser *duro* para ellas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9912/9912-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "La próxima vez que veas una, piensa en esto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44923/44923-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

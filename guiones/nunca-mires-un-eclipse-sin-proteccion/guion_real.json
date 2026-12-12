@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Eclipse",
+ "escenas": [
+  {
+   "texto": "Nunca mires un *eclipse* sin protección.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Aunque el Sol esté casi tapado, su luz sigue *quemando* tu retina.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y el peligro es que *no duele*: el daño aparece horas después.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1468/1468-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se llama *retinopatía solar* y a veces no se cura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32291/32291-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Usa gafas de eclipse *certificadas*, nunca gafas de sol. ¿Ya tienes las tuyas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

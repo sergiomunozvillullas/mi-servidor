@@ -1,0 +1,20 @@
+{
+ "carpeta": "ciencia",
+ "tema": "por qué el cielo es azul",
+ "titulo": "¿Por qué el cielo es azul? 🌤️",
+ "descripcion": "El cielo es azul por la dispersión de Rayleigh: las moléculas del aire dispersan la luz azul mucho más que la roja. El violeta se dispersa aún más, pero el Sol emite menos y el ojo humano es menos sensible a él. Imágenes reales: Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NASA SpacePlace: Why is the sky blue? https://spaceplace.nasa.gov/blue-sky/en/",
+  "Britannica: Rayleigh scattering https://www.britannica.com/science/Rayleigh-scattering"
+ ],
+ "hashtags": [
+  "#ciencia",
+  "#cielo",
+  "#fisica",
+  "#curiosidades"
+ ],
+ "miniatura": "¿CIELO *AZUL*?",
+ "prueba": "",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

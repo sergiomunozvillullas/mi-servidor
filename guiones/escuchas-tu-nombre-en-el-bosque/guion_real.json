@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Bosque",
+ "escenas": [
+  {
+   "texto": "Acampas solo. A medianoche, alguien dice tu nombre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47818/47818-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es la voz de tu *hermano*. Pero tu hermano está en casa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Miras entre los árboles. *Nada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "La voz suena otra vez. Más cerca. *Más cerca*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Apagas la linterna y contienes la respiración.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/514/514-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "¿Contestarías tú?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "Amor animal",
+ "escenas": [
+  {
+   "texto": "Tres animales que demuestran *amor* de verdad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11048/11048-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Uno: el *pingüino* de Adelia regala una piedra a su pareja.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48904/48904-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dos: los *elefantes* consuelan con la trompa a un compañero asustado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3667/3667-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tres: tu *perro*. Si te mira a los ojos, sube su oxitocina, y la tuya también.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Cuál te ha *emocionado* más? Cuéntamelo abajo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

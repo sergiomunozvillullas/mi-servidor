@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Sed",
+ "escenas": [
+  {
+   "texto": "Estás *perdido* en el mar. Tienes sed. *Nunca* bebas esto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El agua del mar tiene un *3,5 %* de sal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tus riñones no pueden eliminar tanta sal sin *gastar más agua* de la que bebes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44482/44482-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Resultado: *más sed* y deshidratación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Mejor: protege la piel del sol y *recoge lluvia* con lo que tengas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2073/2073-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y gasta *poca energía* hasta que te rescaten.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48824/48824-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

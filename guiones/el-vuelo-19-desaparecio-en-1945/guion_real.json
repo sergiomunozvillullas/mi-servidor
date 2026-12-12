@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Vuelo19",
+ "escenas": [
+  {
+   "texto": "5 de diciembre de 1945. Florida. *Cinco aviones* despegan.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28000/28000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es un vuelo de entrenamiento de la *Marina de EE. UU.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7374/7374-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Dos horas después, el líder *no encuentra el rumbo*. La radio se *corta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1089/1089-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nunca volvieron. Ni los *14 hombres*, ni los aviones.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22436/22436-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un hidroavión salió a buscarlos… y *también desapareció*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17877/17877-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La investigación dijo: *desorientación y sin combustible*. ¿Tú qué crees?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15504/15504-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

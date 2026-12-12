@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Diciembre de mil ochocientos setenta y dos. Un barco *sin nadie* flota a la deriva.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9478/9478-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es el *Mary Celeste*. Lo encuentra otro buque, el Dei Gratia, en pleno Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12032/12032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Faltaba el bote salvavidas. Pero la carga estaba *intacta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48822/48822-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "A bordo viajaban diez personas: el capitán, su familia y la tripulación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9478/9478-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Nunca se supo qué pasó. Hay teorías, pero *ninguna probada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12032/12032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Cuál crees tú que es la explicación?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48822/48822-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

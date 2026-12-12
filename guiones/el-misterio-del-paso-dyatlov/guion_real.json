@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Dyatlov",
+ "escenas": [
+  {
+   "texto": "Febrero de *1959*, montes Urales.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4283/4283-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nueve excursionistas *acampan* en la nieve.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28844/28844-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Días después, hallan *la tienda rajada* desde dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39196/39196-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Algunos huyeron *con poca ropa* en plena noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4115/4115-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En 2019, la fiscalía apuntó a *un alud*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3384/3384-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Pero el caso sigue *debatiéndose*. ¿Tú qué crees?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4283/4283-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

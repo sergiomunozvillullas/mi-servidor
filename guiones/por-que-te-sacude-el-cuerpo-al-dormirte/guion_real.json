@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Al dormir",
+ "escenas": [
+  {
+   "texto": "¿Por qué sientes que *te caes* justo al dormirte?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48733/48733-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se llama *sacudida hípnica*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31411/31411-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es un espasmo del cuerpo cuando *empiezas* a dormir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33550/33550-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Pasa a casi todo el mundo y *no es peligroso*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31414/31414-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se nota más con *estrés*, cansancio o cafeína.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33743/33743-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

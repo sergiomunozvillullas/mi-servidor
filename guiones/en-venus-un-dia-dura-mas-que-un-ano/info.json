@@ -1,0 +1,20 @@
+{
+ "carpeta": "espacio",
+ "tema": "día y año de Venus",
+ "titulo": "En Venus un día dura más que un año 🪐",
+ "descripcion": "Venus orbita el Sol en unos 225 días terrestres, pero tarda unos 243 en rotar sobre su eje, y lo hace en sentido retrógrado. Su superficie ronda los 460 °C. Imágenes reales: Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NASA: Venus Facts https://science.nasa.gov/venus/venus-facts/",
+  "ESA: Venus https://www.esa.int"
+ ],
+ "hashtags": [
+  "#espacio",
+  "#venus",
+  "#ciencia",
+  "#curiosidades"
+ ],
+ "miniatura": "VENUS: *DÍA > AÑO*",
+ "prueba": "",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

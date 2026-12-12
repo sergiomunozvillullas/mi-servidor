@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Diciembre de 1872. Un barco navega *sin nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12032/12032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es el *Mary Celeste*. Los marineros que lo encuentran suben a bordo...",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3017/3017-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y no hay nadie. Las velas puestas, la carga intacta, *el bote salvavidas desaparecido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3018/3018-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Diez personas, entre ellas una niña de dos años. Nunca aparecieron.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4202/4202-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Motín? ¿Tormenta? ¿Miedo a una explosión? Nadie lo sabe.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Qué crees tú que pasó?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1200/1200-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

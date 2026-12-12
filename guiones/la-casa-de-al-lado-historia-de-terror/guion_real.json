@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "La casa",
+ "escenas": [
+  {
+   "texto": "Hace *tres noches* se mudó alguien a la casa de al lado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44290/44290-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero esa casa *llevaba años vacía*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44305/44305-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Cada noche, a las *tres*, se enciende una luz.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44294/44294-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Anoche me asomé... y *me saludó*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44296/44296-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo peor: la silueta *estaba en mi ventana*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44297/44297-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿La *habrías dejado* entrar?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44304/44304-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

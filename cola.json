@@ -1,0 +1,472 @@
+{
+ "zona": "Europe/Madrid",
+ "franjas": [
+  {
+   "id": "manana",
+   "nombre": "🌅 Mañana",
+   "hora": "09:00",
+   "tipo": "short vertical de 20 a 50 s (curiosidad / tendencia)",
+   "videos": [
+    "shorts/los-pulpos-tienen-tres-corazones",
+    "shorts/los-flamencos-son-rosas-por-lo-que-comen",
+    "shorts/nunca-eches-agua-al-aceite-ardiendo",
+    "shorts/la-miel-nunca-caduca",
+    "shorts/y-si-se-derritiera-todo-el-hielo-de-la-antartida",
+    "shorts/los-buhos-no-pueden-mover-los-ojos",
+    "shorts/el-elefante-no-puede-saltar",
+    "shorts/por-que-huele-a-tierra-mojada",
+    "shorts/que-animal-serias-segun-tu-velocidad",
+    "shorts/y-si-una-abeja-hiciera-miel",
+    "shorts/que-animal-serias-segun-tu-sueno",
+    "shorts/y-si-desaparecen-las-mariposas",
+    "shorts/que-animal-seria-un-hongo",
+    "shorts/elefantes-huerfanos-rescatados",
+    "shorts/hachiko-espero-nueve-anos",
+    "shorts/tu-perro-te-mira-a-los-ojos",
+    "shorts/y-si-tu-perro-te-mira-a-los-ojos",
+    "shorts/y-si-tu-gato-ronronea-para-manipularte",
+    "shorts/top-3-animales-mas-extremos",
+    "shorts/por-que-sale-vaho-de-tu-boca-en-invierno",
+    "shorts/y-si-tu-gato-te-parpadea-despacio",
+    "shorts/y-si-tu-perro-sonara-contigo",
+    "shorts/y-si-tu-caballo-recuerda-tu-cara",
+    "shorts/por-que-lloras-cuando-te-emocionas",
+    "shorts/las-abejas-bailan-para-hablar",
+    "shorts/por-que-lloramos",
+    "shorts/por-que-se-nos-duerme-el-pie",
+    "shorts/la-nieve-es-blanca-aunque-el-agua-no"
+   ],
+   "tema": "Short 20-40 s · curiosidad del día o dato en tendencia (lofi)"
+  },
+  {
+   "id": "manana_2",
+   "nombre": "📺 Mañana (largo)",
+   "hora": "10:00",
+   "tipo": "short vertical de 20 a 50 s",
+   "videos": [
+    "shorts/hay-mas-arboles-que-estrellas",
+    "shorts/los-tiburones-son-mas-antiguos-que-los-arboles",
+    "shorts/hay-mas-arboles-en-la-tierra-que-estrellas-en-la-via-lactea",
+    "shorts/hay-mas-arboles-que-estrellas-en-la-via-lactea",
+    "shorts/el-sahara-fue-verde",
+    "shorts/la-medusa-cubo-te-acercarias",
+    "shorts/te-acercarias-a-una-rana-dardo",
+    "shorts/el-dia-que-el-cielo-aplasto-80-millones-de-arboles",
+    "shorts/la-luna-se-aleja-de-la-tierra",
+    "shorts/y-si-desaparecen-las-aranas",
+    "shorts/el-perro-capitan-y-su-dueno",
+    "shorts/el-oceano-te-da-la-mitad-del-oxigeno",
+    "shorts/por-que-se-enredan-las-luces-de-navidad",
+    "shorts/y-si-tu-conejo-salta-de-alegria",
+    "shorts/por-que-se-arrugan-los-dedos-en-el-agua",
+    "shorts/por-que-el-trueno-suena-despues-del-rayo"
+   ],
+   "tema": "Short · dato que parece mentira (y es verdad), vídeo real estilo cine",
+   "tema_motivo": "2026-11-18: el dueño pidió 1 largo y 9 Shorts (los largos sacaban 1-2 vistas)"
+  },
+  {
+   "id": "media_manana",
+   "nombre": "☕ Media mañana",
+   "hora": "11:00",
+   "tipo": "short vertical de 20 a 50 s (ciencia, espacio, cuerpo…)",
+   "videos": [
+    "shorts/un-rayo-esta-mas-caliente-que-el-sol",
+    "shorts/por-que-crujen-los-nudillos",
+    "shorts/por-que-el-hielo-flota",
+    "shorts/la-tormenta-de-jupiter-mas-grande-que-la-tierra",
+    "shorts/como-escapar-de-una-corriente-de-resaca",
+    "shorts/cada-copo-de-nieve-nace-de-una-mota-de-polvo",
+    "shorts/tus-ojos-ven-el-mundo-al-reves",
+    "shorts/por-que-parpadean-las-estrellas",
+    "shorts/que-pasaria-si-desaparecen-las-hormigas",
+    "shorts/tu-cerebro-no-siente-dolor",
+    "shorts/te-acercarias-a-una-medusa",
+    "shorts/por-que-bostezamos",
+    "shorts/que-pasaria-si-acaricias-a-tu-perro-10-minutos",
+    "shorts/por-que-la-luna-siempre-nos-ensena-la-misma-cara",
+    "shorts/top-3-cosas-locas-de-tu-cuerpo",
+    "shorts/que-es-el-efecto-doppler",
+    "shorts/por-que-suena-el-hielo-en-el-vaso",
+    "shorts/que-es-el-efecto-leidenfrost",
+    "shorts/por-que-el-cielo-es-azul",
+    "shorts/cuanto-pesa-una-ballena-azul",
+    "shorts/piel-de-gallina-con-una-cancion"
+   ],
+   "tema": "Short · ciencia, espacio o cuerpo humano con experimento visual"
+  },
+  {
+   "id": "mediodia_2",
+   "nombre": "🎬 Mediodía (largo)",
+   "hora": "12:00",
+   "tipo": "short vertical de 20 a 50 s",
+   "videos": [
+    "shorts/por-que-los-koalas-duermen-tanto",
+    "shorts/cuanta-miel-hace-una-abeja",
+    "shorts/las-medusas-no-tienen-cerebro-corazon-ni-huesos",
+    "shorts/los-camellos-no-guardan-agua-en-la-joroba",
+    "shorts/las-abejas-bailan-para-decir-donde-hay-flores",
+    "shorts/que-pasaria-si-desaparecen-las-abejas",
+    "shorts/te-acercarias-a-una-tarantula",
+    "shorts/mas-si-desaparecen-los-elefantes",
+    "shorts/y-si-desaparecen-los-tiburones",
+    "shorts/por-que-bostezamos",
+    "shorts/y-si-desaparecen-las-ranas",
+    "shorts/por-que-se-te-arruga-la-piel-en-el-agua",
+    "shorts/hachiko-el-perro-que-espero-nueve-anos",
+    "shorts/si-tu-perro-te-mira-a-los-ojos",
+    "shorts/y-si-tu-loro-te-imita",
+    "shorts/top-3-animales-que-demuestran-amor",
+    "shorts/las-vacas-tienen-mejores-amigas",
+    "shorts/3-animales-que-demuestran-amor-2"
+   ],
+   "tema": "Short · cuerpo humano o animales: lo que no sabías, vídeo real estilo cine",
+   "tema_motivo": "2026-11-18: el dueño pidió 1 largo y 9 Shorts (los largos sacaban 1-2 vistas)"
+  },
+  {
+   "id": "mediodia",
+   "nombre": "☀️ Mediodía",
+   "hora": "14:00",
+   "tipo": "short vertical de 20 a 50 s (episodio de mini serie)",
+   "videos": [
+    "shorts/brote-z-episodio-1",
+    "shorts/brote-z-episodio-2",
+    "shorts/brote-z-episodio-3",
+    "shorts/naufragio-episodio-1",
+    "shorts/naufragio-episodio-2",
+    "shorts/naufragio-episodio-3",
+    "shorts/naufragio-episodio-4",
+    "shorts/naufragio-episodio-5",
+    "shorts/no-mires-atras-bosque",
+    "shorts/apagon-episodio-1",
+    "shorts/por-que-los-buhos-giran-la-cabeza-270-grados",
+    "shorts/por-que-hace-mas-frio-con-viento",
+    "shorts/faro-episodio-1-la-luz-que-no-se-apaga"
+   ],
+   "tema": "Short · episodio de mini serie (terror o aventura, en 2ª persona)"
+  },
+  {
+   "id": "sobremesa",
+   "nombre": "🍵 Sobremesa",
+   "hora": "16:00",
+   "tipo": "short vertical de 20 a 50 s (dato en tendencia)",
+   "videos": [],
+   "hasta": "2026-11-16",
+   "nota": "Apagada: el canal sube como máximo ~10 vídeos al día. Se reactiva quitando «hasta» si YouTube sube el límite.",
+   "tema": "Short · dato en tendencia",
+   "desde": "2026-11-24",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "tarde_2",
+   "nombre": "🎞️ Tarde (largo)",
+   "hora": "07:00",
+   "tipo": "short vertical de 20 a 50 s",
+   "videos": [
+    "shorts/las-luces-de-hessdalen",
+    "shorts/el-barco-fantasma-mary-celeste",
+    "shorts/el-misterio-del-mary-celeste",
+    "shorts/te-pierdes-en-la-montana-que-hacer",
+    "shorts/mary-celeste-el-barco-fantasma",
+    "shorts/el-paso-dyatlov-nueve-excursionistas",
+    "shorts/el-mary-celeste-barco-fantasma",
+    "shorts/el-manuscrito-voynich",
+    "shorts/el-misterio-de-tunguska-1908",
+    "shorts/tunguska-la-explosion-que-arraso-un-bosque",
+    "shorts/por-que-se-pone-la-piel-de-gallina",
+    "shorts/el-vuelo-19-desaparecio-en-1945",
+    "shorts/carroll-a-deering-el-barco-sin-tripulacion"
+   ],
+   "tema": "Short · misterio real o caso sin resolver en 40 s, estilo cine oscuro",
+   "tema_motivo": "2026-11-18: el dueño pidió 1 largo y 9 Shorts (los largos sacaban 1-2 vistas)",
+   "hora_motivo": "2026-11-29: 17:00 da 2.6 v/h; otros canales top a las 07:00"
+  },
+  {
+   "id": "tarde",
+   "nombre": "🌇 Tarde",
+   "hora": "08:45",
+   "tipo": "short vertical de 20 a 50 s (misterio, terror, supervivencia)",
+   "videos": [
+    "shorts/niebla-capitulo-1",
+    "shorts/niebla-capitulo-2",
+    "shorts/niebla-capitulo-3",
+    "shorts/nunca-mezcles-lejia-y-amoniaco",
+    "shorts/nunca-bebas-agua-del-mar-si-estas-perdido",
+    "shorts/como-sobrevivir-a-una-tormenta-de-nieve-en-coche",
+    "shorts/nunca-bebas-agua-del-mar",
+    "shorts/como-escapar-de-las-arenas-movedizas",
+    "shorts/nunca-te-escondas-bajo-un-arbol-en-una-tormenta",
+    "shorts/te-acercarias-a-un-escorpion",
+    "shorts/nunca-bebas-agua-de-mar",
+    "shorts/3-reglas-para-sobrevivir-una-noche-en-el-bosque",
+    "shorts/3-reglas-para-sobrevivir-una-noche-en-la-nieve",
+    "shorts/nunca-duermas-con-un-brasero-de-carbon",
+    "shorts/nunca-mires-un-eclipse-sin-proteccion"
+   ],
+   "tema": "Short · misterio, terror o supervivencia («NUNCA hagas esto»)",
+   "hora_motivo": "2026-12-08: 18:00 da 2,4 v/h (13 vídeos); 08:00-09:00 da 5-7"
+  },
+  {
+   "id": "noche",
+   "nombre": "🌙 Noche",
+   "hora": "15:30",
+   "tipo": "vídeo largo horizontal de 3 a 10 min (el único largo del día)",
+   "videos": [
+    "largos/7-criaturas-reales-del-fondo-del-mar",
+    "largos/la-senal-wow",
+    "largos/gta6-de-la-filtracion-al-lanzamiento",
+    "largos/que-le-pasa-a-tu-cuerpo-si-no-duermes",
+    "largos/5-misterios-que-la-ciencia-resolvio",
+    "largos/tres-misterios-reales-sin-resolver"
+   ],
+   "tema": "Largo · misterio real, caso sin resolver o recopilación «para ver antes de dormir», vídeo real estilo cine",
+   "tema_motivo": "2026-11-18: 1 largo al día; el canal pasa a llamarse «Antes de Dormir»",
+   "hora_motivo": "2026-11-27: chocaba con ciencia_tarde (15:00)"
+  },
+  {
+   "id": "trasnoche",
+   "nombre": "🌌 Trasnoche",
+   "hora": "22:00",
+   "tipo": "short vertical de 20 a 50 s (misterio / terror)",
+   "videos": [
+    "shorts/la-casa-de-al-lado-historia-de-terror",
+    "shorts/la-casa-de-al-lado-ficcion",
+    "shorts/la-puerta-del-sotano-no-estaba-ahi",
+    "shorts/escuchas-tu-nombre-en-el-bosque",
+    "shorts/la-casa-del-final-del-pasillo"
+   ],
+   "desde": "2026-11-24",
+   "nota": "Desde el 2 de diciembre (hasta entonces su hueco es para GTA 6).",
+   "tema": "Short · historia de terror corta (desde el 2/12)",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)",
+   "hora_motivo": "2026-11-25: 22:00 rinde 23,7 vistas/h y es la hora top de otros canales"
+  },
+  {
+   "id": "gta_1",
+   "nombre": "🎮 GTA 6 · 13:00",
+   "hora": "07:30",
+   "tipo": "GTA 6: Short (20-50 s) o largo (2-5 min)",
+   "prioridad": 1,
+   "desde": "2026-11-17",
+   "hasta": "2026-12-01",
+   "videos": [
+    "shorts/gta6-a-que-hora-sale-en-espana",
+    "shorts/gta6-el-trailer-que-rompio-records",
+    "shorts/gta6-13-anos-esperando",
+    "shorts/gta6-lucia-la-clave-de-gta-6",
+    "shorts/gta-v-supera-los-200-millones-de-copias",
+    "shorts/gta6-quienes-son-jason-y-lucia",
+    "shorts/gta6-como-funciona-la-policia",
+    "shorts/gta6-donde-esta-leonida-de-verdad",
+    "shorts/gta6-de-vice-city-2002-a-gta-6",
+    "shorts/gta6-24-anos-despues-vice-city-vuelve"
+   ],
+   "tema": "GTA 6 · Short con novedad, truco o curiosidad del juego",
+   "hora_motivo": "2026-12-03: 13:00 da 1,9 vistas/h; 08:00-09:00 da 9"
+  },
+  {
+   "id": "gta_2",
+   "nombre": "🎮 GTA 6 · 20:00",
+   "hora": "20:00",
+   "tipo": "GTA 6: Short (20-50 s) cinemática",
+   "prioridad": 1,
+   "desde": "2026-11-17",
+   "videos": [
+    "shorts/gta6-vice-city-existe-de-verdad",
+    "shorts/gta6-quien-es-jason-duval",
+    "shorts/gta6-vice-city-vuelve-24-anos-despues",
+    "shorts/gta-vice-city-1986-miami-vice-y-scarface",
+    "shorts/gta6-se-puede-jugar-con-amigos",
+    "shorts/gta6-es-el-mapa-el-doble-de-grande",
+    "shorts/gta6-vice-city-de-noche",
+    "shorts/gta6-jason-y-lucia-bonnie-y-clyde",
+    "shorts/gta6-jason-y-lucia-pareja-de-ladrones",
+    "shorts/gta6-jason-el-otro-protagonista",
+    "shorts/gta6-vice-city-inspirada-en-miami",
+    "shorts/vice-city-de-1986-a-hoy"
+   ],
+   "tema": "GTA 6 · Short cinemático estilo Lucía (neón, noche, vídeo real)"
+  },
+  {
+   "id": "reserva_largos",
+   "hora": "21:30",
+   "tipo": "largos guardados (no se publican solos)",
+   "desde": "2099-01-01",
+   "tema": "Reserva: largos de «Tecnología por dentro» (1-2 vistas). Volverán cuando el canal tenga suscriptores.",
+   "videos": [
+    "largos/tecnologia-por-dentro-5",
+    "largos/tecnologia-por-dentro-8",
+    "largos/tecnologia-por-dentro-11",
+    "largos/tecnologia-por-dentro-4",
+    "largos/tecnologia-por-dentro-7",
+    "largos/tecnologia-por-dentro-10",
+    "largos/tecnologia-por-dentro-1",
+    "largos/tecnologia-por-dentro-2",
+    "largos/tecnologia-por-dentro-3",
+    "largos/tecnologia-por-dentro-6",
+    "largos/tecnologia-por-dentro-9"
+   ]
+  },
+  {
+   "id": "manana_b",
+   "hora": "08:15",
+   "tipo": "short vertical de 20 a 50 s (curiosidad / tendencia)",
+   "videos": [
+    "shorts/que-animal-serias-segun-tu-corazon",
+    "shorts/te-acercarias-a-una-serpiente",
+    "shorts/la-luz-de-las-estrellas-viene-del-pasado",
+    "shorts/los-buhos-desaparecen",
+    "shorts/y-si-tu-perro-entiende-lo-que-dices",
+    "shorts/que-es-la-tension-superficial",
+    "shorts/y-si-tu-gato-ronronea-para-ti",
+    "shorts/por-que-nos-da-hipo",
+    "shorts/por-que-tenemos-hipo",
+    "shorts/la-luna-no-es-mas-grande-al-salir"
+   ],
+   "tema": "Short 20-40 s · curiosidad del día o dato en tendencia (lofi)",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "manana_2_b",
+   "hora": "09:30",
+   "tipo": "short vertical de 20 a 50 s",
+   "videos": [
+    "shorts/y-si-desaparecen-las-abejas",
+    "shorts/las-medusas-no-tienen-cerebro",
+    "shorts/por-que-los-buhos-giran-la-cabeza",
+    "shorts/y-si-tu-perro-inclina-la-cabeza",
+    "shorts/por-que-se-ve-la-luna-de-dia"
+   ],
+   "tema": "Short · dato que parece mentira (y es verdad), vídeo real estilo cine",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "media_manana_b",
+   "hora": "11:30",
+   "tipo": "short vertical de 20 a 50 s (ciencia, espacio, cuerpo…)",
+   "videos": [
+    "shorts/un-dia-en-venus-dura-mas-que-su-ano",
+    "shorts/cuantos-rayos-caen-cada-segundo",
+    "shorts/y-si-desaparecen-los-buhos",
+    "shorts/y-si-desaparecen-los-murcielagos",
+    "shorts/por-que-te-sacude-el-cuerpo-al-dormirte",
+    "shorts/los-delfines-duermen-con-medio-cerebro",
+    "shorts/que-es-la-iridiscencia",
+    "shorts/por-que-das-calambre-en-invierno",
+    "shorts/en-venus-un-dia-dura-mas-que-un-ano",
+    "shorts/cuanto-pesa-una-nube",
+    "shorts/por-que-tenemos-huellas-dactilares"
+   ],
+   "tema": "Short · ciencia, espacio o cuerpo humano con experimento visual",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "mediodia_2_b",
+   "hora": "12:30",
+   "tipo": "short vertical de 20 a 50 s",
+   "videos": [
+    "shorts/y-si-desaparecen-los-elefantes",
+    "shorts/por-que-ronronean-los-gatos",
+    "shorts/y-si-tu-perro-suspira-al-tumbarse",
+    "shorts/los-elefantes-se-reconocen-en-el-espejo",
+    "shorts/por-que-se-te-pone-la-piel-de-gallina",
+    "shorts/3-animales-con-memoria-brutal"
+   ],
+   "tema": "Short · cuerpo humano o animales: lo que no sabías, vídeo real estilo cine",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "ciencia_tarde",
+   "hora": "15:00",
+   "tipo": "short vertical de 20 a 50 s (ciencia, espacio, cuerpo…)",
+   "videos": [
+    "shorts/te-acercarias-a-la-medusa-mas-venenosa",
+    "shorts/que-pasaria-si-desaparecen-los-hongos",
+    "shorts/cuando-el-krakatoa-se-oyo-a-4800-km",
+    "shorts/tu-corazon-late-100000-veces-al-dia",
+    "shorts/por-que-huele-a-lluvia",
+    "shorts/tyndall-el-efecto-de-los-rayos-de-luz",
+    "shorts/los-platanos-son-radiactivos",
+    "shorts/cuanto-pesa-la-tierra"
+   ],
+   "tema": "Short · ciencia, espacio o cuerpo humano con experimento visual",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "tarde_2_b",
+   "hora": "18:30",
+   "tipo": "short vertical de 20 a 50 s",
+   "videos": [
+    "shorts/el-faro-de-flannan-tres-hombres-desaparecieron",
+    "shorts/la-colonia-perdida-de-roanoke",
+    "shorts/el-lago-nyos-1986",
+    "shorts/mary-celeste-el-barco-que-nadie-pilotaba",
+    "shorts/por-que-se-empana-la-ventana",
+    "shorts/el-manuscrito-que-nadie-puede-leer",
+    "shorts/roanoke-la-colonia-perdida"
+   ],
+   "tema": "Short · misterio real o caso sin resolver en 40 s, estilo cine oscuro",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)",
+   "hora_motivo": "2026-11-27: chocaba con tarde (18:00)"
+  },
+  {
+   "id": "tarde_b",
+   "hora": "10:30",
+   "tipo": "short vertical de 20 a 50 s (misterio, terror, supervivencia)",
+   "videos": [
+    "shorts/nunca-nades-contra-una-corriente-de-resaca",
+    "shorts/el-misterio-del-paso-dyatlov",
+    "shorts/nunca-explores-una-cueva-solo",
+    "shorts/si-te-pierdes-en-el-bosque-no-sigas-andando",
+    "shorts/por-que-se-apaga-una-vela-al-soplar",
+    "shorts/nunca-corras-hacia-el-mar-que-se-retira",
+    "shorts/nunca-te-acerques-a-un-cable-caido",
+    "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta"
+   ],
+   "tema": "Short · misterio, terror o supervivencia («NUNCA hagas esto»)",
+   "hora_motivo": "2026-12-01: mañana rinde 6-8 vistas/h, tarde 2",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  },
+  {
+   "id": "noche_b",
+   "hora": "20:30",
+   "tipo": "short vertical de 20 a 50 s (misterio, terror, supervivencia)",
+   "videos": [
+    "shorts/nunca-corras-si-te-encuentras-un-oso",
+    "shorts/pripyat-la-ciudad-que-se-vacio-en-horas",
+    "shorts/nunca-hagas-esto-durante-una-tormenta",
+    "shorts/nunca-pises-un-lago-helado-sin-comprobar",
+    "shorts/nunca-mezcles-lejia-con-amoniaco",
+    "shorts/nunca-nades-contra-la-corriente"
+   ],
+   "tema": "Short · misterio, terror o supervivencia («NUNCA hagas esto»)",
+   "hora_motivo": "2026-11-25: 23:00 da 1,3 vistas/h; 20:00 da 15,7",
+   "tema_motivo": "2026-11-24: el dueño pidió el doble de vídeos (20 al día)"
+  }
+ ],
+ "limite_diario": 20,
+ "minimo_por_franja": 2,
+ "nota_rutina": "Cada franja tiene su tema. El analista puede cambiarlo según las estadísticas (pon «tema_motivo» y la fecha). El productor mantiene al menos «minimo_por_franja» vídeos en cada franja activa; si alguna se queda a 0, subir.py le presta uno de la franja con más vídeos del mismo tipo.",
+ "fijos": [
+  {
+   "ruta": "shorts/los-astronautas-ven-16-amaneceres-al-dia",
+   "fecha": "2026-11-18",
+   "hora": "16:00",
+   "nombre": "Especial realista",
+   "franja": "fijo"
+  },
+  {
+   "ruta": "shorts/el-pulpo-que-vive-a-casi-7000-metros",
+   "fecha": "2026-11-18",
+   "hora": "18:00",
+   "nombre": "Especial realista",
+   "franja": "fijo"
+  },
+  {
+   "ruta": "largos/gta6-leonida-el-mapa-explicado",
+   "fecha": "2026-11-18",
+   "hora": "22:00",
+   "nombre": "GTA 6 extra",
+   "franja": "gta_2"
+  }
+ ]
+}

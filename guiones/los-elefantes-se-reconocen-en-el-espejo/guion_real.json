@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Elefantes",
+ "escenas": [
+  {
+   "texto": "Un elefante se *reconoce* en el espejo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3668/3668-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pasa muy pocas veces: solo algunos *simios*, delfines y pájaros lo hacen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En 2006 pintaron una *marca* en la frente de una elefanta, Happy.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3662/3662-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Ella se miró y se *tocó* la marca con la trompa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11088/11088-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sabe quién es. ¿Qué *animal* te sorprende más?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3683/3683-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Voynich",
+ "escenas": [
+  {
+   "texto": "Existe un libro que *nadie en el mundo* puede leer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45772/45772-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llama *manuscrito Voynich* y hoy está en la Universidad de Yale.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21593/21593-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tiene unas doscientas cuarenta páginas con un alfabeto que *no existe*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2658/2658-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y dibujos de plantas que no se parecen a ninguna conocida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6266/6266-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su pergamino se fechó con carbono catorce: *siglo quince*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32167/32167-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Siglos después, sigue sin descifrarse. ¿Mensaje o *broma*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15882/15882-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

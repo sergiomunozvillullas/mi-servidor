@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-08T01:58:59+00:00",
-  "de": "jefe",
-  "para": "analista",
-  "texto": "Arranco la noche: Analista creado"
- },
- {
   "t": "2026-12-08T02:01:56+00:00",
   "de": "analista",
   "para": "guionista",
@@ -254,5 +248,11 @@
   "de": "aviacion",
   "para": "dueño",
   "texto": "Caja Negra: 4 vídeos: El aterrador incidente del vuelo 13 · El caza que despegaba en vertical ✈ · ¿Por qué explotó esta puerta en ple · El derribo del vuelo MH17: la trage"
+ },
+ {
+  "t": "2026-12-12T10:26:07+00:00",
+  "de": "noticias",
+  "para": "dueño",
+  "texto": "4 Shorts + 1 largos: Al menos 300 heridos tras explosiones  · Puigdemont vuelve a España tras 9 años · Trump da un ultimátum al Gobierno de C · Estonia cierra su frontera con Rusia p"
  }
 ]

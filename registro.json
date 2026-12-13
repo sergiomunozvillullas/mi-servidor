@@ -1,106 +1,5 @@
 [
  {
-  "t": "2026-12-06T16:57:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente"
- },
- {
-  "t": "2026-12-06T20:44:11+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Ascienden a 80 los muertos por ataques a, Detienen a Sito Miñanco con cinco tonela, Descubren que una proteína de iguana blo, Donald Trump indulta a Billie Holiday y )"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio",
-  "url": "https://youtu.be/QOkv1obiFJ0"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz",
-  "url": "https://youtu.be/MEyTyNa011U"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-09-argentina-recesion-economica-milei",
-  "url": "https://youtu.be/2A0B99QxHvI"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini",
-  "url": "https://youtu.be/a-6jzV3pimw"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026",
-  "url": "https://youtu.be/hT48xH7fzVU"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza",
-  "url": "https://youtu.be/fYIvS5Uor3s"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza",
-  "url": "https://youtu.be/cJaFQVvWeIo"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza",
-  "url": "https://youtu.be/_C5_qXBd49I"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos",
-  "url": "https://youtu.be/PzccT5XiKRc"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar",
-  "url": "https://youtu.be/nzD3a8XCMBQ"
- },
- {
-  "t": "2026-12-06T20:44:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente",
-  "url": "https://youtu.be/K5eWCOo0ur0"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-claves-condena-myanmar-genocidio» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-iran-afirma-ataques-petroleros-ormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz"
- },
- {
   "t": "2026-12-06T20:44:15+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1206-09-argentina-recesion-economica-milei» borrado de GitHub (ya está en YouTube)",
@@ -3452,5 +3351,209 @@
   "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +50 vistas en la última hora (×3 su media)",
   "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
   "url": "https://youtu.be/Ii7e3dnIG-I"
+ },
+ {
+  "t": "2026-12-13T13:01:34+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Rusia pone en servicio su temido misil n, Tragedia en Sídney: dos muertos en un fe, Feijóo pide a Sánchez iniciar el traspas, Miles de personas toman Roma contra Gior)"
+ },
+ {
+  "t": "2026-12-13T13:01:38+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Serbia y tensión extrema en Israel y Cuba 🚨» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "largos/1213-05-largo-noticias-mundo-4-horas-13-diciembre-2026",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/-R5FqNqTD7A"
+ },
+ {
+  "t": "2026-12-13T13:01:40+00:00",
+  "tipo": "programado",
+  "texto": "«Japón despliega misiles y Corea del Norte fija objetivos 🚀 #Shorts» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/Adx3HbI42gw"
+ },
+ {
+  "t": "2026-12-13T13:01:42+00:00",
+  "tipo": "programado",
+  "texto": "«JD Vance proclama el fin del globalismo ante grandes CEOs 🌐 #Shorts» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/aDNNuh_gd8U"
+ },
+ {
+  "t": "2026-12-13T13:01:44+00:00",
+  "tipo": "programado",
+  "texto": "«Giro en el Vaticano: el papa León XIV pide renovar la Iglesia 🇻🇦 #Shorts» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/Ik9nKh7_a8E"
+ },
+ {
+  "t": "2026-12-13T13:01:47+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Serbia, vuelco en Israel y alerta mundial 💥» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "largos/1213-09-largo-tragedia-serbia-vuelco-israel-noticias-cuatro",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/47128faKhpE"
+ },
+ {
+  "t": "2026-12-13T13:01:49+00:00",
+  "tipo": "programado",
+  "texto": "«Haití evacua a miles de personas en plena batalla 🇭🇹 #Shorts» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/xOcRmdRLg9o"
+ },
+ {
+  "t": "2026-12-13T13:01:53+00:00",
+  "tipo": "programado",
+  "texto": "«Filtran pasaportes de líderes mundiales y famosos 💻 #Shorts» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/jk5FDXxPd4s"
+ },
+ {
+  "t": "2026-12-13T13:01:55+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión en Israel: protestas contra el nuevo gobierno 🇮🇱 #Shorts» subido y programado para el 13/12/2026 a las 14:13",
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot",
+  "cuando": "2026-12-13T14:13:34.699140+01:00",
+  "url": "https://youtu.be/DQKyQYRNbwU"
+ },
+ {
+  "t": "2026-12-13T13:01:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre",
+  "url": "https://youtu.be/3EKZ0r2KTNw"
+ },
+ {
+  "t": "2026-12-13T13:01:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
+  "url": "https://youtu.be/WY4hKjmqNC0"
+ },
+ {
+  "t": "2026-12-13T13:01:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
+  "url": "https://youtu.be/2nCBg8Ft6pQ"
+ },
+ {
+  "t": "2026-12-13T13:01:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta",
+  "url": "https://youtu.be/xt8EqWzFdCo"
+ },
+ {
+  "t": "2026-12-13T13:01:59+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026",
+  "url": "https://youtu.be/6RXYaUH8NIE"
+ },
+ {
+  "t": "2026-12-13T13:01:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1213-05-largo-noticias-mundo-4-horas-13-diciembre-2026"
+ },
+ {
+  "t": "2026-12-13T13:02:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza"
+ },
+ {
+  "t": "2026-12-13T13:02:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20"
+ },
+ {
+  "t": "2026-12-13T13:02:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano"
+ },
+ {
+  "t": "2026-12-13T13:02:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1213-09-largo-tragedia-serbia-vuelco-israel-noticias-cuatro"
+ },
+ {
+  "t": "2026-12-13T13:02:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas"
+ },
+ {
+  "t": "2026-12-13T13:02:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales"
+ },
+ {
+  "t": "2026-12-13T13:02:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "alerta",
+  "texto": "«Canadá e India firman un histórico acuerdo de libre comercio 🌐» está despegando: +136 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
+  "url": "https://youtu.be/WY4hKjmqNC0"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "alerta",
+  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇» está despegando: +120 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
+  "url": "https://youtu.be/2nCBg8Ft6pQ"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "alerta",
+  "texto": "«PepsiCo sopesa la salida de su consejero delegado Ramón Laguarta 📉» está despegando: +35 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta",
+  "url": "https://youtu.be/xt8EqWzFdCo"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-01-canada-india-acuerdo-comercio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-01-protestas-eeuu-crimen-metro-nueva-york» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta"
+ },
+ {
+  "t": "2026-12-13T13:02:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-01-lluvia-de-estrellas-geminidas-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026"
  }
 ]

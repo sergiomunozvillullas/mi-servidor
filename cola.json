@@ -1707,12 +1707,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1213-05-ataques-huties-golpean-arabia-saudita",
-   "fecha": "2026-12-13",
-   "hora": "05:59",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
    "fecha": "2026-12-13",
    "hora": "06:19",
@@ -1758,6 +1752,36 @@
    "ruta": "shorts/1213-09-eeuu-republicanos-ganan-ultimos-escanos-congreso",
    "fecha": "2026-12-13",
    "hora": "11:12",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026",
+   "fecha": "2026-12-13",
+   "hora": "14:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo",
+   "fecha": "2026-12-13",
+   "hora": "14:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis",
+   "fecha": "2026-12-13",
+   "hora": "14:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez",
+   "fecha": "2026-12-13",
+   "hora": "14:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni",
+   "fecha": "2026-12-13",
+   "hora": "15:16",
    "ahora": true
   }
  ]

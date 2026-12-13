@@ -3320,7 +3320,8 @@
   "subido": "2026-12-13T08:57:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T13:01:34+00:00"
  },
  {
   "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
@@ -3331,7 +3332,8 @@
   "subido": "2026-12-13T08:57:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T13:01:34+00:00"
  },
  {
   "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
@@ -3342,7 +3344,8 @@
   "subido": "2026-12-13T08:57:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T13:01:34+00:00"
  },
  {
   "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta",
@@ -3353,7 +3356,8 @@
   "subido": "2026-12-13T08:57:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T13:01:34+00:00"
  },
  {
   "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026",
@@ -3362,6 +3366,95 @@
   "url": "https://youtu.be/6RXYaUH8NIE",
   "publicar_local": "2026-12-13T10:09:26.937104+01:00",
   "subido": "2026-12-13T08:57:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-13T13:01:34+00:00"
+ },
+ {
+  "ruta": "largos/1213-05-largo-noticias-mundo-4-horas-13-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "-R5FqNqTD7A",
+  "url": "https://youtu.be/-R5FqNqTD7A",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
+  "franja": "fijo",
+  "youtube": "Adx3HbI42gw",
+  "url": "https://youtu.be/Adx3HbI42gw",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20",
+  "franja": "fijo",
+  "youtube": "aDNNuh_gd8U",
+  "url": "https://youtu.be/aDNNuh_gd8U",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano",
+  "franja": "fijo",
+  "youtube": "Ik9nKh7_a8E",
+  "url": "https://youtu.be/Ik9nKh7_a8E",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1213-09-largo-tragedia-serbia-vuelco-israel-noticias-cuatro",
+  "franja": "fijo",
+  "youtube": "47128faKhpE",
+  "url": "https://youtu.be/47128faKhpE",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
+  "franja": "fijo",
+  "youtube": "xOcRmdRLg9o",
+  "url": "https://youtu.be/xOcRmdRLg9o",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales",
+  "franja": "fijo",
+  "youtube": "jk5FDXxPd4s",
+  "url": "https://youtu.be/jk5FDXxPd4s",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot",
+  "franja": "fijo",
+  "youtube": "DQKyQYRNbwU",
+  "url": "https://youtu.be/DQKyQYRNbwU",
+  "publicar_local": "2026-12-13T14:13:34.699140+01:00",
+  "subido": "2026-12-13T13:01:34+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

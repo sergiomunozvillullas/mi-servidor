@@ -655,5 +655,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "hora": "01:43",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Trump da un ultimátum al Gobierno de Cuba ⚠️» (87 vistas/h).",
+  "funciona": [
+   "«Trump da un ultimátum al Gobierno de Cuba ⚠️»: 87 vistas/h",
+   "«Puigdemont vuelve a España tras 9 años 🇪🇸»: 53 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si le pusieras un cuerno a un caballo?» (4.9 M)",
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (3.4 M)"
+  ],
+  "mejorar": [
+   "«Trump anuncia dos treguas entre Rusia y Ucrania » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

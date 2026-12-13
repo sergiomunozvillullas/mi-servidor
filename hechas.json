@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-05T00:15+00:00",
-  "titulo": "Un caza F-16 se estrella cerca de Irán 🛩️",
-  "slug": "1205-01-caza-f16-eeuu-cae-estrecho-ormuz"
- },
- {
-  "t": "2026-12-05T00:16+00:00",
-  "titulo": "Lagarde presidirá el Foro de Davos en 2027 🏛️",
-  "slug": "1205-01-christine-lagarde-presidencia-foro-davos-2027"
- },
- {
-  "t": "2026-12-05T00:38+00:00",
-  "titulo": "Noticias de última hora: sanciones a Rusia y caída tecnológica 🌍",
-  "slug": "1205-01-largo-noticias-resumen-4-horas-5-diciembre"
- },
- {
-  "t": "2026-12-05T00:38+00:00",
-  "titulo": "40 países y fragata española cercan la flota fantasma rusa 🚢",
-  "slug": "1205-01-largo-golpe-flota-fantasma-rusa"
- },
- {
-  "t": "2026-12-05T04:10+00:00",
-  "titulo": "Una avioneta burla la defensa aérea y lanza panfletos en Cuba 🇨🇺",
-  "slug": "1205-05-avioneta-lanza-panfletos-sobre-la-habana"
- },
- {
   "t": "2026-12-05T04:12+00:00",
   "titulo": "EE. UU. autoriza su primer fusilamiento militar en 80 años ⚖️",
   "slug": "1205-05-supremo-eeuu-autoriza-fusilamiento-nidal-hasan"
@@ -998,5 +973,30 @@
   "t": "2026-12-12T20:55+00:00",
   "titulo": "Protestas en Alemania, crisis en Bélgica y el avance ultra 🌍",
   "slug": "1212-21-largo-protestas-alemania-afd-crisis-belgica"
+ },
+ {
+  "t": "2026-12-13T00:16+00:00",
+  "titulo": "Canadá e India firman un histórico acuerdo de libre comercio 🌐",
+  "slug": "1213-01-canada-india-acuerdo-comercio"
+ },
+ {
+  "t": "2026-12-13T00:22+00:00",
+  "titulo": "Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇",
+  "slug": "1213-01-protestas-eeuu-crimen-metro-nueva-york"
+ },
+ {
+  "t": "2026-12-13T00:27+00:00",
+  "titulo": "PepsiCo sopesa la salida de su consejero delegado Ramón Laguarta 📉",
+  "slug": "1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta"
+ },
+ {
+  "t": "2026-12-13T00:32+00:00",
+  "titulo": "Llega el pico de las Gemínidas, la mayor lluvia de estrellas del año ✨",
+  "slug": "1213-01-lluvia-de-estrellas-geminidas-2026"
+ },
+ {
+  "t": "2026-12-13T00:43+00:00",
+  "titulo": "🚨 Al menos 11 muertos en Serbia y Trump evita el cierre de EE.UU.",
+  "slug": "1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre"
  }
 ]

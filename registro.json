@@ -1,123 +1,5 @@
 [
  {
-  "t": "2026-12-06T16:34:42+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-05-wall-street-negociacion-23-horas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-05-wall-street-negociacion-23-horas"
- },
- {
-  "t": "2026-12-06T16:34:42+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-05-tiroteo-agente-ice-texas-hondureno» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-05-tiroteo-agente-ice-texas-hondureno"
- },
- {
-  "t": "2026-12-06T16:34:42+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1206-09-largo-el-mundo-en-4-horas-06-diciembre-2026"
- },
- {
-  "t": "2026-12-06T16:34:42+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-largo-myanmar-primer-estado-condenado-genocidio» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1206-09-largo-myanmar-primer-estado-condenado-genocidio"
- },
- {
-  "t": "2026-12-06T16:34:42+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-myanmar-condenado-genocidio-ciy» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-09-myanmar-condenado-genocidio-ciy"
- },
- {
-  "t": "2026-12-06T16:57:11+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves de la condena a Myanmar por genocidio #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/QOkv1obiFJ0"
- },
- {
-  "t": "2026-12-06T16:57:12+00:00",
-  "tipo": "programado",
-  "texto": "«Irán asegura haber alcanzado cinco petroleros en Ormuz 🛢️ #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/MEyTyNa011U"
- },
- {
-  "t": "2026-12-06T16:57:14+00:00",
-  "tipo": "programado",
-  "texto": "«La recesión vuelve a golpear a Argentina 📉 #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-09-argentina-recesion-economica-milei",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/2A0B99QxHvI"
- },
- {
-  "t": "2026-12-06T16:57:17+00:00",
-  "tipo": "programado",
-  "texto": "«Descubren en un almacén de Viena un cuadro de Bernini 🎨 #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/a-6jzV3pimw"
- },
- {
-  "t": "2026-12-06T16:57:20+00:00",
-  "tipo": "programado",
-  "texto": "«Muerte en Gaza, tensión en Ormuz y rescate en Canarias 🗞️» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/hT48xH7fzVU"
- },
- {
-  "t": "2026-12-06T16:57:23+00:00",
-  "tipo": "programado",
-  "texto": "«Israel mata al jefe militar de Hamás y EE.UU. fusila a Nidal Hasan» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/fYIvS5Uor3s"
- },
- {
-  "t": "2026-12-06T16:57:24+00:00",
-  "tipo": "programado",
-  "texto": "«Israel mata al jefe militar de Hamás en Gaza 🔴 #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/cJaFQVvWeIo"
- },
- {
-  "t": "2026-12-06T16:57:27+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves tras la muerte del jefe militar de Hamás 🔍 #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/_C5_qXBd49I"
- },
- {
-  "t": "2026-12-06T16:57:29+00:00",
-  "tipo": "programado",
-  "texto": "«Tragedia en Canarias: buscan a migrantes desaparecidos 🌊 #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/PzccT5XiKRc"
- },
- {
-  "t": "2026-12-06T16:57:30+00:00",
-  "tipo": "programado",
-  "texto": "«Premios Nobel y el Papa exigen frenar la IA militar 🕊️ #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/nzD3a8XCMBQ"
- },
- {
-  "t": "2026-12-06T16:57:32+00:00",
-  "tipo": "programado",
-  "texto": "«Identifican 56 genes ligados a la depresión adolescente 🧬 #Shorts» subido y programado para el 06/12/2026 a las 18:09",
-  "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente",
-  "cuando": "2026-12-06T18:09:08.928130+01:00",
-  "url": "https://youtu.be/K5eWCOo0ur0"
- },
- {
   "t": "2026-12-06T16:57:36+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3459,5 +3341,59 @@
   "tipo": "borrado",
   "texto": "MP4 de «1212-17-dimision-primer-ministro-belgica-de-wever» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever"
+ },
+ {
+  "t": "2026-12-13T00:43:22+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Canadá e India firman un histórico acuer, Protestas en EE. UU. por la muerte de un, PepsiCo sopesa la salida de su consejero, Llega el pico de las Gemínidas, la mayor)"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "alerta",
+  "texto": "«La Cámara de EE. UU. aprueba frenar las acciones de Trump en Irán 🏛️» está despegando: +74 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
+  "url": "https://youtu.be/CzABuL7MccM"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "alerta",
+  "texto": "«Feijóo fija el 15 de enero para gobernar con Vox 🇪🇸» está despegando: +224 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
+  "url": "https://youtu.be/z6LqMr7Ocr8"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨» está despegando: +30 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
+  "url": "https://youtu.be/9sovVd_W3Q0"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "alerta",
+  "texto": "«Al menos 300 heridos tras explosiones en Serbia 💥» está despegando: +35 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia",
+  "url": "https://youtu.be/OJ8H-BjUpmo"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "alerta",
+  "texto": "«Puigdemont vuelve a España tras 9 años 🇪🇸» está despegando: +276 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana",
+  "url": "https://youtu.be/KUVF7_vaDXI"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "alerta",
+  "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +52 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
+  "url": "https://youtu.be/Ii7e3dnIG-I"
+ },
+ {
+  "t": "2026-12-13T00:43:35+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

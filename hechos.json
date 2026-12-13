@@ -530,5 +530,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-4590-air-france-accidente-concorde",
   "titulo": "La caída del Concorde: Vuelo 4590 de Air France ✈️"
+ },
+ {
+  "t": "2026-12-13T07:31+00:00",
+  "tema": "Vuelo 006 de China Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-006-china-airlines",
+  "titulo": "¡Un 747 cayó 9.000 metros fuera de control! ✈️"
+ },
+ {
+  "t": "2026-12-13T07:41+00:00",
+  "tema": "Registrador de vuelo",
+  "formato": "vertical",
+  "slug": "cn-origen-caja-negra-vuelo",
+  "titulo": "El invento que los pilotos rechazaron ✈️"
+ },
+ {
+  "t": "2026-12-13T07:51+00:00",
+  "tema": "Vuelo 255 de Northwest Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-255-northwest-airlines",
+  "titulo": "La tragedia del Vuelo 255 y la única superviviente ✈️"
+ },
+ {
+  "t": "2026-12-13T07:58+00:00",
+  "tema": "Vuelo 5390 de British Airways",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-5390-british-airways",
+  "titulo": "Succionado fuera del avión a 5000 metros: Vuelo 5390 😱"
  }
 ]

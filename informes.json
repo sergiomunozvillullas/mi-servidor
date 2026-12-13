@@ -219,5 +219,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "hora": "08:58",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El caza que despegaba en vertical ✈️» (37 vistas/h).",
+  "funciona": [
+   "«El caza que despegaba en vertical ✈️»: 37 vistas/h",
+   "«¿Por qué explotó esta puerta en pleno vuelo? ✈️»: 29 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si le pusieras un cuerno a un caballo?» (5.1 M)",
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (3.8 M)"
+  ],
+  "mejorar": [
+   "«El derribo del vuelo MH17: la tragedia en Ucrani» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¿El avión militar que casi arruina a su creador?» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: supervivencia, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

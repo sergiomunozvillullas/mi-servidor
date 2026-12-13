@@ -740,6 +740,51 @@
   "subido": "2026-12-12T15:08:52+00:00",
   "estado": "private",
   "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-13T07:58:09+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-006-china-airlines",
+  "franja": "fijo",
+  "youtube": "I2_g3YVverI",
+  "url": "https://youtu.be/I2_g3YVverI",
+  "publicar_local": "2026-12-13T12:30:00+01:00",
+  "subido": "2026-12-13T07:58:09+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-origen-caja-negra-vuelo",
+  "franja": "fijo",
+  "youtube": "QJVKCKqnZYs",
+  "url": "https://youtu.be/QJVKCKqnZYs",
+  "publicar_local": "2026-12-13T15:00:00+01:00",
+  "subido": "2026-12-13T07:58:09+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines",
+  "franja": "fijo",
+  "youtube": "vXFMb28VGe0",
+  "url": "https://youtu.be/vXFMb28VGe0",
+  "publicar_local": "2026-12-13T17:30:00+01:00",
+  "subido": "2026-12-13T07:58:09+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-5390-british-airways",
+  "franja": "fijo",
+  "youtube": "WjWXcmtI-po",
+  "url": "https://youtu.be/WjWXcmtI-po",
+  "publicar_local": "2026-12-13T14:00:00+01:00",
+  "subido": "2026-12-13T07:58:09+00:00",
+  "estado": "private",
+  "listas_ok": true,
   "mini_ok": true
  }
 ]

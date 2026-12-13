@@ -382,6 +382,26 @@
    "ruta": "largos/cn-vuelo-4590-air-france-accidente-concorde",
    "fecha": "2026-12-12",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-006-china-airlines",
+   "fecha": "2026-12-13",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-origen-caja-negra-vuelo",
+   "fecha": "2026-12-13",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-255-northwest-airlines",
+   "fecha": "2026-12-13",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-5390-british-airways",
+   "fecha": "2026-12-13",
+   "hora": "14:00"
   }
  ]
 }

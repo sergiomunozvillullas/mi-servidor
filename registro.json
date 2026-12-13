@@ -2132,5 +2132,137 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-17-malaysia-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-17-malaysia-airlines"
+ },
+ {
+  "t": "2026-12-13T07:58:12+00:00",
+  "tipo": "programado",
+  "texto": "«¡Un 747 cayó 9.000 metros fuera de control! ✈️ #Shorts» subido y programado para el 13/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-006-china-airlines",
+  "cuando": "2026-12-13T12:30:00+01:00",
+  "url": "https://youtu.be/I2_g3YVverI"
+ },
+ {
+  "t": "2026-12-13T07:58:14+00:00",
+  "tipo": "programado",
+  "texto": "«El invento que los pilotos rechazaron ✈️ #Shorts» subido y programado para el 13/12/2026 a las 15:00",
+  "ruta": "shorts/cn-origen-caja-negra-vuelo",
+  "cuando": "2026-12-13T15:00:00+01:00",
+  "url": "https://youtu.be/QJVKCKqnZYs"
+ },
+ {
+  "t": "2026-12-13T07:58:17+00:00",
+  "tipo": "programado",
+  "texto": "«La tragedia del Vuelo 255 y la única superviviente ✈️ #Shorts» subido y programado para el 13/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines",
+  "cuando": "2026-12-13T17:30:00+01:00",
+  "url": "https://youtu.be/vXFMb28VGe0"
+ },
+ {
+  "t": "2026-12-13T07:58:19+00:00",
+  "tipo": "programado",
+  "texto": "«Succionado fuera del avión a 5000 metros: Vuelo 5390 😱» subido y programado para el 13/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-5390-british-airways",
+  "cuando": "2026-12-13T14:00:00+01:00",
+  "url": "https://youtu.be/WjWXcmtI-po"
+ },
+ {
+  "t": "2026-12-13T07:58:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-1282-alaska-airlines",
+  "url": "https://youtu.be/C_IzcSSPltc"
+ },
+ {
+  "t": "2026-12-13T07:58:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
+  "url": "https://youtu.be/fqSApWVWPDQ"
+ },
+ {
+  "t": "2026-12-13T07:58:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-006-china-airlines"
+ },
+ {
+  "t": "2026-12-13T07:58:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-origen-caja-negra-vuelo"
+ },
+ {
+  "t": "2026-12-13T07:58:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico derribo del vuelo 007 de Korean Air ✈️» está despegando: +52 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-007-korean-air",
+  "url": "https://youtu.be/KFqkKf_W15E"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El peor desastre aéreo del Reino Unido: Vuelo 103 ✈️» está despegando: +109 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
+  "url": "https://youtu.be/Ky4qt4lz55c"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligro oculto en el ala del Spitfire ✈️» está despegando: +59 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
+  "url": "https://youtu.be/Z4gtiQPk9OI"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que atacó a sus propios pilotos ✈️» está despegando: +54 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
+  "url": "https://youtu.be/FMdqViD3FTE"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El aterrador incidente del vuelo 1380 ✈️» está despegando: +141 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
+  "url": "https://youtu.be/eb_P1z5N7X4"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El caza que despegaba en vertical ✈️» está despegando: +659 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-el-peligroso-harrier",
+  "url": "https://youtu.be/cIY9DR4dfV4"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué explotó esta puerta en pleno vuelo? ✈️» está despegando: +450 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-1282-alaska-airlines",
+  "url": "https://youtu.be/C_IzcSSPltc"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del vuelo 990 de EgyptAir ✈️» está despegando: +314 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
+  "url": "https://youtu.be/fqSApWVWPDQ"
+ },
+ {
+  "t": "2026-12-13T07:58:30+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-13T07:58:31+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-misterio-vuelo-990-egyptair» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair"
  }
 ]

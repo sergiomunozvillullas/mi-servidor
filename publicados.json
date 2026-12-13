@@ -3310,5 +3310,60 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-12T20:55:20+00:00"
+ },
+ {
+  "ruta": "largos/1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre",
+  "franja": "fijo",
+  "youtube": "3EKZ0r2KTNw",
+  "url": "https://youtu.be/3EKZ0r2KTNw",
+  "publicar_local": "2026-12-13T10:09:26.937104+01:00",
+  "subido": "2026-12-13T08:57:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
+  "franja": "fijo",
+  "youtube": "WY4hKjmqNC0",
+  "url": "https://youtu.be/WY4hKjmqNC0",
+  "publicar_local": "2026-12-13T10:09:26.937104+01:00",
+  "subido": "2026-12-13T08:57:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
+  "franja": "fijo",
+  "youtube": "2nCBg8Ft6pQ",
+  "url": "https://youtu.be/2nCBg8Ft6pQ",
+  "publicar_local": "2026-12-13T10:09:26.937104+01:00",
+  "subido": "2026-12-13T08:57:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta",
+  "franja": "fijo",
+  "youtube": "xt8EqWzFdCo",
+  "url": "https://youtu.be/xt8EqWzFdCo",
+  "publicar_local": "2026-12-13T10:09:26.937104+01:00",
+  "subido": "2026-12-13T08:57:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026",
+  "franja": "fijo",
+  "youtube": "6RXYaUH8NIE",
+  "url": "https://youtu.be/6RXYaUH8NIE",
+  "publicar_local": "2026-12-13T10:09:26.937104+01:00",
+  "subido": "2026-12-13T08:57:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

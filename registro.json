@@ -1,17 +1,5 @@
 [
  {
-  "t": "2026-12-06T16:57:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos"
- },
- {
-  "t": "2026-12-06T16:57:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar"
- },
- {
   "t": "2026-12-06T16:57:45+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3360,5 +3348,109 @@
   "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️» está despegando: +100 vistas en la última hora (×6 su media)",
   "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
   "url": "https://youtu.be/CSzrjl9MbLs"
+ },
+ {
+  "t": "2026-12-13T08:57:26+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Haití evacua a miles de personas en plen, Filtran pasaportes de líderes mundiales , Tensión en Israel: protestas contra el n, Los republicanos se llevan los últimos e)"
+ },
+ {
+  "t": "2026-12-13T08:57:30+00:00",
+  "tipo": "programado",
+  "texto": "«🚨 Al menos 11 muertos en Serbia y Trump evita el cierre de EE.UU.» subido y programado para el 13/12/2026 a las 10:09",
+  "ruta": "largos/1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre",
+  "cuando": "2026-12-13T10:09:26.937104+01:00",
+  "url": "https://youtu.be/3EKZ0r2KTNw"
+ },
+ {
+  "t": "2026-12-13T08:57:32+00:00",
+  "tipo": "programado",
+  "texto": "«Canadá e India firman un histórico acuerdo de libre comercio 🌐 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
+  "cuando": "2026-12-13T10:09:26.937104+01:00",
+  "url": "https://youtu.be/WY4hKjmqNC0"
+ },
+ {
+  "t": "2026-12-13T08:57:34+00:00",
+  "tipo": "programado",
+  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
+  "cuando": "2026-12-13T10:09:26.937104+01:00",
+  "url": "https://youtu.be/2nCBg8Ft6pQ"
+ },
+ {
+  "t": "2026-12-13T08:57:37+00:00",
+  "tipo": "programado",
+  "texto": "«PepsiCo sopesa la salida de su consejero delegado Ramón Laguarta 📉 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
+  "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta",
+  "cuando": "2026-12-13T10:09:26.937104+01:00",
+  "url": "https://youtu.be/xt8EqWzFdCo"
+ },
+ {
+  "t": "2026-12-13T08:57:39+00:00",
+  "tipo": "programado",
+  "texto": "«Llega el pico de las Gemínidas, la mayor lluvia de estrellas del año ✨ #Shorts» subido y programado para el 13/12/2026 a las 10:09",
+  "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026",
+  "cuando": "2026-12-13T10:09:26.937104+01:00",
+  "url": "https://youtu.be/6RXYaUH8NIE"
+ },
+ {
+  "t": "2026-12-13T08:57:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre"
+ },
+ {
+  "t": "2026-12-13T08:57:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio"
+ },
+ {
+  "t": "2026-12-13T08:57:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york"
+ },
+ {
+  "t": "2026-12-13T08:57:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-01-pepsico-evalua-relevo-ceo-ramon-laguarta"
+ },
+ {
+  "t": "2026-12-13T08:57:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026"
+ },
+ {
+  "t": "2026-12-13T08:57:46+00:00",
+  "tipo": "alerta",
+  "texto": "«La Cámara de EE. UU. aprueba frenar las acciones de Trump en Irán 🏛️» está despegando: +77 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
+  "url": "https://youtu.be/CzABuL7MccM"
+ },
+ {
+  "t": "2026-12-13T08:57:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨» está despegando: +85 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
+  "url": "https://youtu.be/9sovVd_W3Q0"
+ },
+ {
+  "t": "2026-12-13T08:57:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Muere a los 117 años la persona más longeva del mundo 🌍» está despegando: +24 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo",
+  "url": "https://youtu.be/BFbPwTejUxg"
+ },
+ {
+  "t": "2026-12-13T08:57:46+00:00",
+  "tipo": "alerta",
+  "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +50 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
+  "url": "https://youtu.be/Ii7e3dnIG-I"
  }
 ]

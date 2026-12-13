@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-06T16:57:36+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-09-claves-condena-myanmar-genocidio"
- },
- {
-  "t": "2026-12-06T16:57:37+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-09-iran-afirma-ataques-petroleros-ormuz"
- },
- {
-  "t": "2026-12-06T16:57:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-09-argentina-recesion-economica-milei"
- },
- {
-  "t": "2026-12-06T16:57:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini"
- },
- {
-  "t": "2026-12-06T16:57:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026"
- },
- {
-  "t": "2026-12-06T16:57:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza"
- },
- {
-  "t": "2026-12-06T16:57:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza"
- },
- {
-  "t": "2026-12-06T16:57:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza"
- },
- {
   "t": "2026-12-06T16:57:43+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3395,5 +3347,18 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2026-12-13T04:44:58+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Ataques hutíes en Riad y Yeda sacuden Ar, Japón despliega misiles y Corea del Nort, JD Vance proclama el fin del globalismo , Giro en el Vaticano: el papa León XIV pi)"
+ },
+ {
+  "t": "2026-12-13T04:45:03+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️» está despegando: +100 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
+  "url": "https://youtu.be/CSzrjl9MbLs"
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "",
+ "escenas": [
+  {
+   "texto": "Te pierdes en el bosque. Crees que caminas recto. NO.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un estudio de 2009 lo probó con voluntarios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32622/32622-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Sin sol ni referencias, caminaban *en círculos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30416/30416-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Sin darse cuenta. Su cerebro *se desvía* poco a poco.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si te pierdes, quédate quieto y espera ayuda. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50871/50871-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

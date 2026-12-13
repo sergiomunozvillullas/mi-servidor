@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "DEDOS",
+ "escenas": [
+  {
+   "texto": "¿Por qué se te arrugan los dedos en la bañera?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3894/3894-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No es porque la piel se hinche, como se creía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22092/22092-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Es tu *sistema nervioso*: contrae los vasos de la yema.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11974/11974-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y la piel se arruga, con surcos como *neumáticos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33405/33405-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los científicos creen que sirve para *agarrar mejor* lo mojado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34649/34649-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te habías fijado? Cuéntamelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22090/22090-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  }
+ ]
+}

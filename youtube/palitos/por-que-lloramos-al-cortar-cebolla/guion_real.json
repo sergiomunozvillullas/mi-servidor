@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "",
+ "escenas": [
+  {
+   "texto": "¿Por qué lloras al cortar cebolla?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43042/43042-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al cortarla, rompes sus células y mezclas unas sustancias.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14482/14482-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Nace un gas irritante: el *propanotial*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9382/9382-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Llega a tus ojos y activa sus nervios. Tu cuerpo *lagrimea* para limpiarlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24899/24899-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Un truco: cebolla *fría* y cuchillo bien afilado. ¿Lo probarás?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9409/9409-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9,
+    "fundido": true
+   }
+  }
+ ]
+}

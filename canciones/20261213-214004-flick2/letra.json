@@ -1,0 +1,1712 @@
+[
+ [
+  {
+   "texto": "Mami",
+   "inicio": 11.48,
+   "fin": 12.04
+  },
+  {
+   "texto": "báilame,",
+   "inicio": 12.04,
+   "fin": 12.82
+  },
+  {
+   "texto": "mami",
+   "inicio": 13.0,
+   "fin": 14.78
+  },
+  {
+   "texto": "báilame,",
+   "inicio": 15.52,
+   "fin": 17.8
+  }
+ ],
+ [
+  {
+   "texto": "estoy",
+   "inicio": 19.94,
+   "fin": 20.46
+  },
+  {
+   "texto": "contando",
+   "inicio": 20.46,
+   "fin": 21.2
+  },
+  {
+   "texto": "los",
+   "inicio": 21.2,
+   "fin": 21.46
+  },
+  {
+   "texto": "días",
+   "inicio": 21.46,
+   "fin": 21.64
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 21.64,
+   "fin": 21.84
+  },
+  {
+   "texto": "me",
+   "inicio": 21.84,
+   "fin": 22.1
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 22.1,
+   "fin": 22.52
+  },
+  {
+   "texto": "báilame,",
+   "inicio": 22.72,
+   "fin": 23.2
+  }
+ ],
+ [
+  {
+   "texto": "hazlo",
+   "inicio": 23.54,
+   "fin": 24.24
+  },
+  {
+   "texto": "antes",
+   "inicio": 24.24,
+   "fin": 24.62
+  },
+  {
+   "texto": "de",
+   "inicio": 24.62,
+   "fin": 24.88
+  },
+  {
+   "texto": "que",
+   "inicio": 24.88,
+   "fin": 25.08
+  },
+  {
+   "texto": "te",
+   "inicio": 25.08,
+   "fin": 25.26
+  }
+ ],
+ [
+  {
+   "texto": "arrepientes,",
+   "inicio": 25.26,
+   "fin": 25.9
+  },
+  {
+   "texto": "báilame,",
+   "inicio": 26.06,
+   "fin": 26.66
+  }
+ ],
+ [
+  {
+   "texto": "si",
+   "inicio": 27.12,
+   "fin": 27.24
+  },
+  {
+   "texto": "me",
+   "inicio": 27.24,
+   "fin": 27.46
+  },
+  {
+   "texto": "quieres",
+   "inicio": 27.46,
+   "fin": 27.86
+  },
+  {
+   "texto": "entonces",
+   "inicio": 27.86,
+   "fin": 28.42
+  }
+ ],
+ [
+  {
+   "texto": "no",
+   "inicio": 28.42,
+   "fin": 28.84
+  },
+  {
+   "texto": "me",
+   "inicio": 28.84,
+   "fin": 29.04
+  },
+  {
+   "texto": "mientes,",
+   "inicio": 29.04,
+   "fin": 29.42
+  },
+  {
+   "texto": "báilame,",
+   "inicio": 29.56,
+   "fin": 30.18
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 30.58,
+   "fin": 30.8
+  },
+  {
+   "texto": "veces",
+   "inicio": 30.8,
+   "fin": 31.12
+  },
+  {
+   "texto": "no",
+   "inicio": 31.12,
+   "fin": 31.4
+  },
+  {
+   "texto": "eres",
+   "inicio": 31.4,
+   "fin": 31.64
+  },
+  {
+   "texto": "lo",
+   "inicio": 31.64,
+   "fin": 31.86
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 31.86,
+   "fin": 32.12
+  },
+  {
+   "texto": "aparente,",
+   "inicio": 32.12,
+   "fin": 32.98
+  },
+  {
+   "texto": "nada,",
+   "inicio": 33.1,
+   "fin": 33.28
+  }
+ ],
+ [
+  {
+   "texto": "toda",
+   "inicio": 34.69,
+   "fin": 34.87
+  },
+  {
+   "texto": "mi",
+   "inicio": 34.87,
+   "fin": 35.11
+  },
+  {
+   "texto": "música",
+   "inicio": 35.11,
+   "fin": 35.45
+  },
+  {
+   "texto": "escrita",
+   "inicio": 35.45,
+   "fin": 35.81
+  },
+  {
+   "texto": "pa'",
+   "inicio": 35.81,
+   "fin": 36.01
+  },
+  {
+   "texto": "box,",
+   "inicio": 36.09,
+   "fin": 36.63
+  }
+ ],
+ [
+  {
+   "texto": "con",
+   "inicio": 37.31,
+   "fin": 37.91
+  },
+  {
+   "texto": "tu",
+   "inicio": 37.91,
+   "fin": 38.09
+  },
+  {
+   "texto": "nombre",
+   "inicio": 38.09,
+   "fin": 38.43
+  },
+  {
+   "texto": "estoy",
+   "inicio": 38.43,
+   "fin": 38.75
+  }
+ ],
+ [
+  {
+   "texto": "haciendo",
+   "inicio": 38.75,
+   "fin": 39.37
+  },
+  {
+   "texto": "racks,",
+   "inicio": 39.37,
+   "fin": 39.87
+  }
+ ],
+ [
+  {
+   "texto": "contigo",
+   "inicio": 40.01,
+   "fin": 41.59
+  },
+  {
+   "texto": "me",
+   "inicio": 41.59,
+   "fin": 41.89
+  },
+  {
+   "texto": "llamo",
+   "inicio": 41.89,
+   "fin": 42.43
+  },
+  {
+   "texto": "el",
+   "inicio": 42.43,
+   "fin": 42.71
+  },
+  {
+   "texto": "guapa.",
+   "inicio": 42.71,
+   "fin": 43.31
+  }
+ ],
+ [
+  {
+   "texto": "Te",
+   "inicio": 44.57,
+   "fin": 44.77
+  },
+  {
+   "texto": "quedas",
+   "inicio": 45.55,
+   "fin": 46.05
+  },
+  {
+   "texto": "bien",
+   "inicio": 46.05,
+   "fin": 46.31
+  },
+  {
+   "texto": "estar",
+   "inicio": 46.31,
+   "fin": 46.63
+  },
+  {
+   "texto": "conmigo",
+   "inicio": 46.63,
+   "fin": 47.27
+  }
+ ],
+ [
+  {
+   "texto": "Todo",
+   "inicio": 47.27,
+   "fin": 47.91
+  },
+  {
+   "texto": "lo",
+   "inicio": 47.91,
+   "fin": 48.15
+  },
+  {
+   "texto": "que",
+   "inicio": 48.15,
+   "fin": 48.23
+  },
+  {
+   "texto": "me",
+   "inicio": 48.23,
+   "fin": 48.51
+  },
+  {
+   "texto": "pidas,",
+   "inicio": 48.51,
+   "fin": 48.97
+  },
+  {
+   "texto": "babe",
+   "inicio": 49.17,
+   "fin": 49.41
+  }
+ ],
+ [
+  {
+   "texto": "Te",
+   "inicio": 49.41,
+   "fin": 49.89
+  },
+  {
+   "texto": "lo",
+   "inicio": 49.89,
+   "fin": 50.07
+  },
+  {
+   "texto": "consigo",
+   "inicio": 50.07,
+   "fin": 50.57
+  }
+ ],
+ [
+  {
+   "texto": "Y",
+   "inicio": 50.57,
+   "fin": 51.17
+  },
+  {
+   "texto": "pa'",
+   "inicio": 51.17,
+   "fin": 51.37
+  },
+  {
+   "texto": "que",
+   "inicio": 51.43,
+   "fin": 51.47
+  },
+  {
+   "texto": "no",
+   "inicio": 51.47,
+   "fin": 51.59
+  },
+  {
+   "texto": "pase",
+   "inicio": 51.59,
+   "fin": 51.99
+  },
+  {
+   "texto": "free,",
+   "inicio": 51.99,
+   "fin": 52.39
+  },
+  {
+   "texto": "babe",
+   "inicio": 52.55,
+   "fin": 52.85
+  }
+ ],
+ [
+  {
+   "texto": "Soy",
+   "inicio": 52.85,
+   "fin": 53.35
+  },
+  {
+   "texto": "tu",
+   "inicio": 53.35,
+   "fin": 53.63
+  },
+  {
+   "texto": "abrigo",
+   "inicio": 53.63,
+   "fin": 54.27
+  }
+ ],
+ [
+  {
+   "texto": "Te",
+   "inicio": 54.27,
+   "fin": 54.55
+  },
+  {
+   "texto": "matas",
+   "inicio": 54.55,
+   "fin": 54.99
+  },
+  {
+   "texto": "a",
+   "inicio": 54.99,
+   "fin": 55.11
+  },
+  {
+   "texto": "tu",
+   "inicio": 55.11,
+   "fin": 55.25
+  },
+  {
+   "texto": "sino",
+   "inicio": 55.25,
+   "fin": 55.47
+  },
+  {
+   "texto": "mía",
+   "inicio": 55.47,
+   "fin": 55.93
+  }
+ ],
+ [
+  {
+   "texto": "Saberte",
+   "inicio": 55.93,
+   "fin": 56.95
+  },
+  {
+   "texto": "un",
+   "inicio": 56.95,
+   "fin": 57.17
+  },
+  {
+   "texto": "bandido",
+   "inicio": 57.17,
+   "fin": 57.73
+  }
+ ],
+ [
+  {
+   "texto": "Pero",
+   "inicio": 57.73,
+   "fin": 58.93
+  },
+  {
+   "texto": "mami",
+   "inicio": 58.93,
+   "fin": 60.43
+  },
+  {
+   "texto": "Estoy",
+   "inicio": 63.48,
+   "fin": 64.1
+  },
+  {
+   "texto": "contando",
+   "inicio": 64.1,
+   "fin": 64.72
+  }
+ ],
+ [
+  {
+   "texto": "Estoy",
+   "inicio": 64.72,
+   "fin": 64.72
+  },
+  {
+   "texto": "contando",
+   "inicio": 64.72,
+   "fin": 65.14
+  },
+  {
+   "texto": "a",
+   "inicio": 65.14,
+   "fin": 65.26
+  },
+  {
+   "texto": "los",
+   "inicio": 65.26,
+   "fin": 65.42
+  },
+  {
+   "texto": "días,",
+   "inicio": 65.42,
+   "fin": 65.58
+  }
+ ],
+ [
+  {
+   "texto": "los",
+   "inicio": 65.72,
+   "fin": 65.82
+  },
+  {
+   "texto": "días",
+   "inicio": 65.82,
+   "fin": 66.0
+  },
+  {
+   "texto": "que",
+   "inicio": 66.0,
+   "fin": 66.22
+  },
+  {
+   "texto": "me",
+   "inicio": 66.22,
+   "fin": 66.46
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 66.46,
+   "fin": 66.86
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 66.9,
+   "fin": 66.9
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 66.9,
+   "fin": 67.34
+  },
+  {
+   "texto": "me",
+   "inicio": 67.34,
+   "fin": 67.48
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 67.48,
+   "fin": 67.76
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 68.04,
+   "fin": 68.04
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 68.04,
+   "fin": 68.2
+  },
+  {
+   "texto": "me",
+   "inicio": 68.2,
+   "fin": 68.2
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 68.2,
+   "fin": 68.52
+  },
+  {
+   "texto": "me",
+   "inicio": 68.52,
+   "fin": 68.52
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 68.52,
+   "fin": 68.82
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 68.82,
+   "fin": 68.82
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 68.82,
+   "fin": 68.9
+  },
+  {
+   "texto": "me",
+   "inicio": 68.9,
+   "fin": 68.9
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 68.9,
+   "fin": 68.9
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 68.9,
+   "fin": 68.9
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 68.9,
+   "fin": 70.16
+  },
+  {
+   "texto": "me",
+   "inicio": 70.58,
+   "fin": 70.58
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 70.58,
+   "fin": 70.58
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 71.12,
+   "fin": 71.12
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 71.12,
+   "fin": 71.12
+  },
+  {
+   "texto": "me",
+   "inicio": 71.12,
+   "fin": 71.12
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 71.12,
+   "fin": 71.28
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 71.76,
+   "fin": 71.9
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 71.9,
+   "fin": 75.58
+  },
+  {
+   "texto": "me",
+   "inicio": 75.7,
+   "fin": 75.7
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 75.7,
+   "fin": 76.14
+  },
+  {
+   "texto": "me",
+   "inicio": 76.14,
+   "fin": 76.14
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 76.14,
+   "fin": 76.24
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 77.26,
+   "fin": 77.7
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 77.7,
+   "fin": 79.4
+  },
+  {
+   "texto": "me",
+   "inicio": 79.46,
+   "fin": 79.46
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 79.46,
+   "fin": 79.58
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 80.32,
+   "fin": 80.32
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 80.32,
+   "fin": 80.32
+  },
+  {
+   "texto": "me",
+   "inicio": 80.32,
+   "fin": 80.32
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 80.32,
+   "fin": 80.32
+  },
+  {
+   "texto": "me",
+   "inicio": 80.32,
+   "fin": 80.32
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 80.32,
+   "fin": 80.32
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 80.34,
+   "fin": 80.34
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 80.34,
+   "fin": 80.34
+  },
+  {
+   "texto": "me",
+   "inicio": 80.46,
+   "fin": 80.54
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 80.54,
+   "fin": 80.78
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 81.36,
+   "fin": 82.1
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 82.1,
+   "fin": 83.76
+  },
+  {
+   "texto": "me",
+   "inicio": 84.02,
+   "fin": 84.02
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 84.02,
+   "fin": 84.3
+  },
+  {
+   "texto": "me",
+   "inicio": 84.38,
+   "fin": 84.38
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 84.38,
+   "fin": 84.38
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 84.38,
+   "fin": 84.38
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 84.38,
+   "fin": 84.38
+  },
+  {
+   "texto": "me",
+   "inicio": 84.68,
+   "fin": 84.68
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 84.68,
+   "fin": 85.12
+  },
+  {
+   "texto": "me",
+   "inicio": 85.2,
+   "fin": 85.44
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 85.44,
+   "fin": 86.92
+  },
+  {
+   "texto": "me",
+   "inicio": 87.62,
+   "fin": 87.62
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 87.62,
+   "fin": 87.98
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 89.5,
+   "fin": 90.08
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 90.6,
+   "fin": 90.84
+  },
+  {
+   "texto": "me",
+   "inicio": 90.84,
+   "fin": 90.84
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 90.84,
+   "fin": 91.4
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 91.4,
+   "fin": 91.4
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.4,
+   "fin": 91.4
+  },
+  {
+   "texto": "me",
+   "inicio": 91.4,
+   "fin": 91.4
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.4,
+   "fin": 91.48
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 91.52,
+   "fin": 91.52
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.52,
+   "fin": 91.52
+  },
+  {
+   "texto": "me",
+   "inicio": 91.52,
+   "fin": 91.52
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.52,
+   "fin": 91.52
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 91.84,
+   "fin": 91.84
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.84,
+   "fin": 91.84
+  },
+  {
+   "texto": "me",
+   "inicio": 91.84,
+   "fin": 91.84
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.84,
+   "fin": 91.84
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 91.84,
+   "fin": 91.84
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.84,
+   "fin": 91.84
+  },
+  {
+   "texto": "me",
+   "inicio": 91.84,
+   "fin": 91.88
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 91.88,
+   "fin": 92.06
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 92.06,
+   "fin": 92.06
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 92.06,
+   "fin": 92.54
+  },
+  {
+   "texto": "me",
+   "inicio": 92.54,
+   "fin": 92.54
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 92.54,
+   "fin": 92.6
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 92.68,
+   "fin": 92.78
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 92.78,
+   "fin": 92.86
+  },
+  {
+   "texto": "me",
+   "inicio": 92.94,
+   "fin": 93.16
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 93.16,
+   "fin": 93.28
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 93.42,
+   "fin": 93.42
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 93.42,
+   "fin": 93.42
+  },
+  {
+   "texto": "me",
+   "inicio": 93.46,
+   "fin": 93.46
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 93.46,
+   "fin": 93.46
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 94.12,
+   "fin": 94.14
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 94.14,
+   "fin": 94.52
+  },
+  {
+   "texto": "me",
+   "inicio": 94.54,
+   "fin": 94.54
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 94.54,
+   "fin": 94.54
+  },
+  {
+   "texto": "me",
+   "inicio": 94.54,
+   "fin": 94.54
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 94.54,
+   "fin": 94.54
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "me",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "me",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 95.44,
+   "fin": 95.44
+  }
+ ],
+ [
+  {
+   "texto": "me",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 95.44,
+   "fin": 95.44
+  },
+  {
+   "texto": "me",
+   "inicio": 95.54,
+   "fin": 95.54
+  },
+  {
+   "texto": "quedan,",
+   "inicio": 95.54,
+   "fin": 95.54
+  },
+  {
+   "texto": "me",
+   "inicio": 95.54,
+   "fin": 95.54
+  }
+ ],
+ [
+  {
+   "texto": "Oh,",
+   "inicio": 95.54,
+   "fin": 96.0
+  },
+  {
+   "texto": "oh,",
+   "inicio": 96.18,
+   "fin": 96.18
+  },
+  {
+   "texto": "oh,",
+   "inicio": 96.4,
+   "fin": 96.4
+  },
+  {
+   "texto": "oh,",
+   "inicio": 96.8,
+   "fin": 96.8
+  },
+  {
+   "texto": "oh,",
+   "inicio": 96.84,
+   "fin": 96.86
+  },
+  {
+   "texto": "oh,",
+   "inicio": 96.96,
+   "fin": 96.96
+  },
+  {
+   "texto": "oh,",
+   "inicio": 97.08,
+   "fin": 97.08
+  },
+  {
+   "texto": "oh,",
+   "inicio": 97.16,
+   "fin": 97.42
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 97.42,
+   "fin": 97.84
+  },
+  {
+   "texto": "oh,",
+   "inicio": 97.84,
+   "fin": 98.3
+  },
+  {
+   "texto": "oh,",
+   "inicio": 98.3,
+   "fin": 98.3
+  },
+  {
+   "texto": "oh,",
+   "inicio": 98.38,
+   "fin": 98.38
+  },
+  {
+   "texto": "oh,",
+   "inicio": 98.38,
+   "fin": 98.38
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 98.42,
+   "fin": 98.98
+  },
+  {
+   "texto": "oh,",
+   "inicio": 98.98,
+   "fin": 99.0
+  },
+  {
+   "texto": "oh,",
+   "inicio": 99.0,
+   "fin": 99.0
+  },
+  {
+   "texto": "oh,",
+   "inicio": 99.0,
+   "fin": 99.68
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 100.94,
+   "fin": 100.94
+  },
+  {
+   "texto": "oh,",
+   "inicio": 101.08,
+   "fin": 101.08
+  },
+  {
+   "texto": "oh,",
+   "inicio": 101.1,
+   "fin": 102.12
+  },
+  {
+   "texto": "oh,",
+   "inicio": 102.18,
+   "fin": 102.38
+  },
+  {
+   "texto": "oh,",
+   "inicio": 102.54,
+   "fin": 102.54
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 102.54,
+   "fin": 102.54
+  },
+  {
+   "texto": "oh,",
+   "inicio": 102.54,
+   "fin": 102.54
+  },
+  {
+   "texto": "oh,",
+   "inicio": 102.74,
+   "fin": 102.74
+  },
+  {
+   "texto": "oh,",
+   "inicio": 102.74,
+   "fin": 102.74
+  },
+  {
+   "texto": "oh,",
+   "inicio": 102.74,
+   "fin": 102.74
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 102.74,
+   "fin": 103.1
+  },
+  {
+   "texto": "oh,",
+   "inicio": 103.1,
+   "fin": 103.1
+  },
+  {
+   "texto": "oh,",
+   "inicio": 103.4,
+   "fin": 103.4
+  },
+  {
+   "texto": "oh,",
+   "inicio": 103.4,
+   "fin": 103.4
+  },
+  {
+   "texto": "oh,",
+   "inicio": 103.4,
+   "fin": 103.4
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 103.78,
+   "fin": 104.6
+  },
+  {
+   "texto": "oh,",
+   "inicio": 104.76,
+   "fin": 105.48
+  },
+  {
+   "texto": "oh,",
+   "inicio": 105.48,
+   "fin": 105.48
+  },
+  {
+   "texto": "oh,",
+   "inicio": 105.48,
+   "fin": 105.72
+  },
+  {
+   "texto": "oh,",
+   "inicio": 105.72,
+   "fin": 106.48
+  },
+  {
+   "texto": "oh,",
+   "inicio": 107.58,
+   "fin": 107.8
+  },
+  {
+   "texto": "oh,",
+   "inicio": 107.8,
+   "fin": 111.3
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 112.63,
+   "fin": 113.07
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.41,
+   "fin": 113.43
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.43,
+   "fin": 113.43
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.43,
+   "fin": 113.43
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.43,
+   "fin": 113.43
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 113.43,
+   "fin": 113.43
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.43,
+   "fin": 113.51
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.51,
+   "fin": 113.51
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.51,
+   "fin": 113.51
+  },
+  {
+   "texto": "oh,",
+   "inicio": 113.51,
+   "fin": 113.69
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.21,
+   "fin": 114.21
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.33,
+   "fin": 114.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 114.75,
+   "fin": 114.75
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 115.13,
+   "fin": 115.13
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.13,
+   "fin": 115.13
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.13,
+   "fin": 115.13
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.13,
+   "fin": 115.13
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.47,
+   "fin": 115.47
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.47,
+   "fin": 115.47
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 115.73,
+   "fin": 115.73
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.73,
+   "fin": 115.73
+  },
+  {
+   "texto": "oh,",
+   "inicio": 115.73,
+   "fin": 115.73
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.15,
+   "fin": 116.15
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 116.27,
+   "fin": 116.27
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.27,
+   "fin": 116.27
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.27,
+   "fin": 116.27
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.27,
+   "fin": 116.27
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.27,
+   "fin": 116.27
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.33,
+   "fin": 116.33
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 116.83,
+   "fin": 116.83
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.83,
+   "fin": 116.83
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.83,
+   "fin": 116.83
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.83,
+   "fin": 116.83
+  },
+  {
+   "texto": "oh,",
+   "inicio": 116.83,
+   "fin": 116.83
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.09,
+   "fin": 117.09
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.09,
+   "fin": 117.09
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.09,
+   "fin": 117.09
+  }
+ ],
+ [
+  {
+   "texto": "oh,",
+   "inicio": 117.09,
+   "fin": 117.09
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.09,
+   "fin": 117.09
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.09,
+   "fin": 117.09
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.33,
+   "fin": 117.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.33,
+   "fin": 117.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.33,
+   "fin": 117.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.33,
+   "fin": 117.33
+  },
+  {
+   "texto": "oh,",
+   "inicio": 117.63,
+   "fin": 117.63
+  },
+  {
+   "texto": "oh",
+   "inicio": 117.63,
+   "fin": 117.63
+  }
+ ]
+]

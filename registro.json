@@ -1,199 +1,5 @@
 [
  {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-argentina-recesion-economica-milei» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-09-argentina-recesion-economica-milei"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-09-cuadro-olvidado-almacen-viena-bernini» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-09-cuadro-olvidado-almacen-viena-bernini"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1206-13-largo-el-mundo-en-4-horas-6-diciembre-2026"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-largo-israel-mata-jefe-militar-hamas-gaza» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1206-13-largo-israel-mata-jefe-militar-hamas-gaza"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-israel-mata-jefe-militar-hamas-gaza» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-13-israel-mata-jefe-militar-hamas-gaza"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-claves-muerte-jefe-militar-hamas-gaza» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-13-claves-muerte-jefe-militar-hamas-gaza"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-tragedia-en-canarias-migrantes-desaparecidos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-13-tragedia-en-canarias-migrantes-desaparecidos"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-cumbre-nobel-papa-inteligencia-artificial-militar» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-13-cumbre-nobel-papa-inteligencia-artificial-militar"
- },
- {
-  "t": "2026-12-06T20:44:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-13-identifican-56-genes-depresion-adolescente» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-13-identifican-56-genes-depresion-adolescente"
- },
- {
-  "t": "2026-12-07T00:44:02+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (EE. UU. derriba por error su propio caza, Las claves tras el derribo por fuego ami, Un dron ataca un conocido rascacielos en, China intercepta un misil desde el espac, Alerta naranja en Málaga por fuertes llu)"
- },
- {
-  "t": "2026-12-07T00:44:06+00:00",
-  "tipo": "programado",
-  "texto": "«Última hora: Ataque en Gaza y ultimátum político en Israel 🔴» subido y programado para el 07/12/2026 a las 01:56",
-  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre",
-  "cuando": "2026-12-07T01:56:02.211435+01:00",
-  "url": "https://youtu.be/jDd4QYDxb3E"
- },
- {
-  "t": "2026-12-07T00:44:08+00:00",
-  "tipo": "programado",
-  "texto": "«Reanudan la búsqueda del vuelo MH370 tras doce años ✈️ #Shorts» subido y programado para el 07/12/2026 a las 01:56",
-  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370",
-  "cuando": "2026-12-07T01:56:02.211435+01:00",
-  "url": "https://youtu.be/yf81hfZ2k-A"
- },
- {
-  "t": "2026-12-07T00:44:10+00:00",
-  "tipo": "programado",
-  "texto": "«China presenta robots soldado y exoesqueletos militares 🤖 #Shorts» subido y programado para el 07/12/2026 a las 01:56",
-  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto",
-  "cuando": "2026-12-07T01:56:02.211435+01:00",
-  "url": "https://youtu.be/56VXFU33FlY"
- },
- {
-  "t": "2026-12-07T00:44:13+00:00",
-  "tipo": "programado",
-  "texto": "«Israel: Eisenkot busca formar gobierno contra reloj 🇮🇱 #Shorts» subido y programado para el 07/12/2026 a las 01:56",
-  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno",
-  "cuando": "2026-12-07T01:56:02.211435+01:00",
-  "url": "https://youtu.be/gL7YxqZPVeg"
- },
- {
-  "t": "2026-12-07T00:44:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre"
- },
- {
-  "t": "2026-12-07T00:44:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370"
- },
- {
-  "t": "2026-12-07T00:44:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto"
- },
- {
-  "t": "2026-12-07T00:44:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno"
- },
- {
-  "t": "2026-12-07T00:44:28+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-07T08:57:20+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Los cascos azules se retiran del sur de , ¿Qué implica la marcha de la ONU en Líba, La ultraderecha acaricia el poder en Ale, La ONU, bloqueada sin nuevo Secretario G, China presume de su nuevo arsenal milita)"
- },
- {
-  "t": "2026-12-07T08:57:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre",
-  "url": "https://youtu.be/jDd4QYDxb3E"
- },
- {
-  "t": "2026-12-07T08:57:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370",
-  "url": "https://youtu.be/yf81hfZ2k-A"
- },
- {
-  "t": "2026-12-07T08:57:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto",
-  "url": "https://youtu.be/56VXFU33FlY"
- },
- {
-  "t": "2026-12-07T08:57:23+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno",
-  "url": "https://youtu.be/gL7YxqZPVeg"
- },
- {
-  "t": "2026-12-07T08:57:24+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1206-17-largo-noticias-ultimas-cuatro-horas-06-diciembre"
- },
- {
-  "t": "2026-12-07T08:57:24+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-17-reanudan-busqueda-vuelo-mh370» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-17-reanudan-busqueda-vuelo-mh370"
- },
- {
-  "t": "2026-12-07T08:57:24+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-17-china-presenta-soldados-robot-y-exoesqueleto» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-17-china-presenta-soldados-robot-y-exoesqueleto"
- },
- {
-  "t": "2026-12-07T08:57:24+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1206-17-israel-eisenkot-horas-clave-formar-gobierno» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1206-17-israel-eisenkot-horas-clave-formar-gobierno"
- },
- {
-  "t": "2026-12-07T12:22:26+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Zelenski advierte de que Rusia quiere de, Roberta Metsola busca un histórico terce, Bruselas facilitará las fusiones para cr, Wall Street inicia la negociación de acc)"
- },
- {
-  "t": "2026-12-07T16:12:06+00:00",
-  "tipo": "programado",
-  "texto": "«Retirada en Líbano, giros políticos y examen en el BCE 🌍» subido y programado para el 07/12/2026 a las 17:24",
-  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho",
-  "cuando": "2026-12-07T17:24:02.830828+01:00",
-  "url": "https://youtu.be/W0dl9MPenPw"
- },
- {
   "t": "2026-12-07T16:12:09+00:00",
   "tipo": "programado",
   "texto": "«Líbano despide a cascos azules y tensión política en Alemania 🌍» subido y programado para el 07/12/2026 a las 17:24",
@@ -3555,5 +3361,150 @@
   "tipo": "borrado",
   "texto": "MP4 de «1213-01-lluvia-de-estrellas-geminidas-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1213-01-lluvia-de-estrellas-geminidas-2026"
+ },
+ {
+  "t": "2026-12-13T16:43:55+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Israel enviará de nuevo a su embajadora , Varios petroleros arden en el estrecho d, El fenómeno del 'Milei francés' sacude l, Detectan el primer caso de difteria en 4)"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1213-05-largo-noticias-mundo-4-horas-13-diciembre-2026",
+  "url": "https://youtu.be/-R5FqNqTD7A"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
+  "url": "https://youtu.be/Adx3HbI42gw"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20",
+  "url": "https://youtu.be/aDNNuh_gd8U"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano",
+  "url": "https://youtu.be/Ik9nKh7_a8E"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1213-09-largo-tragedia-serbia-vuelco-israel-noticias-cuatro",
+  "url": "https://youtu.be/47128faKhpE"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
+  "url": "https://youtu.be/xOcRmdRLg9o"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales",
+  "url": "https://youtu.be/jk5FDXxPd4s"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot",
+  "url": "https://youtu.be/DQKyQYRNbwU"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "alerta",
+  "texto": "«Japón despliega misiles y Corea del Norte fija objetivos 🚀» está despegando: +334 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
+  "url": "https://youtu.be/Adx3HbI42gw"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "alerta",
+  "texto": "«JD Vance proclama el fin del globalismo ante grandes CEOs 🌐» está despegando: +60 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20",
+  "url": "https://youtu.be/aDNNuh_gd8U"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "alerta",
+  "texto": "«Giro en el Vaticano: el papa León XIV pide renovar la Iglesia 🇻🇦» está despegando: +296 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano",
+  "url": "https://youtu.be/Ik9nKh7_a8E"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "alerta",
+  "texto": "«Filtran pasaportes de líderes mundiales y famosos 💻» está despegando: +25 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales",
+  "url": "https://youtu.be/jk5FDXxPd4s"
+ },
+ {
+  "t": "2026-12-13T16:44:00+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en Israel: protestas contra el nuevo gobierno 🇮🇱» está despegando: +169 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot",
+  "url": "https://youtu.be/DQKyQYRNbwU"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-05-largo-noticias-mundo-4-horas-13-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1213-05-largo-noticias-mundo-4-horas-13-diciembre-2026"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-05-japon-despliega-misiles-corea-del-norte-amenaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-05-vance-proclama-el-fin-del-globalismo-en-g20» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-05-papa-leon-xiv-exige-renovacion-vaticano» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-09-largo-tragedia-serbia-vuelco-israel-noticias-cuatro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1213-09-largo-tragedia-serbia-vuelco-israel-noticias-cuatro"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-09-haiti-evacuan-miles-combates-pandillas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-09-ciberataque-filtra-pasaportes-lideres-mundiales» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales"
+ },
+ {
+  "t": "2026-12-13T16:44:01+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-09-israel-protestas-disturbios-gobierno-eisenkot» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot"
  }
 ]

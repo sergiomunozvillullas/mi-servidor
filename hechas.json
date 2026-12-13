@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-05T20:12+00:00",
-  "titulo": "El jefe del MI6 alerta de riesgos catastróficos por la IA ⚠️",
-  "slug": "1205-21-mi6-alerta-riesgos-ia-ciberataques"
- },
- {
-  "t": "2026-12-05T20:15+00:00",
-  "titulo": "EE. UU. ejecuta por fusilamiento al autor de la matanza de Fort Hood ⚖️",
-  "slug": "1205-21-eeuu-fusila-nidal-hasan-fort-hood"
- },
- {
-  "t": "2026-12-05T20:18+00:00",
-  "titulo": "Mangione pide 25 años de cárcel: «No soy un héroe» ⚖️",
-  "slug": "1205-21-luigi-mangione-pide-limitar-condena"
- },
- {
-  "t": "2026-12-05T20:20+00:00",
-  "titulo": "Gambia vota a su presidente con canicas y campanas 🗳️",
-  "slug": "1205-21-gambia-elecciones-presidenciales-canicas"
- },
- {
-  "t": "2026-12-05T20:34+00:00",
-  "titulo": "Ejecución histórica en EE.UU. y alerta por IA: noticias clave 🚨",
-  "slug": "1205-21-largo-resumen-noticias-internacionales-05-diciembre"
- },
- {
   "t": "2026-12-06T00:12+00:00",
   "titulo": "Explosión en un centro nuclear de Rusia: cinco muertos ☢️",
   "slug": "1206-01-explosion-centro-nuclear-rusia-sarov"
@@ -998,5 +973,30 @@
   "t": "2026-12-13T16:57+00:00",
   "titulo": "Tregua en Ucrania, tragedia en Serbia y vuelco en Israel 🌍",
   "slug": "1213-17-resumen-resumen-semana-13-diciembre-2026"
+ },
+ {
+  "t": "2026-12-13T20:21+00:00",
+  "titulo": "Israel: Lapid llama «terroristas» a colonos violentos 🇮🇱",
+  "slug": "1213-21-israel-lapid-colonos-terroristas"
+ },
+ {
+  "t": "2026-12-13T20:30+00:00",
+  "titulo": "El papa León XIV nombra a siete nuevos cardenales 🇻🇦",
+  "slug": "1213-21-papa-leon-xiv-siete-nuevos-cardenales"
+ },
+ {
+  "t": "2026-12-13T20:39+00:00",
+  "titulo": "Abascal y Meloni exhiben sintonía en Roma 🇪🇸🇮🇹",
+  "slug": "1213-21-abascal-meloni-roma-atreju-alianza"
+ },
+ {
+  "t": "2026-12-13T20:48+00:00",
+  "titulo": "Dos profesores detenidos en un acto de Ayuso en Madrid 🚨",
+  "slug": "1213-21-detenidos-profesores-acto-ayuso-madrid"
+ },
+ {
+  "t": "2026-12-13T20:57+00:00",
+  "titulo": "Giro en Francia, tensión en Israel y explosión en Serbia 🔴",
+  "slug": "1213-21-largo-el-mundo-en-4-horas-13-diciembre-2026"
  }
 ]

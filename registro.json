@@ -1,168 +1,5 @@
 [
  {
-  "t": "2026-12-07T16:12:09+00:00",
-  "tipo": "programado",
-  "texto": "«Líbano despide a cascos azules y tensión política en Alemania 🌍» subido y programado para el 07/12/2026 a las 17:24",
-  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
-  "cuando": "2026-12-07T17:24:02.830828+01:00",
-  "url": "https://youtu.be/dys_1PZWkmk"
- },
- {
-  "t": "2026-12-07T16:12:12+00:00",
-  "tipo": "programado",
-  "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧 #Shorts» subido y programado para el 07/12/2026 a las 17:24",
-  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
-  "cuando": "2026-12-07T17:24:02.830828+01:00",
-  "url": "https://youtu.be/87OkmoHkHG8"
- },
- {
-  "t": "2026-12-07T16:12:15+00:00",
-  "tipo": "programado",
-  "texto": "«¿Qué implica la marcha de la ONU en Líbano? 🌐 #Shorts» subido y programado para el 07/12/2026 a las 17:24",
-  "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
-  "cuando": "2026-12-07T17:24:02.830828+01:00",
-  "url": "https://youtu.be/oSUU1kHn2eI"
- },
- {
-  "t": "2026-12-07T16:12:18+00:00",
-  "tipo": "programado",
-  "texto": "«La ultraderecha acaricia el poder en Alemania 🇩🇪 #Shorts» subido y programado para el 07/12/2026 a las 17:24",
-  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
-  "cuando": "2026-12-07T17:24:02.830828+01:00",
-  "url": "https://youtu.be/Fh9jjN1RtEE"
- },
- {
-  "t": "2026-12-07T16:12:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho"
- },
- {
-  "t": "2026-12-07T16:12:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd"
- },
- {
-  "t": "2026-12-07T16:12:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano"
- },
- {
-  "t": "2026-12-07T16:12:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-09-claves-retirada-unifil-libano"
- },
- {
-  "t": "2026-12-07T16:12:25+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia"
- },
- {
-  "t": "2026-12-07T20:41:24+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Trump amenaza con retirar tropas de Euro, ¿Qué implicaría el repliegue militar de , Abofetean al multimillonario Vincent Bol, Se cancelan las conversaciones para fusi, La UE prohibirá dos peligrosos opiáceos )"
- },
- {
-  "t": "2026-12-07T20:41:27+00:00",
-  "tipo": "programado",
-  "texto": "«Búsqueda del MH370, Zelenski advierte al Reino Unido y cae Miñanco 🚨» subido y programado para el 07/12/2026 a las 21:53",
-  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026",
-  "cuando": "2026-12-07T21:53:24.394853+01:00",
-  "url": "https://youtu.be/AFplUmnb44E"
- },
- {
-  "t": "2026-12-07T20:41:29+00:00",
-  "tipo": "programado",
-  "texto": "«Roberta Metsola busca un histórico tercer mandato en la Eurocámara 🇪🇺 #Shorts» subido y programado para el 07/12/2026 a las 21:53",
-  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
-  "cuando": "2026-12-07T21:53:24.394853+01:00",
-  "url": "https://youtu.be/Fa7vG-LlZwo"
- },
- {
-  "t": "2026-12-07T20:41:32+00:00",
-  "tipo": "programado",
-  "texto": "«Bruselas facilitará las fusiones para crear gigantes empresariales 🇪🇺 #Shorts» subido y programado para el 07/12/2026 a las 21:53",
-  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales",
-  "cuando": "2026-12-07T21:53:24.394853+01:00",
-  "url": "https://youtu.be/XDXxnO5LRtM"
- },
- {
-  "t": "2026-12-07T20:41:34+00:00",
-  "tipo": "programado",
-  "texto": "«Wall Street inicia la negociación de acciones durante 23 horas al día #Shorts» subido y programado para el 07/12/2026 a las 21:53",
-  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia",
-  "cuando": "2026-12-07T21:53:24.394853+01:00",
-  "url": "https://youtu.be/9zFWU4tBm5A"
- },
- {
-  "t": "2026-12-07T20:41:36+00:00",
-  "tipo": "programado",
-  "texto": "«Trump amenaza con retirar tropas y cae la fusión Tesla-SpaceX 🚨» subido y programado para el 07/12/2026 a las 22:06",
-  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
-  "cuando": "2026-12-07T22:06:00+01:00",
-  "url": "https://youtu.be/fNGyHKTu02M"
- },
- {
-  "t": "2026-12-07T20:41:39+00:00",
-  "tipo": "programado",
-  "texto": "«Trump amenaza con retirar tropas de Europa y cortar ayuda a Ucrania ⚠️» subido y programado para el 07/12/2026 a las 22:26",
-  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
-  "cuando": "2026-12-07T22:26:00+01:00",
-  "url": "https://youtu.be/SHTLaVIVY6o"
- },
- {
-  "t": "2026-12-07T20:41:42+00:00",
-  "tipo": "programado",
-  "texto": "«Trump amenaza con retirar tropas de Europa y la OTAN 🇺🇸 #Shorts» subido y programado para el 07/12/2026 a las 21:56",
-  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
-  "cuando": "2026-12-07T21:56:00+01:00",
-  "url": "https://youtu.be/n_s30Py4pkU"
- },
- {
-  "t": "2026-12-07T20:41:44+00:00",
-  "tipo": "programado",
-  "texto": "«¿Qué implicaría el repliegue militar de EE. UU.? 🌍 #Shorts» subido y programado para el 07/12/2026 a las 22:16",
-  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
-  "cuando": "2026-12-07T22:16:00+01:00",
-  "url": "https://youtu.be/IOdClepiTYc"
- },
- {
-  "t": "2026-12-07T20:41:47+00:00",
-  "tipo": "programado",
-  "texto": "«Abofetean al multimillonario Vincent Bolloré 🇫🇷 #Shorts» subido y programado para el 07/12/2026 a las 22:36",
-  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
-  "cuando": "2026-12-07T22:36:00+01:00",
-  "url": "https://youtu.be/EzSEdVMdbos"
- },
- {
-  "t": "2026-12-07T20:41:49+00:00",
-  "tipo": "programado",
-  "texto": "«Se cancelan las conversaciones para fusionar Tesla y SpaceX 🚗 #Shorts» subido y programado para el 07/12/2026 a las 22:56",
-  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
-  "cuando": "2026-12-07T22:56:00+01:00",
-  "url": "https://youtu.be/hJzxGk5l0qI"
- },
- {
-  "t": "2026-12-07T20:41:52+00:00",
-  "tipo": "programado",
-  "texto": "«La UE prohibirá dos peligrosos opiáceos sintéticos 🇪🇺 #Shorts» subido y programado para el 07/12/2026 a las 23:16",
-  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
-  "cuando": "2026-12-07T23:16:00+01:00",
-  "url": "https://youtu.be/eEK9-s86s_Y"
- },
- {
-  "t": "2026-12-07T20:41:55+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho",
-  "url": "https://youtu.be/W0dl9MPenPw"
- },
- {
   "t": "2026-12-07T20:41:55+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3506,5 +3343,123 @@
   "tipo": "borrado",
   "texto": "MP4 de «1213-09-israel-protestas-disturbios-gobierno-eisenkot» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot"
+ },
+ {
+  "t": "2026-12-13T20:57:12+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Israel: Lapid llama «terroristas» a colo, El papa León XIV nombra a siete nuevos c, Abascal y Meloni exhiben sintonía en Rom, Dos profesores detenidos en un acto de A)"
+ },
+ {
+  "t": "2026-12-13T20:57:17+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión en Israel, misil nuclear ruso y tragedia en Sídney 🔴» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/Pp1UPIqezY0"
+ },
+ {
+  "t": "2026-12-13T20:57:19+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia pone en servicio su temido misil nuclear Sarmat 🚀 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/8EBPxeKsLW4"
+ },
+ {
+  "t": "2026-12-13T20:57:21+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Sídney: dos muertos en un festival de música 🚨 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/9xcbaKnHrxw"
+ },
+ {
+  "t": "2026-12-13T20:57:24+00:00",
+  "tipo": "programado",
+  "texto": "«Feijóo pide a Sánchez iniciar el traspaso de poderes 🇪🇸 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/ahGdKV1uV90"
+ },
+ {
+  "t": "2026-12-13T20:57:26+00:00",
+  "tipo": "programado",
+  "texto": "«Miles de personas toman Roma contra Giorgia Meloni 🇮🇹 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/UHV72DD2yyU"
+ },
+ {
+  "t": "2026-12-13T20:57:30+00:00",
+  "tipo": "programado",
+  "texto": "«Israel reabre embajadas y explosión masiva en Serbia 🌍» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/tjVp8iyDv9A"
+ },
+ {
+  "t": "2026-12-13T20:57:33+00:00",
+  "tipo": "programado",
+  "texto": "«Israel enviará de nuevo a su embajadora a España 🇮🇱 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
+  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana",
+  "cuando": "2026-12-13T22:09:13.177094+01:00",
+  "url": "https://youtu.be/9OdHyO0L_H0"
+ },
+ {
+  "t": "2026-12-13T20:57:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026"
+ },
+ {
+  "t": "2026-12-13T20:57:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo"
+ },
+ {
+  "t": "2026-12-13T20:57:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis"
+ },
+ {
+  "t": "2026-12-13T20:57:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez"
+ },
+ {
+  "t": "2026-12-13T20:57:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni"
+ },
+ {
+  "t": "2026-12-13T20:57:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial"
+ },
+ {
+  "t": "2026-12-13T20:57:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana"
+ },
+ {
+  "t": "2026-12-13T20:57:42+00:00",
+  "tipo": "alerta",
+  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇» está despegando: +91 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
+  "url": "https://youtu.be/2nCBg8Ft6pQ"
+ },
+ {
+  "t": "2026-12-13T20:57:42+00:00",
+  "tipo": "alerta",
+  "texto": "«Haití evacua a miles de personas en plena batalla 🇭🇹» está despegando: +45 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
+  "url": "https://youtu.be/xOcRmdRLg9o"
  }
 ]

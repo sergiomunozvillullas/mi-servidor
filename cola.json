@@ -402,6 +402,26 @@
    "ruta": "largos/cn-vuelo-5390-british-airways",
    "fecha": "2026-12-13",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-1420-american-airlines",
+   "fecha": "2026-12-13",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-sistema-global-navegacion-satelite",
+   "fecha": "2026-12-13",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-misterio-vuelo-427-usair",
+   "fecha": "2026-12-13",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-593-aeroflot-accidente",
+   "fecha": "2026-12-13",
+   "hora": "20:30"
   }
  ]
 }

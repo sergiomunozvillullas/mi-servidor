@@ -2264,5 +2264,114 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-misterio-vuelo-990-egyptair» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-misterio-vuelo-990-egyptair"
+ },
+ {
+  "t": "2026-12-13T15:10:00+00:00",
+  "tipo": "programado",
+  "texto": "«Atrapados en la tormenta: Vuelo 1420 ⚡ #Shorts» subido y programado para el 13/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-1420-american-airlines",
+  "cuando": "2026-12-13T19:30:00+01:00",
+  "url": "https://youtu.be/UQmxTkGEdXg"
+ },
+ {
+  "t": "2026-12-13T15:10:02+00:00",
+  "tipo": "programado",
+  "texto": "«¡Así funciona la navegación por satélite! 🛰️ #Shorts» subido y programado para el 13/12/2026 a las 21:00",
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite",
+  "cuando": "2026-12-13T21:00:00+01:00",
+  "url": "https://youtu.be/QA_ca-ylr9c"
+ },
+ {
+  "t": "2026-12-13T15:10:04+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que giró al revés: Vuelo 427 de USAir ✈️ #Shorts» subido y programado para el 13/12/2026 a las 22:30",
+  "ruta": "shorts/cn-misterio-vuelo-427-usair",
+  "cuando": "2026-12-13T22:30:00+01:00",
+  "url": "https://youtu.be/4Ruy2P45rBs"
+ },
+ {
+  "t": "2026-12-13T15:10:06+00:00",
+  "tipo": "programado",
+  "texto": "«La Imprudencia que Derribó al Vuelo 593 ✈️» subido y programado para el 13/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-593-aeroflot-accidente",
+  "cuando": "2026-12-13T20:30:00+01:00",
+  "url": "https://youtu.be/4Cd9_Hjd4UI"
+ },
+ {
+  "t": "2026-12-13T15:10:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-006-china-airlines",
+  "url": "https://youtu.be/I2_g3YVverI"
+ },
+ {
+  "t": "2026-12-13T15:10:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-origen-caja-negra-vuelo",
+  "url": "https://youtu.be/QJVKCKqnZYs"
+ },
+ {
+  "t": "2026-12-13T15:10:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-5390-british-airways",
+  "url": "https://youtu.be/WjWXcmtI-po"
+ },
+ {
+  "t": "2026-12-13T15:10:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-1420-american-airlines"
+ },
+ {
+  "t": "2026-12-13T15:10:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite"
+ },
+ {
+  "t": "2026-12-13T15:10:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-misterio-vuelo-427-usair"
+ },
+ {
+  "t": "2026-12-13T15:10:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligro oculto en el ala del Spitfire ✈️» está despegando: +25 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
+  "url": "https://youtu.be/Z4gtiQPk9OI"
+ },
+ {
+  "t": "2026-12-13T15:10:10+00:00",
+  "tipo": "alerta",
+  "texto": "«¡Un 747 cayó 9.000 metros fuera de control! ✈️» está despegando: +260 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-006-china-airlines",
+  "url": "https://youtu.be/I2_g3YVverI"
+ },
+ {
+  "t": "2026-12-13T15:10:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-006-china-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-006-china-airlines"
+ },
+ {
+  "t": "2026-12-13T15:10:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-origen-caja-negra-vuelo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-origen-caja-negra-vuelo"
+ },
+ {
+  "t": "2026-12-13T15:10:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-255-northwest-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines"
+ },
+ {
+  "t": "2026-12-13T15:10:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-5390-british-airways» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-5390-british-airways"
  }
 ]

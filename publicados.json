@@ -752,7 +752,8 @@
   "subido": "2026-12-13T07:58:09+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T15:09:57+00:00"
  },
  {
   "ruta": "shorts/cn-origen-caja-negra-vuelo",
@@ -763,7 +764,8 @@
   "subido": "2026-12-13T07:58:09+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T15:09:57+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-255-northwest-airlines",
@@ -774,7 +776,8 @@
   "subido": "2026-12-13T07:58:09+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-13T15:09:57+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-5390-british-airways",
@@ -783,6 +786,51 @@
   "url": "https://youtu.be/WjWXcmtI-po",
   "publicar_local": "2026-12-13T14:00:00+01:00",
   "subido": "2026-12-13T07:58:09+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-13T15:09:57+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-1420-american-airlines",
+  "franja": "fijo",
+  "youtube": "UQmxTkGEdXg",
+  "url": "https://youtu.be/UQmxTkGEdXg",
+  "publicar_local": "2026-12-13T19:30:00+01:00",
+  "subido": "2026-12-13T15:09:57+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite",
+  "franja": "fijo",
+  "youtube": "QA_ca-ylr9c",
+  "url": "https://youtu.be/QA_ca-ylr9c",
+  "publicar_local": "2026-12-13T21:00:00+01:00",
+  "subido": "2026-12-13T15:09:57+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-misterio-vuelo-427-usair",
+  "franja": "fijo",
+  "youtube": "4Ruy2P45rBs",
+  "url": "https://youtu.be/4Ruy2P45rBs",
+  "publicar_local": "2026-12-13T22:30:00+01:00",
+  "subido": "2026-12-13T15:09:57+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-593-aeroflot-accidente",
+  "franja": "fijo",
+  "youtube": "4Cd9_Hjd4UI",
+  "url": "https://youtu.be/4Cd9_Hjd4UI",
+  "publicar_local": "2026-12-13T20:30:00+01:00",
+  "subido": "2026-12-13T15:09:57+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

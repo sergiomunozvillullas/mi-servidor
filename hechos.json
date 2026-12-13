@@ -558,5 +558,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-5390-british-airways",
   "titulo": "Succionado fuera del avión a 5000 metros: Vuelo 5390 😱"
+ },
+ {
+  "t": "2026-12-13T14:33+00:00",
+  "tema": "Vuelo 1420 de American Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-1420-american-airlines",
+  "titulo": "Atrapados en la tormenta: Vuelo 1420 ⚡"
+ },
+ {
+  "t": "2026-12-13T14:45+00:00",
+  "tema": "Sistema anticolisión de tráfico aéreo",
+  "formato": "vertical",
+  "slug": "cn-sistema-global-navegacion-satelite",
+  "titulo": "¡Así funciona la navegación por satélite! 🛰️"
+ },
+ {
+  "t": "2026-12-13T14:59+00:00",
+  "tema": "Vuelo 427 de USAir",
+  "formato": "vertical",
+  "slug": "cn-misterio-vuelo-427-usair",
+  "titulo": "El avión que giró al revés: Vuelo 427 de USAir ✈️"
+ },
+ {
+  "t": "2026-12-13T15:09+00:00",
+  "tema": "Vuelo 593 de Aeroflot",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-593-aeroflot-accidente",
+  "titulo": "La Imprudencia que Derribó al Vuelo 593 ✈️"
  }
 ]

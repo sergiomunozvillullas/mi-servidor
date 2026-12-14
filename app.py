@@ -14,6 +14,7 @@ import proxy
 import terminal
 import videoclip_web
 import youtube_web
+import promocion_web
 
 app = Flask(__name__, static_folder=None)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
@@ -23,6 +24,7 @@ app.config.update(SESSION_COOKIE_NAME="mi_servidor_sesion", SESSION_COOKIE_HTTPO
 terminal.init_app(app)
 app.register_blueprint(videoclip_web.bp)
 app.register_blueprint(youtube_web.bp)
+app.register_blueprint(promocion_web.bp)
 almacen.arrancar()
 despertador.arrancar()
 programador.arrancar()
@@ -208,7 +210,10 @@ def panel():
     yt = ("<tr><td class=ico>📺</td><td><b>YouTube automático</b><br>"
           "<span class=muted>🔒 3 canales: Universo Curioso ES (20 al día), El Mundo en 4 Horas (noticias cada 4 h) y Caja Negra (aviación, 8 al día)</span></td>"
           f"<td><div class=acciones-app><a class=btn href='/youtube'>Abrir</a>{copiar(base + '/youtube')}</div></td></tr>")
-    filas = videoclips + yt + "".join(fila(a) for a in proxy.apps())
+    promo = ("<tr><td class=ico>📣</td><td><b>Promocionar canción</b><br>"
+             "<span class=muted>🔒 Pega el enlace de tu canción, EP o disco y te da dónde promocionarla gratis</span></td>"
+             f"<td><div class=acciones-app><a class=btn href='/promocion'>Abrir</a>{copiar(base + '/promocion')}</div></td></tr>")
+    filas = videoclips + yt + promo + "".join(fila(a) for a in proxy.apps())
     principal = proxy.puerto_principal()
     e = almacen.leer_estado()
     estado_guardado = (f"<span class=ok>Activo</span> · cada {almacen.MINUTOS} min y al apagarse"

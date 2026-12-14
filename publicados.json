@@ -3560,7 +3560,8 @@
   "subido": "2026-12-14T08:58:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T16:23:34+00:00"
  },
  {
   "ruta": "largos/1214-09-largo-terremoto-china-gansu-dingxi",
@@ -3571,7 +3572,8 @@
   "subido": "2026-12-14T08:58:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T16:23:34+00:00"
  },
  {
   "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china",
@@ -3582,7 +3584,8 @@
   "subido": "2026-12-14T08:58:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T16:23:34+00:00"
  },
  {
   "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china",
@@ -3593,7 +3596,8 @@
   "subido": "2026-12-14T08:58:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T16:23:34+00:00"
  },
  {
   "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook",
@@ -3602,6 +3606,29 @@
   "url": "https://youtu.be/nGSpiPce4fE",
   "publicar_local": "2026-12-14T10:53:00+01:00",
   "subido": "2026-12-14T08:58:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-14T16:23:34+00:00"
+ },
+ {
+  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping",
+  "franja": "fijo",
+  "youtube": "1VatA7IDHGY",
+  "url": "https://youtu.be/1VatA7IDHGY",
+  "publicar_local": "2026-12-14T17:35:34.267677+01:00",
+  "subido": "2026-12-14T16:23:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
+  "franja": "fijo",
+  "youtube": "cFMx2Gxbz0M",
+  "url": "https://youtu.be/cFMx2Gxbz0M",
+  "publicar_local": "2026-12-14T17:35:34.267677+01:00",
+  "subido": "2026-12-14T16:23:34+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

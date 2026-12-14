@@ -17,7 +17,8 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 ## YouTube sin cara «Universo Curioso ES» (detalle completo: `youtube/SISTEMA.md`)
 - Producción: **`youtube/PRODUCTOR.md`** (corto) + **`python youtube/tanda.py plan|grabar|encolar`**. Formatos:
   Sticklore (`generar.py`), serie (`serie.py`), motor 3D (`generar3d.py`: ps2/plano/explicativo) y **realista**
-  (`realista.py`: mini vídeos reales de NASA/NOAA, dominio público). Música y efectos propios: `ambiente.py`.
+  (`realista.py`: mini vídeos reales de NASA/NOAA, dominio público). Serie «¿Qué harías?» (14/12): estilo `juguete`
+  del motor 3D, dilemas en 3 partes (`palitos/_series/que_harias.py`, franja `que_harias`). Música y efectos propios: `ambiente.py`.
 - Cola y datos en la rama `videos` (`cola.json` con franjas, `tema`, `fijos`; `publicados.json`, `estadisticas.json`,
   `seguimiento.json`, `informes.json`, `registro.json`, `estado.json`). `publicar.py` encola (NO sube a YouTube).
 - GitHub Actions (`youtube.yml` + `subir.py`, cada hora, gratis): sube con `publishAt`, miniaturas, listas,

@@ -9,4 +9,4 @@ anteriores y gasta muchos menos tokens). Fecha de hoy = DD/MM (hora de Madrid).
    `source_url: https://github.com/sergiomunozvillullas/mi-servidor`,
    `title: "🧠 Analista · DD/MM"` y `prompt: "Eres el Analista de esta noche. Actualiza con `git fetch -q origin main && git checkout -q origin/main` y sigue youtube/ANALISTA.md y
    después youtube/equipo/PASE.md (eres «analista»)."`
-3. `python youtube/estado.py pase jefe analista "Arranco la noche: Analista creado"` y termina con 1 línea.
+3. Solo si algo falla (no se pudo archivar o crear al Analista): `python youtube/estado.py aviso jefe "qué falló" <tu_session_id>`. Si todo va bien, no escribas nada a nadie: termina en silencio.

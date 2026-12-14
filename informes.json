@@ -682,5 +682,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-14",
+  "hora": "09:58",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Giro en el Vaticano: el papa León XIV pide renov» (57 vistas/h).",
+  "funciona": [
+   "«Giro en el Vaticano: el papa León XIV pide renov»: 57 vistas/h",
+   "«Japón despliega misiles y Corea del Norte fija o»: 49 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si le pusieras un cuerno a un caballo?» (6.1 M)",
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (4.6 M)"
+  ],
+  "mejorar": [
+   "«🚨 Al menos 11 muertos en Serbia y Trump evita el» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: supervivencia, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

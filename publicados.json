@@ -3476,7 +3476,8 @@
   "subido": "2026-12-13T20:57:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
  },
  {
   "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo",
@@ -3487,7 +3488,8 @@
   "subido": "2026-12-13T20:57:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
  },
  {
   "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis",
@@ -3498,7 +3500,8 @@
   "subido": "2026-12-13T20:57:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
  },
  {
   "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez",
@@ -3509,7 +3512,8 @@
   "subido": "2026-12-13T20:57:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
  },
  {
   "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni",
@@ -3520,7 +3524,8 @@
   "subido": "2026-12-13T20:57:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
  },
  {
   "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial",
@@ -3531,7 +3536,8 @@
   "subido": "2026-12-13T20:57:13+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
  },
  {
   "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana",
@@ -3540,6 +3546,62 @@
   "url": "https://youtu.be/9OdHyO0L_H0",
   "publicar_local": "2026-12-13T22:09:13.177094+01:00",
   "subido": "2026-12-13T20:57:13+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:58:26+00:00"
+ },
+ {
+  "ruta": "largos/1214-09-largo-terremoto-china-tension-israel-caida-meta",
+  "franja": "fijo",
+  "youtube": "Kfp_lcA4a9Y",
+  "url": "https://youtu.be/Kfp_lcA4a9Y",
+  "publicar_local": "2026-12-14T10:23:00+01:00",
+  "subido": "2026-12-14T08:58:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1214-09-largo-terremoto-china-gansu-dingxi",
+  "franja": "fijo",
+  "youtube": "OsfHHedxYxc",
+  "url": "https://youtu.be/OsfHHedxYxc",
+  "publicar_local": "2026-12-14T10:43:00+01:00",
+  "subido": "2026-12-14T08:58:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china",
+  "franja": "fijo",
+  "youtube": "kkAiVxRERoo",
+  "url": "https://youtu.be/kkAiVxRERoo",
+  "publicar_local": "2026-12-14T10:13:00+01:00",
+  "subido": "2026-12-14T08:58:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china",
+  "franja": "fijo",
+  "youtube": "K6_zepVYcio",
+  "url": "https://youtu.be/K6_zepVYcio",
+  "publicar_local": "2026-12-14T10:33:00+01:00",
+  "subido": "2026-12-14T08:58:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook",
+  "franja": "fijo",
+  "youtube": "nGSpiPce4fE",
+  "url": "https://youtu.be/nGSpiPce4fE",
+  "publicar_local": "2026-12-14T10:53:00+01:00",
+  "subido": "2026-12-14T08:58:26+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

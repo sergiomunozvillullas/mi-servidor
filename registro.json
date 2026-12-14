@@ -1,112 +1,5 @@
 [
  {
-  "t": "2026-12-07T20:41:55+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd",
-  "url": "https://youtu.be/dys_1PZWkmk"
- },
- {
-  "t": "2026-12-07T20:41:55+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
-  "url": "https://youtu.be/87OkmoHkHG8"
- },
- {
-  "t": "2026-12-07T20:41:55+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-09-claves-retirada-unifil-libano",
-  "url": "https://youtu.be/oSUU1kHn2eI"
- },
- {
-  "t": "2026-12-07T20:41:55+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia",
-  "url": "https://youtu.be/Fh9jjN1RtEE"
- },
- {
-  "t": "2026-12-07T20:41:56+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026"
- },
- {
-  "t": "2026-12-07T20:41:57+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara"
- },
- {
-  "t": "2026-12-07T20:41:58+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales"
- },
- {
-  "t": "2026-12-07T20:41:59+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia"
- },
- {
-  "t": "2026-12-07T20:41:59+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026"
- },
- {
-  "t": "2026-12-07T20:41:59+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran"
- },
- {
-  "t": "2026-12-07T20:42:00+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno"
- },
- {
-  "t": "2026-12-07T20:42:01+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu"
- },
- {
-  "t": "2026-12-07T20:42:01+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion"
- },
- {
-  "t": "2026-12-07T20:42:02+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk"
- },
- {
-  "t": "2026-12-07T20:42:03+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
- },
- {
-  "t": "2026-12-07T20:42:03+00:00",
-  "tipo": "alerta",
-  "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧» está despegando: +77 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
-  "url": "https://youtu.be/87OkmoHkHG8"
- },
- {
-  "t": "2026-12-07T20:42:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho"
- },
- {
   "t": "2026-12-07T20:42:03+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1207-09-largo-cascos-azules-libano-retirada-alemania-afd» borrado de GitHub (ya está en YouTube)",
@@ -3461,5 +3354,255 @@
   "texto": "«Haití evacua a miles de personas en plena batalla 🇭🇹» está despegando: +45 vistas en la última hora (×7 su media)",
   "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
   "url": "https://youtu.be/xOcRmdRLg9o"
+ },
+ {
+  "t": "2026-12-14T08:58:25+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Terremoto en China deja al menos 61 muer, El frío extremo complica el rescate tras, Caída masiva de WhatsApp, Instagram y Fa, Cumbre del G20 en Miami arranca sin gran, La UE pospone la votación sobre Delcy Ro)"
+ },
+ {
+  "t": "2026-12-14T08:58:29+00:00",
+  "tipo": "programado",
+  "texto": "«Terremoto en China, tensión en Israel y caída global de Meta» subido y programado para el 14/12/2026 a las 10:23",
+  "ruta": "largos/1214-09-largo-terremoto-china-tension-israel-caida-meta",
+  "cuando": "2026-12-14T10:23:00+01:00",
+  "url": "https://youtu.be/Kfp_lcA4a9Y"
+ },
+ {
+  "t": "2026-12-14T08:58:32+00:00",
+  "tipo": "programado",
+  "texto": "«Terremoto en China deja al menos 61 muertos 🚨» subido y programado para el 14/12/2026 a las 10:43",
+  "ruta": "largos/1214-09-largo-terremoto-china-gansu-dingxi",
+  "cuando": "2026-12-14T10:43:00+01:00",
+  "url": "https://youtu.be/OsfHHedxYxc"
+ },
+ {
+  "t": "2026-12-14T08:58:34+00:00",
+  "tipo": "programado",
+  "texto": "«Terremoto en China deja al menos 61 muertos 🚨 #Shorts» subido y programado para el 14/12/2026 a las 10:13",
+  "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china",
+  "cuando": "2026-12-14T10:13:00+01:00",
+  "url": "https://youtu.be/kkAiVxRERoo"
+ },
+ {
+  "t": "2026-12-14T08:58:36+00:00",
+  "tipo": "programado",
+  "texto": "«El frío extremo complica el rescate tras el sismo en China ❄️ #Shorts» subido y programado para el 14/12/2026 a las 10:33",
+  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china",
+  "cuando": "2026-12-14T10:33:00+01:00",
+  "url": "https://youtu.be/K6_zepVYcio"
+ },
+ {
+  "t": "2026-12-14T08:58:39+00:00",
+  "tipo": "programado",
+  "texto": "«Caída masiva de WhatsApp, Instagram y Facebook 📱 #Shorts» subido y programado para el 14/12/2026 a las 10:53",
+  "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook",
+  "cuando": "2026-12-14T10:53:00+01:00",
+  "url": "https://youtu.be/nGSpiPce4fE"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026",
+  "url": "https://youtu.be/Pp1UPIqezY0"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo",
+  "url": "https://youtu.be/8EBPxeKsLW4"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis",
+  "url": "https://youtu.be/9xcbaKnHrxw"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez",
+  "url": "https://youtu.be/ahGdKV1uV90"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni",
+  "url": "https://youtu.be/UHV72DD2yyU"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial",
+  "url": "https://youtu.be/tjVp8iyDv9A"
+ },
+ {
+  "t": "2026-12-14T08:58:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana",
+  "url": "https://youtu.be/9OdHyO0L_H0"
+ },
+ {
+  "t": "2026-12-14T08:58:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1214-09-largo-terremoto-china-tension-israel-caida-meta"
+ },
+ {
+  "t": "2026-12-14T08:58:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1214-09-largo-terremoto-china-gansu-dingxi"
+ },
+ {
+  "t": "2026-12-14T08:58:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china"
+ },
+ {
+  "t": "2026-12-14T08:58:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china"
+ },
+ {
+  "t": "2026-12-14T08:58:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨» está despegando: +28 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
+  "url": "https://youtu.be/9sovVd_W3Q0"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +61 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
+  "url": "https://youtu.be/Ii7e3dnIG-I"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️» está despegando: +33 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
+  "url": "https://youtu.be/CSzrjl9MbLs"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Canadá e India firman un histórico acuerdo de libre comercio 🌐» está despegando: +133 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
+  "url": "https://youtu.be/WY4hKjmqNC0"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇» está despegando: +137 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
+  "url": "https://youtu.be/2nCBg8Ft6pQ"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Japón despliega misiles y Corea del Norte fija objetivos 🚀» está despegando: +324 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
+  "url": "https://youtu.be/Adx3HbI42gw"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«JD Vance proclama el fin del globalismo ante grandes CEOs 🌐» está despegando: +418 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20",
+  "url": "https://youtu.be/aDNNuh_gd8U"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Giro en el Vaticano: el papa León XIV pide renovar la Iglesia 🇻🇦» está despegando: +360 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano",
+  "url": "https://youtu.be/Ik9nKh7_a8E"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Haití evacua a miles de personas en plena batalla 🇭🇹» está despegando: +40 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
+  "url": "https://youtu.be/xOcRmdRLg9o"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Filtran pasaportes de líderes mundiales y famosos 💻» está despegando: +24 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales",
+  "url": "https://youtu.be/jk5FDXxPd4s"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en Israel: protestas contra el nuevo gobierno 🇮🇱» está despegando: +457 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot",
+  "url": "https://youtu.be/DQKyQYRNbwU"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-13-largo-mundo-en-4-horas-13-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-13-rusia-misil-nuclear-sarmat-operativo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-13-tragedia-festival-sidney-muertos-sobredosis» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-13-traspaso-poderes-espana-feijoo-sanchez» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-13-protestas-roma-coste-vida-meloni» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-17-largo-giro-diplomatico-israel-y-crisis-mundial» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial"
+ },
+ {
+  "t": "2026-12-14T08:58:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1213-17-israel-devuelve-embajadora-espana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana"
  }
 ]

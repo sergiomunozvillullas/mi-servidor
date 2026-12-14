@@ -848,7 +848,8 @@
   "subido": "2026-12-14T08:02:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T15:13:16+00:00"
  },
  {
   "ruta": "shorts/cn-turbulencia-aire-claro-caja-negra",
@@ -859,7 +860,8 @@
   "subido": "2026-12-14T08:02:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T15:13:16+00:00"
  },
  {
   "ruta": "shorts/cn-el-secreto-del-piloto-automatico",
@@ -870,7 +872,8 @@
   "subido": "2026-12-14T08:02:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T15:13:16+00:00"
  },
  {
   "ruta": "largos/cn-colision-aerea-uberlingen-2002",
@@ -879,6 +882,40 @@
   "url": "https://youtu.be/4f8u8EgMFhQ",
   "publicar_local": "2026-12-14T14:00:00+01:00",
   "subido": "2026-12-14T08:02:55+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-14T15:13:16+00:00"
+ },
+ {
+  "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103",
+  "franja": "fijo",
+  "youtube": "o57yRxyFECI",
+  "url": "https://youtu.be/o57yRxyFECI",
+  "publicar_local": "2026-12-14T19:30:00+01:00",
+  "subido": "2026-12-14T15:13:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-aeropuerto-peligroso-gibraltar",
+  "franja": "fijo",
+  "youtube": "UN9qvHGqgk8",
+  "url": "https://youtu.be/UN9qvHGqgk8",
+  "publicar_local": "2026-12-14T21:00:00+01:00",
+  "subido": "2026-12-14T15:13:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense",
+  "franja": "fijo",
+  "youtube": "w011WAuoTjU",
+  "url": "https://youtu.be/w011WAuoTjU",
+  "publicar_local": "2026-12-14T20:30:00+01:00",
+  "subido": "2026-12-14T15:13:16+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

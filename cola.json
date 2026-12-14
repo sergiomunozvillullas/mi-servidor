@@ -442,6 +442,21 @@
    "ruta": "largos/cn-colision-aerea-uberlingen-2002",
    "fecha": "2026-12-14",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103",
+   "fecha": "2026-12-14",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-peligroso-gibraltar",
+   "fecha": "2026-12-14",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense",
+   "fecha": "2026-12-14",
+   "hora": "20:30"
   }
  ]
 }

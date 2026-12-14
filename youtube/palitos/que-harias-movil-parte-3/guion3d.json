@@ -1,0 +1,668 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 3/3",
+ "escenas": [
+  {
+   "texto": "Elegiste la B: le das el móvil.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ELEGISTE",
+    "LA B"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "movil": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sorpresa"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "«Es mi privacidad» y no se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "B",
+   "elegidaT": 0.2,
+   "id": "e0"
+  },
+  {
+   "texto": "Ella lee la conversación: el informe, el jefe… y un par de bromas.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "ELLA LEE",
+    "EL CHAT"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "silla",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "color": "#ffd84a"
+    },
+    {
+     "tipo": "silla",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado",
+     "cara": "serio",
+     "mirada": [
+      1,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado_movil",
+     "movil": true,
+     "cara": "serio"
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      0.25,
+      0.82,
+      0.35
+     ],
+     "color": "#4aa3ff"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "chat": [
+    {
+     "lado": "izq",
+     "quien": "Laura (trabajo)",
+     "texto": "¿Has acabado el informe? 😅",
+     "visto": false,
+     "t": 0.15
+    },
+    {
+     "lado": "der",
+     "texto": "Casi… mañana el jefe nos mata 😂",
+     "visto": false,
+     "t": 0.37
+    },
+    {
+     "lado": "izq",
+     "quien": "Laura (trabajo)",
+     "texto": "Jajaja tranqui, yo te cubro 🙌",
+     "visto": false,
+     "t": 0.59
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Vale, es trabajo. Pero… ¿por qué os reís tanto?",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "«¿Y TANTAS",
+    "RISAS?»"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "silla",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "color": "#ffd84a"
+    },
+    {
+     "tipo": "silla",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado",
+     "cara": "sorpresa"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado_movil",
+     "movil": true,
+     "cara": "enfadado",
+     "habla": true
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      0.25,
+      0.82,
+      0.35
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.95,
+      2.4,
+      0
+     ],
+     "etiqueta": "🤨",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Le cuentas que es una compañera con la que te llevas bien, nada más. Y ella se queda tranquila.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "LA CALMA",
+    "VUELVE"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "silla",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "color": "#ffd84a"
+    },
+    {
+     "tipo": "silla",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado",
+     "cara": "feliz",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      0.25,
+      0.82,
+      0.35
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "corazon",
+     "pos": [
+      0,
+      2.3,
+      0
+     ],
+     "esc": 0.35,
+     "aparece": "@tranquila",
+     "flota": 0.05
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  },
+  {
+   "texto": "Pero ojo: si enseñar el móvil se vuelve una obligación, el problema no es el móvil. Es la confianza.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "OJO:",
+    "LA CONFIANZA NO SE REVISA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "senalar_arriba"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "pensar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e4"
+  },
+  {
+   "texto": "¿Y tú? ¿A o B? Comenta y sigue la serie para el próximo dilema.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿A O B?",
+    "COMENTA 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "saludar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "saludar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "etiqueta": "👇",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "«Es mi privacidad» y no se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "id": "e5"
+  }
+ ]
+}

@@ -207,14 +207,14 @@ def generar(tema, solo=None):
         G.aviso(f"    duración total: {total:.1f} s, {len(guion['escenas'])} escenas, {len(palabras)} palabras")
         voz = G.normalizar(voz, tmp)
         ass = None
-        if estilo in ("plano", "explicativo"):
+        if estilo in ("plano", "explicativo", "juguete"):
             ass = tmp / "subs.ass"
             subs = [{"inicio": sc["inicio"], "fin": sc["inicio"] + sc["duracion"], "fichas": sc["fichas"]} for sc in guion["escenas"]
                     if not (sc.get("tarjeta", {}).get("tipo") == "portada" and estilo == "explicativo" and sc.get("sinSubtitulos"))]
-            centro = 1370 if vertical else H - 92
-            serie.crear_ass(subs, W, H, centro, ass, estilo="explicativo" if estilo == "explicativo" else "serie")
+            centro = (1215 if estilo == "juguete" else 1370) if vertical else H - 92
+            serie.crear_ass(subs, W, H, centro, ass, estilo=estilo if estilo in ("explicativo", "juguete") else "serie")
         cfg = {"W": W, "H": H, "estilo": estilo, "insignia": guion.get("insignia", ""), "hud": guion.get("hud", ""),
-               "marca": guion.get("marca", ""), "escenas": guion["escenas"]}
+               "marca": guion.get("marca", ""), "parte": guion.get("parte", ""), "escenas": guion["escenas"]}
         plantilla = (MOTOR / "motor.html").read_text(encoding="utf-8")
         html = tmp / "pagina.html"
         html.write_text(plantilla.replace("__W__", str(W)).replace("__H__", str(H)).replace("__ESTILO__", estilo)

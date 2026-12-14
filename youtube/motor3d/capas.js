@@ -34,9 +34,39 @@ function construir(tj) {
 }
 const fondoCapa = { edificio: 'oscura', final: 'negra', portada: 'titulo', consejo: 'negra', capitulo: 'negra' };
 
+
+// ---------- estilo juguete: titular arriba, chat del móvil, opciones A/B/C y cuenta atrás ----------
+const COLOR_LETRA = { A: '#22c55e', B: '#ff3b6b', C: '#3b82f6', D: '#f59e0b' };
+let jugI = -1;
+function capasJuguete(T, i, u) {
+  const sc = C.escenas[i], tit = $('titular'), chat = $('chat'), op = $('opciones'), cu = $('cuenta'), pa = $('parte');
+  const pop = (t0, dur) => clamp01((u - t0) * sc.duracion / (dur || 0.3));
+  if (jugI !== i) {
+    jugI = i;
+    const tl = sc.titular || ['', ''];
+    tit.querySelector('.l1').textContent = tl[0] || ''; tit.querySelector('.l2').textContent = tl[1] || '';
+    tit.querySelector('.l2').style.color = sc.colorTitular || '#ffd84a';
+    chat.innerHTML = (sc.chat || []).map((m) => `<div class="burbuja ${m.lado === 'der' ? 'der' : 'izq'}">${m.quien ? `<span class="quien">${esc(m.quien)}</span>` : ''}${esc(m.texto)}<small>${esc(m.hora || '21:04')} ✓✓</small></div>`).join('');
+    op.innerHTML = (sc.opciones || []).map((o) => `<div class="opcion"><span class="le" style="background:${COLOR_LETRA[o.letra] || '#999'}">${esc(o.letra)}</span><span>${esc(o.texto)}</span></div>`).join('');
+    pa.textContent = C.parte || ''; pa.style.display = C.parte ? 'block' : 'none';
+  }
+  tit.style.display = sc.titular ? 'block' : 'none';
+  if (sc.titular) { const w = pop(sc.titularT || 0, 0.35); tit.style.opacity = w; tit.style.transform = `scale(${0.8 + 0.2 * rebote(w)})`; }
+  (sc.chat || []).forEach((m, k) => { const e = chat.children[k]; if (!e) return; const w = m.visto ? 1 : pop(m.t || 0, 0.28); e.style.opacity = w; e.style.transform = `translateY(${(1 - w) * 30}px) scale(${0.85 + 0.15 * rebote(w)})`; });
+  (sc.opciones || []).forEach((o, k) => {
+    const e = op.children[k]; if (!e) return; const w = o.visto ? 1 : pop(o.t || 0, 0.3);
+    let s = 0.8 + 0.2 * rebote(w), op2 = w;
+    if (sc.elegida) { const el = pop(sc.elegidaT || 0, 0.3); if (o.letra === sc.elegida) s *= 1 + 0.08 * el; else op2 *= 1 - 0.6 * el; }
+    e.style.opacity = op2; e.style.transform = `scale(${s})`;
+  });
+  if (sc.cuenta) { const restante = Math.ceil(sc.cuenta * (1 - u)); cu.style.display = restante > 0 ? 'block' : 'none'; cu.textContent = restante; }
+  else cu.style.display = 'none';
+}
+
 let escenaCapa = -1;
 window.capas = function (T, i, u) {
   const sc = C.escenas[i], tj = sc.tarjeta;
+  if (E === 'juguete') capasJuguete(T, i, u);
   if (sc.tinte) { tinte.style.display = 'block'; tinte.style.background = sc.tinte; } else tinte.style.display = 'none';
   // ficha DÍA / hora (serie en vector plano)
   if (E === 'plano' && C.insignia) {

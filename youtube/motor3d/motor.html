@@ -18,6 +18,31 @@
     box-shadow: inset 0 0 220px rgba(0,0,0,.55); }
   .anton { font-family: Anton, Impact, "Arial Narrow", sans-serif; font-weight: 400; letter-spacing: .5px; }
 
+
+  /* ---------- estilo juguete: «¿Qué harías?» ---------- */
+  @font-face { font-family: "Lilita"; src: url("LilitaOne-Regular.ttf") format("truetype"); }
+  #titular, #chat, #opciones, #cuenta, #parte { position: absolute; z-index: 6; display: none; pointer-events: none; }
+  body.juguete #titular { display: block; left: 40px; right: 40px; top: 150px; text-align: center; font-family: Lilita, Anton, sans-serif; line-height: 1.02;
+    -webkit-text-stroke: 4px #1d1530; paint-order: stroke fill; text-shadow: 0 7px 0 #1d1530; }
+  #titular .l1 { color: #fff; font-size: 92px; } #titular .l2 { font-size: 108px; }
+  body.juguete #chat { display: block; left: 90px; right: 90px; top: 420px; }
+  .burbuja { max-width: 640px; padding: 20px 28px 30px; border-radius: 26px; font: 800 40px/1.2 InterX, Arial, sans-serif; color: #1d1d1f;
+    box-shadow: 0 8px 0 rgba(29,21,48,.18); margin-bottom: 22px; position: relative; width: fit-content; }
+  .burbuja.izq { background: #dcffc9; } .burbuja.der { background: #ffffff; margin-left: auto; }
+  .burbuja small { position: absolute; right: 18px; bottom: 6px; font: 700 20px InterX, Arial, sans-serif; color: #7a8a94; }
+  .burbuja .quien { display: block; font-size: 26px; color: #ff4f8b; margin-bottom: 4px; }
+  body.juguete #opciones { display: block; left: 70px; right: 70px; top: 1290px; }
+  .opcion { display: flex; align-items: center; gap: 26px; background: #fffdf6; border-radius: 30px; padding: 20px 30px; margin-bottom: 22px;
+    font: 800 44px/1.15 InterX, Arial, sans-serif; color: #1d1530; box-shadow: 0 9px 0 rgba(29,21,48,.22); transform-origin: left center; }
+  .opcion .le { flex: 0 0 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; color: #fff; font: 64px Lilita, Anton, sans-serif;
+    -webkit-text-stroke: 3px #1d1530; paint-order: stroke fill; border: 5px solid #fff; box-shadow: 0 0 0 4px #1d1530; }
+  body.juguete #cuenta { left: 70px; top: 470px; width: 150px; height: 150px; border-radius: 50%; background: #fff; box-shadow: 0 9px 0 rgba(29,21,48,.22);
+    font: 100px/150px Lilita, Anton, sans-serif; color: #1d1530; text-align: center; }
+  body.juguete #parte { display: block; right: 60px; top: 60px; background: #1d1530; color: #ffd84a; font: 40px Lilita, Anton, sans-serif;
+    padding: 10px 26px 8px; border-radius: 18px; letter-spacing: 1px; }
+  body.juguete .etiqueta span { background: #fff; color: #1d1530; font: 800 48px InterX, Arial, sans-serif; padding: 10px 24px; border-radius: 26px;
+    box-shadow: 0 7px 0 rgba(29,21,48,.2); }
+  body.juguete .etiqueta.emoji span { background: none; box-shadow: none; font-size: 110px; padding: 0; }
   /* etiquetas pegadas a objetos */
   #etiquetas { z-index: 3; pointer-events: none; }
   .etiqueta { position: absolute; transform: translate(-50%, -100%); white-space: nowrap; opacity: 0; }
@@ -115,6 +140,11 @@
 <div id="hud"><span class="cap"></span></div>
 <div id="capa"></div>
 <div id="ficha" class="anton"><div class="banda"></div><div class="dia"></div><div class="hora"></div></div>
+<div id="titular"><div class="l1"></div><div class="l2"></div></div>
+<div id="chat"></div>
+<div id="opciones"></div>
+<div id="cuenta"></div>
+<div id="parte"></div>
 <div id="dialogo"><span class="nombre"></span><div class="texto"></div><span class="flecha">▼</span></div>
 <script type="application/json" id="config">__CONFIG__</script>
 <script type="module" src="./capas.js"></script>

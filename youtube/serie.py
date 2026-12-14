@@ -97,6 +97,8 @@ def crear_ass(escenas, W, H, centro_y, ruta, estilo="serie"):
     """escenas = [{inicio, fin, fichas(alineadas)}]. Trozos de 1-3 palabras que cortan en la puntuación.
     estilo «explicativo»: frases de hasta 7 palabras abajo, en Inter ExtraBold (vídeos horizontales)."""
     expl = estilo == "explicativo"
+    if estilo == "juguete":
+        return _ass_juguete(escenas, W, H, centro_y, ruta)
     maxp = 7 if expl else 3
     lineas = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}",
@@ -139,6 +141,42 @@ def crear_ass(escenas, W, H, centro_y, ruta, estilo="serie"):
             pop = r"\fad(60,0)" if expl else r"\fscx82\fscy82\t(0,90,\fscx100\fscy100)"
             texto = "{\\an5\\pos(%d,%d)\\fs%d%s}" % (W // 2, centro_y, size, pop) + " ".join(partes)
             lineas.append(f"Dialogue: 0,{_ass_t(ini)},{_ass_t(fin)},Sub,,0,0,0,,{texto}")
+    ruta.write_text("\n".join(lineas) + "\n", encoding="utf-8")
+
+
+def _ass_juguete(escenas, W, H, centro_y, ruta):
+    """Subtítulos tipo karaoke (serie «¿Qué harías?»): frases de hasta 4 palabras y la que suena en amarillo, un poco más grande."""
+    lineas = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
+              "[V4+ Styles]",
+              "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
+              "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+              "Style: Sub,Lilita One,74,&H00FFFFFF,&H00FFFFFF,&H00301D1D,&H00301D1D,0,0,0,0,100,100,1,0,1,6,4,5,60,60,0,1",
+              "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    for esc in escenas:
+        trozos, actual = [], []
+        for f in esc["fichas"]:
+            actual.append(f)
+            if len(actual) == 4 or re.search(r"[,.;:?!…]$", f["texto"]):
+                trozos.append(actual)
+                actual = []
+        if actual:
+            trozos.append(actual)
+        for i, tr in enumerate(trozos):
+            fin_tr = trozos[i + 1][0]["ini"] if i + 1 < len(trozos) else esc["fin"] - 0.02
+            largo = sum(len(f["texto"]) for f in tr) + len(tr) - 1
+            size = int(min(74, W * 0.84 / max(1, largo) / 0.5))
+            for k, f in enumerate(tr):
+                ini = f["ini"] if k else tr[0]["ini"]
+                fin = tr[k + 1]["ini"] if k + 1 < len(tr) else fin_tr
+                if fin - ini < 0.05:
+                    continue
+                partes = []
+                for m, g in enumerate(tr):
+                    t = g["texto"].replace("{", "").replace("}", "").replace("\\", "")
+                    partes.append("{\\c" + AMARILLO + "\\fscx110\\fscy110}" + t + "{\\c" + BLANCO + "\\fscx100\\fscy100}" if m == k else t)
+                pop = r"\fscx85\fscy85\t(0,80,\fscx100\fscy100)" if k == 0 else ""
+                texto = "{\\an5\\pos(%d,%d)\\fs%d%s}" % (W // 2, centro_y, size, pop) + " ".join(partes)
+                lineas.append(f"Dialogue: 0,{_ass_t(ini)},{_ass_t(fin)},Sub,,0,0,0,,{texto}")
     ruta.write_text("\n".join(lineas) + "\n", encoding="utf-8")
 
 

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "1590. Un hombre vuelve a casa y *no hay nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Es John White, gobernador de la colonia de Roanoke.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18812/18812-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Dejó allí a más de cien personas, su hija y su nieta incluidas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34856/34856-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las casas ya no estaban. Y en un poste, una palabra: *CROATOAN*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15453/15453-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Ninguna señal de lucha. Ninguna pista más.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Siglos después, nadie sabe *qué les pasó*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10086/10086-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

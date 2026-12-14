@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita). Historia de ficción original.",
+ "escenas": [
+  {
+   "texto": "Llegas a casa de tus abuelos. Lleva años *vacía*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24920/24920-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Dentro, todo huele a polvo y a cerrado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "De pronto, *crrrrr*… una puerta se abre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46217/46217-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sola. Sin viento. La que siempre estuvo cerrada con llave.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2489/2489-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y oyes pasos. *No son los tuyos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2499/2499-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No mires atrás. *Corre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46131/46131-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

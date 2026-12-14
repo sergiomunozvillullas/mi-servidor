@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita). Lucía es un ejemplo inventado.",
+ "escenas": [
+  {
+   "texto": "¿Por qué te entra un *sueño enorme* justo después de la comida de Navidad?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45978/45978-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Lucía se ha comido el turrón, el cordero y tres canapés.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45976/45976-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Y ahora se le cierran los ojos en el sofá.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33455/33455-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Todos culpan al pavo y su triptófano, pero eso es en gran parte un *mito*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45975/45975-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Lo que más pesa: una comida enorme, algo de alcohol y una casa calentita.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42143/42143-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Tu cuerpo manda sangre al estómago y te pide *reposo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45462/45462-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Así que Lucía no es floja: es pura fisiología. ¿Tú también caes en el sofá?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5655/5655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

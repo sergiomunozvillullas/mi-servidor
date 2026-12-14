@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Tu gato ronronea… pero *no siempre* está feliz.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Su ronroneo vibra entre 25 y 150 veces por segundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Lo hacen cuando están a gusto…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "…y también cuando están asustados o heridos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7097/7097-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Se cree que esa vibración los calma y ayuda a sanar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49058/49058-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "La próxima vez, mira bien a tu gato.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/38824/38824-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

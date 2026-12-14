@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Las estrellas no parpadean. *Lo hace el aire*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30018/30018-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Su luz viaja años y entra en nuestra atmósfera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8759/8759-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Allí, capas de aire con distinta temperatura la desvían una y otra vez.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10412/10412-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Y por eso la vemos *titilar*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30018/30018-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los planetas, más cercanos, brillan con luz más firme.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8759/8759-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

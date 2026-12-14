@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Estás bostezando *ahora mismo*, ¿a que sí?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33743/33743-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y la ciencia aún no sabe del todo por qué.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51324/51324-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "La teoría más fuerte: el bostezo ayuda a *enfriar el cerebro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4222/4222-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "También bostezan leones, hipopótamos y koalas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10980/10980-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Y es *contagioso*: ver a otro bostezar basta para que tú también lo hagas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11015/11015-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Dime la verdad… ¿ya has bostezado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6809/6809-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

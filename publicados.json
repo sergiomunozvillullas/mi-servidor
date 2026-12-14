@@ -800,7 +800,8 @@
   "subido": "2026-12-13T15:09:57+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:02:55+00:00"
  },
  {
   "ruta": "shorts/cn-sistema-global-navegacion-satelite",
@@ -811,7 +812,8 @@
   "subido": "2026-12-13T15:09:57+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:02:55+00:00"
  },
  {
   "ruta": "shorts/cn-misterio-vuelo-427-usair",
@@ -822,7 +824,8 @@
   "subido": "2026-12-13T15:09:57+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:02:55+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-593-aeroflot-accidente",
@@ -831,6 +834,51 @@
   "url": "https://youtu.be/4Cd9_Hjd4UI",
   "publicar_local": "2026-12-13T20:30:00+01:00",
   "subido": "2026-12-13T15:09:57+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-14T08:02:55+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
+  "franja": "fijo",
+  "youtube": "U0E9eKCJN48",
+  "url": "https://youtu.be/U0E9eKCJN48",
+  "publicar_local": "2026-12-14T12:30:00+01:00",
+  "subido": "2026-12-14T08:02:55+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-turbulencia-aire-claro-caja-negra",
+  "franja": "fijo",
+  "youtube": "YjDBLjVJsGI",
+  "url": "https://youtu.be/YjDBLjVJsGI",
+  "publicar_local": "2026-12-14T15:00:00+01:00",
+  "subido": "2026-12-14T08:02:55+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-secreto-del-piloto-automatico",
+  "franja": "fijo",
+  "youtube": "G84_hesrxM8",
+  "url": "https://youtu.be/G84_hesrxM8",
+  "publicar_local": "2026-12-14T17:30:00+01:00",
+  "subido": "2026-12-14T08:02:55+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-colision-aerea-uberlingen-2002",
+  "franja": "fijo",
+  "youtube": "4f8u8EgMFhQ",
+  "url": "https://youtu.be/4f8u8EgMFhQ",
+  "publicar_local": "2026-12-14T14:00:00+01:00",
+  "subido": "2026-12-14T08:02:55+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

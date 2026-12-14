@@ -422,6 +422,26 @@
    "ruta": "largos/cn-vuelo-593-aeroflot-accidente",
    "fecha": "2026-12-13",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
+   "fecha": "2026-12-14",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-turbulencia-aire-claro-caja-negra",
+   "fecha": "2026-12-14",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-el-secreto-del-piloto-automatico",
+   "fecha": "2026-12-14",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-colision-aerea-uberlingen-2002",
+   "fecha": "2026-12-14",
+   "hora": "14:00"
   }
  ]
 }

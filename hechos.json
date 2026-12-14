@@ -586,5 +586,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-593-aeroflot-accidente",
   "titulo": "La Imprudencia que Derribó al Vuelo 593 ✈️"
+ },
+ {
+  "t": "2026-12-14T07:30+00:00",
+  "tema": "Vuelo 585 de United Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-585-united-airlines-timon-invertido",
+  "titulo": "El avión que giró al revés: Vuelo 585 ✈️"
+ },
+ {
+  "t": "2026-12-14T07:41+00:00",
+  "tema": "Turbulencia en aire claro",
+  "formato": "vertical",
+  "slug": "cn-turbulencia-aire-claro-caja-negra",
+  "titulo": "El peligro INVISIBLE que destruyó un avión ✈️"
+ },
+ {
+  "t": "2026-12-14T07:53+00:00",
+  "tema": "Piloto automático",
+  "formato": "vertical",
+  "slug": "cn-el-secreto-del-piloto-automatico",
+  "titulo": "El secreto del piloto automático que cambió la historia ✈️"
+ },
+ {
+  "t": "2026-12-14T08:02+00:00",
+  "tema": "Accidente aéreo de Überlingen",
+  "formato": "horizontal",
+  "slug": "cn-colision-aerea-uberlingen-2002",
+  "titulo": "El Choque de Überlingen: La Noche de las Órdenes Cruzadas 💥"
  }
 ]

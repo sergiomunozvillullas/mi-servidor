@@ -246,5 +246,31 @@
    "MÍO: aviones en estilo cine (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-14",
+  "hora": "09:02",
+  "auto": true,
+  "resumen": "Lo que mejor va: «La tragedia del Vuelo 255 y la única supervivien» (54 vistas/h).",
+  "funciona": [
+   "«La tragedia del Vuelo 255 y la única supervivien»: 54 vistas/h",
+   "«El avión que giró al revés: Vuelo 427 de USAir ✈»: 28 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si le pusieras un cuerno a un caballo?» (6.1 M)",
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (4.6 M)"
+  ],
+  "mejorar": [
+   "«La Imprudencia que Derribó al Vuelo 593 ✈️» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¿El avión militar que casi arruina a su creador?» (35.2 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: supervivencia, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

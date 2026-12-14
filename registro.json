@@ -2373,5 +2373,183 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-5390-british-airways» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-5390-british-airways"
+ },
+ {
+  "t": "2026-12-14T08:02:58+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que giró al revés: Vuelo 585 ✈️ #Shorts» subido y programado para el 14/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
+  "cuando": "2026-12-14T12:30:00+01:00",
+  "url": "https://youtu.be/U0E9eKCJN48"
+ },
+ {
+  "t": "2026-12-14T08:03:00+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro INVISIBLE que destruyó un avión ✈️ #Shorts» subido y programado para el 14/12/2026 a las 15:00",
+  "ruta": "shorts/cn-turbulencia-aire-claro-caja-negra",
+  "cuando": "2026-12-14T15:00:00+01:00",
+  "url": "https://youtu.be/YjDBLjVJsGI"
+ },
+ {
+  "t": "2026-12-14T08:03:03+00:00",
+  "tipo": "programado",
+  "texto": "«El secreto del piloto automático que cambió la historia ✈️ #Shorts» subido y programado para el 14/12/2026 a las 17:30",
+  "ruta": "shorts/cn-el-secreto-del-piloto-automatico",
+  "cuando": "2026-12-14T17:30:00+01:00",
+  "url": "https://youtu.be/G84_hesrxM8"
+ },
+ {
+  "t": "2026-12-14T08:03:05+00:00",
+  "tipo": "programado",
+  "texto": "«El Choque de Überlingen: La Noche de las Órdenes Cruzadas 💥» subido y programado para el 14/12/2026 a las 14:00",
+  "ruta": "largos/cn-colision-aerea-uberlingen-2002",
+  "cuando": "2026-12-14T14:00:00+01:00",
+  "url": "https://youtu.be/4f8u8EgMFhQ"
+ },
+ {
+  "t": "2026-12-14T08:03:06+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines",
+  "url": "https://youtu.be/vXFMb28VGe0"
+ },
+ {
+  "t": "2026-12-14T08:03:06+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-1420-american-airlines",
+  "url": "https://youtu.be/UQmxTkGEdXg"
+ },
+ {
+  "t": "2026-12-14T08:03:06+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite",
+  "url": "https://youtu.be/QA_ca-ylr9c"
+ },
+ {
+  "t": "2026-12-14T08:03:06+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-misterio-vuelo-427-usair",
+  "url": "https://youtu.be/4Ruy2P45rBs"
+ },
+ {
+  "t": "2026-12-14T08:03:06+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-593-aeroflot-accidente",
+  "url": "https://youtu.be/4Cd9_Hjd4UI"
+ },
+ {
+  "t": "2026-12-14T08:03:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido"
+ },
+ {
+  "t": "2026-12-14T08:03:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-turbulencia-aire-claro-caja-negra"
+ },
+ {
+  "t": "2026-12-14T08:03:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-secreto-del-piloto-automatico"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«El aterrador incidente del vuelo 1380 ✈️» está despegando: +40 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
+  "url": "https://youtu.be/eb_P1z5N7X4"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«El caza que despegaba en vertical ✈️» está despegando: +83 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-el-peligroso-harrier",
+  "url": "https://youtu.be/cIY9DR4dfV4"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del vuelo 990 de EgyptAir ✈️» está despegando: +36 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
+  "url": "https://youtu.be/fqSApWVWPDQ"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«¡Un 747 cayó 9.000 metros fuera de control! ✈️» está despegando: +208 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/cn-vuelo-006-china-airlines",
+  "url": "https://youtu.be/I2_g3YVverI"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«El invento que los pilotos rechazaron ✈️» está despegando: +414 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-origen-caja-negra-vuelo",
+  "url": "https://youtu.be/QJVKCKqnZYs"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«La tragedia del Vuelo 255 y la única superviviente ✈️» está despegando: +835 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines",
+  "url": "https://youtu.be/vXFMb28VGe0"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«Atrapados en la tormenta: Vuelo 1420 ⚡» está despegando: +103 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/cn-vuelo-1420-american-airlines",
+  "url": "https://youtu.be/UQmxTkGEdXg"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«¡Así funciona la navegación por satélite! 🛰️» está despegando: +236 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite",
+  "url": "https://youtu.be/QA_ca-ylr9c"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que giró al revés: Vuelo 427 de USAir ✈️» está despegando: +299 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/cn-misterio-vuelo-427-usair",
+  "url": "https://youtu.be/4Ruy2P45rBs"
+ },
+ {
+  "t": "2026-12-14T08:03:15+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-14T08:03:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-1420-american-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-1420-american-airlines"
+ },
+ {
+  "t": "2026-12-14T08:03:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-sistema-global-navegacion-satelite» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite"
+ },
+ {
+  "t": "2026-12-14T08:03:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-misterio-vuelo-427-usair» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-misterio-vuelo-427-usair"
+ },
+ {
+  "t": "2026-12-14T08:03:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-593-aeroflot-accidente» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-593-aeroflot-accidente"
  }
 ]

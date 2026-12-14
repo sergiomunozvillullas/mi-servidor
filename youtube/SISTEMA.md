@@ -32,7 +32,8 @@
   `palitos/<tema>/extras_serie.json`, subtítulos Anton con `*amarillo*` y `_rojo_`. Serie hecha: «Brote Z»
   episodios 1-3 (carpeta terror). Historias originales; los consejos de supervivencia, siempre comprobados.
 - **Motor 3D** (`youtube/generar3d.py` + `youtube/motor3d/`, Three.js): estilos `ps2`, `plano` (vector plano) y
-  `explicativo` (3D horizontal). Guiones en `palitos/<tema>/guion3d.json`, generados por `palitos/_series/*.py`.
+  `explicativo` (3D horizontal) y `juguete` (muñecos 3D cabezones, chat, opciones A/B, titular Lilita One; serie
+  «¿Qué harías?», `palitos/_series/que_harias.py`: cada dilema en 3 partes, franja `que_harias` 19:30, 1 parte al día). Guiones en `palitos/<tema>/guion3d.json`, generados por `palitos/_series/*.py`.
   Series hechas: «Niebla» (PS2, 3 capítulos, misterio), «Naufragio» (vector plano, 5 episodios, aventura) y
   «Tecnología por dentro» (3D explicativo, 10 vídeos de ~2 min, ciencia). Revisar siempre fotogramas: en vertical la
   cámara debe ir lejos (el campo horizontal es estrecho).

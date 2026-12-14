@@ -1,0 +1,302 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 1/3",
+ "escenas": [
+  {
+   "texto": "Vas por el parque y, junto a un banco, ves una cartera. Dentro hay doscientos euros.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": [
+    "ENCUENTRAS",
+    "200 €"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.3,
+      0,
+      0.6
+     ],
+     "rot": [
+      0,
+      20,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sorpresa"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.3,
+      0.06,
+      0.22
+     ],
+     "color": "#7a4a2a",
+     "redondo": true,
+     "pos": [
+      0.5,
+      0,
+      0.9
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.5,
+      1.0,
+      0.9
+     ],
+     "etiqueta": "💶",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": "@doscientos",
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "Miras a tu alrededor. No hay nadie. Solo un DNI de un tal Manuel… y el dinero.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": [
+    "NADIE",
+    "TE VE"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.2,
+      0,
+      0.6
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "cargar",
+     "cara": "serio",
+     "anim": [
+      {
+       "t": 0.3,
+       "mira": -60
+      },
+      {
+       "t": 0.6,
+       "mira": 60
+      },
+      {
+       "t": 0.85,
+       "mira": 0
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "¿Qué haces? A: te la quedas, nadie te ha visto. B: la devuelves.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": [
+    "¿QUÉ HARÍAS",
+    "TÚ?"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "pensar",
+     "cara": "serio"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.4,
+      0.6
+     ],
+     "etiqueta": "🤔",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Te la quedas: nadie te ha visto",
+     "t": "@quedas",
+     "visto": false
+    },
+    {
+     "letra": "B",
+     "texto": "La devuelves",
+     "t": "@B",
+     "visto": false
+    }
+   ],
+   "cuenta": 3,
+   "id": "e2"
+  },
+  {
+   "texto": "Comenta A o B. En la parte dos, qué pasa si te la quedas… y en la tres, si la devuelves.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "COMENTA",
+    "A O B 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "pensar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.45,
+      0
+     ],
+     "etiqueta": "💭",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Te la quedas: nadie te ha visto",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "La devuelves",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "id": "e3"
+  }
+ ]
+}

@@ -3,7 +3,8 @@
 //
 // Estilos: "ps2" (consola de 2000: poca resolución, polígonos planos, niebla, cuadro de diálogo),
 //          "plano" (vector plano: cámara ortográfica y colores lisos, tarjetas de serie),
-//          "explicativo" (3D limpio con sombras suaves, etiquetas y rótulos).
+//          "explicativo" (3D limpio con sombras suaves, etiquetas y rótulos),
+//          "juguete" (muñecos 3D cabezones de colores pastel, chats y opciones A/B: serie «¿Qué harías?»).
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from './RoundedBoxGeometry.js';
 
@@ -13,6 +14,7 @@ const EST = {
   ps2: { escala: 0.36, aa: false, sombras: false, luz: 'lambert', seg: 6 },
   plano: { escala: 1, aa: true, sombras: false, luz: 'basic', seg: 32 },
   explicativo: { escala: 1, aa: true, sombras: true, luz: 'standard', seg: 28 },
+  juguete: { escala: 1, aa: true, sombras: true, luz: 'standard', seg: 40 },
 }[E];
 const RAD = Math.PI / 180;
 const lerp = (a, b, u) => a + (b - a) * u;
@@ -29,6 +31,7 @@ lienzo.id = 'lienzo';
 lienzo.style.width = W + 'px'; lienzo.style.height = H + 'px';
 document.getElementById('escena').appendChild(lienzo);
 if (EST.sombras) { renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; }
+if (E === 'juguete') { renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.2; }
 if (E === 'explicativo') { renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; }
 
 // ------------------------------------------------------------------ materiales y piezas
@@ -73,7 +76,14 @@ const POSES = {
   celebrar: { hI: [0, 150], hD: [0, 150], osc: { alt: [0.06, 8] } }, telefono: { hD: [20, 30], cD: 140, cab: [5, 10] },
   tumbado: { tumbado: true }, remar: { tor: 20, hI: [70, 10], hD: [70, 10], cI: 20, cD: 20, osc: { hI: [25, 2.4], hD: [25, 2.4], tor: [6, 2.4] } },
   frotar: { hI: [55, 0], cI: 60, hD: [55, 0], cD: 60, tor: 20, osc: { hI: [15, 9], hD: [-15, 9] } },
+  enfadado: { hI: [5, 35], cI: 95, hD: [5, 35], cD: 95, tor: -4 }, // brazos en jarra
+  movil: { hI: [40, 12], cI: 75, hD: [40, 12], cD: 75, cab: [18, 0] }, // mirando el móvil con las dos manos
+  sentado_movil: { pI: 88, rI: 88, pD: 88, rD: 88, alt: -0.44, hI: [40, 12], hD: [40, 12], cI: 75, cD: 75, cab: [18, 0] },
+  manos_arriba: { hI: [40, 50], hD: [40, 50], cI: 90, cD: 90, osc: { hI: [10, 6], hD: [-10, 6] } }, // «¿qué quieres que te diga?»
+  abrazo: { hI: [80, 25], hD: [80, 25], cI: 30, cD: 30 },
 };
+// cara de los muñecos (estilo juguete): por defecto según la pose
+const CARA_POSE = { sorpresa: 'sorpresa', miedo: 'sorpresa', triste: 'triste', enfadado: 'enfadado', brazos_cruzados: 'serio', pensar: 'serio', celebrar: 'feliz', saludar: 'feliz', abrazo: 'feliz' };
 function poseValores(nombre, t) {
   const p = POSES[nombre] || POSES.de_pie;
   const v = { tor: p.tor || 0, cab: [...(p.cab || [0, 0])], hI: [...(p.hI || [0, 8])], hD: [...(p.hD || [0, 8])], cI: p.cI ?? 8, cD: p.cD ?? 8,
@@ -96,7 +106,74 @@ function mezclar(a, b, u) {
   return r;
 }
 
+// Muñeco cabezón (estilo «juguete»): mismas articulaciones que la persona normal, así sirven todas las poses.
+function personaJuguete(o) {
+  const piel = o.piel || '#f2c7a5', camisa = o.camisa || o.color || '#ff7eb6', pantalon = o.pantalon || '#3b4a8c',
+    pelo = o.pelo || '#6b3d22', zapato = o.zapatos || '#ffffff';
+  const g = new THREE.Group(), j = {};
+  const m = (geo, c, op) => malla(geo, c, { rugoso: 0.45, ...op });
+  j.cadera = new THREE.Group(); j.cadera.position.y = 0.9; g.add(j.cadera);
+  j.torso = new THREE.Group(); j.cadera.add(j.torso);
+  const t = m(new THREE.CapsuleGeometry(0.25, 0.22, 8, 40), camisa); t.position.y = 0.3; t.scale.z = 0.8; j.torso.add(t);
+  const vientre = m(new THREE.CapsuleGeometry(0.22, 0.04, 8, 40), pantalon); vientre.position.y = 0.02; vientre.scale.z = 0.85; j.cadera.add(vientre);
+  j.cabeza = new THREE.Group(); j.cabeza.position.y = 0.6; j.torso.add(j.cabeza);
+  const R = 0.4;
+  const cab = esfera(R, piel); cab.position.y = R * 0.95; cab.scale.set(1, 0.96, 0.92); j.cabeza.add(cab);
+  const cy = R * 0.95;
+  // pelo: casquete + flequillo (+ melena)
+  if (o.pelo !== 'no') {
+    const cas = m(new THREE.SphereGeometry(R * 1.06, 40, 28, 0, Math.PI * 2, 0, Math.PI * 0.5), pelo); cas.position.y = cy + 0.02; cas.rotation.x = -0.32; cas.scale.set(1, 0.95, 0.96); j.cabeza.add(cas);
+    const fle = m(new THREE.SphereGeometry(R * 1.02, 40, 16, -Math.PI * 0.42, Math.PI * 0.84, Math.PI * 0.28, Math.PI * 0.14), pelo); fle.position.y = cy + 0.03; fle.rotation.y = 0; j.cabeza.add(fle);
+    if (o.peloLargo) {
+      const mel = m(new THREE.CapsuleGeometry(R * 0.92, R * 0.7, 8, 40), pelo); mel.position.set(0, cy - 0.12, -0.12); mel.scale.set(1.08, 1, 0.7); j.cabeza.add(mel);
+    }
+    if (o.coleta) { const co = esfera(0.14, pelo); co.position.set(0, cy + 0.2, -R * 0.95); j.cabeza.add(co); }
+  }
+  // ojos grandes con brillo
+  const ojos = new THREE.Group(); ojos.position.set(0, cy + 0.02, R * 0.83); j.cabeza.add(ojos);
+  const pupilas = [];
+  for (const sx of [-1, 1]) {
+    const bl = esfera(0.1, '#ffffff'); bl.scale.set(0.95, 1.12, 0.5); bl.position.set(sx * 0.14, 0, 0); ojos.add(bl);
+    const pu = esfera(0.066, '#1c1530'); pu.scale.set(1, 1.15, 0.45); pu.position.set(sx * 0.14, -0.005, 0.045); ojos.add(pu); pupilas.push(pu);
+    const br = esfera(0.022, '#ffffff', { brillo: 0.6 }); br.position.set(sx * 0.14 + 0.025, 0.035, 0.075); ojos.add(br);
+    const ce = m(new THREE.CapsuleGeometry(0.016, 0.07, 4, 12), pelo === 'no' ? '#3a2516' : sombrear(pelo, 0.8)); ce.rotation.z = Math.PI / 2; ce.position.set(sx * 0.14, 0.15, 0.02); ojos.add(ce);
+    j['ceja' + (sx < 0 ? 'D' : 'I')] = ce;
+    const mo = malla(new THREE.CircleGeometry(0.06, 24), '#ff9db0', { op: 0.55, sinSombra: true }); mo.position.set(sx * 0.24, -0.13, 0.03); mo.rotation.y = sx * 0.45; ojos.add(mo);
+  }
+  // bocas (se enseña una según la cara)
+  const bocas = {}, by = cy - 0.17, bz = R * 0.86;
+  const arco = (inv) => { const b = malla(new THREE.TorusGeometry(0.06, 0.014, 8, 24, Math.PI), '#5a1f2a'); b.rotation.z = inv ? 0 : Math.PI; b.position.set(0, by + (inv ? -0.03 : 0.02), bz); return b; };
+  bocas.feliz = arco(false); bocas.triste = arco(true);
+  bocas.serio = m(new THREE.CapsuleGeometry(0.012, 0.07, 4, 12), '#5a1f2a'); bocas.serio.rotation.z = Math.PI / 2; bocas.serio.position.set(0, by, bz);
+  bocas.sorpresa = esfera(0.04, '#5a1f2a'); bocas.sorpresa.scale.set(1, 1.3, 0.4); bocas.sorpresa.position.set(0, by - 0.01, bz);
+  bocas.enfadado = bocas.serio.clone(); bocas.enfadado.rotation.z = Math.PI / 2 + 0.25;
+  for (const k in bocas) { bocas[k].visible = false; j.cabeza.add(bocas[k]); }
+  j.bocas = bocas; j.pupilas = pupilas;
+  if (o.gorra) { const gr = m(new THREE.SphereGeometry(R * 1.08, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.42), o.gorra); gr.position.y = cy + 0.03; j.cabeza.add(gr); const v = cilindro(0.2, 0.2, 0.02, o.gorra); v.scale.z = 0.7; v.position.set(0, cy + 0.2, R * 0.75); j.cabeza.add(v); }
+  if (o.gafas) for (const sx of [-1, 1]) { const ga = malla(new THREE.TorusGeometry(0.11, 0.012, 8, 32), '#1d1d1f'); ga.position.set(sx * 0.14, cy + 0.02, R * 0.92); j.cabeza.add(ga); }
+  // brazos y piernas cortitos
+  for (const [n, sx] of [['I', 1], ['D', -1]]) {
+    const h = new THREE.Group(); h.position.set(sx * 0.3, 0.46, 0); j.torso.add(h); j['h' + n] = h;
+    const bs = m(new THREE.CapsuleGeometry(0.075, 0.12, 6, 24), camisa); bs.position.y = -0.1; h.add(bs);
+    const co = new THREE.Group(); co.position.y = -0.22; h.add(co); j['c' + n] = co;
+    const bi = m(new THREE.CapsuleGeometry(0.065, 0.1, 6, 24), piel); bi.position.y = -0.08; co.add(bi);
+    const mano = esfera(0.08, piel); mano.position.y = -0.19; co.add(mano); j['m' + n] = mano;
+    const p = new THREE.Group(); p.position.set(sx * 0.12, -0.02, 0); j.cadera.add(p); j['p' + n] = p;
+    const mu = m(new THREE.CapsuleGeometry(0.11, 0.24, 6, 24), pantalon); mu.position.y = -0.2; p.add(mu);
+    const ro = new THREE.Group(); ro.position.y = -0.44; p.add(ro); j['r' + n] = ro;
+    const pi = m(new THREE.CapsuleGeometry(0.1, 0.2, 6, 24), pantalon); pi.position.y = -0.18; ro.add(pi);
+    const pie = esfera(0.14, zapato); pie.scale.set(0.95, 0.6, 1.4); pie.position.set(0, -0.4, 0.06); ro.add(pie);
+  }
+  if (o.movil) { // móvil en la mano derecha
+    const mv = caja(0.16, 0.28, 0.03, o.movil === true ? '#2b2b33' : o.movil, { redondo: true }); mv.position.set(0.02, -0.24, 0.08); mv.rotation.x = -0.5; j.cD.add(mv);
+    const pa = caja(0.13, 0.24, 0.005, '#8fd3ff', { brillo: 0.6 }); pa.position.set(0.02, -0.235, 0.098); pa.rotation.x = -0.5; j.cD.add(pa);
+  }
+  g.userData.rig = j;
+  return g;
+}
+
 function persona(o) {
+  if (E === 'juguete') return personaJuguete(o);
   const piel = o.piel || '#e8b48a', camisa = o.camisa || o.color || '#3d7bd9', pantalon = o.pantalon || '#2d3446',
     pelo = o.pelo || '#3a2516', zapato = o.zapatos || '#222222';
   const g = new THREE.Group(), j = {};
@@ -456,7 +533,127 @@ function ala(o) {
   const g = new THREE.Group(); g.add(malla(geo, o.color || '#dfe4ea', { metal: 0.3, rugoso: 0.35 })); return g;
 }
 
+
+// ------------------------------------------------------------------ muebles y salas de colores (estilo juguete)
+function azulejos(c1, c2, n, junta) {
+  return lienzoTextura(512, 512, (x, w, h) => {
+    const k = w / n;
+    for (let i = 0; i < n; i++) for (let j2 = 0; j2 < n; j2++) { x.fillStyle = (i + j2) % 2 || !c2 ? c1 : c2; x.fillRect(i * k, j2 * k, k, k); }
+    if (junta) { x.strokeStyle = junta; x.lineWidth = 6; for (let i = 0; i <= n; i++) { x.beginPath(); x.moveTo(i * k, 0); x.lineTo(i * k, h); x.stroke(); x.beginPath(); x.moveTo(0, i * k); x.lineTo(w, i * k); x.stroke(); } }
+  });
+}
+function planoTex(w, h, tex, rep) {
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(rep[0], rep[1]);
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.8 }));
+  m.receiveShadow = true; return m;
+}
+function mesa(o) {
+  const g = new THREE.Group(), r = o.radio || 0.75, h = o.alto || 0.78;
+  const tab = cilindro(r, r, 0.07, o.color || '#ffffff'); tab.position.y = h; g.add(tab);
+  const pata = cilindro(0.05, 0.05, h, o.pata || '#2b2b33'); pata.position.y = h / 2; g.add(pata);
+  const base = cilindro(0.32, 0.36, 0.05, o.pata || '#2b2b33'); base.position.y = 0.025; g.add(base);
+  return g;
+}
+function silla(o) {
+  const g = new THREE.Group(), c = o.color || '#4aa3ff';
+  const as = caja(0.5, 0.08, 0.5, c, { redondo: true }); as.position.y = 0.46; g.add(as);
+  const re = caja(0.5, 0.55, 0.08, c, { redondo: true }); re.position.set(0, 0.76, -0.22); g.add(re);
+  for (const [x, z] of [[-0.2, -0.2], [0.2, -0.2], [-0.2, 0.2], [0.2, 0.2]]) { const p = cilindro(0.025, 0.025, 0.44, '#f2b31c'); p.position.set(x, 0.22, z); g.add(p); }
+  return g;
+}
+function sofa(o) {
+  const g = new THREE.Group(), c = o.color || '#7ec8e3', an = o.ancho || 2.4;
+  const b = caja(an, 0.45, 0.9, c, { redondo: true }); b.position.y = 0.3; g.add(b);
+  const re = caja(an, 0.7, 0.25, c, { redondo: true }); re.position.set(0, 0.75, -0.35); g.add(re);
+  for (const sx of [-1, 1]) { const br = caja(0.25, 0.6, 0.9, sombrear(c, 0.92), { redondo: true }); br.position.set(sx * (an / 2 - 0.12), 0.45, 0); g.add(br); }
+  return g;
+}
+function planta(o) {
+  const g = new THREE.Group();
+  const ma = cilindro(0.22, 0.17, 0.4, o.maceta || '#ff8a5c'); ma.position.y = 0.2; g.add(ma);
+  for (let i = 0; i < 6; i++) { const h = esfera(0.2, o.color || '#47c76f'); h.scale.set(0.7, 1.4, 0.4); h.position.set(Math.sin(i) * 0.15, 0.6 + (i % 3) * 0.1, Math.cos(i * 2) * 0.12); h.rotation.z = Math.sin(i * 3) * 0.6; g.add(h); }
+  return g;
+}
+function cama(o) {
+  const g = new THREE.Group(), c = o.color || '#ffd6e7';
+  const b = caja(1.6, 0.4, 2.2, '#f5e6d0', { redondo: true }); b.position.y = 0.25; g.add(b);
+  const co = caja(1.62, 0.12, 1.6, c, { redondo: true }); co.position.set(0, 0.5, 0.3); g.add(co);
+  const al = caja(0.9, 0.18, 0.45, '#ffffff', { redondo: true }); al.position.set(0, 0.55, -0.75); g.add(al);
+  const ca = caja(1.7, 1.0, 0.12, '#c99a6b', { redondo: true }); ca.position.set(0, 0.6, -1.1); g.add(ca);
+  return g;
+}
+function taza(o) {
+  const g = new THREE.Group(); const t = cilindro(0.08, 0.07, 0.16, o.color || '#ff6b8a'); t.position.y = 0.08; g.add(t);
+  const asa = malla(new THREE.TorusGeometry(0.045, 0.014, 8, 20), o.color || '#ff6b8a'); asa.position.set(0.09, 0.08, 0); asa.rotation.y = Math.PI / 2; g.add(asa); return g;
+}
+function escritorio(o) {
+  const g = new THREE.Group();
+  const t = caja(1.6, 0.07, 0.8, o.color || '#f4f4f6', { redondo: true }); t.position.y = 0.76; g.add(t);
+  for (const sx of [-1, 1]) { const p = caja(0.06, 0.74, 0.7, '#c9ccd6'); p.position.set(sx * 0.74, 0.37, 0); g.add(p); }
+  const pa = caja(0.7, 0.42, 0.04, '#2b2b33', { redondo: true }); pa.position.set(0, 1.12, -0.2); g.add(pa);
+  const pp = caja(0.64, 0.36, 0.01, '#8fd3ff', { brillo: 0.4 }); pp.position.set(0, 1.12, -0.175); g.add(pp);
+  const pi = cilindro(0.03, 0.03, 0.15, '#2b2b33'); pi.position.set(0, 0.86, -0.2); g.add(pi);
+  return g;
+}
+function corazon(o) {
+  const g = new THREE.Group(), c = o.color || '#ff3b5c';
+  const f = new THREE.Shape(); f.moveTo(0, -0.5); f.bezierCurveTo(-0.6, -0.05, -0.55, 0.45, 0, 0.2); f.bezierCurveTo(0.55, 0.45, 0.6, -0.05, 0, -0.5);
+  const m = malla(new THREE.ExtrudeGeometry(f, { depth: 0.18, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.06, bevelSegments: 4, curveSegments: 24 }), c); m.position.z = -0.09; g.add(m);
+  return g;
+}
+function salaJuguete(escena, sc, m) {
+  const add = (o, x, y, z, ry = 0) => { o.position.set(x, y, z); o.rotation.y = ry; escena.add(o); return o; };
+  const T = {
+    cocina: { pared: ['#fff1b8', '#ffe98f'], suelo: ['#ffd1e0', '#ffffff'], zocalo: '#a8ecd9' },
+    salon: { pared: ['#e6dcff', '#d9ccff'], suelo: ['#f6d7b5', '#ecc79c'], zocalo: '#ffffff' },
+    oficina: { pared: ['#d6efff', '#c4e6ff'], suelo: ['#e3e6ee', '#d4d8e3'], zocalo: '#ffffff' },
+    dormitorio: { pared: ['#ffe0ec', '#ffd2e3'], suelo: ['#f3dcc0', '#e9cba6'], zocalo: '#ffffff' },
+    teatro: { pared: ['#6a2fd1', '#5c27bd'], suelo: ['#ffc0d8', '#ffadc9'], zocalo: '#ff4f8b' },
+  }[m];
+  const ps = azulejos(T.suelo[0], T.suelo[1], 2, null);
+  const sue = planoTex(40, 40, ps, [20, 20]); sue.rotation.x = -Math.PI / 2; escena.add(sue);
+  const pw = azulejos(T.pared[0], T.pared[1], m === 'teatro' ? 1 : 4, m === 'teatro' ? null : '#ffffff');
+  const pared = planoTex(40, 12, pw, [m === 'teatro' ? 1 : 20, m === 'teatro' ? 1 : 6]); pared.position.set(0, 6, -3.5); escena.add(pared);
+  const zo = caja(40, 0.25, 0.1, T.zocalo); zo.position.set(0, 0.12, -3.45); escena.add(zo);
+  if (m === 'teatro') { // cortinas rojas a los lados
+    for (const sx of [-1, 1]) for (let k = 0; k < 4; k++) { const c = cilindro(0.28, 0.28, 12, '#e8264f'); c.position.set(sx * (2.6 + k * 0.45), 6, -3.2 + k * 0.05); escena.add(c); }
+    return;
+  }
+  if (sc.ventana !== false) { // ventana con cielo y nubes
+    const vx = sc.ventanaX ?? 0;
+    const marco = caja(2.3, 1.7, 0.12, '#ffffff', { redondo: true }); marco.position.set(vx, 2.55, -3.44); escena.add(marco);
+    const cielo = malla(new THREE.PlaneGeometry(2.0, 1.4), '#8fd3ff', { brillo: 0.35 }); cielo.position.set(vx, 2.55, -3.36); escena.add(cielo);
+    const nu = esfera(0.18, '#ffffff', { brillo: 0.3 }); nu.scale.set(2, 1, 0.3); nu.position.set(vx - 0.4, 2.8, -3.3); escena.add(nu);
+    const so = esfera(0.16, '#ffe14d', { brillo: 0.5 }); so.scale.z = 0.3; so.position.set(vx + 0.6, 2.95, -3.3); escena.add(so);
+    const cruz = caja(0.06, 1.4, 0.04, '#ffffff'); cruz.position.set(vx, 2.55, -3.32); escena.add(cruz);
+  }
+  if (m === 'cocina') {
+    for (const x of [-4.2, -2.4, 2.4, 4.2]) { const mu = caja(1.75, 0.95, 0.7, '#a8ecd9', { redondo: true }); mu.position.set(x, 0.48, -3.05); escena.add(mu);
+      const en = caja(1.8, 0.06, 0.75, '#ffffff'); en.position.set(x, 0.98, -3.05); escena.add(en);
+      const ti = caja(0.3, 0.05, 0.04, '#ffffff'); ti.position.set(x, 0.75, -2.68); escena.add(ti); }
+    const ne = caja(0.9, 1.9, 0.75, '#ff5a6e', { redondo: true }); ne.position.set(3.0, 0.95, -2.9); escena.add(ne);
+    if (sc.taza !== false) add(taza({ color: '#ff6b8a' }), -2.2, 1.01, -3.0);
+  }
+  if (m === 'salon') { add(sofa({ color: '#7ec8e3' }), -2.8, 0, -2.6); add(planta({}), 3.2, 0, -2.9); }
+  if (m === 'oficina') { add(escritorio({}), -3.2, 0, -2.7); add(planta({}), 3.4, 0, -2.9); }
+  if (m === 'dormitorio') { add(planta({ color: '#ff8fb1' }), 3.2, 0, -2.9); }
+}
+function exteriorJuguete(escena, sc) {
+  const add = (o, x, y, z, ry = 0) => { o.position.set(x, y, z); o.rotation.y = ry; escena.add(o); return o; };
+  add(suelo(sc.colorSuelo || '#9be36b', 120), 0, 0, 0);
+  for (const [x, z, h, c] of [[-9, -22, 9, '#8e7cc3'], [2, -26, 12, '#7b68b5'], [12, -20, 8, '#9b8bd0']]) {
+    const mo = malla(new THREE.ConeGeometry(h * 0.8, h, 4), c); mo.position.set(x, h / 2, z); mo.rotation.y = Math.PI / 4; escena.add(mo);
+    const ni = malla(new THREE.ConeGeometry(h * 0.27, h * 0.33, 4), '#ffffff'); ni.position.set(x, h - h * 0.165 + 0.02, z); ni.rotation.y = Math.PI / 4; escena.add(ni);
+  }
+  add(casa({ color: '#ff8a8a', ancho: 3.5 }), -5, 0, -6, 0.3);
+  for (const [x, z] of [[4.5, -4], [6, -7], [-8, -3]]) { const t = cilindro(0.15, 0.2, 0.8, '#8b5a3c'); t.position.set(x, 0.4, z); escena.add(t);
+    for (let k = 0; k < 3; k++) { const c = malla(new THREE.ConeGeometry(1.1 - k * 0.25, 1.1, 24), '#2fae6b'); c.position.set(x, 1.2 + k * 0.6, z); escena.add(c); } }
+  if (sc.banco !== false) { const b = caja(2, 0.1, 0.5, '#c0392b', { redondo: true }); b.position.set(0, 0.5, -0.4); escena.add(b); const r = caja(2, 0.4, 0.08, '#c0392b', { redondo: true }); r.position.set(0, 0.8, -0.65); escena.add(r);
+    for (const sx of [-0.85, 0.85]) { const p = caja(0.08, 0.5, 0.5, '#2b2b33'); p.position.set(sx, 0.25, -0.4); escena.add(p); } }
+}
+
 const MODELOS = {
+  mesa, silla, sofa, planta, cama, taza, escritorio, corazon,
   molecula, iman, ala,
   persona, arbol, palmera, edificio, casa, farola, coche, fogata, barco, balsa, roca, nube, telefono, chip, satelite, planeta, bateria,
   router, microondas, avion, servidor, antena, cable, flecha, ondas, flujo, red, bobina, texto3d, particulas, mar,
@@ -485,6 +682,15 @@ function luces(escena, tipo) {
   escena.add(sol, new THREE.HemisphereLight(L[2], L[3], L[4]));
 }
 function mundo(escena, sc) {
+  if (E === 'juguete') {
+    const m = sc.mundo || 'cocina';
+    escena.background = new THREE.Color(sc.cielo || (m === 'calle' ? '#8fd3ff' : '#fff1b8'));
+    const sol = new THREE.DirectionalLight('#ffffff', 2.2); sol.position.set(4, 9, 7); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
+    const scm = sol.shadow.camera; scm.left = scm.bottom = -8; scm.right = scm.top = 8; scm.far = 40; sol.shadow.bias = -0.0005; sol.shadow.radius = 6;
+    escena.add(sol, new THREE.HemisphereLight('#ffffff', '#ffd9e6', 1.5), new THREE.AmbientLight('#ffffff', 0.35));
+    if (m === 'calle') exteriorJuguete(escena, sc); else salaJuguete(escena, sc, m);
+    return;
+  }
   const m = sc.mundo || 'vacio', fondo = sc.cielo || ({ ciudad: '#9cc3e6', pueblo: '#9aa4ad', bosque: '#a9c9b0', playa: '#8fd0f0', isla: '#8fd0f0', habitacion: '#e9e3d8',
     estudio: '#eef1f6', espacio: '#05060c', carretera: '#7d8791', vacio: '#eef1f6' })[m] || '#eef1f6';
   escena.background = new THREE.Color(fondo);
@@ -617,6 +823,24 @@ function animarPersona(item, u, Tesc, dur) {
   let v = mezclar(poseValores(previa, Tesc), poseValores(ultimaPose, Tesc), suave(mezclaU));
   if (andando) { const fase = (Tesc * (correr ? 11 : 7.5)); v = mezclar(v, andarValores(fase, correr), 1); }
   aplicarPose(g, v);
+  const j = g.userData.rig;
+  if (j.bocas) { // cara del muñeco: «cara» en el guion o según la pose; «habla» mueve la boca
+    let cara = o.cara || CARA_POSE[ultimaPose] || 'feliz';
+    for (const k of (o.anim || [])) if (k.cara && u >= k.t) cara = k.cara;
+    let habla = !!o.habla;
+    for (const k of (o.anim || [])) if (k.habla !== undefined && u >= k.t) habla = k.habla;
+    const abre = habla && Math.sin(Tesc * 17) > 0.1;
+    for (const k in j.bocas) j.bocas[k].visible = abre ? k === 'sorpresa' : k === cara;
+    const ang = cara === 'enfadado' ? 0.35 : cara === 'triste' ? -0.3 : cara === 'sorpresa' ? 0 : 0;
+    const alto = cara === 'sorpresa' ? 0.035 : 0;
+    j.cejaI.rotation.z = Math.PI / 2 - ang; j.cejaD.rotation.z = Math.PI / 2 + ang;
+    j.cejaI.position.y = j.cejaD.position.y = 0.15 + alto;
+    const mx = pista(o, 'mirada', u, [0, 0]); // hacia dónde miran las pupilas
+    j.pupilas.forEach((p, k) => { p.position.x = (k ? 1 : -1) * 0.14 + mx[0] * 0.03; p.position.y = -0.005 + mx[1] * 0.03; });
+    // parpadeo
+    const parp = ((Tesc + (o.pos?.[0] || 0)) % 3.1) < 0.09;
+    j.pupilas.forEach((p) => { p.scale.y = parp ? 0.15 : 1.15; });
+  }
   if (v.tumbado > 0.5) { g.rotation.z = Math.PI / 2; g.position.y += 0.2; } else g.rotation.z = 0;
   const e = o.esc ?? 1; g.scale.setScalar(e);
 }

@@ -3644,7 +3644,8 @@
   "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
  },
  {
   "ruta": "largos/1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia",
@@ -3655,7 +3656,8 @@
   "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
  },
  {
   "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia",
@@ -3666,7 +3668,8 @@
   "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
  },
  {
   "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
@@ -3677,7 +3680,8 @@
   "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
  },
  {
   "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
@@ -3688,7 +3692,8 @@
   "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
  },
  {
   "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
@@ -3699,7 +3704,8 @@
   "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
  },
  {
   "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa",
@@ -3708,6 +3714,62 @@
   "url": "https://youtu.be/FksWXWi9JZk",
   "publicar_local": "2026-12-15T03:36:00+01:00",
   "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-15T08:58:18+00:00"
+ },
+ {
+  "ruta": "largos/1215-09-largo-mundo-en-4-horas-15-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "Nu0uq1J95TY",
+  "url": "https://youtu.be/Nu0uq1J95TY",
+  "publicar_local": "2026-12-15T10:23:00+01:00",
+  "subido": "2026-12-15T08:58:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
+  "franja": "fijo",
+  "youtube": "NZ-9QVjCF3E",
+  "url": "https://youtu.be/NZ-9QVjCF3E",
+  "publicar_local": "2026-12-15T10:13:00+01:00",
+  "subido": "2026-12-15T08:58:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
+  "franja": "fijo",
+  "youtube": "ruemYc-IVpw",
+  "url": "https://youtu.be/ruemYc-IVpw",
+  "publicar_local": "2026-12-15T10:33:00+01:00",
+  "subido": "2026-12-15T08:58:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
+  "franja": "fijo",
+  "youtube": "yWkIs6lm_FU",
+  "url": "https://youtu.be/yWkIs6lm_FU",
+  "publicar_local": "2026-12-15T10:53:00+01:00",
+  "subido": "2026-12-15T08:58:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
+  "franja": "fijo",
+  "youtube": "lP7YY9yvgmE",
+  "url": "https://youtu.be/lP7YY9yvgmE",
+  "publicar_local": "2026-12-15T11:13:00+01:00",
+  "subido": "2026-12-15T08:58:18+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

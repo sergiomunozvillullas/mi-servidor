@@ -1992,6 +1992,48 @@
    "fecha": "2026-12-15",
    "hora": "20:53",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026",
+   "fecha": "2026-12-15",
+   "hora": "22:08",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen",
+   "fecha": "2026-12-15",
+   "hora": "22:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-21-ataque-drones-colombia",
+   "fecha": "2026-12-15",
+   "hora": "21:58",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-21-contexto-drones-colombia",
+   "fecha": "2026-12-15",
+   "hora": "22:18",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-21-g20-alianza-anti-trump",
+   "fecha": "2026-12-15",
+   "hora": "22:38",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-21-turquia-cazas-f35",
+   "fecha": "2026-12-15",
+   "hora": "22:58",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-21-exito-contra-ebola",
+   "fecha": "2026-12-15",
+   "hora": "23:18",
+   "ahora": true
   }
  ]
 }

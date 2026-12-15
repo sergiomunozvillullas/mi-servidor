@@ -3860,7 +3860,8 @@
   "subido": "2026-12-15T18:18:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T20:43:55+00:00"
  },
  {
   "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026",
@@ -3871,6 +3872,7 @@
   "subido": "2026-12-15T18:18:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T20:43:55+00:00"
  }
 ]

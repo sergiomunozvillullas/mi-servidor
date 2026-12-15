@@ -1,155 +1,5 @@
 [
  {
-  "t": "2026-12-09T09:04:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city",
-  "url": "https://youtu.be/iz-wIqYhk5o"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "alerta",
-  "texto": "«🇬🇧 Reino Unido enviará más misiles de largo alcance a Ucrania» está despegando: +24 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
-  "url": "https://youtu.be/82aVmoVDj1o"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "alerta",
-  "texto": "«🇧🇷 Evacúan la Cancillería de Brasil por una amenaza con bomba» está despegando: +66 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v",
-  "url": "https://youtu.be/vjkr0JkZ65Y"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "alerta",
-  "texto": "«📈 Los bancos centrales vuelven a subir los tipos de interés» está despegando: +53 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante",
-  "url": "https://youtu.be/1gFZ5oPsO00"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante"
- },
- {
-  "t": "2026-12-09T09:04:29+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-21-muere-frank-miller-creador-de-300-y-sin-city» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city"
- },
- {
-  "t": "2026-12-09T12:49:22+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Reino Unido destapa cientos de redes glo, EE. UU. al borde del cierre de Gobierno , Histórica maniobra espacial de Europa y , El Supremo confirma la absolución defini)"
- },
- {
-  "t": "2026-12-10T01:02:02+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Ataque con dron contra helicóptero presi, Las claves del ataque con dron en Colomb, Ataque masivo de Ucrania en Rostov deja , Aplazan la votación sobre Gibraltar en l, El Supremo de EE. UU. cuestiona las depo)"
- },
- {
-  "t": "2026-12-10T01:02:06+00:00",
-  "tipo": "programado",
-  "texto": "«Atentado en Colombia y revés judicial para Trump 🔴» subido y programado para el 10/12/2026 a las 02:27",
-  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia",
-  "cuando": "2026-12-10T02:27:00+01:00",
-  "url": "https://youtu.be/ql0t8vS4W2Y"
- },
- {
-  "t": "2026-12-10T01:02:18+00:00",
-  "tipo": "programado",
-  "texto": "«Atentados con dron en Colombia: presidente y Espriella denuncian 🚨» subido y programado para el 10/12/2026 a las 02:47",
-  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella",
-  "cuando": "2026-12-10T02:47:00+01:00",
-  "url": "https://youtu.be/L_ux6wpwWLk"
- },
- {
-  "t": "2026-12-10T01:02:21+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque con dron contra helicóptero presidencial en Colombia 🚁 #Shorts» subido y programado para el 10/12/2026 a las 02:17",
-  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto",
-  "cuando": "2026-12-10T02:17:00+01:00",
-  "url": "https://youtu.be/9qtakNQrPI4"
- },
- {
-  "t": "2026-12-10T01:02:23+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del ataque con dron en Colombia ⚠️ #Shorts» subido y programado para el 10/12/2026 a las 02:37",
-  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia",
-  "cuando": "2026-12-10T02:37:00+01:00",
-  "url": "https://youtu.be/H7NuJg4YOC4"
- },
- {
-  "t": "2026-12-10T01:02:25+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque masivo de Ucrania en Rostov deja ocho muertos 💥 #Shorts» subido y programado para el 10/12/2026 a las 02:57",
-  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog",
-  "cuando": "2026-12-10T02:57:00+01:00",
-  "url": "https://youtu.be/-qeKYG_wXeA"
- },
- {
-  "t": "2026-12-10T01:02:27+00:00",
-  "tipo": "programado",
-  "texto": "«Aplazan la votación sobre Gibraltar en la Eurocámara 🇪🇺 #Shorts» subido y programado para el 10/12/2026 a las 03:17",
-  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp",
-  "cuando": "2026-12-10T03:17:00+01:00",
-  "url": "https://youtu.be/Yyr6g7vVCos"
- },
- {
-  "t": "2026-12-10T01:02:29+00:00",
-  "tipo": "programado",
-  "texto": "«El Supremo de EE. UU. cuestiona las deportaciones de Trump ⚖️ #Shorts» subido y programado para el 10/12/2026 a las 03:37",
-  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump",
-  "cuando": "2026-12-10T03:37:00+01:00",
-  "url": "https://youtu.be/t0T3Xg6dluw"
- },
- {
-  "t": "2026-12-10T01:02:33+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia"
- },
- {
-  "t": "2026-12-10T01:02:34+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1210-01-largo-atentados-dron-colombia-presidente-espriella"
- },
- {
-  "t": "2026-12-10T01:02:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-01-colombia-atentado-dron-presidente-pasto"
- },
- {
-  "t": "2026-12-10T01:02:37+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-01-claves-ataque-dron-helicoptero-colombia"
- },
- {
-  "t": "2026-12-10T01:02:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-01-ucrania-ataque-masivo-rostov-taganrog"
- },
- {
   "t": "2026-12-10T01:02:39+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3513,5 +3363,51 @@
   "tipo": "borrado",
   "texto": "MP4 de «1215-13-corte-penal-internacional-recibe-premio-sajarov» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov"
+ },
+ {
+  "t": "2026-12-15T20:43:55+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ataque con drones en Colombia 🇨🇴, El peligro de los drones en conflictos ⚠, Nueva alianza en el G20 🌎, Turquía vuelve a comprar cazas ✈️, Victoria contra el Ébola 🧪)"
+ },
+ {
+  "t": "2026-12-15T20:44:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam",
+  "url": "https://youtu.be/M8bZNCYnQzs"
+ },
+ {
+  "t": "2026-12-15T20:44:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026",
+  "url": "https://youtu.be/uFI126g6paw"
+ },
+ {
+  "t": "2026-12-15T20:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en el G20: Europa encara a Putin por Ucrania ⚡» está despegando: +100 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
+  "url": "https://youtu.be/ZVW8MT214Ik"
+ },
+ {
+  "t": "2026-12-15T20:44:02+00:00",
+  "tipo": "alerta",
+  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦» está despegando: +80 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
+  "url": "https://youtu.be/ruemYc-IVpw"
+ },
+ {
+  "t": "2026-12-15T20:44:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam"
+ },
+ {
+  "t": "2026-12-15T20:44:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-19-largo-mundo-en-4-horas-15-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026"
  }
 ]

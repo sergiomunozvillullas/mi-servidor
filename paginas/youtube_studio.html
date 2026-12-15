@@ -1126,14 +1126,20 @@
   function precargar(c) {  // el otro canal se carga por detrás: así el cambio es instantáneo
     if (DD[c]) return;
     fetch("/youtube/api/datos?canal=" + c, { cache: "no-store", credentials: "same-origin" }).then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) { if (d && !DD[c]) DD[c] = d; }).catch(function () {});
+      .then(function (d) { if (d) { guardarLocal(c, d); if (!DD[c]) DD[c] = d; } }).catch(function () {});
   }
+  function guardarLocal(c, d) { try { localStorage.setItem("studio_" + c, JSON.stringify(d)); } catch (e) {} }
+  function leerLocal(c) { try { return JSON.parse(localStorage.getItem("studio_" + c) || "null"); } catch (e) { return null; } }
   function cargar(manual) {
     if (manual) $("refrescar").classList.add("girando");
+    if (!DD[CANAL]) {  // lo de la última visita se enseña al instante; lo nuevo llega por detrás
+      var g = leerLocal(CANAL);
+      if (g) { DD[CANAL] = g; D = g; pintar(); cargando(CANAL, false); }
+    }
     fetch("/youtube/api/datos?canal=" + CANAL, { cache: "no-store", credentials: "same-origin" }).then(function (r) {
       if (r.redirected || r.status === 401 || r.status === 302) { location.href = "/entrar?siguiente=/youtube"; throw 0; }
       return r.json();
-    }).then(function (d) { DD[d.canal_id || CANAL] = d; if ((d.canal_id || CANAL) === CANAL) { D = d; pintar(); } if (manual) tostada("Actualizado");
+    }).then(function (d) { DD[d.canal_id || CANAL] = d; guardarLocal(d.canal_id || CANAL, d); if ((d.canal_id || CANAL) === CANAL) { D = d; pintar(); } if (manual) tostada("Actualizado");
       setTimeout(function () { precargar(SIG[CANAL]); precargar(SIG[SIG[CANAL]]); precargar(SIG[SIG[SIG[CANAL]]]); }, 1500); }).catch(function (e) { if (e !== 0) tostada("No pude cargar los datos"); })
       .then(function () { $("refrescar").classList.remove("girando"); cargando(CANAL, false); });
   }

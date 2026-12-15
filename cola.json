@@ -1,0 +1,15 @@
+{
+ "zona": "Europe/Madrid",
+ "limite_diario": 10,
+ "franjas": [
+  {
+   "id": "que_harias",
+   "nombre": "🤔 ¿Qué harías?",
+   "hora": "19:30",
+   "tipo": "short vertical: serie «¿Qué harías?» (1 parte al día, en orden)",
+   "tema": "Short · dilema en 3 partes (contexto, opción A, opción B), muñecos 3D estilo juguete",
+   "videos": []
+  }
+ ],
+ "fijos": []
+}

@@ -153,8 +153,11 @@ def main():
         acc, avi = [t for t in xs if t[0] == "accidente"], [t for t in xs if t[0] == "avion"]
         mezcla = [x for par in zip(acc, avi) for x in par]
         return mezcla + [t for t in xs if t not in mezcla]
-    trabajos = [(t, "vertical") for t in orden(pend["vertical"])[:a.shorts]] + \
-               [(t, "horizontal") for t in [x for x in orden(pend["horizontal"]) if x[0] == "accidente"][:a.largos]]
+    # se preparan temas de reserva: si uno falla (Gemini saturado, sin artículo…), se usa el siguiente
+    trabajos = [(t, "vertical") for t in orden(pend["vertical"])[:a.shorts + 3]] + \
+               [(t, "horizontal") for t in [x for x in orden(pend["horizontal"]) if x[0] == "accidente"][:a.largos + 2]]
+    hechos_fmt = {"vertical": 0, "horizontal": 0}
+    objetivo = {"vertical": a.shorts, "horizontal": a.largos}
     horas = a.horas.split(",")
     cola_f = rama / "cola.json"
     cola = json.loads(cola_f.read_text(encoding="utf-8")) if cola_f.exists() else {"zona": "Europe/Madrid", "limite_diario": 10, "franjas": []}
@@ -162,6 +165,8 @@ def main():
     hoy = datetime.now(N.ZONA).strftime("%Y-%m-%d")
     hechos_ok, k = [], 0
     for (tipo, titulo), formato in trabajos:
+        if hechos_fmt[formato] >= objetivo[formato]:
+            continue
         titulo_wiki, texto = wikipedia(titulo)
         if not texto:
             N.aviso(f"  (sin artículo de Wikipedia: {titulo})")
@@ -195,6 +200,7 @@ def main():
         hechos.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tema": titulo, "formato": formato,
                        "slug": slug, "titulo": v.get("titulo", "")})
         hechos_ok.append(v.get("titulo", ""))
+        hechos_fmt[formato] += 1
     cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     hechos_f.write_text(json.dumps(hechos, ensure_ascii=False, indent=1), encoding="utf-8")
     (rama / "pase_equipo.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),

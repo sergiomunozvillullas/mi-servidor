@@ -932,7 +932,8 @@
   "subido": "2026-12-15T07:52:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T15:04:22+00:00"
  },
  {
   "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
@@ -943,7 +944,8 @@
   "subido": "2026-12-15T07:52:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T15:04:22+00:00"
  },
  {
   "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida",
@@ -952,6 +954,40 @@
   "url": "https://youtu.be/9rL4GULC8m0",
   "publicar_local": "2026-12-15T17:30:00+01:00",
   "subido": "2026-12-15T07:52:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-15T15:04:22+00:00"
+ },
+ {
+  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
+  "franja": "fijo",
+  "youtube": "kL0nhw3m8N0",
+  "url": "https://youtu.be/kL0nhw3m8N0",
+  "publicar_local": "2026-12-15T19:30:00+01:00",
+  "subido": "2026-12-15T15:04:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-la-barrera-del-sonido",
+  "franja": "fijo",
+  "youtube": "oPWwg-3ausM",
+  "url": "https://youtu.be/oPWwg-3ausM",
+  "publicar_local": "2026-12-15T21:00:00+01:00",
+  "subido": "2026-12-15T15:04:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-secreto-de-las-estelas",
+  "franja": "fijo",
+  "youtube": "23-dkL0CQD0",
+  "url": "https://youtu.be/23-dkL0CQD0",
+  "publicar_local": "2026-12-15T22:30:00+01:00",
+  "subido": "2026-12-15T15:04:22+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

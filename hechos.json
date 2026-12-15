@@ -663,5 +663,26 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-3142-lapa-tragedia-buenos-aires",
   "titulo": "La ALARMA de 52 segundos que NINGÚN piloto escuchó ✈️"
+ },
+ {
+  "t": "2026-12-15T14:34+00:00",
+  "tema": "Charles Lindbergh",
+  "formato": "vertical",
+  "slug": "cn-charles-lindbergh-cruce-atlantico",
+  "titulo": "El vuelo imposible de Charles Lindbergh ✈️"
+ },
+ {
+  "t": "2026-12-15T14:44+00:00",
+  "tema": "Barrera del sonido",
+  "formato": "vertical",
+  "slug": "cn-la-barrera-del-sonido",
+  "titulo": "¿Existía un muro invisible en el cielo? ✈️"
+ },
+ {
+  "t": "2026-12-15T14:56+00:00",
+  "tema": "Estela de condensación",
+  "formato": "vertical",
+  "slug": "cn-el-secreto-de-las-estelas",
+  "titulo": "El secreto oculto tras las estelas de avión ✈️"
  }
 ]

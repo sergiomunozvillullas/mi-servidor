@@ -477,6 +477,21 @@
    "ruta": "largos/cn-vuelo-3142-lapa-tragedia-buenos-aires",
    "fecha": "2026-12-15",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
+   "fecha": "2026-12-15",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-la-barrera-del-sonido",
+   "fecha": "2026-12-15",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-el-secreto-de-las-estelas",
+   "fecha": "2026-12-15",
+   "hora": "22:30"
   }
  ]
 }

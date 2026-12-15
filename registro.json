@@ -2789,5 +2789,93 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-tragedia-vuelo-2933-lamia-chapecoense» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense"
+ },
+ {
+  "t": "2026-12-15T15:04:25+00:00",
+  "tipo": "programado",
+  "texto": "«El vuelo imposible de Charles Lindbergh ✈️ #Shorts» subido y programado para el 15/12/2026 a las 19:30",
+  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
+  "cuando": "2026-12-15T19:30:00+01:00",
+  "url": "https://youtu.be/kL0nhw3m8N0"
+ },
+ {
+  "t": "2026-12-15T15:04:28+00:00",
+  "tipo": "programado",
+  "texto": "«¿Existía un muro invisible en el cielo? ✈️ #Shorts» subido y programado para el 15/12/2026 a las 21:00",
+  "ruta": "shorts/cn-la-barrera-del-sonido",
+  "cuando": "2026-12-15T21:00:00+01:00",
+  "url": "https://youtu.be/oPWwg-3ausM"
+ },
+ {
+  "t": "2026-12-15T15:04:31+00:00",
+  "tipo": "programado",
+  "texto": "«El secreto oculto tras las estelas de avión ✈️ #Shorts» subido y programado para el 15/12/2026 a las 22:30",
+  "ruta": "shorts/cn-el-secreto-de-las-estelas",
+  "cuando": "2026-12-15T22:30:00+01:00",
+  "url": "https://youtu.be/23-dkL0CQD0"
+ },
+ {
+  "t": "2026-12-15T15:04:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
+  "url": "https://youtu.be/8eyyl4W8Yi4"
+ },
+ {
+  "t": "2026-12-15T15:04:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
+  "url": "https://youtu.be/rLZv27Q5CNU"
+ },
+ {
+  "t": "2026-12-15T15:04:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico"
+ },
+ {
+  "t": "2026-12-15T15:04:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-la-barrera-del-sonido"
+ },
+ {
+  "t": "2026-12-15T15:04:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-secreto-de-las-estelas"
+ },
+ {
+  "t": "2026-12-15T15:04:35+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que giró al revés: Vuelo 585 ✈️» está despegando: +52 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
+  "url": "https://youtu.be/U0E9eKCJN48"
+ },
+ {
+  "t": "2026-12-15T15:04:35+00:00",
+  "tipo": "alerta",
+  "texto": "«El fatídico secreto de la playa de los aviones ✈️» está despegando: +152 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
+  "url": "https://youtu.be/8eyyl4W8Yi4"
+ },
+ {
+  "t": "2026-12-15T15:04:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-tragedia-vuelo-980-princesa-juliana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana"
+ },
+ {
+  "t": "2026-12-15T15:04:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-hermanos-wright-primer-vuelo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-hermanos-wright-primer-vuelo"
+ },
+ {
+  "t": "2026-12-15T15:04:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-amelia-earhart-la-leyenda-desaparecida» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida"
  }
 ]

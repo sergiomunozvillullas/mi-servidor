@@ -39,8 +39,13 @@ CANALES = {
 }
 
 
+_hilo = threading.local()  # canal y archivos ya traídos, para preparar los datos en segundo plano
+
+
 def _cid():
     """Canal elegido en la web (?canal=2 → El Mundo en 4 Horas; si no, Universo Curioso ES)."""
+    if getattr(_hilo, "cid", None):
+        return _hilo.cid
     try:
         c = request.values.get("canal")
         return c if c in CANALES else "1"
@@ -67,6 +72,9 @@ def _redirect():
 
 
 def _leer_rama(nombre, rama=None):
+    pre = getattr(_hilo, "pre", None)
+    if pre is not None and (nombre, rama or _rama()) in pre:
+        return pre[(nombre, rama or _rama())]
     r = vc._gh("GET", f"/contents/{nombre}?ref={rama or _rama()}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
     return r.text if r.status_code == 200 else None
 
@@ -80,6 +88,9 @@ def _canal():
 
 
 def _secreto_existe(nombre):
+    pre = getattr(_hilo, "pre", None)
+    if pre is not None and ("secreto", nombre) in pre:
+        return pre[("secreto", nombre)]
     try:
         return vc._gh("GET", f"/actions/secrets/{nombre}", timeout=20).status_code == 200
     except requests.RequestException:
@@ -284,10 +295,71 @@ def _datos():
             "redirect": _redirect(), "ahora": ahora.isoformat()}
 
 
+ARCHIVOS_DATOS = ("cola.json", "publicados.json", "estadisticas.json", "pausa", "registro.json", "seguimiento.json",
+                  "informes.json", "estado.json", "tendencias.json", "playlists.json")
+
+
+def _datos_canal(cid):
+    """Datos de un canal sin petición web: trae todos los archivos de GitHub A LA VEZ (antes, uno detrás de otro: ~10 s)."""
+    from concurrent.futures import ThreadPoolExecutor
+    rama = CANALES[cid]["rama"]
+    tareas = [(n, rama) for n in ARCHIVOS_DATOS] + [("equipo.json", "videos")]
+    secretos = [CANALES[cid]["secreto"], "GOOGLE_AI_KEY"]
+    _hilo.cid = cid
+    try:
+        with ThreadPoolExecutor(12) as ex:
+            leidos = list(ex.map(lambda t: _leer_rama(*t), tareas))
+            sec = list(ex.map(_secreto_existe, secretos))
+        _hilo.pre = dict(zip(tareas, leidos))
+        _hilo.pre.update({("secreto", n): v for n, v in zip(secretos, sec)})
+        return _datos()
+    finally:
+        _hilo.cid = None
+        _hilo.pre = None
+
+
+_refrescando = set()
+
+
+def _refrescar(cid):
+    if cid in _refrescando:
+        return
+    _refrescando.add(cid)
+    def tarea():
+        try:
+            _cache["datos" + cid] = (time.time(), _datos_canal(cid))
+        except Exception as e:  # noqa: BLE001
+            print(f"[studio] no pude refrescar el canal {cid}: {e}", flush=True)
+        finally:
+            _refrescando.discard(cid)
+    threading.Thread(target=tarea, daemon=True).start()
+
+
+def _precarga():
+    """Mantiene los 4 canales siempre preparados: la web abre al instante con los datos de hace como mucho 3 min."""
+    time.sleep(20)
+    while True:
+        for cid in CANALES:
+            _refrescar(cid)
+            time.sleep(5)
+        time.sleep(180)
+
+
+threading.Thread(target=_precarga, daemon=True).start()
+
+
 @bp.route("/youtube/api/datos")
 @comun.requiere_login
 def api_datos():
-    return jsonify(_cacheado("datos" + _cid(), 60, _datos))
+    cid = _cid()
+    guardado = _cache.get("datos" + cid)
+    if guardado:  # se responde ya con lo guardado y, si tiene más de 1 min, se actualiza por detrás
+        if time.time() - guardado[0] > 60:
+            _refrescar(cid)
+        return jsonify(guardado[1])
+    valor = _datos_canal(cid)
+    _cache["datos" + cid] = (time.time(), valor)
+    return jsonify(valor)
 
 
 @bp.route("/youtube/logo")

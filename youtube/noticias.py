@@ -61,7 +61,10 @@ def modelos(clave):
         ver = float(v.group(1)) if v else 0
         tipo = 0 if "flash" in n and "lite" not in n else 1 if "lite" in n else 2  # flash > flash-lite > pro (cuota)
         return (tipo, -ver, len(n))
-    orden = sorted(buenos, key=nota)[:5]
+    flash = [n for n in sorted(buenos, key=nota) if "lite" not in n and "flash" in n][:4]
+    lite = [n for n in sorted(buenos, key=nota) if "lite" in n][:3]
+    orden = [x for par in zip(flash, lite + [None] * 4) for x in par if x] + [n for n in lite if n not in flash]  # alterna flash / lite
+    orden = list(dict.fromkeys(orden))[:7]
     aviso(f"  modelos Gemini disponibles: {', '.join(orden) or 'ninguno'}")
     return orden or list(MODELOS_RESERVA)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
@@ -132,8 +135,9 @@ def gemini(prompt):
                          "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}}).encode()
     ultimo = None
     mods = modelos(clave)
-    for ronda in range(3):  # 3 intentos: si Google está saturado, espera un minuto y vuelve a probar
-        for m in mods:
+    muertos = set()
+    for ronda in range(5):  # 5 rondas: si Google está saturado (503 por la tarde), espera cada vez más y vuelve a probar
+        for m in [x for x in mods if x not in muertos]:
             try:
                 r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                            data=cuerpo, headers={"Content-Type": "application/json", "x-goog-api-key": clave})
@@ -141,9 +145,11 @@ def gemini(prompt):
                 return json.loads(texto)
             except Exception as e:  # cuota agotada, saturado o modelo no disponible: probamos el siguiente
                 ultimo = e
+                if "404" in str(e):
+                    muertos.add(m)  # ese modelo ya no existe: no insistir
                 aviso(f"  (intento {ronda + 1}, Gemini {m} falló: {str(e)[:120]})")
-        if ronda < 2:
-            time.sleep(60)
+        if ronda < 4:
+            time.sleep(60 * (ronda + 1))
     raise RuntimeError(str(ultimo))
 
 

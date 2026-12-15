@@ -8,7 +8,20 @@
    "hora": "19:30",
    "tipo": "short vertical: serie «¿Qué harías?» (1 parte al día, en orden)",
    "tema": "Short · dilema en 3 partes (contexto, opción A, opción B), muñecos 3D estilo juguete",
-   "videos": []
+   "videos": [
+    "shorts/que-harias-movil-parte-1",
+    "shorts/que-harias-movil-parte-2",
+    "shorts/que-harias-movil-parte-3",
+    "shorts/que-harias-cartera-parte-1",
+    "shorts/que-harias-cartera-parte-2",
+    "shorts/que-harias-cartera-parte-3",
+    "shorts/que-harias-merito-parte-1",
+    "shorts/que-harias-merito-parte-2",
+    "shorts/que-harias-merito-parte-3",
+    "shorts/que-harias-prestamo-parte-1",
+    "shorts/que-harias-prestamo-parte-2",
+    "shorts/que-harias-prestamo-parte-3"
+   ]
   }
  ],
  "fijos": []

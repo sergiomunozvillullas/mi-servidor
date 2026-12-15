@@ -3728,7 +3728,8 @@
   "subido": "2026-12-15T08:58:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T13:09:18+00:00"
  },
  {
   "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
@@ -3739,7 +3740,8 @@
   "subido": "2026-12-15T08:58:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T13:09:18+00:00"
  },
  {
   "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
@@ -3750,7 +3752,8 @@
   "subido": "2026-12-15T08:58:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T13:09:18+00:00"
  },
  {
   "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
@@ -3761,7 +3764,8 @@
   "subido": "2026-12-15T08:58:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T13:09:18+00:00"
  },
  {
   "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
@@ -3770,6 +3774,73 @@
   "url": "https://youtu.be/lP7YY9yvgmE",
   "publicar_local": "2026-12-15T11:13:00+01:00",
   "subido": "2026-12-15T08:58:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-15T13:09:18+00:00"
+ },
+ {
+  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "Z-kS5q5wLjo",
+  "url": "https://youtu.be/Z-kS5q5wLjo",
+  "publicar_local": "2026-12-15T14:34:00+01:00",
+  "subido": "2026-12-15T13:09:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania",
+  "franja": "fijo",
+  "youtube": "IWKM_NweykM",
+  "url": "https://youtu.be/IWKM_NweykM",
+  "publicar_local": "2026-12-15T14:54:00+01:00",
+  "subido": "2026-12-15T13:09:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
+  "franja": "fijo",
+  "youtube": "ZAX7JENg4iQ",
+  "url": "https://youtu.be/ZAX7JENg4iQ",
+  "publicar_local": "2026-12-15T14:24:00+01:00",
+  "subido": "2026-12-15T13:09:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia",
+  "franja": "fijo",
+  "youtube": "E7h4IrJWWmc",
+  "url": "https://youtu.be/E7h4IrJWWmc",
+  "publicar_local": "2026-12-15T14:44:00+01:00",
+  "subido": "2026-12-15T13:09:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial",
+  "franja": "fijo",
+  "youtube": "OXsU9DzJV6s",
+  "url": "https://youtu.be/OXsU9DzJV6s",
+  "publicar_local": "2026-12-15T15:04:00+01:00",
+  "subido": "2026-12-15T13:09:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov",
+  "franja": "fijo",
+  "youtube": "AUTJsHUSZzI",
+  "url": "https://youtu.be/AUTJsHUSZzI",
+  "publicar_local": "2026-12-15T15:24:00+01:00",
+  "subido": "2026-12-15T13:09:18+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

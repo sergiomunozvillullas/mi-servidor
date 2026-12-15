@@ -1,220 +1,5 @@
 [
  {
-  "t": "2026-12-08T20:42:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
-  "url": "https://youtu.be/T6rKbeVnNgQ"
- },
- {
-  "t": "2026-12-08T20:42:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d",
-  "url": "https://youtu.be/V7hwVzxX09I"
- },
- {
-  "t": "2026-12-08T20:42:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h"
- },
- {
-  "t": "2026-12-08T20:42:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
- },
- {
-  "t": "2026-12-08T20:42:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones"
- },
- {
-  "t": "2026-12-08T20:42:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
- },
- {
-  "t": "2026-12-08T20:42:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille"
- },
- {
-  "t": "2026-12-08T20:42:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion"
- },
- {
-  "t": "2026-12-08T20:42:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026"
- },
- {
-  "t": "2026-12-08T20:42:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania"
- },
- {
-  "t": "2026-12-08T20:42:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania"
- },
- {
-  "t": "2026-12-08T20:42:50+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028"
- },
- {
-  "t": "2026-12-08T20:42:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa"
- },
- {
-  "t": "2026-12-08T20:42:52+00:00",
-  "tipo": "alerta",
-  "texto": "«El Supremo de EE. UU. evalúa deportaciones a terceros países» está despegando: +140 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer",
-  "url": "https://youtu.be/T6rKbeVnNgQ"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1208-09-largo-nepal-inundaciones-desaparecidos-declarados-mu"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-09-claves-de-la-catastrofe-por-inundaciones-en-nepal"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-09-el-supremo-de-eeuu-evalua-las-deportaciones-a-tercer"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-09-reino-unido-prohibira-las-redes-sociales-a-menores-d"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-largo-gaza-temporal-lluvias-voto-extranjeros» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-gaza-temporal-muertes-refugios-inundaciones» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones"
- },
- {
-  "t": "2026-12-08T20:42:53+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
- },
- {
-  "t": "2026-12-09T04:50:29+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Un ataque hutí golpea un rascacielos en , Por qué el ataque a la Torre Kingdom ala, Afganistán bombardea Pakistán en represa, Hezbolá paraliza Líbano con huelga y pro, Bloquean ataques de IA contra el cifrado)"
- },
- {
-  "t": "2026-12-09T04:50:33+00:00",
-  "tipo": "programado",
-  "texto": "«🇬🇧 Reino Unido enviará más misiles de largo alcance a Ucrania #Shorts» subido y programado para el 09/12/2026 a las 06:02",
-  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
-  "cuando": "2026-12-09T06:02:29.905445+01:00",
-  "url": "https://youtu.be/82aVmoVDj1o"
- },
- {
-  "t": "2026-12-09T04:50:36+00:00",
-  "tipo": "programado",
-  "texto": "«🇧🇷 Evacúan la Cancillería de Brasil por una amenaza con bomba #Shorts» subido y programado para el 09/12/2026 a las 06:02",
-  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v",
-  "cuando": "2026-12-09T06:02:29.905445+01:00",
-  "url": "https://youtu.be/vjkr0JkZ65Y"
- },
- {
-  "t": "2026-12-09T04:50:38+00:00",
-  "tipo": "programado",
-  "texto": "«📈 Los bancos centrales vuelven a subir los tipos de interés #Shorts» subido y programado para el 09/12/2026 a las 06:02",
-  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante",
-  "cuando": "2026-12-09T06:02:29.905445+01:00",
-  "url": "https://youtu.be/1gFZ5oPsO00"
- },
- {
-  "t": "2026-12-09T04:50:40+00:00",
-  "tipo": "programado",
-  "texto": "«🖤 Muere a los 69 años Frank Miller, leyenda del cómic #Shorts» subido y programado para el 09/12/2026 a las 06:02",
-  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city",
-  "cuando": "2026-12-09T06:02:29.905445+01:00",
-  "url": "https://youtu.be/iz-wIqYhk5o"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h",
-  "url": "https://youtu.be/leOwzkY3mi8"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1208-13-largo-gaza-temporal-lluvias-voto-extranjeros",
-  "url": "https://youtu.be/RUCwUt95JYI"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-13-gaza-temporal-muertes-refugios-inundaciones",
-  "url": "https://youtu.be/pNvjK7fjXkw"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados",
-  "url": "https://youtu.be/lzY-0HTg94A"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille",
-  "url": "https://youtu.be/0tQk-McWYfU"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
-  "url": "https://youtu.be/blyxzbZ9jvQ"
- },
- {
   "t": "2026-12-09T04:50:43+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3573,5 +3358,174 @@
   "tipo": "borrado",
   "texto": "MP4 de «1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa"
+ },
+ {
+  "t": "2026-12-15T13:09:17+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Rusia y Ucrania ejecutan el mayor canje , Las claves del intercambio de 3.400 pris, El nuevo Gobierno israelí deroga la ley , La Corte Penal Internacional recibe el P, Lanzan una línea de autobús de 32 horas )"
+ },
+ {
+  "t": "2026-12-15T13:09:21+00:00",
+  "tipo": "programado",
+  "texto": "«G20, canje masivo y nuevo gobierno en Israel 🌍» subido y programado para el 15/12/2026 a las 14:34",
+  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026",
+  "cuando": "2026-12-15T14:34:00+01:00",
+  "url": "https://youtu.be/Z-kS5q5wLjo"
+ },
+ {
+  "t": "2026-12-15T13:09:23+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros: 3.400 soldados» subido y programado para el 15/12/2026 a las 14:54",
+  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania",
+  "cuando": "2026-12-15T14:54:00+01:00",
+  "url": "https://youtu.be/IWKM_NweykM"
+ },
+ {
+  "t": "2026-12-15T13:09:26+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra 🇷🇺 #Shorts» subido y programado para el 15/12/2026 a las 14:24",
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
+  "cuando": "2026-12-15T14:24:00+01:00",
+  "url": "https://youtu.be/ZAX7JENg4iQ"
+ },
+ {
+  "t": "2026-12-15T13:09:32+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del intercambio de 3.400 prisioneros en Bielorrusia 🌍 #Shorts» subido y programado para el 15/12/2026 a las 14:44",
+  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia",
+  "cuando": "2026-12-15T14:44:00+01:00",
+  "url": "https://youtu.be/E7h4IrJWWmc"
+ },
+ {
+  "t": "2026-12-15T13:09:35+00:00",
+  "tipo": "programado",
+  "texto": "«El nuevo Gobierno israelí deroga la ley de reforma judicial 🇮🇱 #Shorts» subido y programado para el 15/12/2026 a las 15:04",
+  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial",
+  "cuando": "2026-12-15T15:04:00+01:00",
+  "url": "https://youtu.be/OXsU9DzJV6s"
+ },
+ {
+  "t": "2026-12-15T13:09:38+00:00",
+  "tipo": "programado",
+  "texto": "«La Corte Penal Internacional recibe el Premio Sájarov de la UE 🇪🇺 #Shorts» subido y programado para el 15/12/2026 a las 15:24",
+  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov",
+  "cuando": "2026-12-15T15:24:00+01:00",
+  "url": "https://youtu.be/AUTJsHUSZzI"
+ },
+ {
+  "t": "2026-12-15T13:09:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1215-09-largo-mundo-en-4-horas-15-diciembre-2026",
+  "url": "https://youtu.be/Nu0uq1J95TY"
+ },
+ {
+  "t": "2026-12-15T13:09:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
+  "url": "https://youtu.be/NZ-9QVjCF3E"
+ },
+ {
+  "t": "2026-12-15T13:09:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
+  "url": "https://youtu.be/ruemYc-IVpw"
+ },
+ {
+  "t": "2026-12-15T13:09:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
+  "url": "https://youtu.be/yWkIs6lm_FU"
+ },
+ {
+  "t": "2026-12-15T13:09:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
+  "url": "https://youtu.be/lP7YY9yvgmE"
+ },
+ {
+  "t": "2026-12-15T13:09:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026"
+ },
+ {
+  "t": "2026-12-15T13:09:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania"
+ },
+ {
+  "t": "2026-12-15T13:09:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros"
+ },
+ {
+  "t": "2026-12-15T13:09:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-15T13:09:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial"
+ },
+ {
+  "t": "2026-12-15T13:09:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "alerta",
+  "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴» está despegando: +271 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
+  "url": "https://youtu.be/NZ-9QVjCF3E"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "alerta",
+  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦» está despegando: +85 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
+  "url": "https://youtu.be/ruemYc-IVpw"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-09-largo-mundo-en-4-horas-15-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1215-09-largo-mundo-en-4-horas-15-diciembre-2026"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-09-colombia-rompe-relaciones-cuba-nicaragua» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-09-marruecos-desplegara-militares-en-gaza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-09-espana-aprueba-subida-pensiones-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027"
+ },
+ {
+  "t": "2026-12-15T13:09:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-09-corea-del-norte-amenaza-nuclear-japon» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon"
  }
 ]

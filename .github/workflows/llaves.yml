@@ -1,6 +1,6 @@
 name: "YouTube: comprobar llaves"
 
-# Dice de qué canal es cada llave guardada (YT_, YT2_, YT3_) y qué permisos tiene. Se lanza a mano.
+# Dice de qué canal es cada llave guardada (YT_, YT2_, YT3_, YT4_) y qué permisos tiene. Se lanza a mano.
 on:
   workflow_dispatch:
 
@@ -15,10 +15,11 @@ jobs:
           T1: ${{ secrets.YT_REFRESH_TOKEN }}
           T2: ${{ secrets.YT2_REFRESH_TOKEN }}
           T3: ${{ secrets.YT3_REFRESH_TOKEN }}
+          T4: ${{ secrets.YT4_REFRESH_TOKEN }}
         run: |
           python3 - <<'PY'
           import json, os, urllib.parse, urllib.request
-          for hueco, var in (("1 Universo Curioso", "T1"), ("2 El Mundo en 4 Horas", "T2"), ("3 Caja Negra", "T3")):
+          for hueco, var in (("1 Universo Curioso", "T1"), ("2 El Mundo en 4 Horas", "T2"), ("3 Caja Negra", "T3"), ("4 Trazo Vivo", "T4")):
               try:
                   d = urllib.parse.urlencode({"client_id": os.environ["ID"], "client_secret": os.environ["SEC"],
                                               "refresh_token": os.environ[var], "grant_type": "refresh_token"}).encode()

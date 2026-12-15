@@ -26,7 +26,7 @@ import videoclip_web as vc
 
 bp = Blueprint("youtube_web", __name__)
 RAMA = "videos"
-# Los dos canales: cada uno con su rama de datos, su llave de YouTube (secreto de GitHub) y su flujo de GitHub Actions
+# Los canales: cada uno con su rama de datos, su llave de YouTube (secreto de GitHub) y su flujo de GitHub Actions
 CANALES = {
     "1": {"rama": "videos", "secreto": "YT_REFRESH_TOKEN", "nombre": "Universo Curioso ES", "flujo": "youtube.yml",
           "logo": "/youtube/logo?canal=1", "ritmo": "10 al día"},
@@ -34,6 +34,8 @@ CANALES = {
           "logo": "/youtube/logo?canal=2", "ritmo": "cada 4 horas"},
     "3": {"rama": "aviacion", "secreto": "YT3_REFRESH_TOKEN", "nombre": "Caja Negra", "flujo": "aviacion.yml",
           "logo": "/youtube/logo?canal=3", "ritmo": "8 al día"},
+    "4": {"rama": "animacion", "secreto": "YT4_REFRESH_TOKEN", "nombre": "Trazo Vivo", "flujo": "animacion.yml",
+          "logo": "/youtube/logo?canal=4", "ritmo": "1 al día"},
 }
 
 
@@ -292,7 +294,7 @@ def api_datos():
 @comun.requiere_login
 def logo():
     """Logo de cada canal (el diseño de youtube/canal*/logo.png)."""
-    carpeta = {"2": "canal2", "3": "canal3"}.get(_cid(), "canal")
+    carpeta = {"2": "canal2", "3": "canal3", "4": "canal4"}.get(_cid(), "canal")
     return send_file(os.path.join(os.path.dirname(os.path.abspath(__file__)), "youtube", carpeta, "logo.png"), mimetype="image/png", max_age=3600)
 
 
@@ -441,7 +443,8 @@ incluidos los requisitos de uso limitado. La herramienta usa también los
 
 # ------------------------------------------------------------------ mini chat de la oficina (IA gratis de Google)
 _modelos_ia = {"t": 0, "lista": []}
-FLUJOS = {"youtube.yml": "Subidas (canal 1)", "noticias.yml": "Noticias (canal 2)", "aviacion.yml": "Caja Negra (canal 3)"}
+FLUJOS = {"youtube.yml": "Subidas (canal 1)", "noticias.yml": "Noticias (canal 2)", "aviacion.yml": "Caja Negra (canal 3)",
+          "animacion.yml": "Trazo Vivo (canal 4)"}
 
 
 def _modelos_gemini(clave):
@@ -507,9 +510,9 @@ def api_preguntar():
         return jsonify({"respuesta": "Falta la IA gratis (GOOGLE_AI_KEY en Render)."})
     hist = [h for h in (datos.get("historial") or [])[-6:] if isinstance(h, dict)]
     ahora = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y %H:%M")
-    prompt = (f"Eres el asistente de la oficina de 3 canales de YouTube automáticos del dueño (no es programador). "
+    prompt = (f"Eres el asistente de la oficina de 4 canales de YouTube automáticos del dueño (no es programador). "
               f"Canales: 1 «Universo Curioso ES», 2 «El Mundo en 4 Horas» (noticias cada 4 h), 3 «Caja Negra» (aviación, "
-              f"tandas 08:17 y 15:17 hora de Madrid). Ahora en Madrid: {ahora} (GitHub da horas UTC: Madrid = UTC+1 en invierno, UTC+2 en verano).\n\n"
+              f"tandas 08:17 y 15:17 hora de Madrid), 4 «Trazo Vivo» (dilemas en animación 3D). Ahora en Madrid: {ahora} (GitHub da horas UTC: Madrid = UTC+1 en invierno, UTC+2 en verano).\n\n"
               f"{_cache_contexto()}\n\nResponde en español, muy corto (2-4 frases simples, sin tecnicismos), SOLO con lo que dicen "
               f"estos datos; si no se puede saber, dilo y sugiere preguntárselo a Claude. Si un aviso ya se ha resuelto "
               f"(una ejecución posterior salió bien), dilo claramente.\n\n"

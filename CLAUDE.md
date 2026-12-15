@@ -27,12 +27,12 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
   que el usuario tenga el plan entero a las 8): productor diario 03:04 (hora límite 07:30) y análisis diario 02:58 (cada día manda 3 «probar»: 1 vídeo NUEVO estilo nunca probado, ≥1 MÍO que funciona, 1 de OTROS canales; el resto normal; y decide la `hora` de cada franja en `cola.json` según `analisis.py`)
   (`ANALISTA.md`), cadena de chats NUEVOS cada noche: el «🏭 Jefe de equipo» (02:58) crea «🧠 Analista · DD/MM» → «✍️ Guionista» → «🎬 Montador»
   (`youtube/equipo/*.md`; se pasan un resumen con `estado.py pase`, que la web enseña en la oficina).
-- Respuestas automáticas a comentarios desde el 04/12 (`youtube/comentarios.py`, Gemini, máx. 15/pasada, salta spam) en los 3 canales.
+- Respuestas automáticas a comentarios desde el 04/12 (`youtube/comentarios.py`, Gemini, máx. 15/pasada, salta spam) en los 4 canales.
 - Web Studio (`/youtube`: `youtube_web.py` + `paginas/youtube_studio.html`): oficina de bichitos, cifras, actividad,
   informe, franjas, listas. Render (srv-dbpkhfqfngtc73fmj68g) despliega `main`.
 - GTA 6 (salió el 19/11/2026): franjas `gta_1`/`gta_2` hasta el 1/12, luego 1 al día; solo escenas 3D originales.
 - Reglas: datos comprobados, ficción original, marcar siempre IA, sin material con copyright, contenido variado.
-- Próximamente (pedido): TikTok, Instagram y 1 canal más de YouTube.
+- Próximamente (pedido): TikTok e Instagram.
 
 ## Canal 2 «El Mundo en 4 Horas» (noticias, 100 % realista, gratis)
 - `youtube/noticias.py` + `.github/workflows/noticias.yml` (cada 4 h): Google Noticias (RSS) → importancia por nº de medios →
@@ -46,3 +46,8 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 - Nicho elegido con `youtube/nichos/` (pasa demanda + competencia + prueba). `youtube/aviacion.py` + `.github/workflows/aviacion.yml`
   (08:17 y 15:17): tema de `youtube/canal3/temas.txt` → artículo de Wikipedia ES → Gemini escribe solo con eso → Mixkit + `realista.py`.
   3 Shorts + 1 largo por tanda, programados a horas fijas. Rama `aviacion`; llave `YT3_REFRESH_TOKEN`; identidad `youtube/canal3/`.
+
+## Canal 4 «Trazo Vivo» (animación 3D, dilemas «¿Qué harías?»)
+- `.github/workflows/animacion.yml` (cada hora) + `subir.py`: publica la cola de la rama `animacion` (franja `que_harias`, 19:30).
+  Llave `YT4_REFRESH_TOKEN`; identidad `youtube/canal4/` (banner, logo y descripción ya puestos a mano el 15/12).
+- De momento la cola está vacía: la serie se sigue publicando en el canal 1.

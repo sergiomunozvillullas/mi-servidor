@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Estrellas",
+ "escenas": [
+  {
+   "texto": "Cuando miras una estrella, *ves el pasado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La luz del Sol tarda *ocho minutos* en llegar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La de la estrella más cercana, *cuatro años y dos meses*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46101/46101-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Otras llevan *miles de años* viajando hasta tus ojos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14428/14428-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Quizá esa estrella ya *no existe*. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4124/4124-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

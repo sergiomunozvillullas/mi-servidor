@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Perros",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu perro huele *tanto*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tiene unos *trescientos millones* de receptores del olfato.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tú, apenas *seis millones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Por eso sigue *rastros* que para ti no existen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45868/45868-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Su mundo es *olor*. ¿Qué huele tu perro primero? Te leo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

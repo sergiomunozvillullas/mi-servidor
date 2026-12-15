@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "escenas": [
+  {
+   "texto": "¿Por qué *bostezamos*? La ciencia no está segura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33743/33743-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una idea: *enfría el cerebro* con el aire fresco.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Otra: te *despierta* cuando estás cansado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48733/48733-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y es *contagioso*, incluso entre desconocidos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31411/31411-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "¿Has bostezado leyendo esto? Confiesa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42896/42896-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

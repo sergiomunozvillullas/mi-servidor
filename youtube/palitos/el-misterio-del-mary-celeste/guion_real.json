@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Diciembre de mil ochocientos setenta y dos, en pleno Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un barco *navega sin rumbo*: el Mary Celeste.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44370/44370-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Está *en perfecto estado*, con la carga casi intacta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero de las *diez personas* a bordo, ni rastro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   },
+   "destello": true
+  },
+  {
+   "texto": "Nunca se supo *qué pasó*. ¿Cuál es tu teoría?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

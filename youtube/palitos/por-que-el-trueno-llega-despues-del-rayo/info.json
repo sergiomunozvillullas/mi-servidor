@@ -1,0 +1,19 @@
+{
+ "carpeta": "ciencia",
+ "tema": "por que el trueno llega despues del rayo",
+ "titulo": "¿Por qué el TRUENO llega después del rayo? ⚡",
+ "descripcion": "La luz viaja a unos 300.000 km/s y el sonido a unos 343 m/s en el aire. El sonido tarda unos 3 segundos por kilómetro: cuenta los segundos entre rayo y trueno y divide entre 3. Imágenes reales de Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NOAA National Weather Service – Thunder https://www.weather.gov/safety/thunderstorm",
+  "NASA – Speed of light https://science.nasa.gov"
+ ],
+ "hashtags": [
+  "#trueno",
+  "#rayos",
+  "#ciencia",
+  "#datoscuriosos"
+ ],
+ "miniatura": "¿POR QUÉ *DESPUÉS*?",
+ "estilo": "cine",
+ "prueba": ""
+}

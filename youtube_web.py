@@ -39,6 +39,7 @@ CANALES = {
 }
 
 
+_host = os.environ.get("RENDER_EXTERNAL_URL", "https://mi-servidor-clba.onrender.com").rstrip("/")
 _hilo = threading.local()  # canal y archivos ya traídos, para preparar los datos en segundo plano
 
 
@@ -68,7 +69,12 @@ LISTAS_CARPETA = {"curiosidades": "Curiosidades 💡", "ciencia": "Ciencia 🔬"
 
 
 def _redirect():
-    return request.host_url.replace("http://", "https://").rstrip("/") + "/youtube/callback"
+    global _host
+    try:
+        _host = request.host_url.replace("http://", "https://").rstrip("/")
+    except RuntimeError:  # preparando datos por detrás: la última dirección vista
+        pass
+    return _host + "/youtube/callback"
 
 
 def _leer_rama(nombre, rama=None):
@@ -171,9 +177,9 @@ def _cacheado(clave, segundos, funcion):
     return valor
 
 
-def _json_rama(nombre, defecto):
+def _json_rama(nombre, defecto, rama=None):
     try:
-        t = _leer_rama(nombre)
+        t = _leer_rama(nombre, rama)
         return json.loads(t) if t else defecto
     except ValueError:
         return defecto
@@ -221,8 +227,9 @@ def _datos():
             if f["ruta"] not in rutas:
                 rutas.append(f["ruta"])
     from concurrent.futures import ThreadPoolExecutor
+    rama_canal = _rama()  # los hilos de abajo no saben el canal: se les pasa la rama
     with ThreadPoolExecutor(8) as ex:
-        metas = dict(zip(rutas, ex.map(lambda r: _json_rama(f"{r}.json", {}), rutas)))
+        metas = dict(zip(rutas, ex.map(lambda r: _json_rama(f"{r}.json", {}, rama_canal), rutas)))
     videos = []
     for ruta in rutas:
         meta = metas[ruta]
@@ -356,10 +363,15 @@ def api_datos():
     if guardado:  # se responde ya con lo guardado y, si tiene más de 1 min, se actualiza por detrás
         if time.time() - guardado[0] > 60:
             _refrescar(cid)
-        return jsonify(guardado[1])
-    valor = _datos_canal(cid)
-    _cache["datos" + cid] = (time.time(), valor)
-    return jsonify(valor)
+        valor = guardado[1]
+    else:
+        valor = _datos_canal(cid)
+        _cache["datos" + cid] = (time.time(), valor)
+    cuerpo = json.dumps(valor, ensure_ascii=False).encode()
+    if "gzip" in request.headers.get("Accept-Encoding", ""):  # comprimido: 3 MB → ~300 KB
+        import gzip
+        return Response(gzip.compress(cuerpo, 5), mimetype="application/json", headers={"Content-Encoding": "gzip", "Vary": "Accept-Encoding"})
+    return Response(cuerpo, mimetype="application/json")
 
 
 @bp.route("/youtube/logo")

@@ -23,8 +23,8 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-16T18:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT18S"
   }
  },
  "historial_canal": [
@@ -34,5 +34,5 @@
    "suscriptores": 0
   }
  ],
- "actualizado": "2026-12-15T21:24:43+00:00"
+ "actualizado": "2026-12-15T21:25:12+00:00"
 }

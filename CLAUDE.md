@@ -50,4 +50,5 @@ Ahorrar tokens: no leer archivos grandes enteros si no hace falta; el detalle de
 ## Canal 4 «Trazo Vivo» (animación 3D, dilemas «¿Qué harías?»)
 - `.github/workflows/animacion.yml` (cada hora) + `subir.py`: publica la cola de la rama `animacion` (franja `que_harias`, 19:30).
   Llave `YT4_REFRESH_TOKEN`; identidad `youtube/canal4/` (banner, logo y descripción ya puestos a mano el 15/12).
-- De momento la cola está vacía: la serie se sigue publicando en el canal 1.
+- Rutina diaria (05:23 UTC, gratis): `youtube/trazo.py` — si quedan <6 partes, Gemini inventa un dilema y se graban sus 3 partes
+  (estilo juguete). La serie se movió del canal 1 al 4 el 15/12 (11 partes ya salieron también en el canal 1).

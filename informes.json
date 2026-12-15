@@ -708,5 +708,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "02:01",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Cumbre del G20 en Miami arranca sin grandes expe» (60 vistas/h).",
+  "funciona": [
+   "«Cumbre del G20 en Miami arranca sin grandes expe»: 60 vistas/h",
+   "«Terremoto en China deja al menos 61 muertos 🚨»: 57 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (4.7 M)",
+   "«¿Cuánto tardarías en pintar de blanco todos los edificios de» (3.4 M)"
+  ],
+  "mejorar": [
+   "«🚨 Al menos 11 muertos en Serbia y Trump evita el» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: supervivencia, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

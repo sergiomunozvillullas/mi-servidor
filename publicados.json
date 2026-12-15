@@ -3620,7 +3620,8 @@
   "subido": "2026-12-14T16:23:34+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T01:01:03+00:00"
  },
  {
   "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
@@ -3629,6 +3630,84 @@
   "url": "https://youtu.be/cFMx2Gxbz0M",
   "publicar_local": "2026-12-14T17:35:34.267677+01:00",
   "subido": "2026-12-14T16:23:34+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-15T01:01:03+00:00"
+ },
+ {
+  "ruta": "largos/1215-01-largo-resumen-ultimas-cuatro-horas-15-diciembre",
+  "franja": "fijo",
+  "youtube": "8JXm6DY_HUk",
+  "url": "https://youtu.be/8JXm6DY_HUk",
+  "publicar_local": "2026-12-15T02:26:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia",
+  "franja": "fijo",
+  "youtube": "O28_cQnJxH0",
+  "url": "https://youtu.be/O28_cQnJxH0",
+  "publicar_local": "2026-12-15T02:46:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia",
+  "franja": "fijo",
+  "youtube": "o1ZTZQVM7VY",
+  "url": "https://youtu.be/o1ZTZQVM7VY",
+  "publicar_local": "2026-12-15T02:16:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
+  "franja": "fijo",
+  "youtube": "hZNLXCVZU7Q",
+  "url": "https://youtu.be/hZNLXCVZU7Q",
+  "publicar_local": "2026-12-15T02:36:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
+  "franja": "fijo",
+  "youtube": "ZVW8MT214Ik",
+  "url": "https://youtu.be/ZVW8MT214Ik",
+  "publicar_local": "2026-12-15T02:56:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
+  "franja": "fijo",
+  "youtube": "pOikBY9XP-4",
+  "url": "https://youtu.be/pOikBY9XP-4",
+  "publicar_local": "2026-12-15T03:16:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa",
+  "franja": "fijo",
+  "youtube": "FksWXWi9JZk",
+  "url": "https://youtu.be/FksWXWi9JZk",
+  "publicar_local": "2026-12-15T03:36:00+01:00",
+  "subido": "2026-12-15T01:01:03+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

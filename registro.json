@@ -1,360 +1,5 @@
 [
  {
-  "t": "2026-12-07T20:42:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-09-largo-cascos-azules-libano-retirada-alemania-afd» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1207-09-largo-cascos-azules-libano-retirada-alemania-afd"
- },
- {
-  "t": "2026-12-07T20:42:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-09-cascos-azules-retirada-sur-libano» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano"
- },
- {
-  "t": "2026-12-07T20:42:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-09-claves-retirada-unifil-libano» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-09-claves-retirada-unifil-libano"
- },
- {
-  "t": "2026-12-07T20:42:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-09-cordon-sanitario-alemania-afd-sajonia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-09-cordon-sanitario-alemania-afd-sajonia"
- },
- {
-  "t": "2026-12-07T20:42:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026"
- },
- {
-  "t": "2026-12-07T20:42:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-13-roberta-metsola-tercer-mandato-eurocamara» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara"
- },
- {
-  "t": "2026-12-07T20:42:04+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-13-bruselas-cambia-normas-fusiones-empresariales» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales"
- },
- {
-  "t": "2026-12-08T00:40:04+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Aparece con vida el piloto que lanzó oct, La NASA revela las primeras imágenes del, Escándalo por el pacto secreto de Nvidia, Brasil subirá impuestos a la banca y a l)"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026",
-  "url": "https://youtu.be/AFplUmnb44E"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
-  "url": "https://youtu.be/Fa7vG-LlZwo"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-13-bruselas-cambia-normas-fusiones-empresariales",
-  "url": "https://youtu.be/XDXxnO5LRtM"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia",
-  "url": "https://youtu.be/9zFWU4tBm5A"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026",
-  "url": "https://youtu.be/fNGyHKTu02M"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran",
-  "url": "https://youtu.be/SHTLaVIVY6o"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
-  "url": "https://youtu.be/n_s30Py4pkU"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu",
-  "url": "https://youtu.be/IOdClepiTYc"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion",
-  "url": "https://youtu.be/EzSEdVMdbos"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk",
-  "url": "https://youtu.be/hJzxGk5l0qI"
- },
- {
-  "t": "2026-12-08T00:40:10+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales",
-  "url": "https://youtu.be/eEK9-s86s_Y"
- },
- {
-  "t": "2026-12-08T00:40:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Roberta Metsola busca un histórico tercer mandato en la Eurocámara 🇪🇺» está despegando: +156 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1207-13-roberta-metsola-tercer-mandato-eurocamara",
-  "url": "https://youtu.be/Fa7vG-LlZwo"
- },
- {
-  "t": "2026-12-08T00:40:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump amenaza con retirar tropas de Europa y la OTAN 🇺🇸» está despegando: +109 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno",
-  "url": "https://youtu.be/n_s30Py4pkU"
- },
- {
-  "t": "2026-12-08T00:40:21+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-13-wall-street-opera-23-horas-al-dia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-13-wall-street-opera-23-horas-al-dia"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1207-21-largo-trump-amenaza-retirar-tropas-europa-asia-ukran"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-trump-amenaza-retirar-tropas-cierre-gobierno» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-21-trump-amenaza-retirar-tropas-cierre-gobierno"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-contexto-retirada-tropas-trump-eeuu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-21-contexto-retirada-tropas-trump-eeuu"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-fracasa-fusion-tesla-spacex-elon-musk» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-21-fracasa-fusion-tesla-spacex-elon-musk"
- },
- {
-  "t": "2026-12-08T00:40:22+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1207-21-ue-prohibira-opiaceos-sinteticos-mortales» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
- },
- {
-  "t": "2026-12-08T04:10:27+00:00",
-  "tipo": "programado",
-  "texto": "«Tensión política en Israel y giro inédito en Alemania 🌍» subido y programado para el 08/12/2026 a las 05:22",
-  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026",
-  "cuando": "2026-12-08T05:22:22.587608+01:00",
-  "url": "https://youtu.be/YFxJnUVQZS4"
- },
- {
-  "t": "2026-12-08T04:10:30+00:00",
-  "tipo": "programado",
-  "texto": "«Aparece con vida el piloto que lanzó octavillas sobre Cuba ✈️ #Shorts» subido y programado para el 08/12/2026 a las 05:22",
-  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
-  "cuando": "2026-12-08T05:22:22.587608+01:00",
-  "url": "https://youtu.be/6hpzAZEkGk0"
- },
- {
-  "t": "2026-12-08T04:10:33+00:00",
-  "tipo": "programado",
-  "texto": "«La NASA revela las primeras imágenes del telescopio Roman 🌌 #Shorts» subido y programado para el 08/12/2026 a las 05:22",
-  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
-  "cuando": "2026-12-08T05:22:22.587608+01:00",
-  "url": "https://youtu.be/pIOcHZARomc"
- },
- {
-  "t": "2026-12-08T04:10:35+00:00",
-  "tipo": "programado",
-  "texto": "«Escándalo por el pacto secreto de Nvidia con China 💻 #Shorts» subido y programado para el 08/12/2026 a las 05:22",
-  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
-  "cuando": "2026-12-08T05:22:22.587608+01:00",
-  "url": "https://youtu.be/zbZEaCjlL0I"
- },
- {
-  "t": "2026-12-08T04:10:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026"
- },
- {
-  "t": "2026-12-08T04:10:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida"
- },
- {
-  "t": "2026-12-08T04:10:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman"
- },
- {
-  "t": "2026-12-08T04:10:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china"
- },
- {
-  "t": "2026-12-08T04:10:42+00:00",
-  "tipo": "alerta",
-  "texto": "«Los cascos azules se retiran del sur de Líbano 🇱🇧» está despegando: +46 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1207-09-cascos-azules-retirada-sur-libano",
-  "url": "https://youtu.be/87OkmoHkHG8"
- },
- {
-  "t": "2026-12-08T09:12:06+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Nepal declara muertas a cuatro mil perso, Las claves de la tragedia por las inunda, El Supremo de EE. UU. evalúa deportacion, Reino Unido prohibirá las redes sociales, Ciberataque obliga a EE. UU. a desconect)"
- },
- {
-  "t": "2026-12-08T09:12:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026",
-  "url": "https://youtu.be/YFxJnUVQZS4"
- },
- {
-  "t": "2026-12-08T09:12:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
-  "url": "https://youtu.be/6hpzAZEkGk0"
- },
- {
-  "t": "2026-12-08T09:12:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
-  "url": "https://youtu.be/pIOcHZARomc"
- },
- {
-  "t": "2026-12-08T09:12:09+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
-  "url": "https://youtu.be/zbZEaCjlL0I"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "alerta",
-  "texto": "«Aparece con vida el piloto que lanzó octavillas sobre Cuba ✈️» está despegando: +164 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida",
-  "url": "https://youtu.be/6hpzAZEkGk0"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "alerta",
-  "texto": "«La NASA revela las primeras imágenes del telescopio Roman 🌌» está despegando: +1026 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman",
-  "url": "https://youtu.be/pIOcHZARomc"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "alerta",
-  "texto": "«Escándalo por el pacto secreto de Nvidia con China 💻» está despegando: +88 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china",
-  "url": "https://youtu.be/zbZEaCjlL0I"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-01-largo-noticias-4-horas-8-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1208-01-largo-noticias-4-horas-8-diciembre-2026"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-01-piloto-octavillas-cuba-reaparece-florida» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-01-piloto-octavillas-cuba-reaparece-florida"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-01-nasa-primeras-imagenes-telescopio-roman» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-01-nasa-primeras-imagenes-telescopio-roman"
- },
- {
-  "t": "2026-12-08T09:12:10+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-01-escandalo-nvidia-congreso-acuerdo-china» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-01-escandalo-nvidia-congreso-acuerdo-china"
- },
- {
-  "t": "2026-12-08T12:56:16+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (El frío y las lluvias causan trece muert, Por qué el temporal es tan devastador en, El precio de los billetes de avión subir, Siria cumple dos años sin Asad entre ham, Nature elige a las diez figuras de la ci)"
- },
- {
-  "t": "2026-12-08T17:28:53+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Giro histórico en Alemania: la ultradere, Las claves del inédito Gobierno de la ul, Ocasio-Cortez optará al Senado en 2028 y, Una asesina se fuga de una cárcel belga , China exhibe cazasubmarinos y drones sig)"
- },
- {
-  "t": "2026-12-08T17:28:58+00:00",
-  "tipo": "programado",
-  "texto": "«El Mundo en 4 Horas: Aseo en Donbás, AfD en Alemania y la Fed 🗞️» subido y programado para el 08/12/2026 a las 18:40",
-  "ruta": "largos/1208-09-largo-noticias-el-mundo-en-4-horas-08-diciembre-2026",
-  "cuando": "2026-12-08T18:40:53.609557+01:00",
-  "url": "https://youtu.be/LnsORDi-SiQ"
- },
- {
   "t": "2026-12-08T17:29:09+00:00",
   "tipo": "programado",
   "texto": "«Nepal declara muertas a casi 4.000 personas desaparecidas» subido y programado para el 08/12/2026 a las 18:40",
@@ -3718,5 +3363,169 @@
   "tipo": "borrado",
   "texto": "MP4 de «1214-09-caida-mundial-whatsapp-instagram-facebook» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook"
+ },
+ {
+  "t": "2026-12-15T01:01:03+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Muere a los 94 años el cacique Raoni Met, Por qué el cacique Raoni cambió la histo, Tensión en el G20: Europa encara a Putin, Venezuela: anuncian indulto a más de 1.0, Ciberataque masivo a Redsys: 500.000 tar)"
+ },
+ {
+  "t": "2026-12-15T01:01:07+00:00",
+  "tipo": "programado",
+  "texto": "«Choque en el G20 y ciberataque masivo a la banca 🌍» subido y programado para el 15/12/2026 a las 02:26",
+  "ruta": "largos/1215-01-largo-resumen-ultimas-cuatro-horas-15-diciembre",
+  "cuando": "2026-12-15T02:26:00+01:00",
+  "url": "https://youtu.be/8JXm6DY_HUk"
+ },
+ {
+  "t": "2026-12-15T01:01:10+00:00",
+  "tipo": "programado",
+  "texto": "«Muere el cacique Raoni: luto en Brasil por la voz de la Amazonía 🕊️» subido y programado para el 15/12/2026 a las 02:46",
+  "ruta": "largos/1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia",
+  "cuando": "2026-12-15T02:46:00+01:00",
+  "url": "https://youtu.be/O28_cQnJxH0"
+ },
+ {
+  "t": "2026-12-15T01:01:12+00:00",
+  "tipo": "programado",
+  "texto": "«Muere a los 94 años el cacique Raoni Metuktire 🌿 #Shorts» subido y programado para el 15/12/2026 a las 02:16",
+  "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia",
+  "cuando": "2026-12-15T02:16:00+01:00",
+  "url": "https://youtu.be/o1ZTZQVM7VY"
+ },
+ {
+  "t": "2026-12-15T01:01:15+00:00",
+  "tipo": "programado",
+  "texto": "«Por qué el cacique Raoni cambió la historia ambiental 🌎 #Shorts» subido y programado para el 15/12/2026 a las 02:36",
+  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
+  "cuando": "2026-12-15T02:36:00+01:00",
+  "url": "https://youtu.be/hZNLXCVZU7Q"
+ },
+ {
+  "t": "2026-12-15T01:01:17+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión en el G20: Europa encara a Putin por Ucrania ⚡ #Shorts» subido y programado para el 15/12/2026 a las 02:56",
+  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
+  "cuando": "2026-12-15T02:56:00+01:00",
+  "url": "https://youtu.be/ZVW8MT214Ik"
+ },
+ {
+  "t": "2026-12-15T01:01:20+00:00",
+  "tipo": "programado",
+  "texto": "«Venezuela: anuncian indulto a más de 1.000 detenidos 🇻🇪 #Shorts» subido y programado para el 15/12/2026 a las 03:16",
+  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
+  "cuando": "2026-12-15T03:16:00+01:00",
+  "url": "https://youtu.be/pOikBY9XP-4"
+ },
+ {
+  "t": "2026-12-15T01:01:23+00:00",
+  "tipo": "programado",
+  "texto": "«Ciberataque masivo a Redsys: 500.000 tarjetas afectadas 💳 #Shorts» subido y programado para el 15/12/2026 a las 03:36",
+  "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa",
+  "cuando": "2026-12-15T03:36:00+01:00",
+  "url": "https://youtu.be/FksWXWi9JZk"
+ },
+ {
+  "t": "2026-12-15T01:01:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping",
+  "url": "https://youtu.be/1VatA7IDHGY"
+ },
+ {
+  "t": "2026-12-15T01:01:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
+  "url": "https://youtu.be/cFMx2Gxbz0M"
+ },
+ {
+  "t": "2026-12-15T01:01:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-01-largo-resumen-ultimas-cuatro-horas-15-diciembre"
+ },
+ {
+  "t": "2026-12-15T01:01:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia"
+ },
+ {
+  "t": "2026-12-15T01:01:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia"
+ },
+ {
+  "t": "2026-12-15T01:01:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia"
+ },
+ {
+  "t": "2026-12-15T01:01:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania"
+ },
+ {
+  "t": "2026-12-15T01:01:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos"
+ },
+ {
+  "t": "2026-12-15T01:01:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa"
+ },
+ {
+  "t": "2026-12-15T01:01:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Terremoto en China deja al menos 61 muertos 🚨» está despegando: +492 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china",
+  "url": "https://youtu.be/kkAiVxRERoo"
+ },
+ {
+  "t": "2026-12-15T01:01:43+00:00",
+  "tipo": "alerta",
+  "texto": "«El frío extremo complica el rescate tras el sismo en China ❄️» está despegando: +324 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china",
+  "url": "https://youtu.be/K6_zepVYcio"
+ },
+ {
+  "t": "2026-12-15T01:01:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Cumbre del G20 en Miami arranca sin grandes expectativas 🌐» está despegando: +502 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping",
+  "url": "https://youtu.be/1VatA7IDHGY"
+ },
+ {
+  "t": "2026-12-15T01:01:43+00:00",
+  "tipo": "alerta",
+  "texto": "«La UE pospone la votación sobre Delcy Rodríguez 🇪🇺» está despegando: +176 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
+  "url": "https://youtu.be/cFMx2Gxbz0M"
+ },
+ {
+  "t": "2026-12-15T01:01:43+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-15T01:01:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1214-09-trump-preside-g20-miami-xi-jinping» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping"
+ },
+ {
+  "t": "2026-12-15T01:01:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez"
  }
 ]

@@ -272,5 +272,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "08:52",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿El aeropuerto MÁS peligroso del mundo? ✈️» (53 vistas/h).",
+  "funciona": [
+   "«¿El aeropuerto MÁS peligroso del mundo? ✈️»: 53 vistas/h",
+   "«El peligro INVISIBLE que destruyó un avión ✈️»: 35 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (4.8 M)",
+   "«¿Cuánto tardarías en pintar de blanco todos los edificios de» (3.5 M)"
+  ],
+  "mejorar": [
+   "«Tragedia del Chapecoense: La verdad del vuelo de» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¿El avión militar que casi arruina a su creador?» (34.9 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

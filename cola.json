@@ -457,6 +457,26 @@
    "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense",
    "fecha": "2026-12-14",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
+   "fecha": "2026-12-15",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
+   "fecha": "2026-12-15",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida",
+   "fecha": "2026-12-15",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-3142-lapa-tragedia-buenos-aires",
+   "fecha": "2026-12-15",
+   "hora": "14:00"
   }
  ]
 }

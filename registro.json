@@ -2639,5 +2639,155 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-colision-aerea-uberlingen-2002» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-colision-aerea-uberlingen-2002"
+ },
+ {
+  "t": "2026-12-15T07:52:18+00:00",
+  "tipo": "programado",
+  "texto": "«El fatídico secreto de la playa de los aviones ✈️ #Shorts» subido y programado para el 15/12/2026 a las 12:30",
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
+  "cuando": "2026-12-15T12:30:00+01:00",
+  "url": "https://youtu.be/8eyyl4W8Yi4"
+ },
+ {
+  "t": "2026-12-15T07:52:20+00:00",
+  "tipo": "programado",
+  "texto": "«¡El SECRETO de los hermanos Wright! ✈️ #Shorts» subido y programado para el 15/12/2026 a las 15:00",
+  "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
+  "cuando": "2026-12-15T15:00:00+01:00",
+  "url": "https://youtu.be/rLZv27Q5CNU"
+ },
+ {
+  "t": "2026-12-15T07:52:23+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué pasó con Amelia Earhart? ✈️ #Shorts» subido y programado para el 15/12/2026 a las 17:30",
+  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida",
+  "cuando": "2026-12-15T17:30:00+01:00",
+  "url": "https://youtu.be/9rL4GULC8m0"
+ },
+ {
+  "t": "2026-12-15T07:52:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-secreto-del-piloto-automatico",
+  "url": "https://youtu.be/G84_hesrxM8"
+ },
+ {
+  "t": "2026-12-15T07:52:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103",
+  "url": "https://youtu.be/o57yRxyFECI"
+ },
+ {
+  "t": "2026-12-15T07:52:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-aeropuerto-peligroso-gibraltar",
+  "url": "https://youtu.be/UN9qvHGqgk8"
+ },
+ {
+  "t": "2026-12-15T07:52:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense",
+  "url": "https://youtu.be/w011WAuoTjU"
+ },
+ {
+  "t": "2026-12-15T07:52:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana"
+ },
+ {
+  "t": "2026-12-15T07:52:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-hermanos-wright-primer-vuelo"
+ },
+ {
+  "t": "2026-12-15T07:52:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«La tragedia del Vuelo 255 y la única superviviente ✈️» está despegando: +160 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-255-northwest-airlines",
+  "url": "https://youtu.be/vXFMb28VGe0"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«¡Así funciona la navegación por satélite! 🛰️» está despegando: +32 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-sistema-global-navegacion-satelite",
+  "url": "https://youtu.be/QA_ca-ylr9c"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que giró al revés: Vuelo 427 de USAir ✈️» está despegando: +51 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/cn-misterio-vuelo-427-usair",
+  "url": "https://youtu.be/4Ruy2P45rBs"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que giró al revés: Vuelo 585 ✈️» está despegando: +262 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
+  "url": "https://youtu.be/U0E9eKCJN48"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligro INVISIBLE que destruyó un avión ✈️» está despegando: +612 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/cn-turbulencia-aire-claro-caja-negra",
+  "url": "https://youtu.be/YjDBLjVJsGI"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«El secreto del piloto automático que cambió la historia ✈️» está despegando: +218 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-el-secreto-del-piloto-automatico",
+  "url": "https://youtu.be/G84_hesrxM8"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«¿El aeropuerto MÁS peligroso del mundo? ✈️» está despegando: +704 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103",
+  "url": "https://youtu.be/o57yRxyFECI"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "alerta",
+  "texto": "«El aeropuerto donde los aviones cruzan una carretera ✈️» está despegando: +232 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-aeropuerto-peligroso-gibraltar",
+  "url": "https://youtu.be/UN9qvHGqgk8"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-aeropuerto-lukla-yeti-airlines-103» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-aeropuerto-peligroso-gibraltar» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-aeropuerto-peligroso-gibraltar"
+ },
+ {
+  "t": "2026-12-15T07:52:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-tragedia-vuelo-2933-lamia-chapecoense» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense"
  }
 ]

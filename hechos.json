@@ -635,5 +635,33 @@
   "formato": "horizontal",
   "slug": "cn-tragedia-vuelo-2933-lamia-chapecoense",
   "titulo": "Tragedia del Chapecoense: La verdad del vuelo de LaMia ⚠️"
+ },
+ {
+  "t": "2026-12-15T07:28+00:00",
+  "tema": "Aeropuerto Internacional Princesa Juliana",
+  "formato": "vertical",
+  "slug": "cn-tragedia-vuelo-980-princesa-juliana",
+  "titulo": "El fatídico secreto de la playa de los aviones ✈️"
+ },
+ {
+  "t": "2026-12-15T07:36+00:00",
+  "tema": "Hermanos Wright",
+  "formato": "vertical",
+  "slug": "cn-hermanos-wright-primer-vuelo",
+  "titulo": "¡El SECRETO de los hermanos Wright! ✈️"
+ },
+ {
+  "t": "2026-12-15T07:44+00:00",
+  "tema": "Amelia Earhart",
+  "formato": "vertical",
+  "slug": "cn-amelia-earhart-la-leyenda-desaparecida",
+  "titulo": "¿Qué pasó con Amelia Earhart? ✈️"
+ },
+ {
+  "t": "2026-12-15T07:52+00:00",
+  "tema": "Vuelo 3142 de LAPA",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-3142-lapa-tragedia-buenos-aires",
+  "titulo": "La ALARMA de 52 segundos que NINGÚN piloto escuchó ✈️"
  }
 ]

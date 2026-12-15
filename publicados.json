@@ -896,7 +896,8 @@
   "subido": "2026-12-14T15:13:16+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T07:52:15+00:00"
  },
  {
   "ruta": "shorts/cn-aeropuerto-peligroso-gibraltar",
@@ -907,7 +908,8 @@
   "subido": "2026-12-14T15:13:16+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T07:52:15+00:00"
  },
  {
   "ruta": "largos/cn-tragedia-vuelo-2933-lamia-chapecoense",
@@ -916,6 +918,40 @@
   "url": "https://youtu.be/w011WAuoTjU",
   "publicar_local": "2026-12-14T20:30:00+01:00",
   "subido": "2026-12-14T15:13:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-15T07:52:15+00:00"
+ },
+ {
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
+  "franja": "fijo",
+  "youtube": "8eyyl4W8Yi4",
+  "url": "https://youtu.be/8eyyl4W8Yi4",
+  "publicar_local": "2026-12-15T12:30:00+01:00",
+  "subido": "2026-12-15T07:52:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
+  "franja": "fijo",
+  "youtube": "rLZv27Q5CNU",
+  "url": "https://youtu.be/rLZv27Q5CNU",
+  "publicar_local": "2026-12-15T15:00:00+01:00",
+  "subido": "2026-12-15T07:52:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida",
+  "franja": "fijo",
+  "youtube": "9rL4GULC8m0",
+  "url": "https://youtu.be/9rL4GULC8m0",
+  "publicar_local": "2026-12-15T17:30:00+01:00",
+  "subido": "2026-12-15T07:52:15+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

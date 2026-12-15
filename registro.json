@@ -1,166 +1,5 @@
 [
  {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026",
-  "url": "https://youtu.be/XzLu_UcGAN4"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania",
-  "url": "https://youtu.be/jGwcRAf3XX0"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania",
-  "url": "https://youtu.be/KlKC7wxh9h8"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
-  "url": "https://youtu.be/QMCS3UzRtx4"
- },
- {
-  "t": "2026-12-09T04:50:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
-  "url": "https://youtu.be/Kh-cLseElYQ"
- },
- {
-  "t": "2026-12-09T04:50:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran"
- },
- {
-  "t": "2026-12-09T04:50:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v"
- },
- {
-  "t": "2026-12-09T04:50:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante"
- },
- {
-  "t": "2026-12-09T04:50:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1208-21-muere-frank-miller-creador-de-300-y-sin-city"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Siria cumple dos años sin Asad entre hambre y tensión 🏛️» está despegando: +49 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion",
-  "url": "https://youtu.be/blyxzbZ9jvQ"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Ocasio-Cortez optará al Senado en 2028 y descarta la Casa Blanca» está despegando: +58 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028",
-  "url": "https://youtu.be/QMCS3UzRtx4"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Una asesina se fuga de una cárcel belga vestida como su hija» está despegando: +349 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa",
-  "url": "https://youtu.be/Kh-cLseElYQ"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-largo-resumen-noticias-8-diciembre-2026-13h» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1208-13-largo-resumen-noticias-8-diciembre-2026-13h"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-aerolineas-caida-beneficios-precio-combustible-bille» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-13-aerolineas-caida-beneficios-precio-combustible-bille"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-13-nature-diez-cientificos-mas-influyentes-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-13-nature-diez-cientificos-mas-influyentes-2026"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-17-afd-llega-al-poder-estatal-alemania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-17-afd-llega-al-poder-estatal-alemania"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-17-claves-triunfo-ultraderecha-alemania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-17-claves-triunfo-ultraderecha-alemania"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-17-aoc-candidatura-senado-2028» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-17-aoc-candidatura-senado-2028"
- },
- {
-  "t": "2026-12-09T04:50:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1208-17-fuga-carcel-belgica-intercambio-ropa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1208-17-fuga-carcel-belgica-intercambio-ropa"
- },
- {
-  "t": "2026-12-09T09:04:24+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Nancy Pelosi se despide del Congreso de , Europa abre la puerta a negociar la segu, América Latina fue la región más letal p, El Congreso acusa a la CIA por el síndro)"
- },
- {
-  "t": "2026-12-09T09:04:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-21-reino-unido-enviara-mas-misiles-storm-shadow-a-ucran",
-  "url": "https://youtu.be/82aVmoVDj1o"
- },
- {
-  "t": "2026-12-09T09:04:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-21-detenido-en-brasilia-tras-amenazar-con-estallar-su-v",
-  "url": "https://youtu.be/vjkr0JkZ65Y"
- },
- {
-  "t": "2026-12-09T09:04:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1208-21-los-bancos-centrales-vuelven-a-subir-las-tasas-ante",
-  "url": "https://youtu.be/1gFZ5oPsO00"
- },
- {
   "t": "2026-12-09T09:04:28+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3527,5 +3366,152 @@
   "tipo": "borrado",
   "texto": "MP4 de «1215-09-corea-del-norte-amenaza-nuclear-japon» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon"
+ },
+ {
+  "t": "2026-12-15T18:18:14+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ataque con drones en Colombia 🇨🇴, El peligro de los drones en conflictos ⚠, Polémica oficina en Alemania 🇩🇪, Israel busca acercarse a la UE 🇪🇺, Cambios en los coches de la UE 🚗)"
+ },
+ {
+  "t": "2026-12-15T18:18:18+00:00",
+  "tipo": "programado",
+  "texto": "«Lanzan una línea de autobús de 32 horas entre Sevilla y Ámsterdam 🚌 #Shorts» subido y programado para el 15/12/2026 a las 19:30",
+  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam",
+  "cuando": "2026-12-15T19:30:15.247371+01:00",
+  "url": "https://youtu.be/M8bZNCYnQzs"
+ },
+ {
+  "t": "2026-12-15T18:18:21+00:00",
+  "tipo": "programado",
+  "texto": "«Condena por Kitchen y pensiones en 2027 📰» subido y programado para el 15/12/2026 a las 19:43",
+  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026",
+  "cuando": "2026-12-15T19:43:00+01:00",
+  "url": "https://youtu.be/uFI126g6paw"
+ },
+ {
+  "t": "2026-12-15T18:18:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026",
+  "url": "https://youtu.be/Z-kS5q5wLjo"
+ },
+ {
+  "t": "2026-12-15T18:18:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania",
+  "url": "https://youtu.be/IWKM_NweykM"
+ },
+ {
+  "t": "2026-12-15T18:18:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
+  "url": "https://youtu.be/ZAX7JENg4iQ"
+ },
+ {
+  "t": "2026-12-15T18:18:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia",
+  "url": "https://youtu.be/E7h4IrJWWmc"
+ },
+ {
+  "t": "2026-12-15T18:18:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial",
+  "url": "https://youtu.be/OXsU9DzJV6s"
+ },
+ {
+  "t": "2026-12-15T18:18:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov",
+  "url": "https://youtu.be/AUTJsHUSZzI"
+ },
+ {
+  "t": "2026-12-15T18:18:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam"
+ },
+ {
+  "t": "2026-12-15T18:18:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026"
+ },
+ {
+  "t": "2026-12-15T18:18:27+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué el cacique Raoni cambió la historia ambiental 🌎» está despegando: +28 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
+  "url": "https://youtu.be/hZNLXCVZU7Q"
+ },
+ {
+  "t": "2026-12-15T18:18:27+00:00",
+  "tipo": "alerta",
+  "texto": "«Venezuela: anuncian indulto a más de 1.000 detenidos 🇻🇪» está despegando: +61 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
+  "url": "https://youtu.be/pOikBY9XP-4"
+ },
+ {
+  "t": "2026-12-15T18:18:27+00:00",
+  "tipo": "alerta",
+  "texto": "«El Gobierno aprueba una subida media de 774 euros en pensiones 🇪🇸» está despegando: +33 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
+  "url": "https://youtu.be/yWkIs6lm_FU"
+ },
+ {
+  "t": "2026-12-15T18:18:27+00:00",
+  "tipo": "alerta",
+  "texto": "«Corea del Norte señala a Japón como objetivo nuclear 🚨» está despegando: +121 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
+  "url": "https://youtu.be/lP7YY9yvgmE"
+ },
+ {
+  "t": "2026-12-15T18:18:27+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra 🇷🇺» está despegando: +397 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
+  "url": "https://youtu.be/ZAX7JENg4iQ"
+ },
+ {
+  "t": "2026-12-15T18:18:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-13-largo-mundo-en-4-horas-15-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026"
+ },
+ {
+  "t": "2026-12-15T18:18:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania"
+ },
+ {
+  "t": "2026-12-15T18:18:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-13-rusia-ucrania-mayor-intercambio-prisioneros» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros"
+ },
+ {
+  "t": "2026-12-15T18:18:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-13-contexto-canje-prisioneros-ucrania-rusia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-15T18:18:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-13-israel-eisenkot-deroga-ley-reforma-judicial» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial"
+ },
+ {
+  "t": "2026-12-15T18:18:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1215-13-corte-penal-internacional-recibe-premio-sajarov» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov"
  }
 ]

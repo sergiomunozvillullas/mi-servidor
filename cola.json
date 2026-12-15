@@ -1950,6 +1950,48 @@
    "fecha": "2026-12-15",
    "hora": "15:44",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026",
+   "fecha": "2026-12-15",
+   "hora": "19:43",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1215-19-largo-ataque-dron-colombia-jfk",
+   "fecha": "2026-12-15",
+   "hora": "20:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-17-ataque-drones-colombia",
+   "fecha": "2026-12-15",
+   "hora": "19:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-17-contexto-ataque-drones",
+   "fecha": "2026-12-15",
+   "hora": "19:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-17-afd-remigracion-alemania",
+   "fecha": "2026-12-15",
+   "hora": "20:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-18-israel-ue-relaciones",
+   "fecha": "2026-12-15",
+   "hora": "20:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1215-18-parlamento-europeo-coches",
+   "fecha": "2026-12-15",
+   "hora": "20:53",
+   "ahora": true
   }
  ]
 }

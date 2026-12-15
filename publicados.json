@@ -3788,7 +3788,8 @@
   "subido": "2026-12-15T13:09:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T18:18:15+00:00"
  },
  {
   "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania",
@@ -3799,7 +3800,8 @@
   "subido": "2026-12-15T13:09:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T18:18:15+00:00"
  },
  {
   "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
@@ -3810,7 +3812,8 @@
   "subido": "2026-12-15T13:09:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T18:18:15+00:00"
  },
  {
   "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia",
@@ -3821,7 +3824,8 @@
   "subido": "2026-12-15T13:09:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T18:18:15+00:00"
  },
  {
   "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial",
@@ -3832,7 +3836,8 @@
   "subido": "2026-12-15T13:09:18+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-15T18:18:15+00:00"
  },
  {
   "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov",
@@ -3841,6 +3846,29 @@
   "url": "https://youtu.be/AUTJsHUSZzI",
   "publicar_local": "2026-12-15T15:24:00+01:00",
   "subido": "2026-12-15T13:09:18+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-15T18:18:15+00:00"
+ },
+ {
+  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam",
+  "franja": "fijo",
+  "youtube": "M8bZNCYnQzs",
+  "url": "https://youtu.be/M8bZNCYnQzs",
+  "publicar_local": "2026-12-15T19:30:15.247371+01:00",
+  "subido": "2026-12-15T18:18:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "uFI126g6paw",
+  "url": "https://youtu.be/uFI126g6paw",
+  "publicar_local": "2026-12-15T19:43:00+01:00",
+  "subido": "2026-12-15T18:18:15+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

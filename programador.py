@@ -14,6 +14,7 @@ CITAS = [
     (7, (0, 4, 8, 12, 16, 20), None, "noticias.yml", {}),                      # El Mundo en 4 Horas
     (37, (16,), (6,), "noticias.yml", {"semanal": "true"}),                    # domingo 17:37 Madrid: resumen semanal
     (17, (7, 14), None, "aviacion.yml", {}),                                   # Caja Negra: 08:17 y 15:17 Madrid
+    (23, None, None, "animacion.yml", {}),                                      # subidas y estadísticas de Trazo Vivo
 ]
 ultimo = {}      # (flujo, entradas) -> "AAAA-MM-DD HH:MM" de la última vez que se lanzó (para no repetir)
 historial = []   # últimas ejecuciones, para verlas en /estado

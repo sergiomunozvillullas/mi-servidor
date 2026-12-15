@@ -1,0 +1,64 @@
+name: "Trazo Vivo (animación 3D)"
+
+# Canal 4. Cada hora: programa en YouTube los vídeos de la cola de la rama «animacion», borra el MP4 ya procesado y
+# guarda estadísticas. Si la cola está vacía, no sube nada. Gratis.
+on:
+  # lo lanza programador.py (servidor de Render) a su hora: el reloj de GitHub se retrasaba horas
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Solo mostrar lo que haría (no sube nada)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animacion
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: animacion
+          path: rama-animacion
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Subir a YouTube (canal 4)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT4_REFRESH_TOKEN }}
+          CANAL_NOMBRE: "Trazo Vivo"
+          CANAL_PIE: "🔔 Suscríbete a Trazo Vivo 🎬: dilemas de la vida real en animación 3D. ¿A o B?"
+          CANAL_ETIQUETAS: "que harias,dilemas,animacion 3d,trazo vivo"
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then
+            echo "Trazo Vivo aún no está conectado (falta YT4_REFRESH_TOKEN): conéctalo en la web → Studio → Trazo Vivo."
+            exit 0
+          fi
+          if [ "${{ inputs.simular }}" = "true" ]; then
+            python youtube/subir.py --rama rama-animacion --simular
+          else
+            python youtube/subir.py --rama rama-animacion
+          fi
+      - name: Guardar en la rama «animacion»
+        if: ${{ always() && inputs.simular != true }}
+        working-directory: rama-animacion
+        run: |
+          git config user.name "trazo-vivo" && git config user.email "trazo-vivo@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -q -m "Trazo Vivo $(date -u +%F\ %H:%M)"
+          for i in 1 2 3 4; do git push origin HEAD:animacion && exit 0; git pull -q --rebase origin animacion || true; sleep $((i * 5)); done
+          exit 1

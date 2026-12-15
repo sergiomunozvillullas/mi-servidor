@@ -1,0 +1,22 @@
+[
+ {
+  "t": "2026-12-15T21:24:46+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 1/3 🤔 #Shorts» subido y programado para el 16/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-movil-parte-1",
+  "cuando": "2026-12-16T19:30:00+01:00",
+  "url": "https://youtu.be/W3VcX581Y0Y"
+ },
+ {
+  "t": "2026-12-15T21:24:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-movil-parte-1"
+ },
+ {
+  "t": "2026-12-15T21:24:56+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ }
+]

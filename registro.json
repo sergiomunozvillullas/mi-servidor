@@ -24,5 +24,19 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-movil-parte-1» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-movil-parte-1"
+ },
+ {
+  "t": "2026-12-15T23:24:42+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 2/3 🤔 #Shorts» subido y programado para el 17/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-movil-parte-2",
+  "cuando": "2026-12-17T19:30:00+01:00",
+  "url": "https://youtu.be/ux7l7H_vRHE"
+ },
+ {
+  "t": "2026-12-15T23:24:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-movil-parte-2"
  }
 ]

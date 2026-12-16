@@ -6,7 +6,7 @@
   "vistas": 0,
   "vistas_youtube": 0,
   "vistas_suma_videos": 0,
-  "videos": 0,
+  "videos": 1,
   "ocultos": false
  },
  "videos": {
@@ -116,13 +116,18 @@
      "t": "2026-12-16T17:37+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T18:37+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-16T18:30:00Z",
+   "privacidad": "public",
+   "publicar": null,
    "estado_subida": "processed",
    "duracion": "PT18S"
   },
@@ -220,6 +225,11 @@
     },
     {
      "t": "2026-12-16T17:37+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-16T18:37+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -338,7 +348,12 @@
    "t": "2026-12-16T17:37+00:00",
    "vistas": 0,
    "suscriptores": 0
+  },
+  {
+   "t": "2026-12-16T18:37+00:00",
+   "vistas": 0,
+   "suscriptores": 0
   }
  ],
- "actualizado": "2026-12-16T17:37:30+00:00"
+ "actualizado": "2026-12-16T18:37:36+00:00"
 }

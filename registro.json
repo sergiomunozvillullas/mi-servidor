@@ -1,257 +1,5 @@
 [
  {
-  "t": "2026-12-10T08:58:55+00:00",
-  "tipo": "programado",
-  "texto": "«El Parlamento de Israel vota el relevo de Netanyahu 🇮🇱 #Shorts» subido y programado para el 10/12/2026 a las 10:13",
-  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu",
-  "cuando": "2026-12-10T10:13:00+01:00",
-  "url": "https://youtu.be/RprSO7gE-Ew"
- },
- {
-  "t": "2026-12-10T08:58:57+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del nuevo Gobierno de Israel tras Netanyahu 🔍 #Shorts» subido y programado para el 10/12/2026 a las 10:33",
-  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu",
-  "cuando": "2026-12-10T10:33:00+01:00",
-  "url": "https://youtu.be/rfFQeclBxTc"
- },
- {
-  "t": "2026-12-10T08:58:59+00:00",
-  "tipo": "programado",
-  "texto": "«Australia multa a TikTok por su veto a menores 📱 #Shorts» subido y programado para el 10/12/2026 a las 10:53",
-  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores",
-  "cuando": "2026-12-10T10:53:00+01:00",
-  "url": "https://youtu.be/LwVtUabgvlY"
- },
- {
-  "t": "2026-12-10T08:59:02+00:00",
-  "tipo": "programado",
-  "texto": "«Putin rinde cuentas con la guerra estancada 🇷🇺 #Shorts» subido y programado para el 10/12/2026 a las 11:13",
-  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada",
-  "cuando": "2026-12-10T11:13:00+01:00",
-  "url": "https://youtu.be/zwx5JT0hm-E"
- },
- {
-  "t": "2026-12-10T08:59:05+00:00",
-  "tipo": "programado",
-  "texto": "«China exhibe drones fabricados en quince minutos 🇨🇳 #Shorts» subido y programado para el 10/12/2026 a las 11:33",
-  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches",
-  "cuando": "2026-12-10T11:33:00+01:00",
-  "url": "https://youtu.be/t0Zns4SQSuQ"
- },
- {
-  "t": "2026-12-10T08:59:07+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026",
-  "url": "https://youtu.be/vsGI4s8ud-o"
- },
- {
-  "t": "2026-12-10T08:59:07+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n",
-  "url": "https://youtu.be/oPRuOR6nxCc"
- },
- {
-  "t": "2026-12-10T08:59:07+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
-  "url": "https://youtu.be/S-jsTQ3vMos"
- },
- {
-  "t": "2026-12-10T08:59:07+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
-  "url": "https://youtu.be/HAiVxErp2fE"
- },
- {
-  "t": "2026-12-10T08:59:07+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u",
-  "url": "https://youtu.be/Yy4r3JUMEFI"
- },
- {
-  "t": "2026-12-10T08:59:08+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026"
- },
- {
-  "t": "2026-12-10T08:59:08+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1210-09-largo-eisenkot-pacto-votacion-parlamento-israel"
- },
- {
-  "t": "2026-12-10T08:59:10+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-10T08:59:11+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-10T08:59:12+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores"
- },
- {
-  "t": "2026-12-10T08:59:13+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada"
- },
- {
-  "t": "2026-12-10T08:59:14+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches"
- },
- {
-  "t": "2026-12-10T08:59:14+00:00",
-  "tipo": "alerta",
-  "texto": "«La Cámara de EE. UU. aprueba vetar la compra de acciones a políticos 🏛» está despegando: +70 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic",
-  "url": "https://youtu.be/S-jsTQ3vMos"
- },
- {
-  "t": "2026-12-10T08:59:14+00:00",
-  "tipo": "alerta",
-  "texto": "«Zelenski alerta de una amenaza rusa sobre suelo de EE. UU. ⚠️» está despegando: +64 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu",
-  "url": "https://youtu.be/HAiVxErp2fE"
- },
- {
-  "t": "2026-12-10T08:59:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-05-largo-mundo-en-4-horas-10-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026"
- },
- {
-  "t": "2026-12-10T08:59:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n"
- },
- {
-  "t": "2026-12-10T08:59:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic"
- },
- {
-  "t": "2026-12-10T08:59:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu"
- },
- {
-  "t": "2026-12-10T08:59:15+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026",
-  "url": "https://youtu.be/1I5LWCLdXDs"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1210-09-largo-eisenkot-pacto-votacion-parlamento-israel",
-  "url": "https://youtu.be/DhNqpMiGMcg"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu",
-  "url": "https://youtu.be/RprSO7gE-Ew"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu",
-  "url": "https://youtu.be/rfFQeclBxTc"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores",
-  "url": "https://youtu.be/LwVtUabgvlY"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada",
-  "url": "https://youtu.be/zwx5JT0hm-E"
- },
- {
-  "t": "2026-12-10T12:12:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches",
-  "url": "https://youtu.be/t0Zns4SQSuQ"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-largo-eisenkot-pacto-votacion-parlamento-israel» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1210-09-largo-eisenkot-pacto-votacion-parlamento-israel"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-australia-multa-tiktok-veto-redes-menores» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-09-australia-multa-tiktok-veto-redes-menores"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-putin-rueda-prensa-anual-ucrania-estancada» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-09-putin-rueda-prensa-anual-ucrania-estancada"
- },
- {
-  "t": "2026-12-10T12:12:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-09-china-drones-militares-zhuhai-industria-coches» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1210-09-china-drones-militares-zhuhai-industria-coches"
- },
- {
   "t": "2026-12-10T16:12:06+00:00",
   "tipo": "alerta",
   "texto": "«El Parlamento de Israel vota el relevo de Netanyahu 🇮🇱» está despegando: +45 vistas en la última hora (×5 su media)",
@@ -3626,5 +3374,158 @@
   "tipo": "borrado",
   "texto": "MP4 de «1216-05-largo-mundo-en-4-horas-16-diciembre-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026"
+ },
+ {
+  "t": "2026-12-16T16:44:04+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Macron planta cara a Trump por Ucrania 🇺, El escudo antimisiles europeo 🛡️, Ataque israelí contra base de la ONU ⚠️, Nuevo test de sangre contra el cáncer 🩸, Una española al frente de la EMA 🇪🇺)"
+ },
+ {
+  "t": "2026-12-16T16:44:07+00:00",
+  "tipo": "programado",
+  "texto": "«Macron replica a Trump, canje masivo y el Supremo revisa su caso» subido y programado para el 16/12/2026 a las 18:09",
+  "ruta": "largos/1216-17-largo-macron-ucrania-supremo-trump-pesca",
+  "cuando": "2026-12-16T18:09:00+01:00",
+  "url": "https://youtu.be/Jk_LDNe-eJk"
+ },
+ {
+  "t": "2026-12-16T16:44:10+00:00",
+  "tipo": "programado",
+  "texto": "«Europa y Ucrania: el nuevo escudo antimisiles 🛡️» subido y programado para el 16/12/2026 a las 18:29",
+  "ruta": "largos/1216-17-largo-macron-zelenski-defensa-ucrania",
+  "cuando": "2026-12-16T18:29:00+01:00",
+  "url": "https://youtu.be/IZuGGfE1Gps"
+ },
+ {
+  "t": "2026-12-16T16:44:12+00:00",
+  "tipo": "programado",
+  "texto": "«Macron planta cara a Trump por Ucrania 🇺🇦 #Shorts» subido y programado para el 16/12/2026 a las 17:59",
+  "ruta": "shorts/1216-17-macron-defiende-ucrania-ante-trump",
+  "cuando": "2026-12-16T17:59:00+01:00",
+  "url": "https://youtu.be/ELqtOUYAEuk"
+ },
+ {
+  "t": "2026-12-16T16:44:15+00:00",
+  "tipo": "programado",
+  "texto": "«El escudo antimisiles europeo 🛡️ #Shorts» subido y programado para el 16/12/2026 a las 18:19",
+  "ruta": "shorts/1216-17-contexto-defensa-europea",
+  "cuando": "2026-12-16T18:19:00+01:00",
+  "url": "https://youtu.be/47EaTDiOX2U"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-05-alianza-comercial-america",
+  "url": "https://youtu.be/nxvYcty9Yf4"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-05-recortes-pesca-ue",
+  "url": "https://youtu.be/2bWEhWPxaIk"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1216-15-largo-mundo-en-4-horas-16-dic-2026",
+  "url": "https://youtu.be/nOpx5vSMR9o"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-13-onu-rusia-adoctrinamiento-ninos-ucrania",
+  "url": "https://youtu.be/VZHk4j6O_pM"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
+  "url": "https://youtu.be/DZqivDo7LAg"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
+  "url": "https://youtu.be/pClp3EU0h64"
+ },
+ {
+  "t": "2026-12-16T16:44:19+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
+  "url": "https://youtu.be/L60u7V5dzd0"
+ },
+ {
+  "t": "2026-12-16T16:44:20+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1216-17-largo-macron-ucrania-supremo-trump-pesca"
+ },
+ {
+  "t": "2026-12-16T16:44:20+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1216-17-largo-macron-zelenski-defensa-ucrania"
+ },
+ {
+  "t": "2026-12-16T16:44:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1216-17-macron-defiende-ucrania-ante-trump"
+ },
+ {
+  "t": "2026-12-16T16:44:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1216-17-contexto-defensa-europea"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-05-alianza-comercial-america» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-05-alianza-comercial-america"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-05-recortes-pesca-ue» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-05-recortes-pesca-ue"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-15-largo-mundo-en-4-horas-16-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1216-15-largo-mundo-en-4-horas-16-dic-2026"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-13-onu-rusia-adoctrinamiento-ninos-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-13-onu-rusia-adoctrinamiento-ninos-ucrania"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-13-g20-omite-ucrania-declaracion-doral» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-14-wall-street-borra-ganancias-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026"
+ },
+ {
+  "t": "2026-12-16T16:44:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-14-nuevas-guias-alcohol-cannabis-corazon» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon"
  }
 ]

@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-07T12:15+00:00",
-  "titulo": "Wall Street inicia la negociación de acciones durante 23 horas al día 📈",
-  "slug": "1207-13-wall-street-opera-23-horas-al-dia"
- },
- {
-  "t": "2026-12-07T12:22+00:00",
-  "titulo": "Búsqueda del MH370, Zelenski advierte al Reino Unido y cae Miñanco 🚨",
-  "slug": "1207-13-largo-el-mundo-en-4-horas-7-diciembre-2026"
- },
- {
-  "t": "2026-12-07T20:10+00:00",
-  "titulo": "Trump amenaza con retirar tropas de Europa y la OTAN 🇺🇸",
-  "slug": "1207-21-trump-amenaza-retirar-tropas-cierre-gobierno"
- },
- {
-  "t": "2026-12-07T20:12+00:00",
-  "titulo": "¿Qué implicaría el repliegue militar de EE. UU.? 🌍",
-  "slug": "1207-21-contexto-retirada-tropas-trump-eeuu"
- },
- {
-  "t": "2026-12-07T20:14+00:00",
-  "titulo": "Abofetean al multimillonario Vincent Bolloré 🇫🇷",
-  "slug": "1207-21-multimillonario-bollore-abofeteado-juicio-corrupcion"
- },
- {
-  "t": "2026-12-07T20:16+00:00",
-  "titulo": "Se cancelan las conversaciones para fusionar Tesla y SpaceX 🚗",
-  "slug": "1207-21-fracasa-fusion-tesla-spacex-elon-musk"
- },
- {
-  "t": "2026-12-07T20:17+00:00",
-  "titulo": "La UE prohibirá dos peligrosos opiáceos sintéticos 🇪🇺",
-  "slug": "1207-21-ue-prohibira-opiaceos-sinteticos-mortales"
- },
- {
   "t": "2026-12-07T20:41+00:00",
   "titulo": "Trump amenaza con retirar tropas y cae la fusión Tesla-SpaceX 🚨",
   "slug": "1207-21-largo-noticias-mundo-4-horas-7-diciembre-2026"
@@ -998,5 +963,40 @@
   "t": "2026-12-16T14:11+00:00",
   "titulo": "Crisis en el G20 y el informe de la ONU 🌍",
   "slug": "1216-15-largo-mundo-en-4-horas-16-dic-2026"
+ },
+ {
+  "t": "2026-12-16T16:14+00:00",
+  "titulo": "Macron planta cara a Trump por Ucrania 🇺🇦",
+  "slug": "1216-17-macron-defiende-ucrania-ante-trump"
+ },
+ {
+  "t": "2026-12-16T16:15+00:00",
+  "titulo": "El escudo antimisiles europeo 🛡️",
+  "slug": "1216-17-contexto-defensa-europea"
+ },
+ {
+  "t": "2026-12-16T16:16+00:00",
+  "titulo": "Ataque israelí contra base de la ONU ⚠️",
+  "slug": "1216-17-ataque-onu-siria"
+ },
+ {
+  "t": "2026-12-16T16:17+00:00",
+  "titulo": "Nuevo test de sangre contra el cáncer 🩸",
+  "slug": "1216-17-test-sangre-cancer"
+ },
+ {
+  "t": "2026-12-16T16:19+00:00",
+  "titulo": "Una española al frente de la EMA 🇪🇺",
+  "slug": "1216-17-espanola-dirigira-ema"
+ },
+ {
+  "t": "2026-12-16T16:44+00:00",
+  "titulo": "Macron replica a Trump, canje masivo y el Supremo revisa su caso",
+  "slug": "1216-17-largo-macron-ucrania-supremo-trump-pesca"
+ },
+ {
+  "t": "2026-12-16T16:44+00:00",
+  "titulo": "Europa y Ucrania: el nuevo escudo antimisiles 🛡️",
+  "slug": "1216-17-largo-macron-zelenski-defensa-ucrania"
  }
 ]

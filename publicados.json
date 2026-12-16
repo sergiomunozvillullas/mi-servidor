@@ -3874,5 +3874,82 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-15T20:43:55+00:00"
+ },
+ {
+  "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "WU58nOp4PyA",
+  "url": "https://youtu.be/WU58nOp4PyA",
+  "publicar_local": "2026-12-16T06:10:59.564342+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen",
+  "franja": "fijo",
+  "youtube": "qFZvHjIsKj0",
+  "url": "https://youtu.be/qFZvHjIsKj0",
+  "publicar_local": "2026-12-16T06:10:59.564342+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-21-contexto-drones-colombia",
+  "franja": "fijo",
+  "youtube": "M2TW6Y4i7SU",
+  "url": "https://youtu.be/M2TW6Y4i7SU",
+  "publicar_local": "2026-12-16T06:10:59.564342+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-21-g20-alianza-anti-trump",
+  "franja": "fijo",
+  "youtube": "uHWI2kvcQRA",
+  "url": "https://youtu.be/uHWI2kvcQRA",
+  "publicar_local": "2026-12-16T06:10:59.564342+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-21-turquia-cazas-f35",
+  "franja": "fijo",
+  "youtube": "2w4tVzgC1eE",
+  "url": "https://youtu.be/2w4tVzgC1eE",
+  "publicar_local": "2026-12-16T06:10:59.564342+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1215-21-exito-contra-ebola",
+  "franja": "fijo",
+  "youtube": "EpC1rnpr3lc",
+  "url": "https://youtu.be/EpC1rnpr3lc",
+  "publicar_local": "2026-12-16T06:10:59.564342+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "w80rxawqj70",
+  "url": "https://youtu.be/w80rxawqj70",
+  "publicar_local": "2026-12-16T06:23:00+01:00",
+  "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-07T00:44+00:00",
-  "titulo": "Fuego amigo en Ormuz y nuevo gobierno en Israel 🌍",
-  "slug": "1207-01-largo-noticias-golfo-persico-israel-fuego-amigo-2026"
- },
- {
-  "t": "2026-12-07T00:44+00:00",
-  "titulo": "EE.UU. confirma que un F-16 fue derribado por fuego amigo ✈️",
-  "slug": "1207-01-largo-eeuu-f16-fuego-amigo-ormuz"
- },
- {
-  "t": "2026-12-07T08:12+00:00",
-  "titulo": "Los cascos azules se retiran del sur de Líbano 🇱🇧",
-  "slug": "1207-09-cascos-azules-retirada-sur-libano"
- },
- {
-  "t": "2026-12-07T08:15+00:00",
-  "titulo": "¿Qué implica la marcha de la ONU en Líbano? 🌐",
-  "slug": "1207-09-claves-retirada-unifil-libano"
- },
- {
-  "t": "2026-12-07T08:18+00:00",
-  "titulo": "La ultraderecha acaricia el poder en Alemania 🇩🇪",
-  "slug": "1207-09-cordon-sanitario-alemania-afd-sajonia"
- },
- {
-  "t": "2026-12-07T08:20+00:00",
-  "titulo": "La ONU, bloqueada sin nuevo Secretario General 🇺🇳",
-  "slug": "1207-09-crisis-onu-sin-sucesor-guterres"
- },
- {
-  "t": "2026-12-07T08:23+00:00",
-  "titulo": "China presume de su nuevo arsenal militar 🇨🇳",
-  "slug": "1207-09-china-exhibe-poder-militar-airshow"
- },
- {
   "t": "2026-12-07T08:57+00:00",
   "titulo": "Retirada en Líbano, giros políticos y examen en el BCE 🌍",
   "slug": "1207-09-largo-retirada-libano-constitucion-bce-noticias-4-ho"
@@ -998,5 +963,40 @@
   "t": "2026-12-15T20:43+00:00",
   "titulo": "Atentado con drones en Colombia y condena de Kitchen 🚨",
   "slug": "1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen"
+ },
+ {
+  "t": "2026-12-16T04:22+00:00",
+  "titulo": "Cuba anuncia el indulto de 709 presos 🇨🇺",
+  "slug": "1216-05-cuba-indulta-709-presos"
+ },
+ {
+  "t": "2026-12-16T04:26+00:00",
+  "titulo": "El trasfondo de los indultos en Cuba",
+  "slug": "1216-05-contexto-indultos-cuba"
+ },
+ {
+  "t": "2026-12-16T04:31+00:00",
+  "titulo": "Agente federal acusado de asesinato ⚖️",
+  "slug": "1216-05-agente-ice-acusado-asesinato"
+ },
+ {
+  "t": "2026-12-16T04:36+00:00",
+  "titulo": "Brasil, Canadá y México se unen 🤝",
+  "slug": "1216-05-alianza-comercial-america"
+ },
+ {
+  "t": "2026-12-16T04:40+00:00",
+  "titulo": "La UE negocia las cuotas de pesca 🐟",
+  "slug": "1216-05-recortes-pesca-ue"
+ },
+ {
+  "t": "2026-12-16T04:58+00:00",
+  "titulo": "Cuba indulta presos y tensión migratoria 🌍",
+  "slug": "1216-05-largo-mundo-en-4-horas-16-diciembre-2026"
+ },
+ {
+  "t": "2026-12-16T04:58+00:00",
+  "titulo": "Cuba indulta a más de 700 presos 🇨🇺",
+  "slug": "1216-05-largo-cuba-indulto-presos-eeuu"
  }
 ]

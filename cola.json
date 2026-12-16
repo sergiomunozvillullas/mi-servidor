@@ -1958,42 +1958,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1215-19-largo-ataque-dron-colombia-jfk",
-   "fecha": "2026-12-15",
-   "hora": "20:03",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1215-17-ataque-drones-colombia",
-   "fecha": "2026-12-15",
-   "hora": "19:33",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1215-17-contexto-ataque-drones",
-   "fecha": "2026-12-15",
-   "hora": "19:53",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1215-17-afd-remigracion-alemania",
-   "fecha": "2026-12-15",
-   "hora": "20:13",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1215-18-israel-ue-relaciones",
-   "fecha": "2026-12-15",
-   "hora": "20:33",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1215-18-parlamento-europeo-coches",
-   "fecha": "2026-12-15",
-   "hora": "20:53",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026",
    "fecha": "2026-12-15",
    "hora": "22:08",
@@ -2003,12 +1967,6 @@
    "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen",
    "fecha": "2026-12-15",
    "hora": "22:28",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1215-21-ataque-drones-colombia",
-   "fecha": "2026-12-15",
-   "hora": "21:58",
    "ahora": true
   },
   {
@@ -2033,6 +1991,48 @@
    "ruta": "shorts/1215-21-exito-contra-ebola",
    "fecha": "2026-12-15",
    "hora": "23:18",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026",
+   "fecha": "2026-12-16",
+   "hora": "06:23",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1216-05-largo-cuba-indulto-presos-eeuu",
+   "fecha": "2026-12-16",
+   "hora": "06:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-05-cuba-indulta-709-presos",
+   "fecha": "2026-12-16",
+   "hora": "06:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-05-contexto-indultos-cuba",
+   "fecha": "2026-12-16",
+   "hora": "06:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-05-agente-ice-acusado-asesinato",
+   "fecha": "2026-12-16",
+   "hora": "06:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-05-alianza-comercial-america",
+   "fecha": "2026-12-16",
+   "hora": "07:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-05-recortes-pesca-ue",
+   "fecha": "2026-12-16",
+   "hora": "07:33",
    "ahora": true
   }
  ]

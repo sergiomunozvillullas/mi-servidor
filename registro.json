@@ -1,51 +1,5 @@
 [
  {
-  "t": "2026-12-10T01:02:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp"
- },
- {
-  "t": "2026-12-10T01:02:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1210-01-supremo-eeuu-cuestiona-deportaciones-trump"
- },
- {
-  "t": "2026-12-10T01:02:48+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-10T01:02:48+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1210-01-largo-atentado-colombia-supremo-eeuu-nvidia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1210-01-largo-atentado-colombia-supremo-eeuu-nvidia"
- },
- {
-  "t": "2026-12-10T04:58:15+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (La Tierra supera por primera vez el lími, La Cámara de EE. UU. aprueba vetar la co, Zelenski alerta de una amenaza rusa sobr, Nvidia rebaja el sueldo de su jefe a un )"
- },
- {
-  "t": "2026-12-10T04:58:19+00:00",
-  "tipo": "programado",
-  "texto": "«Ataques en Colombia y Riad, bloqueo en EE. UU. y récord de calor 🌍» subido y programado para el 10/12/2026 a las 06:23",
-  "ruta": "largos/1210-05-largo-mundo-en-4-horas-10-diciembre-2026",
-  "cuando": "2026-12-10T06:23:00+01:00",
-  "url": "https://youtu.be/vsGI4s8ud-o"
- },
- {
-  "t": "2026-12-10T04:58:21+00:00",
-  "tipo": "programado",
-  "texto": "«La Tierra supera por primera vez el límite de los dos grados 🌍 #Shorts» subido y programado para el 10/12/2026 a las 06:13",
-  "ruta": "shorts/1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n",
-  "cuando": "2026-12-10T06:13:00+01:00",
-  "url": "https://youtu.be/oPRuOR6nxCc"
- },
- {
   "t": "2026-12-10T04:58:24+00:00",
   "tipo": "programado",
   "texto": "«La Cámara de EE. UU. aprueba vetar la compra de acciones a políticos 🏛 #Shorts» subido y programado para el 10/12/2026 a las 06:33",
@@ -3409,5 +3363,178 @@
   "tipo": "borrado",
   "texto": "MP4 de «1215-19-largo-mundo-en-4-horas-15-diciembre-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026"
+ },
+ {
+  "t": "2026-12-16T04:58:59+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Cuba anuncia el indulto de 709 presos 🇨🇺, El trasfondo de los indultos en Cuba, Agente federal acusado de asesinato ⚖️, Brasil, Canadá y México se unen 🤝, La UE negocia las cuotas de pesca 🐟)"
+ },
+ {
+  "t": "2026-12-16T04:59:02+00:00",
+  "tipo": "programado",
+  "texto": "«Claves de las últimas 4 horas: G20, AfD, Redsys y nuevos euros 🌍» subido y programado para el 16/12/2026 a las 06:10",
+  "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026",
+  "cuando": "2026-12-16T06:10:59.564342+01:00",
+  "url": "https://youtu.be/WU58nOp4PyA"
+ },
+ {
+  "t": "2026-12-16T04:59:07+00:00",
+  "tipo": "programado",
+  "texto": "«Atentado con drones en Colombia y condena de Kitchen 🚨» subido y programado para el 16/12/2026 a las 06:10",
+  "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen",
+  "cuando": "2026-12-16T06:10:59.564342+01:00",
+  "url": "https://youtu.be/qFZvHjIsKj0"
+ },
+ {
+  "t": "2026-12-16T04:59:09+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro de los drones en conflictos ⚠️ #Shorts» subido y programado para el 16/12/2026 a las 06:10",
+  "ruta": "shorts/1215-21-contexto-drones-colombia",
+  "cuando": "2026-12-16T06:10:59.564342+01:00",
+  "url": "https://youtu.be/M2TW6Y4i7SU"
+ },
+ {
+  "t": "2026-12-16T04:59:11+00:00",
+  "tipo": "programado",
+  "texto": "«Nueva alianza en el G20 🌎 #Shorts» subido y programado para el 16/12/2026 a las 06:10",
+  "ruta": "shorts/1215-21-g20-alianza-anti-trump",
+  "cuando": "2026-12-16T06:10:59.564342+01:00",
+  "url": "https://youtu.be/uHWI2kvcQRA"
+ },
+ {
+  "t": "2026-12-16T04:59:13+00:00",
+  "tipo": "programado",
+  "texto": "«Turquía vuelve a comprar cazas ✈️ #Shorts» subido y programado para el 16/12/2026 a las 06:10",
+  "ruta": "shorts/1215-21-turquia-cazas-f35",
+  "cuando": "2026-12-16T06:10:59.564342+01:00",
+  "url": "https://youtu.be/2w4tVzgC1eE"
+ },
+ {
+  "t": "2026-12-16T04:59:15+00:00",
+  "tipo": "programado",
+  "texto": "«Victoria contra el Ébola 🧪 #Shorts» subido y programado para el 16/12/2026 a las 06:10",
+  "ruta": "shorts/1215-21-exito-contra-ebola",
+  "cuando": "2026-12-16T06:10:59.564342+01:00",
+  "url": "https://youtu.be/EpC1rnpr3lc"
+ },
+ {
+  "t": "2026-12-16T04:59:18+00:00",
+  "tipo": "programado",
+  "texto": "«Cuba indulta presos y tensión migratoria 🌍» subido y programado para el 16/12/2026 a las 06:23",
+  "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026",
+  "cuando": "2026-12-16T06:23:00+01:00",
+  "url": "https://youtu.be/w80rxawqj70"
+ },
+ {
+  "t": "2026-12-16T04:59:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026"
+ },
+ {
+  "t": "2026-12-16T04:59:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen"
+ },
+ {
+  "t": "2026-12-16T04:59:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-21-contexto-drones-colombia"
+ },
+ {
+  "t": "2026-12-16T04:59:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-21-g20-alianza-anti-trump"
+ },
+ {
+  "t": "2026-12-16T04:59:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-21-turquia-cazas-f35"
+ },
+ {
+  "t": "2026-12-16T04:59:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1215-21-exito-contra-ebola"
+ },
+ {
+  "t": "2026-12-16T04:59:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«La UE pospone la votación sobre Delcy Rodríguez 🇪🇺» está despegando: +41 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
+  "url": "https://youtu.be/cFMx2Gxbz0M"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué el cacique Raoni cambió la historia ambiental 🌎» está despegando: +42 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
+  "url": "https://youtu.be/hZNLXCVZU7Q"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en el G20: Europa encara a Putin por Ucrania ⚡» está despegando: +279 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
+  "url": "https://youtu.be/ZVW8MT214Ik"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Venezuela: anuncian indulto a más de 1.000 detenidos 🇻🇪» está despegando: +163 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
+  "url": "https://youtu.be/pOikBY9XP-4"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴» está despegando: +272 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
+  "url": "https://youtu.be/NZ-9QVjCF3E"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦» está despegando: +166 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
+  "url": "https://youtu.be/ruemYc-IVpw"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«El Gobierno aprueba una subida media de 774 euros en pensiones 🇪🇸» está despegando: +191 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
+  "url": "https://youtu.be/yWkIs6lm_FU"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Corea del Norte señala a Japón como objetivo nuclear 🚨» está despegando: +749 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
+  "url": "https://youtu.be/lP7YY9yvgmE"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra 🇷🇺» está despegando: +403 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
+  "url": "https://youtu.be/ZAX7JENg4iQ"
+ },
+ {
+  "t": "2026-12-16T04:59:36+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

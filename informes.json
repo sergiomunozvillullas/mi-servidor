@@ -734,5 +734,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de supervivencia, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "05:58",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Rusia y Ucrania ejecutan el mayor canje de prisi» (62 vistas/h).",
+  "funciona": [
+   "«Rusia y Ucrania ejecutan el mayor canje de prisi»: 62 vistas/h",
+   "«Corea del Norte señala a Japón como objetivo nuc»: 54 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si le pusieras un cuerno a un caballo?» (6.7 M)",
+   "«¿Por qué el pie de Courtney se ve tan grande? 🦶🏻» (4.9 M)"
+  ],
+  "mejorar": [
+   "«La Corte Penal Internacional recibe el Premio Sá» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

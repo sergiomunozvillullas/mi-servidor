@@ -12,18 +12,45 @@
     "shorts/que-harias-movil-parte-1",
     "shorts/que-harias-movil-parte-2",
     "shorts/que-harias-movil-parte-3",
-    "shorts/que-harias-cartera-parte-1",
-    "shorts/que-harias-cartera-parte-2",
-    "shorts/que-harias-cartera-parte-3",
-    "shorts/que-harias-merito-parte-1",
-    "shorts/que-harias-merito-parte-2",
-    "shorts/que-harias-merito-parte-3",
-    "shorts/que-harias-prestamo-parte-1",
-    "shorts/que-harias-prestamo-parte-2",
-    "shorts/que-harias-prestamo-parte-3",
     "shorts/que-harias-el-gato-vecino-1215-parte-1",
     "shorts/que-harias-el-gato-vecino-1215-parte-2",
     "shorts/que-harias-el-gato-vecino-1215-parte-3"
+   ]
+  },
+  {
+   "id": "que_harias_2",
+   "nombre": "🤔 ¿Qué harías? 2",
+   "tipo": "short vertical: serie «¿Qué harías?» (1 parte al día, en orden)",
+   "tema": "Short · dilema en 3 partes (contexto, opción A, opción B), muñecos 3D estilo juguete",
+   "hora": "12:30",
+   "videos": [
+    "shorts/que-harias-cartera-parte-1",
+    "shorts/que-harias-cartera-parte-2",
+    "shorts/que-harias-cartera-parte-3"
+   ]
+  },
+  {
+   "id": "que_harias_3",
+   "nombre": "🤔 ¿Qué harías? 3",
+   "tipo": "short vertical: serie «¿Qué harías?» (1 parte al día, en orden)",
+   "tema": "Short · dilema en 3 partes (contexto, opción A, opción B), muñecos 3D estilo juguete",
+   "hora": "15:30",
+   "videos": [
+    "shorts/que-harias-merito-parte-1",
+    "shorts/que-harias-merito-parte-2",
+    "shorts/que-harias-merito-parte-3"
+   ]
+  },
+  {
+   "id": "que_harias_4",
+   "nombre": "🤔 ¿Qué harías? 4",
+   "tipo": "short vertical: serie «¿Qué harías?» (1 parte al día, en orden)",
+   "tema": "Short · dilema en 3 partes (contexto, opción A, opción B), muñecos 3D estilo juguete",
+   "hora": "21:30",
+   "videos": [
+    "shorts/que-harias-prestamo-parte-1",
+    "shorts/que-harias-prestamo-parte-2",
+    "shorts/que-harias-prestamo-parte-3"
    ]
   }
  ],

@@ -25,7 +25,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
-      # Rutina diaria (la pasada de las 05:23 UTC): si quedan menos de 6 partes en cola, Gemini inventa un dilema nuevo
+      # Rutina diaria (la pasada de las 05:23 UTC): a cada franja que se queda sin historia, Gemini le inventa un dilema nuevo
       # y se graban sus 3 partes con el motor 3D (estilo juguete). Gratis.
       - name: Dilema nuevo (una vez al día)
         if: ${{ inputs.simular != true }}

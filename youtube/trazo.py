@@ -1,6 +1,8 @@
 """Canal 4 «Trazo Vivo»: rutina automática de la serie «¿Qué harías?» (gratis, sin Claude).
 
-Si a la cola de la rama «animacion» le quedan menos de 6 partes por publicar, Gemini (gratis) inventa UN dilema nuevo
+4 historias a la vez (pedido del dueño 16/12): 4 franjas (que_harias, _2, _3, _4), cada una publica 1 parte al día de
+su historia; así cada día sale la parte N de 4 historias y cada 3 días empiezan 4 nuevas. Cuando una franja se queda
+sin historia pendiente, Gemini (gratis) inventa un dilema nuevo para ella
 de la vida real (pareja, trabajo, amigos, familia, dinero, vecinos…), se montan sus 3 partes con el estilo «juguete»
 del motor 3D (contexto + pregunta A/B, qué pasa con la A, qué pasa con la B) y se ponen en la cola en orden.
 
@@ -21,7 +23,6 @@ sys.path.insert(0, str(AQUI / "palitos" / "_series"))
 import noticias as N  # noqa: E402  (Gemini gratis con reintentos)
 import que_harias as Q  # noqa: E402  (muñecos, escenas y opciones del estilo juguete)
 
-MINIMO = 6
 LUGARES = ("cocina", "salon", "oficina", "calle", "dormitorio")
 POSES = ("de_pie", "explicar", "senalar", "pensar", "sorpresa", "triste", "enfadado", "brazos_cruzados", "confiado",
          "celebrar", "saludar", "manos_arriba", "movil", "telefono", "abrazo")
@@ -116,29 +117,14 @@ def partes_de(d):
     return [p1, p2, p3]
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--rama", required=True)
-    ap.add_argument("--forzar", action="store_true", help="hacer un dilema aunque la cola esté llena")
-    a = ap.parse_args()
-    rama = Path(a.rama)
-    cola_f, hechos_f = rama / "cola.json", rama / "trazo_hechos.json"
-    cola = json.loads(cola_f.read_text(encoding="utf-8"))
-    fr = next(f for f in cola["franjas"] if f["id"] == "que_harias")
-    pub = json.loads((rama / "publicados.json").read_text(encoding="utf-8")) if (rama / "publicados.json").exists() else []
-    hechas = {p["ruta"] for p in pub}
-    pendientes = [v for v in fr["videos"] if v not in hechas]
-    N.aviso(f"Cola de Trazo Vivo: {len(pendientes)} partes por publicar")
-    if len(pendientes) >= MINIMO and not a.forzar:
-        N.aviso("Hay de sobra: hoy no hace falta un dilema nuevo.")
-        return
-    hechos = json.loads(hechos_f.read_text(encoding="utf-8")) if hechos_f.exists() else []
+def hacer_dilema(rama, fr, hechos):
+    """Inventa, graba y pone en la franja un dilema nuevo. Devuelve True si salió."""
     previos = [h["titulo"] for h in hechos] + [d["titulo"] for d in Q.DILEMAS]
     d = N.gemini(PROMPT.format(hechos="; ".join(previos[-40:]), lugares=", ".join(LUGARES), tipos=", ".join(OTROS),
                                poses=", ".join(POSES), caras=", ".join(CARAS)))
     base = re.sub(r"[^a-z0-9-]+", "-", str(d.get("slug", "dilema")).lower()).strip("-")[:30] or "dilema"
     base = f"{base}-{datetime.now(timezone.utc):%m%d}"
-    N.aviso(f"Dilema nuevo: {d.get('titulo')}  (A: {d.get('a')} · B: {d.get('b')})")
+    N.aviso(f"Dilema nuevo ({fr['id']}): {d.get('titulo')}  (A: {d.get('a')} · B: {d.get('b')})")
     rutas = []
     for n, escenas in enumerate(partes_de(d), 1):
         slug = f"que-harias-{base}-parte-{n}"
@@ -158,17 +144,43 @@ def main():
         mp4 = AQUI / "output" / "shorts" / f"{slug}.mp4"
         if r.returncode or not mp4.exists():
             N.aviso(f"✗ No se pudo grabar la parte {n}: el dilema se descarta (no se publican partes sueltas).")
-            return
+            return False
         rutas.append((slug, mp4))
     (rama / "shorts").mkdir(exist_ok=True)
     for slug, mp4 in rutas:
         for f in mp4.parent.glob(f"{slug}.*"):
             shutil.copy(f, rama / "shorts" / f.name)
         fr["videos"].append(f"shorts/{slug}")
-    hechos.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "titulo": d.get("titulo", ""), "base": base})
-    cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    hechos_f.write_text(json.dumps(hechos, ensure_ascii=False, indent=1), encoding="utf-8")
-    N.aviso(f"✓ 3 partes en la cola: {base}")
+    hechos.append({"t": datetime.now(timezone.utc).isoformat(timespec="minutes"), "titulo": d.get("titulo", ""), "base": base, "franja": fr["id"]})
+    N.aviso(f"✓ 3 partes en {fr['id']}: {base}")
+    return True
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--rama", required=True)
+    ap.add_argument("--forzar", action="store_true", help="hacer un dilema aunque las colas estén llenas")
+    a = ap.parse_args()
+    rama = Path(a.rama)
+    cola_f, hechos_f = rama / "cola.json", rama / "trazo_hechos.json"
+    cola = json.loads(cola_f.read_text(encoding="utf-8"))
+    franjas = [f for f in cola["franjas"] if f["id"].startswith("que_harias")]
+    pub = json.loads((rama / "publicados.json").read_text(encoding="utf-8")) if (rama / "publicados.json").exists() else []
+    hechas = {p["ruta"] for p in pub}
+    hechos = json.loads(hechos_f.read_text(encoding="utf-8")) if hechos_f.exists() else []
+    hecho = 0
+    for fr in sorted(franjas, key=lambda f: len([v for v in f["videos"] if v not in hechas])):
+        pend = len([v for v in fr["videos"] if v not in hechas])
+        N.aviso(f"{fr['id']}: {pend} partes por publicar")
+        # se prepara la historia siguiente cuando a la actual le queda 1 parte (o ninguna)
+        if pend <= 1 or (a.forzar and hecho == 0):
+            try:
+                hecho += hacer_dilema(rama, fr, hechos)
+            except (RuntimeError, SystemExit, KeyError, ValueError) as e:
+                N.aviso(f"✗ Dilema no salió en {fr['id']}: {str(e)[:120]}")
+            cola_f.write_text(json.dumps(cola, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            hechos_f.write_text(json.dumps(hechos, ensure_ascii=False, indent=1), encoding="utf-8")
+    N.aviso(f"Dilemas nuevos hoy: {hecho}")
 
 
 if __name__ == "__main__":

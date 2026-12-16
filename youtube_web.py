@@ -40,6 +40,7 @@ CANALES = {
 
 
 _host = os.environ.get("RENDER_EXTERNAL_URL", "https://mi-servidor-clba.onrender.com").rstrip("/")
+_metas = {}  # (rama, ruta) -> (cuándo, ficha del vídeo)
 _hilo = threading.local()  # canal y archivos ya traídos, para preparar los datos en segundo plano
 
 
@@ -82,6 +83,8 @@ def _leer_rama(nombre, rama=None):
     if pre is not None and (nombre, rama or _rama()) in pre:
         return pre[(nombre, rama or _rama())]
     r = vc._gh("GET", f"/contents/{nombre}?ref={rama or _rama()}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
+    if r.status_code in (403, 429) and r.headers.get("x-ratelimit-remaining") == "0":
+        raise RuntimeError("cupo de GitHub agotado")  # mejor seguir enseñando lo guardado que datos vacíos
     return r.text if r.status_code == 200 else None
 
 
@@ -98,7 +101,10 @@ def _secreto_existe(nombre):
     if pre is not None and ("secreto", nombre) in pre:
         return pre[("secreto", nombre)]
     try:
-        return vc._gh("GET", f"/actions/secrets/{nombre}", timeout=20).status_code == 200
+        r = vc._gh("GET", f"/actions/secrets/{nombre}", timeout=20)
+        if r.status_code in (403, 429) and r.headers.get("x-ratelimit-remaining") == "0":
+            raise RuntimeError("cupo de GitHub agotado")
+        return r.status_code == 200
     except requests.RequestException:
         return None
 
@@ -228,8 +234,12 @@ def _datos():
                 rutas.append(f["ruta"])
     from concurrent.futures import ThreadPoolExecutor
     rama_canal = _rama()  # los hilos de abajo no saben el canal: se les pasa la rama
+    # la ficha de cada vídeo casi nunca cambia: se guarda 12 h (antes se pedían cientos a GitHub en cada carga)
+    faltan = [r for r in rutas if (rama_canal, r) not in _metas or time.time() - _metas[(rama_canal, r)][0] > 43200]
     with ThreadPoolExecutor(8) as ex:
-        metas = dict(zip(rutas, ex.map(lambda r: _json_rama(f"{r}.json", {}, rama_canal), rutas)))
+        for r, m in zip(faltan, ex.map(lambda r: _json_rama(f"{r}.json", {}, rama_canal), faltan)):
+            _metas[(rama_canal, r)] = (time.time(), m)
+    metas = {r: _metas[(rama_canal, r)][1] for r in rutas}
     videos = []
     for ruta in rutas:
         meta = metas[ruta]
@@ -343,13 +353,13 @@ def _refrescar(cid):
 
 
 def _precarga():
-    """Mantiene los 4 canales siempre preparados: la web abre al instante con los datos de hace como mucho 3 min."""
+    """Mantiene los 4 canales siempre preparados: la web abre al instante con los datos de hace como mucho 10 min."""
     time.sleep(20)
     while True:
         for cid in CANALES:
             _refrescar(cid)
             time.sleep(5)
-        time.sleep(180)
+        time.sleep(600)
 
 
 threading.Thread(target=_precarga, daemon=True).start()

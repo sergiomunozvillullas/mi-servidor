@@ -4052,7 +4052,8 @@
   "subido": "2026-12-16T16:44:04+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T20:46:38+00:00"
  },
  {
   "ruta": "largos/1216-17-largo-macron-zelenski-defensa-ucrania",
@@ -4063,7 +4064,8 @@
   "subido": "2026-12-16T16:44:04+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T20:46:38+00:00"
  },
  {
   "ruta": "shorts/1216-17-macron-defiende-ucrania-ante-trump",
@@ -4074,7 +4076,8 @@
   "subido": "2026-12-16T16:44:04+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T20:46:38+00:00"
  },
  {
   "ruta": "shorts/1216-17-contexto-defensa-europea",
@@ -4083,6 +4086,29 @@
   "url": "https://youtu.be/47EaTDiOX2U",
   "publicar_local": "2026-12-16T18:19:00+01:00",
   "subido": "2026-12-16T16:44:04+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-16T20:46:38+00:00"
+ },
+ {
+  "ruta": "shorts/1216-17-ataque-onu-siria",
+  "franja": "fijo",
+  "youtube": "tKDwwcIGKB8",
+  "url": "https://youtu.be/tKDwwcIGKB8",
+  "publicar_local": "2026-12-16T21:58:38.029709+01:00",
+  "subido": "2026-12-16T20:46:38+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1216-17-test-sangre-cancer",
+  "franja": "fijo",
+  "youtube": "6khIsTfph_s",
+  "url": "https://youtu.be/6khIsTfph_s",
+  "publicar_local": "2026-12-16T21:58:38.029709+01:00",
+  "subido": "2026-12-16T20:46:38+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

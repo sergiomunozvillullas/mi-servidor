@@ -40,6 +40,7 @@ CANALES = {
 
 
 _host = os.environ.get("RENDER_EXTERNAL_URL", "https://mi-servidor-clba.onrender.com").rstrip("/")
+_secretos = {}  # nombre -> (cuándo, existe)
 _metas = {}  # (rama, ruta) -> (cuándo, ficha del vídeo)
 _hilo = threading.local()  # canal y archivos ya traídos, para preparar los datos en segundo plano
 
@@ -109,13 +110,17 @@ def _secreto_existe(nombre):
     pre = getattr(_hilo, "pre", None)
     if pre is not None and ("secreto", nombre) in pre:
         return pre[("secreto", nombre)]
+    viejo = _secretos.get(nombre)
+    if viejo and time.time() - viejo[0] < 3600:  # casi nunca cambia: 1 h
+        return viejo[1]
     try:
         r = vc._gh("GET", f"/actions/secrets/{nombre}", timeout=20)
         if r.status_code in (403, 429) and r.headers.get("x-ratelimit-remaining") == "0":
-            raise RuntimeError("cupo de GitHub agotado")
+            return viejo[1] if viejo else True  # sin cupo: no romper la carga de datos
+        _secretos[nombre] = (time.time(), r.status_code == 200)
         return r.status_code == 200
     except requests.RequestException:
-        return None
+        return viejo[1] if viejo else None
 
 
 def _pausa(activar):

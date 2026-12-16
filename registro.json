@@ -2877,5 +2877,135 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-amelia-earhart-la-leyenda-desaparecida» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida"
+ },
+ {
+  "t": "2026-12-16T09:05:39+00:00",
+  "tipo": "programado",
+  "texto": "«El inicio de los aviones comerciales ✈️ #Shorts» subido y programado para el 16/12/2026 a las 12:30",
+  "ruta": "shorts/cn-avion-comercial-historia",
+  "cuando": "2026-12-16T12:30:00+01:00",
+  "url": "https://youtu.be/HjgkDYEAxgo"
+ },
+ {
+  "t": "2026-12-16T09:05:42+00:00",
+  "tipo": "programado",
+  "texto": "«¿Quién manda realmente en el avión? ✈️ #Shorts» subido y programado para el 16/12/2026 a las 15:00",
+  "ruta": "shorts/cn-quien-manda-en-el-aire",
+  "cuando": "2026-12-16T15:00:00+01:00",
+  "url": "https://youtu.be/q9I8n51ulnM"
+ },
+ {
+  "t": "2026-12-16T09:05:45+00:00",
+  "tipo": "programado",
+  "texto": "«El accidente que cambió la aviación brasileña ✈️» subido y programado para el 16/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-3054-tam-caja-negra",
+  "cuando": "2026-12-16T14:00:00+01:00",
+  "url": "https://youtu.be/XW51oESp14E"
+ },
+ {
+  "t": "2026-12-16T09:05:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida",
+  "url": "https://youtu.be/9rL4GULC8m0"
+ },
+ {
+  "t": "2026-12-16T09:05:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
+  "url": "https://youtu.be/kL0nhw3m8N0"
+ },
+ {
+  "t": "2026-12-16T09:05:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-la-barrera-del-sonido",
+  "url": "https://youtu.be/oPWwg-3ausM"
+ },
+ {
+  "t": "2026-12-16T09:05:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-secreto-de-las-estelas",
+  "url": "https://youtu.be/23-dkL0CQD0"
+ },
+ {
+  "t": "2026-12-16T09:05:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-avion-comercial-historia"
+ },
+ {
+  "t": "2026-12-16T09:05:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-quien-manda-en-el-aire"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que giró al revés: Vuelo 585 ✈️» está despegando: +32 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
+  "url": "https://youtu.be/U0E9eKCJN48"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿El aeropuerto MÁS peligroso del mundo? ✈️» está despegando: +72 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103",
+  "url": "https://youtu.be/o57yRxyFECI"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "alerta",
+  "texto": "«El fatídico secreto de la playa de los aviones ✈️» está despegando: +83 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
+  "url": "https://youtu.be/8eyyl4W8Yi4"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¡El SECRETO de los hermanos Wright! ✈️» está despegando: +23 vistas en la última hora (×19 su media)",
+  "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
+  "url": "https://youtu.be/rLZv27Q5CNU"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "alerta",
+  "texto": "«El vuelo imposible de Charles Lindbergh ✈️» está despegando: +57 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
+  "url": "https://youtu.be/kL0nhw3m8N0"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Existía un muro invisible en el cielo? ✈️» está despegando: +459 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-la-barrera-del-sonido",
+  "url": "https://youtu.be/oPWwg-3ausM"
+ },
+ {
+  "t": "2026-12-16T09:05:54+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-16T09:06:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-charles-lindbergh-cruce-atlantico» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico"
+ },
+ {
+  "t": "2026-12-16T09:06:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-la-barrera-del-sonido» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-la-barrera-del-sonido"
+ },
+ {
+  "t": "2026-12-16T09:06:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-secreto-de-las-estelas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-secreto-de-las-estelas"
  }
 ]

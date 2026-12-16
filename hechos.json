@@ -684,5 +684,26 @@
   "formato": "vertical",
   "slug": "cn-el-secreto-de-las-estelas",
   "titulo": "El secreto oculto tras las estelas de avión ✈️"
+ },
+ {
+  "t": "2026-12-16T08:13+00:00",
+  "tema": "Avión de pasajeros",
+  "formato": "vertical",
+  "slug": "cn-avion-comercial-historia",
+  "titulo": "El inicio de los aviones comerciales ✈️"
+ },
+ {
+  "t": "2026-12-16T08:52+00:00",
+  "tema": "Control de tránsito aéreo",
+  "formato": "vertical",
+  "slug": "cn-quien-manda-en-el-aire",
+  "titulo": "¿Quién manda realmente en el avión? ✈️"
+ },
+ {
+  "t": "2026-12-16T09:05+00:00",
+  "tema": "Vuelo 3054 de TAM",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-3054-tam-caja-negra",
+  "titulo": "El accidente que cambió la aviación brasileña ✈️"
  }
 ]

@@ -2,11 +2,11 @@
  "canal": {
   "titulo": "Caja Negra",
   "foto": "https://yt3.ggpht.com/aFtLjpOgaF7b7w5q1FWnO65q94F8zv5yeR9F_qG3W4RwqksJ7PtNjcCdjAzo5yG8uLh_BgyJ=s88-c-k-c0x00ffffff-no-rj",
-  "suscriptores": 52,
-  "vistas": 35244,
-  "vistas_youtube": 33520,
-  "vistas_suma_videos": 35244,
-  "videos": 79,
+  "suscriptores": 56,
+  "vistas": 36169,
+  "vistas_youtube": 35621,
+  "vistas_suma_videos": 36169,
+  "videos": 83,
   "ocultos": false
  },
  "videos": {
@@ -134,6 +134,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 2064,
+     "megusta": 37
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 2064,
      "megusta": 37
     }
@@ -272,6 +277,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1035,
      "megusta": 21
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1035,
+     "megusta": 21
     }
    ],
    "vistas": 1035,
@@ -406,6 +416,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 3,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 3,
      "megusta": 0
     }
@@ -544,9 +559,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1473,
      "megusta": 20
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1475,
+     "megusta": 20
     }
    ],
-   "vistas": 1473,
+   "vistas": 1475,
    "megusta": 20,
    "comentarios": 0,
    "privacidad": "public",
@@ -678,6 +698,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 1016,
+     "megusta": 20
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 1016,
      "megusta": 20
     }
@@ -816,6 +841,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 10,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 10,
+     "megusta": 0
     }
    ],
    "vistas": 10,
@@ -945,6 +975,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 1096,
+     "megusta": 20
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 1096,
      "megusta": 20
     }
@@ -1078,6 +1113,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1019,
      "megusta": 11
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1019,
+     "megusta": 11
     }
    ],
    "vistas": 1019,
@@ -1207,6 +1247,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 1595,
+     "megusta": 15
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 1595,
      "megusta": 15
     }
@@ -1340,6 +1385,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -1454,6 +1504,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 1055,
+     "megusta": 16
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 1055,
      "megusta": 16
     }
@@ -1572,9 +1627,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1113,
      "megusta": 20
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1114,
+     "megusta": 20
     }
    ],
-   "vistas": 1113,
+   "vistas": 1114,
    "megusta": 20,
    "comentarios": 0,
    "privacidad": "public",
@@ -1686,6 +1746,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 1038,
+     "megusta": 15
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 1038,
      "megusta": 15
     }
@@ -1804,6 +1869,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1027,
      "megusta": 19
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1027,
+     "megusta": 19
     }
    ],
    "vistas": 1027,
@@ -1920,6 +1990,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -2029,6 +2104,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 466,
+     "megusta": 8
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 466,
      "megusta": 8
     }
@@ -2142,6 +2222,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 537,
      "megusta": 10
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 537,
+     "megusta": 10
     }
    ],
    "vistas": 537,
@@ -2251,6 +2336,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 615,
+     "megusta": 7
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 615,
      "megusta": 7
     }
@@ -2364,6 +2454,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1,
+     "megusta": 0
     }
    ],
    "vistas": 1,
@@ -2468,6 +2563,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 730,
+     "megusta": 7
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 730,
      "megusta": 7
     }
@@ -2576,6 +2676,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 661,
      "megusta": 6
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 661,
+     "megusta": 6
     }
    ],
    "vistas": 661,
@@ -2680,6 +2785,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 601,
+     "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 601,
      "megusta": 2
     }
@@ -2788,6 +2898,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 2,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 2,
+     "megusta": 0
     }
    ],
    "vistas": 2,
@@ -2887,6 +3002,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 674,
+     "megusta": 10
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 674,
      "megusta": 10
     }
@@ -2990,9 +3110,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 496,
      "megusta": 3
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 501,
+     "megusta": 3
     }
    ],
-   "vistas": 496,
+   "vistas": 501,
    "megusta": 3,
    "comentarios": 0,
    "privacidad": "public",
@@ -3091,9 +3216,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 592,
      "megusta": 8
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 594,
+     "megusta": 8
     }
    ],
-   "vistas": 592,
+   "vistas": 594,
    "megusta": 8,
    "comentarios": 0,
    "privacidad": "public",
@@ -3192,9 +3322,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 3,
+     "megusta": 0
     }
    ],
-   "vistas": 1,
+   "vistas": 3,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -3286,6 +3421,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 500,
+     "megusta": 11
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 500,
      "megusta": 11
     }
@@ -3384,6 +3524,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 505,
      "megusta": 4
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 505,
+     "megusta": 4
     }
    ],
    "vistas": 505,
@@ -3473,6 +3618,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 414,
+     "megusta": 4
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 414,
      "megusta": 4
     }
@@ -3566,6 +3716,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 372,
      "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 372,
+     "megusta": 2
     }
    ],
    "vistas": 372,
@@ -3657,6 +3812,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 345,
      "megusta": 7
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 345,
+     "megusta": 7
     }
    ],
    "vistas": 345,
@@ -3743,9 +3903,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 414,
      "megusta": 6
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 418,
+     "megusta": 6
     }
    ],
-   "vistas": 414,
+   "vistas": 418,
    "megusta": 6,
    "comentarios": 0,
    "privacidad": "public",
@@ -3829,9 +3994,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 391,
      "megusta": 5
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 393,
+     "megusta": 5
     }
    ],
-   "vistas": 391,
+   "vistas": 393,
    "megusta": 5,
    "comentarios": 0,
    "privacidad": "public",
@@ -3913,6 +4083,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 485,
+     "megusta": 10
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 485,
      "megusta": 10
     }
@@ -4001,6 +4176,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -4080,6 +4260,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 442,
+     "megusta": 4
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 442,
      "megusta": 4
     }
@@ -4163,6 +4348,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 276,
      "megusta": 4
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 276,
+     "megusta": 4
     }
    ],
    "vistas": 276,
@@ -4242,6 +4432,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 229,
+     "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 229,
      "megusta": 2
     }
@@ -4325,6 +4520,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1,
+     "megusta": 0
     }
    ],
    "vistas": 1,
@@ -4401,9 +4601,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 361,
      "megusta": 9
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 363,
+     "megusta": 9
     }
    ],
-   "vistas": 361,
+   "vistas": 363,
    "megusta": 9,
    "comentarios": 0,
    "privacidad": "public",
@@ -4477,9 +4682,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 293,
      "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 299,
+     "megusta": 2
     }
    ],
-   "vistas": 293,
+   "vistas": 299,
    "megusta": 2,
    "comentarios": 0,
    "privacidad": "public",
@@ -4548,9 +4758,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 357,
      "megusta": 9
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 359,
+     "megusta": 9
     }
    ],
-   "vistas": 357,
+   "vistas": 359,
    "megusta": 9,
    "comentarios": 0,
    "privacidad": "public",
@@ -4617,6 +4832,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 342,
+     "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 342,
      "megusta": 2
     }
@@ -4690,9 +4910,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 88,
      "megusta": 1
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 90,
+     "megusta": 1
     }
    ],
-   "vistas": 88,
+   "vistas": 90,
    "megusta": 1,
    "comentarios": 0,
    "privacidad": "public",
@@ -4761,9 +4986,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1,
+     "megusta": 0
     }
    ],
-   "vistas": 0,
+   "vistas": 1,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -4825,6 +5055,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 169,
+     "megusta": 4
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 169,
      "megusta": 4
     }
@@ -4893,6 +5128,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 271,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 271,
+     "megusta": 0
     }
    ],
    "vistas": 271,
@@ -4959,9 +5199,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 308,
      "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 309,
+     "megusta": 2
     }
    ],
-   "vistas": 308,
+   "vistas": 309,
    "megusta": 2,
    "comentarios": 0,
    "privacidad": "public",
@@ -5025,9 +5270,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 3,
+     "megusta": 0
     }
    ],
-   "vistas": 1,
+   "vistas": 3,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -5084,6 +5334,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 435,
+     "megusta": 6
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 435,
      "megusta": 6
     }
@@ -5147,6 +5402,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 501,
      "megusta": 10
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 501,
+     "megusta": 10
     }
    ],
    "vistas": 501,
@@ -5203,9 +5463,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 349,
      "megusta": 8
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 351,
+     "megusta": 8
     }
    ],
-   "vistas": 349,
+   "vistas": 351,
    "megusta": 8,
    "comentarios": 0,
    "privacidad": "public",
@@ -5259,9 +5524,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 484,
      "megusta": 8
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 486,
+     "megusta": 8
     }
    ],
-   "vistas": 484,
+   "vistas": 486,
    "megusta": 8,
    "comentarios": 0,
    "privacidad": "public",
@@ -5313,6 +5583,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 252,
+     "megusta": 3
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 252,
      "megusta": 3
     }
@@ -5371,6 +5646,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 508,
      "megusta": 10
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 508,
+     "megusta": 10
     }
    ],
    "vistas": 508,
@@ -5427,6 +5707,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -5476,6 +5761,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 313,
+     "megusta": 3
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 313,
      "megusta": 3
     }
@@ -5529,9 +5819,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 804,
      "megusta": 17
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 805,
+     "megusta": 17
     }
    ],
-   "vistas": 804,
+   "vistas": 805,
    "megusta": 17,
    "comentarios": 0,
    "privacidad": "public",
@@ -5580,9 +5875,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 460,
      "megusta": 5
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 462,
+     "megusta": 5
     }
    ],
-   "vistas": 460,
+   "vistas": 462,
    "megusta": 5,
    "comentarios": 0,
    "privacidad": "public",
@@ -5631,6 +5931,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -5677,9 +5982,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 401,
      "megusta": 3
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 409,
+     "megusta": 3
     }
    ],
-   "vistas": 401,
+   "vistas": 409,
    "megusta": 3,
    "comentarios": 0,
    "privacidad": "public",
@@ -5718,9 +6028,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 505,
      "megusta": 6
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 510,
+     "megusta": 6
     }
    ],
-   "vistas": 505,
+   "vistas": 510,
    "megusta": 6,
    "comentarios": 0,
    "privacidad": "public",
@@ -5759,9 +6074,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 437,
      "megusta": 8
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 440,
+     "megusta": 8
     }
    ],
-   "vistas": 437,
+   "vistas": 440,
    "megusta": 8,
    "comentarios": 0,
    "privacidad": "public",
@@ -5800,9 +6120,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 1070,
      "megusta": 19
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1102,
+     "megusta": 19
     }
    ],
-   "vistas": 1070,
+   "vistas": 1102,
    "megusta": 19,
    "comentarios": 0,
    "privacidad": "public",
@@ -5841,9 +6166,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 1,
+     "megusta": 0
     }
    ],
-   "vistas": 0,
+   "vistas": 1,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -5875,6 +6205,11 @@
     },
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 117,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 117,
      "megusta": 0
     }
@@ -5913,9 +6248,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 282,
      "megusta": 3
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 292,
+     "megusta": 3
     }
    ],
-   "vistas": 282,
+   "vistas": 292,
    "megusta": 3,
    "comentarios": 0,
    "privacidad": "public",
@@ -5949,9 +6289,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 369,
      "megusta": 5
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 384,
+     "megusta": 5
     }
    ],
-   "vistas": 369,
+   "vistas": 384,
    "megusta": 5,
    "comentarios": 0,
    "privacidad": "public",
@@ -5985,6 +6330,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -6016,9 +6366,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 439,
      "megusta": 5
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 471,
+     "megusta": 5
     }
    ],
-   "vistas": 439,
+   "vistas": 471,
    "megusta": 5,
    "comentarios": 0,
    "privacidad": "public",
@@ -6047,10 +6402,15 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 662,
      "megusta": 5
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 700,
+     "megusta": 6
     }
    ],
-   "vistas": 662,
-   "megusta": 5,
+   "vistas": 700,
+   "megusta": 6,
    "comentarios": 0,
    "privacidad": "public",
    "publicar": null,
@@ -6078,9 +6438,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 225,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 243,
+     "megusta": 0
     }
    ],
-   "vistas": 225,
+   "vistas": 243,
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "public",
@@ -6109,6 +6474,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -6135,10 +6505,15 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 761,
      "megusta": 7
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 833,
+     "megusta": 8
     }
    ],
-   "vistas": 761,
-   "megusta": 7,
+   "vistas": 833,
+   "megusta": 8,
    "comentarios": 0,
    "privacidad": "public",
    "publicar": null,
@@ -6161,9 +6536,14 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 234,
      "megusta": 2
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 246,
+     "megusta": 2
     }
    ],
-   "vistas": 234,
+   "vistas": 246,
    "megusta": 2,
    "comentarios": 0,
    "privacidad": "public",
@@ -6187,6 +6567,11 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -6208,10 +6593,15 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 152,
      "megusta": 4
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 235,
+     "megusta": 5
     }
    ],
-   "vistas": 152,
-   "megusta": 4,
+   "vistas": 235,
+   "megusta": 5,
    "comentarios": 0,
    "privacidad": "public",
    "publicar": null,
@@ -6229,10 +6619,15 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 23,
+     "megusta": 1
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
+   "vistas": 23,
+   "megusta": 1,
    "comentarios": 0,
    "privacidad": "public",
    "publicar": null,
@@ -6250,13 +6645,18 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 16,
+     "megusta": 0
     }
    ],
-   "vistas": 0,
+   "vistas": 16,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-15T16:30:00Z",
+   "privacidad": "public",
+   "publicar": null,
    "estado_subida": "processed",
    "duracion": "PT42S"
   },
@@ -6266,15 +6666,20 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 57,
+     "megusta": 3
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
+   "vistas": 57,
+   "megusta": 3,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-15T18:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT43S"
   },
   "oPWwg-3ausM": {
    "historial": [
@@ -6282,20 +6687,46 @@
      "t": "2026-12-15T15:04+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 459,
+     "megusta": 16
     }
    ],
-   "vistas": 0,
-   "megusta": 0,
-   "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-15T20:00:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "vistas": 459,
+   "megusta": 16,
+   "comentarios": 1,
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT46S"
   },
   "23-dkL0CQD0": {
    "historial": [
     {
      "t": "2026-12-15T15:04+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
+    }
+   ],
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT45S"
+  },
+  "HjgkDYEAxgo": {
+   "historial": [
+    {
+     "t": "2026-12-16T09:05+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -6304,7 +6735,39 @@
    "megusta": 0,
    "comentarios": 0,
    "privacidad": "private",
-   "publicar": "2026-12-15T21:30:00Z",
+   "publicar": "2026-12-16T11:30:00Z",
+   "estado_subida": "uploaded",
+   "duracion": "P0D"
+  },
+  "q9I8n51ulnM": {
+   "historial": [
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
+    }
+   ],
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "private",
+   "publicar": "2026-12-16T14:00:00Z",
+   "estado_subida": "uploaded",
+   "duracion": "P0D"
+  },
+  "XW51oESp14E": {
+   "historial": [
+    {
+     "t": "2026-12-16T09:05+00:00",
+     "vistas": 0,
+     "megusta": 0
+    }
+   ],
+   "vistas": 0,
+   "megusta": 0,
+   "comentarios": 0,
+   "privacidad": "private",
+   "publicar": "2026-12-16T13:00:00Z",
    "estado_subida": "uploaded",
    "duracion": "P0D"
   }
@@ -6434,7 +6897,12 @@
    "t": "2026-12-15T15:04+00:00",
    "vistas": 35244,
    "suscriptores": 52
+  },
+  {
+   "t": "2026-12-16T09:05+00:00",
+   "vistas": 36169,
+   "suscriptores": 56
   }
  ],
- "actualizado": "2026-12-15T15:04:22+00:00"
+ "actualizado": "2026-12-16T09:05:36+00:00"
 }

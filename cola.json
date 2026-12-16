@@ -507,6 +507,11 @@
    "ruta": "largos/cn-vuelo-3054-tam-caja-negra",
    "fecha": "2026-12-16",
    "hora": "14:00"
+  },
+  {
+   "ruta": "largos/cn-vuelo-1907-gol-colision-amazonas",
+   "fecha": "2026-12-16",
+   "hora": "20:30"
   }
  ]
 }

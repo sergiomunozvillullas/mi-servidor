@@ -3007,5 +3007,59 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-el-secreto-de-las-estelas» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-el-secreto-de-las-estelas"
+ },
+ {
+  "t": "2026-12-16T14:53:33+00:00",
+  "tipo": "programado",
+  "texto": "«La Tragedia del Vuelo 1907 de Gol en el Amazonas ✈️» subido y programado para el 16/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-1907-gol-colision-amazonas",
+  "cuando": "2026-12-16T20:30:00+01:00",
+  "url": "https://youtu.be/8Qrwojk3j-s"
+ },
+ {
+  "t": "2026-12-16T14:53:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-avion-comercial-historia",
+  "url": "https://youtu.be/HjgkDYEAxgo"
+ },
+ {
+  "t": "2026-12-16T14:53:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-quien-manda-en-el-aire",
+  "url": "https://youtu.be/q9I8n51ulnM"
+ },
+ {
+  "t": "2026-12-16T14:53:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-3054-tam-caja-negra",
+  "url": "https://youtu.be/XW51oESp14E"
+ },
+ {
+  "t": "2026-12-16T14:53:35+00:00",
+  "tipo": "alerta",
+  "texto": "«El inicio de los aviones comerciales ✈️» está despegando: +25 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-avion-comercial-historia",
+  "url": "https://youtu.be/HjgkDYEAxgo"
+ },
+ {
+  "t": "2026-12-16T14:53:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-avion-comercial-historia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-avion-comercial-historia"
+ },
+ {
+  "t": "2026-12-16T14:53:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-quien-manda-en-el-aire» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-quien-manda-en-el-aire"
+ },
+ {
+  "t": "2026-12-16T14:53:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-3054-tam-caja-negra» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-3054-tam-caja-negra"
  }
 ]

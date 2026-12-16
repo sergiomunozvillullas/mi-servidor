@@ -2000,30 +2000,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1216-05-largo-cuba-indulto-presos-eeuu",
-   "fecha": "2026-12-16",
-   "hora": "06:43",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1216-05-cuba-indulta-709-presos",
-   "fecha": "2026-12-16",
-   "hora": "06:13",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1216-05-contexto-indultos-cuba",
-   "fecha": "2026-12-16",
-   "hora": "06:33",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1216-05-agente-ice-acusado-asesinato",
-   "fecha": "2026-12-16",
-   "hora": "06:53",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1216-05-alianza-comercial-america",
    "fecha": "2026-12-16",
    "hora": "07:13",
@@ -2033,6 +2009,36 @@
    "ruta": "shorts/1216-05-recortes-pesca-ue",
    "fecha": "2026-12-16",
    "hora": "07:33",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1216-15-largo-mundo-en-4-horas-16-dic-2026",
+   "fecha": "2026-12-16",
+   "hora": "15:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-13-onu-rusia-adoctrinamiento-ninos-ucrania",
+   "fecha": "2026-12-16",
+   "hora": "15:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
+   "fecha": "2026-12-16",
+   "hora": "15:46",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
+   "fecha": "2026-12-16",
+   "hora": "16:06",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
+   "fecha": "2026-12-16",
+   "hora": "16:26",
    "ahora": true
   }
  ]

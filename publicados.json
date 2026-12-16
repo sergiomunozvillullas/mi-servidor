@@ -3884,7 +3884,8 @@
   "subido": "2026-12-16T04:58:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
  },
  {
   "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen",
@@ -3895,7 +3896,8 @@
   "subido": "2026-12-16T04:58:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
  },
  {
   "ruta": "shorts/1215-21-contexto-drones-colombia",
@@ -3906,7 +3908,8 @@
   "subido": "2026-12-16T04:58:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
  },
  {
   "ruta": "shorts/1215-21-g20-alianza-anti-trump",
@@ -3917,7 +3920,8 @@
   "subido": "2026-12-16T04:58:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
  },
  {
   "ruta": "shorts/1215-21-turquia-cazas-f35",
@@ -3928,7 +3932,8 @@
   "subido": "2026-12-16T04:58:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
  },
  {
   "ruta": "shorts/1215-21-exito-contra-ebola",
@@ -3939,7 +3944,8 @@
   "subido": "2026-12-16T04:58:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
  },
  {
   "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026",
@@ -3948,6 +3954,84 @@
   "url": "https://youtu.be/w80rxawqj70",
   "publicar_local": "2026-12-16T06:23:00+01:00",
   "subido": "2026-12-16T04:58:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-16T14:11:47+00:00"
+ },
+ {
+  "ruta": "shorts/1216-05-alianza-comercial-america",
+  "franja": "fijo",
+  "youtube": "nxvYcty9Yf4",
+  "url": "https://youtu.be/nxvYcty9Yf4",
+  "publicar_local": "2026-12-16T15:23:47.279988+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1216-05-recortes-pesca-ue",
+  "franja": "fijo",
+  "youtube": "2bWEhWPxaIk",
+  "url": "https://youtu.be/2bWEhWPxaIk",
+  "publicar_local": "2026-12-16T15:23:47.279988+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1216-15-largo-mundo-en-4-horas-16-dic-2026",
+  "franja": "fijo",
+  "youtube": "nOpx5vSMR9o",
+  "url": "https://youtu.be/nOpx5vSMR9o",
+  "publicar_local": "2026-12-16T15:36:00+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1216-13-onu-rusia-adoctrinamiento-ninos-ucrania",
+  "franja": "fijo",
+  "youtube": "VZHk4j6O_pM",
+  "url": "https://youtu.be/VZHk4j6O_pM",
+  "publicar_local": "2026-12-16T15:26:00+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
+  "franja": "fijo",
+  "youtube": "DZqivDo7LAg",
+  "url": "https://youtu.be/DZqivDo7LAg",
+  "publicar_local": "2026-12-16T15:46:00+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
+  "franja": "fijo",
+  "youtube": "pClp3EU0h64",
+  "url": "https://youtu.be/pClp3EU0h64",
+  "publicar_local": "2026-12-16T16:06:00+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
+  "franja": "fijo",
+  "youtube": "L60u7V5dzd0",
+  "url": "https://youtu.be/L60u7V5dzd0",
+  "publicar_local": "2026-12-16T16:26:00+01:00",
+  "subido": "2026-12-16T14:11:47+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

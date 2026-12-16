@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Luces de Navidad",
+ "escenas": [
+  {
+   "texto": "¿Por qué las luces de Navidad *se enredan solas*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46407/46407-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Las guardas perfectas en la caja… y en enero *aparecen hechas un nudo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44562/44562-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dos físicos de California lo probaron: metieron cuerdas en una *caja giratoria*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2720/2720-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tras girar unos segundos, *la mitad* acabó anudada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44567/44567-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cuanto más larga la cuerda, *más fácil* se enreda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13207/13207-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Truco: enróllalas en un *cartón* y no las amontones.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12550/12550-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

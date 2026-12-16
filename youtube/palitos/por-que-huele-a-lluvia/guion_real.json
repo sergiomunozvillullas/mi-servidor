@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El olor a lluvia",
+ "escenas": [
+  {
+   "texto": "¿Por qué la lluvia *huele* así?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ese olor tiene nombre: *petricor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48004/48004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo bautizaron dos científicos australianos en *mil novecientos sesenta y cuatro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18310/18310-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Viene de aceites de las plantas y de *geosmina*, una molécula que hacen unas bacterias del suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22729/22729-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las gotas atrapan aire al caer y lo sueltan en *minúsculos aerosoles*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6806/6806-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y tu nariz detecta la geosmina en cantidades *ínfimas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18312/18312-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

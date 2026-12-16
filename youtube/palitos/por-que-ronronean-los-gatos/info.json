@@ -1,0 +1,20 @@
+{
+ "carpeta": "animales",
+ "tema": "por que ronronean los gatos",
+ "titulo": "¿Por qué ronronean los gatos? 🐈",
+ "descripcion": "Los gatos domésticos ronronean con frecuencias de 25 a 150 Hz, gracias a la contracción rápida de los músculos de la laringe. Lo hacen cuando están contentos, pero también en situaciones de estrés o dolor, por lo que se cree que les ayuda a calmarse. Imágenes reales de Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "fuentes": [
+  "Royal Veterinary College / Robert, Hannah et al. – Purring in domestic cats (frecuencias 25-150 Hz)",
+  "Cornell Feline Health Center – Why do cats purr? https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+ ],
+ "hashtags": [
+  "#gatos",
+  "#curiosidades",
+  "#animales",
+  "#ciencia"
+ ],
+ "miniatura": "¿POR QUÉ *RONRONEAN*?",
+ "prueba": "MÍO: «¿Por qué…?» animal cotidiano realista, gancho 1 s",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

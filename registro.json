@@ -117,5 +117,61 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-prestamo-parte-1» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-prestamo-parte-1"
+ },
+ {
+  "t": "2026-12-16T23:23:46+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Encuentras una cartera con 200 € · Parte 2/3 🤔 #Shorts» subido y programado para el 18/12/2026 a las 12:30",
+  "ruta": "shorts/que-harias-cartera-parte-2",
+  "cuando": "2026-12-18T12:30:00+01:00",
+  "url": "https://youtu.be/Ri9vlGnVKXA"
+ },
+ {
+  "t": "2026-12-16T23:23:48+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 2/3 🤔 #Shorts» subido y programado para el 18/12/2026 a las 15:30",
+  "ruta": "shorts/que-harias-merito-parte-2",
+  "cuando": "2026-12-18T15:30:00+01:00",
+  "url": "https://youtu.be/c5S2onKdUqg"
+ },
+ {
+  "t": "2026-12-16T23:23:50+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 3/3 🤔 #Shorts» subido y programado para el 18/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-movil-parte-3",
+  "cuando": "2026-12-18T19:30:00+01:00",
+  "url": "https://youtu.be/Tsgl1fHl1jU"
+ },
+ {
+  "t": "2026-12-16T23:23:51+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 2/3 🤔 #Shorts» subido y programado para el 18/12/2026 a las 21:30",
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "cuando": "2026-12-18T21:30:00+01:00",
+  "url": "https://youtu.be/cI92xL3k3Ms"
+ },
+ {
+  "t": "2026-12-16T23:23:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-cartera-parte-2"
+ },
+ {
+  "t": "2026-12-16T23:23:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-merito-parte-2"
+ },
+ {
+  "t": "2026-12-16T23:23:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-movil-parte-3"
+ },
+ {
+  "t": "2026-12-16T23:23:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-prestamo-parte-2"
  }
 ]

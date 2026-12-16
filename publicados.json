@@ -53,5 +53,45 @@
   "estado": "private",
   "listas_ok": true,
   "borrado": "2026-12-16T21:23:38+00:00"
+ },
+ {
+  "ruta": "shorts/que-harias-cartera-parte-2",
+  "franja": "que_harias_2",
+  "youtube": "Ri9vlGnVKXA",
+  "url": "https://youtu.be/Ri9vlGnVKXA",
+  "publicar_local": "2026-12-18T12:30:00+01:00",
+  "subido": "2026-12-16T23:23:42+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-merito-parte-2",
+  "franja": "que_harias_3",
+  "youtube": "c5S2onKdUqg",
+  "url": "https://youtu.be/c5S2onKdUqg",
+  "publicar_local": "2026-12-18T15:30:00+01:00",
+  "subido": "2026-12-16T23:23:42+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-movil-parte-3",
+  "franja": "que_harias",
+  "youtube": "Tsgl1fHl1jU",
+  "url": "https://youtu.be/Tsgl1fHl1jU",
+  "publicar_local": "2026-12-18T19:30:00+01:00",
+  "subido": "2026-12-16T23:23:42+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "franja": "que_harias_4",
+  "youtube": "cI92xL3k3Ms",
+  "url": "https://youtu.be/cI92xL3k3Ms",
+  "publicar_local": "2026-12-18T21:30:00+01:00",
+  "subido": "2026-12-16T23:23:42+00:00",
+  "estado": "private",
+  "listas_ok": true
  }
 ]

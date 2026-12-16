@@ -78,3 +78,57 @@ avion|Barrera del sonido
 avion|Estela de condensación
 avion|Avión de pasajeros
 avion|Control de tránsito aéreo
+accidente|Vuelo 1951 de Turkish Airlines
+accidente|Vuelo 101 de Air India
+accidente|Vuelo 182 de Air India
+accidente|Vuelo 811 de United Airlines
+accidente|Vuelo 38 de British Airways
+accidente|Vuelo 965 de American Airlines
+accidente|Vuelo 603 de Aeroperú
+accidente|Vuelo 8501 de Indonesia AirAsia
+accidente|Vuelo 592 de ValuJet
+accidente|Vuelo 655 de Iran Air
+accidente|Vuelo 1862 de El Al
+accidente|Vuelo 111 de Swissair
+accidente|Vuelo 5017 de Air Algérie
+accidente|Vuelo 9268 de Metrojet
+accidente|Vuelo 610 de Iberia
+accidente|Accidente de Mount Erebus
+accidente|Vuelo 901 de Air New Zealand
+accidente|Vuelo 409 de Ethiopian Airlines
+avion|Boeing 707
+avion|Boeing 727
+avion|Boeing 757
+avion|Boeing 767
+avion|Boeing 777
+avion|Boeing 787
+avion|Airbus A300
+avion|Airbus A320
+avion|Airbus A330
+avion|Airbus A350
+avion|Airbus A220
+avion|Embraer E-Jets
+avion|Bombardier CRJ
+avion|ATR 72
+avion|Douglas DC-3
+avion|Douglas DC-10
+avion|McDonnell Douglas MD-11
+avion|Lockheed L-1011 TriStar
+avion|Lockheed C-130 Hercules
+avion|Antonov An-124
+avion|Ilyushin Il-76
+avion|Boeing B-17 Flying Fortress
+avion|Messerschmitt Me 262
+avion|Zepelín
+avion|LZ 129 Hindenburg
+avion|Caja negra (aviación)
+avion|Sistema anticolisión de tráfico
+avion|Turbulencia
+avion|Cizalladura del viento
+avion|Engelamiento de aeronaves
+avion|Aterrizaje forzoso
+avion|Motor turbofán
+avion|Fly-by-wire
+avion|Aeropuerto Internacional de Kai Tak
+avion|Solar Impulse
+avion|Voyager (avión)

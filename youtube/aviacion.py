@@ -25,13 +25,41 @@ import noticias as N  # noqa: E402  (reutiliza Gemini, Mixkit y avisos)
 UA = {"User-Agent": "CajaNegraBot/1.0 (canal educativo; contacto por GitHub)"}
 
 
-def temas():
+def temas(rama=None):
     out = []
-    for l in (AQUI / "canal3" / "temas.txt").read_text(encoding="utf-8").splitlines():
+    lineas = (AQUI / "canal3" / "temas.txt").read_text(encoding="utf-8").splitlines()
+    if rama and (rama / "temas_extra.txt").exists():  # los que inventa Gemini cuando se acaban
+        lineas += (rama / "temas_extra.txt").read_text(encoding="utf-8").splitlines()
+    for l in lineas:
         if l.strip() and not l.startswith("#") and "|" in l:
             tipo, titulo = l.split("|", 1)
             out.append((tipo.strip(), titulo.strip()))
     return out
+
+
+def rellenar_temas(rama, todos, ya):
+    """Si quedan pocos temas, Gemini propone más (artículos reales de Wikipedia ES, se comprueban uno a uno)."""
+    hechos = sorted({t for t, _ in ya} | {t[1] for t in todos})
+    pr = ("Dame 30 títulos EXACTOS de artículos de la Wikipedia en español sobre aviación: mitad accidentes o incidentes "
+          "aéreos reales (tipo 'accidente'), mitad aviones, aeropuertos, pioneros o curiosidades técnicas (tipo 'avion'). "
+          "NO repitas ninguno de estos: " + "; ".join(hechos)[:12000] +
+          '\nResponde SOLO JSON: {"temas": [{"tipo": "accidente|avion", "titulo": "..."}]}')
+    try:
+        nuevos = N.gemini(pr).get("temas", [])
+    except (RuntimeError, SystemExit) as e:
+        N.aviso(f"  (no pude pedir temas nuevos: {str(e)[:80]})")
+        return
+    vistos = {t.lower() for t in hechos}
+    ok = []
+    for n in nuevos:
+        tit, tipo = str(n.get("titulo", "")).strip(), n.get("tipo")
+        if tipo in ("accidente", "avion") and tit and tit.lower() not in vistos and wikipedia(tit)[1]:
+            ok.append(f"{tipo}|{tit}")
+            vistos.add(tit.lower())
+    if ok:
+        with open(rama / "temas_extra.txt", "a", encoding="utf-8") as f:
+            f.write("\n".join(ok) + "\n")
+        N.aviso(f"  + {len(ok)} temas nuevos añadidos")
 
 
 def wikipedia(titulo, max_chars=9000):
@@ -146,7 +174,10 @@ def main():
     hechos_f = rama / "hechos.json"
     hechos = json.loads(hechos_f.read_text(encoding="utf-8")) if hechos_f.exists() else []
     ya = {(h["tema"], h["formato"]) for h in hechos}
-    todos = temas()
+    todos = temas(rama)
+    if sum((t[1], "vertical") not in ya for t in todos) < 15:
+        rellenar_temas(rama, todos, ya)
+        todos = temas(rama)
     # alterna accidentes y aviones; cada tema sirve para 1 Short y 1 largo
     pend = {f: [t for t in todos if (t[1], f) not in ya] for f in ("vertical", "horizontal")}
     def orden(xs):  # accidente, avión, accidente, avión…
@@ -205,8 +236,8 @@ def main():
     hechos_f.write_text(json.dumps(hechos, ensure_ascii=False, indent=1), encoding="utf-8")
     (rama / "pase_equipo.json").write_text(json.dumps({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "de": "aviacion", "para": "dueño", "texto": f"Caja Negra: {len(hechos_ok)} vídeos: " + " · ".join(t[:35] for t in hechos_ok),
-        **({"importante": True, "texto": f"⚠️ Caja Negra: solo {len(hechos_ok)} de {len(trabajos)} vídeos (mira GitHub)"}
-           if len(hechos_ok) < len(trabajos) else {})}, ensure_ascii=False), encoding="utf-8")
+        **({"importante": True, "texto": f"⚠️ Caja Negra: solo {len(hechos_ok)} de {a.shorts + a.largos} vídeos (mira GitHub)"}
+           if len(hechos_ok) < a.shorts + a.largos else {})}, ensure_ascii=False), encoding="utf-8")
     N.aviso(f"LISTO: {len(hechos_ok)} vídeos de Caja Negra programados.")
 
 

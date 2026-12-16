@@ -99,5 +99,23 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-prestamo-parte-1"
+ },
+ {
+  "t": "2026-12-16T21:23:41+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-cartera-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-cartera-parte-1"
+ },
+ {
+  "t": "2026-12-16T21:23:41+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-merito-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-merito-parte-1"
+ },
+ {
+  "t": "2026-12-16T21:23:41+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-prestamo-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-prestamo-parte-1"
  }
 ]

@@ -1,0 +1,14 @@
+{
+  "empezado": "2026-12-16T20:58:14+00:00",
+  "ok": false,
+  "archivo": "subzerospeed.wav",
+  "origen": "20261119-184453-subzerospeed",
+  "duracion": 35.0,
+  "bpm": 117.5,
+  "letra": "tiene el pelo rosa como Sakura,\nyo una cicatriz que no se cura,\nde pensarte me lleva a la locura,\nsi vas a jugar conmigo procura...\nque no me entere de tus aventuras,\ntengo otra shawty que\nla uso de armadura,\ny no te enfades, no seas insegura,\nestoy haciendo lo que tanto juras.\nPor la noche solo veo figuras\nVeo demonios dentro de las\npinturas\nLlevo unas rick owens\nde otra altura",
+  "semilla": 4191,
+  "escena": "clips",
+  "letra_animada": "chat",
+  "error": "RuntimeError: Falta PEXELS_API_KEY (o sube tus propios clips).",
+  "terminado": "2026-12-16T20:58:26+00:00"
+}

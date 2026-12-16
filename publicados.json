@@ -20,5 +20,35 @@
   "estado": "private",
   "listas_ok": true,
   "borrado": "2026-12-16T00:24:51+00:00"
+ },
+ {
+  "ruta": "shorts/que-harias-cartera-parte-1",
+  "franja": "que_harias_2",
+  "youtube": "-xf2FSu-BpQ",
+  "url": "https://youtu.be/-xf2FSu-BpQ",
+  "publicar_local": "2026-12-17T12:30:00+01:00",
+  "subido": "2026-12-16T20:38:15+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-merito-parte-1",
+  "franja": "que_harias_3",
+  "youtube": "JLzaHA_s2iU",
+  "url": "https://youtu.be/JLzaHA_s2iU",
+  "publicar_local": "2026-12-17T15:30:00+01:00",
+  "subido": "2026-12-16T20:38:15+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-prestamo-parte-1",
+  "franja": "que_harias_4",
+  "youtube": "lK4mu4009Co",
+  "url": "https://youtu.be/lK4mu4009Co",
+  "publicar_local": "2026-12-17T21:30:00+01:00",
+  "subido": "2026-12-16T20:38:15+00:00",
+  "estado": "private",
+  "listas_ok": true
  }
 ]

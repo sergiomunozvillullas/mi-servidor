@@ -82,6 +82,15 @@ def _leer_rama(nombre, rama=None):
     pre = getattr(_hilo, "pre", None)
     if pre is not None and (nombre, rama or _rama()) in pre:
         return pre[(nombre, rama or _rama())]
+    # primero raw.githubusercontent (repo público): no gasta el cupo de 5000/h de la API
+    try:
+        r = requests.get(f"https://raw.githubusercontent.com/{vc.almacen.REPO}/{rama or _rama()}/{nombre}", timeout=20)
+        if r.status_code == 200:
+            return r.text
+        if r.status_code == 404:
+            return None
+    except requests.RequestException:
+        pass
     r = vc._gh("GET", f"/contents/{nombre}?ref={rama or _rama()}", timeout=20, headers={"Accept": "application/vnd.github.raw"})
     if r.status_code in (403, 429) and r.headers.get("x-ratelimit-remaining") == "0":
         raise RuntimeError("cupo de GitHub agotado")  # mejor seguir enseñando lo guardado que datos vacíos

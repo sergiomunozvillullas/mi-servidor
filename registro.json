@@ -1,118 +1,5 @@
 [
  {
-  "t": "2026-12-11T16:54:19+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1211-05-principe-saudi-cancela-g20-florida» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida"
- },
- {
-  "t": "2026-12-12T04:54:37+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Feijóo fija el 15 de enero para gobernar, Ataque armado en un centro islámico de E, El Senado de EE. UU. evita el cierre de , Muere a los 117 años la persona más long)"
- },
- {
-  "t": "2026-12-12T04:54:40+00:00",
-  "tipo": "programado",
-  "texto": "«Feijóo busca Gobierno, tiroteo en Milwaukee y Joshua vence 🌍» subido y programado para el 12/12/2026 a las 06:19",
-  "ruta": "largos/1212-05-largo-noticias-ultimas-4-horas-12-diciembre",
-  "cuando": "2026-12-12T06:19:00+01:00",
-  "url": "https://youtu.be/ZqDakNLzHVA"
- },
- {
-  "t": "2026-12-12T04:54:45+00:00",
-  "tipo": "programado",
-  "texto": "«Feijóo fija el 15 de enero para gobernar con Vox 🇪🇸 #Shorts» subido y programado para el 12/12/2026 a las 06:09",
-  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
-  "cuando": "2026-12-12T06:09:00+01:00",
-  "url": "https://youtu.be/z6LqMr7Ocr8"
- },
- {
-  "t": "2026-12-12T04:54:47+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨 #Shorts» subido y programado para el 12/12/2026 a las 06:29",
-  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
-  "cuando": "2026-12-12T06:29:00+01:00",
-  "url": "https://youtu.be/9sovVd_W3Q0"
- },
- {
-  "t": "2026-12-12T04:54:50+00:00",
-  "tipo": "programado",
-  "texto": "«El Senado de EE. UU. evita el cierre de Gobierno 🏛️ #Shorts» subido y programado para el 12/12/2026 a las 06:49",
-  "ruta": "shorts/1212-05-senado-eeuu-evita-cierre-gobierno-in-extremis",
-  "cuando": "2026-12-12T06:49:00+01:00",
-  "url": "https://youtu.be/-4O5Yd0LoR8"
- },
- {
-  "t": "2026-12-12T04:54:52+00:00",
-  "tipo": "programado",
-  "texto": "«Muere a los 117 años la persona más longeva del mundo 🌍 #Shorts» subido y programado para el 12/12/2026 a las 07:09",
-  "ruta": "shorts/1212-05-muere-ethel-caterham-persona-mas-longeva-del-mundo",
-  "cuando": "2026-12-12T07:09:00+01:00",
-  "url": "https://youtu.be/BFbPwTejUxg"
- },
- {
-  "t": "2026-12-12T04:54:55+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026",
-  "url": "https://youtu.be/jWneoGEhYTU"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia",
-  "url": "https://youtu.be/kUh6WYBbTRM"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
-  "url": "https://youtu.be/PhQKYlz5xmE"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
-  "url": "https://youtu.be/ErkWnQkEZGg"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
-  "url": "https://youtu.be/6TaahknOZ3g"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
-  "url": "https://youtu.be/y-BHaLIfy5I"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed",
-  "url": "https://youtu.be/akXVaJCGCQc"
- },
- {
-  "t": "2026-12-12T04:54:56+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1212-05-largo-noticias-ultimas-4-horas-12-diciembre"
- },
- {
-  "t": "2026-12-12T04:54:57+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno"
- },
- {
   "t": "2026-12-12T04:54:58+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3479,5 +3366,144 @@
   "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴» está despegando: +112 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
   "url": "https://youtu.be/NZ-9QVjCF3E"
+ },
+ {
+  "t": "2026-12-17T12:30:10+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Filipinas destituye a la vicepresidenta , Bruselas multa a TikTok con casi 2.000 m, Bloqueo histórico en la ONU para elegir , La fábrica serbia que estalló iba a envi)"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1217-05-largo-mundo-en-4-horas-17-diciembre-2026",
+  "url": "https://youtu.be/WQJPSoDoVYg"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1217-05-largo-iran-amplia-ataques-estrecho-hormuz",
+  "url": "https://youtu.be/dUz-AKe0C5I"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz",
+  "url": "https://youtu.be/EooZMkmKJz4"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1217-05-impacto-economico-hormuz",
+  "url": "https://youtu.be/LrydEO8qFiA"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1217-05-le-pen-batalla-judicial",
+  "url": "https://youtu.be/6piYKFAxxxE"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
+  "url": "https://youtu.be/8ae_F8bnwkI"
+ },
+ {
+  "t": "2026-12-17T12:30:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1217-05-estados-demandan-empresas-ia",
+  "url": "https://youtu.be/h_Ak45z9n1A"
+ },
+ {
+  "t": "2026-12-17T12:30:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Turquía vuelve a comprar cazas ✈️» está despegando: +106 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1215-21-turquia-cazas-f35",
+  "url": "https://youtu.be/2w4tVzgC1eE"
+ },
+ {
+  "t": "2026-12-17T12:30:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Ataque a buques en el Estrecho de Hormuz 🚢» está despegando: +96 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz",
+  "url": "https://youtu.be/EooZMkmKJz4"
+ },
+ {
+  "t": "2026-12-17T12:30:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué importa el Estrecho de Hormuz 🌍» está despegando: +32 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1217-05-impacto-economico-hormuz",
+  "url": "https://youtu.be/LrydEO8qFiA"
+ },
+ {
+  "t": "2026-12-17T12:30:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Corte francesa rechaza recurso de Le Pen ⚖️» está despegando: +110 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1217-05-le-pen-batalla-judicial",
+  "url": "https://youtu.be/6piYKFAxxxE"
+ },
+ {
+  "t": "2026-12-17T12:30:16+00:00",
+  "tipo": "alerta",
+  "texto": "«EE.UU. prohíbe coches chinos hasta 2042 🚗» está despegando: +102 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
+  "url": "https://youtu.be/8ae_F8bnwkI"
+ },
+ {
+  "t": "2026-12-17T12:30:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Demandan a gigantes de la IA en EE.UU. 🤖» está despegando: +24 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1217-05-estados-demandan-empresas-ia",
+  "url": "https://youtu.be/h_Ak45z9n1A"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-largo-mundo-en-4-horas-17-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1217-05-largo-mundo-en-4-horas-17-diciembre-2026"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-largo-iran-amplia-ataques-estrecho-hormuz» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1217-05-largo-iran-amplia-ataques-estrecho-hormuz"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-tension-extrema-estrecho-hormuz» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-impacto-economico-hormuz» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1217-05-impacto-economico-hormuz"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-le-pen-batalla-judicial» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1217-05-le-pen-batalla-judicial"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-senado-eeuu-prohibe-coches-chinos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos"
+ },
+ {
+  "t": "2026-12-17T12:30:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1217-05-estados-demandan-empresas-ia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1217-05-estados-demandan-empresas-ia"
  }
 ]

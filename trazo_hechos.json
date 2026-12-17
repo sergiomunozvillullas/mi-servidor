@@ -3,5 +3,23 @@
   "t": "2026-12-15T21:24+00:00",
   "titulo": "Un gato entra en casa",
   "base": "el-gato-vecino-1215"
+ },
+ {
+  "t": "2026-12-17T05:35+00:00",
+  "titulo": "Regalo caro de grupo",
+  "base": "el-regalo-comun-1217",
+  "franja": "que_harias_2"
+ },
+ {
+  "t": "2026-12-17T05:49+00:00",
+  "titulo": "La furgoneta bloquea el garaje",
+  "base": "el-bloqueo-vecinal-1217",
+  "franja": "que_harias_3"
+ },
+ {
+  "t": "2026-12-17T06:04+00:00",
+  "titulo": "¿Le cedes tu turno festivo a un compañero?",
+  "base": "turno-de-navidad-1217",
+  "franja": "que_harias_4"
  }
 ]

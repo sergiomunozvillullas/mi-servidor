@@ -62,7 +62,8 @@
   "publicar_local": "2026-12-18T12:30:00+01:00",
   "subido": "2026-12-16T23:23:42+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-17T00:23:37+00:00"
  },
  {
   "ruta": "shorts/que-harias-merito-parte-2",
@@ -72,7 +73,8 @@
   "publicar_local": "2026-12-18T15:30:00+01:00",
   "subido": "2026-12-16T23:23:42+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-17T00:23:37+00:00"
  },
  {
   "ruta": "shorts/que-harias-movil-parte-3",
@@ -82,7 +84,8 @@
   "publicar_local": "2026-12-18T19:30:00+01:00",
   "subido": "2026-12-16T23:23:42+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-17T00:23:37+00:00"
  },
  {
   "ruta": "shorts/que-harias-prestamo-parte-2",
@@ -92,6 +95,7 @@
   "publicar_local": "2026-12-18T21:30:00+01:00",
   "subido": "2026-12-16T23:23:42+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-17T00:23:37+00:00"
  }
 ]

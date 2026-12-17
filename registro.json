@@ -173,5 +173,35 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-prestamo-parte-2"
+ },
+ {
+  "t": "2026-12-17T00:23:50+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-17T00:23:50+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-cartera-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-cartera-parte-2"
+ },
+ {
+  "t": "2026-12-17T00:23:50+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-merito-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-merito-parte-2"
+ },
+ {
+  "t": "2026-12-17T00:23:50+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-movil-parte-3» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-movil-parte-3"
+ },
+ {
+  "t": "2026-12-17T00:23:50+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-prestamo-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-prestamo-parte-2"
  }
 ]

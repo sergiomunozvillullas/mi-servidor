@@ -4,7 +4,7 @@
   "foto": "https://yt3.ggpht.com/YQ5yTM1AVCMKQ7C3h4WiKC5dC-gPqf0p7oQR9i-EKBzItIJDwBmW8GBhWEVuez5Iz2YabBDxNw=s88-c-k-c0x00ffffff-no-rj",
   "suscriptores": 0,
   "vistas": 2,
-  "vistas_youtube": 0,
+  "vistas_youtube": 2,
   "vistas_suma_videos": 2,
   "videos": 1,
   "ocultos": false
@@ -161,6 +161,11 @@
      "t": "2026-12-17T02:23+00:00",
      "vistas": 2,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
+     "vistas": 2,
+     "megusta": 0
     }
    ],
    "vistas": 2,
@@ -312,6 +317,11 @@
      "t": "2026-12-17T02:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -356,6 +366,11 @@
     },
     {
      "t": "2026-12-17T02:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -404,6 +419,11 @@
      "t": "2026-12-17T02:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -450,6 +470,11 @@
      "t": "2026-12-17T02:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -479,6 +504,11 @@
     },
     {
      "t": "2026-12-17T02:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -512,6 +542,11 @@
      "t": "2026-12-17T02:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -543,6 +578,11 @@
      "t": "2026-12-17T02:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -572,6 +612,11 @@
     },
     {
      "t": "2026-12-17T02:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-17T03:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -735,7 +780,12 @@
    "t": "2026-12-17T02:23+00:00",
    "vistas": 2,
    "suscriptores": 0
+  },
+  {
+   "t": "2026-12-17T03:23+00:00",
+   "vistas": 2,
+   "suscriptores": 0
   }
  ],
- "actualizado": "2026-12-17T02:23:46+00:00"
+ "actualizado": "2026-12-17T03:23:40+00:00"
 }

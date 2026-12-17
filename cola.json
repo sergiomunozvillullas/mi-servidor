@@ -512,6 +512,26 @@
    "ruta": "largos/cn-vuelo-1907-gol-colision-amazonas",
    "fecha": "2026-12-16",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-1951-turkish-airlines",
+   "fecha": "2026-12-17",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-el-nacimiento-del-boeing-707",
+   "fecha": "2026-12-17",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-101-air-india",
+   "fecha": "2026-12-17",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-52-avianca-tragedia-cove-neck",
+   "fecha": "2026-12-17",
+   "hora": "14:00"
   }
  ]
 }

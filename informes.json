@@ -326,5 +326,31 @@
    "MÍO: aviones en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "hora": "08:44",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿Existía un muro invisible en el cielo? ✈️» (25 vistas/h).",
+  "funciona": [
+   "«¿Existía un muro invisible en el cielo? ✈️»: 25 vistas/h",
+   "«¿El aeropuerto MÁS peligroso del mundo? ✈️»: 14 vistas/h, 57.3 % retención"
+  ],
+  "ganchos": [
+   "«¿Qué sale de las boquillitas de hule de tu regadera? 🚿» (2.6 M)",
+   "«¿Por qué Ronaldo cambió de camiseta al marcar? 🧐⚽» (1.1 M)"
+  ],
+  "mejorar": [
+   "«La Tragedia del Vuelo 1907 de Gol en el Amazonas» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El secreto del piloto automático que cambió la h» (30.1 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: supervivencia, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de supervivencia, lo que más sube esta semana"
+  ]
  }
 ]

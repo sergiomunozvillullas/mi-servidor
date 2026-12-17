@@ -1040,6 +1040,51 @@
   "subido": "2026-12-16T14:53:30+00:00",
   "estado": "private",
   "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-17T07:44:24+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-1951-turkish-airlines",
+  "franja": "fijo",
+  "youtube": "-b9CDjnU5D8",
+  "url": "https://youtu.be/-b9CDjnU5D8",
+  "publicar_local": "2026-12-17T12:30:00+01:00",
+  "subido": "2026-12-17T07:44:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-nacimiento-del-boeing-707",
+  "franja": "fijo",
+  "youtube": "4_bVWMxL5Sc",
+  "url": "https://youtu.be/4_bVWMxL5Sc",
+  "publicar_local": "2026-12-17T15:00:00+01:00",
+  "subido": "2026-12-17T07:44:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-101-air-india",
+  "franja": "fijo",
+  "youtube": "bXW5-CiK8Us",
+  "url": "https://youtu.be/bXW5-CiK8Us",
+  "publicar_local": "2026-12-17T17:30:00+01:00",
+  "subido": "2026-12-17T07:44:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-52-avianca-tragedia-cove-neck",
+  "franja": "fijo",
+  "youtube": "LVdE4XOOv90",
+  "url": "https://youtu.be/LVdE4XOOv90",
+  "publicar_local": "2026-12-17T14:00:00+01:00",
+  "subido": "2026-12-17T07:44:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
   "mini_ok": true
  }
 ]

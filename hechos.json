@@ -712,5 +712,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-1907-gol-colision-amazonas",
   "titulo": "La Tragedia del Vuelo 1907 de Gol en el Amazonas ✈️"
+ },
+ {
+  "t": "2026-12-17T07:24+00:00",
+  "tema": "Vuelo 1951 de Turkish Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-1951-turkish-airlines",
+  "titulo": "¿Cómo un fallo invisible derribó el vuelo 1951?"
+ },
+ {
+  "t": "2026-12-17T07:29+00:00",
+  "tema": "Boeing 707",
+  "formato": "vertical",
+  "slug": "cn-el-nacimiento-del-boeing-707",
+  "titulo": "El reactor que cambió los vuelos para siempre ✈️"
+ },
+ {
+  "t": "2026-12-17T07:32+00:00",
+  "tema": "Vuelo 101 de Air India",
+  "formato": "vertical",
+  "slug": "cn-vuelo-101-air-india",
+  "titulo": "El misterio del Vuelo 101 ✈️"
+ },
+ {
+  "t": "2026-12-17T07:44+00:00",
+  "tema": "Vuelo 52 de Avianca",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-52-avianca-tragedia-cove-neck",
+  "titulo": "El fatídico fallo del vuelo 52 de Avianca ✈️"
  }
 ]

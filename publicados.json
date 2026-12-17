@@ -1052,7 +1052,8 @@
   "subido": "2026-12-17T07:44:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-17T14:44:44+00:00"
  },
  {
   "ruta": "shorts/cn-el-nacimiento-del-boeing-707",
@@ -1063,7 +1064,8 @@
   "subido": "2026-12-17T07:44:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-17T14:44:44+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-101-air-india",
@@ -1074,7 +1076,8 @@
   "subido": "2026-12-17T07:44:24+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-17T14:44:44+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-52-avianca-tragedia-cove-neck",
@@ -1083,6 +1086,51 @@
   "url": "https://youtu.be/LVdE4XOOv90",
   "publicar_local": "2026-12-17T14:00:00+01:00",
   "subido": "2026-12-17T07:44:24+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-17T14:44:44+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-182-air-india",
+  "franja": "fijo",
+  "youtube": "KIXY3C-O0l8",
+  "url": "https://youtu.be/KIXY3C-O0l8",
+  "publicar_local": "2026-12-17T19:30:00+01:00",
+  "subido": "2026-12-17T14:44:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-la-historia-del-boeing-727",
+  "franja": "fijo",
+  "youtube": "a3IGKTK6q4o",
+  "url": "https://youtu.be/a3IGKTK6q4o",
+  "publicar_local": "2026-12-17T21:00:00+01:00",
+  "subido": "2026-12-17T14:44:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-811-united-airlines",
+  "franja": "fijo",
+  "youtube": "MV1HLQehbJs",
+  "url": "https://youtu.be/MV1HLQehbJs",
+  "publicar_local": "2026-12-17T22:30:00+01:00",
+  "subido": "2026-12-17T14:44:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-261-alaska-airlines",
+  "franja": "fijo",
+  "youtube": "hwDD-AXTqpY",
+  "url": "https://youtu.be/hwDD-AXTqpY",
+  "publicar_local": "2026-12-17T20:30:00+01:00",
+  "subido": "2026-12-17T14:44:44+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

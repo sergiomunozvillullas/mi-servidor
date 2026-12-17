@@ -532,6 +532,26 @@
    "ruta": "largos/cn-vuelo-52-avianca-tragedia-cove-neck",
    "fecha": "2026-12-17",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-182-air-india",
+   "fecha": "2026-12-17",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-la-historia-del-boeing-727",
+   "fecha": "2026-12-17",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-811-united-airlines",
+   "fecha": "2026-12-17",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-261-alaska-airlines",
+   "fecha": "2026-12-17",
+   "hora": "20:30"
   }
  ]
 }

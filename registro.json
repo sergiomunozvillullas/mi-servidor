@@ -231,5 +231,61 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/que-harias-prestamo-parte-1",
   "url": "https://youtu.be/lK4mu4009Co"
+ },
+ {
+  "t": "2026-12-17T23:23:51+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Encuentras una cartera con 200 € · Parte 3/3 🤔 #Shorts» subido y programado para el 19/12/2026 a las 12:30",
+  "ruta": "shorts/que-harias-cartera-parte-3",
+  "cuando": "2026-12-19T12:30:00+01:00",
+  "url": "https://youtu.be/5jhpDfPra2k"
+ },
+ {
+  "t": "2026-12-17T23:23:54+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 3/3 🤔 #Shorts» subido y programado para el 19/12/2026 a las 15:30",
+  "ruta": "shorts/que-harias-merito-parte-3",
+  "cuando": "2026-12-19T15:30:00+01:00",
+  "url": "https://youtu.be/Ddspy5bhcIs"
+ },
+ {
+  "t": "2026-12-17T23:23:56+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un gato entra en casa · Parte 1/3 🤔 #Shorts» subido y programado para el 19/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-1",
+  "cuando": "2026-12-19T19:30:00+01:00",
+  "url": "https://youtu.be/CWakC8bEUN0"
+ },
+ {
+  "t": "2026-12-17T23:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 3/3 🤔 #Shorts» subido y programado para el 19/12/2026 a las 21:30",
+  "ruta": "shorts/que-harias-prestamo-parte-3",
+  "cuando": "2026-12-19T21:30:00+01:00",
+  "url": "https://youtu.be/vR3YWEf_1WM"
+ },
+ {
+  "t": "2026-12-17T23:24:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-cartera-parte-3"
+ },
+ {
+  "t": "2026-12-17T23:24:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-merito-parte-3"
+ },
+ {
+  "t": "2026-12-17T23:24:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-1"
+ },
+ {
+  "t": "2026-12-17T23:24:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-prestamo-parte-3"
  }
 ]

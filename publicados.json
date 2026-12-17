@@ -97,5 +97,45 @@
   "estado": "private",
   "listas_ok": true,
   "borrado": "2026-12-17T00:23:37+00:00"
+ },
+ {
+  "ruta": "shorts/que-harias-cartera-parte-3",
+  "franja": "que_harias_2",
+  "youtube": "5jhpDfPra2k",
+  "url": "https://youtu.be/5jhpDfPra2k",
+  "publicar_local": "2026-12-19T12:30:00+01:00",
+  "subido": "2026-12-17T23:23:48+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-merito-parte-3",
+  "franja": "que_harias_3",
+  "youtube": "Ddspy5bhcIs",
+  "url": "https://youtu.be/Ddspy5bhcIs",
+  "publicar_local": "2026-12-19T15:30:00+01:00",
+  "subido": "2026-12-17T23:23:48+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-1",
+  "franja": "que_harias",
+  "youtube": "CWakC8bEUN0",
+  "url": "https://youtu.be/CWakC8bEUN0",
+  "publicar_local": "2026-12-19T19:30:00+01:00",
+  "subido": "2026-12-17T23:23:48+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-prestamo-parte-3",
+  "franja": "que_harias_4",
+  "youtube": "vR3YWEf_1WM",
+  "url": "https://youtu.be/vR3YWEf_1WM",
+  "publicar_local": "2026-12-19T21:30:00+01:00",
+  "subido": "2026-12-17T23:23:48+00:00",
+  "estado": "private",
+  "listas_ok": true
  }
 ]

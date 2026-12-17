@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-08T12:14+00:00",
-  "titulo": "El frío y las lluvias causan trece muertos en Gaza 🌧️",
-  "slug": "1208-13-gaza-temporal-muertes-refugios-inundaciones"
- },
- {
-  "t": "2026-12-08T12:16+00:00",
-  "titulo": "Por qué el temporal es tan devastador en Gaza",
-  "slug": "1208-13-contexto-gaza-vulnerabilidad-campamentos-desplazados"
- },
- {
-  "t": "2026-12-08T12:19+00:00",
-  "titulo": "El precio de los billetes de avión subirá en 2027 ✈️",
-  "slug": "1208-13-aerolineas-caida-beneficios-precio-combustible-bille"
- },
- {
-  "t": "2026-12-08T12:21+00:00",
-  "titulo": "Siria cumple dos años sin Asad entre hambre y tensión 🏛️",
-  "slug": "1208-13-siria-dos-anos-caida-bashar-al-asad-reconstruccion"
- },
- {
-  "t": "2026-12-08T12:23+00:00",
-  "titulo": "Nature elige a las diez figuras de la ciencia en 2026 🧪",
-  "slug": "1208-13-nature-diez-cientificos-mas-influyentes-2026"
- },
- {
-  "t": "2026-12-08T12:56+00:00",
-  "titulo": "Temporal trágico en Gaza y veto digital en Reino Unido 🌍",
-  "slug": "1208-13-largo-resumen-noticias-8-diciembre-2026-13h"
- },
- {
   "t": "2026-12-08T12:56+00:00",
   "titulo": "Gaza sufre un temporal mortal y Barcelona promueve el voto extranjero 🌧️",
   "slug": "1208-13-largo-gaza-temporal-lluvias-voto-extranjeros"
@@ -998,5 +968,35 @@
   "t": "2026-12-17T04:39+00:00",
   "titulo": "Crisis en Hormuz: Irán amplía sus ataques 🚢",
   "slug": "1217-05-largo-iran-amplia-ataques-estrecho-hormuz"
+ },
+ {
+  "t": "2026-12-17T08:17+00:00",
+  "titulo": "Trump veta los archivos de Epstein 🚨",
+  "slug": "1217-09-trump-veta-archivos-epstein"
+ },
+ {
+  "t": "2026-12-17T08:18+00:00",
+  "titulo": "El alcance del veto de Trump ⚖️",
+  "slug": "1217-09-contexto-archivos-epstein"
+ },
+ {
+  "t": "2026-12-17T08:20+00:00",
+  "titulo": "Argentina entra en recesión 📉",
+  "slug": "1217-09-argentina-recesion-tecnica"
+ },
+ {
+  "t": "2026-12-17T08:21+00:00",
+  "titulo": "Ataque a la TV pública en Alemania 📺",
+  "slug": "1217-09-ultraderecha-alemania-medios-publicos"
+ },
+ {
+  "t": "2026-12-17T08:36+00:00",
+  "titulo": "Trump veta a Epstein y Barcelona despide a Maragall 📰",
+  "slug": "1217-09-largo-mundo-en-4-horas-17-diciembre-2026"
+ },
+ {
+  "t": "2026-12-17T08:36+00:00",
+  "titulo": "Trump veta la ley de los archivos de Epstein en el último minuto 📄",
+  "slug": "1217-09-largo-trump-veta-archivos-epstein-congreso"
  }
 ]

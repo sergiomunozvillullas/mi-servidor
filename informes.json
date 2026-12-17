@@ -761,5 +761,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "hora": "05:39",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Turquía vuelve a comprar cazas ✈️» (30 vistas/h).",
+  "funciona": [
+   "«Turquía vuelve a comprar cazas ✈️»: 30 vistas/h",
+   "«Nueva alianza en el G20 🌎»: 26 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué sale de las boquillitas de hule de tu regadera? 🚿» (2.5 M)",
+   "«¿Qué dice realmente tu himno nacional? 😂🌎» (1.6 M)"
+  ],
+  "mejorar": [
+   "«Nuevo test de sangre contra el cáncer 🩸» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: curiosidades, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

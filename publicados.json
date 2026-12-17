@@ -4100,7 +4100,8 @@
   "subido": "2026-12-16T20:46:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-17T04:39:06+00:00"
  },
  {
   "ruta": "shorts/1216-17-test-sangre-cancer",
@@ -4111,6 +4112,7 @@
   "subido": "2026-12-16T20:46:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-17T04:39:06+00:00"
  }
 ]

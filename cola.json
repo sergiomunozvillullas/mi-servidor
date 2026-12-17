@@ -2078,12 +2078,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1216-17-espanola-dirigira-ema",
-   "fecha": "2026-12-16",
-   "hora": "19:19",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1216-21-largo-mundo-en-4-horas-16-diciembre-2026",
    "fecha": "2026-12-16",
    "hora": "22:11",
@@ -2123,6 +2117,48 @@
    "ruta": "shorts/1216-21-canje-prisioneros-ucrania",
    "fecha": "2026-12-16",
    "hora": "23:21",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1217-05-largo-mundo-en-4-horas-17-diciembre-2026",
+   "fecha": "2026-12-17",
+   "hora": "06:04",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1217-05-largo-iran-amplia-ataques-estrecho-hormuz",
+   "fecha": "2026-12-17",
+   "hora": "06:24",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz",
+   "fecha": "2026-12-17",
+   "hora": "05:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1217-05-impacto-economico-hormuz",
+   "fecha": "2026-12-17",
+   "hora": "06:14",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1217-05-le-pen-batalla-judicial",
+   "fecha": "2026-12-17",
+   "hora": "06:34",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
+   "fecha": "2026-12-17",
+   "hora": "06:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1217-05-estados-demandan-empresas-ia",
+   "fecha": "2026-12-17",
+   "hora": "07:14",
    "ahora": true
   }
  ]

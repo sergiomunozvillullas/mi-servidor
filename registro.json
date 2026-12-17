@@ -1,146 +1,5 @@
 [
  {
-  "t": "2026-12-11T16:53:53+00:00",
-  "tipo": "programado",
-  "texto": "«Atentado mortal en Kiev y relevo histórico en Israel 🌍» subido y programado para el 11/12/2026 a las 18:18",
-  "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026",
-  "cuando": "2026-12-11T18:18:00+01:00",
-  "url": "https://youtu.be/jWneoGEhYTU"
- },
- {
-  "t": "2026-12-11T16:53:56+00:00",
-  "tipo": "programado",
-  "texto": "«Coche bomba en Kyiv y ataques en Zaporiyia 💥» subido y programado para el 11/12/2026 a las 18:38",
-  "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia",
-  "cuando": "2026-12-11T18:38:00+01:00",
-  "url": "https://youtu.be/kUh6WYBbTRM"
- },
- {
-  "t": "2026-12-11T16:53:58+00:00",
-  "tipo": "programado",
-  "texto": "«Coche bomba en Kyiv mata a un general ucraniano 💥 #Shorts» subido y programado para el 11/12/2026 a las 18:08",
-  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano",
-  "cuando": "2026-12-11T18:08:00+01:00",
-  "url": "https://youtu.be/PhQKYlz5xmE"
- },
- {
-  "t": "2026-12-11T16:54:01+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del letal coche bomba en Kyiv 🔍 #Shorts» subido y programado para el 11/12/2026 a las 18:28",
-  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad",
-  "cuando": "2026-12-11T18:28:00+01:00",
-  "url": "https://youtu.be/ErkWnQkEZGg"
- },
- {
-  "t": "2026-12-11T16:54:04+00:00",
-  "tipo": "programado",
-  "texto": "«Lecornu salva su Gobierno con el apoyo de Le Pen 🇫🇷 #Shorts» subido y programado para el 11/12/2026 a las 18:48",
-  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia",
-  "cuando": "2026-12-11T18:48:00+01:00",
-  "url": "https://youtu.be/6TaahknOZ3g"
- },
- {
-  "t": "2026-12-11T16:54:06+00:00",
-  "tipo": "programado",
-  "texto": "«Filtran pasaportes de magnates y líderes mundiales 💻 #Shorts» subido y programado para el 11/12/2026 a las 19:08",
-  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales",
-  "cuando": "2026-12-11T19:08:00+01:00",
-  "url": "https://youtu.be/y-BHaLIfy5I"
- },
- {
-  "t": "2026-12-11T16:54:09+00:00",
-  "tipo": "programado",
-  "texto": "«Las bolsas caen por dudas sobre la IA y tipos 📉 #Shorts» subido y programado para el 11/12/2026 a las 19:28",
-  "ruta": "shorts/1211-17-caida-bolsas-mundiales-temores-ia-fed",
-  "cuando": "2026-12-11T19:28:00+01:00",
-  "url": "https://youtu.be/akXVaJCGCQc"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade",
-  "url": "https://youtu.be/CQyC4czqibw"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
-  "url": "https://youtu.be/CzABuL7MccM"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-01-despliegan-la-guardia-nacional-en-el-metro-de-nueva",
-  "url": "https://youtu.be/3eC57jVfE1w"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-01-desplome-de-1600-puntos-en-el-dow-jones-por-inflacio",
-  "url": "https://youtu.be/ikCP_-3PKfc"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1211-05-largo-eisenkot-nuevo-primer-ministro-israel-noticias",
-  "url": "https://youtu.be/tzHkRoLTZ0E"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-05-bruselas-escudo-comercial-china",
-  "url": "https://youtu.be/zsrXAjJitiw"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1211-05-principe-saudi-cancela-g20-florida",
-  "url": "https://youtu.be/TNyIja6x6dw"
- },
- {
-  "t": "2026-12-11T16:54:12+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1211-17-largo-resumen-noticias-mundo-11-diciembre-2026"
- },
- {
-  "t": "2026-12-11T16:54:13+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1211-17-largo-coche-bomba-kyiv-general-sirchenko-zaporiyia"
- },
- {
-  "t": "2026-12-11T16:54:14+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1211-17-coche-bomba-kyiv-muere-general-ucraniano"
- },
- {
-  "t": "2026-12-11T16:54:15+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1211-17-claves-coche-bomba-kyiv-seguridad"
- },
- {
-  "t": "2026-12-11T16:54:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1211-17-lecornu-supera-mociones-censura-francia"
- },
- {
-  "t": "2026-12-11T16:54:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1211-17-hackeo-masivo-pasaportes-lideres-mundiales"
- },
- {
   "t": "2026-12-11T16:54:18+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3506,5 +3365,85 @@
   "tipo": "borrado",
   "texto": "MP4 de «1216-17-contexto-defensa-europea» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1216-17-contexto-defensa-europea"
+ },
+ {
+  "t": "2026-12-17T04:39:06+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ataque a buques en el Estrecho de Hormuz, Por qué importa el Estrecho de Hormuz 🌍, Corte francesa rechaza recurso de Le Pen, EE.UU. prohíbe coches chinos hasta 2042 , Demandan a gigantes de la IA en EE.UU. 🤖)"
+ },
+ {
+  "t": "2026-12-17T04:39:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-17-ataque-onu-siria",
+  "url": "https://youtu.be/tKDwwcIGKB8"
+ },
+ {
+  "t": "2026-12-17T04:39:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1216-17-test-sangre-cancer",
+  "url": "https://youtu.be/6khIsTfph_s"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Nueva alianza en el G20 🌎» está despegando: +130 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1215-21-g20-alianza-anti-trump",
+  "url": "https://youtu.be/uHWI2kvcQRA"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Turquía vuelve a comprar cazas ✈️» está despegando: +320 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1215-21-turquia-cazas-f35",
+  "url": "https://youtu.be/2w4tVzgC1eE"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Brasil, Canadá y México se unen 🤝» está despegando: +68 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1216-05-alianza-comercial-america",
+  "url": "https://youtu.be/nxvYcty9Yf4"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "alerta",
+  "texto": "«El G20 omite por primera vez la guerra de Ucrania 🌐» está despegando: +91 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
+  "url": "https://youtu.be/DZqivDo7LAg"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Wall Street borra todas sus ganancias del año 📉» está despegando: +55 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
+  "url": "https://youtu.be/pClp3EU0h64"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "alerta",
+  "texto": "«Nuevas guías médicas alertan del alcohol y el cannabis 🩺» está despegando: +96 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
+  "url": "https://youtu.be/L60u7V5dzd0"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-17-ataque-onu-siria» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-17-ataque-onu-siria"
+ },
+ {
+  "t": "2026-12-17T04:39:21+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1216-17-test-sangre-cancer» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1216-17-test-sangre-cancer"
  }
 ]

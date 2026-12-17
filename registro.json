@@ -203,5 +203,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-prestamo-parte-2» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-prestamo-parte-2"
+ },
+ {
+  "t": "2026-12-17T12:23:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-cartera-parte-1",
+  "url": "https://youtu.be/-xf2FSu-BpQ"
  }
 ]

@@ -1,41 +1,6 @@
 [
  {
   "t": "2026-12-12T17:16:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Al menos 300 heridos tras explosiones en Serbia 💥» está despegando: +48 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia",
-  "url": "https://youtu.be/OJ8H-BjUpmo"
- },
- {
-  "t": "2026-12-12T17:16:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Puigdemont vuelve a España tras 9 años 🇪🇸» está despegando: +346 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana",
-  "url": "https://youtu.be/KUVF7_vaDXI"
- },
- {
-  "t": "2026-12-12T17:16:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump da un ultimátum al Gobierno de Cuba ⚠️» está despegando: +965 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1212-10-trump-ultimatum-exilio-cuba",
-  "url": "https://youtu.be/a-34kbu3bGA"
- },
- {
-  "t": "2026-12-12T17:16:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +100 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
-  "url": "https://youtu.be/Ii7e3dnIG-I"
- },
- {
-  "t": "2026-12-12T17:16:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️» está despegando: +63 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
-  "url": "https://youtu.be/CSzrjl9MbLs"
- },
- {
-  "t": "2026-12-12T17:16:54+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1212-13-largo-tragedia-en-serbia-y-regreso-de-puigdemont» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1212-13-largo-tragedia-en-serbia-y-regreso-de-puigdemont"
@@ -3399,5 +3364,109 @@
   "tipo": "borrado",
   "texto": "MP4 de «1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo"
+ },
+ {
+  "t": "2026-12-18T08:41:05+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Tragedia en una mina de la India 🇮🇳, El riesgo de la minería en India ⚠️, Ataque ucraniano en Lugansk 🇺🇦, Arranca la Operación Salida 🚗)"
+ },
+ {
+  "t": "2026-12-18T08:41:07+00:00",
+  "tipo": "programado",
+  "texto": "«El Congreso anula el veto de Trump 🚨» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/OgsHyTLKYFk"
+ },
+ {
+  "t": "2026-12-18T08:41:10+00:00",
+  "tipo": "programado",
+  "texto": "«La UDEF entra en la sede de Vox por el caso Buxadé ⚖️ #Shorts» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/VtYdgMwKliY"
+ },
+ {
+  "t": "2026-12-18T08:41:12+00:00",
+  "tipo": "programado",
+  "texto": "«Israel ordena evacuar puestos de colonos en Cisjordania 🇮🇱 #Shorts» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/ltCcDfoDGCk"
+ },
+ {
+  "t": "2026-12-18T08:41:15+00:00",
+  "tipo": "programado",
+  "texto": "«Anthropic avisa: la singularidad de la IA ya ha comenzado 🤖 #Shorts» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/7pXJYPmEdAk"
+ },
+ {
+  "t": "2026-12-18T08:41:17+00:00",
+  "tipo": "programado",
+  "texto": "«El Congreso anula el veto de Trump ⚖️» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/Wq1EMCe6LhQ"
+ },
+ {
+  "t": "2026-12-18T08:41:19+00:00",
+  "tipo": "programado",
+  "texto": "«Acciona reabsorbe su filial verde tras perder 2.400 millones 📉 #Shorts» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/0Y0A6y0qc2I"
+ },
+ {
+  "t": "2026-12-18T08:41:22+00:00",
+  "tipo": "programado",
+  "texto": "«Tensa audiencia en el Senado por el escándalo de los microchips ⚡ #Shorts» subido y programado para el 18/12/2026 a las 09:53",
+  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips",
+  "cuando": "2026-12-18T09:53:05.449962+01:00",
+  "url": "https://youtu.be/2XmTlhYF82g"
+ },
+ {
+  "t": "2026-12-18T08:41:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T08:41:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade"
+ },
+ {
+  "t": "2026-12-18T08:41:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania"
+ },
+ {
+  "t": "2026-12-18T08:41:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027"
+ },
+ {
+  "t": "2026-12-18T08:41:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T08:41:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables"
+ },
+ {
+  "t": "2026-12-18T08:41:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips"
  }
 ]

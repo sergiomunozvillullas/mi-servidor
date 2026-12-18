@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-10T00:25+00:00",
-  "titulo": "Las claves del ataque con dron en Colombia ⚠️",
-  "slug": "1210-01-claves-ataque-dron-helicoptero-colombia"
- },
- {
-  "t": "2026-12-10T00:31+00:00",
-  "titulo": "Ataque masivo de Ucrania en Rostov deja ocho muertos 💥",
-  "slug": "1210-01-ucrania-ataque-masivo-rostov-taganrog"
- },
- {
-  "t": "2026-12-10T00:37+00:00",
-  "titulo": "Aplazan la votación sobre Gibraltar en la Eurocámara 🇪🇺",
-  "slug": "1210-01-eurocamara-aplaza-acuerdo-gibraltar-pp"
- },
- {
-  "t": "2026-12-10T00:44+00:00",
-  "titulo": "El Supremo de EE. UU. cuestiona las deportaciones de Trump ⚖️",
-  "slug": "1210-01-supremo-eeuu-cuestiona-deportaciones-trump"
- },
- {
-  "t": "2026-12-10T01:02+00:00",
-  "titulo": "Atentado en Colombia y revés judicial para Trump 🔴",
-  "slug": "1210-01-largo-atentado-colombia-supremo-eeuu-nvidia"
- },
- {
-  "t": "2026-12-10T01:02+00:00",
-  "titulo": "Atentados con dron en Colombia: presidente y Espriella denuncian 🚨",
-  "slug": "1210-01-largo-atentados-dron-colombia-presidente-espriella"
- },
- {
   "t": "2026-12-10T04:20+00:00",
   "titulo": "La Tierra supera por primera vez el límite de los dos grados 🌍",
   "slug": "1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n"
@@ -998,5 +968,35 @@
   "t": "2026-12-18T04:35+00:00",
   "titulo": "El Congreso anula el veto de Trump ⚖️",
   "slug": "1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T08:16+00:00",
+  "titulo": "Tragedia en una mina de la India 🇮🇳",
+  "slug": "1218-09-tragedia-minera-india"
+ },
+ {
+  "t": "2026-12-18T08:18+00:00",
+  "titulo": "El riesgo de la minería en India ⚠️",
+  "slug": "1218-09-contexto-mineria-india"
+ },
+ {
+  "t": "2026-12-18T08:19+00:00",
+  "titulo": "Ataque ucraniano en Lugansk 🇺🇦",
+  "slug": "1218-09-ataque-lugansk-ucrania"
+ },
+ {
+  "t": "2026-12-18T08:21+00:00",
+  "titulo": "Arranca la Operación Salida 🚗",
+  "slug": "1218-09-operacion-salida-navidad"
+ },
+ {
+  "t": "2026-12-18T08:41+00:00",
+  "titulo": "El Mundo en 4 Horas: Crisis en la ONU y ataque en Crimea 🌍",
+  "slug": "1218-09-largo-el-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T08:41+00:00",
+  "titulo": "Tragedia en India: 42 muertos tras explosión en mina de carbón ⚠️",
+  "slug": "1218-09-largo-mortal-explosion-mina-carbon-india"
  }
 ]

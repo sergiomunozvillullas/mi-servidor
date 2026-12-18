@@ -2198,45 +2198,9 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1217-21-largo-mundo-en-4-horas-17-diciembre-2026",
-   "fecha": "2026-12-17",
-   "hora": "21:52",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-21-congreso-eeuu-anula-veto-trump-epstein",
-   "fecha": "2026-12-17",
-   "hora": "21:42",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-21-maduro-inmunidad-tribunal-nueva-york",
-   "fecha": "2026-12-17",
-   "hora": "22:02",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-21-union-europea-nuevo-paquete-sanciones-rusia",
-   "fecha": "2026-12-17",
-   "hora": "22:22",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-21-hacienda-ciberataque-acceso-masivo-datos",
-   "fecha": "2026-12-17",
-   "hora": "22:42",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026",
    "fecha": "2026-12-18",
    "hora": "01:49",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1218-01-zelenski-ofrece-dimitir-si-rusia-frena-la-guerra",
-   "fecha": "2026-12-18",
-   "hora": "01:39",
    "ahora": true
   },
   {
@@ -2285,6 +2249,42 @@
    "ruta": "shorts/1218-05-alerta-sanitaria-gripe-california",
    "fecha": "2026-12-18",
    "hora": "06:50",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1218-09-largo-el-mundo-en-4-horas-18-diciembre-2026",
+   "fecha": "2026-12-18",
+   "hora": "10:06",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1218-09-largo-mortal-explosion-mina-carbon-india",
+   "fecha": "2026-12-18",
+   "hora": "10:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-09-tragedia-minera-india",
+   "fecha": "2026-12-18",
+   "hora": "09:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-09-contexto-mineria-india",
+   "fecha": "2026-12-18",
+   "hora": "10:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-09-ataque-lugansk-ucrania",
+   "fecha": "2026-12-18",
+   "hora": "10:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-09-operacion-salida-navidad",
+   "fecha": "2026-12-18",
+   "hora": "10:56",
    "ahora": true
   }
  ]

@@ -1,118 +1,5 @@
 [
  {
-  "t": "2026-12-12T20:55:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania"
- },
- {
-  "t": "2026-12-12T20:55:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-17-tregua-navidena-rusia-ucrania-trump» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-17-tregua-navidena-rusia-ucrania-trump"
- },
- {
-  "t": "2026-12-12T20:55:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-17-contexto-tregua-ucrania-bruselas» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-17-contexto-tregua-ucrania-bruselas"
- },
- {
-  "t": "2026-12-12T20:55:26+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-17-dimision-primer-ministro-belgica-de-wever» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever"
- },
- {
-  "t": "2026-12-13T00:43:22+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Canadá e India firman un histórico acuer, Protestas en EE. UU. por la muerte de un, PepsiCo sopesa la salida de su consejero, Llega el pico de las Gemínidas, la mayor)"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "alerta",
-  "texto": "«La Cámara de EE. UU. aprueba frenar las acciones de Trump en Irán 🏛️» está despegando: +74 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1211-01-camara-de-eeuu-aprueba-limitar-el-poder-de-trump-en",
-  "url": "https://youtu.be/CzABuL7MccM"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "alerta",
-  "texto": "«Feijóo fija el 15 de enero para gobernar con Vox 🇪🇸» está despegando: +224 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1212-05-feijoo-fija-el-quince-de-enero-para-su-gobierno",
-  "url": "https://youtu.be/z6LqMr7Ocr8"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨» está despegando: +30 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
-  "url": "https://youtu.be/9sovVd_W3Q0"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "alerta",
-  "texto": "«Al menos 300 heridos tras explosiones en Serbia 💥» está despegando: +35 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia",
-  "url": "https://youtu.be/OJ8H-BjUpmo"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "alerta",
-  "texto": "«Puigdemont vuelve a España tras 9 años 🇪🇸» está despegando: +276 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana",
-  "url": "https://youtu.be/KUVF7_vaDXI"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "alerta",
-  "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +52 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
-  "url": "https://youtu.be/Ii7e3dnIG-I"
- },
- {
-  "t": "2026-12-13T00:43:35+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-13T04:44:58+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Ataques hutíes en Riad y Yeda sacuden Ar, Japón despliega misiles y Corea del Nort, JD Vance proclama el fin del globalismo , Giro en el Vaticano: el papa León XIV pi)"
- },
- {
-  "t": "2026-12-13T04:45:03+00:00",
-  "tipo": "alerta",
-  "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️» está despegando: +100 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
-  "url": "https://youtu.be/CSzrjl9MbLs"
- },
- {
-  "t": "2026-12-13T08:57:26+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Haití evacua a miles de personas en plen, Filtran pasaportes de líderes mundiales , Tensión en Israel: protestas contra el n, Los republicanos se llevan los últimos e)"
- },
- {
-  "t": "2026-12-13T08:57:30+00:00",
-  "tipo": "programado",
-  "texto": "«🚨 Al menos 11 muertos en Serbia y Trump evita el cierre de EE.UU.» subido y programado para el 13/12/2026 a las 10:09",
-  "ruta": "largos/1213-01-largo-resumen-noticias-mundo-4-horas-13-diciembre",
-  "cuando": "2026-12-13T10:09:26.937104+01:00",
-  "url": "https://youtu.be/3EKZ0r2KTNw"
- },
- {
-  "t": "2026-12-13T08:57:32+00:00",
-  "tipo": "programado",
-  "texto": "«Canadá e India firman un histórico acuerdo de libre comercio 🌐 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
-  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
-  "cuando": "2026-12-13T10:09:26.937104+01:00",
-  "url": "https://youtu.be/WY4hKjmqNC0"
- },
- {
   "t": "2026-12-13T08:57:34+00:00",
   "tipo": "programado",
   "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
@@ -3481,5 +3368,11 @@
   "tipo": "borrado",
   "texto": "MP4 de «1218-05-senado-eeuu-escandalo-chips» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips"
+ },
+ {
+  "t": "2026-12-18T16:42:23+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Alemania busca ilegalizar a la ultradere, El futuro de la AfD en Alemania ⚖️, Tragedia frente a las costas de Lampedus, Ucrania y Moldavia, más cerca de la UE 🇪, Terremoto de magnitud 7.1 en Japón 🇯🇵)"
  }
 ]

@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-10T08:16+00:00",
-  "titulo": "El Parlamento de Israel vota el relevo de Netanyahu 🇮🇱",
-  "slug": "1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-10T08:21+00:00",
-  "titulo": "Las claves del nuevo Gobierno de Israel tras Netanyahu 🔍",
-  "slug": "1210-09-claves-relevo-gobierno-israel-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-10T08:25+00:00",
-  "titulo": "Australia multa a TikTok por su veto a menores 📱",
-  "slug": "1210-09-australia-multa-tiktok-veto-redes-menores"
- },
- {
-  "t": "2026-12-10T08:32+00:00",
-  "titulo": "Putin rinde cuentas con la guerra estancada 🇷🇺",
-  "slug": "1210-09-putin-rueda-prensa-anual-ucrania-estancada"
- },
- {
-  "t": "2026-12-10T08:36+00:00",
-  "titulo": "China exhibe drones fabricados en quince minutos 🇨🇳",
-  "slug": "1210-09-china-drones-militares-zhuhai-industria-coches"
- },
- {
-  "t": "2026-12-10T08:58+00:00",
-  "titulo": "Gadi Eisenkot a punto de gobernar en Israel y crisis en Alemania 🗳️",
-  "slug": "1210-09-largo-el-mundo-en-4-horas-10-diciembre-2026"
- },
- {
-  "t": "2026-12-10T08:58+00:00",
-  "titulo": "El Parlamento de Israel vota el nuevo Gobierno de Eisenkot 🗳️",
-  "slug": "1210-09-largo-eisenkot-pacto-votacion-parlamento-israel"
- },
- {
   "t": "2026-12-11T00:17+00:00",
   "titulo": "Un temblor de magnitud 4,3 sacude Caracas y desata el pánico 🫨",
   "slug": "1211-01-sismo-de-magnitud-43-sacude-caracas-y-varias-ciudade"
@@ -998,5 +963,40 @@
   "t": "2026-12-18T12:30+00:00",
   "titulo": "Alemania evalúa ilegalizar a AfD y nuevo ataque en Crimea 🔴",
   "slug": "1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T16:20+00:00",
+  "titulo": "Alemania busca ilegalizar a la ultraderecha 🇩🇪",
+  "slug": "1218-17-alemania-estudia-ilegalizar-afd"
+ },
+ {
+  "t": "2026-12-18T16:21+00:00",
+  "titulo": "El futuro de la AfD en Alemania ⚖️",
+  "slug": "1218-17-que-implica-ilegalizar-afd"
+ },
+ {
+  "t": "2026-12-18T16:22+00:00",
+  "titulo": "Tragedia frente a las costas de Lampedusa 🌊",
+  "slug": "1218-17-tragedia-migrantes-lampedusa"
+ },
+ {
+  "t": "2026-12-18T16:23+00:00",
+  "titulo": "Ucrania y Moldavia, más cerca de la UE 🇪🇺",
+  "slug": "1218-17-ucrania-moldavia-ue"
+ },
+ {
+  "t": "2026-12-18T16:24+00:00",
+  "titulo": "Terremoto de magnitud 7.1 en Japón 🇯🇵",
+  "slug": "1218-17-terremoto-hokkaido-japon"
+ },
+ {
+  "t": "2026-12-18T16:42+00:00",
+  "titulo": "Alemania debate ilegalizar AfD y la UE acelera con Ucrania 🌍",
+  "slug": "1218-17-largo-resumen-noticias-internacional-espana-18-dicie"
+ },
+ {
+  "t": "2026-12-18T16:42+00:00",
+  "titulo": "Alemania examina ilegalizar a la ultraderecha 🇩🇪",
+  "slug": "1218-17-largo-alemania-examina-afd-rusia"
  }
 ]

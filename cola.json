@@ -2240,42 +2240,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1218-09-largo-el-mundo-en-4-horas-18-diciembre-2026",
-   "fecha": "2026-12-18",
-   "hora": "10:06",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1218-09-largo-mortal-explosion-mina-carbon-india",
-   "fecha": "2026-12-18",
-   "hora": "10:26",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1218-09-tragedia-minera-india",
-   "fecha": "2026-12-18",
-   "hora": "09:56",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1218-09-contexto-mineria-india",
-   "fecha": "2026-12-18",
-   "hora": "10:16",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1218-09-ataque-lugansk-ucrania",
-   "fecha": "2026-12-18",
-   "hora": "10:36",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1218-09-operacion-salida-navidad",
-   "fecha": "2026-12-18",
-   "hora": "10:56",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026",
    "fecha": "2026-12-18",
    "hora": "13:55",
@@ -2345,6 +2309,36 @@
    "ruta": "shorts/1218-17-terremoto-hokkaido-japon",
    "fecha": "2026-12-18",
    "hora": "19:17",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1218-21-largo-terremoto-japon-traspaso-espana-fiscalia-vox",
+   "fecha": "2026-12-18",
+   "hora": "21:55",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-21-eeuu-estudia-operacion-militar-en-cuba",
+   "fecha": "2026-12-18",
+   "hora": "21:45",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-21-cpi-ordena-arrestar-a-militares-de-venezuela",
+   "fecha": "2026-12-18",
+   "hora": "22:05",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-21-frio-extremo-y-tragedia-infantil-en-gaza",
+   "fecha": "2026-12-18",
+   "hora": "22:25",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-21-gobierno-envia-2200-paginas-para-traspaso-de-poderes",
+   "fecha": "2026-12-18",
+   "hora": "22:45",
    "ahora": true
   }
  ]

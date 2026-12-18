@@ -1,13 +1,5 @@
 [
  {
-  "t": "2026-12-13T08:57:34+00:00",
-  "tipo": "programado",
-  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
-  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
-  "cuando": "2026-12-13T10:09:26.937104+01:00",
-  "url": "https://youtu.be/2nCBg8Ft6pQ"
- },
- {
   "t": "2026-12-13T08:57:37+00:00",
   "tipo": "programado",
   "texto": "«PepsiCo sopesa la salida de su consejero delegado Ramón Laguarta 📉 #Shorts» subido y programado para el 13/12/2026 a las 10:09",
@@ -3374,5 +3366,177 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 5 vídeos nuevos (Alemania busca ilegalizar a la ultradere, El futuro de la AfD en Alemania ⚖️, Tragedia frente a las costas de Lampedus, Ucrania y Moldavia, más cerca de la UE 🇪, Terremoto de magnitud 7.1 en Japón 🇯🇵)"
+ },
+ {
+  "t": "2026-12-18T20:30:14+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (EE. UU. planifica una posible operación , La CPI ordena detener a dos altos mandos, El frío extremo causa muertes de bebés e, El Gobierno remite 2.200 folios para el )"
+ },
+ {
+  "t": "2026-12-18T20:30:19+00:00",
+  "tipo": "programado",
+  "texto": "«Alemania evalúa ilegalizar a AfD y nuevo ataque en Crimea 🔴» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "largos/1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/6ZgU27vYoto"
+ },
+ {
+  "t": "2026-12-18T20:30:22+00:00",
+  "tipo": "programado",
+  "texto": "«Alemania abre la vía a ilegalizar la ultraderecha de AfD 🇩🇪 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/V2mr7qOlbtM"
+ },
+ {
+  "t": "2026-12-18T20:30:24+00:00",
+  "tipo": "programado",
+  "texto": "«Japón prepara un gasto de defensa récord ante China 🇯🇵 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-13-japon-acelera-rearme-militar-record",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/nbkB9XVZi1Y"
+ },
+ {
+  "t": "2026-12-18T20:30:27+00:00",
+  "tipo": "programado",
+  "texto": "«Puigdemont renuncia a su escaño en el Parlament 🇪🇸 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-13-puigdemont-renuncia-escano-parlament",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/ayfKRh2LEyI"
+ },
+ {
+  "t": "2026-12-18T20:30:30+00:00",
+  "tipo": "programado",
+  "texto": "«Las hipotecas se desploman un 20% en España 📉 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-13-hipotecas-caen-veinte-por-ciento-octubre",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/3YKN2xWYRq8"
+ },
+ {
+  "t": "2026-12-18T20:30:37+00:00",
+  "tipo": "programado",
+  "texto": "«Alemania debate ilegalizar AfD y la UE acelera con Ucrania 🌍» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "largos/1218-17-largo-resumen-noticias-internacional-espana-18-dicie",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/mVe9lu6davI"
+ },
+ {
+  "t": "2026-12-18T20:30:41+00:00",
+  "tipo": "programado",
+  "texto": "«Alemania examina ilegalizar a la ultraderecha 🇩🇪» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "largos/1218-17-largo-alemania-examina-afd-rusia",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/0gSdh5i594o"
+ },
+ {
+  "t": "2026-12-18T20:30:44+00:00",
+  "tipo": "programado",
+  "texto": "«Alemania busca ilegalizar a la ultraderecha 🇩🇪 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-17-alemania-estudia-ilegalizar-afd",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/F3axjpIwgA4"
+ },
+ {
+  "t": "2026-12-18T20:30:47+00:00",
+  "tipo": "programado",
+  "texto": "«El futuro de la AfD en Alemania ⚖️ #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-17-que-implica-ilegalizar-afd",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/aeXZL5ux0eM"
+ },
+ {
+  "t": "2026-12-18T20:30:50+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia frente a las costas de Lampedusa 🌊 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/s3kGMZIAXM4"
+ },
+ {
+  "t": "2026-12-18T20:30:52+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania y Moldavia, más cerca de la UE 🇪🇺 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
+  "ruta": "shorts/1218-17-ucrania-moldavia-ue",
+  "cuando": "2026-12-18T21:42:14.756486+01:00",
+  "url": "https://youtu.be/PTv7hBdLXiE"
+ },
+ {
+  "t": "2026-12-18T20:30:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T20:30:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd"
+ },
+ {
+  "t": "2026-12-18T20:31:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-13-japon-acelera-rearme-militar-record"
+ },
+ {
+  "t": "2026-12-18T20:31:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-13-puigdemont-renuncia-escano-parlament"
+ },
+ {
+  "t": "2026-12-18T20:31:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-13-hipotecas-caen-veinte-por-ciento-octubre"
+ },
+ {
+  "t": "2026-12-18T20:31:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1218-17-largo-resumen-noticias-internacional-espana-18-dicie"
+ },
+ {
+  "t": "2026-12-18T20:31:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1218-17-largo-alemania-examina-afd-rusia"
+ },
+ {
+  "t": "2026-12-18T20:31:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-17-alemania-estudia-ilegalizar-afd"
+ },
+ {
+  "t": "2026-12-18T20:31:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-17-que-implica-ilegalizar-afd"
+ },
+ {
+  "t": "2026-12-18T20:31:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa"
+ },
+ {
+  "t": "2026-12-18T20:31:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1218-17-ucrania-moldavia-ue"
+ },
+ {
+  "t": "2026-12-18T20:31:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T20:31:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1218-13-alemania-estudia-ilegalizar-partido-afd» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd"
  }
 ]

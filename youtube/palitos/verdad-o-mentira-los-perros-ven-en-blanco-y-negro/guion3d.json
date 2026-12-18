@@ -5,7 +5,7 @@
   {
    "texto": "¿Verdad o mentira? Los perros solo ven en blanco y negro.",
    "voz": "es-ES-AlvaroNeural",
-   "mundo": "habitacion",
+   "mundo": "salon",
    "titular": [
     "¿VERDAD O",
     "MENTIRA?"
@@ -87,7 +87,7 @@
   {
    "texto": "¡Mentira! Ven azul y amarillo. Lo que no distinguen es el rojo y el verde.",
    "voz": "es-ES-AlvaroNeural",
-   "mundo": "habitacion",
+   "mundo": "salon",
    "titular": [
     "¡MENTIRA!"
    ],
@@ -185,7 +185,7 @@
   {
    "texto": "Por eso su pelota roja sobre la hierba se les pierde: la ven casi del mismo color.",
    "voz": "es-ES-AlvaroNeural",
-   "mundo": "habitacion",
+   "mundo": "salon",
    "titular": [
     "POR ESO",
     "PIERDEN LA ROJA"
@@ -267,7 +267,7 @@
   {
    "texto": "Mejor cómprale una pelota azul. ¿Lo sabías? Cuéntamelo en los comentarios.",
    "voz": "es-ES-AlvaroNeural",
-   "mundo": "habitacion",
+   "mundo": "salon",
    "titular": [
     "PELOTA",
     "AZUL"

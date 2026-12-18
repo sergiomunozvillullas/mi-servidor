@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-09T08:32+00:00",
-  "titulo": "Europa abre la puerta a negociar la seguridad con Rusia 🕊️",
-  "slug": "1209-09-reuniones-bruselas-seguridad-ucrania-rusia"
- },
- {
-  "t": "2026-12-09T08:42+00:00",
-  "titulo": "América Latina fue la región más letal para la prensa en 2026 📰",
-  "slug": "1209-09-rsf-informe-periodistas-asesinados-2026"
- },
- {
-  "t": "2026-12-09T08:51+00:00",
-  "titulo": "El Congreso acusa a la CIA por el síndrome de La Habana 🕵️",
-  "slug": "1209-09-congreso-eeuu-cia-sindrome-habana"
- },
- {
-  "t": "2026-12-09T09:04+00:00",
-  "titulo": "Ataque a un rascacielos en Riad y adiós de Pelosi 🌍",
-  "slug": "1209-09-largo-ataque-en-riad-y-despedida-de-pelosi"
- },
- {
-  "t": "2026-12-09T12:21+00:00",
-  "titulo": "Reino Unido destapa cientos de redes globales de agresiones sexuales 🚨",
-  "slug": "1209-13-reino-unido-redes-globales-violaciones"
- },
- {
   "t": "2026-12-09T12:27+00:00",
   "titulo": "EE. UU. al borde del cierre de Gobierno antes de Navidad 🇺🇸",
   "slug": "1209-13-eeuu-riesgo-cierre-gobierno-navidad"
@@ -998,5 +973,30 @@
   "t": "2026-12-17T20:27+00:00",
   "titulo": "El Congreso de EE.UU. anula el veto de Trump 🚨",
   "slug": "1217-21-largo-mundo-en-4-horas-17-diciembre-2026"
+ },
+ {
+  "t": "2026-12-18T00:14+00:00",
+  "titulo": "Zelenski ofrece dimitir si Putin pone fin a la guerra 🕊️",
+  "slug": "1218-01-zelenski-ofrece-dimitir-si-rusia-frena-la-guerra"
+ },
+ {
+  "t": "2026-12-18T00:16+00:00",
+  "titulo": "La UDEF entra en la sede de Vox por el caso Buxadé ⚖️",
+  "slug": "1218-01-policia-registra-sede-vox-caso-buxade"
+ },
+ {
+  "t": "2026-12-18T00:17+00:00",
+  "titulo": "Israel ordena evacuar puestos de colonos en Cisjordania 🇮🇱",
+  "slug": "1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania"
+ },
+ {
+  "t": "2026-12-18T00:19+00:00",
+  "titulo": "Anthropic avisa: la singularidad de la IA ya ha comenzado 🤖",
+  "slug": "1218-01-cofundador-anthropic-alerta-singularidad-ia-2027"
+ },
+ {
+  "t": "2026-12-18T00:24+00:00",
+  "titulo": "El Congreso anula el veto de Trump 🚨",
+  "slug": "1218-01-largo-mundo-en-4-horas-18-diciembre-2026"
  }
 ]

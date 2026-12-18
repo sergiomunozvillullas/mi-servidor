@@ -1,201 +1,5 @@
 [
  {
-  "t": "2026-12-12T13:00:24+00:00",
-  "tipo": "programado",
-  "texto": "«Tragedia en Serbia y regreso de Puigdemont 🔴» subido y programado para el 12/12/2026 a las 14:25",
-  "ruta": "largos/1212-13-largo-tragedia-en-serbia-y-regreso-de-puigdemont",
-  "cuando": "2026-12-12T14:25:00+01:00",
-  "url": "https://youtu.be/E0IvPpFLFP8"
- },
- {
-  "t": "2026-12-12T13:00:26+00:00",
-  "tipo": "programado",
-  "texto": "«Más de 1.000 heridos por una explosión militar en Serbia 💥 #Shorts» subido y programado para el 12/12/2026 a las 14:15",
-  "ruta": "shorts/1212-13-mas-de-mil-heridos-explosion-serbia",
-  "cuando": "2026-12-12T14:15:00+01:00",
-  "url": "https://youtu.be/n9oRmz3UMEE"
- },
- {
-  "t": "2026-12-12T13:00:28+00:00",
-  "tipo": "programado",
-  "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️ #Shorts» subido y programado para el 12/12/2026 a las 14:35",
-  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
-  "cuando": "2026-12-12T14:35:00+01:00",
-  "url": "https://youtu.be/CSzrjl9MbLs"
- },
- {
-  "t": "2026-12-12T13:00:33+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico",
-  "url": "https://youtu.be/bEyxZxcDqrg"
- },
- {
-  "t": "2026-12-12T13:00:33+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia",
-  "url": "https://youtu.be/OJ8H-BjUpmo"
- },
- {
-  "t": "2026-12-12T13:00:33+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana",
-  "url": "https://youtu.be/KUVF7_vaDXI"
- },
- {
-  "t": "2026-12-12T13:00:33+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1212-10-trump-ultimatum-exilio-cuba",
-  "url": "https://youtu.be/a-34kbu3bGA"
- },
- {
-  "t": "2026-12-12T13:00:33+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
-  "url": "https://youtu.be/Ii7e3dnIG-I"
- },
- {
-  "t": "2026-12-12T13:00:34+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1212-13-largo-tragedia-en-serbia-y-regreso-de-puigdemont"
- },
- {
-  "t": "2026-12-12T13:00:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1212-13-mas-de-mil-heridos-explosion-serbia"
- },
- {
-  "t": "2026-12-12T13:00:36+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz"
- },
- {
-  "t": "2026-12-12T13:00:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico"
- },
- {
-  "t": "2026-12-12T13:00:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-09-explosion-fabrica-explosivos-serbia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-09-explosion-fabrica-explosivos-serbia"
- },
- {
-  "t": "2026-12-12T13:00:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-09-regreso-carles-puigdemont-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-09-regreso-carles-puigdemont-espana"
- },
- {
-  "t": "2026-12-12T13:00:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-10-trump-ultimatum-exilio-cuba» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-10-trump-ultimatum-exilio-cuba"
- },
- {
-  "t": "2026-12-12T13:00:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1212-10-estonia-cierra-frontera-rusia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia"
- },
- {
-  "t": "2026-12-12T17:16:28+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (🕊️ Tregua navideña entre Rusia y Ucrania, 🔍 Qué implica la tregua en Ucrania, 🏛️ Cae el Gobierno de Bélgica, 🚨 Ataques de Israel en Gaza dejan víctim, 😷 Alerta sanitaria por gripe y nueva var)"
- },
- {
-  "t": "2026-12-12T17:16:31+00:00",
-  "tipo": "programado",
-  "texto": "«La Audiencia Nacional suspende extinguir la Fundación Franco ⚖️ #Shorts» subido y programado para el 12/12/2026 a las 18:28",
-  "ruta": "shorts/1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra",
-  "cuando": "2026-12-12T18:28:29.192136+01:00",
-  "url": "https://youtu.be/4qOE-WCnzqI"
- },
- {
-  "t": "2026-12-12T17:16:33+00:00",
-  "tipo": "programado",
-  "texto": "«China regulará el apego a los robots humanoides 🤖 #Shorts» subido y programado para el 12/12/2026 a las 18:28",
-  "ruta": "shorts/1212-13-china-prepara-ley-frenar-apego-robots-humanoides",
-  "cuando": "2026-12-12T18:28:29.192136+01:00",
-  "url": "https://youtu.be/94jqZR7m1Ks"
- },
- {
-  "t": "2026-12-12T17:16:36+00:00",
-  "tipo": "programado",
-  "texto": "«Devastadora explosión en Serbia y crisis política en Bélgica 🚨» subido y programado para el 12/12/2026 a las 18:41",
-  "ruta": "largos/1212-17-largo-noticias-12-diciembre-2026",
-  "cuando": "2026-12-12T18:41:00+01:00",
-  "url": "https://youtu.be/1f9YHbPimKY"
- },
- {
-  "t": "2026-12-12T17:16:38+00:00",
-  "tipo": "programado",
-  "texto": "«Trump anuncia dos treguas entre Rusia y Ucrania en Navidad 🕊️» subido y programado para el 12/12/2026 a las 19:01",
-  "ruta": "largos/1212-18-largo-trump-anuncia-dos-treguas-rusia-ucrania",
-  "cuando": "2026-12-12T19:01:00+01:00",
-  "url": "https://youtu.be/pKRF8fDbmNI"
- },
- {
-  "t": "2026-12-12T17:16:40+00:00",
-  "tipo": "programado",
-  "texto": "«🕊️ Tregua navideña entre Rusia y Ucrania #Shorts» subido y programado para el 12/12/2026 a las 18:31",
-  "ruta": "shorts/1212-17-tregua-navidena-rusia-ucrania-trump",
-  "cuando": "2026-12-12T18:31:00+01:00",
-  "url": "https://youtu.be/R7pLiOHmWRs"
- },
- {
-  "t": "2026-12-12T17:16:41+00:00",
-  "tipo": "programado",
-  "texto": "«🔍 Qué implica la tregua en Ucrania #Shorts» subido y programado para el 12/12/2026 a las 18:51",
-  "ruta": "shorts/1212-17-contexto-tregua-ucrania-bruselas",
-  "cuando": "2026-12-12T18:51:00+01:00",
-  "url": "https://youtu.be/GTChVGukNsk"
- },
- {
-  "t": "2026-12-12T17:16:43+00:00",
-  "tipo": "programado",
-  "texto": "«🏛️ Cae el Gobierno de Bélgica #Shorts» subido y programado para el 12/12/2026 a las 19:11",
-  "ruta": "shorts/1212-17-dimision-primer-ministro-belgica-de-wever",
-  "cuando": "2026-12-12T19:11:00+01:00",
-  "url": "https://youtu.be/9HhpYZk5ptY"
- },
- {
-  "t": "2026-12-12T17:16:47+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1212-13-largo-tragedia-en-serbia-y-regreso-de-puigdemont",
-  "url": "https://youtu.be/E0IvPpFLFP8"
- },
- {
-  "t": "2026-12-12T17:16:47+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1212-13-mas-de-mil-heridos-explosion-serbia",
-  "url": "https://youtu.be/n9oRmz3UMEE"
- },
- {
-  "t": "2026-12-12T17:16:47+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
-  "url": "https://youtu.be/CSzrjl9MbLs"
- },
- {
-  "t": "2026-12-12T17:16:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra"
- },
- {
   "t": "2026-12-12T17:16:50+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3559,5 +3363,59 @@
   "tipo": "borrado",
   "texto": "MP4 de «1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u"
+ },
+ {
+  "t": "2026-12-18T00:24:27+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Zelenski ofrece dimitir si Putin pone fi, La UDEF entra en la sede de Vox por el c, Israel ordena evacuar puestos de colonos, Anthropic avisa: la singularidad de la I)"
+ },
+ {
+  "t": "2026-12-18T00:24:31+00:00",
+  "tipo": "programado",
+  "texto": "«Multa récord a TikTok y crisis en Reino Unido 🌍» subido y programado para el 18/12/2026 a las 01:36",
+  "ruta": "largos/1217-17-largo-el-mundo-en-4-horas-17-dic-2026",
+  "cuando": "2026-12-18T01:36:28.041149+01:00",
+  "url": "https://youtu.be/dkaOZT0ceFo"
+ },
+ {
+  "t": "2026-12-18T00:24:35+00:00",
+  "tipo": "programado",
+  "texto": "«Bruselas multa con 1.910 millones a TikTok por su diseño 📱» subido y programado para el 18/12/2026 a las 01:36",
+  "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo",
+  "cuando": "2026-12-18T01:36:28.041149+01:00",
+  "url": "https://youtu.be/uE9WJZ2fEnk"
+ },
+ {
+  "t": "2026-12-18T00:24:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1217-17-largo-el-mundo-en-4-horas-17-dic-2026"
+ },
+ {
+  "t": "2026-12-18T00:24:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo"
+ },
+ {
+  "t": "2026-12-18T00:24:49+00:00",
+  "tipo": "alerta",
+  "texto": "«EE.UU. prohíbe coches chinos hasta 2042 🚗» está despegando: +127 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
+  "url": "https://youtu.be/8ae_F8bnwkI"
+ },
+ {
+  "t": "2026-12-18T00:24:49+00:00",
+  "tipo": "alerta",
+  "texto": "«Bruselas multa a TikTok con casi 2.000 millones de euros 📱» está despegando: +21 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo",
+  "url": "https://youtu.be/I8cQVkHC3NY"
+ },
+ {
+  "t": "2026-12-18T00:24:49+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

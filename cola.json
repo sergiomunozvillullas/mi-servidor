@@ -2250,6 +2250,36 @@
    "fecha": "2026-12-17",
    "hora": "22:42",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026",
+   "fecha": "2026-12-18",
+   "hora": "01:49",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-01-zelenski-ofrece-dimitir-si-rusia-frena-la-guerra",
+   "fecha": "2026-12-18",
+   "hora": "01:39",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
+   "fecha": "2026-12-18",
+   "hora": "01:59",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania",
+   "fecha": "2026-12-18",
+   "hora": "02:19",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027",
+   "fecha": "2026-12-18",
+   "hora": "02:39",
+   "ahora": true
   }
  ]
 }

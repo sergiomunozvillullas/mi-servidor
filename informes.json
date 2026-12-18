@@ -787,5 +787,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-18",
+  "hora": "01:24",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Trump veta los archivos de Epstein 🚨» (70 vistas/h).",
+  "funciona": [
+   "«Trump veta los archivos de Epstein 🚨»: 70 vistas/h",
+   "«EE.UU. prohíbe coches chinos hasta 2042 🚗»: 34 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué dice realmente tu himno nacional? 😂🌎» (1.6 M)",
+   "«¿Quién es el Krampus, el «hermano malvado» de Santa Claus? F» (1.1 M)"
+  ],
+  "mejorar": [
+   "«Ataque a la TV pública en Alemania 📺» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

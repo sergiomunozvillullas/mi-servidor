@@ -796,5 +796,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-214-asiana-airlines",
   "titulo": "La tragedia del vuelo 214 de Asiana Airlines ✈️"
+ },
+ {
+  "t": "2026-12-18T14:29+00:00",
+  "tema": "Vuelo 603 de Aeroperú",
+  "formato": "vertical",
+  "slug": "cn-vuelo-603-aeroperu",
+  "titulo": "La cinta que derribó un Boeing 757 ✈️"
+ },
+ {
+  "t": "2026-12-18T14:33+00:00",
+  "tema": "Boeing 767",
+  "formato": "vertical",
+  "slug": "cn-boeing-767-revolucion-oceanos",
+  "titulo": "El bimotor que conquistó los océanos ✈️"
+ },
+ {
+  "t": "2026-12-18T14:45+00:00",
+  "tema": "Vuelo 8501 de Indonesia AirAsia",
+  "formato": "vertical",
+  "slug": "cn-vuelo-8501-airasia-mar-de-java",
+  "titulo": "El vuelo que cayó tras girar 104 grados ✈️"
+ },
+ {
+  "t": "2026-12-18T14:55+00:00",
+  "tema": "Vuelo 3407 de Colgan Air",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-3407-colgan-air",
+  "titulo": "La caída del vuelo 3407 de Colgan Air ❄️"
  }
 ]

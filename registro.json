@@ -3410,5 +3410,107 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-261-alaska-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-261-alaska-airlines"
+ },
+ {
+  "t": "2026-12-18T14:55:44+00:00",
+  "tipo": "programado",
+  "texto": "«La cinta que derribó un Boeing 757 ✈️ #Shorts» subido y programado para el 18/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-603-aeroperu",
+  "cuando": "2026-12-18T19:30:00+01:00",
+  "url": "https://youtu.be/bDKCfn68i5w"
+ },
+ {
+  "t": "2026-12-18T14:55:47+00:00",
+  "tipo": "programado",
+  "texto": "«El bimotor que conquistó los océanos ✈️ #Shorts» subido y programado para el 18/12/2026 a las 21:00",
+  "ruta": "shorts/cn-boeing-767-revolucion-oceanos",
+  "cuando": "2026-12-18T21:00:00+01:00",
+  "url": "https://youtu.be/auDc2zbmaVA"
+ },
+ {
+  "t": "2026-12-18T14:55:50+00:00",
+  "tipo": "programado",
+  "texto": "«El vuelo que cayó tras girar 104 grados ✈️ #Shorts» subido y programado para el 18/12/2026 a las 22:30",
+  "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java",
+  "cuando": "2026-12-18T22:30:00+01:00",
+  "url": "https://youtu.be/OiLNcFgoTb8"
+ },
+ {
+  "t": "2026-12-18T14:55:53+00:00",
+  "tipo": "programado",
+  "texto": "«La caída del vuelo 3407 de Colgan Air ❄️» subido y programado para el 18/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-3407-colgan-air",
+  "cuando": "2026-12-18T20:30:00+01:00",
+  "url": "https://youtu.be/LnD19E4enSQ"
+ },
+ {
+  "t": "2026-12-18T14:55:54+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow",
+  "url": "https://youtu.be/dJNEtXWheIo"
+ },
+ {
+  "t": "2026-12-18T14:55:54+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-boeing-757-historia",
+  "url": "https://youtu.be/MO-NCShWuSI"
+ },
+ {
+  "t": "2026-12-18T14:55:54+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-214-asiana-airlines",
+  "url": "https://youtu.be/U2VICPEGCsI"
+ },
+ {
+  "t": "2026-12-18T14:55:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-603-aeroperu"
+ },
+ {
+  "t": "2026-12-18T14:55:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-boeing-767-revolucion-oceanos"
+ },
+ {
+  "t": "2026-12-18T14:55:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java"
+ },
+ {
+  "t": "2026-12-18T14:55:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Sin motores antes de la pista: Vuelo 38 ⚠️» está despegando: +172 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow",
+  "url": "https://youtu.be/dJNEtXWheIo"
+ },
+ {
+  "t": "2026-12-18T14:55:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-38-british-airways-impacto-heathrow» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow"
+ },
+ {
+  "t": "2026-12-18T14:55:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-boeing-757-historia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-boeing-757-historia"
+ },
+ {
+  "t": "2026-12-18T14:55:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-965-american-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-965-american-airlines"
+ },
+ {
+  "t": "2026-12-18T14:55:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-214-asiana-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-214-asiana-airlines"
  }
 ]

@@ -572,6 +572,26 @@
    "ruta": "largos/cn-vuelo-214-asiana-airlines",
    "fecha": "2026-12-18",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-603-aeroperu",
+   "fecha": "2026-12-18",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-boeing-767-revolucion-oceanos",
+   "fecha": "2026-12-18",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java",
+   "fecha": "2026-12-18",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-3407-colgan-air",
+   "fecha": "2026-12-18",
+   "hora": "20:30"
   }
  ]
 }

@@ -1100,7 +1100,8 @@
   "subido": "2026-12-17T14:44:44+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T07:44:39+00:00"
  },
  {
   "ruta": "shorts/cn-la-historia-del-boeing-727",
@@ -1111,7 +1112,8 @@
   "subido": "2026-12-17T14:44:44+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T07:44:39+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-811-united-airlines",
@@ -1122,7 +1124,8 @@
   "subido": "2026-12-17T14:44:44+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T07:44:39+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-261-alaska-airlines",
@@ -1131,6 +1134,51 @@
   "url": "https://youtu.be/hwDD-AXTqpY",
   "publicar_local": "2026-12-17T20:30:00+01:00",
   "subido": "2026-12-17T14:44:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-18T07:44:39+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow",
+  "franja": "fijo",
+  "youtube": "dJNEtXWheIo",
+  "url": "https://youtu.be/dJNEtXWheIo",
+  "publicar_local": "2026-12-18T12:30:00+01:00",
+  "subido": "2026-12-18T07:44:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-boeing-757-historia",
+  "franja": "fijo",
+  "youtube": "MO-NCShWuSI",
+  "url": "https://youtu.be/MO-NCShWuSI",
+  "publicar_local": "2026-12-18T15:00:00+01:00",
+  "subido": "2026-12-18T07:44:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-965-american-airlines",
+  "franja": "fijo",
+  "youtube": "88xa01ZNOwM",
+  "url": "https://youtu.be/88xa01ZNOwM",
+  "publicar_local": "2026-12-18T17:30:00+01:00",
+  "subido": "2026-12-18T07:44:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-214-asiana-airlines",
+  "franja": "fijo",
+  "youtube": "U2VICPEGCsI",
+  "url": "https://youtu.be/U2VICPEGCsI",
+  "publicar_local": "2026-12-18T14:00:00+01:00",
+  "subido": "2026-12-18T07:44:39+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

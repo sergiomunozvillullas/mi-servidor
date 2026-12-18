@@ -3246,5 +3246,169 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-52-avianca-tragedia-cove-neck» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-52-avianca-tragedia-cove-neck"
+ },
+ {
+  "t": "2026-12-18T07:44:42+00:00",
+  "tipo": "programado",
+  "texto": "«Sin motores antes de la pista: Vuelo 38 ⚠️ #Shorts» subido y programado para el 18/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow",
+  "cuando": "2026-12-18T12:30:00+01:00",
+  "url": "https://youtu.be/dJNEtXWheIo"
+ },
+ {
+  "t": "2026-12-18T07:44:45+00:00",
+  "tipo": "programado",
+  "texto": "«El gigante de pasillo único que cambió la aviación ✈️ #Shorts» subido y programado para el 18/12/2026 a las 15:00",
+  "ruta": "shorts/cn-boeing-757-historia",
+  "cuando": "2026-12-18T15:00:00+01:00",
+  "url": "https://youtu.be/MO-NCShWuSI"
+ },
+ {
+  "t": "2026-12-18T07:44:47+00:00",
+  "tipo": "programado",
+  "texto": "«El error que cambió la aviación ✈️ #Shorts» subido y programado para el 18/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-965-american-airlines",
+  "cuando": "2026-12-18T17:30:00+01:00",
+  "url": "https://youtu.be/88xa01ZNOwM"
+ },
+ {
+  "t": "2026-12-18T07:44:51+00:00",
+  "tipo": "programado",
+  "texto": "«La tragedia del vuelo 214 de Asiana Airlines ✈️» subido y programado para el 18/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-214-asiana-airlines",
+  "cuando": "2026-12-18T14:00:00+01:00",
+  "url": "https://youtu.be/U2VICPEGCsI"
+ },
+ {
+  "t": "2026-12-18T07:44:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-101-air-india",
+  "url": "https://youtu.be/bXW5-CiK8Us"
+ },
+ {
+  "t": "2026-12-18T07:44:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-182-air-india",
+  "url": "https://youtu.be/KIXY3C-O0l8"
+ },
+ {
+  "t": "2026-12-18T07:44:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-la-historia-del-boeing-727",
+  "url": "https://youtu.be/a3IGKTK6q4o"
+ },
+ {
+  "t": "2026-12-18T07:44:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-811-united-airlines",
+  "url": "https://youtu.be/MV1HLQehbJs"
+ },
+ {
+  "t": "2026-12-18T07:44:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-261-alaska-airlines",
+  "url": "https://youtu.be/hwDD-AXTqpY"
+ },
+ {
+  "t": "2026-12-18T07:44:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow"
+ },
+ {
+  "t": "2026-12-18T07:44:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-boeing-757-historia"
+ },
+ {
+  "t": "2026-12-18T07:44:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-965-american-airlines"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«El inicio de los aviones comerciales ✈️» está despegando: +34 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/cn-avion-comercial-historia",
+  "url": "https://youtu.be/HjgkDYEAxgo"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cómo un fallo invisible derribó el vuelo 1951?» está despegando: +246 vistas en la última hora (×20 su media)",
+  "ruta": "shorts/cn-vuelo-1951-turkish-airlines",
+  "url": "https://youtu.be/-b9CDjnU5D8"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«El reactor que cambió los vuelos para siempre ✈️» está despegando: +505 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-el-nacimiento-del-boeing-707",
+  "url": "https://youtu.be/4_bVWMxL5Sc"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del Vuelo 101 ✈️» está despegando: +275 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-101-air-india",
+  "url": "https://youtu.be/bXW5-CiK8Us"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del vuelo 182 ✈️» está despegando: +530 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-182-air-india",
+  "url": "https://youtu.be/KIXY3C-O0l8"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«El trimotor que cambió la aviación ✈️» está despegando: +532 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-la-historia-del-boeing-727",
+  "url": "https://youtu.be/a3IGKTK6q4o"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "alerta",
+  "texto": "«El desastre del Vuelo 811 en el Pacífico ✈️» está despegando: +726 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-vuelo-811-united-airlines",
+  "url": "https://youtu.be/MV1HLQehbJs"
+ },
+ {
+  "t": "2026-12-18T07:45:00+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-18T07:45:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-182-air-india» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-182-air-india"
+ },
+ {
+  "t": "2026-12-18T07:45:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-la-historia-del-boeing-727» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-la-historia-del-boeing-727"
+ },
+ {
+  "t": "2026-12-18T07:45:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-811-united-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-811-united-airlines"
+ },
+ {
+  "t": "2026-12-18T07:45:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-261-alaska-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-261-alaska-airlines"
  }
 ]

@@ -552,6 +552,26 @@
    "ruta": "largos/cn-vuelo-261-alaska-airlines",
    "fecha": "2026-12-17",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow",
+   "fecha": "2026-12-18",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-boeing-757-historia",
+   "fecha": "2026-12-18",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-965-american-airlines",
+   "fecha": "2026-12-18",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-214-asiana-airlines",
+   "fecha": "2026-12-18",
+   "hora": "14:00"
   }
  ]
 }

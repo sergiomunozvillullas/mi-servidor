@@ -2198,30 +2198,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1217-17-multa-record-tiktok",
-   "fecha": "2026-12-17",
-   "hora": "18:00",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-17-impacto-multa-tiktok",
-   "fecha": "2026-12-17",
-   "hora": "18:20",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-17-reforma-reino-unido",
-   "fecha": "2026-12-17",
-   "hora": "18:40",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1217-17-subida-tipos-bce",
-   "fecha": "2026-12-17",
-   "hora": "19:00",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1217-21-largo-mundo-en-4-horas-17-diciembre-2026",
    "fecha": "2026-12-17",
    "hora": "21:52",
@@ -2279,6 +2255,36 @@
    "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027",
    "fecha": "2026-12-18",
    "hora": "02:39",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026",
+   "fecha": "2026-12-18",
+   "hora": "06:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables",
+   "fecha": "2026-12-18",
+   "hora": "05:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips",
+   "fecha": "2026-12-18",
+   "hora": "06:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-05-libre-corredor-muerte-adn",
+   "fecha": "2026-12-18",
+   "hora": "06:30",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1218-05-alerta-sanitaria-gripe-california",
+   "fecha": "2026-12-18",
+   "hora": "06:50",
    "ahora": true
   }
  ]

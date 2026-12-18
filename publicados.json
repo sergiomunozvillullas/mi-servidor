@@ -4364,7 +4364,8 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  },
  {
   "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
@@ -4375,7 +4376,8 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  },
  {
   "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania",
@@ -4386,7 +4388,8 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  },
  {
   "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027",
@@ -4397,7 +4400,8 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  },
  {
   "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026",
@@ -4408,7 +4412,8 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  },
  {
   "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables",
@@ -4419,7 +4424,8 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  },
  {
   "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips",
@@ -4430,6 +4436,7 @@
   "subido": "2026-12-18T08:41:05+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-18T12:30:31+00:00"
  }
 ]

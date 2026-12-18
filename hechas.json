@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-10T04:20+00:00",
-  "titulo": "La Tierra supera por primera vez el límite de los dos grados 🌍",
-  "slug": "1210-05-la-tierra-supera-por-primera-vez-los-dos-grados-en-n"
- },
- {
-  "t": "2026-12-10T04:28+00:00",
-  "titulo": "La Cámara de EE. UU. aprueba vetar la compra de acciones a políticos 🏛️",
-  "slug": "1210-05-ee-uu-vota-vetar-la-compra-de-acciones-a-los-politic"
- },
- {
-  "t": "2026-12-10T04:38+00:00",
-  "titulo": "Zelenski alerta de una amenaza rusa sobre suelo de EE. UU. ⚠️",
-  "slug": "1210-05-zelenski-alerta-de-amenaza-rusa-sobre-suelo-de-ee-uu"
- },
- {
-  "t": "2026-12-10T04:48+00:00",
-  "titulo": "Nvidia rebaja el sueldo de su jefe a un dólar tras un escándalo 📉",
-  "slug": "1210-05-nvidia-rebaja-el-sueldo-de-su-consejero-delegado-a-u"
- },
- {
-  "t": "2026-12-10T04:58+00:00",
-  "titulo": "Ataques en Colombia y Riad, bloqueo en EE. UU. y récord de calor 🌍",
-  "slug": "1210-05-largo-mundo-en-4-horas-10-diciembre-2026"
- },
- {
   "t": "2026-12-10T08:16+00:00",
   "titulo": "El Parlamento de Israel vota el relevo de Netanyahu 🇮🇱",
   "slug": "1210-09-israel-parlamento-vota-gobierno-eisenkot-netanyahu"
@@ -998,5 +973,30 @@
   "t": "2026-12-18T08:41+00:00",
   "titulo": "Tragedia en India: 42 muertos tras explosión en mina de carbón ⚠️",
   "slug": "1218-09-largo-mortal-explosion-mina-carbon-india"
+ },
+ {
+  "t": "2026-12-18T12:15+00:00",
+  "titulo": "Alemania abre la vía a ilegalizar la ultraderecha de AfD 🇩🇪",
+  "slug": "1218-13-alemania-estudia-ilegalizar-partido-afd"
+ },
+ {
+  "t": "2026-12-18T12:17+00:00",
+  "titulo": "Japón prepara un gasto de defensa récord ante China 🇯🇵",
+  "slug": "1218-13-japon-acelera-rearme-militar-record"
+ },
+ {
+  "t": "2026-12-18T12:20+00:00",
+  "titulo": "Puigdemont renuncia a su escaño en el Parlament 🇪🇸",
+  "slug": "1218-13-puigdemont-renuncia-escano-parlament"
+ },
+ {
+  "t": "2026-12-18T12:22+00:00",
+  "titulo": "Las hipotecas se desploman un 20% en España 📉",
+  "slug": "1218-13-hipotecas-caen-veinte-por-ciento-octubre"
+ },
+ {
+  "t": "2026-12-18T12:30+00:00",
+  "titulo": "Alemania evalúa ilegalizar a AfD y nuevo ataque en Crimea 🔴",
+  "slug": "1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026"
  }
 ]

@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Por qué los PERROS dan vuel",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu perro da *vueltas* antes de dormir?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4130/4130-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es un *instinto* heredado de sus antepasados salvajes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así aplastaban la *hierba alta* para hacerse una cama.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y de paso comprobaban que no hubiera *bichos* ni peligros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hoy ya no hace falta… pero el *instinto* sigue ahí.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32312/32312-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Y el tuyo cuántas vueltas da? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14952/14952-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

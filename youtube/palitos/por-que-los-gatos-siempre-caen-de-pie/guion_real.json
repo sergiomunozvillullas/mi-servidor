@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Por qué los GATOS siempre c",
+ "escenas": [
+  {
+   "texto": "¿Por qué los *gatos* caen siempre de pie?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33152/33152-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Su oído interno detecta *cuál es arriba* en una fracción de segundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Giran primero la *cabeza*, luego el cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49058/49058-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y su *columna* tan flexible los deja rotar en el aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ojo: no es magia. Desde muy *alto* también se lesionan.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9949/9949-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Has visto a tu gato hacerlo? *Cuéntalo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45406/45406-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

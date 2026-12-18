@@ -1,0 +1,19 @@
+{
+ "carpeta": "animales",
+ "tema": "por que los gatos ronronean",
+ "gancho": "¿Por qué tu gato RONRONEA?",
+ "titulo": "¿Por qué los GATOS ronronean? 🐈",
+ "descripcion": "Los gatos ronronean con vibraciones de 25 a 150 Hz, y no solo de felicidad: también lo hacen al estar asustados, heridos o con dolor, como forma de calmarse. Imágenes reales de Mixkit; voz y guion creados con IA.",
+ "fuentes": [
+  "National Geographic – Why do cats purr? https://www.nationalgeographic.com/animals/article/why-do-cats-purr",
+  "Cornell Feline Health Center – Purring"
+ ],
+ "notas_verificacion": "Frecuencia 25-150 Hz documentada; la idea de que ayuda a sanar huesos es una hipótesis (por eso «se cree»).",
+ "miniatura": "¿POR QUÉ *RONRONEAN*?",
+ "hashtags": [
+  "#curiosidades",
+  "#mascotas",
+  "#datos"
+ ],
+ "prueba": "MÍO: «¿Por qué…?» perro/gato cotidiano realista, gancho 1 s"
+}

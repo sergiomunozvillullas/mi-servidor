@@ -1,0 +1,349 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "escenas": [
+  {
+   "texto": "¿Verdad o mentira? Los perros solo ven en blanco y negro.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "habitacion",
+   "titular": [
+    "¿VERDAD O",
+    "MENTIRA?"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "pensar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      2.5,
+      0
+     ],
+     "etiqueta": "🐶",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "¡Mentira! Ven azul y amarillo. Lo que no distinguen es el rojo y el verde.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "habitacion",
+   "titular": [
+    "¡MENTIRA!"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "senalar_arriba",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "sorpresa"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      -0.3,
+      2.6,
+      0
+     ],
+     "etiqueta": "🔵",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.3,
+      2.6,
+      0
+     ],
+     "etiqueta": "🟡",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Por eso su pelota roja sobre la hierba se les pierde: la ven casi del mismo color.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "habitacion",
+   "titular": [
+    "POR ESO",
+    "PIERDEN LA ROJA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "celebrar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      2.5,
+      0
+     ],
+     "etiqueta": "🎾",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Mejor cómprale una pelota azul. ¿Lo sabías? Cuéntamelo en los comentarios.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "habitacion",
+   "titular": [
+    "PELOTA",
+    "AZUL"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.2
+     ],
+     "rot": [
+      0,
+      15,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "confiado"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.2
+     ],
+     "rot": [
+      0,
+      -15,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "celebrar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "etiqueta": "🎾",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  }
+ ]
+}

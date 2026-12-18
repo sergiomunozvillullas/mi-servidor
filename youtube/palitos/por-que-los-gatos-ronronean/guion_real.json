@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Por qué los GATOS ronronean",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu gato *ronronea*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Vibra entre *veinticinco y ciento cincuenta* veces por segundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Sí, lo hace cuando está *feliz*…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45408/45408-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "…pero también cuando tiene *miedo* o le duele algo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es su forma de *calmarse*. Hasta se cree que ayuda a sanar los huesos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tu gato ronronea mucho? Cuéntamelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45406/45406-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

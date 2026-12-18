@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Quién es KRAMPUS",
+ "escenas": [
+  {
+   "texto": "¿Quién es *Krampus*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33872/33872-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un demonio del *folclore alpino*, con cuernos y cadenas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33865/33865-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Según la leyenda, acompaña a *San Nicolás* el cinco de diciembre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8451/8451-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Santa premia a los niños *buenos*… y Krampus castiga a los *malos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33867/33867-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hoy, en Austria y Baviera, hay *desfiles* disfrazados en su noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2607/2607-1080.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Habías oído hablar de él? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27439/27439-720.mp4",
+    "desde": 0.5,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ],
+ "tono": "neon"
+}

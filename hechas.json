@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-11T16:17+00:00",
-  "titulo": "Coche bomba en Kyiv mata a un general ucraniano 💥",
-  "slug": "1211-17-coche-bomba-kyiv-muere-general-ucraniano"
- },
- {
-  "t": "2026-12-11T16:23+00:00",
-  "titulo": "Las claves del letal coche bomba en Kyiv 🔍",
-  "slug": "1211-17-claves-coche-bomba-kyiv-seguridad"
- },
- {
-  "t": "2026-12-11T16:27+00:00",
-  "titulo": "Lecornu salva su Gobierno con el apoyo de Le Pen 🇫🇷",
-  "slug": "1211-17-lecornu-supera-mociones-censura-francia"
- },
- {
-  "t": "2026-12-11T16:32+00:00",
-  "titulo": "Filtran pasaportes de magnates y líderes mundiales 💻",
-  "slug": "1211-17-hackeo-masivo-pasaportes-lideres-mundiales"
- },
- {
-  "t": "2026-12-11T16:37+00:00",
-  "titulo": "Las bolsas caen por dudas sobre la IA y tipos 📉",
-  "slug": "1211-17-caida-bolsas-mundiales-temores-ia-fed"
- },
- {
   "t": "2026-12-11T16:53+00:00",
   "titulo": "Atentado mortal en Kiev y relevo histórico en Israel 🌍",
   "slug": "1211-17-largo-resumen-noticias-mundo-11-diciembre-2026"
@@ -998,5 +973,30 @@
   "t": "2026-12-19T00:30+00:00",
   "titulo": "Mangione condenado, cumbre Trump-Kim y alarma en la OTAN 🌍",
   "slug": "1219-01-largo-noticias-mundo-19-diciembre-2026"
+ },
+ {
+  "t": "2026-12-19T08:13+00:00",
+  "titulo": "Ola de ciberataques expone los datos de millones en España 💻",
+  "slug": "1219-09-ciberataques-masivos-datos-espana"
+ },
+ {
+  "t": "2026-12-19T08:15+00:00",
+  "titulo": "Francia aprueba sus presupuestos de 2027 tras cuatro mociones 🇫🇷",
+  "slug": "1219-09-francia-presupuestos-2027-lecornu"
+ },
+ {
+  "t": "2026-12-19T08:17+00:00",
+  "titulo": "Rusia extiende más de cien sabotajes en territorio europeo ⚠️",
+  "slug": "1219-09-rusia-guerra-hibrida-sabotajes-europa"
+ },
+ {
+  "t": "2026-12-19T08:19+00:00",
+  "titulo": "La Fiscalía Europea pide investigar a un diputado de Vox ⚖️",
+  "slug": "1219-09-fiscalia-europea-investigacion-vox-fondos"
+ },
+ {
+  "t": "2026-12-19T08:28+00:00",
+  "titulo": "Tensión militar en Cuba y alerta por ciberataques masivos en España",
+  "slug": "1219-09-largo-eeuu-cuba-ciberataques-psoe-vox"
  }
 ]

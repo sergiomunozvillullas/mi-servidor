@@ -1196,7 +1196,8 @@
   "subido": "2026-12-18T14:55:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T07:38:01+00:00"
  },
  {
   "ruta": "shorts/cn-boeing-767-revolucion-oceanos",
@@ -1207,7 +1208,8 @@
   "subido": "2026-12-18T14:55:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T07:38:01+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java",
@@ -1218,7 +1220,8 @@
   "subido": "2026-12-18T14:55:41+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T07:38:01+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-3407-colgan-air",
@@ -1227,6 +1230,29 @@
   "url": "https://youtu.be/LnD19E4enSQ",
   "publicar_local": "2026-12-18T20:30:00+01:00",
   "subido": "2026-12-18T14:55:41+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-19T07:38:01+00:00"
+ },
+ {
+  "ruta": "shorts/cn-tragedia-valujet-592",
+  "franja": "fijo",
+  "youtube": "oUgkLcDVwjs",
+  "url": "https://youtu.be/oUgkLcDVwjs",
+  "publicar_local": "2026-12-19T12:30:00+01:00",
+  "subido": "2026-12-19T07:38:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-boeing-777-historia",
+  "franja": "fijo",
+  "youtube": "71oTeXhFi-Q",
+  "url": "https://youtu.be/71oTeXhFi-Q",
+  "publicar_local": "2026-12-19T15:00:00+01:00",
+  "subido": "2026-12-19T07:38:01+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

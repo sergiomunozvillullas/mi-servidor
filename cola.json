@@ -592,6 +592,26 @@
    "ruta": "largos/cn-vuelo-3407-colgan-air",
    "fecha": "2026-12-18",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-tragedia-valujet-592",
+   "fecha": "2026-12-19",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-boeing-777-historia",
+   "fecha": "2026-12-19",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-iran-air-655-derribo",
+   "fecha": "2026-12-19",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-800-twa",
+   "fecha": "2026-12-19",
+   "hora": "14:00"
   }
  ]
 }

@@ -3512,5 +3512,175 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-214-asiana-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-214-asiana-airlines"
+ },
+ {
+  "t": "2026-12-19T07:38:03+00:00",
+  "tipo": "programado",
+  "texto": "«La trampa mortal en los Everglades 🔥 #Shorts» subido y programado para el 19/12/2026 a las 12:30",
+  "ruta": "shorts/cn-tragedia-valujet-592",
+  "cuando": "2026-12-19T12:30:00+01:00",
+  "url": "https://youtu.be/oUgkLcDVwjs"
+ },
+ {
+  "t": "2026-12-19T07:38:05+00:00",
+  "tipo": "programado",
+  "texto": "«El gigante bimotor que revolucionó la aviación ✈️ #Shorts» subido y programado para el 19/12/2026 a las 15:00",
+  "ruta": "shorts/cn-boeing-777-historia",
+  "cuando": "2026-12-19T15:00:00+01:00",
+  "url": "https://youtu.be/71oTeXhFi-Q"
+ },
+ {
+  "t": "2026-12-19T07:38:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-965-american-airlines",
+  "url": "https://youtu.be/88xa01ZNOwM"
+ },
+ {
+  "t": "2026-12-19T07:38:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-603-aeroperu",
+  "url": "https://youtu.be/bDKCfn68i5w"
+ },
+ {
+  "t": "2026-12-19T07:38:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-boeing-767-revolucion-oceanos",
+  "url": "https://youtu.be/auDc2zbmaVA"
+ },
+ {
+  "t": "2026-12-19T07:38:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java",
+  "url": "https://youtu.be/OiLNcFgoTb8"
+ },
+ {
+  "t": "2026-12-19T07:38:07+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-3407-colgan-air",
+  "url": "https://youtu.be/LnD19E4enSQ"
+ },
+ {
+  "t": "2026-12-19T07:38:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-tragedia-valujet-592"
+ },
+ {
+  "t": "2026-12-19T07:38:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-boeing-777-historia"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El reactor que cambió los vuelos para siempre ✈️» está despegando: +240 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-el-nacimiento-del-boeing-707",
+  "url": "https://youtu.be/4_bVWMxL5Sc"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del Vuelo 101 ✈️» está despegando: +47 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-vuelo-101-air-india",
+  "url": "https://youtu.be/bXW5-CiK8Us"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del vuelo 182 ✈️» está despegando: +86 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/cn-vuelo-182-air-india",
+  "url": "https://youtu.be/KIXY3C-O0l8"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El trimotor que cambió la aviación ✈️» está despegando: +72 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-la-historia-del-boeing-727",
+  "url": "https://youtu.be/a3IGKTK6q4o"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El desastre del Vuelo 811 en el Pacífico ✈️» está despegando: +81 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-811-united-airlines",
+  "url": "https://youtu.be/MV1HLQehbJs"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Sin motores antes de la pista: Vuelo 38 ⚠️» está despegando: +682 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/cn-vuelo-38-british-airways-impacto-heathrow",
+  "url": "https://youtu.be/dJNEtXWheIo"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante de pasillo único que cambió la aviación ✈️» está despegando: +726 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-boeing-757-historia",
+  "url": "https://youtu.be/MO-NCShWuSI"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El error que cambió la aviación ✈️» está despegando: +194 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-965-american-airlines",
+  "url": "https://youtu.be/88xa01ZNOwM"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«La cinta que derribó un Boeing 757 ✈️» está despegando: +366 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-603-aeroperu",
+  "url": "https://youtu.be/bDKCfn68i5w"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El bimotor que conquistó los océanos ✈️» está despegando: +147 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-boeing-767-revolucion-oceanos",
+  "url": "https://youtu.be/auDc2zbmaVA"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "alerta",
+  "texto": "«El vuelo que cayó tras girar 104 grados ✈️» está despegando: +409 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java",
+  "url": "https://youtu.be/OiLNcFgoTb8"
+ },
+ {
+  "t": "2026-12-19T07:38:16+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-19T07:38:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-603-aeroperu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-603-aeroperu"
+ },
+ {
+  "t": "2026-12-19T07:38:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-boeing-767-revolucion-oceanos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-boeing-767-revolucion-oceanos"
+ },
+ {
+  "t": "2026-12-19T07:38:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-8501-airasia-mar-de-java» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-8501-airasia-mar-de-java"
+ },
+ {
+  "t": "2026-12-19T07:38:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-3407-colgan-air» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-3407-colgan-air"
  }
 ]

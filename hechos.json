@@ -824,5 +824,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-3407-colgan-air",
   "titulo": "La caída del vuelo 3407 de Colgan Air ❄️"
+ },
+ {
+  "t": "2026-12-19T07:24+00:00",
+  "tema": "Vuelo 592 de ValuJet",
+  "formato": "vertical",
+  "slug": "cn-tragedia-valujet-592",
+  "titulo": "La trampa mortal en los Everglades 🔥"
+ },
+ {
+  "t": "2026-12-19T07:26+00:00",
+  "tema": "Boeing 777",
+  "formato": "vertical",
+  "slug": "cn-boeing-777-historia",
+  "titulo": "El gigante bimotor que revolucionó la aviación ✈️"
+ },
+ {
+  "t": "2026-12-19T07:31+00:00",
+  "tema": "Vuelo 655 de Iran Air",
+  "formato": "vertical",
+  "slug": "cn-iran-air-655-derribo",
+  "titulo": "El vuelo civil derribado por un crucero de guerra 🚀"
+ },
+ {
+  "t": "2026-12-19T07:38+00:00",
+  "tema": "Vuelo 800 de TWA",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-800-twa",
+  "titulo": "La misteriosa tragedia del vuelo 800 de TWA ✈️"
  }
 ]

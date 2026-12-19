@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-14T01:59:15+00:00",
-  "de": "jefe",
-  "para": "analista",
-  "texto": "Arranco la noche: Analista creado"
- },
- {
   "t": "2026-12-14T02:00:12+00:00",
   "de": "analista",
   "para": "guionista",
@@ -244,5 +238,11 @@
   "de": "noticias",
   "para": "dueño",
   "texto": "4 Shorts + 1 largos: Tensión en Gaza: Israel avisa de un de · Choque histórico en Reino Unido por la · El papa León XIV recibe a Juan Carlos  · Llegan casi 300 migrantes a El Hierro "
+ },
+ {
+  "t": "2026-12-19T20:48:18+00:00",
+  "de": "noticias",
+  "para": "dueño",
+  "texto": "5 Shorts + 2 largos: EE. UU. culpa al espionaje ruso de la  · ¿Por qué la explosión en Serbia alarma · Venezuela publica una lista de mil ind · EE. UU. prepara la deportación de mile · Dimite un líder de Google alertando de"
  }
 ]

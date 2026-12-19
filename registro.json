@@ -1,13 +1,6 @@
 [
  {
   "t": "2026-12-10T14:23:27+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/los-platanos-son-radiactivos",
-  "url": "https://youtu.be/Ki2iUl10Jh4"
- },
- {
-  "t": "2026-12-10T14:23:27+00:00",
   "tipo": "alerta",
   "texto": "«En Venus un día dura más que un año 🪐» está despegando: +25 vistas en la última hora (×3 su media)",
   "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
@@ -3948,5 +3941,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/los-3-fareros-que-desaparecieron",
   "url": "https://youtu.be/nrP2va9AgZg"
+ },
+ {
+  "t": "2026-12-19T19:23:29+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami",
+  "url": "https://youtu.be/9UA-HyB7fgY"
  }
 ]

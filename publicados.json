@@ -185,5 +185,45 @@
   "estado": "private",
   "listas_ok": true,
   "borrado": "2026-12-19T00:23:45+00:00"
+ },
+ {
+  "ruta": "shorts/que-harias-el-regalo-comun-1217-parte-2",
+  "franja": "que_harias_2",
+  "youtube": "yUnShSVLKik",
+  "url": "https://youtu.be/yUnShSVLKik",
+  "publicar_local": "2026-12-21T12:30:00+01:00",
+  "subido": "2026-12-19T23:23:23+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-el-bloqueo-vecinal-1217-parte-2",
+  "franja": "que_harias_3",
+  "youtube": "v0UTvCLsIKc",
+  "url": "https://youtu.be/v0UTvCLsIKc",
+  "publicar_local": "2026-12-21T15:30:00+01:00",
+  "subido": "2026-12-19T23:23:23+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-3",
+  "franja": "que_harias",
+  "youtube": "TdfFFnsakDI",
+  "url": "https://youtu.be/TdfFFnsakDI",
+  "publicar_local": "2026-12-21T19:30:00+01:00",
+  "subido": "2026-12-19T23:23:23+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-2",
+  "franja": "que_harias_4",
+  "youtube": "61XtdYPS6GA",
+  "url": "https://youtu.be/61XtdYPS6GA",
+  "publicar_local": "2026-12-21T21:30:00+01:00",
+  "subido": "2026-12-19T23:23:23+00:00",
+  "estado": "private",
+  "listas_ok": true
  }
 ]

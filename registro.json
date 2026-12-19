@@ -515,5 +515,61 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/que-harias-prestamo-parte-3",
   "url": "https://youtu.be/vR3YWEf_1WM"
+ },
+ {
+  "t": "2026-12-19T23:23:26+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Regalo caro de grupo · Parte 2/3 🤔 #Shorts» subido y programado para el 21/12/2026 a las 12:30",
+  "ruta": "shorts/que-harias-el-regalo-comun-1217-parte-2",
+  "cuando": "2026-12-21T12:30:00+01:00",
+  "url": "https://youtu.be/yUnShSVLKik"
+ },
+ {
+  "t": "2026-12-19T23:23:28+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? La furgoneta bloquea el garaje · Parte 2/3 🤔 #Shorts» subido y programado para el 21/12/2026 a las 15:30",
+  "ruta": "shorts/que-harias-el-bloqueo-vecinal-1217-parte-2",
+  "cuando": "2026-12-21T15:30:00+01:00",
+  "url": "https://youtu.be/v0UTvCLsIKc"
+ },
+ {
+  "t": "2026-12-19T23:23:31+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un gato entra en casa · Parte 3/3 🤔 #Shorts» subido y programado para el 21/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-3",
+  "cuando": "2026-12-21T19:30:00+01:00",
+  "url": "https://youtu.be/TdfFFnsakDI"
+ },
+ {
+  "t": "2026-12-19T23:23:32+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? ¿Le cedes tu turno festivo a un compañero? · Parte 2/3 🤔 #Shorts» subido y programado para el 21/12/2026 a las 21:30",
+  "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-2",
+  "cuando": "2026-12-21T21:30:00+01:00",
+  "url": "https://youtu.be/61XtdYPS6GA"
+ },
+ {
+  "t": "2026-12-19T23:23:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-el-regalo-comun-1217-parte-2"
+ },
+ {
+  "t": "2026-12-19T23:23:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-el-bloqueo-vecinal-1217-parte-2"
+ },
+ {
+  "t": "2026-12-19T23:23:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-3"
+ },
+ {
+  "t": "2026-12-19T23:23:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-2"
  }
 ]

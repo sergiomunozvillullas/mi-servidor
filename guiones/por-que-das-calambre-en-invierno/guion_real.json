@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Estatica",
+ "escenas": [
+  {
+   "texto": "¿Por qué das *calambre* al tocar la puerta en invierno?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4414/4414-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Frotas ropa y suelas. Se acumulan *cargas eléctricas* en ti.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/682/682-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En invierno el aire está *más seco*. Las cargas *no se escapan*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4414/4414-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Al tocar metal, *saltan de golpe*. Esa es la chispa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/683/683-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Truco: toca el metal con *una llave*. Notas menos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/681/681-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

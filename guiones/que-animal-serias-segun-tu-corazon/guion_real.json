@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Corazón",
+ "escenas": [
+  {
+   "texto": "Tu corazón late unas *70 veces* por minuto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46365/46365-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un elefante, solo *30*. Lento, enorme y tranquilo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3668/3668-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Y un colibrí? Hasta *1.200* latidos por minuto en pleno vuelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7628/7628-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si eres de los que se aceleran por todo…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7298/7298-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "…tu corazón es más de *colibrí*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué animal eres tú? Cuéntalo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3662/3662-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

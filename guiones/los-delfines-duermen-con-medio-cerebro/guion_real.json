@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Delfines",
+ "escenas": [
+  {
+   "texto": "Los delfines *nunca* duermen del todo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4133/4133-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si se durmieran enteros, *no podrían respirar*: lo hacen por voluntad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11058/11058-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así que duermen con *medio cerebro*, y el otro vigila.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11032/11032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Mientras, mantienen *un ojo abierto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11058/11058-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se llama sueño *unihemisférico*. ¿Y tú, cuántas horas duermes?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10986/10986-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

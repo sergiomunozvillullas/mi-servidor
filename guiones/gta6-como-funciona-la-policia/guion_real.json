@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales de Mixkit (licencia gratuita): no son del juego ni de Rockstar Games.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Policía",
+ "escenas": [
+  {
+   "texto": "¿Sigue la policía de *GTA* igual que siempre?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Según medios, cometer un delito *ya no da estrellas* automáticamente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47491/47491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hay también un sistema de *Heat* que recuerda lo que haces.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17376/17376-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y a diferencia de las estrellas, *no se reinicia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49329/49329-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te gusta el cambio? Dímelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46005/46005-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

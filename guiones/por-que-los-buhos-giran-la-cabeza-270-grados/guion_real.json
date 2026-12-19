@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Búhos",
+ "escenas": [
+  {
+   "texto": "¿Cómo gira *tanto* la cabeza un búho?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11171/11171-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hasta unos *270 grados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16155/16155-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Porque *no puede mover los ojos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7323/7323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los tiene *fijos* en la cuenca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11183/11183-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así que gira *todo el cuello*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11393/11393-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Lo sabías? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11266/11266-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

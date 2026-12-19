@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Corriente de resaca",
+ "escenas": [
+  {
+   "texto": "Estás en la playa y la corriente *te arrastra* mar adentro. NUNCA hagas esto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/38939/38939-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No nades *contra* ella. Te agotarás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35094/35094-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una corriente de resaca te lleva hacia fuera, pero *no te hunde*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30925/30925-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Nada *en paralelo* a la orilla hasta salir de la corriente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7004/7004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si no puedes, flota, mantén la calma y *levanta el brazo* pidiendo ayuda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7182/7182-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Guárdalo. Este verano puede salvar a alguien.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35847/35847-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

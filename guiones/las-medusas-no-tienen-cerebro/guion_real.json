@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Medusas",
+ "escenas": [
+  {
+   "texto": "Esta criatura *no tiene cerebro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Ni corazón, ni huesos, *ni sangre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25353/25353-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Casi todo su cuerpo es *agua*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Usa una red de nervios para *sentir*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17858/17858-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y existe desde hace *500 millones* de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46105/46105-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Cómo lo hará? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26688/26688-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

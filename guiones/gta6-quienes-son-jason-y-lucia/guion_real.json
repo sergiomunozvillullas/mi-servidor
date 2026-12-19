@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales de Mixkit (licencia gratuita): no son del juego ni de Rockstar Games.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Jason y Lucía",
+ "escenas": [
+  {
+   "texto": "¿Sabes quiénes protagonizan *GTA seis*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Son *Jason Duval* y *Lucia Caminos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lucía es la *primera protagonista mujer* de la saga en la era 3D.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44555/44555-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Todo ocurre en *Vice City*, la ciudad inspirada en Miami.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Con quién te quedas? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

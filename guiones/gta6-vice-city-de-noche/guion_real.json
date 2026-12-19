@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Vice City",
+ "escenas": [
+  {
+   "texto": "Cae la noche en *Vice City*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43293/43293-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Neones, autopistas y *nadie* durmiendo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41154/41154-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Dos protagonistas, *Lucía y Jason*, y un plan para salir adelante.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero la ciudad nunca perdona.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17376/17376-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y por fin puedes recorrerla: GTA seis ya salió.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47615/47615-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Con quién te quedas, *Lucía o Jason*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

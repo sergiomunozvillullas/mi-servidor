@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Mirar al pasado",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Las estrellas que ves esta noche *no son como son ahora*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1704/1704-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La luz de *Sirio* tarda ocho años y medio en llegar a ti.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La de la *Estrella Polar*, unos cuatrocientos treinta años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4124/4124-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Miras el *pasado*, literalmente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45669/45669-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Cuál es tu estrella favorita? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10149/10149-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

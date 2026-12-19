@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Top 3 cuerpo",
+ "escenas": [
+  {"texto": "Top tres cosas *locas* que tu cuerpo hace sin pedirte permiso.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/48186/48186-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Número tres: tu estómago se *renueva* por dentro cada pocos días.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/47894/47894-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Si no lo hiciera, el propio ácido *se lo comería*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/45697/45697-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Número dos: la córnea de tu ojo *no tiene sangre*. Respira directamente del aire.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/48017/48017-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Número uno: tu corazón late unas *cien mil veces al día*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/46365/46365-720.mp4", "desde": 1, "velocidad": 0.9, "fundido": true}},
+  {"texto": "Y nunca ha pedido *vacaciones*. Sigue para más.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/48186/48186-1080.mp4", "desde": 5, "velocidad": 0.7}}
+ ]
+}

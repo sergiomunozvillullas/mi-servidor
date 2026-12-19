@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Nieve",
+ "escenas": [
+  {
+   "texto": "Cada copo de nieve empieza como una *mota de polvo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10232/10232-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una partícula diminuta, flotando en una nube helada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34870/34870-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El vapor de agua se congela a su alrededor... y crece.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10070/10070-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Siempre con *seis puntas*, por cómo se enlazan las moléculas del agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10244/10244-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y cada copo viaja por un aire distinto, así que casi *ninguno es igual*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14394/14394-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La próxima vez que nieve, mira un copo de cerca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2475/2475-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Roanoke",
+ "escenas": [
+  {
+   "texto": "Mil quinientos ochenta y siete: ciento quince colonos en Roanoke.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su líder viaja a Inglaterra *y tarda tres años* en volver.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Al regresar, *no queda nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50861/50861-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   },
+   "destello": true
+  },
+  {
+   "texto": "Solo una palabra tallada en un poste: *CROATOAN*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nunca se supo adónde fueron. ¿Tú qué crees?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15453/15453-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

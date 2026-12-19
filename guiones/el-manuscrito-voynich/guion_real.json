@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Voynich",
+ "escenas": [
+  {
+   "texto": "Un libro de *600 años* que nadie puede leer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45772/45772-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llama *manuscrito Voynich*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21593/21593-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Unas *240 páginas* en una escritura que *no existe*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32167/32167-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Dibujos de plantas que no *se reconocen*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18797/18797-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El carbono lo data entre *1404 y 1438*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45772/45772-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Código, idioma o broma? *Nadie lo sabe*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21593/21593-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

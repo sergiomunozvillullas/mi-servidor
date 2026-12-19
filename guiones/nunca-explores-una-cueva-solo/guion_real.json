@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Cuevas",
+ "escenas": [
+  {
+   "texto": "Una cueva *oscura*. ¿Entras?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9921/9921-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nunca entres *solo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45321/45321-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Avisa *dónde vas* y cuándo vuelves.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9758/9758-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lleva *varias luces* de repuesto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47722/47722-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una sola linterna no *basta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46147/46147-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Entrarías? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19212/19212-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

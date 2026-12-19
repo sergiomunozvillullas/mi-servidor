@@ -1,0 +1,2924 @@
+[
+ {
+  "nicho": "historias de terror reales",
+  "videos": 50,
+  "vistas_total": 282884745,
+  "meses_con_exito": 10,
+  "pico_mes": 0.2,
+  "canales": 19,
+  "canales_grandes": 15,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "casos sin resolver",
+  "videos": 50,
+  "vistas_total": 95421061,
+  "meses_con_exito": 11,
+  "pico_mes": 0.24,
+  "canales": 23,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "misterios sin resolver",
+  "videos": 50,
+  "vistas_total": 71082161,
+  "meses_con_exito": 11,
+  "pico_mes": 0.17,
+  "canales": 25,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "creepypastas narradas",
+  "videos": 39,
+  "vistas_total": 3578196,
+  "meses_con_exito": 6,
+  "pico_mes": 0.28,
+  "canales": 24,
+  "canales_grandes": 4,
+  "demanda": true,
+  "competencia": true,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Creepypasta - Esta Prohibido Ver Dragon Ball En Mi Casa",
+    "vistas": 155192,
+    "canal": "Dante ᴸᴵᴷᴱ ᴬ ᴰᴿᴬᴳᴼᴺ",
+    "subs": 8740,
+    "url": "https://youtu.be/VtV9y1hf6c0"
+   }
+  ]
+ },
+ {
+  "nicho": "leyendas urbanas",
+  "videos": 50,
+  "vistas_total": 131234720,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 29,
+  "canales_grandes": 18,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "8 RELATOS de TERROR en PUEBLOS RURALES VOL.2 | Leyendas y apariciones de madrugada | HISTO",
+    "vistas": 699957,
+    "canal": "Historias en la Oscuridad",
+    "subs": 9980,
+    "url": "https://youtu.be/fIQLO329nkc"
+   },
+   {
+    "titulo": "México tiene las leyendas más aterradoras del Mundo ",
+    "vistas": 598606,
+    "canal": "El Roa ",
+    "subs": 2030,
+    "url": "https://youtu.be/n_PydyG0Qyc"
+   },
+   {
+    "titulo": "Un Joven Arruinado Cuidó a Sus 5 Sobrinas y Activó un Sistema que Multiplica su Dinero x10",
+    "vistas": 397749,
+    "canal": "Leyendas Urbanas",
+    "subs": 4880,
+    "url": "https://youtu.be/ObMrhZy_zu8"
+   }
+  ]
+ },
+ {
+  "nicho": "crímenes reales",
+  "videos": 50,
+  "vistas_total": 57658976,
+  "meses_con_exito": 12,
+  "pico_mes": 0.19,
+  "canales": 28,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Tenía una aventura con su suegro y le salió mal _ Crímenes reales",
+    "vistas": 867454,
+    "canal": "LA ÚLTIMA RUTA",
+    "subs": 8800,
+    "url": "https://youtu.be/ao-mh4Lsj9A"
+   }
+  ]
+ },
+ {
+  "nicho": "desapariciones misteriosas",
+  "videos": 50,
+  "vistas_total": 42964874,
+  "meses_con_exito": 12,
+  "pico_mes": 0.24,
+  "canales": 33,
+  "canales_grandes": 23,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "lugares abandonados",
+  "videos": 50,
+  "vistas_total": 422837735,
+  "meses_con_exito": 12,
+  "pico_mes": 0.2,
+  "canales": 22,
+  "canales_grandes": 21,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "historia de roma",
+  "videos": 50,
+  "vistas_total": 74180566,
+  "meses_con_exito": 12,
+  "pico_mes": 0.27,
+  "canales": 43,
+  "canales_grandes": 24,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "La copa que avergonzó a un senador",
+    "vistas": 782181,
+    "canal": "Los Misterios del mundo",
+    "subs": 610,
+    "url": "https://youtu.be/dJ5caNtrq0o"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "la capital de Italia es Roma🗣️🔥",
+    "vistas": 1940093,
+    "canal": "Martí gamer ",
+    "subs": 9000,
+    "url": "https://youtu.be/3cq3AbVAsD0"
+   },
+   {
+    "titulo": "¿Qué pensaban los romanos de la gente negra? 🏛️",
+    "vistas": 1626033,
+    "canal": "El Desván del pasado",
+    "subs": 4100,
+    "url": "https://youtu.be/r9l9XFmXbQs"
+   },
+   {
+    "titulo": "A Incrível Formação Tartaruga do Exército Romano!",
+    "vistas": 725377,
+    "canal": "Pelo Olhar Histórico da IA",
+    "subs": 3620,
+    "url": "https://youtu.be/OiVc-rxbqEA"
+   }
+  ]
+ },
+ {
+  "nicho": "historia antigua curiosidades",
+  "videos": 50,
+  "vistas_total": 82102501,
+  "meses_con_exito": 12,
+  "pico_mes": 0.49,
+  "canales": 37,
+  "canales_grandes": 13,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "El hombre que construyó un milagro y terminó pidiendo limosna#historia #curiosidades",
+    "vistas": 222077,
+    "canal": "OmegaDatos",
+    "subs": 973,
+    "url": "https://youtu.be/VsoLQwf1bRI"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Quién fue realmente Justa Grata Honoria? #Historia #Curiosidades",
+    "vistas": 876901,
+    "canal": "Pasado En La Historia",
+    "subs": 9110,
+    "url": "https://youtu.be/4POu878W7d8"
+   },
+   {
+    "titulo": "El último deseo de Alejandro Magno 👑 #alejandromagno #historia #sabiasque #curiosidades #s",
+    "vistas": 413275,
+    "canal": "Mentes Curiosas",
+    "subs": 1440,
+    "url": "https://youtu.be/6ajix2uqEow"
+   },
+   {
+    "titulo": "HISTORIA Y CURIOSIDADES DE THE SIMPSONS ANARCHY AT SPRINGFIELD (antigua historia) ",
+    "vistas": 378632,
+    "canal": "The Astro",
+    "subs": 5270,
+    "url": "https://youtu.be/ZxI27fAGsMg"
+   }
+  ]
+ },
+ {
+  "nicho": "mitología griega",
+  "videos": 50,
+  "vistas_total": 40400686,
+  "meses_con_exito": 12,
+  "pico_mes": 0.36,
+  "canales": 30,
+  "canales_grandes": 15,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "Los Que Somos Amantes de la Mitología Griega \"La Odisea\" 10/10 Anoche la Vi🤩🍿",
+    "vistas": 136975,
+    "canal": "VanneQueen333",
+    "subs": 423,
+    "url": "https://youtu.be/EDl53ydzPAo"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "La Historia COMPLETA de la Mitología Griega para Dormir (+2 Horas)",
+    "vistas": 608845,
+    "canal": "Murmullos de la Historia",
+    "subs": 5480,
+    "url": "https://youtu.be/VwiZITSE3kE"
+   },
+   {
+    "titulo": "MEDUSA - La Verdad Que No Te Contaron | De Sacerdotisa a Gorgona",
+    "vistas": 567469,
+    "canal": "Tio Cuper ",
+    "subs": 6920,
+    "url": "https://youtu.be/lwFUZbG8zMU"
+   },
+   {
+    "titulo": "La Historia COMPLETA de la Mitología Griega para Dormir 🌙",
+    "vistas": 270908,
+    "canal": "Susurros del Olimpo",
+    "subs": 6900,
+    "url": "https://youtu.be/mUZi_5Brg5o"
+   }
+  ]
+ },
+ {
+  "nicho": "mitología nórdica",
+  "videos": 50,
+  "vistas_total": 2851689,
+  "meses_con_exito": 8,
+  "pico_mes": 0.39,
+  "canales": 43,
+  "canales_grandes": 10,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "E se você fosse um viking e morresse em batalha? ⚔️ #shorts",
+    "vistas": 321790,
+    "canal": "Arquivo Mítico",
+    "subs": 397,
+    "url": "https://youtu.be/OejkkLqo3CA"
+   },
+   {
+    "titulo": "E se a mitologia nórdica fosse 100% verdadeira…",
+    "vistas": 194970,
+    "canal": "Intermundio",
+    "subs": 854,
+    "url": "https://youtu.be/jEV330fnIZQ"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "Valhalla Calls 🪓 Norse-Inspired Designs for Your Journey.",
+    "vistas": 196282,
+    "canal": "Lumenyse Shop",
+    "subs": 5330,
+    "url": "https://youtu.be/Aqf4ko4H4Ag"
+   },
+   {
+    "titulo": "Mitología nórdica. Bienvenidos al Valhalla parte 1🐺",
+    "vistas": 151639,
+    "canal": "Saray Nidavellir📚",
+    "subs": 1770,
+    "url": "https://youtu.be/IgWcng6uU1k"
+   }
+  ]
+ },
+ {
+  "nicho": "civilizaciones perdidas",
+  "videos": 50,
+  "vistas_total": 8801929,
+  "meses_con_exito": 9,
+  "pico_mes": 0.25,
+  "canales": 37,
+  "canales_grandes": 10,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿QUIÉN HABITÓ LA TIERRA ANTES DE NOSOTROS? 30 CIVILIZACIONES Y MISTERIOS",
+    "vistas": 356169,
+    "canal": "SECRETOS DEL MUNDO",
+    "subs": 5280,
+    "url": "https://youtu.be/gYEW6JXwaxw"
+   },
+   {
+    "titulo": "CIUDADES PERDIDAS | Civilizaciones Antiguas Que Parecen Irreales y Nadie Conoce | 4k",
+    "vistas": 259477,
+    "canal": "Caminos Del Mundo",
+    "subs": 7350,
+    "url": "https://youtu.be/VpofiLAre1s"
+   },
+   {
+    "titulo": "MÁS DE 3 HORAS DE LOS MAYORES MISTERIOS DE LA HISTORIA | DOCUMENTAL",
+    "vistas": 213172,
+    "canal": "SECRETOS DEL MUNDO",
+    "subs": 5280,
+    "url": "https://youtu.be/Rx21HX4-8FY"
+   }
+  ]
+ },
+ {
+  "nicho": "segunda guerra mundial curiosidades",
+  "videos": 50,
+  "vistas_total": 82064044,
+  "meses_con_exito": 12,
+  "pico_mes": 0.26,
+  "canales": 39,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "A submetralhadora de 20 dólares feita em fábricas de carros #curiosidades #segundaguerramu",
+    "vistas": 3273915,
+    "canal": "Curiosidades Atemporais",
+    "subs": 5140,
+    "url": "https://youtu.be/rul6ffR0gL8"
+   },
+   {
+    "titulo": "El sistema Alemán que dejaba países sin ferrocarriles #datohistorico #ww2 #historia #curio",
+    "vistas": 1824901,
+    "canal": "Datos ocultos",
+    "subs": 3350,
+    "url": "https://youtu.be/Sbr9xYde62I"
+   },
+   {
+    "titulo": "¿Por qué Alemania TENÍA que tomar Noruega?  #historia #sabíasque #segundaguerramundial",
+    "vistas": 884629,
+    "canal": "Guerrita",
+    "subs": 4310,
+    "url": "https://youtu.be/INEdq3L2KdU"
+   }
+  ]
+ },
+ {
+  "nicho": "batallas históricas",
+  "videos": 50,
+  "vistas_total": 20691868,
+  "meses_con_exito": 12,
+  "pico_mes": 0.29,
+  "canales": 30,
+  "canales_grandes": 10,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "La Batalla IMPOSIBLE Que Nadie Puede Explicar: La Cruzada de Montgisard | 500 Vs 26.000",
+    "vistas": 462219,
+    "canal": "Caballeros Brutales",
+    "subs": 3310,
+    "url": "https://youtu.be/2CT-3TljLbk"
+   },
+   {
+    "titulo": "La Batalla que Hizo que los Mongoles Temieran a los Vikingos (1240)",
+    "vistas": 304264,
+    "canal": "Barómetro 176",
+    "subs": 4050,
+    "url": "https://youtu.be/al3RRdjadfQ"
+   },
+   {
+    "titulo": "LA BATALLA que humilló a un rey",
+    "vistas": 260517,
+    "canal": "Historia de España Legendaria",
+    "subs": 9270,
+    "url": "https://youtu.be/bT8uHcx_rWs"
+   }
+  ]
+ },
+ {
+  "nicho": "biografías de personajes históricos",
+  "videos": 50,
+  "vistas_total": 30106936,
+  "meses_con_exito": 12,
+  "pico_mes": 0.34,
+  "canales": 42,
+  "canales_grandes": 13,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Pintó algo que la ciencia moderna aún no puede explicar — La historia de Jan van Eyck.",
+    "vistas": 1075669,
+    "canal": "Biografía de",
+    "subs": 8800,
+    "url": "https://youtu.be/EGkLBM-BSHE"
+   },
+   {
+    "titulo": "Grandes Figuras Históricas que NO Eran Buenas Personas",
+    "vistas": 577959,
+    "canal": "HistoriaAnimada",
+    "subs": 8620,
+    "url": "https://youtu.be/DMMi7aPm-60"
+   },
+   {
+    "titulo": "DE LA CALLE A LA LEYENDA: LA HISTORIA DE CANTINFLAS 🎭 | Legendarios",
+    "vistas": 568178,
+    "canal": "Legendarios: El orígen ",
+    "subs": 7100,
+    "url": "https://youtu.be/5Hhgb9jHP6Y"
+   }
+  ]
+ },
+ {
+  "nicho": "reyes de españa historia",
+  "videos": 50,
+  "vistas_total": 12968298,
+  "meses_con_exito": 10,
+  "pico_mes": 0.31,
+  "canales": 38,
+  "canales_grandes": 15,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "20 Reyes de España Cobran Vida y en Movimiento con IA | Vol. 2",
+    "vistas": 148485,
+    "canal": "Historia Renace",
+    "subs": 3310,
+    "url": "https://youtu.be/kD-G5hhyGwk"
+   },
+   {
+    "titulo": "El rostro reconstruido de Carlos II, el último Austria (1661-1700)",
+    "vistas": 110336,
+    "canal": "Así era Antes...",
+    "subs": 4030,
+    "url": "https://youtu.be/MjQ6p-waqGo"
+   }
+  ]
+ },
+ {
+  "nicho": "historia de los papas",
+  "videos": 50,
+  "vistas_total": 128285260,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 45,
+  "canales_grandes": 28,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "El papa León dio examen para ser peruano… y sacó de las notas más altas 🇵🇪 #shorts",
+    "vistas": 1169221,
+    "canal": "Villa Oyolo",
+    "subs": 2840,
+    "url": "https://youtu.be/ikQAYx6QcS0"
+   },
+   {
+    "titulo": "¿Benedicto XVI Por Que Renunció? #benedictoXVl #papafrancisco #história",
+    "vistas": 1077124,
+    "canal": "Cronologia de la historia",
+    "subs": 6460,
+    "url": "https://youtu.be/KsyBSe4SR1A"
+   },
+   {
+    "titulo": "Por qué los Andes nunca le quitaron el veneno a la papa",
+    "vistas": 824524,
+    "canal": "Comida Antigua",
+    "subs": 6330,
+    "url": "https://youtu.be/xBpe-0_x10Y"
+   }
+  ]
+ },
+ {
+  "nicho": "curiosidades del espacio",
+  "videos": 50,
+  "vistas_total": 123299860,
+  "meses_con_exito": 10,
+  "pico_mes": 0.18,
+  "canales": 27,
+  "canales_grandes": 16,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "El 18 de noviembre pasa algo que nunca había pasado 🚀 Algo humano llegará a 1 día luz",
+    "vistas": 857158,
+    "canal": "Lo Que el Universo Calla",
+    "subs": 1640,
+    "url": "https://youtu.be/Pf0cI6q7iz4"
+   },
+   {
+    "titulo": "CURIOSIDADES del UNIVERSO para DORMIR🌌",
+    "vistas": 748965,
+    "canal": "Cosmos Sin Límites",
+    "subs": 7450,
+    "url": "https://youtu.be/Pgi3oU3kx7U"
+   },
+   {
+    "titulo": "¿Qué pasaría si disparas una bala desde la Luna a la Tierra? #curiosidades #espacio #short",
+    "vistas": 553928,
+    "canal": "CienciaVerse",
+    "subs": 2460,
+    "url": "https://youtu.be/mJ7Hleh3de8"
+   }
+  ]
+ },
+ {
+  "nicho": "agujeros negros explicados",
+  "videos": 50,
+  "vistas_total": 83033864,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 31,
+  "canales_grandes": 17,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Todos Tipos de BURACOS NEGROS Explicados em 9 Minutos",
+    "vistas": 807140,
+    "canal": "Professor Antares",
+    "subs": 2740,
+    "url": "https://youtu.be/AMCRAYc34Pc"
+   },
+   {
+    "titulo": "Todos los tipos de AGUJEROS NEGROS explicados en 15 minutos",
+    "vistas": 736387,
+    "canal": "Astro Garabato",
+    "subs": 5250,
+    "url": "https://youtu.be/cm2B0v8YWOQ"
+   },
+   {
+    "titulo": "¿Qué pasa si un púlsar choca con un agujero negro?",
+    "vistas": 409808,
+    "canal": "Zyggy | Ciencia y Superhéroes",
+    "subs": 1010,
+    "url": "https://youtu.be/K0oiA4qUauU"
+   }
+  ]
+ },
+ {
+  "nicho": "planetas extraños",
+  "videos": 50,
+  "vistas_total": 25304432,
+  "meses_con_exito": 11,
+  "pico_mes": 0.23,
+  "canales": 42,
+  "canales_grandes": 18,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "No Es de Otro Planeta: Del Animal Más Raro al Que No Debería Existir Explicados",
+    "vistas": 248464,
+    "canal": "El Reino Extremo",
+    "subs": 4300,
+    "url": "https://youtu.be/YpNhn5bnLWg"
+   }
+  ]
+ },
+ {
+  "nicho": "teorías del universo",
+  "videos": 50,
+  "vistas_total": 74139416,
+  "meses_con_exito": 12,
+  "pico_mes": 0.28,
+  "canales": 34,
+  "canales_grandes": 22,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "A TEORIA DO GRANDE FILTRO #ciênciasemfim",
+    "vistas": 1111369,
+    "canal": "Canal Atlas",
+    "subs": 8420,
+    "url": "https://youtu.be/920mczNbY0E"
+   },
+   {
+    "titulo": "La Cuarta Dimensión Cambia Las Leyes De La Realidad",
+    "vistas": 822315,
+    "canal": "El Sueño de Adán",
+    "subs": 9790,
+    "url": "https://youtu.be/1cClQhflhj0"
+   },
+   {
+    "titulo": "CURIOSIDADES del UNIVERSO para DORMIR🌌",
+    "vistas": 748965,
+    "canal": "Cosmos Sin Límites",
+    "subs": 7450,
+    "url": "https://youtu.be/Pgi3oU3kx7U"
+   }
+  ]
+ },
+ {
+  "nicho": "física cuántica explicada",
+  "videos": 50,
+  "vistas_total": 36999892,
+  "meses_con_exito": 12,
+  "pico_mes": 0.25,
+  "canales": 41,
+  "canales_grandes": 21,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Lo último del CERN: Brian Cox revela descubrimientos inesperados",
+    "vistas": 1185056,
+    "canal": "SPACE ZONE",
+    "subs": 6450,
+    "url": "https://youtu.be/cAWh-y6An7E"
+   },
+   {
+    "titulo": "La Cuarta Dimensión Cambia Las Leyes De La Realidad",
+    "vistas": 822315,
+    "canal": "El Sueño de Adán",
+    "subs": 9790,
+    "url": "https://youtu.be/1cClQhflhj0"
+   },
+   {
+    "titulo": "TODO lo Confuso de la Física Cuántica, Explicado Despacio | Ciencia",
+    "vistas": 497979,
+    "canal": "mungpoo",
+    "subs": 2430,
+    "url": "https://youtu.be/k9q28lxq1fk"
+   }
+  ]
+ },
+ {
+  "nicho": "datos curiosos de animales",
+  "videos": 50,
+  "vistas_total": 397055280,
+  "meses_con_exito": 12,
+  "pico_mes": 0.25,
+  "canales": 30,
+  "canales_grandes": 22,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "animales más peligrosos del mundo",
+  "videos": 50,
+  "vistas_total": 193556893,
+  "meses_con_exito": 12,
+  "pico_mes": 0.25,
+  "canales": 34,
+  "canales_grandes": 27,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "AMAZONAS SALVAJE | La Tierra de los Depredadores Más Peligrosos | Documental Completo",
+    "vistas": 1672200,
+    "canal": "Secretos Salvaje TV - Español",
+    "subs": 5520,
+    "url": "https://youtu.be/2vFe0feEyvc"
+   },
+   {
+    "titulo": "Las 30 Selvas, Ríos y Playas Más Peligrosos del Mundo | Especial",
+    "vistas": 1343202,
+    "canal": "El Umbral Gris",
+    "subs": 7950,
+    "url": "https://youtu.be/B9zgnfMJj50"
+   },
+   {
+    "titulo": "Las 10 Selvas Más Peligrosas del Mundo",
+    "vistas": 958236,
+    "canal": "El Umbral Gris",
+    "subs": 7950,
+    "url": "https://youtu.be/d7MaLeuteQ0"
+   }
+  ]
+ },
+ {
+  "nicho": "criaturas del fondo del mar",
+  "videos": 50,
+  "vistas_total": 258448901,
+  "meses_con_exito": 12,
+  "pico_mes": 0.22,
+  "canales": 39,
+  "canales_grandes": 26,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "MISTERIOS DEL OCÉANO Que los Científicos NO Pueden Explicar | Documental 4K",
+    "vistas": 528048,
+    "canal": "Abyss Primal Español",
+    "subs": 8040,
+    "url": "https://youtu.be/M5xbCwRMPu8"
+   },
+   {
+    "titulo": "Atrapo criaturas exóticas del mar para mi acuario increíble",
+    "vistas": 231494,
+    "canal": "Nick Bingo en Español",
+    "subs": 7520,
+    "url": "https://youtu.be/4G9Y6Hnw1rY"
+   }
+  ]
+ },
+ {
+  "nicho": "dinosaurios curiosidades",
+  "videos": 50,
+  "vistas_total": 135060708,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 32,
+  "canales_grandes": 24,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Pterodáctilo en Juárez? ¿Podría un dinosaurio vivir hoy en México?",
+    "vistas": 815023,
+    "canal": "Ni Tan Así",
+    "subs": 6270,
+    "url": "https://youtu.be/kOhoZyeyU1o"
+   }
+  ]
+ },
+ {
+  "nicho": "insectos curiosidades",
+  "videos": 50,
+  "vistas_total": 94638660,
+  "meses_con_exito": 11,
+  "pico_mes": 0.33,
+  "canales": 46,
+  "canales_grandes": 29,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¡Carrera DEFINITIVA! 😱",
+    "vistas": 1731180,
+    "canal": "MrBicho",
+    "subs": 3870,
+    "url": "https://youtu.be/23N0WztA7B8"
+   },
+   {
+    "titulo": "🐝👑 Así nace una abeja reina #shorts #abejas #abejareina #naturaleza #curiosidades #animale",
+    "vistas": 1199948,
+    "canal": "Papolo Gamer ",
+    "subs": 3150,
+    "url": "https://youtu.be/5w1GN7BCjno"
+   },
+   {
+    "titulo": "Si ves esto en tu casa, NO lo pises 😱 Escolopendra gigante #shorts",
+    "vistas": 890463,
+    "canal": "CuriosiZone",
+    "subs": 7570,
+    "url": "https://youtu.be/P7kt93yK3uY"
+   }
+  ]
+ },
+ {
+  "nicho": "cuerpo humano curiosidades",
+  "videos": 50,
+  "vistas_total": 232128584,
+  "meses_con_exito": 10,
+  "pico_mes": 0.2,
+  "canales": 22,
+  "canales_grandes": 12,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "🫁 ¿Cómo respira un bebé dentro del vientre si no hay aire? La respuesta te va a sorprender",
+    "vistas": 2928302,
+    "canal": "One Dato",
+    "subs": 8350,
+    "url": "https://youtu.be/0zPI1RDr4bI"
+   },
+   {
+    "titulo": "Este dedo NO lo puedes levantar ✋🏻 #curiosidades #cuerpohumano",
+    "vistas": 1349205,
+    "canal": "¿Y Eso Por Qué?",
+    "subs": 6800,
+    "url": "https://youtu.be/UCU3cvu3My8"
+   }
+  ]
+ },
+ {
+  "nicho": "enfermedades raras",
+  "videos": 50,
+  "vistas_total": 19643128,
+  "meses_con_exito": 7,
+  "pico_mes": 0.24,
+  "canales": 46,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "psicología oscura",
+  "videos": 50,
+  "vistas_total": 39547873,
+  "meses_con_exito": 11,
+  "pico_mes": 0.25,
+  "canales": 24,
+  "canales_grandes": 6,
+  "demanda": true,
+  "competencia": true,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Psicología Oscura en 30 Segundos #shorts  #hechos #amor #respeto",
+    "vistas": 428106,
+    "canal": "Universo de Datos",
+    "subs": 2790,
+    "url": "https://youtu.be/GKR1V7vjbtE"
+   },
+   {
+    "titulo": "7 Trucos de Psicología Oscura que Maquiavelo Usaba para Destruir a sus Enemigos",
+    "vistas": 413489,
+    "canal": "Maquiavelo Psicología Oscura",
+    "subs": 6210,
+    "url": "https://youtu.be/glYWq2YVSO4"
+   }
+  ]
+ },
+ {
+  "nicho": "trucos psicológicos",
+  "videos": 50,
+  "vistas_total": 107729538,
+  "meses_con_exito": 10,
+  "pico_mes": 0.53,
+  "canales": 24,
+  "canales_grandes": 13,
+  "demanda": false,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "7 Trucos de Psicología Oscura que Maquiavelo Usaba para Destruir a sus Enemigos",
+    "vistas": 413489,
+    "canal": "Maquiavelo Psicología Oscura",
+    "subs": 6210,
+    "url": "https://youtu.be/glYWq2YVSO4"
+   }
+  ]
+ },
+ {
+  "nicho": "estoicismo",
+  "videos": 50,
+  "vistas_total": 77430599,
+  "meses_con_exito": 12,
+  "pico_mes": 0.26,
+  "canales": 31,
+  "canales_grandes": 9,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "🌟¡DEJA DE SER BUENO Y EMPIEZA A SER INTELIGENTE! 12 LECCIONES DE ESTOICISMO",
+    "vistas": 862177,
+    "canal": "ETERNO AURELIO 2.0",
+    "subs": 9420,
+    "url": "https://youtu.be/MV65FNDdFS0"
+   },
+   {
+    "titulo": "NO SUFRAS POR NADIE: El Consejo Más Poderoso Para Recuperar Tu Paz Y Dejar El Apego #estoi",
+    "vistas": 422494,
+    "canal": "La Voz del Guerrero Estoico",
+    "subs": 6660,
+    "url": "https://youtu.be/lNM_TeUKyQs"
+   }
+  ]
+ },
+ {
+  "nicho": "filosofía para la vida",
+  "videos": 50,
+  "vistas_total": 33455038,
+  "meses_con_exito": 11,
+  "pico_mes": 0.15,
+  "canales": 38,
+  "canales_grandes": 21,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Sabiduría de Sócrates8 lecciones para la vida #Sabiduría #Socrates #Filosofía",
+    "vistas": 1237435,
+    "canal": "Citas de vida",
+    "subs": 7770,
+    "url": "https://youtu.be/3AC484Hu0ns"
+   },
+   {
+    "titulo": "El Arte de Ser Feliz Sin Razón | Filosofía Taoísta",
+    "vistas": 550821,
+    "canal": "Enseñanzas del Tao",
+    "subs": 6960,
+    "url": "https://youtu.be/3xRVDQfoHpY"
+   },
+   {
+    "titulo": "La filosofía que te enseña a llevar una mejor vida.",
+    "vistas": 332095,
+    "canal": "Kenichhi",
+    "subs": 6610,
+    "url": "https://youtu.be/ZuIp7pkepJs"
+   }
+  ]
+ },
+ {
+  "nicho": "motivación para hombres",
+  "videos": 50,
+  "vistas_total": 103604179,
+  "meses_con_exito": 12,
+  "pico_mes": 0.31,
+  "canales": 35,
+  "canales_grandes": 15,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "When Pretzel Day becomes your Work Motivation #TheOffice #Mindset #WorkplaceHumor",
+    "vistas": 7847099,
+    "canal": "Wealth & Mindset ",
+    "subs": 9970,
+    "url": "https://youtu.be/PluXSl5Z7bI"
+   },
+   {
+    "titulo": "NO TE RINDAS (Esta es la motivacion que necesitas)",
+    "vistas": 1086828,
+    "canal": "Amigos en evolución",
+    "subs": 4520,
+    "url": "https://youtu.be/Wo_Q6vvcMOk"
+   },
+   {
+    "titulo": "Cómo Salir Siempre Adelante Aunque Nadie Esté a Tu Lado Daniel Habif",
+    "vistas": 731680,
+    "canal": "Mente Imparable",
+    "subs": 9860,
+    "url": "https://youtu.be/Po0gHm1WmYc"
+   }
+  ]
+ },
+ {
+  "nicho": "disciplina y hábitos",
+  "videos": 50,
+  "vistas_total": 39491585,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 49,
+  "canales_grandes": 25,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Elimina estos 6 hábitos y fortalece tu carácter. Estoicismo #shorts #reflexiones",
+    "vistas": 489187,
+    "canal": "El Camino del Sabio",
+    "subs": 5770,
+    "url": "https://youtu.be/R6zLaRuX2gA"
+   },
+   {
+    "titulo": "ELIMINA ESTOS 10 HÁBITOS O SIGUE ESTANCADO!",
+    "vistas": 305303,
+    "canal": "Gabriela Camacho | Escuela de Negocios Digitales",
+    "subs": 5670,
+    "url": "https://youtu.be/d6ExvSeeNrI"
+   },
+   {
+    "titulo": "5 Hábitos que honran a DIOS cada mañana | Disciplina espiritual que transforma tu vida",
+    "vistas": 272755,
+    "canal": "Disciplina y Fe",
+    "subs": 3190,
+    "url": "https://youtu.be/9lRE4iq8zYs"
+   }
+  ]
+ },
+ {
+  "nicho": "frases de sabiduría",
+  "videos": 50,
+  "vistas_total": 55660051,
+  "meses_con_exito": 10,
+  "pico_mes": 0.27,
+  "canales": 23,
+  "canales_grandes": 4,
+  "demanda": true,
+  "competencia": true,
+  "prueba": true,
+  "pasa": true,
+  "ejemplos": [
+   {
+    "titulo": "#motivacion #frases #reflexion #dios #sabiduría",
+    "vistas": 182896,
+    "canal": "PALABRAS CON SENTIDO  ",
+    "subs": 680,
+    "url": "https://youtu.be/mlPepXdb_7E"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "#sabiduría #citas #palabrasabias #pensamientosabios #autoconocimiento #palabras #frasescon",
+    "vistas": 703722,
+    "canal": "Los Consejos del Sabio\n\n",
+    "subs": 2130,
+    "url": "https://youtu.be/TSuUlqEk0ic"
+   },
+   {
+    "titulo": "#sabiduría #citas #palabrasabias #pensamientosabios #autoconocimiento #palabras #frasescon",
+    "vistas": 171347,
+    "canal": "Los Consejos del Sabio\n\n",
+    "subs": 2130,
+    "url": "https://youtu.be/-flSgSoynWU"
+   },
+   {
+    "titulo": "Sabiduria del abuelo #frases #sabiduría #reflexion #motivacion",
+    "vistas": 170317,
+    "canal": "Efrand",
+    "subs": 4890,
+    "url": "https://youtu.be/D4QdZU1W27E"
+   }
+  ]
+ },
+ {
+  "nicho": "historias bíblicas",
+  "videos": 50,
+  "vistas_total": 155928997,
+  "meses_con_exito": 12,
+  "pico_mes": 0.31,
+  "canales": 30,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Pequeño, pero con un Dios GRANDE 💪 | David y Goliat | Canción Cristiana para Niños",
+    "vistas": 2620083,
+    "canal": "El jardín de Joy",
+    "subs": 4960,
+    "url": "https://youtu.be/9aZKWm5awXs"
+   },
+   {
+    "titulo": "¡Zaqueo, baja del árbol!🌳 | Canción Bíblica para Niños | El Jardín de Joy",
+    "vistas": 1926796,
+    "canal": "El jardín de Joy",
+    "subs": 4960,
+    "url": "https://youtu.be/CkyZd15oKSo"
+   },
+   {
+    "titulo": "Os Irmãos que Brigaram Antes de Nascer 😮 | História Bíblica Cantada #músicasinfantis",
+    "vistas": 1469300,
+    "canal": "Histórias Bíblicas Cantadas – Música Infantil",
+    "subs": 2900,
+    "url": "https://youtu.be/5nCZUBcNPeg"
+   }
+  ]
+ },
+ {
+  "nicho": "oraciones poderosas",
+  "videos": 50,
+  "vistas_total": 79690370,
+  "meses_con_exito": 10,
+  "pico_mes": 0.21,
+  "canales": 37,
+  "canales_grandes": 16,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "ORACIÓN PODEROSA QUE ELIMINA TODA ENFERMEDAD DE TU CUERPO",
+    "vistas": 566512,
+    "canal": "Oraciones de Paz",
+    "subs": 8130,
+    "url": "https://youtu.be/Rmk9csYlF2o"
+   }
+  ]
+ },
+ {
+  "nicho": "sueños significado",
+  "videos": 50,
+  "vistas_total": 27102836,
+  "meses_con_exito": 12,
+  "pico_mes": 0.28,
+  "canales": 36,
+  "canales_grandes": 23,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "LOS SUEÑOS TIENEN SIGNIFICADO. MIS SUEÑOS. #humorcomedia #shorts #mashaandthebear",
+    "vistas": 327323,
+    "canal": "Axel Miguel",
+    "subs": 5550,
+    "url": "https://youtu.be/X1AN4mmC6yc"
+   },
+   {
+    "titulo": "Cuando alguien aparece en tus sueños, esto es lo que realmente significa | Edgar Cayce",
+    "vistas": 227681,
+    "canal": "Visiones Edgar Cayce",
+    "subs": 1860,
+    "url": "https://youtu.be/iF7Ea3Wx1AM"
+   }
+  ]
+ },
+ {
+  "nicho": "astrología signos",
+  "videos": 50,
+  "vistas_total": 62663960,
+  "meses_con_exito": 11,
+  "pico_mes": 0.18,
+  "canales": 16,
+  "canales_grandes": 9,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "ÁNGEL vs DEMONIO 😇😈 | ¿Qué lado es tu signo? #astrología  #signoszodiacales #zodiaco #vira",
+    "vistas": 1075284,
+    "canal": "Horóscopo Ya",
+    "subs": 9410,
+    "url": "https://youtu.be/wi_Fu8MsFEA"
+   }
+  ]
+ },
+ {
+  "nicho": "tarot lectura",
+  "videos": 50,
+  "vistas_total": 14751099,
+  "meses_con_exito": 10,
+  "pico_mes": 0.25,
+  "canales": 32,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "lectura de cartas del tarot  #tarot #lecturacartas",
+    "vistas": 179939,
+    "canal": "Astrologo y Vidente 2",
+    "subs": 6000,
+    "url": "https://youtu.be/rZWfidibYo8"
+   },
+   {
+    "titulo": "lectura de cartas del tarot #tarot  #lecturacartas #horoscopo #amor",
+    "vistas": 138244,
+    "canal": "Dominios y Amarres ",
+    "subs": 5210,
+    "url": "https://youtu.be/1t_wHvPX5cU"
+   },
+   {
+    "titulo": "DARIO SZTAJNSZRAJBER vs. EL TAROT | LA TIRADA N° 1",
+    "vistas": 135252,
+    "canal": "CINEGATA",
+    "subs": 5400,
+    "url": "https://youtu.be/DTenK9WtL_Y"
+   }
+  ]
+ },
+ {
+  "nicho": "finanzas personales",
+  "videos": 50,
+  "vistas_total": 44245427,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 32,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "Duxi Finanzas | ¿Sabes cuánto pagarás por tu préstamo personal?",
+    "vistas": 2149352,
+    "canal": "Duxi Finanzas",
+    "subs": 215,
+    "url": "https://youtu.be/K4ZCtBXq22I"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "hablemos ✨ #finanzaspersonales #prevencionderiesgos #seguros #protección #retiro #humor",
+    "vistas": 1518569,
+    "canal": "Roxana Vázquez ",
+    "subs": 7200,
+    "url": "https://youtu.be/7Ue7dh86seg"
+   },
+   {
+    "titulo": "CALLATE! Por Esta 5 Cosas Debes Mantener La Boca Cerrada Si Quiere Ser Rico! —Educación Fi",
+    "vistas": 763740,
+    "canal": "LEONARDO FINANZAS",
+    "subs": 7980,
+    "url": "https://youtu.be/S-HTOXaocZo"
+   },
+   {
+    "titulo": "12 REGLAS MINIMALISTAS PARA VIVIR TRANQUILO GANANDO EL MÍNIMO",
+    "vistas": 385131,
+    "canal": "Finanzas Simplificadas",
+    "subs": 3510,
+    "url": "https://youtu.be/yQNvKpQ4_8k"
+   }
+  ]
+ },
+ {
+  "nicho": "cómo ahorrar dinero",
+  "videos": 50,
+  "vistas_total": 68149886,
+  "meses_con_exito": 12,
+  "pico_mes": 0.41,
+  "canales": 47,
+  "canales_grandes": 24,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
+    "vistas": 2223237,
+    "canal": "Ellie shopping ",
+    "subs": 3800,
+    "url": "https://youtu.be/LZdStuNPJHY"
+   },
+   {
+    "titulo": "Cómo ahorrar ante el aumento de los costos educativos | Plan de Ahorro Regular RL360",
+    "vistas": 678709,
+    "canal": "RL360",
+    "subs": 8040,
+    "url": "https://youtu.be/nI6ORfn7ZBc"
+   },
+   {
+    "titulo": "Descubre cómo ahorrar dinero en tus compras de Japón",
+    "vistas": 422218,
+    "canal": "ZenMarket ES",
+    "subs": 3430,
+    "url": "https://youtu.be/OlZZpsyf_l4"
+   }
+  ]
+ },
+ {
+  "nicho": "inversión para principiantes",
+  "videos": 50,
+  "vistas_total": 75452398,
+  "meses_con_exito": 11,
+  "pico_mes": 0.76,
+  "canales": 31,
+  "canales_grandes": 26,
+  "demanda": false,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "criptomonedas explicadas",
+  "videos": 50,
+  "vistas_total": 1946507,
+  "meses_con_exito": 5,
+  "pico_mes": 0.41,
+  "canales": 40,
+  "canales_grandes": 14,
+  "demanda": false,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "ideas de negocio",
+  "videos": 50,
+  "vistas_total": 215601213,
+  "meses_con_exito": 12,
+  "pico_mes": 0.26,
+  "canales": 37,
+  "canales_grandes": 26,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "15 MÁQUINAS que te Generaran MÁS INGRESOS que CUALQUIER EMPLEO",
+    "vistas": 1419379,
+    "canal": "Proyecto Millonario",
+    "subs": 9740,
+    "url": "https://youtu.be/IuXodbK3ydU"
+   },
+   {
+    "titulo": "8 MÁQUINAS pequeñas de AMAZON para EMPRENDER con Poco Dinero",
+    "vistas": 959212,
+    "canal": "XNegocios",
+    "subs": 6210,
+    "url": "https://youtu.be/RmpwJtdpk74"
+   },
+   {
+    "titulo": "30k తో ఆయిల్ బిజినెస్? 😲 | 35% Subsidy Loan #viral #viralvideo #viralshorts #business",
+    "vistas": 822821,
+    "canal": "SLN SAI MACHINERIES",
+    "subs": 8900,
+    "url": "https://youtu.be/dKIzdzNfGWI"
+   }
+  ]
+ },
+ {
+  "nicho": "historias de empresas famosas",
+  "videos": 33,
+  "vistas_total": 7337301,
+  "meses_con_exito": 7,
+  "pico_mes": 0.45,
+  "canales": 26,
+  "canales_grandes": 3,
+  "demanda": true,
+  "competencia": true,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "As 20 Falências Mais Absurdas da História (De Bilhões a ZERO)",
+    "vistas": 919022,
+    "canal": "Arquitetos do Poder",
+    "subs": 6060,
+    "url": "https://youtu.be/-Ro43SLMWqs"
+   },
+   {
+    "titulo": "La DISCOTECA más famosa del MUNDO🍒",
+    "vistas": 156730,
+    "canal": "Bruno Peluch | Historias de Empresas Españolas",
+    "subs": 6800,
+    "url": "https://youtu.be/SXFwaDy1eMk"
+   }
+  ]
+ },
+ {
+  "nicho": "marcas y su historia",
+  "videos": 50,
+  "vistas_total": 32978136,
+  "meses_con_exito": 11,
+  "pico_mes": 0.24,
+  "canales": 35,
+  "canales_grandes": 13,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¡NO compres estas 13 MARCAS DE LECHE COLOMBIANAS (Solo 6 son REALMENTE LECHE DE VERDAD...)",
+    "vistas": 545212,
+    "canal": "Secretos del Súper Colombia",
+    "subs": 7080,
+    "url": "https://youtu.be/iUbiWBfOCcs"
+   },
+   {
+    "titulo": "🍭🎨😱 #ChupaChups",
+    "vistas": 164662,
+    "canal": "Mentes que Valen Millones",
+    "subs": 1410,
+    "url": "https://youtu.be/zyOthWhx2d8"
+   }
+  ]
+ },
+ {
+  "nicho": "millonarios cómo se hicieron ricos",
+  "videos": 50,
+  "vistas_total": 14461452,
+  "meses_con_exito": 11,
+  "pico_mes": 0.25,
+  "canales": 43,
+  "canales_grandes": 14,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Cómo se hicieron MILLONARIOS los Hermanos Buyer? Esta es su HISTORIA",
+    "vistas": 520321,
+    "canal": "Historias de Éxito con Borja",
+    "subs": 2830,
+    "url": "https://youtu.be/Tg5aRbYdut8"
+   },
+   {
+    "titulo": "5 NEGOCIOS Baratos que crean MILLONARIOS (90% de éxito)🚀",
+    "vistas": 247320,
+    "canal": "💰 Finanzas en Corto | Educación Financiera",
+    "subs": 4980,
+    "url": "https://youtu.be/7SAUk5LWdfQ"
+   }
+  ]
+ },
+ {
+  "nicho": "lujo de millonarios",
+  "videos": 50,
+  "vistas_total": 40658708,
+  "meses_con_exito": 11,
+  "pico_mes": 0.26,
+  "canales": 33,
+  "canales_grandes": 21,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "13 Lujos Absurdos de Narcos que Ni los Millonarios Pueden Comprar",
+    "vistas": 261013,
+    "canal": "Territorio Vetado",
+    "subs": 6400,
+    "url": "https://youtu.be/Vdp6QXZUggY"
+   }
+  ]
+ },
+ {
+  "nicho": "coches de lujo",
+  "videos": 50,
+  "vistas_total": 92466566,
+  "meses_con_exito": 12,
+  "pico_mes": 0.27,
+  "canales": 43,
+  "canales_grandes": 28,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "LOS 10 AUTOS MÁS CAROS DEL MUNDO EN 2026",
+    "vistas": 2542687,
+    "canal": "Motor Mania",
+    "subs": 7350,
+    "url": "https://youtu.be/LsedlfYb2qM"
+   },
+   {
+    "titulo": "Así es la VIDA de LUJO de Neymar en 2026",
+    "vistas": 854200,
+    "canal": "PapaPique",
+    "subs": 1100,
+    "url": "https://youtu.be/ucQDXXbImxQ"
+   }
+  ]
+ },
+ {
+  "nicho": "aviones curiosidades",
+  "videos": 50,
+  "vistas_total": 51478170,
+  "meses_con_exito": 11,
+  "pico_mes": 0.22,
+  "canales": 33,
+  "canales_grandes": 7,
+  "demanda": true,
+  "competencia": true,
+  "prueba": true,
+  "pasa": true,
+  "ejemplos": [
+   {
+    "titulo": "El error que dejó al F-4 Phantom sin cañón #f4phantom #aviones #vietnam",
+    "vistas": 170469,
+    "canal": "Pxel Curioso",
+    "subs": 936,
+    "url": "https://youtu.be/FccGm9VXgV8"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "Estos aviones parecen FALSOS, pero existen ✈️ #shorts #aviacion #aviones #curiosidades",
+    "vistas": 1983969,
+    "canal": "Código Aéreo",
+    "subs": 1900,
+    "url": "https://youtu.be/TGwYgLIPaZc"
+   },
+   {
+    "titulo": "¿Por qué los aviones vuelan a diez mil  metros y no más alto?🤔#curiosidades  #ingenieria #",
+    "vistas": 621980,
+    "canal": "IPT: Ingeniería para Todos",
+    "subs": 8710,
+    "url": "https://youtu.be/3T-yhPWlq_M"
+   },
+   {
+    "titulo": "El Concorde crecía un palmo en cada vuelo",
+    "vistas": 561128,
+    "canal": "Aero Locuras",
+    "subs": 7230,
+    "url": "https://youtu.be/GQeALrTK1Ac"
+   }
+  ]
+ },
+ {
+  "nicho": "barcos gigantes",
+  "videos": 50,
+  "vistas_total": 150075777,
+  "meses_con_exito": 12,
+  "pico_mes": 0.27,
+  "canales": 41,
+  "canales_grandes": 12,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "The world's largest Cruise ship. How do 10,000 People Live on a Giant Cruise Ship?",
+    "vistas": 6311404,
+    "canal": "NEXT ENGINE",
+    "subs": 7970,
+    "url": "https://youtu.be/IA7iKtbyZUM"
+   },
+   {
+    "titulo": "El Petrolero Más Grande del Mundo: ¿Cómo Puede Girar y Frenar Esta Bestia?",
+    "vistas": 1111404,
+    "canal": "Mundo Inexplicable",
+    "subs": 6790,
+    "url": "https://youtu.be/yEwG4a8WN0I"
+   },
+   {
+    "titulo": "“Titán de Acero contra la Furia del Mar”#Barcos #Tormenta #MarBrutal #Shorts #Chol",
+    "vistas": 857818,
+    "canal": "Azul Profundo",
+    "subs": 7450,
+    "url": "https://youtu.be/Jp3o6rep5bg"
+   }
+  ]
+ },
+ {
+  "nicho": "megaconstrucciones",
+  "videos": 50,
+  "vistas_total": 78723345,
+  "meses_con_exito": 12,
+  "pico_mes": 0.29,
+  "canales": 19,
+  "canales_grandes": 9,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Cómo una máquina GIGANTE perfora una montaña? 😱",
+    "vistas": 1623674,
+    "canal": "NEXOVERSO",
+    "subs": 8600,
+    "url": "https://youtu.be/oFV04mQJ-L8"
+   },
+   {
+    "titulo": "¿Cómo reemplazan un PUENTE entero en 48 horas?",
+    "vistas": 1169107,
+    "canal": "NEXOVERSO",
+    "subs": 8600,
+    "url": "https://youtu.be/bJJKSBFshA4"
+   },
+   {
+    "titulo": "El Burj Khalifa: Cómo Se Construyó El Edificio Más Alto Del Mundo Valorado En 1.5 Billones",
+    "vistas": 973714,
+    "canal": "Christopher Day",
+    "subs": 1610,
+    "url": "https://youtu.be/OgTute2NIvA"
+   }
+  ]
+ },
+ {
+  "nicho": "ingeniería extrema",
+  "videos": 50,
+  "vistas_total": 26472682,
+  "meses_con_exito": 9,
+  "pico_mes": 0.61,
+  "canales": 42,
+  "canales_grandes": 7,
+  "demanda": false,
+  "competencia": true,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "¿Cómo van al baño y duermen los operadores de las grúas más altas del mundo?",
+    "vistas": 191681,
+    "canal": "Ingeniería Extrema",
+    "subs": 652,
+    "url": "https://youtu.be/qxpg54rCzYs"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "Así se FABRICA el MOTOR de un AVIÓN: ingeniería extrema ✈️🔥",
+    "vistas": 295604,
+    "canal": "NEXOVERSO",
+    "subs": 8600,
+    "url": "https://youtu.be/Q-eMK8MK0lo"
+   },
+   {
+    "titulo": "Dentro de un bote de salvamento: Ingeniería extrema contra el naufragio",
+    "vistas": 291394,
+    "canal": "Saber Más",
+    "subs": 4230,
+    "url": "https://youtu.be/sEejZ3QAZrs"
+   }
+  ]
+ },
+ {
+  "nicho": "inventos que cambiaron el mundo",
+  "videos": 50,
+  "vistas_total": 13599570,
+  "meses_con_exito": 10,
+  "pico_mes": 0.53,
+  "canales": 44,
+  "canales_grandes": 11,
+  "demanda": false,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "La Revolución Industrial Completa: Cómo Las Máquinas Cambiaron El Mundo Para Siempre | Doc",
+    "vistas": 229136,
+    "canal": "ChronosHistoria",
+    "subs": 5740,
+    "url": "https://youtu.be/4JtfZp6IhT4"
+   },
+   {
+    "titulo": "Los inventos colombianos que cambiaron al mundo sin que nadie lo notara #colombia #datohis",
+    "vistas": 197695,
+    "canal": "Informativos Relatos",
+    "subs": 2860,
+    "url": "https://youtu.be/Nv8hi7qDyoU"
+   },
+   {
+    "titulo": "El Hombre Que Perfeccionó La Máquina De Vapor Y Cambió El Mundo | La Historia De James Wat",
+    "vistas": 144586,
+    "canal": "TRAZA",
+    "subs": 7050,
+    "url": "https://youtu.be/qEd63niSP_w"
+   }
+  ]
+ },
+ {
+  "nicho": "tecnología del futuro",
+  "videos": 50,
+  "vistas_total": 348794374,
+  "meses_con_exito": 11,
+  "pico_mes": 0.71,
+  "canales": 46,
+  "canales_grandes": 28,
+  "demanda": false,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "Iphone 18 | El futuro de la tecnología hoy en Alemania Cell",
+    "vistas": 369867,
+    "canal": "Alemania Cell",
+    "subs": 453,
+    "url": "https://youtu.be/fUAO8uT23Yw"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "El Robot que Asustó a Todos en CES 2026 Por su Parecido Humano",
+    "vistas": 856483,
+    "canal": "TecnoCuriosidades IA",
+    "subs": 5030,
+    "url": "https://youtu.be/kfZYDqV6hWM"
+   },
+   {
+    "titulo": "En la UTEM, La Tecnología y Tu Futuro Se Encuentran",
+    "vistas": 704485,
+    "canal": "Admisión UTEM",
+    "subs": 1770,
+    "url": "https://youtu.be/sYT_aB80_70"
+   },
+   {
+    "titulo": "China Acaba de Cambiar la Televisión para Siempre — ¿Este es el Futuro?",
+    "vistas": 362298,
+    "canal": "Chronex",
+    "subs": 3860,
+    "url": "https://youtu.be/UvVYKspeauk"
+   }
+  ]
+ },
+ {
+  "nicho": "inteligencia artificial explicada",
+  "videos": 50,
+  "vistas_total": 26832958,
+  "meses_con_exito": 12,
+  "pico_mes": 0.2,
+  "canales": 40,
+  "canales_grandes": 26,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Así Funciona la Inteligencia Artificial · La Explicación MÁS SIMPLE | ¿Qué es la IA?",
+    "vistas": 1076843,
+    "canal": "Lógica Neuronal",
+    "subs": 4290,
+    "url": "https://youtu.be/3EUrvSLnTw8"
+   },
+   {
+    "titulo": "Claude explicado en 18 minutos: La guía para principiantes",
+    "vistas": 173730,
+    "canal": "Isa Muñuzuri",
+    "subs": 8410,
+    "url": "https://youtu.be/Sd7QjKVNOec"
+   }
+  ]
+ },
+ {
+  "nicho": "geografía curiosidades",
+  "videos": 50,
+  "vistas_total": 49602505,
+  "meses_con_exito": 10,
+  "pico_mes": 0.28,
+  "canales": 33,
+  "canales_grandes": 11,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Dá Pra Ir do Brasil aos EUA de Carro? 🚗🇺🇸 😱 #curiosidades #mapagalactico #geografia",
+    "vistas": 2217025,
+    "canal": "O Mundo Atual",
+    "subs": 4650,
+    "url": "https://youtu.be/PQ0Ado0_Q7c"
+   },
+   {
+    "titulo": "¿Se puede ir de España a Argentina andando? (30.000 km a pie) 🌍#geografia #curiosidades #s",
+    "vistas": 984455,
+    "canal": "Geografías Silenciosas",
+    "subs": 1970,
+    "url": "https://youtu.be/DABYjZOxB00"
+   },
+   {
+    "titulo": "Estos 7 países tienen un nombre que les puso España #curiosidades #geografia #españa #dato",
+    "vistas": 738415,
+    "canal": "Línea Discontinua",
+    "subs": 2890,
+    "url": "https://youtu.be/Myg3g6Mi3_M"
+   }
+  ]
+ },
+ {
+  "nicho": "países más extraños",
+  "videos": 50,
+  "vistas_total": 125492184,
+  "meses_con_exito": 11,
+  "pico_mes": 0.31,
+  "canales": 44,
+  "canales_grandes": 28,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "ISLAS EXTREMAS | Cabo Verde: el Lugar Más Raro de África | Viaje en 4K",
+    "vistas": 745473,
+    "canal": "Caminos Del Mundo",
+    "subs": 7350,
+    "url": "https://youtu.be/H8YrV9edOW8"
+   },
+   {
+    "titulo": "¿OVNIS EN CHILE? 🛸 Reportan extraños avistamientos en distintas zonas del país.",
+    "vistas": 179726,
+    "canal": "Mente PorfIA",
+    "subs": 6150,
+    "url": "https://youtu.be/-W9J-hFSVqU"
+   }
+  ]
+ },
+ {
+  "nicho": "datos de países",
+  "videos": 50,
+  "vistas_total": 73147195,
+  "meses_con_exito": 10,
+  "pico_mes": 0.48,
+  "canales": 34,
+  "canales_grandes": 13,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Estos 7 países tienen un nombre que les puso España #curiosidades #geografia #españa #dato",
+    "vistas": 738415,
+    "canal": "Línea Discontinua",
+    "subs": 2890,
+    "url": "https://youtu.be/Myg3g6Mi3_M"
+   },
+   {
+    "titulo": "5 DATOS sobre CHILE #countryballs #chile #datoscuriosos #shorts #viralshorts",
+    "vistas": 255735,
+    "canal": "DexeCountryballs",
+    "subs": 1890,
+    "url": "https://youtu.be/JuTh5p0Rm1Q"
+   },
+   {
+    "titulo": "El tamaño real de los países según su gente 🗺️ #datos #poblacion #mundo",
+    "vistas": 232206,
+    "canal": "mapamundo",
+    "subs": 2500,
+    "url": "https://youtu.be/pwU3ITIvvg4"
+   }
+  ]
+ },
+ {
+  "nicho": "banderas y su historia",
+  "videos": 50,
+  "vistas_total": 233215135,
+  "meses_con_exito": 8,
+  "pico_mes": 0.33,
+  "canales": 11,
+  "canales_grandes": 11,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "mapas curiosos",
+  "videos": 50,
+  "vistas_total": 36025478,
+  "meses_con_exito": 11,
+  "pico_mes": 0.24,
+  "canales": 40,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Sabías que ESPAÑA tiene las fronteras más raras del mundo? 🇪🇸🤯 #shorts",
+    "vistas": 398254,
+    "canal": "Mapa Curioso TV",
+    "subs": 1970,
+    "url": "https://youtu.be/aH8XjzAf32s"
+   },
+   {
+    "titulo": "8 LUGARES mais DIFERENTES do BRASIL no Google Maps",
+    "vistas": 350465,
+    "canal": "Além do Desconhecido",
+    "subs": 1630,
+    "url": "https://youtu.be/XJKLmeqF_ks"
+   },
+   {
+    "titulo": "se o Brasil sumisse do mapa por 7 dias? 🇧🇷🌎#brasil #ese #curiosidades #geografia #fatos #f",
+    "vistas": 304172,
+    "canal": "Top Fatos Diários",
+    "subs": 6930,
+    "url": "https://youtu.be/1evkFaOjnlg"
+   }
+  ]
+ },
+ {
+  "nicho": "idiomas curiosidades",
+  "videos": 50,
+  "vistas_total": 121849278,
+  "meses_con_exito": 13,
+  "pico_mes": 0.36,
+  "canales": 18,
+  "canales_grandes": 13,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Con solo 19 años, habla más de 10 idiomas y será la futura Reina de España#fyp #foryou  #l",
+    "vistas": 692497,
+    "canal": "Clement Meer",
+    "subs": 3210,
+    "url": "https://youtu.be/X03TFMIv3v8"
+   }
+  ]
+ },
+ {
+  "nicho": "supervivencia en la naturaleza",
+  "videos": 50,
+  "vistas_total": 489729166,
+  "meses_con_exito": 13,
+  "pico_mes": 0.45,
+  "canales": 31,
+  "canales_grandes": 19,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "desastres naturales",
+  "videos": 50,
+  "vistas_total": 167999402,
+  "meses_con_exito": 12,
+  "pico_mes": 0.33,
+  "canales": 41,
+  "canales_grandes": 26,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "75 Momentos Mais Incríveis da Natureza Captados em Câmera!",
+    "vistas": 2513708,
+    "canal": "Catástrofe X",
+    "subs": 7900,
+    "url": "https://youtu.be/MHRRQ3AN4Hc"
+   },
+   {
+    "titulo": "¡Catástrofe en la frontera Nepal China! 🌊Inundación arrasa pueblos, puentes y deja cientos",
+    "vistas": 2353383,
+    "canal": "Storm Moments",
+    "subs": 9920,
+    "url": "https://youtu.be/Jtq5w_QnCSs"
+   },
+   {
+    "titulo": "¡NEPAL Y TÍBET BAJO EL CAOS! 🌊 Una brutal riada destruye carreteras y deja numerosos desap",
+    "vistas": 1902102,
+    "canal": "Storm Moments",
+    "subs": 9920,
+    "url": "https://youtu.be/uUaMK493CCU"
+   }
+  ]
+ },
+ {
+  "nicho": "tsunamis y terremotos",
+  "videos": 50,
+  "vistas_total": 137722232,
+  "meses_con_exito": 12,
+  "pico_mes": 0.22,
+  "canales": 45,
+  "canales_grandes": 27,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Si se acerca un tsunami, haz esto 🌊😱",
+    "vistas": 2988958,
+    "canal": "Pobre Paco",
+    "subs": 7190,
+    "url": "https://youtu.be/b9eTrItyWQ8"
+   },
+   {
+    "titulo": "Los 5 terremotos más grandes de la historia 😳#Terremoto #Terremotos #DesastresNaturales #D",
+    "vistas": 1252207,
+    "canal": "Archivos IA",
+    "subs": 5050,
+    "url": "https://youtu.be/RkD-av6Nd-c"
+   },
+   {
+    "titulo": "Tsunamis, Volcanoes & Floods | Remastered | Disaster Thriller | End of the World",
+    "vistas": 1033942,
+    "canal": "WOWMovies Cinema",
+    "subs": 9770,
+    "url": "https://youtu.be/m3Kj6sikpFk"
+   }
+  ]
+ },
+ {
+  "nicho": "accidentes aéreos explicados",
+  "videos": 50,
+  "vistas_total": 5545808,
+  "meses_con_exito": 6,
+  "pico_mes": 0.5,
+  "canales": 24,
+  "canales_grandes": 3,
+  "demanda": true,
+  "competencia": true,
+  "prueba": true,
+  "pasa": true,
+  "ejemplos": [
+   {
+    "titulo": "Accidente aéreo en Florida: el escalofriante audio de los últimos segundos",
+    "vistas": 180004,
+    "canal": "El último día ",
+    "subs": 352,
+    "url": "https://youtu.be/D9hVslX8YTQ"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "Que paso 60 SEGUNDOS antes del accidente Learjet 60 en Florida",
+    "vistas": 1902025,
+    "canal": "SEGUNDO A SEGUNDO 3D",
+    "subs": 8250,
+    "url": "https://youtu.be/Nz7fizjApPQ"
+   }
+  ]
+ },
+ {
+  "nicho": "naufragios históricos",
+  "videos": 50,
+  "vistas_total": 15960364,
+  "meses_con_exito": 11,
+  "pico_mes": 0.2,
+  "canales": 41,
+  "canales_grandes": 16,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Fueron abandonados en una isla durante 15 años: una historia de supervivencia ",
+    "vistas": 459504,
+    "canal": "Tu Documental",
+    "subs": 2200,
+    "url": "https://youtu.be/eDrJB-zI48A"
+   },
+   {
+    "titulo": "EI Naufragio del Atocha: Oro, Plata y Millones Perdidos | Historia completa",
+    "vistas": 240828,
+    "canal": "Norte Oscuro ",
+    "subs": 7160,
+    "url": "https://youtu.be/EbdL0_bp1VE"
+   },
+   {
+    "titulo": "LUSITANIA | El NAUFRAGIO que fue PEOR que el TITANIC",
+    "vistas": 169798,
+    "canal": "Narrando Historia",
+    "subs": 1740,
+    "url": "https://youtu.be/eNZDf7XZA70"
+   }
+  ]
+ },
+ {
+  "nicho": "el titanic historia",
+  "videos": 50,
+  "vistas_total": 66713163,
+  "meses_con_exito": 12,
+  "pico_mes": 0.22,
+  "canales": 45,
+  "canales_grandes": 17,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "| TITANIC | El Último  Día",
+    "vistas": 127305,
+    "canal": "24 Horas Antes",
+    "subs": 438,
+    "url": "https://youtu.be/ri0G1RMi_To"
+   },
+   {
+    "titulo": "Titanic pelicula Completa en Español latino | Película de Acción y Drama | hechos",
+    "vistas": 123625,
+    "canal": "history movie central",
+    "subs": 280,
+    "url": "https://youtu.be/Rew8NOqkAL4"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "Un Dron Submarino Entró al Titanic — Lo que Captó Fue Más que Aterrador",
+    "vistas": 1964117,
+    "canal": "Daniel Ortega",
+    "subs": 7440,
+    "url": "https://youtu.be/RaIw5MYa2Rg"
+   },
+   {
+    "titulo": "Así Era la Vida en el Titanic Antes del Hundimiento | Año 1912 | El barco más famoso del m",
+    "vistas": 1417696,
+    "canal": "Así Vivían (con IA)",
+    "subs": 9670,
+    "url": "https://youtu.be/1W77PZ34W3Q"
+   },
+   {
+    "titulo": "Titanic Película Completa en Español Latino   HD KLASIC",
+    "vistas": 1160806,
+    "canal": "MACKY MEGA PROD ",
+    "subs": 1760,
+    "url": "https://youtu.be/bOt5q52frP4"
+   }
+  ]
+ },
+ {
+  "nicho": "casos de la vida real",
+  "videos": 50,
+  "vistas_total": 211677530,
+  "meses_con_exito": 11,
+  "pico_mes": 0.25,
+  "canales": 31,
+  "canales_grandes": 22,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "😮 ¡Si empiezas a ver esta película, no podrás dejar de verla! Basada en hechos reales",
+    "vistas": 3654217,
+    "canal": "COSTA DORADA",
+    "subs": 6170,
+    "url": "https://youtu.be/zsawXFwxHQs"
+   }
+  ]
+ },
+ {
+  "nicho": "experimentos científicos",
+  "videos": 50,
+  "vistas_total": 196045600,
+  "meses_con_exito": 12,
+  "pico_mes": 0.27,
+  "canales": 35,
+  "canales_grandes": 30,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "química curiosa",
+  "videos": 50,
+  "vistas_total": 430445,
+  "meses_con_exito": 2,
+  "pico_mes": 0.59,
+  "canales": 36,
+  "canales_grandes": 2,
+  "demanda": false,
+  "competencia": true,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "datos curiosos de comida",
+  "videos": 50,
+  "vistas_total": 81788926,
+  "meses_con_exito": 13,
+  "pico_mes": 0.32,
+  "canales": 23,
+  "canales_grandes": 10,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Porqué el pollo no queda crujiente al cocinarlo? ¡Mira esto! #cocina #datoscuriosos",
+    "vistas": 428925,
+    "canal": "Comida Curiosa",
+    "subs": 6470,
+    "url": "https://youtu.be/ECOTIcIaZvI"
+   }
+  ]
+ },
+ {
+  "nicho": "historia de la comida",
+  "videos": 50,
+  "vistas_total": 63766607,
+  "meses_con_exito": 13,
+  "pico_mes": 0.43,
+  "canales": 39,
+  "canales_grandes": 17,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "Lo que comía el Imperio Romano que cambió la historia #comida #asado",
+    "vistas": 406275,
+    "canal": "Deciciones Extremas",
+    "subs": 950,
+    "url": "https://youtu.be/xPxipN7m9pI"
+   },
+   {
+    "titulo": "Historia vídeos satisfatórios com fundo de comida. ////4 história",
+    "vistas": 156196,
+    "canal": "Historia da gabiih",
+    "subs": 612,
+    "url": "https://youtu.be/6WggacqQ1No"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "HISTÓRIAS COM RECEITAS | TRANSIÇÃO DE CONTEÚDO 😋🍔",
+    "vistas": 539462,
+    "canal": "Layna Vitória ",
+    "subs": 3460,
+    "url": "https://youtu.be/A4PfKj4LW9I"
+   },
+   {
+    "titulo": "HISTÓRIAS COM RECEITAS | TIK TOK",
+    "vistas": 376275,
+    "canal": "Flor História",
+    "subs": 4820,
+    "url": "https://youtu.be/gCjDOoZNmvs"
+   },
+   {
+    "titulo": "Por qué Taco Bell no es comida mexicana  #historia #psicologia #economia #estadosunidos #m",
+    "vistas": 235550,
+    "canal": "Psico Datasos 77",
+    "subs": 4340,
+    "url": "https://youtu.be/be8RtatNLuE"
+   }
+  ]
+ },
+ {
+  "nicho": "recetas fáciles sin cara",
+  "videos": 7,
+  "vistas_total": 2100653,
+  "meses_con_exito": 3,
+  "pico_mes": 0.73,
+  "canales": 7,
+  "canales_grandes": 3,
+  "demanda": false,
+  "competencia": true,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Corazón Sin Cara",
+    "vistas": 477892,
+    "canal": "La Alianza Norteña - Topic",
+    "subs": 8960,
+    "url": "https://youtu.be/j-ka-QOi4Wc"
+   }
+  ]
+ },
+ {
+  "nicho": "cocina asmr",
+  "videos": 50,
+  "vistas_total": 501741578,
+  "meses_con_exito": 12,
+  "pico_mes": 0.25,
+  "canales": 35,
+  "canales_grandes": 25,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "relajación música para dormir",
+  "videos": 50,
+  "vistas_total": 264241652,
+  "meses_con_exito": 11,
+  "pico_mes": 0.15,
+  "canales": 39,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "🔴 Sonidos de lluvia intensa y truenos para dormir - Pantalla negra | Tormenta perfecta",
+    "vistas": 5202581,
+    "canal": "Bosque Lluvioso Relax",
+    "subs": 2760,
+    "url": "https://youtu.be/jBDbwgKj8dQ"
+   },
+   {
+    "titulo": "Relaxation Music: Bamboo Water Fountain + Healing Piano 🌿 Sleep Music, Meditation and Natu",
+    "vistas": 4865052,
+    "canal": "CalmDrops Relax",
+    "subs": 5140,
+    "url": "https://youtu.be/eQ2czGqOCPg"
+   },
+   {
+    "titulo": "Sonido de Lluvia Sobre el Tejado para Dormir en 3 Minutos | Ruido de Lluvia para un Sueño ",
+    "vistas": 2266833,
+    "canal": "Cozy Rain Sounds",
+    "subs": 8250,
+    "url": "https://youtu.be/rLRT95A53eA"
+   }
+  ]
+ },
+ {
+  "nicho": "sonidos para dormir",
+  "videos": 50,
+  "vistas_total": 487945791,
+  "meses_con_exito": 12,
+  "pico_mes": 0.26,
+  "canales": 39,
+  "canales_grandes": 22,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "🔴 Sonidos de lluvia intensa y truenos para dormir - Pantalla negra | Tormenta perfecta",
+    "vistas": 5202581,
+    "canal": "Bosque Lluvioso Relax",
+    "subs": 2760,
+    "url": "https://youtu.be/jBDbwgKj8dQ"
+   },
+   {
+    "titulo": "Relaxation Music: Bamboo Water Fountain + Healing Piano 🌿 Sleep Music, Meditation and Natu",
+    "vistas": 4865052,
+    "canal": "CalmDrops Relax",
+    "subs": 5140,
+    "url": "https://youtu.be/eQ2czGqOCPg"
+   },
+   {
+    "titulo": "Fall Asleep Fast In Under 5 Minutes - Calm Your Mind, Relieve Stress - Remove Mental Block",
+    "vistas": 2830574,
+    "canal": "Healing Calm Music",
+    "subs": 3250,
+    "url": "https://youtu.be/uAq0FCGE4Yc"
+   }
+  ]
+ },
+ {
+  "nicho": "historias para dormir",
+  "videos": 50,
+  "vistas_total": 108932020,
+  "meses_con_exito": 12,
+  "pico_mes": 0.39,
+  "canales": 46,
+  "canales_grandes": 21,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Dios Me Cuida 💛 Canción Infantil Cristiana para Dormir | Jesús Cuida de Mí",
+    "vistas": 1878961,
+    "canal": "Boobalin Español",
+    "subs": 5750,
+    "url": "https://youtu.be/-YUnBdmAmcs"
+   },
+   {
+    "titulo": "Dios Está Despierto Mientras Tú Duermes 🌙 Canción Infantil Cristiana para Dormir",
+    "vistas": 1511727,
+    "canal": "Boobalin Español",
+    "subs": 5750,
+    "url": "https://youtu.be/PHRwo_wHWI0"
+   },
+   {
+    "titulo": "¿Por qué los hombres despiertan con una erección? 😴🧠",
+    "vistas": 750459,
+    "canal": "1LatidoMás",
+    "subs": 5750,
+    "url": "https://youtu.be/tIgBYh3v5T8"
+   }
+  ]
+ },
+ {
+  "nicho": "cuentos para niños",
+  "videos": 50,
+  "vistas_total": 1687252846,
+  "meses_con_exito": 12,
+  "pico_mes": 0.17,
+  "canales": 34,
+  "canales_grandes": 25,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Los 3 Cerditos Constructores | Canciones Infantiles",
+    "vistas": 29754549,
+    "canal": "NinnaNote Español",
+    "subs": 8040,
+    "url": "https://youtu.be/Fm0Z0sAtS_M"
+   },
+   {
+    "titulo": "La Canción de las Frutas 2 🍐🍒🥥  Frutas Talent ✨ Adivinanzas para Niños",
+    "vistas": 13677086,
+    "canal": "El Jardín de la Fantasía",
+    "subs": 7010,
+    "url": "https://youtu.be/R7njZ8aGtBE"
+   }
+  ]
+ },
+ {
+  "nicho": "dibujos animados curiosidades",
+  "videos": 50,
+  "vistas_total": 102949225,
+  "meses_con_exito": 10,
+  "pico_mes": 0.21,
+  "canales": 30,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Pasó dos meses bajo tierra sin reloj ni calendario  #curiosidades  #ciencia",
+    "vistas": 1522203,
+    "canal": "Clarimioo",
+    "subs": 4390,
+    "url": "https://youtu.be/41nUA-qN7uI"
+   },
+   {
+    "titulo": "¿Qué pasa dentro de tu cuerpo cuando tragas comida? 😱🍔#ciencia #curiosidades #sabiasque #3",
+    "vistas": 790726,
+    "canal": "Cuerpo en 3D",
+    "subs": 7030,
+    "url": "https://youtu.be/c1pJfeDOaAE"
+   },
+   {
+    "titulo": "ASLAN DESTRUYÓ NARNIA #narnia #aslan #curiosidades #disney #netflix #cronicasdenarnia #dat",
+    "vistas": 520461,
+    "canal": "Osbooks",
+    "subs": 1420,
+    "url": "https://youtu.be/2uFt0GVAi70"
+   }
+  ]
+ },
+ {
+  "nicho": "películas explicadas",
+  "videos": 50,
+  "vistas_total": 55160016,
+  "meses_con_exito": 11,
+  "pico_mes": 0.24,
+  "canales": 40,
+  "canales_grandes": 27,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Dune EXPLICADO: todo lo que tienes que saber antes de ver la Parte Tres",
+    "vistas": 551754,
+    "canal": "Cuentame la Peli",
+    "subs": 2420,
+    "url": "https://youtu.be/75REq9WVTeo"
+   },
+   {
+    "titulo": "FINAL EXPLICADO RESIDENT EVIL NOCHE CERO 🩸 #residentevil #finalexplicado #terror #zombie #",
+    "vistas": 498866,
+    "canal": "Cine Fusión ",
+    "subs": 1070,
+    "url": "https://youtu.be/crm8ScY9uo8"
+   },
+   {
+    "titulo": "Every USS Enterprise Explained #startrektheoriginalseries #startrekstrangenewworlds #ussen",
+    "vistas": 451000,
+    "canal": "Filmomic Explained ",
+    "subs": 8290,
+    "url": "https://youtu.be/kluw4blUFqQ"
+   }
+  ]
+ },
+ {
+  "nicho": "series resumen",
+  "videos": 50,
+  "vistas_total": 179082293,
+  "meses_con_exito": 12,
+  "pico_mes": 0.2,
+  "canales": 17,
+  "canales_grandes": 11,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "teorías de películas",
+  "videos": 50,
+  "vistas_total": 64041728,
+  "meses_con_exito": 12,
+  "pico_mes": 0.23,
+  "canales": 41,
+  "canales_grandes": 28,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "¿Qué dijo El Extraterrestre en El Día de La Revelación? #disclosureday #teorías #extraterr",
+    "vistas": 678417,
+    "canal": "Tu Portal Geek",
+    "subs": 1570,
+    "url": "https://youtu.be/5kGLNIPATtc"
+   }
+  ]
+ },
+ {
+  "nicho": "videojuegos curiosidades",
+  "videos": 50,
+  "vistas_total": 253458432,
+  "meses_con_exito": 12,
+  "pico_mes": 0.22,
+  "canales": 32,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Define aura🔥 (mira hasta el final) #parati #futbol #aura #win #curiosidades",
+    "vistas": 13757499,
+    "canal": "Elguerre",
+    "subs": 7440,
+    "url": "https://youtu.be/CCQmrklDu8U"
+   },
+   {
+    "titulo": "Cuánto pesa GTA 6: ya no cabe en ningún disco",
+    "vistas": 1198048,
+    "canal": "Según un estudio ",
+    "subs": 2690,
+    "url": "https://youtu.be/5IYvcxR_bIo"
+   },
+   {
+    "titulo": "¿Los videojuegos violentos te vuelven violento?",
+    "vistas": 892297,
+    "canal": "Jeff Te Lo Explica",
+    "subs": 9010,
+    "url": "https://youtu.be/TTAtyuSdtTY"
+   }
+  ]
+ },
+ {
+  "nicho": "historia de los videojuegos",
+  "videos": 50,
+  "vistas_total": 124655963,
+  "meses_con_exito": 12,
+  "pico_mes": 0.29,
+  "canales": 30,
+  "canales_grandes": 20,
+  "demanda": true,
+  "competencia": false,
+  "prueba": true,
+  "pasa": false,
+  "ejemplos": [
+   {
+    "titulo": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuation #histori",
+    "vistas": 831958,
+    "canal": "shuyu",
+    "subs": 319,
+    "url": "https://youtu.be/-Qf4yMG8dlw"
+   },
+   {
+    "titulo": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuation #histori",
+    "vistas": 249677,
+    "canal": "Margaita Bielma",
+    "subs": 443,
+    "url": "https://youtu.be/1YJdLZWhINk"
+   }
+  ],
+  "ejemplos_10k": [
+   {
+    "titulo": "Los 5 juegos de Zelda que DEBES jugar SI o SI #videojuegos #gaming #nintendo",
+    "vistas": 246788,
+    "canal": "Lamparita y Pilas Tv",
+    "subs": 1870,
+    "url": "https://youtu.be/bU0K94ZxMew"
+   }
+  ]
+ },
+ {
+  "nicho": "gta curiosidades",
+  "videos": 50,
+  "vistas_total": 270118652,
+  "meses_con_exito": 12,
+  "pico_mes": 0.33,
+  "canales": 32,
+  "canales_grandes": 29,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "minecraft curiosidades",
+  "videos": 50,
+  "vistas_total": 222441626,
+  "meses_con_exito": 11,
+  "pico_mes": 0.23,
+  "canales": 39,
+  "canales_grandes": 36,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "fútbol curiosidades",
+  "videos": 50,
+  "vistas_total": 228548870,
+  "meses_con_exito": 9,
+  "pico_mes": 0.25,
+  "canales": 39,
+  "canales_grandes": 22,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "Define aura🔥 (mira hasta el final) #parati #futbol #aura #win #curiosidades",
+    "vistas": 13757499,
+    "canal": "Elguerre",
+    "subs": 7440,
+    "url": "https://youtu.be/CCQmrklDu8U"
+   },
+   {
+    "titulo": "#futebol #hulk #curiosidades",
+    "vistas": 3068451,
+    "canal": "Caius_B Shorts",
+    "subs": 7690,
+    "url": "https://youtu.be/LeKbtvDkfGo"
+   },
+   {
+    "titulo": "DATOS INUTILES de los mundiales.",
+    "vistas": 1961161,
+    "canal": "Cuánta Incoherencia",
+    "subs": 9410,
+    "url": "https://youtu.be/d42sI0cR4yk"
+   }
+  ]
+ },
+ {
+  "nicho": "historia del fútbol",
+  "videos": 50,
+  "vistas_total": 298163752,
+  "meses_con_exito": 12,
+  "pico_mes": 0.21,
+  "canales": 35,
+  "canales_grandes": 23,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "La HISTORIA de VOZINHA El Electricista que Frenó a España en su Primer Mundial",
+    "vistas": 3667368,
+    "canal": "Tesoros de Fútbol",
+    "subs": 9090,
+    "url": "https://youtu.be/eyeQ8u9pOhY"
+   },
+   {
+    "titulo": "Los 6 trofeos más caros en la HISTORIA del Fútbol ⚽️ #futbol #shortvideo #viral",
+    "vistas": 2555811,
+    "canal": "AcHeMeFe",
+    "subs": 7020,
+    "url": "https://youtu.be/oWSTlewoqSw"
+   },
+   {
+    "titulo": "La EVOLUCIÓN de las MASCOTAS del MUNDIAL 1966-2026 ¿Cuál es la mejor?",
+    "vistas": 1301482,
+    "canal": "Historias del futbol",
+    "subs": 3480,
+    "url": "https://youtu.be/XxTlbO7_qlE"
+   }
+  ]
+ },
+ {
+  "nicho": "deportistas leyendas",
+  "videos": 19,
+  "vistas_total": 457442,
+  "meses_con_exito": 1,
+  "pico_mes": 1.0,
+  "canales": 19,
+  "canales_grandes": 1,
+  "demanda": false,
+  "competencia": true,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "récords guinness",
+  "videos": 50,
+  "vistas_total": 280354896,
+  "meses_con_exito": 11,
+  "pico_mes": 0.25,
+  "canales": 27,
+  "canales_grandes": 23,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "cosas que no sabías",
+  "videos": 50,
+  "vistas_total": 250182470,
+  "meses_con_exito": 12,
+  "pico_mes": 0.18,
+  "canales": 24,
+  "canales_grandes": 23,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": []
+ },
+ {
+  "nicho": "preguntas y respuestas trivia",
+  "videos": 50,
+  "vistas_total": 420439459,
+  "meses_con_exito": 12,
+  "pico_mes": 0.26,
+  "canales": 32,
+  "canales_grandes": 24,
+  "demanda": true,
+  "competencia": false,
+  "prueba": false,
+  "pasa": false,
+  "ejemplos": [],
+  "ejemplos_10k": [
+   {
+    "titulo": "🦁 ¿CUÁNTO SABES de ANIMALES? ✅ | 50 Preguntas que SOLO los VERDADEROS EXPERTOS Acertarán 🇺",
+    "vistas": 1503177,
+    "canal": "QuizBuzz",
+    "subs": 5810,
+    "url": "https://youtu.be/1t1E4at5hmk"
+   },
+   {
+    "titulo": "Nombra un ANIMAL de la A a la Z 🦁📝|  Quiz del ABECEDARIO de animals | Calf Quiz",
+    "vistas": 1035478,
+    "canal": "Calf Quiz",
+    "subs": 5790,
+    "url": "https://youtu.be/dzkKp4ZDE8w"
+   }
+  ]
+ }
+]

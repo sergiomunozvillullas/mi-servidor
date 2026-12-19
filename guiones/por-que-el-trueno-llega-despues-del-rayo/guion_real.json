@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "escenas": [
+  {
+   "texto": "¿Por qué ves el rayo *antes* de oír el trueno?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47558/47558-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La luz viaja *casi un millón de veces más rápido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El sonido tarda *tres segundos por kilómetro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Cuenta los segundos y *divide entre tres*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así sabes a *cuántos kilómetros* está la tormenta. Pruébalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

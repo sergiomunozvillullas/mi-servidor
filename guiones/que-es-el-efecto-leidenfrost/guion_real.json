@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Leidenfrost",
+ "escenas": [
+  {
+   "texto": "¿Por qué una gota *baila* en una sartén muy caliente?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/110/110-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llama efecto *Leidenfrost*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/182/182-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Si la sartén pasa de unos *doscientos grados*, el agua no la toca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/106/106-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La parte de abajo de la gota se vuelve *vapor* y forma un colchón.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/178/178-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La gota *flota* sobre ese vapor, y dura mucho más. ¿Lo has visto en tu cocina?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/178/178-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

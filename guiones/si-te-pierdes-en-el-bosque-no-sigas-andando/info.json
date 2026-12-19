@@ -1,0 +1,19 @@
+{
+ "carpeta": "nunca",
+ "tema": "si te pierdes en el bosque no sigas andando",
+ "titulo": "Si te PIERDES en el bosque, NO sigas andando 🌲",
+ "descripcion": "Los servicios de rescate recomiendan quedarse quieto (sobre todo si has avisado de tu ruta): moverse aleja del punto donde te buscarán y agota. Haz señales visibles, abrígate y conserva batería. Voz y montaje generados con IA.",
+ "fuentes": [
+  "https://www.nps.gov/articles/hug-a-tree.htm",
+  "https://www.gov.uk/guidance/mountain-rescue"
+ ],
+ "hashtags": [
+  "#nuncahagasesto",
+  "#supervivencia",
+  "#bosque",
+  "#consejos"
+ ],
+ "miniatura": "PERDIDO: *QUÉDATE*",
+ "estilo": "realista",
+ "prueba": ""
+}

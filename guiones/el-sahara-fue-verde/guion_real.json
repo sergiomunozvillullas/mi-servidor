@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Sáhara",
+ "escenas": [
+  {
+   "texto": "Esto es el Sáhara. Y hace *poco* era verde.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4149/4149-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hace entre once mil y cinco mil años tenía *lagos, ríos y hierba*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2092/2092-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Había elefantes, hipopótamos y gente pintando animales en las rocas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7320/7320-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿La causa? Un cambio lento en la *inclinación de la Tierra*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4048/4048-1080.mp4",
+    "desde": 1,
+    "velocidad": 1
+   }
+  },
+  {
+   "texto": "Eso movió las lluvias de los monzones... y el desierto volvió.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47724/47724-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y los científicos creen que algún día *volverá a ser verde*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46119/46119-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

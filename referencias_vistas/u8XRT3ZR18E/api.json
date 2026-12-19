@@ -1,0 +1,64 @@
+[
+ {
+  "kind": "youtube#video",
+  "etag": "enYyRl2Eidv8M8D_m6wR_eKe3XY",
+  "id": "u8XRT3ZR18E",
+  "snippet": {
+   "publishedAt": "2026-11-17T19:16:57Z",
+   "channelId": "UCM4LvYY5tDtDJG4lMt7ewGQ",
+   "title": "GTA VI: El Legado de Lucia (o Lucia's Reckoning)",
+   "description": "Operaciones de alta precisión en Vice City. Lucia nos muestra que en el estado de Leonida solo importan los movimientos inteligentes. ¿Logrará el golpe perfecto?   Sumérgete en esta cinemática exclusiva inspirada en Grand Theft Auto VI.🔔 ¡Suscríbete para más contenido cinemático y novedades de GTA 6!#GTA6 #LuciaCaminos #ViceCity #GamingShorts #RockstarGames",
+   "thumbnails": {
+    "default": {
+     "url": "https://i.ytimg.com/vi/u8XRT3ZR18E/default.jpg",
+     "width": 120,
+     "height": 90
+    },
+    "medium": {
+     "url": "https://i.ytimg.com/vi/u8XRT3ZR18E/mqdefault.jpg",
+     "width": 320,
+     "height": 180
+    },
+    "high": {
+     "url": "https://i.ytimg.com/vi/u8XRT3ZR18E/hqdefault.jpg",
+     "width": 480,
+     "height": 360
+    },
+    "standard": {
+     "url": "https://i.ytimg.com/vi/u8XRT3ZR18E/sddefault.jpg",
+     "width": 640,
+     "height": 480
+    },
+    "maxres": {
+     "url": "https://i.ytimg.com/vi/u8XRT3ZR18E/maxresdefault.jpg",
+     "width": 1280,
+     "height": 720
+    }
+   },
+   "channelTitle": "Michalle M/C",
+   "categoryId": "27",
+   "liveBroadcastContent": "none",
+   "defaultLanguage": "es",
+   "localized": {
+    "title": "GTA VI: El Legado de Lucia (o Lucia's Reckoning)",
+    "description": "Operaciones de alta precisión en Vice City. Lucia nos muestra que en el estado de Leonida solo importan los movimientos inteligentes. ¿Logrará el golpe perfecto?   Sumérgete en esta cinemática exclusiva inspirada en Grand Theft Auto VI.🔔 ¡Suscríbete para más contenido cinemático y novedades de GTA 6!#GTA6 #LuciaCaminos #ViceCity #GamingShorts #RockstarGames"
+   },
+   "defaultAudioLanguage": "es"
+  },
+  "contentDetails": {
+   "duration": "PT16S",
+   "dimension": "2d",
+   "definition": "hd",
+   "caption": "false",
+   "licensedContent": false,
+   "contentRating": {},
+   "projection": "rectangular"
+  },
+  "statistics": {
+   "viewCount": "319",
+   "likeCount": "11",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  }
+ }
+]

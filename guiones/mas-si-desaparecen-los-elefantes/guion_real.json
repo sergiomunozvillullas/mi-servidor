@@ -1,0 +1,9 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita).","cine":true,"titulo":"Sin elefantes",
+ "escenas":[
+ {"texto":"¿Qué pasaría si *desaparecen los elefantes*?","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4", "desde": 1, "velocidad": 0.7}},
+ {"texto":"Primero, la selva se *cerraría*: ellos derriban árboles y abren claros.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/11059/11059-720.mp4", "desde": 1, "velocidad": 0.7}},
+ {"texto":"Luego, muchas semillas *no viajarían*: las dispersan en sus excrementos.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/3668/3668-1080.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"En épocas secas cavan *pozos* que otros animales usan para beber.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/11088/11088-720.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Por eso se les llama *ingenieros del ecosistema*.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/3683/3683-1080.mp4", "desde": 1, "velocidad": 0.7}},
+ {"texto":"Cuando cae uno, se *nota* en toda la sabana.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4", "desde": 1, "velocidad": 0.7}}
+ ]}

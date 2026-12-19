@@ -1,0 +1,20 @@
+{
+ "carpeta": "supervivencia",
+ "tema": "corriente de resaca",
+ "titulo": "NUNCA nades contra una corriente de resaca 🌊",
+ "descripcion": "Las corrientes de resaca arrastran hacia mar abierto, pero no hunden. Los servicios de socorrismo recomiendan no luchar contra ellas, nadar en paralelo a la orilla hasta salir, o flotar y pedir ayuda. Consejo informativo, no sustituye la indicación del socorrista. Imágenes reales: Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NOAA: Rip currents https://www.weather.gov/safety/ripcurrent",
+  "Cruz Roja: consejos en la playa https://www.cruzroja.es"
+ ],
+ "hashtags": [
+  "#supervivencia",
+  "#playa",
+  "#seguridad",
+  "#nuncahagasesto"
+ ],
+ "miniatura": "NUNCA *NADES* ASÍ",
+ "prueba": "",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

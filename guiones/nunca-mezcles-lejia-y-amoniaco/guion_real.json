@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Lejía y amoníaco",
+ "escenas": [
+  {
+   "texto": "Nunca mezcles *lejía* con *amoníaco*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/36522/36522-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Juntos producen *cloraminas*: gases tóxicos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44818/44818-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Irritan los *ojos*, la garganta y los pulmones.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32291/32291-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si lo has hecho, *sal* de la habitación y ventila.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42734/42734-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ni siquiera uses *dos* productos a la vez. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29385/29385-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

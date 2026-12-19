@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "youtube#video",
+  "etag": "a1iANXvGUgVcgLORi3A5ElAwFP8",
+  "id": "VLkOQJoeGPE",
+  "snippet": {
+   "publishedAt": "2025-06-05T02:12:20Z",
+   "channelId": "UCM_qnlJwGLyyGqkDXZtBuMw",
+   "title": "Solve City - GTA Cinematic Teaser | FiveM 4K",
+   "description": "➤ Join The Birdnest: https://discord.gg/gRRvqfT\n➤ Bonus Content: https://www.tiktok.com/@birdmangta\n\nYour support means the world to me! If you enjoyed the video, please give it a like, share it with others, and hit that subscribe button!\n\n➤ Join Solve City: https://discord.gg/solve-city\n\n*VISUALS BY BIRDMAN™*\n\n#gta5 #fivem #gtaroleplay #gtacinematic #birdmangta",
+   "thumbnails": {
+    "default": {
+     "url": "https://i.ytimg.com/vi/VLkOQJoeGPE/default.jpg",
+     "width": 120,
+     "height": 90
+    },
+    "medium": {
+     "url": "https://i.ytimg.com/vi/VLkOQJoeGPE/mqdefault.jpg",
+     "width": 320,
+     "height": 180
+    },
+    "high": {
+     "url": "https://i.ytimg.com/vi/VLkOQJoeGPE/hqdefault.jpg",
+     "width": 480,
+     "height": 360
+    },
+    "standard": {
+     "url": "https://i.ytimg.com/vi/VLkOQJoeGPE/sddefault.jpg",
+     "width": 640,
+     "height": 480
+    },
+    "maxres": {
+     "url": "https://i.ytimg.com/vi/VLkOQJoeGPE/maxresdefault.jpg",
+     "width": 1280,
+     "height": 720
+    }
+   },
+   "channelTitle": "Birdman",
+   "tags": [
+    "Birdman",
+    "Gaming",
+    "Birdman GTA",
+    "GTA 5 Roleplay",
+    "GTA MLO Cinematic",
+    "FiveM MLO",
+    "GTA Loading Screen",
+    "GTA V Mods",
+    "FiveM Mods",
+    "GTA 5 Cinematic Videos",
+    "GTA 5 Roleplay Servers",
+    "FiveM Roleplay",
+    "FiveM"
+   ],
+   "categoryId": "20",
+   "liveBroadcastContent": "none",
+   "defaultLanguage": "en",
+   "localized": {
+    "title": "Solve City - GTA Cinematic Teaser | FiveM 4K",
+    "description": "➤ Join The Birdnest: https://discord.gg/gRRvqfT\n➤ Bonus Content: https://www.tiktok.com/@birdmangta\n\nYour support means the world to me! If you enjoyed the video, please give it a like, share it with others, and hit that subscribe button!\n\n➤ Join Solve City: https://discord.gg/solve-city\n\n*VISUALS BY BIRDMAN™*\n\n#gta5 #fivem #gtaroleplay #gtacinematic #birdmangta"
+   },
+   "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+   "duration": "PT22S",
+   "dimension": "2d",
+   "definition": "hd",
+   "caption": "false",
+   "licensedContent": false,
+   "contentRating": {},
+   "projection": "rectangular"
+  },
+  "statistics": {
+   "viewCount": "147986",
+   "likeCount": "976",
+   "favoriteCount": "0",
+   "commentCount": "28"
+  }
+ }
+]

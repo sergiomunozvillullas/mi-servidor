@@ -1,0 +1,24 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "titulo": "Vice City",
+ "escenas": [
+  {"texto": "Vice City, la ciudad de GTA seis, existe de verdad. Se llama *Miami*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Palmeras, neones y playas que Rockstar recrea en un estado inventado: *Leonida*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/50163/50163-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Coches de lujo al atardecer…",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/35540/35540-720.mp4", "desde": 2, "velocidad": 0.8, "fundido": true}},
+  {"texto": "autopistas que no duermen…",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/34559/34559-1080.mp4", "desde": 1}},
+  {"texto": "y la policía siempre *pisándote los talones*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/17376/17376-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Sus protagonistas, *Lucía y Jason*, planean golpes por todo el estado.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/31380/31380-1080.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Y ya se puede jugar desde el *diecinueve de noviembre*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/35576/35576-720.mp4", "desde": 1}},
+  {"texto": "¿Ya estás recorriendo Leonida? Te leo en los *comentarios*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4", "desde": 1, "velocidad": 0.8}}
+ ]
+}

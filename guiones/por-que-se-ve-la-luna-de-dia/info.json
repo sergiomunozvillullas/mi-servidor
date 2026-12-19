@@ -1,0 +1,20 @@
+{
+ "carpeta": "espacio",
+ "tema": "luna de día",
+ "titulo": "¿Por qué se ve la Luna de día? 🌙",
+ "descripcion": "La Luna orbita la Tierra en unos 27 días y refleja la luz del Sol. En algunas fases está sobre el horizonte durante el día y su luz, reflejada, es lo bastante brillante para verse contra el cielo. Imágenes reales: Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NASA: Moon Phases https://science.nasa.gov/moon/moon-phases/",
+  "Wikipedia: Luna https://es.wikipedia.org/wiki/Luna"
+ ],
+ "hashtags": [
+  "#luna",
+  "#espacio",
+  "#curiosidades",
+  "#ciencia"
+ ],
+ "miniatura": "¿LUNA DE *DÍA*?",
+ "prueba": "OTROS: «¿Por qué…?» cotidiano de casa, 25 s, gancho en 1 s",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

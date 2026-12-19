@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tunguska",
+ "escenas": [
+  {
+   "texto": "Treinta de junio de mil novecientos ocho, Siberia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15453/15453-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un cielo *se enciende* y todo estalla.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47558/47558-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Caen *ochenta millones de árboles*, en dos mil kilómetros cuadrados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10086/10086-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero no hay *ningún cráter*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Lo más probable: un asteroide que *estalló en el aire*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14428/14428-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "",
+ "escenas": [
+  {
+   "texto": "Son las tres de la mañana. Te despierta un ruido en el pasillo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33396/33396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Sales despacio. Todas las puertas están cerradas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34349/34349-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Menos *una*: la tuya, que dejaste cerrada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34079/34079-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Detrás de ti, alguien *respira*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "No mires. Nunca mires. ¿Tú te girarías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33866/33866-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

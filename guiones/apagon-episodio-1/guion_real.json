@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ficción.",
+ "cine": true,
+ "titulo": "Apagón",
+ "escenas": [
+  {
+   "texto": "Son las *tres de la madrugada* y todo se apaga.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3526/3526-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Silencio. Ni luz, ni nevera, ni *wifi*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48919/48919-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Primera regla: usa una *linterna*, no velas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44293/44293-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Las velas son una causa habitual de *incendios en casa*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3458/3458-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Segunda: no abras la nevera. Cerrada, conserva la comida unas *cuatro horas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y entonces oyes un *ruido* en la puerta…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41748/41748-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Abres? Mañana, *episodio 2*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31379/31379-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ],
+ "tono": "neon"
+}

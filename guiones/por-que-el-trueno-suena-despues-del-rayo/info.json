@@ -1,0 +1,20 @@
+{
+ "carpeta": "ciencia",
+ "tema": "trueno y rayo",
+ "titulo": "¿Por qué el trueno suena después del rayo? ⛈️",
+ "descripcion": "La luz llega casi al instante y el sonido viaja en el aire a unos 343 m/s, es decir, unos tres segundos por kilómetro. Contar los segundos entre rayo y trueno estima la distancia de la tormenta. Imágenes reales: Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NOAA: Lightning safety https://www.weather.gov/safety/lightning-science-thunder",
+  "Wikipedia: Velocidad del sonido https://es.wikipedia.org/wiki/Velocidad_del_sonido"
+ ],
+ "hashtags": [
+  "#tormenta",
+  "#ciencia",
+  "#fisica",
+  "#curiosidades"
+ ],
+ "miniatura": "RAYO *ANTES* QUE TRUENO",
+ "prueba": "OTROS: «¿Por qué…?» cotidiano de casa, 25 s, gancho en 1 s",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

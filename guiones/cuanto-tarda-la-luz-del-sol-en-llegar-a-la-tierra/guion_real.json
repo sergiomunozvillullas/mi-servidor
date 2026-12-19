@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "8:20",
+ "escenas": [
+  {
+   "texto": "¿Cuánto tarda la luz del Sol en llegar a ti? Cuenta atrás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3671/3671-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Tres… dos… uno… ¡sale del Sol!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31793/31793-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Viaja a trescientos mil kilómetros *por segundo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4124/4124-1080.mp4",
+    "desde": 1,
+    "velocidad": 1.0
+   }
+  },
+  {
+   "texto": "Y aun así, la Tierra está a *ciento cincuenta millones* de kilómetros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Resultado: *ocho minutos y veinte segundos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6850/6850-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Si el Sol se apagara ahora, lo sabrías *ocho minutos* después. ¿Lo imaginabas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9582/9582-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita). Historia de ficción original.",
+ "escenas": [
+  {
+   "texto": "Conduces de noche. Tu coche se *para* frente a una casa vieja.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Hay una luz encendida en el piso de arriba.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5291/5291-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Pero la casa lleva años abandonada. Lo dice el mapa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24920/24920-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una sombra cruza la ventana.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2632/2632-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y el móvil te vibra: «*Sube*».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2488/2488-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No tienes cobertura. *Nunca la tuviste*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

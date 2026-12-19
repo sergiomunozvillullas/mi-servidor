@@ -1,0 +1,20 @@
+{
+ "carpeta": "espacio",
+ "tema": "la gran mancha roja de jupiter",
+ "titulo": "La tormenta de Júpiter MÁS GRANDE que la Tierra 🌀",
+ "miniatura": "TORMENTA *GIGANTE*",
+ "hashtags": [
+  "#jupiter",
+  "#espacio",
+  "#nasa",
+  "#curiosidades"
+ ],
+ "estilo": "cine",
+ "prueba": "",
+ "descripcion": "La Gran Mancha Roja es un anticiclón de Júpiter más ancho que la Tierra, con vientos de más de 400 km/h, observado desde hace más de 150 años y cada vez más pequeño. Vídeos reales: NASA (dominio público).",
+ "fuentes": [
+  "NASA – Jupiter's Great Red Spot https://science.nasa.gov/jupiter/jupiters-great-red-spot/",
+  "NASA Hubble – Jupiter's Great Red Spot shrinks and grows https://science.nasa.gov/missions/hubble/"
+ ],
+ "ambiente_forzado": "misterio"
+}

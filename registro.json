@@ -1,0 +1,3943 @@
+[
+ {
+  "t": "2026-12-10T08:24:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-se-te-pone-la-piel-de-gallina» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-se-te-pone-la-piel-de-gallina"
+ },
+ {
+  "t": "2026-12-10T08:24:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «los-platanos-son-radiactivos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/los-platanos-son-radiactivos"
+ },
+ {
+  "t": "2026-12-10T08:24:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-manuscrito-que-nadie-puede-leer» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-manuscrito-que-nadie-puede-leer"
+ },
+ {
+  "t": "2026-12-10T08:24:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «nunca-mezcles-lejia-con-amoniaco» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/nunca-mezcles-lejia-con-amoniaco"
+ },
+ {
+  "t": "2026-12-10T08:24:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «escuchas-tu-nombre-en-el-bosque» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/escuchas-tu-nombre-en-el-bosque"
+ },
+ {
+  "t": "2026-12-10T09:23:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-se-arrugan-los-dedos-en-el-agua",
+  "url": "https://youtu.be/-vyvi3ZB3Uk"
+ },
+ {
+  "t": "2026-12-10T09:23:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-nos-da-hipo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-nos-da-hipo"
+ },
+ {
+  "t": "2026-12-10T09:23:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-se-ve-la-luna-de-dia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-se-ve-la-luna-de-dia"
+ },
+ {
+  "t": "2026-12-10T09:23:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-trueno-suena-despues-del-rayo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-trueno-suena-despues-del-rayo"
+ },
+ {
+  "t": "2026-12-10T09:23:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-cielo-es-azul» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-cielo-es-azul"
+ },
+ {
+  "t": "2026-12-10T10:23:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-es-el-efecto-leidenfrost",
+  "url": "https://youtu.be/FgSIvelFcUE"
+ },
+ {
+  "t": "2026-12-10T10:23:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-te-acerques-a-un-cable-caido",
+  "url": "https://youtu.be/YuYT61hjt50"
+ },
+ {
+  "t": "2026-12-10T11:23:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
+  "url": "https://youtu.be/G2i8xTkdxQs"
+ },
+ {
+  "t": "2026-12-10T11:23:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/las-vacas-tienen-mejores-amigas",
+  "url": "https://youtu.be/HzvKOltMIgI"
+ },
+ {
+  "t": "2026-12-10T12:23:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-se-te-pone-la-piel-de-gallina",
+  "url": "https://youtu.be/32OTiqJbp24"
+ },
+ {
+  "t": "2026-12-10T12:23:26+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Y si tu caballo reconoce tu cara? 🐴» está despegando: +58 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/y-si-tu-caballo-recuerda-tu-cara",
+  "url": "https://youtu.be/gOnhKAd6ZYs"
+ },
+ {
+  "t": "2026-12-10T14:23:27+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/los-platanos-son-radiactivos",
+  "url": "https://youtu.be/Ki2iUl10Jh4"
+ },
+ {
+  "t": "2026-12-10T14:23:27+00:00",
+  "tipo": "alerta",
+  "texto": "«En Venus un día dura más que un año 🪐» está despegando: +25 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
+  "url": "https://youtu.be/G2i8xTkdxQs"
+ },
+ {
+  "t": "2026-12-10T15:23:28+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué es el efecto Leidenfrost? 💧🔥» está despegando: +33 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/que-es-el-efecto-leidenfrost",
+  "url": "https://youtu.be/FgSIvelFcUE"
+ },
+ {
+  "t": "2026-12-10T19:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/gta6-vice-city-inspirada-en-miami",
+  "url": "https://youtu.be/E8hY6VSSrVg"
+ },
+ {
+  "t": "2026-12-10T19:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-manuscrito-que-nadie-puede-leer",
+  "url": "https://youtu.be/Aw8DKm_2oy4"
+ },
+ {
+  "t": "2026-12-10T19:23:47+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Y si tu caballo reconoce tu cara? 🐴» está despegando: +433 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/y-si-tu-caballo-recuerda-tu-cara",
+  "url": "https://youtu.be/gOnhKAd6ZYs"
+ },
+ {
+  "t": "2026-12-10T19:23:47+00:00",
+  "tipo": "alerta",
+  "texto": "«Las vacas tienen mejores amigas 🐄» está despegando: +346 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/las-vacas-tienen-mejores-amigas",
+  "url": "https://youtu.be/HzvKOltMIgI"
+ },
+ {
+  "t": "2026-12-10T19:23:47+00:00",
+  "tipo": "alerta",
+  "texto": "«Los plátanos son radiactivos 🍌» está despegando: +152 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/los-platanos-son-radiactivos",
+  "url": "https://youtu.be/Ki2iUl10Jh4"
+ },
+ {
+  "t": "2026-12-10T20:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-mezcles-lejia-con-amoniaco",
+  "url": "https://youtu.be/V5AFn7h-n08"
+ },
+ {
+  "t": "2026-12-10T20:23:44+00:00",
+  "tipo": "alerta",
+  "texto": "«En Venus un día dura más que un año 🪐» está despegando: +66 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
+  "url": "https://youtu.be/G2i8xTkdxQs"
+ },
+ {
+  "t": "2026-12-10T21:23:45+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/escuchas-tu-nombre-en-el-bosque",
+  "url": "https://youtu.be/1v00AujdI-A"
+ },
+ {
+  "t": "2026-12-10T22:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué es el efecto Leidenfrost? 💧🔥» está despegando: +106 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/que-es-el-efecto-leidenfrost",
+  "url": "https://youtu.be/FgSIvelFcUE"
+ },
+ {
+  "t": "2026-12-10T23:23:44+00:00",
+  "tipo": "programado",
+  "texto": "«Las abejas bailan para hablar 🐝 #Shorts» subido y programado para el 12/12/2026 a las 09:00",
+  "ruta": "shorts/las-abejas-bailan-para-hablar",
+  "cuando": "2026-12-12T09:00:00+01:00",
+  "url": "https://youtu.be/4tOSPbIjDq0"
+ },
+ {
+  "t": "2026-12-10T23:23:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/las-abejas-bailan-para-hablar"
+ },
+ {
+  "t": "2026-12-11T00:23:54+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-11T00:23:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «las-abejas-bailan-para-hablar» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/las-abejas-bailan-para-hablar"
+ },
+ {
+  "t": "2026-12-11T02:27:01+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-pesa-una-ballena-azul",
+  "texto": "«¿Cuánto pesa una ballena azul? 🐋» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-11T02:27:12+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-pesa-una-nube",
+  "texto": "«¿Cuánto pesa una nube? ☁️» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-11T02:27:24+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-pesa-la-tierra",
+  "texto": "«¿Cuánto pesa la Tierra? 🌍» renderizado y en cola (ciencia_tarde, 15:00)"
+ },
+ {
+  "t": "2026-12-11T02:27:39+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/3-animales-que-demuestran-amor-2",
+  "texto": "«Más animales que demuestran amor 💛» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-11T02:27:56+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/3-animales-con-memoria-brutal",
+  "texto": "«3 animales con una memoria brutal 🧠» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-11T02:28:45+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-tenemos-hipo",
+  "texto": "«¿Por qué nos da hipo? 😳» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-11T02:29:02+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-lloramos",
+  "texto": "«¿Por qué lloramos? 😢» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-11T02:29:22+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-se-nos-duerme-el-pie",
+  "texto": "«¿Por qué se te duerme el pie? 🦶» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-11T02:29:43+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares",
+  "texto": "«¿Para qué sirven las huellas dactilares? 🖐️» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-11T02:30:05+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion",
+  "texto": "«El barco que apareció sin tripulación 🚢» renderizado y en cola (🎞️ Tarde (largo), 07:00)"
+ },
+ {
+  "t": "2026-12-11T02:30:30+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/roanoke-la-colonia-perdida",
+  "texto": "«La colonia que desapareció 🏝️» renderizado y en cola (tarde_2_b, 18:30)"
+ },
+ {
+  "t": "2026-12-11T02:31:23+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⚡» renderizado y en cola (tarde_b, 10:30)"
+ },
+ {
+  "t": "2026-12-11T02:31:55+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/nunca-nades-contra-la-corriente",
+  "texto": "«NUNCA nades contra la corriente 🏊» renderizado y en cola (noche_b, 20:30)"
+ },
+ {
+  "t": "2026-12-11T02:32:28+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/vice-city-de-1986-a-hoy",
+  "texto": "«Vice City: de 1986 a hoy 💜 #GTA6» renderizado y en cola (🎮 GTA 6 · 20:00)"
+ },
+ {
+  "t": "2026-12-11T02:33:04+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-casa-del-final-del-pasillo",
+  "texto": "«La casa del final del pasillo 👻» renderizado y en cola (🌌 Trasnoche, 22:00)"
+ },
+ {
+  "t": "2026-12-11T02:33:43+00:00",
+  "tipo": "cola",
+  "ruta": "largos/tres-misterios-reales-sin-resolver",
+  "texto": "«3 misterios REALES sin resolver (para ver antes de dormir) 🌙» renderizado y en cola (🌙 Noche, 15:30)"
+ },
+ {
+  "t": "2026-12-11T03:24:02+00:00",
+  "tipo": "programado",
+  "texto": "«Vice City: de 1986 a hoy 💜 #GTA6 #Shorts» subido y programado para el 11/12/2026 a las 20:00",
+  "ruta": "shorts/vice-city-de-1986-a-hoy",
+  "cuando": "2026-12-11T20:00:00+01:00",
+  "url": "https://youtu.be/utrDavb8rAs"
+ },
+ {
+  "t": "2026-12-11T03:24:06+00:00",
+  "tipo": "programado",
+  "texto": "«El barco que apareció sin tripulación 🚢 #Shorts» subido y programado para el 11/12/2026 a las 07:00",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion",
+  "cuando": "2026-12-11T07:00:00+01:00",
+  "url": "https://youtu.be/Jrh9h4LISp8"
+ },
+ {
+  "t": "2026-12-11T03:24:11+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué se te duerme el pie? 🦶 #Shorts» subido y programado para el 11/12/2026 a las 08:45",
+  "ruta": "shorts/por-que-se-nos-duerme-el-pie",
+  "cuando": "2026-12-11T08:45:00+01:00",
+  "url": "https://youtu.be/3lyVaev14-o"
+ },
+ {
+  "t": "2026-12-11T03:24:16+00:00",
+  "tipo": "programado",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⚡ #Shorts» subido y programado para el 11/12/2026 a las 10:30",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta",
+  "cuando": "2026-12-11T10:30:00+01:00",
+  "url": "https://youtu.be/bnjxBqMbSd4"
+ },
+ {
+  "t": "2026-12-11T03:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Videojuegos 🎮, GTA 6 · Serie completa",
+  "ruta": "shorts/vice-city-de-1986-a-hoy"
+ },
+ {
+  "t": "2026-12-11T03:24:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion"
+ },
+ {
+  "t": "2026-12-11T03:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Curiosidades 💡",
+  "ruta": "shorts/por-que-se-nos-duerme-el-pie"
+ },
+ {
+  "t": "2026-12-11T03:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta"
+ },
+ {
+  "t": "2026-12-11T04:24:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «vice-city-de-1986-a-hoy» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/vice-city-de-1986-a-hoy"
+ },
+ {
+  "t": "2026-12-11T04:24:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «carroll-a-deering-el-barco-sin-tripulacion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion"
+ },
+ {
+  "t": "2026-12-11T04:24:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-se-nos-duerme-el-pie» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-se-nos-duerme-el-pie"
+ },
+ {
+  "t": "2026-12-11T04:24:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «nunca-te-refugies-bajo-un-arbol-en-una-tormenta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta"
+ },
+ {
+  "t": "2026-12-11T06:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion",
+  "url": "https://youtu.be/Jrh9h4LISp8"
+ },
+ {
+  "t": "2026-12-11T07:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto pesa una nube? ☁️ #Shorts» subido y programado para el 11/12/2026 a las 11:30",
+  "ruta": "shorts/cuanto-pesa-una-nube",
+  "cuando": "2026-12-11T11:30:00+01:00",
+  "url": "https://youtu.be/qGE8ckOKbhc"
+ },
+ {
+  "t": "2026-12-11T07:23:53+00:00",
+  "tipo": "programado",
+  "texto": "«Más animales que demuestran amor 💛 #Shorts» subido y programado para el 11/12/2026 a las 12:00",
+  "ruta": "shorts/3-animales-que-demuestran-amor-2",
+  "cuando": "2026-12-11T12:00:00+01:00",
+  "url": "https://youtu.be/-bGYjAthSWQ"
+ },
+ {
+  "t": "2026-12-11T07:23:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-nos-da-hipo",
+  "url": "https://youtu.be/y9E9ThexhAI"
+ },
+ {
+  "t": "2026-12-11T07:23:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/cuanto-pesa-una-nube"
+ },
+ {
+  "t": "2026-12-11T07:23:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/3-animales-que-demuestran-amor-2"
+ },
+ {
+  "t": "2026-12-11T08:23:52+00:00",
+  "tipo": "programado",
+  "texto": "«3 animales con una memoria brutal 🧠 #Shorts» subido y programado para el 11/12/2026 a las 12:30",
+  "ruta": "shorts/3-animales-con-memoria-brutal",
+  "cuando": "2026-12-11T12:30:00+01:00",
+  "url": "https://youtu.be/hyCRqffyBPQ"
+ },
+ {
+  "t": "2026-12-11T08:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto pesa la Tierra? 🌍 #Shorts» subido y programado para el 11/12/2026 a las 15:00",
+  "ruta": "shorts/cuanto-pesa-la-tierra",
+  "cuando": "2026-12-11T15:00:00+01:00",
+  "url": "https://youtu.be/kSfilxTQJ4c"
+ },
+ {
+  "t": "2026-12-11T08:24:04+00:00",
+  "tipo": "programado",
+  "texto": "«3 misterios REALES sin resolver (para ver antes de dormir) 🌙» subido y programado para el 11/12/2026 a las 15:30",
+  "ruta": "largos/tres-misterios-reales-sin-resolver",
+  "cuando": "2026-12-11T15:30:00+01:00",
+  "url": "https://youtu.be/Jlsh7AqMxGY"
+ },
+ {
+  "t": "2026-12-11T08:24:10+00:00",
+  "tipo": "programado",
+  "texto": "«La colonia que desapareció 🏝️ #Shorts» subido y programado para el 11/12/2026 a las 18:30",
+  "ruta": "shorts/roanoke-la-colonia-perdida",
+  "cuando": "2026-12-11T18:30:00+01:00",
+  "url": "https://youtu.be/ssIvYvoZslU"
+ },
+ {
+  "t": "2026-12-11T08:24:17+00:00",
+  "tipo": "programado",
+  "texto": "«NUNCA nades contra la corriente 🏊 #Shorts» subido y programado para el 11/12/2026 a las 20:30",
+  "ruta": "shorts/nunca-nades-contra-la-corriente",
+  "cuando": "2026-12-11T20:30:00+01:00",
+  "url": "https://youtu.be/oDUi2iaK0Cc"
+ },
+ {
+  "t": "2026-12-11T08:24:22+00:00",
+  "tipo": "programado",
+  "texto": "«La casa del final del pasillo 👻 #Shorts» subido y programado para el 11/12/2026 a las 22:00",
+  "ruta": "shorts/la-casa-del-final-del-pasillo",
+  "cuando": "2026-12-11T22:00:00+01:00",
+  "url": "https://youtu.be/eYIF_R99e0w"
+ },
+ {
+  "t": "2026-12-11T08:24:28+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué nos da hipo? 😳 #Shorts» subido y programado para el 12/12/2026 a las 08:15",
+  "ruta": "shorts/por-que-tenemos-hipo",
+  "cuando": "2026-12-12T08:15:00+01:00",
+  "url": "https://youtu.be/AmWSLj4-mRU"
+ },
+ {
+  "t": "2026-12-11T08:24:36+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto pesa una ballena azul? 🐋 #Shorts» subido y programado para el 12/12/2026 a las 11:00",
+  "ruta": "shorts/cuanto-pesa-una-ballena-azul",
+  "cuando": "2026-12-12T11:00:00+01:00",
+  "url": "https://youtu.be/cC5UiX6-NFg"
+ },
+ {
+  "t": "2026-12-11T08:24:43+00:00",
+  "tipo": "programado",
+  "texto": "«¿Para qué sirven las huellas dactilares? 🖐️ #Shorts» subido y programado para el 12/12/2026 a las 11:30",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares",
+  "cuando": "2026-12-12T11:30:00+01:00",
+  "url": "https://youtu.be/JiGDlzGuG1k"
+ },
+ {
+  "t": "2026-12-11T08:24:45+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-lloras-cuando-te-emocionas",
+  "url": "https://youtu.be/3Xy1zcVFHYI"
+ },
+ {
+  "t": "2026-12-11T08:24:45+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-se-nos-duerme-el-pie",
+  "url": "https://youtu.be/3lyVaev14-o"
+ },
+ {
+  "t": "2026-12-11T08:24:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/3-animales-con-memoria-brutal"
+ },
+ {
+  "t": "2026-12-11T08:24:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Espacio 🪐",
+  "ruta": "shorts/cuanto-pesa-la-tierra"
+ },
+ {
+  "t": "2026-12-11T08:24:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Misterio 🕵️",
+  "ruta": "largos/tres-misterios-reales-sin-resolver"
+ },
+ {
+  "t": "2026-12-11T08:24:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/roanoke-la-colonia-perdida"
+ },
+ {
+  "t": "2026-12-11T08:24:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/nunca-nades-contra-la-corriente"
+ },
+ {
+  "t": "2026-12-11T08:24:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/la-casa-del-final-del-pasillo"
+ },
+ {
+  "t": "2026-12-11T08:24:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Curiosidades 💡",
+  "ruta": "shorts/por-que-tenemos-hipo"
+ },
+ {
+  "t": "2026-12-11T08:24:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/cuanto-pesa-una-ballena-azul"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "alerta",
+  "texto": "«El Vuelo 19: cinco aviones desaparecidos 🛩️» está despegando: +59 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/el-vuelo-19-desaparecio-en-1945",
+  "url": "https://youtu.be/3uP_-sMoxv8"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-pesa-una-nube» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-pesa-una-nube"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «3-animales-que-demuestran-amor-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/3-animales-que-demuestran-amor-2"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «3-animales-con-memoria-brutal» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/3-animales-con-memoria-brutal"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-pesa-la-tierra» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-pesa-la-tierra"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «tres-misterios-reales-sin-resolver» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/tres-misterios-reales-sin-resolver"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «roanoke-la-colonia-perdida» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/roanoke-la-colonia-perdida"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «nunca-nades-contra-la-corriente» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/nunca-nades-contra-la-corriente"
+ },
+ {
+  "t": "2026-12-11T08:24:55+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-casa-del-final-del-pasillo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-casa-del-final-del-pasillo"
+ },
+ {
+  "t": "2026-12-11T09:23:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-se-ve-la-luna-de-dia",
+  "url": "https://youtu.be/FIJtF6mwW_0"
+ },
+ {
+  "t": "2026-12-11T09:23:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-trueno-suena-despues-del-rayo",
+  "url": "https://youtu.be/iC98N6XXnUI"
+ },
+ {
+  "t": "2026-12-11T09:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-tenemos-hipo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-tenemos-hipo"
+ },
+ {
+  "t": "2026-12-11T09:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-pesa-una-ballena-azul» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-pesa-una-ballena-azul"
+ },
+ {
+  "t": "2026-12-11T09:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-tenemos-huellas-dactilares» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares"
+ },
+ {
+  "t": "2026-12-11T10:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-cielo-es-azul",
+  "url": "https://youtu.be/ibr8bR2vnJc"
+ },
+ {
+  "t": "2026-12-11T10:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta",
+  "url": "https://youtu.be/bnjxBqMbSd4"
+ },
+ {
+  "t": "2026-12-11T11:23:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-pesa-una-nube",
+  "url": "https://youtu.be/qGE8ckOKbhc"
+ },
+ {
+  "t": "2026-12-11T11:23:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/3-animales-que-demuestran-amor-2",
+  "url": "https://youtu.be/-bGYjAthSWQ"
+ },
+ {
+  "t": "2026-12-11T12:23:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/3-animales-con-memoria-brutal",
+  "url": "https://youtu.be/hyCRqffyBPQ"
+ },
+ {
+  "t": "2026-12-11T12:23:34+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el trueno suena después del rayo? ⛈️» está despegando: +40 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-el-trueno-suena-despues-del-rayo",
+  "url": "https://youtu.be/iC98N6XXnUI"
+ },
+ {
+  "t": "2026-12-11T13:23:29+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el cielo es azul? 🌤️» está despegando: +55 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-el-cielo-es-azul",
+  "url": "https://youtu.be/ibr8bR2vnJc"
+ },
+ {
+  "t": "2026-12-11T14:23:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-pesa-la-tierra",
+  "url": "https://youtu.be/kSfilxTQJ4c"
+ },
+ {
+  "t": "2026-12-11T14:23:28+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se ve la Luna de día? 🌙» está despegando: +64 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/por-que-se-ve-la-luna-de-dia",
+  "url": "https://youtu.be/FIJtF6mwW_0"
+ },
+ {
+  "t": "2026-12-11T14:23:28+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⚡» está despegando: +87 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta",
+  "url": "https://youtu.be/bnjxBqMbSd4"
+ },
+ {
+  "t": "2026-12-11T15:23:33+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/tres-misterios-reales-sin-resolver",
+  "url": "https://youtu.be/Jlsh7AqMxGY"
+ },
+ {
+  "t": "2026-12-11T16:23:30+00:00",
+  "tipo": "alerta",
+  "texto": "«El barco que apareció sin tripulación 🚢» está despegando: +75 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion",
+  "url": "https://youtu.be/Jrh9h4LISp8"
+ },
+ {
+  "t": "2026-12-11T18:23:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/roanoke-la-colonia-perdida",
+  "url": "https://youtu.be/ssIvYvoZslU"
+ },
+ {
+  "t": "2026-12-11T18:23:29+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué nos da hipo? 😮» está despegando: +22 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-nos-da-hipo",
+  "url": "https://youtu.be/y9E9ThexhAI"
+ },
+ {
+  "t": "2026-12-12T01:23:43+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué lloramos? 😢 #Shorts» subido y programado para el 13/12/2026 a las 09:00",
+  "ruta": "shorts/por-que-lloramos",
+  "cuando": "2026-12-13T09:00:00+01:00",
+  "url": "https://youtu.be/XLXjKX5YKjc"
+ },
+ {
+  "t": "2026-12-12T01:23:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/vice-city-de-1986-a-hoy",
+  "url": "https://youtu.be/utrDavb8rAs"
+ },
+ {
+  "t": "2026-12-12T01:23:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-nades-contra-la-corriente",
+  "url": "https://youtu.be/oDUi2iaK0Cc"
+ },
+ {
+  "t": "2026-12-12T01:23:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-casa-del-final-del-pasillo",
+  "url": "https://youtu.be/eYIF_R99e0w"
+ },
+ {
+  "t": "2026-12-12T01:23:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Curiosidades 💡",
+  "ruta": "shorts/por-que-lloramos"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué nos da hipo? 😮» está despegando: +727 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/por-que-nos-da-hipo",
+  "url": "https://youtu.be/y9E9ThexhAI"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se ve la Luna de día? 🌙» está despegando: +353 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/por-que-se-ve-la-luna-de-dia",
+  "url": "https://youtu.be/FIJtF6mwW_0"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el trueno suena después del rayo? ⛈️» está despegando: +572 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/por-que-el-trueno-suena-despues-del-rayo",
+  "url": "https://youtu.be/iC98N6XXnUI"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el cielo es azul? 🌤️» está despegando: +426 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/por-que-el-cielo-es-azul",
+  "url": "https://youtu.be/ibr8bR2vnJc"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«El barco que apareció sin tripulación 🚢» está despegando: +655 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/carroll-a-deering-el-barco-sin-tripulacion",
+  "url": "https://youtu.be/Jrh9h4LISp8"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se te duerme el pie? 🦶» está despegando: +509 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/por-que-se-nos-duerme-el-pie",
+  "url": "https://youtu.be/3lyVaev14-o"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⚡» está despegando: +472 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/nunca-te-refugies-bajo-un-arbol-en-una-tormenta",
+  "url": "https://youtu.be/bnjxBqMbSd4"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cuánto pesa una nube? ☁️» está despegando: +493 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/cuanto-pesa-una-nube",
+  "url": "https://youtu.be/qGE8ckOKbhc"
+ },
+ {
+  "t": "2026-12-12T01:23:54+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-12T02:05:17+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-luna-no-es-mas-grande-al-salir",
+  "texto": "«¿Por qué la Luna parece ENORME al salir? 🌙» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-12T02:05:28+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/piel-de-gallina-con-una-cancion",
+  "texto": "«¿Por qué te da piel de gallina con una canción? 🎶» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-12T02:05:40+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-nieve-es-blanca-aunque-el-agua-no",
+  "texto": "«¿Por qué la nieve es blanca? ❄️» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-12T02:23:42+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué la Luna parece ENORME al salir? 🌙 #Shorts» subido y programado para el 13/12/2026 a las 08:15",
+  "ruta": "shorts/la-luna-no-es-mas-grande-al-salir",
+  "cuando": "2026-12-13T08:15:00+01:00",
+  "url": "https://youtu.be/Zu3mQYbVgZ8"
+ },
+ {
+  "t": "2026-12-12T02:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué te da piel de gallina con una canción? 🎶 #Shorts» subido y programado para el 13/12/2026 a las 11:00",
+  "ruta": "shorts/piel-de-gallina-con-una-cancion",
+  "cuando": "2026-12-13T11:00:00+01:00",
+  "url": "https://youtu.be/DpvUSnugESw"
+ },
+ {
+  "t": "2026-12-12T02:23:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/la-luna-no-es-mas-grande-al-salir"
+ },
+ {
+  "t": "2026-12-12T02:23:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/piel-de-gallina-con-una-cancion"
+ },
+ {
+  "t": "2026-12-12T02:23:54+00:00",
+  "tipo": "alerta",
+  "texto": "«En Venus un día dura más que un año 🪐» está despegando: +66 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
+  "url": "https://youtu.be/G2i8xTkdxQs"
+ },
+ {
+  "t": "2026-12-12T02:23:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-lloramos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-lloramos"
+ },
+ {
+  "t": "2026-12-12T03:23:46+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-luna-no-es-mas-grande-al-salir» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-luna-no-es-mas-grande-al-salir"
+ },
+ {
+  "t": "2026-12-12T03:23:46+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «piel-de-gallina-con-una-cancion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/piel-de-gallina-con-una-cancion"
+ },
+ {
+  "t": "2026-12-12T06:23:48+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué es el efecto Leidenfrost? 💧🔥» está despegando: +88 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/que-es-el-efecto-leidenfrost",
+  "url": "https://youtu.be/FgSIvelFcUE"
+ },
+ {
+  "t": "2026-12-12T07:23:37+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-tenemos-hipo",
+  "url": "https://youtu.be/AmWSLj4-mRU"
+ },
+ {
+  "t": "2026-12-12T07:23:38+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se te pone la piel de gallina? 🥶» está despegando: +107 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-se-te-pone-la-piel-de-gallina",
+  "url": "https://youtu.be/32OTiqJbp24"
+ },
+ {
+  "t": "2026-12-12T08:23:38+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/las-abejas-bailan-para-hablar",
+  "url": "https://youtu.be/4tOSPbIjDq0"
+ },
+ {
+  "t": "2026-12-12T10:23:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-pesa-una-ballena-azul",
+  "url": "https://youtu.be/cC5UiX6-NFg"
+ },
+ {
+  "t": "2026-12-12T11:23:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares",
+  "url": "https://youtu.be/JiGDlzGuG1k"
+ },
+ {
+  "t": "2026-12-12T12:23:38+00:00",
+  "tipo": "alerta",
+  "texto": "«Las vacas tienen mejores amigas 🐄» está despegando: +68 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/las-vacas-tienen-mejores-amigas",
+  "url": "https://youtu.be/HzvKOltMIgI"
+ },
+ {
+  "t": "2026-12-12T12:23:38+00:00",
+  "tipo": "alerta",
+  "texto": "«Las abejas bailan para hablar 🐝» está despegando: +30 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/las-abejas-bailan-para-hablar",
+  "url": "https://youtu.be/4tOSPbIjDq0"
+ },
+ {
+  "t": "2026-12-12T13:23:42+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cuánto pesa una ballena azul? 🐋» está despegando: +212 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cuanto-pesa-una-ballena-azul",
+  "url": "https://youtu.be/cC5UiX6-NFg"
+ },
+ {
+  "t": "2026-12-12T14:23:48+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Para qué sirven las huellas dactilares? 🖐️» está despegando: +133 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-tenemos-huellas-dactilares",
+  "url": "https://youtu.be/JiGDlzGuG1k"
+ },
+ {
+  "t": "2026-12-12T15:23:52+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué nos da hipo? 😳» está despegando: +106 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-tenemos-hipo",
+  "url": "https://youtu.be/AmWSLj4-mRU"
+ },
+ {
+  "t": "2026-12-12T23:23:42+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué la nieve es blanca? ❄️ #Shorts» subido y programado para el 14/12/2026 a las 09:00",
+  "ruta": "shorts/la-nieve-es-blanca-aunque-el-agua-no",
+  "cuando": "2026-12-14T09:00:00+01:00",
+  "url": "https://youtu.be/s7NjOyLjT7g"
+ },
+ {
+  "t": "2026-12-12T23:23:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/la-nieve-es-blanca-aunque-el-agua-no"
+ },
+ {
+  "t": "2026-12-13T00:23:47+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-13T00:23:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-nieve-es-blanca-aunque-el-agua-no» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-nieve-es-blanca-aunque-el-agua-no"
+ },
+ {
+  "t": "2026-12-13T02:21:51+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra",
+  "texto": "«¿Cuánto tarda la luz del Sol en llegar a ti? ☀️» renderizado y en cola (ciencia_tarde, 15:00)"
+ },
+ {
+  "t": "2026-12-13T02:22:15+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel",
+  "texto": "«¿Cuánto pesa la Torre Eiffel? 🗼» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-13T02:22:26+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer",
+  "texto": "«¿Cuánto tarda en desaparecer una botella de plástico? ♻️» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-13T02:22:38+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-lloramos-al-cortar-cebolla",
+  "texto": "«¿Por qué lloras al cortar cebolla? 🧅» renderizado y en cola (📺 Mañana (largo), 10:00)"
+ },
+ {
+  "t": "2026-12-13T02:22:53+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-el-pan-se-pone-duro",
+  "texto": "«¿Por qué el pan se pone duro? 🍞» renderizado y en cola (manana_2_b, 09:30)"
+ },
+ {
+  "t": "2026-12-13T02:23:08+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-se-nos-duermen-los-pies",
+  "texto": "«¿Por qué se te duermen los pies? 🦶» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-13T02:23:25+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-pesa-tu-cerebro",
+  "texto": "«¿Cuánto pesa tu cerebro? 🧠» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-13T02:23:41+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-pesa-un-elefante",
+  "texto": "«¿Cuánto pesa un elefante africano? 🐘» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-13T02:24:13+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/el-misterio-de-la-colonia-perdida-de-roanoke",
+  "texto": "«La colonia que desapareció: Roanoke 🏝️» renderizado y en cola (tarde_2_b, 18:30)"
+ },
+ {
+  "t": "2026-12-13T02:24:48+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/si-te-pierdes-caminas-en-circulos",
+  "texto": "«Si te pierdes, caminas en círculos 🌲» renderizado y en cola (tarde_b, 10:30)"
+ },
+ {
+  "t": "2026-12-13T02:25:09+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/el-vuelo-19-desaparecido-en-el-triangulo-de-las-bermudas",
+  "texto": "«Vuelo 19: cinco aviones que no volvieron ✈️» renderizado y en cola (noche_b, 20:30)"
+ },
+ {
+  "t": "2026-12-13T02:25:53+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cuanto-tarda-en-renovarse-tu-piel",
+  "texto": "«¿Cuánto tarda en renovarse tu piel? 🧴» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-13T02:26:20+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano",
+  "texto": "«¿Por qué se empaña el espejo del baño? 🪞» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-13T02:26:48+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual",
+  "texto": "«¿Por qué el microondas calienta desigual? 🍲» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-13T02:27:17+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/el-pasillo-de-las-tres-de-la-manana",
+  "texto": "«El pasillo de las 3 AM 🌑» renderizado y en cola (🌌 Trasnoche, 22:00)"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué lloras al cortar cebolla? 🧅 #Shorts» programado para el 13/12/2026 a las 10:00",
+  "ruta": "shorts/por-que-lloramos-al-cortar-cebolla",
+  "cuando": "2026-12-13T10:00:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué se te duermen los pies? 🦶 #Shorts» programado para el 13/12/2026 a las 12:00",
+  "ruta": "shorts/por-que-se-nos-duermen-los-pies",
+  "cuando": "2026-12-13T12:00:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto tarda en desaparecer una botella de plástico? ♻️ #Shorts» programado para el 14/12/2026 a las 08:15",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer",
+  "cuando": "2026-12-14T08:15:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué el pan se pone duro? 🍞 #Shorts» programado para el 13/12/2026 a las 09:30",
+  "ruta": "shorts/por-que-el-pan-se-pone-duro",
+  "cuando": "2026-12-13T09:30:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto pesa la Torre Eiffel? 🗼 #Shorts» programado para el 13/12/2026 a las 11:30",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel",
+  "cuando": "2026-12-13T11:30:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto pesa tu cerebro? 🧠 #Shorts» programado para el 13/12/2026 a las 12:30",
+  "ruta": "shorts/cuanto-pesa-tu-cerebro",
+  "cuando": "2026-12-13T12:30:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto tarda la luz del Sol en llegar a ti? ☀️ #Shorts» programado para el 13/12/2026 a las 15:00",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra",
+  "cuando": "2026-12-13T15:00:00+01:00"
+ },
+ {
+  "t": "2026-12-13T03:23:54+00:00",
+  "tipo": "programado",
+  "texto": "«Si te pierdes, caminas en círculos 🌲 #Shorts» subido y programado para el 13/12/2026 a las 10:30",
+  "ruta": "shorts/si-te-pierdes-caminas-en-circulos",
+  "cuando": "2026-12-13T10:30:00+01:00",
+  "url": "https://youtu.be/q8Pt62cbIxQ"
+ },
+ {
+  "t": "2026-12-13T03:23:59+00:00",
+  "tipo": "programado",
+  "texto": "«La colonia que desapareció: Roanoke 🏝️ #Shorts» subido y programado para el 13/12/2026 a las 18:30",
+  "ruta": "shorts/el-misterio-de-la-colonia-perdida-de-roanoke",
+  "cuando": "2026-12-13T18:30:00+01:00",
+  "url": "https://youtu.be/NvjI4U7a3dk"
+ },
+ {
+  "t": "2026-12-13T03:24:04+00:00",
+  "tipo": "programado",
+  "texto": "«Vuelo 19: cinco aviones que no volvieron ✈️ #Shorts» subido y programado para el 13/12/2026 a las 20:30",
+  "ruta": "shorts/el-vuelo-19-desaparecido-en-el-triangulo-de-las-bermudas",
+  "cuando": "2026-12-13T20:30:00+01:00",
+  "url": "https://youtu.be/BoWTn2xNIKY"
+ },
+ {
+  "t": "2026-12-13T03:24:08+00:00",
+  "tipo": "programado",
+  "texto": "«El pasillo de las 3 AM 🌑 #Shorts» subido y programado para el 13/12/2026 a las 22:00",
+  "ruta": "shorts/el-pasillo-de-las-tres-de-la-manana",
+  "cuando": "2026-12-13T22:00:00+01:00",
+  "url": "https://youtu.be/s-YaYzxoADc"
+ },
+ {
+  "t": "2026-12-13T03:24:13+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto pesa un elefante africano? 🐘 #Shorts» subido y programado para el 14/12/2026 a las 11:00",
+  "ruta": "shorts/cuanto-pesa-un-elefante",
+  "cuando": "2026-12-14T11:00:00+01:00",
+  "url": "https://youtu.be/IaMluFEagDM"
+ },
+ {
+  "t": "2026-12-13T03:24:17+00:00",
+  "tipo": "programado",
+  "texto": "«¿Cuánto tarda en renovarse tu piel? 🧴 #Shorts» subido y programado para el 14/12/2026 a las 12:00",
+  "ruta": "shorts/cuanto-tarda-en-renovarse-tu-piel",
+  "cuando": "2026-12-14T12:00:00+01:00",
+  "url": "https://youtu.be/VOIZ2E_R1D8"
+ },
+ {
+  "t": "2026-12-13T03:24:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-lloramos-al-cortar-cebolla"
+ },
+ {
+  "t": "2026-12-13T03:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-se-nos-duermen-los-pies"
+ },
+ {
+  "t": "2026-12-13T03:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer"
+ },
+ {
+  "t": "2026-12-13T03:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-el-pan-se-pone-duro"
+ },
+ {
+  "t": "2026-12-13T03:24:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel"
+ },
+ {
+  "t": "2026-12-13T03:24:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cuanto-pesa-tu-cerebro"
+ },
+ {
+  "t": "2026-12-13T03:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra"
+ },
+ {
+  "t": "2026-12-13T03:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/si-te-pierdes-caminas-en-circulos"
+ },
+ {
+  "t": "2026-12-13T03:24:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/el-misterio-de-la-colonia-perdida-de-roanoke"
+ },
+ {
+  "t": "2026-12-13T03:24:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/el-vuelo-19-desaparecido-en-el-triangulo-de-las-bermudas"
+ },
+ {
+  "t": "2026-12-13T03:24:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/el-pasillo-de-las-tres-de-la-manana"
+ },
+ {
+  "t": "2026-12-13T03:24:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/cuanto-pesa-un-elefante"
+ },
+ {
+  "t": "2026-12-13T03:24:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cuanto-tarda-en-renovarse-tu-piel"
+ },
+ {
+  "t": "2026-12-13T03:24:31+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-lloramos-al-cortar-cebolla"
+ },
+ {
+  "t": "2026-12-13T03:24:33+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-se-nos-duermen-los-pies"
+ },
+ {
+  "t": "2026-12-13T03:24:35+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer"
+ },
+ {
+  "t": "2026-12-13T03:24:38+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-el-pan-se-pone-duro"
+ },
+ {
+  "t": "2026-12-13T03:24:41+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel"
+ },
+ {
+  "t": "2026-12-13T03:24:43+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/cuanto-pesa-tu-cerebro"
+ },
+ {
+  "t": "2026-12-13T03:24:46+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-lloramos-al-cortar-cebolla» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-lloramos-al-cortar-cebolla"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-se-nos-duermen-los-pies» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-se-nos-duermen-los-pies"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-tarda-una-botella-de-plastico-en-desaparecer» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-pan-se-pone-duro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-pan-se-pone-duro"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-pesa-la-torre-eiffel» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-pesa-tu-cerebro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-pesa-tu-cerebro"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «si-te-pierdes-caminas-en-circulos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/si-te-pierdes-caminas-en-circulos"
+ },
+ {
+  "t": "2026-12-13T03:24:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-misterio-de-la-colonia-perdida-de-roanoke» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-misterio-de-la-colonia-perdida-de-roanoke"
+ },
+ {
+  "t": "2026-12-13T04:23:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-vuelo-19-desaparecido-en-el-triangulo-de-las-bermudas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-vuelo-19-desaparecido-en-el-triangulo-de-las-bermudas"
+ },
+ {
+  "t": "2026-12-13T04:23:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-pasillo-de-las-tres-de-la-manana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-pasillo-de-las-tres-de-la-manana"
+ },
+ {
+  "t": "2026-12-13T04:23:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-pesa-un-elefante» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-pesa-un-elefante"
+ },
+ {
+  "t": "2026-12-13T04:23:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cuanto-tarda-en-renovarse-tu-piel» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cuanto-tarda-en-renovarse-tu-piel"
+ },
+ {
+  "t": "2026-12-13T06:23:41+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué nos da hipo? 😮» está despegando: +162 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/por-que-nos-da-hipo",
+  "url": "https://youtu.be/y9E9ThexhAI"
+ },
+ {
+  "t": "2026-12-13T07:23:53+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-luna-no-es-mas-grande-al-salir",
+  "url": "https://youtu.be/Zu3mQYbVgZ8"
+ },
+ {
+  "t": "2026-12-13T07:23:53+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el cielo es azul? 🌤️» está despegando: +145 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/por-que-el-cielo-es-azul",
+  "url": "https://youtu.be/ibr8bR2vnJc"
+ },
+ {
+  "t": "2026-12-13T08:23:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-lloramos",
+  "url": "https://youtu.be/XLXjKX5YKjc"
+ },
+ {
+  "t": "2026-12-13T08:23:41+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué lloras cuando te emocionas? 😢» está despegando: +66 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-lloras-cuando-te-emocionas",
+  "url": "https://youtu.be/3Xy1zcVFHYI"
+ },
+ {
+  "t": "2026-12-13T09:23:40+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-lloramos-al-cortar-cebolla",
+  "url": "https://youtu.be/8hGHffpYndU"
+ },
+ {
+  "t": "2026-12-13T09:23:40+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-pan-se-pone-duro",
+  "url": "https://youtu.be/vlcBKM1PxJA"
+ },
+ {
+  "t": "2026-12-13T10:23:40+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/piel-de-gallina-con-una-cancion",
+  "url": "https://youtu.be/DpvUSnugESw"
+ },
+ {
+  "t": "2026-12-13T10:23:40+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/si-te-pierdes-caminas-en-circulos",
+  "url": "https://youtu.be/q8Pt62cbIxQ"
+ },
+ {
+  "t": "2026-12-13T11:23:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-se-nos-duermen-los-pies",
+  "url": "https://youtu.be/x33z_wZSXqk"
+ },
+ {
+  "t": "2026-12-13T11:23:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel",
+  "url": "https://youtu.be/M-U8X-t-_KQ"
+ },
+ {
+  "t": "2026-12-13T12:23:40+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-pesa-tu-cerebro",
+  "url": "https://youtu.be/jSCY778buFQ"
+ },
+ {
+  "t": "2026-12-13T14:23:49+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra",
+  "url": "https://youtu.be/7IJFOZZIKiY"
+ },
+ {
+  "t": "2026-12-13T14:23:50+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cuánto pesa la Torre Eiffel? 🗼» está despegando: +48 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cuanto-pesa-la-torre-eiffel",
+  "url": "https://youtu.be/M-U8X-t-_KQ"
+ },
+ {
+  "t": "2026-12-13T18:23:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-misterio-de-la-colonia-perdida-de-roanoke",
+  "url": "https://youtu.be/NvjI4U7a3dk"
+ },
+ {
+  "t": "2026-12-13T20:23:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-vuelo-19-desaparecido-en-el-triangulo-de-las-bermudas",
+  "url": "https://youtu.be/BoWTn2xNIKY"
+ },
+ {
+  "t": "2026-12-13T21:23:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-pasillo-de-las-tres-de-la-manana",
+  "url": "https://youtu.be/s-YaYzxoADc"
+ },
+ {
+  "t": "2026-12-13T23:23:57+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué se empaña el espejo del baño? 🪞 #Shorts» subido y programado para el 15/12/2026 a las 08:15",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano",
+  "cuando": "2026-12-15T08:15:00+01:00",
+  "url": "https://youtu.be/Cx1CxKC5XG4"
+ },
+ {
+  "t": "2026-12-13T23:24:03+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué el microondas calienta desigual? 🍲 #Shorts» subido y programado para el 15/12/2026 a las 09:00",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual",
+  "cuando": "2026-12-15T09:00:00+01:00",
+  "url": "https://youtu.be/5vQoZDwiLYo"
+ },
+ {
+  "t": "2026-12-13T23:24:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano"
+ },
+ {
+  "t": "2026-12-13T23:24:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual"
+ },
+ {
+  "t": "2026-12-13T23:24:07+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué la Luna parece ENORME al salir? 🌙» está despegando: +184 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/la-luna-no-es-mas-grande-al-salir",
+  "url": "https://youtu.be/Zu3mQYbVgZ8"
+ },
+ {
+  "t": "2026-12-14T00:23:59+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cuánto tarda la luz del Sol en llegar a ti? ☀️» está despegando: +138 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cuanto-tarda-la-luz-del-sol-en-llegar-a-la-tierra",
+  "url": "https://youtu.be/7IJFOZZIKiY"
+ },
+ {
+  "t": "2026-12-14T00:23:59+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-14T00:24:00+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-se-empana-el-espejo-del-bano» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano"
+ },
+ {
+  "t": "2026-12-14T00:24:00+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-microondas-calienta-desigual» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual"
+ },
+ {
+  "t": "2026-12-14T02:19:54+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-te-da-sueno-tras-la-comida-de-navidad",
+  "texto": "«¿Por qué te da SUEÑO tras la comida de Navidad? 🎄» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-14T02:20:12+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar",
+  "texto": "«¿Qué pasaría si un ELEFANTE intentara saltar? 🐘» renderizado y en cola (manana_2_b, 09:30)"
+ },
+ {
+  "t": "2026-12-14T02:20:21+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca",
+  "texto": "«¿Por qué el chocolate se DERRITE en tu boca? 🍫» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-14T02:20:31+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-sale-vaho-al-respirar",
+  "texto": "«¿Por qué sale VAHO de tu boca en invierno? ❄️» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-14T02:20:43+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-pinguinos-no-se-congelan-los-pies",
+  "texto": "«¿Por qué los PINGÜINOS no se congelan los pies? 🐧» renderizado y en cola (ciencia_tarde, 15:00)"
+ },
+ {
+  "t": "2026-12-14T02:20:55+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-parpadeamos",
+  "texto": "«¿Por qué PARPADEAS tanto sin darte cuenta? 👁️» renderizado y en cola (manana_2_b, 09:30)"
+ },
+ {
+  "t": "2026-12-14T02:21:08+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-gatos-ronronean",
+  "texto": "«¿Por qué los GATOS ronronean? No solo por felicidad 🐱» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-14T02:21:24+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-jadean",
+  "texto": "«¿Por qué los PERROS sacan la lengua y jadean? 🐶» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-14T02:21:46+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-las-estrellas-parpadean",
+  "texto": "«¿Por qué las ESTRELLAS parpadean? ✨» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-14T02:22:05+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-el-mar-es-salado",
+  "texto": "«¿Por qué el MAR es salado y los ríos no? 🌊» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-14T02:22:25+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-hace-frio-en-la-montana",
+  "texto": "«¿Por qué hace FRÍO arriba si está más cerca del sol? 🏔️» renderizado y en cola (📺 Mañana (largo), 10:00)"
+ },
+ {
+  "t": "2026-12-14T02:23:53+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada",
+  "texto": "«NUNCA entres en una casa abandonada 🏚️» renderizado y en cola (🌇 Tarde, 08:45)"
+ },
+ {
+  "t": "2026-12-14T02:25:02+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-puerta-que-se-abre-sola",
+  "texto": "«La puerta que se abre sola 🚪 (ficción)» renderizado y en cola (☀️ Mediodía, 14:00)"
+ },
+ {
+  "t": "2026-12-14T02:25:33+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-casa-del-final-del-camino",
+  "texto": "«La casa del final del camino 🏚️ (ficción)» renderizado y en cola (🌌 Trasnoche, 22:00)"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué hace FRÍO arriba si está más cerca del sol? 🏔️ #Shorts» programado para el 14/12/2026 a las 10:00",
+  "ruta": "shorts/por-que-hace-frio-en-la-montana",
+  "cuando": "2026-12-14T10:00:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué pasaría si un ELEFANTE intentara saltar? 🐘 #Shorts» programado para el 14/12/2026 a las 09:30",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar",
+  "cuando": "2026-12-14T09:30:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué PARPADEAS tanto sin darte cuenta? 👁️ #Shorts» programado para el 14/12/2026 a las 07:00",
+  "ruta": "shorts/por-que-parpadeamos",
+  "cuando": "2026-12-14T07:00:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué sale VAHO de tu boca en invierno? ❄️ #Shorts» programado para el 14/12/2026 a las 11:30",
+  "ruta": "shorts/por-que-sale-vaho-al-respirar",
+  "cuando": "2026-12-14T11:30:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué el MAR es salado y los ríos no? 🌊 #Shorts» programado para el 14/12/2026 a las 08:45",
+  "ruta": "shorts/por-que-el-mar-es-salado",
+  "cuando": "2026-12-14T08:45:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los GATOS ronronean? No solo por felicidad 🐱 #Shorts» programado para el 14/12/2026 a las 12:30",
+  "ruta": "shorts/por-que-los-gatos-ronronean",
+  "cuando": "2026-12-14T12:30:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PERROS sacan la lengua y jadean? 🐶 #Shorts» programado para el 14/12/2026 a las 10:30",
+  "ruta": "shorts/por-que-los-perros-jadean",
+  "cuando": "2026-12-14T10:30:00+01:00"
+ },
+ {
+  "t": "2026-12-14T03:24:02+00:00",
+  "tipo": "programado",
+  "texto": "«NUNCA entres en una casa abandonada 🏚️ #Shorts» subido y programado para el 14/12/2026 a las 08:45",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada",
+  "cuando": "2026-12-14T08:45:00+01:00",
+  "url": "https://youtu.be/Tepewr1aMms"
+ },
+ {
+  "t": "2026-12-14T03:24:07+00:00",
+  "tipo": "programado",
+  "texto": "«La puerta que se abre sola 🚪 (ficción) #Shorts» subido y programado para el 14/12/2026 a las 14:00",
+  "ruta": "shorts/la-puerta-que-se-abre-sola",
+  "cuando": "2026-12-14T14:00:00+01:00",
+  "url": "https://youtu.be/T6kVyZ_X72Q"
+ },
+ {
+  "t": "2026-12-14T03:24:11+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PINGÜINOS no se congelan los pies? 🐧 #Shorts» subido y programado para el 14/12/2026 a las 15:00",
+  "ruta": "shorts/por-que-los-pinguinos-no-se-congelan-los-pies",
+  "cuando": "2026-12-14T15:00:00+01:00",
+  "url": "https://youtu.be/iX4yt4ZnHKE"
+ },
+ {
+  "t": "2026-12-14T03:24:15+00:00",
+  "tipo": "programado",
+  "texto": "«La casa del final del camino 🏚️ (ficción) #Shorts» subido y programado para el 14/12/2026 a las 22:00",
+  "ruta": "shorts/la-casa-del-final-del-camino",
+  "cuando": "2026-12-14T22:00:00+01:00",
+  "url": "https://youtu.be/Ulxv9TUTtO4"
+ },
+ {
+  "t": "2026-12-14T03:24:20+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué las ESTRELLAS parpadean? ✨ #Shorts» subido y programado para el 15/12/2026 a las 11:00",
+  "ruta": "shorts/por-que-las-estrellas-parpadean",
+  "cuando": "2026-12-15T11:00:00+01:00",
+  "url": "https://youtu.be/22gZT-xCrAQ"
+ },
+ {
+  "t": "2026-12-14T03:24:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-hace-frio-en-la-montana"
+ },
+ {
+  "t": "2026-12-14T03:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar"
+ },
+ {
+  "t": "2026-12-14T03:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-parpadeamos"
+ },
+ {
+  "t": "2026-12-14T03:24:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-sale-vaho-al-respirar"
+ },
+ {
+  "t": "2026-12-14T03:24:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-el-mar-es-salado"
+ },
+ {
+  "t": "2026-12-14T03:24:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-los-gatos-ronronean"
+ },
+ {
+  "t": "2026-12-14T03:24:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-los-perros-jadean"
+ },
+ {
+  "t": "2026-12-14T03:24:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada"
+ },
+ {
+  "t": "2026-12-14T03:24:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/la-puerta-que-se-abre-sola"
+ },
+ {
+  "t": "2026-12-14T03:24:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-los-pinguinos-no-se-congelan-los-pies"
+ },
+ {
+  "t": "2026-12-14T03:24:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/la-casa-del-final-del-camino"
+ },
+ {
+  "t": "2026-12-14T03:24:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-las-estrellas-parpadean"
+ },
+ {
+  "t": "2026-12-14T03:24:32+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-hace-frio-en-la-montana"
+ },
+ {
+  "t": "2026-12-14T03:24:34+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar"
+ },
+ {
+  "t": "2026-12-14T03:24:36+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-parpadeamos"
+ },
+ {
+  "t": "2026-12-14T03:24:39+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-sale-vaho-al-respirar"
+ },
+ {
+  "t": "2026-12-14T03:24:41+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-el-mar-es-salado"
+ },
+ {
+  "t": "2026-12-14T03:24:43+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-los-gatos-ronronean"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-los-perros-jadean"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-hace-frio-en-la-montana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-hace-frio-en-la-montana"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-pasaria-si-un-elefante-intentara-saltar» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-parpadeamos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-parpadeamos"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-sale-vaho-al-respirar» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-sale-vaho-al-respirar"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-mar-es-salado» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-mar-es-salado"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-gatos-ronronean» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-gatos-ronronean"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-jadean» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-jadean"
+ },
+ {
+  "t": "2026-12-14T03:24:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «nunca-explores-una-casa-abandonada» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada"
+ },
+ {
+  "t": "2026-12-14T04:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-puerta-que-se-abre-sola» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-puerta-que-se-abre-sola"
+ },
+ {
+  "t": "2026-12-14T04:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-pinguinos-no-se-congelan-los-pies» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-pinguinos-no-se-congelan-los-pies"
+ },
+ {
+  "t": "2026-12-14T04:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-casa-del-final-del-camino» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-casa-del-final-del-camino"
+ },
+ {
+  "t": "2026-12-14T04:23:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-las-estrellas-parpadean» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-las-estrellas-parpadean"
+ },
+ {
+  "t": "2026-12-14T06:23:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-parpadeamos",
+  "url": "https://youtu.be/JiDSr9LhEW8"
+ },
+ {
+  "t": "2026-12-14T07:23:53+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer",
+  "url": "https://youtu.be/LrB-jwUXqPo"
+ },
+ {
+  "t": "2026-12-14T07:48:31+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-movil-parte-1",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 1/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T07:48:52+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-movil-parte-2",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 2/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T07:49:22+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-movil-parte-3",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 3/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:23:48+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 3/3 🤔 #Shorts» subido y programado para el 14/12/2026 a las 10:30",
+  "ruta": "shorts/que-harias-movil-parte-3",
+  "cuando": "2026-12-14T10:30:00+01:00",
+  "url": "https://youtu.be/ZjrYyf1aBg0"
+ },
+ {
+  "t": "2026-12-14T08:23:53+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 2/3 🤔 #Shorts» subido y programado para el 14/12/2026 a las 18:30",
+  "ruta": "shorts/que-harias-movil-parte-2",
+  "cuando": "2026-12-14T18:30:00+01:00",
+  "url": "https://youtu.be/7D_afs49mKQ"
+ },
+ {
+  "t": "2026-12-14T08:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 1/3 🤔 #Shorts» subido y programado para el 14/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-movil-parte-1",
+  "cuando": "2026-12-14T19:30:00+01:00",
+  "url": "https://youtu.be/q-j-ep0zywE"
+ },
+ {
+  "t": "2026-12-14T08:24:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-nieve-es-blanca-aunque-el-agua-no",
+  "url": "https://youtu.be/s7NjOyLjT7g"
+ },
+ {
+  "t": "2026-12-14T08:24:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-mar-es-salado",
+  "url": "https://youtu.be/Ig7wMbJ7lAk"
+ },
+ {
+  "t": "2026-12-14T08:24:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada",
+  "url": "https://youtu.be/Tepewr1aMms"
+ },
+ {
+  "t": "2026-12-14T08:24:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-movil-parte-3"
+ },
+ {
+  "t": "2026-12-14T08:24:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-movil-parte-2"
+ },
+ {
+  "t": "2026-12-14T08:24:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-movil-parte-1"
+ },
+ {
+  "t": "2026-12-14T08:24:07+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-movil-parte-3» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-movil-parte-3"
+ },
+ {
+  "t": "2026-12-14T08:24:17+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-cartera-parte-2",
+  "texto": "«¿Qué harías? Encuentras una cartera con 200 € · Parte 2/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:24:28+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-cartera-parte-3",
+  "texto": "«¿Qué harías? Encuentras una cartera con 200 € · Parte 3/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:24:40+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-merito-parte-1",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 1/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:24:52+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-merito-parte-2",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 2/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:25:04+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-merito-parte-3",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 3/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:25:17+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-prestamo-parte-1",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 1/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:25:30+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 2/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T08:25:44+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-harias-prestamo-parte-3",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 3/3 🤔» renderizado y en cola (🤔 ¿Qué harías?, 19:30)"
+ },
+ {
+  "t": "2026-12-14T09:23:45+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 3/3 🤔 #Shorts» subido y programado para el 14/12/2026 a las 20:30",
+  "ruta": "shorts/que-harias-prestamo-parte-3",
+  "cuando": "2026-12-14T20:30:00+01:00",
+  "url": "https://youtu.be/JCELBA6rxtM"
+ },
+ {
+  "t": "2026-12-14T09:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 2/3 🤔 #Shorts» subido y programado para el 15/12/2026 a las 07:00",
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "cuando": "2026-12-15T07:00:00+01:00",
+  "url": "https://youtu.be/oPXf2ZQN8nQ"
+ },
+ {
+  "t": "2026-12-14T09:23:55+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 1/3 🤔 #Shorts» subido y programado para el 15/12/2026 a las 08:45",
+  "ruta": "shorts/que-harias-prestamo-parte-1",
+  "cuando": "2026-12-15T08:45:00+01:00",
+  "url": "https://youtu.be/8n3OxPB2o0k"
+ },
+ {
+  "t": "2026-12-14T09:23:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-hace-frio-en-la-montana",
+  "url": "https://youtu.be/WkOwKq-d31k"
+ },
+ {
+  "t": "2026-12-14T09:23:58+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar",
+  "url": "https://youtu.be/LJb5N_B_tno"
+ },
+ {
+  "t": "2026-12-14T09:24:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-prestamo-parte-3"
+ },
+ {
+  "t": "2026-12-14T09:24:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-prestamo-parte-2"
+ },
+ {
+  "t": "2026-12-14T09:24:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-prestamo-parte-1"
+ },
+ {
+  "t": "2026-12-14T09:24:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-movil-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-movil-parte-2"
+ },
+ {
+  "t": "2026-12-14T09:24:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-movil-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-movil-parte-1"
+ },
+ {
+  "t": "2026-12-14T10:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-pesa-un-elefante",
+  "url": "https://youtu.be/IaMluFEagDM"
+ },
+ {
+  "t": "2026-12-14T10:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-perros-jadean",
+  "url": "https://youtu.be/HrGkD8VqqGM"
+ },
+ {
+  "t": "2026-12-14T10:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-movil-parte-3",
+  "url": "https://youtu.be/ZjrYyf1aBg0"
+ },
+ {
+  "t": "2026-12-14T10:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-prestamo-parte-3» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-prestamo-parte-3"
+ },
+ {
+  "t": "2026-12-14T10:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-prestamo-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-prestamo-parte-2"
+ },
+ {
+  "t": "2026-12-14T10:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-prestamo-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-prestamo-parte-1"
+ },
+ {
+  "t": "2026-12-14T11:23:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cuanto-tarda-en-renovarse-tu-piel",
+  "url": "https://youtu.be/VOIZ2E_R1D8"
+ },
+ {
+  "t": "2026-12-14T11:23:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-sale-vaho-al-respirar",
+  "url": "https://youtu.be/balbCTU6U5c"
+ },
+ {
+  "t": "2026-12-14T11:23:41+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cuánto tarda en desaparecer una botella de plástico? ♻️» está despegando: +43 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cuanto-tarda-una-botella-de-plastico-en-desaparecer",
+  "url": "https://youtu.be/LrB-jwUXqPo"
+ },
+ {
+  "t": "2026-12-14T11:23:41+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA entres en una casa abandonada 🏚️» está despegando: +139 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada",
+  "url": "https://youtu.be/Tepewr1aMms"
+ },
+ {
+  "t": "2026-12-14T12:23:49+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-gatos-ronronean",
+  "url": "https://youtu.be/DgdUYRZHGw4"
+ },
+ {
+  "t": "2026-12-14T12:23:49+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué pasaría si un ELEFANTE intentara saltar? 🐘» está despegando: +50 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar",
+  "url": "https://youtu.be/LJb5N_B_tno"
+ },
+ {
+  "t": "2026-12-14T13:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-puerta-que-se-abre-sola",
+  "url": "https://youtu.be/T6kVyZ_X72Q"
+ },
+ {
+  "t": "2026-12-14T13:23:45+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué la nieve es blanca? ❄️» está despegando: +26 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/la-nieve-es-blanca-aunque-el-agua-no",
+  "url": "https://youtu.be/s7NjOyLjT7g"
+ },
+ {
+  "t": "2026-12-14T13:23:45+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el MAR es salado y los ríos no? 🌊» está despegando: +43 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-el-mar-es-salado",
+  "url": "https://youtu.be/Ig7wMbJ7lAk"
+ },
+ {
+  "t": "2026-12-14T14:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-pinguinos-no-se-congelan-los-pies",
+  "url": "https://youtu.be/iX4yt4ZnHKE"
+ },
+ {
+  "t": "2026-12-14T14:23:43+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Cuánto pesa un elefante africano? 🐘» está despegando: +212 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cuanto-pesa-un-elefante",
+  "url": "https://youtu.be/IaMluFEagDM"
+ },
+ {
+  "t": "2026-12-14T15:23:47+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué PARPADEAS tanto sin darte cuenta? 👁️» está despegando: +81 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-parpadeamos",
+  "url": "https://youtu.be/JiDSr9LhEW8"
+ },
+ {
+  "t": "2026-12-14T18:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-movil-parte-2",
+  "url": "https://youtu.be/7D_afs49mKQ"
+ },
+ {
+  "t": "2026-12-14T19:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-movil-parte-1",
+  "url": "https://youtu.be/q-j-ep0zywE"
+ },
+ {
+  "t": "2026-12-14T20:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-prestamo-parte-3",
+  "url": "https://youtu.be/JCELBA6rxtM"
+ },
+ {
+  "t": "2026-12-14T21:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-casa-del-final-del-camino",
+  "url": "https://youtu.be/Ulxv9TUTtO4"
+ },
+ {
+  "t": "2026-12-15T00:23:43+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 3/3 🤔 #Shorts» subido y programado para el 15/12/2026 a las 09:30",
+  "ruta": "shorts/que-harias-merito-parte-3",
+  "cuando": "2026-12-15T09:30:00+01:00",
+  "url": "https://youtu.be/B7bIw73CJo4"
+ },
+ {
+  "t": "2026-12-15T00:23:48+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 2/3 🤔 #Shorts» subido y programado para el 15/12/2026 a las 10:00",
+  "ruta": "shorts/que-harias-merito-parte-2",
+  "cuando": "2026-12-15T10:00:00+01:00",
+  "url": "https://youtu.be/Mj-cTcAr4bs"
+ },
+ {
+  "t": "2026-12-15T00:23:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-merito-parte-3"
+ },
+ {
+  "t": "2026-12-15T00:23:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-merito-parte-2"
+ },
+ {
+  "t": "2026-12-15T00:24:01+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-15T01:23:46+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-merito-parte-3» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-merito-parte-3"
+ },
+ {
+  "t": "2026-12-15T01:23:46+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-merito-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-merito-parte-2"
+ },
+ {
+  "t": "2026-12-15T02:15:46+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio",
+  "texto": "«¿Verdad o mentira? Un rayo no cae dos veces ⚡» renderizado y en cola (manana_2_b, 09:30)"
+ },
+ {
+  "t": "2026-12-15T02:16:10+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-huelen-tan-bien",
+  "texto": "«¿Por qué los PERROS huelen tan bien? 🐶» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-15T02:16:20+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-la-nieve-es-blanca",
+  "texto": "«¿Por qué la NIEVE es blanca? ❄️» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-15T02:16:31+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-hay-silencio-cuando-nieva",
+  "texto": "«¿Por qué hay SILENCIO cuando nieva? 🤫» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-15T02:16:44+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/verdad-o-mentira-usamos-el-10-del-cerebro",
+  "texto": "«¿Verdad o mentira? Usamos el 10 % del cerebro 🧠» renderizado y en cola (📺 Mañana (largo), 10:00)"
+ },
+ {
+  "t": "2026-12-15T02:17:26+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/estrellas-fugaces-no-son-estrellas",
+  "texto": "«Las estrellas FUGACES no son estrellas 🌠» renderizado y en cola (ciencia_tarde, 15:00)"
+ },
+ {
+  "t": "2026-12-15T02:18:20+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/tunguska-la-explosion-sin-crater",
+  "texto": "«Tunguska: la explosión que arrasó un bosque 💥» renderizado y en cola (tarde_2_b, 18:30)"
+ },
+ {
+  "t": "2026-12-15T02:18:36+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⛈️» renderizado y en cola (🌇 Tarde, 08:45)"
+ },
+ {
+  "t": "2026-12-15T02:19:08+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-el-trueno-llega-despues-del-rayo",
+  "texto": "«¿Por qué el TRUENO llega después del rayo? ⚡» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-15T02:19:33+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-gatos-caen-de-pie",
+  "texto": "«¿Por qué los GATOS caen de pie? 🐈» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-15T02:19:53+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-mueven-la-cola",
+  "texto": "«¿Por qué los PERROS mueven la cola? 🐕» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-15T02:20:12+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/los-torreros-de-flannan-isles",
+  "texto": "«Tres torreros desaparecieron del faro 🔦» renderizado y en cola (🎞️ Tarde (largo), 07:00)"
+ },
+ {
+  "t": "2026-12-15T02:20:34+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/ficcion-la-casa-del-bosque",
+  "texto": "«Ficción: la luz del bosque 🌲» renderizado y en cola (🌌 Trasnoche, 22:00)"
+ },
+ {
+  "t": "2026-12-15T03:23:58+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 1/3 🤔 #Shorts» subido y programado para el 15/12/2026 a las 10:30",
+  "ruta": "shorts/que-harias-merito-parte-1",
+  "cuando": "2026-12-15T10:30:00+01:00",
+  "url": "https://youtu.be/sHNp-Tyj96I"
+ },
+ {
+  "t": "2026-12-15T03:24:02+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué hay SILENCIO cuando nieva? 🤫 #Shorts» subido y programado para el 15/12/2026 a las 11:30",
+  "ruta": "shorts/por-que-hay-silencio-cuando-nieva",
+  "cuando": "2026-12-15T11:30:00+01:00",
+  "url": "https://youtu.be/tZKOHldFOWQ"
+ },
+ {
+  "t": "2026-12-15T03:24:06+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los GATOS caen de pie? 🐈 #Shorts» subido y programado para el 15/12/2026 a las 12:00",
+  "ruta": "shorts/por-que-los-gatos-caen-de-pie",
+  "cuando": "2026-12-15T12:00:00+01:00",
+  "url": "https://youtu.be/N-5IcrQPytU"
+ },
+ {
+  "t": "2026-12-15T03:24:10+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PERROS huelen tan bien? 🐶 #Shorts» subido y programado para el 15/12/2026 a las 12:30",
+  "ruta": "shorts/por-que-los-perros-huelen-tan-bien",
+  "cuando": "2026-12-15T12:30:00+01:00",
+  "url": "https://youtu.be/32OVxUkm53U"
+ },
+ {
+  "t": "2026-12-15T03:24:17+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué la NIEVE es blanca? ❄️ #Shorts» subido y programado para el 15/12/2026 a las 14:00",
+  "ruta": "shorts/por-que-la-nieve-es-blanca",
+  "cuando": "2026-12-15T14:00:00+01:00",
+  "url": "https://youtu.be/eEzTT8BiLno"
+ },
+ {
+  "t": "2026-12-15T03:24:22+00:00",
+  "tipo": "programado",
+  "texto": "«Las estrellas FUGACES no son estrellas 🌠 #Shorts» subido y programado para el 15/12/2026 a las 15:00",
+  "ruta": "shorts/estrellas-fugaces-no-son-estrellas",
+  "cuando": "2026-12-15T15:00:00+01:00",
+  "url": "https://youtu.be/xR95nCakKJc"
+ },
+ {
+  "t": "2026-12-15T03:24:27+00:00",
+  "tipo": "programado",
+  "texto": "«Tunguska: la explosión que arrasó un bosque 💥 #Shorts» subido y programado para el 15/12/2026 a las 18:30",
+  "ruta": "shorts/tunguska-la-explosion-sin-crater",
+  "cuando": "2026-12-15T18:30:00+01:00",
+  "url": "https://youtu.be/O973PpmOSHk"
+ },
+ {
+  "t": "2026-12-15T03:24:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-merito-parte-1"
+ },
+ {
+  "t": "2026-12-15T03:24:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/por-que-hay-silencio-cuando-nieva"
+ },
+ {
+  "t": "2026-12-15T03:24:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-gatos-caen-de-pie"
+ },
+ {
+  "t": "2026-12-15T03:24:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-perros-huelen-tan-bien"
+ },
+ {
+  "t": "2026-12-15T03:24:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/por-que-la-nieve-es-blanca"
+ },
+ {
+  "t": "2026-12-15T03:24:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Espacio 🪐",
+  "ruta": "shorts/estrellas-fugaces-no-son-estrellas"
+ },
+ {
+  "t": "2026-12-15T03:24:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/tunguska-la-explosion-sin-crater"
+ },
+ {
+  "t": "2026-12-15T03:24:38+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-merito-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-merito-parte-1"
+ },
+ {
+  "t": "2026-12-15T03:24:38+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-gatos-caen-de-pie» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-gatos-caen-de-pie"
+ },
+ {
+  "t": "2026-12-15T03:24:38+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-huelen-tan-bien» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-huelen-tan-bien"
+ },
+ {
+  "t": "2026-12-15T04:23:55+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Encuentras una cartera con 200 € · Parte 2/3 🤔 #Shorts» subido y programado para el 15/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-cartera-parte-2",
+  "cuando": "2026-12-15T19:30:00+01:00",
+  "url": "https://youtu.be/sfIbiKKYafU"
+ },
+ {
+  "t": "2026-12-15T04:24:01+00:00",
+  "tipo": "programado",
+  "texto": "«Ficción: la luz del bosque 🌲 #Shorts» subido y programado para el 15/12/2026 a las 22:00",
+  "ruta": "shorts/ficcion-la-casa-del-bosque",
+  "cuando": "2026-12-15T22:00:00+01:00",
+  "url": "https://youtu.be/MVt7C2YkN9k"
+ },
+ {
+  "t": "2026-12-15T04:24:07+00:00",
+  "tipo": "programado",
+  "texto": "«Tres torreros desaparecieron del faro 🔦 #Shorts» subido y programado para el 16/12/2026 a las 07:00",
+  "ruta": "shorts/los-torreros-de-flannan-isles",
+  "cuando": "2026-12-16T07:00:00+01:00",
+  "url": "https://youtu.be/8YarNZBhnf4"
+ },
+ {
+  "t": "2026-12-15T04:24:12+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué te da SUEÑO tras la comida de Navidad? 🎄 #Shorts» subido y programado para el 16/12/2026 a las 08:15",
+  "ruta": "shorts/por-que-te-da-sueno-tras-la-comida-de-navidad",
+  "cuando": "2026-12-16T08:15:00+01:00",
+  "url": "https://youtu.be/XWPAj5ZmLb8"
+ },
+ {
+  "t": "2026-12-15T04:24:16+00:00",
+  "tipo": "programado",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⛈️ #Shorts» subido y programado para el 16/12/2026 a las 08:45",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta",
+  "cuando": "2026-12-16T08:45:00+01:00",
+  "url": "https://youtu.be/lL0bPDe3_ZE"
+ },
+ {
+  "t": "2026-12-15T04:24:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-cartera-parte-2"
+ },
+ {
+  "t": "2026-12-15T04:24:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Terror 👻, Shorts ⚡",
+  "ruta": "shorts/ficcion-la-casa-del-bosque"
+ },
+ {
+  "t": "2026-12-15T04:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/los-torreros-de-flannan-isles"
+ },
+ {
+  "t": "2026-12-15T04:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-te-da-sueno-tras-la-comida-de-navidad"
+ },
+ {
+  "t": "2026-12-15T04:24:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta"
+ },
+ {
+  "t": "2026-12-15T04:24:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-hay-silencio-cuando-nieva» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-hay-silencio-cuando-nieva"
+ },
+ {
+  "t": "2026-12-15T04:24:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-la-nieve-es-blanca» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-la-nieve-es-blanca"
+ },
+ {
+  "t": "2026-12-15T04:24:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «estrellas-fugaces-no-son-estrellas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/estrellas-fugaces-no-son-estrellas"
+ },
+ {
+  "t": "2026-12-15T04:24:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «tunguska-la-explosion-sin-crater» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/tunguska-la-explosion-sin-crater"
+ },
+ {
+  "t": "2026-12-15T04:24:24+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «ficcion-la-casa-del-bosque» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/ficcion-la-casa-del-bosque"
+ },
+ {
+  "t": "2026-12-15T05:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-cartera-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-cartera-parte-2"
+ },
+ {
+  "t": "2026-12-15T05:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «los-torreros-de-flannan-isles» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/los-torreros-de-flannan-isles"
+ },
+ {
+  "t": "2026-12-15T05:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-te-da-sueno-tras-la-comida-de-navidad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-te-da-sueno-tras-la-comida-de-navidad"
+ },
+ {
+  "t": "2026-12-15T05:23:49+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «nunca-te-metas-bajo-un-arbol-en-una-tormenta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta"
+ },
+ {
+  "t": "2026-12-15T06:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "url": "https://youtu.be/oPXf2ZQN8nQ"
+ },
+ {
+  "t": "2026-12-15T07:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano",
+  "url": "https://youtu.be/Cx1CxKC5XG4"
+ },
+ {
+  "t": "2026-12-15T08:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual",
+  "url": "https://youtu.be/5vQoZDwiLYo"
+ },
+ {
+  "t": "2026-12-15T08:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-prestamo-parte-1",
+  "url": "https://youtu.be/8n3OxPB2o0k"
+ },
+ {
+  "t": "2026-12-15T09:23:44+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué el chocolate se DERRITE en tu boca? 🍫 #Shorts» subido y programado para el 16/12/2026 a las 09:00",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca",
+  "cuando": "2026-12-16T09:00:00+01:00",
+  "url": "https://youtu.be/x61x1a6J7-8"
+ },
+ {
+  "t": "2026-12-15T09:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Verdad o mentira? Un rayo no cae dos veces ⚡ #Shorts» subido y programado para el 16/12/2026 a las 09:30",
+  "ruta": "shorts/verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio",
+  "cuando": "2026-12-16T09:30:00+01:00",
+  "url": "https://youtu.be/N9KXjdCd8og"
+ },
+ {
+  "t": "2026-12-15T09:23:54+00:00",
+  "tipo": "programado",
+  "texto": "«¿Verdad o mentira? Usamos el 10 % del cerebro 🧠 #Shorts» subido y programado para el 16/12/2026 a las 10:00",
+  "ruta": "shorts/verdad-o-mentira-usamos-el-10-del-cerebro",
+  "cuando": "2026-12-16T10:00:00+01:00",
+  "url": "https://youtu.be/Z3TuF5jD9Qg"
+ },
+ {
+  "t": "2026-12-15T09:23:59+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué el TRUENO llega después del rayo? ⚡ #Shorts» subido y programado para el 16/12/2026 a las 11:00",
+  "ruta": "shorts/por-que-el-trueno-llega-despues-del-rayo",
+  "cuando": "2026-12-16T11:00:00+01:00",
+  "url": "https://youtu.be/m8MPMWipf2s"
+ },
+ {
+  "t": "2026-12-15T09:24:04+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PERROS mueven la cola? 🐕 #Shorts» subido y programado para el 16/12/2026 a las 12:30",
+  "ruta": "shorts/por-que-los-perros-mueven-la-cola",
+  "cuando": "2026-12-16T12:30:00+01:00",
+  "url": "https://youtu.be/NzPuhbnrFJk"
+ },
+ {
+  "t": "2026-12-15T09:24:08+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Encuentras una cartera con 200 € · Parte 3/3 🤔 #Shorts» subido y programado para el 16/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-cartera-parte-3",
+  "cuando": "2026-12-16T19:30:00+01:00",
+  "url": "https://youtu.be/SSEyS7Dzo3c"
+ },
+ {
+  "t": "2026-12-15T09:24:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-merito-parte-3",
+  "url": "https://youtu.be/B7bIw73CJo4"
+ },
+ {
+  "t": "2026-12-15T09:24:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-merito-parte-2",
+  "url": "https://youtu.be/Mj-cTcAr4bs"
+ },
+ {
+  "t": "2026-12-15T09:24:12+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca"
+ },
+ {
+  "t": "2026-12-15T09:24:13+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio"
+ },
+ {
+  "t": "2026-12-15T09:24:14+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/verdad-o-mentira-usamos-el-10-del-cerebro"
+ },
+ {
+  "t": "2026-12-15T09:24:15+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/por-que-el-trueno-llega-despues-del-rayo"
+ },
+ {
+  "t": "2026-12-15T09:24:15+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-perros-mueven-la-cola"
+ },
+ {
+  "t": "2026-12-15T09:24:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, ¿Qué harías? · Serie completa",
+  "ruta": "shorts/que-harias-cartera-parte-3"
+ },
+ {
+  "t": "2026-12-15T09:24:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-chocolate-se-derrite-en-la-boca» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca"
+ },
+ {
+  "t": "2026-12-15T09:24:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio"
+ },
+ {
+  "t": "2026-12-15T10:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-las-estrellas-parpadean",
+  "url": "https://youtu.be/22gZT-xCrAQ"
+ },
+ {
+  "t": "2026-12-15T10:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-merito-parte-1",
+  "url": "https://youtu.be/sHNp-Tyj96I"
+ },
+ {
+  "t": "2026-12-15T10:23:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «verdad-o-mentira-usamos-el-10-del-cerebro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/verdad-o-mentira-usamos-el-10-del-cerebro"
+ },
+ {
+  "t": "2026-12-15T10:23:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-el-trueno-llega-despues-del-rayo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-el-trueno-llega-despues-del-rayo"
+ },
+ {
+  "t": "2026-12-15T10:23:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-mueven-la-cola» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-mueven-la-cola"
+ },
+ {
+  "t": "2026-12-15T10:23:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-cartera-parte-3» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-cartera-parte-3"
+ },
+ {
+  "t": "2026-12-15T11:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-hay-silencio-cuando-nieva",
+  "url": "https://youtu.be/tZKOHldFOWQ"
+ },
+ {
+  "t": "2026-12-15T11:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-gatos-caen-de-pie",
+  "url": "https://youtu.be/N-5IcrQPytU"
+ },
+ {
+  "t": "2026-12-15T11:23:44+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se empaña el espejo del baño? 🪞» está despegando: +26 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano",
+  "url": "https://youtu.be/Cx1CxKC5XG4"
+ },
+ {
+  "t": "2026-12-15T12:23:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-perros-huelen-tan-bien",
+  "url": "https://youtu.be/32OVxUkm53U"
+ },
+ {
+  "t": "2026-12-15T12:23:51+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué te da piel de gallina con una canción? 🎶» está despegando: +60 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/piel-de-gallina-con-una-cancion",
+  "url": "https://youtu.be/DpvUSnugESw"
+ },
+ {
+  "t": "2026-12-15T13:23:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-la-nieve-es-blanca",
+  "url": "https://youtu.be/eEzTT8BiLno"
+ },
+ {
+  "t": "2026-12-15T13:23:42+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 2/3 🤔» está despegando: +110 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/que-harias-merito-parte-2",
+  "url": "https://youtu.be/Mj-cTcAr4bs"
+ },
+ {
+  "t": "2026-12-15T14:23:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/estrellas-fugaces-no-son-estrellas",
+  "url": "https://youtu.be/xR95nCakKJc"
+ },
+ {
+  "t": "2026-12-15T14:23:43+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 1/3 🤔» está despegando: +136 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/que-harias-prestamo-parte-1",
+  "url": "https://youtu.be/8n3OxPB2o0k"
+ },
+ {
+  "t": "2026-12-15T15:23:31+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el microondas calienta desigual? 🍲» está despegando: +170 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual",
+  "url": "https://youtu.be/5vQoZDwiLYo"
+ },
+ {
+  "t": "2026-12-15T15:23:31+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 3/3 🤔» está despegando: +46 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/que-harias-merito-parte-3",
+  "url": "https://youtu.be/B7bIw73CJo4"
+ },
+ {
+  "t": "2026-12-15T17:23:31+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 2/3 🤔» está despegando: +63 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "url": "https://youtu.be/oPXf2ZQN8nQ"
+ },
+ {
+  "t": "2026-12-15T18:23:35+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/tunguska-la-explosion-sin-crater",
+  "url": "https://youtu.be/O973PpmOSHk"
+ },
+ {
+  "t": "2026-12-15T18:23:35+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se empaña el espejo del baño? 🪞» está despegando: +93 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano",
+  "url": "https://youtu.be/Cx1CxKC5XG4"
+ },
+ {
+  "t": "2026-12-15T19:23:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-cartera-parte-2",
+  "url": "https://youtu.be/sfIbiKKYafU"
+ },
+ {
+  "t": "2026-12-15T19:23:29+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué las ESTRELLAS parpadean? ✨» está despegando: +32 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-las-estrellas-parpadean",
+  "url": "https://youtu.be/22gZT-xCrAQ"
+ },
+ {
+  "t": "2026-12-15T19:23:29+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué hay SILENCIO cuando nieva? 🤫» está despegando: +89 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-hay-silencio-cuando-nieva",
+  "url": "https://youtu.be/tZKOHldFOWQ"
+ },
+ {
+  "t": "2026-12-15T21:24:51+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/ficcion-la-casa-del-bosque",
+  "url": "https://youtu.be/MVt7C2YkN9k"
+ },
+ {
+  "t": "2026-12-15T23:24:50+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Tu mejor amigo te pide 500 € · Parte 2/3 🤔» está despegando: +109 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/que-harias-prestamo-parte-2",
+  "url": "https://youtu.be/oPXf2ZQN8nQ"
+ },
+ {
+  "t": "2026-12-16T00:25:03+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué se empaña el espejo del baño? 🪞» está despegando: +180 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-se-empana-el-espejo-del-bano",
+  "url": "https://youtu.be/Cx1CxKC5XG4"
+ },
+ {
+  "t": "2026-12-16T00:25:03+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-16T02:12:31+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/que-pasaria-si-dejas-la-nevera-abierta",
+  "texto": "«¿Qué pasaría si dejas la nevera abierta? 🧊» renderizado y en cola (🌅 Mañana, 09:00)"
+ },
+ {
+  "t": "2026-12-16T02:12:59+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-huelen-todo",
+  "texto": "«¿Por qué tu perro huele TODO? 🐕» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-16T02:13:23+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-lloramos-con-las-cebollas",
+  "texto": "«¿Por qué las cebollas nos hacen llorar? 🧅» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-16T02:24:50+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué tu perro huele TODO? 🐕 #Shorts» subido y programado para el 16/12/2026 a las 12:00",
+  "ruta": "shorts/por-que-los-perros-huelen-todo",
+  "cuando": "2026-12-16T12:00:00+01:00",
+  "url": "https://youtu.be/lyEWxCuwk4M"
+ },
+ {
+  "t": "2026-12-16T02:24:55+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué pasaría si dejas la nevera abierta? 🧊 #Shorts» subido y programado para el 17/12/2026 a las 09:00",
+  "ruta": "shorts/que-pasaria-si-dejas-la-nevera-abierta",
+  "cuando": "2026-12-17T09:00:00+01:00",
+  "url": "https://youtu.be/8I6uz0na7PE"
+ },
+ {
+  "t": "2026-12-16T02:24:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-perros-huelen-todo"
+ },
+ {
+  "t": "2026-12-16T02:25:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Curiosidades 💡",
+  "ruta": "shorts/que-pasaria-si-dejas-la-nevera-abierta"
+ },
+ {
+  "t": "2026-12-16T03:27:27+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué las cebollas nos hacen llorar? 🧅 #Shorts» subido y programado para el 17/12/2026 a las 11:00",
+  "ruta": "shorts/por-que-lloramos-con-las-cebollas",
+  "cuando": "2026-12-17T11:00:00+01:00",
+  "url": "https://youtu.be/X3bEqkntq4I"
+ },
+ {
+  "t": "2026-12-16T03:27:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
+  "ruta": "shorts/por-que-lloramos-con-las-cebollas"
+ },
+ {
+  "t": "2026-12-16T03:27:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-huelen-todo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-huelen-todo"
+ },
+ {
+  "t": "2026-12-16T03:27:33+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-pasaria-si-dejas-la-nevera-abierta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-pasaria-si-dejas-la-nevera-abierta"
+ },
+ {
+  "t": "2026-12-16T04:27:24+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué pasaría si un ELEFANTE intentara saltar? 🐘» está despegando: +69 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/que-pasaria-si-un-elefante-intentara-saltar",
+  "url": "https://youtu.be/LJb5N_B_tno"
+ },
+ {
+  "t": "2026-12-16T04:27:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-lloramos-con-las-cebollas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-lloramos-con-las-cebollas"
+ },
+ {
+  "t": "2026-12-16T05:27:23+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué las ESTRELLAS parpadean? ✨» está despegando: +100 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-las-estrellas-parpadean",
+  "url": "https://youtu.be/22gZT-xCrAQ"
+ },
+ {
+  "t": "2026-12-16T05:27:23+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Tu pareja te pide ver el móvil · Parte 3/3 🤔» está despegando: +123 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/que-harias-movil-parte-3",
+  "url": "https://youtu.be/ZjrYyf1aBg0"
+ },
+ {
+  "t": "2026-12-16T06:27:22+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/los-torreros-de-flannan-isles",
+  "url": "https://youtu.be/8YarNZBhnf4"
+ },
+ {
+  "t": "2026-12-16T07:27:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-te-da-sueno-tras-la-comida-de-navidad",
+  "url": "https://youtu.be/XWPAj5ZmLb8"
+ },
+ {
+  "t": "2026-12-16T08:27:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta",
+  "url": "https://youtu.be/lL0bPDe3_ZE"
+ },
+ {
+  "t": "2026-12-16T08:27:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca",
+  "url": "https://youtu.be/x61x1a6J7-8"
+ },
+ {
+  "t": "2026-12-16T09:27:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio",
+  "url": "https://youtu.be/N9KXjdCd8og"
+ },
+ {
+  "t": "2026-12-16T09:27:24+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/verdad-o-mentira-usamos-el-10-del-cerebro",
+  "url": "https://youtu.be/Z3TuF5jD9Qg"
+ },
+ {
+  "t": "2026-12-16T10:27:27+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-el-trueno-llega-despues-del-rayo",
+  "url": "https://youtu.be/m8MPMWipf2s"
+ },
+ {
+  "t": "2026-12-16T10:27:27+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA entres en una casa abandonada 🏚️» está despegando: +80 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/nunca-explores-una-casa-abandonada",
+  "url": "https://youtu.be/Tepewr1aMms"
+ },
+ {
+  "t": "2026-12-16T11:27:28+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-perros-huelen-todo",
+  "url": "https://youtu.be/lyEWxCuwk4M"
+ },
+ {
+  "t": "2026-12-16T11:27:28+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⛈️» está despegando: +30 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta",
+  "url": "https://youtu.be/lL0bPDe3_ZE"
+ },
+ {
+  "t": "2026-12-16T12:27:27+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-perros-mueven-la-cola",
+  "url": "https://youtu.be/NzPuhbnrFJk"
+ },
+ {
+  "t": "2026-12-16T15:37:35+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el chocolate se DERRITE en tu boca? 🍫» está despegando: +38 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca",
+  "url": "https://youtu.be/x61x1a6J7-8"
+ },
+ {
+  "t": "2026-12-16T15:37:35+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Verdad o mentira? Un rayo no cae dos veces ⚡» está despegando: +36 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/verdad-o-mentira-un-rayo-cae-dos-veces-en-el-mismo-sitio",
+  "url": "https://youtu.be/N9KXjdCd8og"
+ },
+ {
+  "t": "2026-12-16T16:37:39+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué te da SUEÑO tras la comida de Navidad? 🎄» está despegando: +54 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/por-que-te-da-sueno-tras-la-comida-de-navidad",
+  "url": "https://youtu.be/XWPAj5ZmLb8"
+ },
+ {
+  "t": "2026-12-16T18:37:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-cartera-parte-3",
+  "url": "https://youtu.be/SSEyS7Dzo3c"
+ },
+ {
+  "t": "2026-12-17T00:23:52+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-17T02:07:02+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-gatos-amasan",
+  "texto": "«¿Por qué tu gato te AMASA? 🐈» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-17T02:07:14+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/verdad-o-mentira-los-toros-odian-el-rojo",
+  "texto": "«¿Verdad o mentira? Los toros odian el rojo 🐂» renderizado y en cola (mediodia_2_b, 12:30)"
+ },
+ {
+  "t": "2026-12-17T02:23:45+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué tu gato te AMASA? 🐈 #Shorts» subido y programado para el 17/12/2026 a las 12:00",
+  "ruta": "shorts/por-que-los-gatos-amasan",
+  "cuando": "2026-12-17T12:00:00+01:00",
+  "url": "https://youtu.be/6rYjiatf_0o"
+ },
+ {
+  "t": "2026-12-17T02:23:49+00:00",
+  "tipo": "programado",
+  "texto": "«¿Verdad o mentira? Los toros odian el rojo 🐂 #Shorts» subido y programado para el 17/12/2026 a las 12:30",
+  "ruta": "shorts/verdad-o-mentira-los-toros-odian-el-rojo",
+  "cuando": "2026-12-17T12:30:00+01:00",
+  "url": "https://youtu.be/gJ2yNlVMIzc"
+ },
+ {
+  "t": "2026-12-17T02:23:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-gatos-amasan"
+ },
+ {
+  "t": "2026-12-17T02:23:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/verdad-o-mentira-los-toros-odian-el-rojo"
+ },
+ {
+  "t": "2026-12-17T02:23:55+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué las ESTRELLAS parpadean? ✨» está despegando: +57 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-las-estrellas-parpadean",
+  "url": "https://youtu.be/22gZT-xCrAQ"
+ },
+ {
+  "t": "2026-12-17T03:23:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-gatos-amasan» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-gatos-amasan"
+ },
+ {
+  "t": "2026-12-17T03:23:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «verdad-o-mentira-los-toros-odian-el-rojo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/verdad-o-mentira-los-toros-odian-el-rojo"
+ },
+ {
+  "t": "2026-12-17T06:23:47+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el microondas calienta desigual? 🍲» está despegando: +70 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-el-microondas-calienta-desigual",
+  "url": "https://youtu.be/5vQoZDwiLYo"
+ },
+ {
+  "t": "2026-12-17T08:23:43+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-pasaria-si-dejas-la-nevera-abierta",
+  "url": "https://youtu.be/8I6uz0na7PE"
+ },
+ {
+  "t": "2026-12-17T10:23:49+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-lloramos-con-las-cebollas",
+  "url": "https://youtu.be/X3bEqkntq4I"
+ },
+ {
+  "t": "2026-12-17T11:23:45+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-gatos-amasan",
+  "url": "https://youtu.be/6rYjiatf_0o"
+ },
+ {
+  "t": "2026-12-17T12:23:51+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/verdad-o-mentira-los-toros-odian-el-rojo",
+  "url": "https://youtu.be/gJ2yNlVMIzc"
+ },
+ {
+  "t": "2026-12-17T13:23:55+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué pasaría si dejas la nevera abierta? 🧊» está despegando: +64 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/que-pasaria-si-dejas-la-nevera-abierta",
+  "url": "https://youtu.be/8I6uz0na7PE"
+ },
+ {
+  "t": "2026-12-18T00:23:59+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-18T02:08:50+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/verdad-o-mentira-los-perros-ven-en-blanco-y-negro",
+  "texto": "«¿Verdad o mentira? Los perros ven en blanco y negro 🐶» renderizado y en cola (manana_b, 08:15)"
+ },
+ {
+  "t": "2026-12-18T02:09:04+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-dan-vueltas-antes-de-tumbarse",
+  "texto": "«¿Por qué los PERROS dan vueltas antes de dormir? 🐕» renderizado y en cola (📺 Mañana (largo), 10:00)"
+ },
+ {
+  "t": "2026-12-18T02:09:13+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-gatos-siempre-caen-de-pie",
+  "texto": "«¿Por qué los GATOS siempre caen de pie? 🐱» renderizado y en cola (manana_2_b, 09:30)"
+ },
+ {
+  "t": "2026-12-18T02:09:27+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/quien-es-krampus",
+  "texto": "«¿Quién es KRAMPUS? El demonio de la Navidad 😈» renderizado y en cola (🌇 Tarde, 08:45)"
+ },
+ {
+  "t": "2026-12-18T02:23:54+00:00",
+  "tipo": "programado",
+  "texto": "«¿Verdad o mentira? Los perros ven en blanco y negro 🐶 #Shorts» subido y programado para el 18/12/2026 a las 08:15",
+  "ruta": "shorts/verdad-o-mentira-los-perros-ven-en-blanco-y-negro",
+  "cuando": "2026-12-18T08:15:00+01:00",
+  "url": "https://youtu.be/MAN5pwkDOGI"
+ },
+ {
+  "t": "2026-12-18T02:24:03+00:00",
+  "tipo": "programado",
+  "texto": "«¿Quién es KRAMPUS? El demonio de la Navidad 😈 #Shorts» subido y programado para el 18/12/2026 a las 08:45",
+  "ruta": "shorts/quien-es-krampus",
+  "cuando": "2026-12-18T08:45:00+01:00",
+  "url": "https://youtu.be/Z4IrjU_z2dk"
+ },
+ {
+  "t": "2026-12-18T02:24:08+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los GATOS siempre caen de pie? 🐱 #Shorts» subido y programado para el 18/12/2026 a las 09:30",
+  "ruta": "shorts/por-que-los-gatos-siempre-caen-de-pie",
+  "cuando": "2026-12-18T09:30:00+01:00",
+  "url": "https://youtu.be/ZhFk69YqemM"
+ },
+ {
+  "t": "2026-12-18T02:24:17+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PERROS dan vueltas antes de dormir? 🐕 #Shorts» subido y programado para el 18/12/2026 a las 10:00",
+  "ruta": "shorts/por-que-los-perros-dan-vueltas-antes-de-tumbarse",
+  "cuando": "2026-12-18T10:00:00+01:00",
+  "url": "https://youtu.be/WVxkYuvC9EU"
+ },
+ {
+  "t": "2026-12-18T02:24:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/verdad-o-mentira-los-perros-ven-en-blanco-y-negro"
+ },
+ {
+  "t": "2026-12-18T02:24:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/quien-es-krampus"
+ },
+ {
+  "t": "2026-12-18T02:24:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-gatos-siempre-caen-de-pie"
+ },
+ {
+  "t": "2026-12-18T02:24:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-perros-dan-vueltas-antes-de-tumbarse"
+ },
+ {
+  "t": "2026-12-18T02:24:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «verdad-o-mentira-los-perros-ven-en-blanco-y-negro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/verdad-o-mentira-los-perros-ven-en-blanco-y-negro"
+ },
+ {
+  "t": "2026-12-18T03:23:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «quien-es-krampus» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/quien-es-krampus"
+ },
+ {
+  "t": "2026-12-18T03:23:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-gatos-siempre-caen-de-pie» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-gatos-siempre-caen-de-pie"
+ },
+ {
+  "t": "2026-12-18T03:23:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-dan-vueltas-antes-de-tumbarse» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-dan-vueltas-antes-de-tumbarse"
+ },
+ {
+  "t": "2026-12-18T06:23:55+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA te refugies bajo un árbol en una tormenta ⛈️» está despegando: +165 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/nunca-te-metas-bajo-un-arbol-en-una-tormenta",
+  "url": "https://youtu.be/lL0bPDe3_ZE"
+ },
+ {
+  "t": "2026-12-18T07:24:03+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/verdad-o-mentira-los-perros-ven-en-blanco-y-negro",
+  "url": "https://youtu.be/MAN5pwkDOGI"
+ },
+ {
+  "t": "2026-12-18T07:24:04+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el TRUENO llega después del rayo? ⚡» está despegando: +125 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/por-que-el-trueno-llega-despues-del-rayo",
+  "url": "https://youtu.be/m8MPMWipf2s"
+ },
+ {
+  "t": "2026-12-18T08:23:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/quien-es-krampus",
+  "url": "https://youtu.be/Z4IrjU_z2dk"
+ },
+ {
+  "t": "2026-12-18T08:23:46+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué el chocolate se DERRITE en tu boca? 🍫» está despegando: +79 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-el-chocolate-se-derrite-en-la-boca",
+  "url": "https://youtu.be/x61x1a6J7-8"
+ },
+ {
+  "t": "2026-12-18T09:23:51+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-gatos-siempre-caen-de-pie",
+  "url": "https://youtu.be/ZhFk69YqemM"
+ },
+ {
+  "t": "2026-12-18T09:23:51+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-perros-dan-vueltas-antes-de-tumbarse",
+  "url": "https://youtu.be/WVxkYuvC9EU"
+ },
+ {
+  "t": "2026-12-18T11:23:52+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Verdad o mentira? Los perros ven en blanco y negro 🐶» está despegando: +72 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/verdad-o-mentira-los-perros-ven-en-blanco-y-negro",
+  "url": "https://youtu.be/MAN5pwkDOGI"
+ },
+ {
+  "t": "2026-12-18T12:23:52+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué los GATOS siempre caen de pie? 🐱» está despegando: +80 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/por-que-los-gatos-siempre-caen-de-pie",
+  "url": "https://youtu.be/ZhFk69YqemM"
+ },
+ {
+  "t": "2026-12-18T13:24:05+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Quién es KRAMPUS? El demonio de la Navidad 😈» está despegando: +49 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/quien-es-krampus",
+  "url": "https://youtu.be/Z4IrjU_z2dk"
+ },
+ {
+  "t": "2026-12-19T00:23:57+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-19T02:26:29+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-inclinan-la-cabeza",
+  "texto": "«¿Por qué los PERROS inclinan la cabeza? 🐶» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-19T02:26:38+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto",
+  "texto": "«¿Por qué los PERROS huelen tanto? 🐕» renderizado y en cola (🎬 Mediodía (largo), 12:00)"
+ },
+ {
+  "t": "2026-12-19T02:26:48+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia",
+  "texto": "«¿Quién es el GATO DE NAVIDAD de Islandia? 🐈‍⬛» renderizado y en cola (tarde_b, 10:30)"
+ },
+ {
+  "t": "2026-12-19T02:26:58+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad",
+  "texto": "«¿Quién es GRÝLA, la ogresa de Navidad? 👹» renderizado y en cola (🌌 Trasnoche, 22:00)"
+ },
+ {
+  "t": "2026-12-19T02:27:11+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado",
+  "texto": "«Lo que ves en el cielo YA NO ESTÁ AHÍ ✨» renderizado y en cola (📺 Mañana (largo), 10:00)"
+ },
+ {
+  "t": "2026-12-19T02:27:44+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/cada-segundo-caen-100-rayos",
+  "texto": "«Cada segundo caen unos 100 RAYOS ⚡» renderizado y en cola (manana_2_b, 09:30)"
+ },
+ {
+  "t": "2026-12-19T02:27:56+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
+  "texto": "«Respiras gracias al OCÉANO 🌊» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-19T02:28:10+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/el-corazon-late-100000-veces-al-dia",
+  "texto": "«Tu CORAZÓN late 100.000 veces al día ❤️» renderizado y en cola (ciencia_tarde, 19:00)"
+ },
+ {
+  "t": "2026-12-19T02:28:24+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/parpadeas-15000-veces-al-dia",
+  "texto": "«Parpadeas UNAS 15.000 VECES al día 👁️» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-19T02:28:39+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento",
+  "texto": "«Tu CEREBRO gasta el 20 % de tu energía 🧠» renderizado y en cola (media_manana_b, 11:30)"
+ },
+ {
+  "t": "2026-12-19T02:29:09+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/los-3-fareros-que-desaparecieron",
+  "texto": "«Los 3 FAREROS que desaparecieron 🏝️» renderizado y en cola (tarde_2_b, 18:30)"
+ },
+ {
+  "t": "2026-12-19T02:29:42+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/nunca-te-duermas-en-la-nieve",
+  "texto": "«NUNCA te duermas en la nieve ❄️» renderizado y en cola (noche_b, 20:30)"
+ },
+ {
+  "t": "2026-12-19T02:30:02+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/la-niebla-del-bosque-ficcion",
+  "texto": "«La niebla del bosque (historia de terror) 🌫️» renderizado y en cola (🌌 Trasnoche, 22:00)"
+ },
+ {
+  "t": "2026-12-19T02:30:19+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami",
+  "texto": "«VICE CITY: la Miami de los 80 🌴» renderizado y en cola (🎮 GTA 6 · 20:00)"
+ },
+ {
+  "t": "2026-12-19T02:30:36+00:00",
+  "tipo": "cola",
+  "ruta": "shorts/verdad-o-mentira-bebes-mas-huesos",
+  "texto": "«¿Verdad o mentira? Los BEBÉS tienen más huesos 🦴» renderizado y en cola (☕ Media mañana, 11:00)"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«Lo que ves en el cielo YA NO ESTÁ AHÍ ✨ #Shorts» programado para el 19/12/2026 a las 10:00",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado",
+  "cuando": "2026-12-19T10:00:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«Parpadeas UNAS 15.000 VECES al día 👁️ #Shorts» programado para el 19/12/2026 a las 11:00",
+  "ruta": "shorts/parpadeas-15000-veces-al-dia",
+  "cuando": "2026-12-19T11:00:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PERROS inclinan la cabeza? 🐶 #Shorts» programado para el 19/12/2026 a las 12:00",
+  "ruta": "shorts/por-que-los-perros-inclinan-la-cabeza",
+  "cuando": "2026-12-19T12:00:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«¿Por qué los PERROS huelen tanto? 🐕 #Shorts» programado para el 19/12/2026 a las 07:00",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto",
+  "cuando": "2026-12-19T07:00:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«¿Quién es GRÝLA, la ogresa de Navidad? 👹 #Shorts» programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad",
+  "cuando": "2026-12-19T22:00:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«Cada segundo caen unos 100 RAYOS ⚡ #Shorts» programado para el 19/12/2026 a las 09:30",
+  "ruta": "shorts/cada-segundo-caen-100-rayos",
+  "cuando": "2026-12-19T09:30:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«Respiras gracias al OCÉANO 🌊 #Shorts» programado para el 19/12/2026 a las 11:30",
+  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
+  "cuando": "2026-12-19T11:30:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«Tu CEREBRO gasta el 20 % de tu energía 🧠 #Shorts» programado para el 19/12/2026 a las 08:15",
+  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento",
+  "cuando": "2026-12-19T08:15:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«Tu CORAZÓN late 100.000 veces al día ❤️ #Shorts» programado para el 19/12/2026 a las 19:00",
+  "ruta": "shorts/el-corazon-late-100000-veces-al-dia",
+  "cuando": "2026-12-19T19:00:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:19+00:00",
+  "tipo": "programado",
+  "texto": "«¿Quién es el GATO DE NAVIDAD de Islandia? 🐈‍⬛ #Shorts» programado para el 19/12/2026 a las 10:30",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia",
+  "cuando": "2026-12-19T10:30:00+01:00"
+ },
+ {
+  "t": "2026-12-19T03:24:24+00:00",
+  "tipo": "programado",
+  "texto": "«VICE CITY: la Miami de los 80 🌴 #Shorts» subido y programado para el 19/12/2026 a las 20:00",
+  "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami",
+  "cuando": "2026-12-19T20:00:00+01:00",
+  "url": "https://youtu.be/9UA-HyB7fgY"
+ },
+ {
+  "t": "2026-12-19T03:24:30+00:00",
+  "tipo": "programado",
+  "texto": "«Los 3 FAREROS que desaparecieron 🏝️ #Shorts» subido y programado para el 19/12/2026 a las 18:30",
+  "ruta": "shorts/los-3-fareros-que-desaparecieron",
+  "cuando": "2026-12-19T18:30:00+01:00",
+  "url": "https://youtu.be/nrP2va9AgZg"
+ },
+ {
+  "t": "2026-12-19T03:24:35+00:00",
+  "tipo": "programado",
+  "texto": "«NUNCA te duermas en la nieve ❄️ #Shorts» subido y programado para el 19/12/2026 a las 20:30",
+  "ruta": "shorts/nunca-te-duermas-en-la-nieve",
+  "cuando": "2026-12-19T20:30:00+01:00",
+  "url": "https://youtu.be/78zDv7PxjqU"
+ },
+ {
+  "t": "2026-12-19T03:24:40+00:00",
+  "tipo": "programado",
+  "texto": "«¿Verdad o mentira? Los BEBÉS tienen más huesos 🦴 #Shorts» subido y programado para el 20/12/2026 a las 11:00",
+  "ruta": "shorts/verdad-o-mentira-bebes-mas-huesos",
+  "cuando": "2026-12-20T11:00:00+01:00",
+  "url": "https://youtu.be/6K2S4bDhRIQ"
+ },
+ {
+  "t": "2026-12-19T03:24:45+00:00",
+  "tipo": "programado",
+  "texto": "«La niebla del bosque (historia de terror) 🌫️ #Shorts» subido y programado para el 20/12/2026 a las 22:00",
+  "ruta": "shorts/la-niebla-del-bosque-ficcion",
+  "cuando": "2026-12-20T22:00:00+01:00",
+  "url": "https://youtu.be/TUs7MTCmd7s"
+ },
+ {
+  "t": "2026-12-19T03:24:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Espacio 🪐",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado"
+ },
+ {
+  "t": "2026-12-19T03:24:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/parpadeas-15000-veces-al-dia"
+ },
+ {
+  "t": "2026-12-19T03:24:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-perros-inclinan-la-cabeza"
+ },
+ {
+  "t": "2026-12-19T03:24:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Animales 🐙",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto"
+ },
+ {
+  "t": "2026-12-19T03:24:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad"
+ },
+ {
+  "t": "2026-12-19T03:24:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cada-segundo-caen-100-rayos"
+ },
+ {
+  "t": "2026-12-19T03:24:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno"
+ },
+ {
+  "t": "2026-12-19T03:24:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento"
+ },
+ {
+  "t": "2026-12-19T03:24:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/el-corazon-late-100000-veces-al-dia"
+ },
+ {
+  "t": "2026-12-19T03:24:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia"
+ },
+ {
+  "t": "2026-12-19T03:24:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami"
+ },
+ {
+  "t": "2026-12-19T03:24:57+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡, Misterio 🕵️",
+  "ruta": "shorts/los-3-fareros-que-desaparecieron"
+ },
+ {
+  "t": "2026-12-19T03:24:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/nunca-te-duermas-en-la-nieve"
+ },
+ {
+  "t": "2026-12-19T03:24:58+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/verdad-o-mentira-bebes-mas-huesos"
+ },
+ {
+  "t": "2026-12-19T03:24:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/la-niebla-del-bosque-ficcion"
+ },
+ {
+  "t": "2026-12-19T03:25:02+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado"
+ },
+ {
+  "t": "2026-12-19T03:25:04+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/parpadeas-15000-veces-al-dia"
+ },
+ {
+  "t": "2026-12-19T03:25:07+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-los-perros-inclinan-la-cabeza"
+ },
+ {
+  "t": "2026-12-19T03:25:09+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto"
+ },
+ {
+  "t": "2026-12-19T03:25:12+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad"
+ },
+ {
+  "t": "2026-12-19T03:25:15+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/cada-segundo-caen-100-rayos"
+ },
+ {
+  "t": "2026-12-19T03:25:18+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno"
+ },
+ {
+  "t": "2026-12-19T03:25:20+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento"
+ },
+ {
+  "t": "2026-12-19T03:25:23+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/el-corazon-late-100000-veces-al-dia"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "miniatura",
+  "texto": "Miniatura de diseño puesta en YouTube",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-luz-de-las-estrellas-es-del-pasado» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «parpadeas-15000-veces-al-dia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/parpadeas-15000-veces-al-dia"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-inclinan-la-cabeza» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-inclinan-la-cabeza"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «por-que-los-perros-huelen-tanto» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «quien-es-gryla-la-ogresa-de-navidad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cada-segundo-caen-100-rayos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cada-segundo-caen-100-rayos"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-oceano-da-la-mitad-del-oxigeno» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «tu-cerebro-gasta-el-20-por-ciento» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-corazon-late-100000-veces-al-dia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-corazon-late-100000-veces-al-dia"
+ },
+ {
+  "t": "2026-12-19T03:25:26+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «el-gato-de-navidad-de-islandia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia"
+ },
+ {
+  "t": "2026-12-19T04:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «vice-city-la-ciudad-inspirada-en-miami» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami"
+ },
+ {
+  "t": "2026-12-19T04:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «los-3-fareros-que-desaparecieron» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/los-3-fareros-que-desaparecieron"
+ },
+ {
+  "t": "2026-12-19T04:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «nunca-te-duermas-en-la-nieve» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/nunca-te-duermas-en-la-nieve"
+ },
+ {
+  "t": "2026-12-19T04:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «verdad-o-mentira-bebes-mas-huesos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/verdad-o-mentira-bebes-mas-huesos"
+ },
+ {
+  "t": "2026-12-19T04:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «la-niebla-del-bosque-ficcion» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/la-niebla-del-bosque-ficcion"
+ }
+]

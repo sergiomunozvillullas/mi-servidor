@@ -1,0 +1,11 @@
+{
+ "carpeta": "animales",
+ "tema": "verdad o mentira los toros se enfurecen con el rojo",
+ "titulo": "¿Verdad o mentira? Los toros odian el rojo 🐂",
+ "descripcion": "Mito: «el rojo enfurece a los toros». Es falso: los toros son dicromáticos y no distinguen bien el rojo; reaccionan al movimiento de la capa. Historia animada con personajes de juguete. Vídeo creado con IA.",
+ "fuentes": ["Wikipedia – Bullfighting / Cattle vision https://en.wikipedia.org/wiki/Cattle#Senses", "MythBusters, episodio 25 (el movimiento, no el color) https://www.discovery.com/science/mythbusters"],
+ "hashtags": ["#mitos", "#animales", "#curiosidades", "#toros"],
+ "miniatura": "¿VERDAD O *MENTIRA*?",
+ "prueba": "NUEVO: «¿Verdad o mentira?» mito de animales, estilo juguete, 20 s",
+ "estilo": "juguete"
+}

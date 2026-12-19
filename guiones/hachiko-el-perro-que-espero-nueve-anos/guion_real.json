@@ -1,0 +1,9 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita). Ilustrativas, no son de Hachikō.","cine":true,"titulo":"Hachikō",
+ "escenas":[
+ {"texto":"Cada tarde, un perro esperaba en la *misma estación*.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1550/1550-1080.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Se llamaba *Hachikō* y era un akita de Tokio.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1552/1552-1080.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Acompañaba a su dueño, el profesor *Ueno*, hasta la estación de Shibuya.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1476/1476-1080.mp4","desde":1,"velocidad":0.8}},
+ {"texto":"Y volvía a buscarlo cada tarde, *a la hora del tren*.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1532/1532-1080.mp4","desde":1,"velocidad":0.8,"fundido":true}},
+ {"texto":"En 1925, Ueno murió en el trabajo y *nunca volvió*.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1548/1548-1080.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Hachikō siguió esperando en la estación *casi diez años*.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1479/1479-1080.mp4","desde":1,"velocidad":0.7,"fundido":true}},
+ {"texto":"Hoy hay una estatua suya en Shibuya. ¿Habrías esperado *tú* tanto?","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/1478/1478-1080.mp4","desde":1,"velocidad":0.7}}]}

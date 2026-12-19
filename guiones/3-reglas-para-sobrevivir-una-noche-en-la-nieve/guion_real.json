@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes: Mixkit",
+ "cine": true,
+ "titulo": "3 reglas · nieve",
+ "escenas": [
+  {
+   "texto": "Estás perdido en la montaña, de noche, con nieve. *3 reglas* para sobrevivir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 0,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Uno. No sudes: la ropa *mojada* te enfría más rápido que el aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Dos. Aíslate del suelo con ramas o mochila: la nieve te roba el *calor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3317/3317-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tres. Pide ayuda: *tres silbidos* o tres luces seguidas son la señal de socorro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3371/3371-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y no sigas andando de noche. Quédate quieto, *abrígate* y espera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

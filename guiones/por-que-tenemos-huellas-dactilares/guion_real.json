@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "Huellas",
+ "escenas": [
+  {
+   "texto": "¿Para qué sirven tus *huellas*? No solo para el móvil.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47323/47323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Se forman *antes de nacer*, en el vientre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49974/49974-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Ni los *gemelos idénticos* tienen las mismas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32791/32791-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Se cree que mejoran tu *agarre* y tu sentido del tacto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8864/8864-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Mira tu dedo: es *único* en el mundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46762/46762-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "titulo": "¿Cómo sabe tu móvil dónde estás? | Tecnología por dentro #2",
+ "tema": "Tecnologia por dentro 2",
+ "slug": "tecnologia-por-dentro-2",
+ "formato": "largo",
+ "serie": "Tecnología por dentro",
+ "episodio": 2,
+ "estilo": "explicativo",
+ "hashtags": [],
+ "miniatura": "¿CÓMO SABE *DÓNDE ESTÁS*?",
+ "carpeta": "ciencia",
+ "duracion": 102.7,
+ "gancho": "",
+ "descripcion": "Cómo funciona el GPS: 31 satélites a unos 20.000 km, relojes atómicos, la distancia por el tiempo que tarda la señal, cuatro satélites y la corrección de la relatividad. Animación 3D explicativa.",
+ "fuentes": [
+  "GPS.gov – Space segment https://www.gps.gov/systems/gps/space/",
+  "GPS.gov – GPS accuracy https://www.gps.gov/systems/gps/performance/accuracy/",
+  "Wikipedia – Global Positioning System (relatividad: 38 µs/día, ~10 km/día de error) https://en.wikipedia.org/wiki/Global_Positioning_System"
+ ],
+ "creado": "2026-11-17T00:46:41",
+ "youtube": "HpvrzGF1jeI",
+ "youtube_url": "https://youtu.be/HpvrzGF1jeI",
+ "publicar": "2026-11-18T21:00:00+01:00"
+}

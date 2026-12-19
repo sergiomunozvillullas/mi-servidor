@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Cuatro de diciembre de mil ochocientos setenta y dos. Un barco aparece a la deriva en el *Atlántico*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12032/12032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Se llamaba *Mary Celeste*. Navegaba con las velas puestas… sin nadie a bordo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2167/2167-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La carga estaba intacta. Había comida y agua para *meses*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4328/4328-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Solo faltaba el *bote salvavidas*. Y diez personas: el capitán, su mujer, su hija y la tripulación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nunca se les volvió a ver. ¿Motín, piratas, *pánico*? Nadie lo sabe.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12032/12032-720.mp4",
+    "desde": 6,
+    "velocidad": 0.55,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué crees que pasó? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50186/50186-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

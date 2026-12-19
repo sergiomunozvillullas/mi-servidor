@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Perros",
+ "escenas": [
+  {
+   "texto": "¿Por qué los perros *mueven la cola*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45843/45843-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No siempre es *alegría*: es su forma de hablar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si la mueven más a la *derecha*, algo les gusta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1494/1494-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Si es hacia la *izquierda*, algo les inquieta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1532/1532-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Cómo mueve la cola el tuyo? Te leo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

@@ -194,6 +194,13 @@ def _cacheado(clave, segundos, funcion):
         return _cache[clave][1]
     valor = funcion()
     _cache[clave] = (ahora, valor)
+    # limpieza: antes las miniaturas se quedaban en memoria para siempre y Render se reiniciaba por falta de RAM
+    minis = [k for k in _cache if k.startswith("mini:")]
+    for k in [k for k in minis if ahora - _cache[k][0] > 6 * 3600]:
+        _cache.pop(k, None)
+    minis = sorted((k for k in _cache if k.startswith("mini:")), key=lambda k: _cache[k][0])
+    for k in minis[:-40]:  # como mucho 40 miniaturas en memoria
+        _cache.pop(k, None)
     return valor
 
 
@@ -254,6 +261,8 @@ def _datos():
         for r, m in zip(faltan, ex.map(lambda r: _json_rama(f"{r}.json", {}, rama_canal), faltan)):
             _metas[(rama_canal, r)] = (time.time(), m)
     metas = {r: _metas[(rama_canal, r)][1] for r in rutas}
+    for k in [k for k in _metas if k[0] == rama_canal and k[1] not in rutas]:  # vídeos que ya no salen
+        _metas.pop(k, None)
     videos = []
     for ruta in rutas:
         meta = metas[ruta]

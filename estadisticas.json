@@ -381,6 +381,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 2,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 2,
+     "megusta": 0
     }
    ],
    "vistas": 2,
@@ -752,6 +757,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -1016,6 +1026,11 @@
     },
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -1284,6 +1299,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 2,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 2,
+     "megusta": 0
     }
    ],
    "vistas": 2,
@@ -1550,6 +1570,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 1,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 1,
+     "megusta": 0
     }
    ],
    "vistas": 1,
@@ -1799,6 +1824,11 @@
     },
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -2052,6 +2082,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -2301,6 +2336,11 @@
     },
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -2554,6 +2594,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -2688,6 +2733,11 @@
     },
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -2826,6 +2876,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -2960,6 +3015,11 @@
     },
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -3098,6 +3158,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -3114,6 +3179,11 @@
      "t": "2026-12-18T23:23+00:00",
      "vistas": 0,
      "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
+     "vistas": 0,
+     "megusta": 0
     }
    ],
    "vistas": 0,
@@ -3121,13 +3191,18 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-20T11:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT23S"
   },
   "fnxeGw1Gobs": {
    "historial": [
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -3137,13 +3212,18 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-20T14:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT28S"
   },
   "T0o-lwmi4Hw": {
    "historial": [
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -3153,13 +3233,18 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-20T18:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT25S"
   },
   "deeJEn8SHO8": {
    "historial": [
     {
      "t": "2026-12-18T23:23+00:00",
+     "vistas": 0,
+     "megusta": 0
+    },
+    {
+     "t": "2026-12-19T00:23+00:00",
      "vistas": 0,
      "megusta": 0
     }
@@ -3169,8 +3254,8 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-20T20:30:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT27S"
   }
  },
  "historial_canal": [
@@ -3543,7 +3628,12 @@
    "t": "2026-12-18T23:23+00:00",
    "vistas": 5,
    "suscriptores": 0
+  },
+  {
+   "t": "2026-12-19T00:23+00:00",
+   "vistas": 5,
+   "suscriptores": 0
   }
  ],
- "actualizado": "2026-12-18T23:23:46+00:00"
+ "actualizado": "2026-12-19T00:23:45+00:00"
 }

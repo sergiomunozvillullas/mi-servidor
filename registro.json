@@ -401,5 +401,35 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-1"
+ },
+ {
+  "t": "2026-12-19T00:23:56+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-19T00:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-el-regalo-comun-1217-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-el-regalo-comun-1217-parte-1"
+ },
+ {
+  "t": "2026-12-19T00:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-el-bloqueo-vecinal-1217-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-el-bloqueo-vecinal-1217-parte-1"
+ },
+ {
+  "t": "2026-12-19T00:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-el-gato-vecino-1215-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-2"
+ },
+ {
+  "t": "2026-12-19T00:23:56+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-turno-de-navidad-1217-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-1"
  }
 ]

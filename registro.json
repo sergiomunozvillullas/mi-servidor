@@ -2,18 +2,6 @@
  {
   "t": "2026-12-10T08:24:49+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «el-manuscrito-que-nadie-puede-leer» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/el-manuscrito-que-nadie-puede-leer"
- },
- {
-  "t": "2026-12-10T08:24:49+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «nunca-mezcles-lejia-con-amoniaco» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/nunca-mezcles-lejia-con-amoniaco"
- },
- {
-  "t": "2026-12-10T08:24:49+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «escuchas-tu-nombre-en-el-bosque» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/escuchas-tu-nombre-en-el-bosque"
  },
@@ -3941,5 +3929,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento",
   "url": "https://youtu.be/ZwBtDpV3kE4"
+ },
+ {
+  "t": "2026-12-19T09:23:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado",
+  "url": "https://youtu.be/8kmK6MH5B88"
+ },
+ {
+  "t": "2026-12-19T09:23:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cada-segundo-caen-100-rayos",
+  "url": "https://youtu.be/hOi7GkIsGaE"
  }
 ]

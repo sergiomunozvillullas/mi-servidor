@@ -2,12 +2,6 @@
  {
   "t": "2026-12-10T08:24:49+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «por-que-se-te-pone-la-piel-de-gallina» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/por-que-se-te-pone-la-piel-de-gallina"
- },
- {
-  "t": "2026-12-10T08:24:49+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «los-platanos-son-radiactivos» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/los-platanos-son-radiactivos"
  },
@@ -3939,5 +3933,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «la-niebla-del-bosque-ficcion» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/la-niebla-del-bosque-ficcion"
+ },
+ {
+  "t": "2026-12-19T06:23:47+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto",
+  "url": "https://youtu.be/O6GMMU9cXTc"
  }
 ]

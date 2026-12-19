@@ -1,24 +1,5 @@
 [
  {
-  "t": "2026-12-10T08:24:49+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «escuchas-tu-nombre-en-el-bosque» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/escuchas-tu-nombre-en-el-bosque"
- },
- {
-  "t": "2026-12-10T09:23:24+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/por-que-se-arrugan-los-dedos-en-el-agua",
-  "url": "https://youtu.be/-vyvi3ZB3Uk"
- },
- {
-  "t": "2026-12-10T09:23:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «por-que-nos-da-hipo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/por-que-nos-da-hipo"
- },
- {
   "t": "2026-12-10T09:23:25+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «por-que-se-ve-la-luna-de-dia» borrado de GitHub (ya está en YouTube)",
@@ -3943,5 +3924,26 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/cada-segundo-caen-100-rayos",
   "url": "https://youtu.be/hOi7GkIsGaE"
+ },
+ {
+  "t": "2026-12-19T10:23:51+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/parpadeas-15000-veces-al-dia",
+  "url": "https://youtu.be/2mC6SDKuYno"
+ },
+ {
+  "t": "2026-12-19T10:23:51+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia",
+  "url": "https://youtu.be/ooFh0wXimYs"
+ },
+ {
+  "t": "2026-12-19T10:23:52+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué las cebollas nos hacen llorar? 🧅» está despegando: +124 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/por-que-lloramos-con-las-cebollas",
+  "url": "https://youtu.be/X3bEqkntq4I"
  }
 ]

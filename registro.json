@@ -2,12 +2,6 @@
  {
   "t": "2026-12-13T16:44:01+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «1213-09-ciberataque-filtra-pasaportes-lideres-mundiales» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales"
- },
- {
-  "t": "2026-12-13T16:44:01+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «1213-09-israel-protestas-disturbios-gobierno-eisenkot» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot"
  },
@@ -3372,5 +3366,116 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (Ola de ciberataques expone los datos de , Francia aprueba sus presupuestos de 2027, Rusia extiende más de cien sabotajes en , La Fiscalía Europea pide investigar a un)"
+ },
+ {
+  "t": "2026-12-19T12:48:43+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ucrania golpea refinerías rusas y fuerza, Por qué Ucrania bombardea el corazón pet, El virus MERS reaparece en China tras má, Francia moviliza a 70.000 agentes ante e, La borrasca Diane activa la alerta roja )"
+ },
+ {
+  "t": "2026-12-19T12:48:50+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión militar en Cuba y alerta por ciberataques masivos en España» subido y programado para el 19/12/2026 a las 14:00",
+  "ruta": "largos/1219-09-largo-eeuu-cuba-ciberataques-psoe-vox",
+  "cuando": "2026-12-19T14:00:43.177557+01:00",
+  "url": "https://youtu.be/qIg86Emq_hs"
+ },
+ {
+  "t": "2026-12-19T12:48:53+00:00",
+  "tipo": "programado",
+  "texto": "«Ola de ciberataques expone los datos de millones en España 💻 #Shorts» subido y programado para el 19/12/2026 a las 14:00",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
+  "cuando": "2026-12-19T14:00:43.177557+01:00",
+  "url": "https://youtu.be/0xNr8rKUyUw"
+ },
+ {
+  "t": "2026-12-19T12:48:56+00:00",
+  "tipo": "programado",
+  "texto": "«Francia aprueba sus presupuestos de 2027 tras cuatro mociones 🇫🇷 #Shorts» subido y programado para el 19/12/2026 a las 14:00",
+  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
+  "cuando": "2026-12-19T14:00:43.177557+01:00",
+  "url": "https://youtu.be/TQNwgWDsqS8"
+ },
+ {
+  "t": "2026-12-19T12:48:59+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia extiende más de cien sabotajes en territorio europeo ⚠️ #Shorts» subido y programado para el 19/12/2026 a las 14:00",
+  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
+  "cuando": "2026-12-19T14:00:43.177557+01:00",
+  "url": "https://youtu.be/1MaziVRME8g"
+ },
+ {
+  "t": "2026-12-19T12:49:01+00:00",
+  "tipo": "programado",
+  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️ #Shorts» subido y programado para el 19/12/2026 a las 14:00",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
+  "cuando": "2026-12-19T14:00:43.177557+01:00",
+  "url": "https://youtu.be/k7TkIazoD-s"
+ },
+ {
+  "t": "2026-12-19T12:49:03+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania ataca refinerías rusas y Trump amenaza a Cuba 🌍» subido y programado para el 19/12/2026 a las 14:13",
+  "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di",
+  "cuando": "2026-12-19T14:13:00+01:00",
+  "url": "https://youtu.be/cFg9nakK6so"
+ },
+ {
+  "t": "2026-12-19T12:49:05+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania ataca refinerías en Rusia y provoca evacuados en Rostov 💥» subido y programado para el 19/12/2026 a las 14:33",
+  "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros",
+  "cuando": "2026-12-19T14:33:00+01:00",
+  "url": "https://youtu.be/110bocjpyO8"
+ },
+ {
+  "t": "2026-12-19T12:49:11+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-09-largo-eeuu-cuba-ciberataques-psoe-vox"
+ },
+ {
+  "t": "2026-12-19T12:49:13+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana"
+ },
+ {
+  "t": "2026-12-19T12:49:14+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu"
+ },
+ {
+  "t": "2026-12-19T12:49:14+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa"
+ },
+ {
+  "t": "2026-12-19T12:49:15+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos"
+ },
+ {
+  "t": "2026-12-19T12:49:15+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di"
+ },
+ {
+  "t": "2026-12-19T12:49:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros"
+ },
+ {
+  "t": "2026-12-19T12:49:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Alemania abre la vía a ilegalizar la ultraderecha de AfD 🇩🇪» está despegando: +29 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd",
+  "url": "https://youtu.be/V2mr7qOlbtM"
  }
 ]

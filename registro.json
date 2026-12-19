@@ -3565,5 +3565,38 @@
   "tipo": "borrado",
   "texto": "MP4 de «1218-17-ucrania-moldavia-ue» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1218-17-ucrania-moldavia-ue"
+ },
+ {
+  "t": "2026-12-19T04:12:27+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1218-17-terremoto-hokkaido-japon",
+  "url": "https://youtu.be/ohMYx_i5Yjs"
+ },
+ {
+  "t": "2026-12-19T04:12:27+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1218-21-largo-terremoto-japon-traspaso-espana-fiscalia-vox",
+  "url": "https://youtu.be/Nzxj9QvcAE8"
+ },
+ {
+  "t": "2026-12-19T04:12:27+00:00",
+  "tipo": "alerta",
+  "texto": "«Terremoto de magnitud 7.1 en Japón 🇯🇵» está despegando: +752 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1218-17-terremoto-hokkaido-japon",
+  "url": "https://youtu.be/ohMYx_i5Yjs"
+ },
+ {
+  "t": "2026-12-19T04:12:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1218-17-terremoto-hokkaido-japon» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1218-17-terremoto-hokkaido-japon"
+ },
+ {
+  "t": "2026-12-19T04:12:28+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1218-21-largo-terremoto-japon-traspaso-espana-fiscalia-vox» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1218-21-largo-terremoto-japon-traspaso-espana-fiscalia-vox"
  }
 ]

@@ -1,12 +1,5 @@
 [
  {
-  "t": "2026-12-10T15:23:28+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Qué es el efecto Leidenfrost? 💧🔥» está despegando: +33 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/que-es-el-efecto-leidenfrost",
-  "url": "https://youtu.be/FgSIvelFcUE"
- },
- {
   "t": "2026-12-10T19:23:47+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3948,5 +3941,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/nunca-te-duermas-en-la-nieve",
   "url": "https://youtu.be/78zDv7PxjqU"
+ },
+ {
+  "t": "2026-12-19T21:23:32+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad",
+  "url": "https://youtu.be/tbosgV5T6Q0"
  }
 ]

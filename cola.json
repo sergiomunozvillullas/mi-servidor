@@ -612,6 +612,26 @@
    "ruta": "largos/cn-vuelo-800-twa",
    "fecha": "2026-12-19",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-desastre-de-bijlmer-vuelo-1862",
+   "fecha": "2026-12-19",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-boeing-787-historia",
+   "fecha": "2026-12-19",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-tragedia-vuelo-111-swissair",
+   "fecha": "2026-12-19",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-191-american-airlines-dc10-chicago",
+   "fecha": "2026-12-19",
+   "hora": "20:30"
   }
  ]
 }

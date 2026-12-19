@@ -1244,7 +1244,8 @@
   "subido": "2026-12-19T07:38:01+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T14:45:26+00:00"
  },
  {
   "ruta": "shorts/cn-boeing-777-historia",
@@ -1253,6 +1254,51 @@
   "url": "https://youtu.be/71oTeXhFi-Q",
   "publicar_local": "2026-12-19T15:00:00+01:00",
   "subido": "2026-12-19T07:38:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-19T14:45:26+00:00"
+ },
+ {
+  "ruta": "shorts/cn-iran-air-655-derribo",
+  "franja": "fijo",
+  "youtube": "SLavsHy92NU",
+  "url": "https://youtu.be/SLavsHy92NU",
+  "publicar_local": "2026-12-19T17:30:00+01:00",
+  "subido": "2026-12-19T14:45:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-desastre-de-bijlmer-vuelo-1862",
+  "franja": "fijo",
+  "youtube": "h2OYyjlmL7s",
+  "url": "https://youtu.be/h2OYyjlmL7s",
+  "publicar_local": "2026-12-19T19:30:00+01:00",
+  "subido": "2026-12-19T14:45:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-boeing-787-historia",
+  "franja": "fijo",
+  "youtube": "aZ1yBgClmVM",
+  "url": "https://youtu.be/aZ1yBgClmVM",
+  "publicar_local": "2026-12-19T21:00:00+01:00",
+  "subido": "2026-12-19T14:45:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-tragedia-vuelo-111-swissair",
+  "franja": "fijo",
+  "youtube": "ed_Rc5OSa3w",
+  "url": "https://youtu.be/ed_Rc5OSa3w",
+  "publicar_local": "2026-12-19T22:30:00+01:00",
+  "subido": "2026-12-19T14:45:26+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

@@ -852,5 +852,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-800-twa",
   "titulo": "La misteriosa tragedia del vuelo 800 de TWA ✈️"
+ },
+ {
+  "t": "2026-12-19T14:25+00:00",
+  "tema": "Vuelo 1862 de El Al",
+  "formato": "vertical",
+  "slug": "cn-desastre-de-bijlmer-vuelo-1862",
+  "titulo": "El Boeing 747 que perdió sus motores en vuelo 💥"
+ },
+ {
+  "t": "2026-12-19T14:29+00:00",
+  "tema": "Boeing 787",
+  "formato": "vertical",
+  "slug": "cn-boeing-787-historia",
+  "titulo": "La historia secreta del Boeing 787 ✈️"
+ },
+ {
+  "t": "2026-12-19T14:34+00:00",
+  "tema": "Vuelo 111 de Swissair",
+  "formato": "vertical",
+  "slug": "cn-tragedia-vuelo-111-swissair",
+  "titulo": "El vuelo que cayó por un olor a humo ✈️"
+ },
+ {
+  "t": "2026-12-19T14:45+00:00",
+  "tema": "Vuelo 191 de American Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-191-american-airlines-dc10-chicago",
+  "titulo": "El peor desastre aéreo de Estados Unidos: Vuelo 191 ✈️"
  }
 ]

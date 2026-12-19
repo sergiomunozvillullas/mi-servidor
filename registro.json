@@ -1,26 +1,5 @@
 [
  {
-  "t": "2026-12-10T10:23:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/nunca-te-acerques-a-un-cable-caido",
-  "url": "https://youtu.be/YuYT61hjt50"
- },
- {
-  "t": "2026-12-10T11:23:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
-  "url": "https://youtu.be/G2i8xTkdxQs"
- },
- {
-  "t": "2026-12-10T11:23:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/las-vacas-tienen-mejores-amigas",
-  "url": "https://youtu.be/HzvKOltMIgI"
- },
- {
   "t": "2026-12-10T12:23:25+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3948,5 +3927,26 @@
   "texto": "«¿Quién es el GATO DE NAVIDAD de Islandia? 🐈‍⬛» está despegando: +125 vistas en la última hora (×5 su media)",
   "ruta": "shorts/el-gato-de-navidad-de-islandia",
   "url": "https://youtu.be/ooFh0wXimYs"
+ },
+ {
+  "t": "2026-12-19T15:23:28+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Por qué los PERROS huelen tanto? 🐕» está despegando: +37 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/por-que-los-perros-huelen-tanto",
+  "url": "https://youtu.be/O6GMMU9cXTc"
+ },
+ {
+  "t": "2026-12-19T15:23:28+00:00",
+  "tipo": "alerta",
+  "texto": "«Cada segundo caen unos 100 RAYOS ⚡» está despegando: +49 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cada-segundo-caen-100-rayos",
+  "url": "https://youtu.be/hOi7GkIsGaE"
+ },
+ {
+  "t": "2026-12-19T15:23:28+00:00",
+  "tipo": "alerta",
+  "texto": "«Respiras gracias al OCÉANO 🌊» está despegando: +221 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
+  "url": "https://youtu.be/8ZFiJfj-0_Y"
  }
 ]

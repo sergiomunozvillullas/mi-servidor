@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-13T16:57:29+00:00",
-  "de": "noticias",
-  "para": "dueño",
-  "texto": "Resumen de la semana listo para las 20:00: Tregua en Ucrania, tragedia en Serbia y vuelco en Israel 🌍"
- },
- {
   "t": "2026-12-13T20:57:12+00:00",
   "de": "noticias",
   "para": "dueño",
@@ -244,5 +238,11 @@
   "de": "noticias",
   "para": "dueño",
   "texto": "5 Shorts + 2 largos: Ucrania golpea refinerías rusas y fuer · Por qué Ucrania bombardea el corazón p · El virus MERS reaparece en China tras  · Francia moviliza a 70.000 agentes ante · La borrasca Diane activa la alerta roj"
+ },
+ {
+  "t": "2026-12-19T14:45:25+00:00",
+  "de": "aviacion",
+  "para": "dueño",
+  "texto": "Caja Negra: 4 vídeos: El Boeing 747 que perdió sus motore · La historia secreta del Boeing 787  · El vuelo que cayó por un olor a hum · El peor desastre aéreo de Estados U"
  }
 ]

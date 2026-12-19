@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-13T15:09:57+00:00",
-  "de": "aviacion",
-  "para": "dueño",
-  "texto": "Caja Negra: 4 vídeos: Atrapados en la tormenta: Vuelo 142 · ¡Así funciona la navegación por sat · El avión que giró al revés: Vuelo 4 · La Imprudencia que Derribó al Vuelo"
- },
- {
   "t": "2026-12-13T16:43:55+00:00",
   "de": "noticias",
   "para": "dueño",
@@ -244,5 +238,11 @@
   "de": "aviacion",
   "para": "dueño",
   "texto": "Caja Negra: 4 vídeos: La trampa mortal en los Everglades  · El gigante bimotor que revolucionó  · El vuelo civil derribado por un cru · La misteriosa tragedia del vuelo 80"
+ },
+ {
+  "t": "2026-12-19T08:28:00+00:00",
+  "de": "noticias",
+  "para": "dueño",
+  "texto": "4 Shorts + 1 largos: Ola de ciberataques expone los datos d · Francia aprueba sus presupuestos de 20 · Rusia extiende más de cien sabotajes e · La Fiscalía Europea pide investigar a "
  }
 ]

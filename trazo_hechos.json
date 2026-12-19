@@ -21,5 +21,11 @@
   "titulo": "¿Le cedes tu turno festivo a un compañero?",
   "base": "turno-de-navidad-1217",
   "franja": "que_harias_4"
+ },
+ {
+  "t": "2026-12-19T05:43+00:00",
+  "titulo": "¿Tapas el grave fallo de tu compañero?",
+  "base": "error-del-companero-1219",
+  "franja": "que_harias"
  }
 ]

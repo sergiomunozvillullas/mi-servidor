@@ -431,5 +431,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-turno-de-navidad-1217-parte-1» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-1"
+ },
+ {
+  "t": "2026-12-19T05:43:04+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Un compañero presenta tu idea como suya · Parte 1/3 🤔» está despegando: +222 vistas en la última hora (×39 su media)",
+  "ruta": "shorts/que-harias-merito-parte-1",
+  "url": "https://youtu.be/JLzaHA_s2iU"
  }
 ]

@@ -1,115 +1,5 @@
 [
  {
-  "t": "2026-12-13T16:44:01+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-09-israel-protestas-disturbios-gobierno-eisenkot» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot"
- },
- {
-  "t": "2026-12-13T20:57:12+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Israel: Lapid llama «terroristas» a colo, El papa León XIV nombra a siete nuevos c, Abascal y Meloni exhiben sintonía en Rom, Dos profesores detenidos en un acto de A)"
- },
- {
-  "t": "2026-12-13T20:57:17+00:00",
-  "tipo": "programado",
-  "texto": "«Tensión en Israel, misil nuclear ruso y tragedia en Sídney 🔴» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/Pp1UPIqezY0"
- },
- {
-  "t": "2026-12-13T20:57:19+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia pone en servicio su temido misil nuclear Sarmat 🚀 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/8EBPxeKsLW4"
- },
- {
-  "t": "2026-12-13T20:57:21+00:00",
-  "tipo": "programado",
-  "texto": "«Tragedia en Sídney: dos muertos en un festival de música 🚨 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/9xcbaKnHrxw"
- },
- {
-  "t": "2026-12-13T20:57:24+00:00",
-  "tipo": "programado",
-  "texto": "«Feijóo pide a Sánchez iniciar el traspaso de poderes 🇪🇸 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/ahGdKV1uV90"
- },
- {
-  "t": "2026-12-13T20:57:26+00:00",
-  "tipo": "programado",
-  "texto": "«Miles de personas toman Roma contra Giorgia Meloni 🇮🇹 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/UHV72DD2yyU"
- },
- {
-  "t": "2026-12-13T20:57:30+00:00",
-  "tipo": "programado",
-  "texto": "«Israel reabre embajadas y explosión masiva en Serbia 🌍» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/tjVp8iyDv9A"
- },
- {
-  "t": "2026-12-13T20:57:33+00:00",
-  "tipo": "programado",
-  "texto": "«Israel enviará de nuevo a su embajadora a España 🇮🇱 #Shorts» subido y programado para el 13/12/2026 a las 22:09",
-  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana",
-  "cuando": "2026-12-13T22:09:13.177094+01:00",
-  "url": "https://youtu.be/9OdHyO0L_H0"
- },
- {
-  "t": "2026-12-13T20:57:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026"
- },
- {
-  "t": "2026-12-13T20:57:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo"
- },
- {
-  "t": "2026-12-13T20:57:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis"
- },
- {
-  "t": "2026-12-13T20:57:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez"
- },
- {
-  "t": "2026-12-13T20:57:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni"
- },
- {
-  "t": "2026-12-13T20:57:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial"
- },
- {
-  "t": "2026-12-13T20:57:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana"
- },
- {
   "t": "2026-12-13T20:57:42+00:00",
   "tipo": "alerta",
   "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇» está despegando: +91 vistas en la última hora (×4 su media)",
@@ -3477,5 +3367,130 @@
   "texto": "«Alemania abre la vía a ilegalizar la ultraderecha de AfD 🇩🇪» está despegando: +29 vistas en la última hora (×3 su media)",
   "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd",
   "url": "https://youtu.be/V2mr7qOlbtM"
+ },
+ {
+  "t": "2026-12-19T16:34:56+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Tensión en Gaza: Israel avisa de un desp, Choque histórico en Reino Unido por la C, El papa León XIV recibe a Juan Carlos I , Llegan casi 300 migrantes a El Hierro en)"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1219-09-largo-eeuu-cuba-ciberataques-psoe-vox",
+  "url": "https://youtu.be/qIg86Emq_hs"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
+  "url": "https://youtu.be/0xNr8rKUyUw"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
+  "url": "https://youtu.be/TQNwgWDsqS8"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
+  "url": "https://youtu.be/1MaziVRME8g"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
+  "url": "https://youtu.be/k7TkIazoD-s"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di",
+  "url": "https://youtu.be/cFg9nakK6so"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros",
+  "url": "https://youtu.be/110bocjpyO8"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "alerta",
+  "texto": "«Ola de ciberataques expone los datos de millones en España 💻» está despegando: +118 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
+  "url": "https://youtu.be/0xNr8rKUyUw"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "alerta",
+  "texto": "«Francia aprueba sus presupuestos de 2027 tras cuatro mociones 🇫🇷» está despegando: +40 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
+  "url": "https://youtu.be/TQNwgWDsqS8"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia extiende más de cien sabotajes en territorio europeo ⚠️» está despegando: +113 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
+  "url": "https://youtu.be/1MaziVRME8g"
+ },
+ {
+  "t": "2026-12-19T16:35:01+00:00",
+  "tipo": "alerta",
+  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +98 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
+  "url": "https://youtu.be/k7TkIazoD-s"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-09-largo-eeuu-cuba-ciberataques-psoe-vox» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1219-09-largo-eeuu-cuba-ciberataques-psoe-vox"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-09-ciberataques-masivos-datos-espana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-09-francia-presupuestos-2027-lecornu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-09-rusia-guerra-hibrida-sabotajes-europa» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-09-fiscalia-europea-investigacion-vox-fondos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di"
+ },
+ {
+  "t": "2026-12-19T16:35:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros"
  }
 ]

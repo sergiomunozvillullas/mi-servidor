@@ -4604,7 +4604,8 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  },
  {
   "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
@@ -4615,7 +4616,8 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  },
  {
   "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
@@ -4626,7 +4628,8 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  },
  {
   "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
@@ -4637,7 +4640,8 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  },
  {
   "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
@@ -4648,7 +4652,8 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  },
  {
   "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di",
@@ -4659,7 +4664,8 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  },
  {
   "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros",
@@ -4670,6 +4676,7 @@
   "subido": "2026-12-19T12:48:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-19T16:34:56+00:00"
  }
 ]

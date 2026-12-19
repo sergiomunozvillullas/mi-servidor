@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-12T08:42+00:00",
-  "titulo": "Al menos 300 heridos tras explosiones en Serbia 💥",
-  "slug": "1212-09-explosion-fabrica-explosivos-serbia"
- },
- {
-  "t": "2026-12-12T09:13+00:00",
-  "titulo": "Puigdemont vuelve a España tras 9 años 🇪🇸",
-  "slug": "1212-09-regreso-carles-puigdemont-espana"
- },
- {
-  "t": "2026-12-12T09:44+00:00",
-  "titulo": "Trump da un ultimátum al Gobierno de Cuba ⚠️",
-  "slug": "1212-10-trump-ultimatum-exilio-cuba"
- },
- {
-  "t": "2026-12-12T10:17+00:00",
-  "titulo": "Estonia cierra su frontera con Rusia por seguridad 🇪🇪",
-  "slug": "1212-10-estonia-cierra-frontera-rusia"
- },
- {
-  "t": "2026-12-12T10:26+00:00",
-  "titulo": "Giro en Israel, Puigdemont regresa y tensión en el Báltico 🌍",
-  "slug": "1212-11-largo-giro-israel-retorno-puigdemont-alerta-baltico"
- },
- {
   "t": "2026-12-12T12:21+00:00",
   "titulo": "Más de 1.000 heridos por una explosión militar en Serbia 💥",
   "slug": "1212-13-mas-de-mil-heridos-explosion-serbia"
@@ -998,5 +973,30 @@
   "t": "2026-12-19T12:48+00:00",
   "titulo": "Ucrania ataca refinerías en Rusia y provoca evacuados en Rostov 💥",
   "slug": "1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros"
+ },
+ {
+  "t": "2026-12-19T16:14+00:00",
+  "titulo": "Tensión en Gaza: Israel avisa de un despliegue largo ⚠️",
+  "slug": "1219-17-tension-gaza-despliegue-israeli-alto-el-fuego"
+ },
+ {
+  "t": "2026-12-19T16:17+00:00",
+  "titulo": "Choque histórico en Reino Unido por la Cámara de los Lores 🇬🇧",
+  "slug": "1219-17-choque-buckingham-downing-street-camara-lores"
+ },
+ {
+  "t": "2026-12-19T16:20+00:00",
+  "titulo": "El papa León XIV recibe a Juan Carlos I en el Vaticano 🇻🇦",
+  "slug": "1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano"
+ },
+ {
+  "t": "2026-12-19T16:22+00:00",
+  "titulo": "Llegan casi 300 migrantes a El Hierro en dos cayucos 🌊",
+  "slug": "1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro"
+ },
+ {
+  "t": "2026-12-19T16:34+00:00",
+  "titulo": "Francia se blinda y España mira a la Lotería 🚨",
+  "slug": "1219-17-largo-francia-presupuesto-vaticano-ciberataques"
  }
 ]

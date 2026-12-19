@@ -1,19 +1,5 @@
 [
  {
-  "t": "2026-12-10T12:23:25+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/por-que-se-te-pone-la-piel-de-gallina",
-  "url": "https://youtu.be/32OTiqJbp24"
- },
- {
-  "t": "2026-12-10T12:23:26+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Y si tu caballo reconoce tu cara? 🐴» está despegando: +58 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/y-si-tu-caballo-recuerda-tu-cara",
-  "url": "https://youtu.be/gOnhKAd6ZYs"
- },
- {
   "t": "2026-12-10T14:23:27+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3948,5 +3934,19 @@
   "texto": "«Respiras gracias al OCÉANO 🌊» está despegando: +221 vistas en la última hora (×5 su media)",
   "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
   "url": "https://youtu.be/8ZFiJfj-0_Y"
+ },
+ {
+  "t": "2026-12-19T18:23:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-corazon-late-100000-veces-al-dia",
+  "url": "https://youtu.be/Bwxvgremnkk"
+ },
+ {
+  "t": "2026-12-19T18:23:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/los-3-fareros-que-desaparecieron",
+  "url": "https://youtu.be/nrP2va9AgZg"
  }
 ]

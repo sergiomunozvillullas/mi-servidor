@@ -2,12 +2,6 @@
  {
   "t": "2026-12-10T08:24:49+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «los-platanos-son-radiactivos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/los-platanos-son-radiactivos"
- },
- {
-  "t": "2026-12-10T08:24:49+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «el-manuscrito-que-nadie-puede-leer» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/el-manuscrito-que-nadie-puede-leer"
  },
@@ -3940,5 +3934,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/por-que-los-perros-huelen-tanto",
   "url": "https://youtu.be/O6GMMU9cXTc"
+ },
+ {
+  "t": "2026-12-19T07:23:52+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento",
+  "url": "https://youtu.be/ZwBtDpV3kE4"
  }
 ]

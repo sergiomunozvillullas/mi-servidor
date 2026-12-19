@@ -1,138 +1,5 @@
 [
  {
-  "t": "2026-12-13T20:57:42+00:00",
-  "tipo": "alerta",
-  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇» está despegando: +91 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
-  "url": "https://youtu.be/2nCBg8Ft6pQ"
- },
- {
-  "t": "2026-12-13T20:57:42+00:00",
-  "tipo": "alerta",
-  "texto": "«Haití evacua a miles de personas en plena batalla 🇭🇹» está despegando: +45 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
-  "url": "https://youtu.be/xOcRmdRLg9o"
- },
- {
-  "t": "2026-12-14T08:58:25+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Terremoto en China deja al menos 61 muer, El frío extremo complica el rescate tras, Caída masiva de WhatsApp, Instagram y Fa, Cumbre del G20 en Miami arranca sin gran, La UE pospone la votación sobre Delcy Ro)"
- },
- {
-  "t": "2026-12-14T08:58:29+00:00",
-  "tipo": "programado",
-  "texto": "«Terremoto en China, tensión en Israel y caída global de Meta» subido y programado para el 14/12/2026 a las 10:23",
-  "ruta": "largos/1214-09-largo-terremoto-china-tension-israel-caida-meta",
-  "cuando": "2026-12-14T10:23:00+01:00",
-  "url": "https://youtu.be/Kfp_lcA4a9Y"
- },
- {
-  "t": "2026-12-14T08:58:32+00:00",
-  "tipo": "programado",
-  "texto": "«Terremoto en China deja al menos 61 muertos 🚨» subido y programado para el 14/12/2026 a las 10:43",
-  "ruta": "largos/1214-09-largo-terremoto-china-gansu-dingxi",
-  "cuando": "2026-12-14T10:43:00+01:00",
-  "url": "https://youtu.be/OsfHHedxYxc"
- },
- {
-  "t": "2026-12-14T08:58:34+00:00",
-  "tipo": "programado",
-  "texto": "«Terremoto en China deja al menos 61 muertos 🚨 #Shorts» subido y programado para el 14/12/2026 a las 10:13",
-  "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china",
-  "cuando": "2026-12-14T10:13:00+01:00",
-  "url": "https://youtu.be/kkAiVxRERoo"
- },
- {
-  "t": "2026-12-14T08:58:36+00:00",
-  "tipo": "programado",
-  "texto": "«El frío extremo complica el rescate tras el sismo en China ❄️ #Shorts» subido y programado para el 14/12/2026 a las 10:33",
-  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china",
-  "cuando": "2026-12-14T10:33:00+01:00",
-  "url": "https://youtu.be/K6_zepVYcio"
- },
- {
-  "t": "2026-12-14T08:58:39+00:00",
-  "tipo": "programado",
-  "texto": "«Caída masiva de WhatsApp, Instagram y Facebook 📱 #Shorts» subido y programado para el 14/12/2026 a las 10:53",
-  "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook",
-  "cuando": "2026-12-14T10:53:00+01:00",
-  "url": "https://youtu.be/nGSpiPce4fE"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026",
-  "url": "https://youtu.be/Pp1UPIqezY0"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo",
-  "url": "https://youtu.be/8EBPxeKsLW4"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis",
-  "url": "https://youtu.be/9xcbaKnHrxw"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez",
-  "url": "https://youtu.be/ahGdKV1uV90"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni",
-  "url": "https://youtu.be/UHV72DD2yyU"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial",
-  "url": "https://youtu.be/tjVp8iyDv9A"
- },
- {
-  "t": "2026-12-14T08:58:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana",
-  "url": "https://youtu.be/9OdHyO0L_H0"
- },
- {
-  "t": "2026-12-14T08:58:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1214-09-largo-terremoto-china-tension-israel-caida-meta"
- },
- {
-  "t": "2026-12-14T08:58:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1214-09-largo-terremoto-china-gansu-dingxi"
- },
- {
-  "t": "2026-12-14T08:58:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1214-09-fuerte-terremoto-sacude-el-noroeste-de-china"
- },
- {
-  "t": "2026-12-14T08:58:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china"
- },
- {
   "t": "2026-12-14T08:58:46+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3492,5 +3359,165 @@
   "tipo": "borrado",
   "texto": "MP4 de «1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros"
+ },
+ {
+  "t": "2026-12-19T20:48:18+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE. UU. culpa al espionaje ruso de la ex, ¿Por qué la explosión en Serbia alarma a, Venezuela publica una lista de mil indul, EE. UU. prepara la deportación de miles , Dimite un líder de Google alertando de u)"
+ },
+ {
+  "t": "2026-12-19T20:48:20+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania golpea refinerías rusas y fuerza evacuaciones 💥 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-13-ucrania-ataca-refinerias-rusia-evacuaciones",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/eOmZhiNKVVE"
+ },
+ {
+  "t": "2026-12-19T20:48:22+00:00",
+  "tipo": "programado",
+  "texto": "«Por qué Ucrania bombardea el corazón petrolero ruso ⛽ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/Ed746uiP4Vs"
+ },
+ {
+  "t": "2026-12-19T20:48:24+00:00",
+  "tipo": "programado",
+  "texto": "«El virus MERS reaparece en China tras más de diez años ⚠️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/PRYNgEIkA2g"
+ },
+ {
+  "t": "2026-12-19T20:48:26+00:00",
+  "tipo": "programado",
+  "texto": "«Francia moviliza a 70.000 agentes ante el riesgo de disturbios 🛡️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/WHKhZNI1J4s"
+ },
+ {
+  "t": "2026-12-19T20:48:28+00:00",
+  "tipo": "programado",
+  "texto": "«La borrasca Diane activa la alerta roja en el norte de España 🌊 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/i7yncQRxuC8"
+ },
+ {
+  "t": "2026-12-19T20:48:31+00:00",
+  "tipo": "programado",
+  "texto": "«Francia se blinda y España mira a la Lotería 🚨» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/-NOKzSj6MJ4"
+ },
+ {
+  "t": "2026-12-19T20:48:32+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión en Gaza: Israel avisa de un despliegue largo ⚠️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/7hXbUFZskr0"
+ },
+ {
+  "t": "2026-12-19T20:48:34+00:00",
+  "tipo": "programado",
+  "texto": "«Choque histórico en Reino Unido por la Cámara de los Lores 🇬🇧 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/US8c3Q9l5xI"
+ },
+ {
+  "t": "2026-12-19T20:48:36+00:00",
+  "tipo": "programado",
+  "texto": "«El papa León XIV recibe a Juan Carlos I en el Vaticano 🇻🇦 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/38rr-EwqR_8"
+ },
+ {
+  "t": "2026-12-19T20:48:37+00:00",
+  "tipo": "programado",
+  "texto": "«Llegan casi 300 migrantes a El Hierro en dos cayucos 🌊 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
+  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro",
+  "cuando": "2026-12-19T22:00:18.524879+01:00",
+  "url": "https://youtu.be/38HTWydibTA"
+ },
+ {
+  "t": "2026-12-19T20:48:39+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis en Serbia y tensión en Alemania 🌍» subido y programado para el 19/12/2026 a las 22:13",
+  "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic",
+  "cuando": "2026-12-19T22:13:00+01:00",
+  "url": "https://youtu.be/SzLOEKZhgO4"
+ },
+ {
+  "t": "2026-12-19T20:48:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-13-ucrania-ataca-refinerias-rusia-evacuaciones"
+ },
+ {
+  "t": "2026-12-19T20:48:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas"
+ },
+ {
+  "t": "2026-12-19T20:48:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte"
+ },
+ {
+  "t": "2026-12-19T20:48:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas"
+ },
+ {
+  "t": "2026-12-19T20:48:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal"
+ },
+ {
+  "t": "2026-12-19T20:48:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques"
+ },
+ {
+  "t": "2026-12-19T20:48:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego"
+ },
+ {
+  "t": "2026-12-19T20:48:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores"
+ },
+ {
+  "t": "2026-12-19T20:48:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano"
+ },
+ {
+  "t": "2026-12-19T20:48:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro"
+ },
+ {
+  "t": "2026-12-19T20:48:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic"
  }
 ]

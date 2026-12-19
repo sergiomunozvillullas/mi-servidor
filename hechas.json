@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-12T12:21+00:00",
-  "titulo": "Más de 1.000 heridos por una explosión militar en Serbia 💥",
-  "slug": "1212-13-mas-de-mil-heridos-explosion-serbia"
- },
- {
-  "t": "2026-12-12T12:31+00:00",
-  "titulo": "Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️",
-  "slug": "1212-13-iran-captura-drones-estados-unidos-ormuz"
- },
- {
-  "t": "2026-12-12T12:41+00:00",
-  "titulo": "La Audiencia Nacional suspende extinguir la Fundación Franco ⚖️",
-  "slug": "1212-13-audiencia-nacional-suspende-disolucion-fundacion-fra"
- },
- {
-  "t": "2026-12-12T12:51+00:00",
-  "titulo": "China regulará el apego a los robots humanoides 🤖",
-  "slug": "1212-13-china-prepara-ley-frenar-apego-robots-humanoides"
- },
- {
-  "t": "2026-12-12T13:00+00:00",
-  "titulo": "Tragedia en Serbia y regreso de Puigdemont 🔴",
-  "slug": "1212-13-largo-tragedia-en-serbia-y-regreso-de-puigdemont"
- },
- {
-  "t": "2026-12-12T16:25+00:00",
-  "titulo": "🕊️ Tregua navideña entre Rusia y Ucrania",
-  "slug": "1212-17-tregua-navidena-rusia-ucrania-trump"
- },
- {
-  "t": "2026-12-12T16:33+00:00",
-  "titulo": "🔍 Qué implica la tregua en Ucrania",
-  "slug": "1212-17-contexto-tregua-ucrania-bruselas"
- },
- {
   "t": "2026-12-12T16:41+00:00",
   "titulo": "🏛️ Cae el Gobierno de Bélgica",
   "slug": "1212-17-dimision-primer-ministro-belgica-de-wever"
@@ -998,5 +963,40 @@
   "t": "2026-12-19T16:34+00:00",
   "titulo": "Francia se blinda y España mira a la Lotería 🚨",
   "slug": "1219-17-largo-francia-presupuesto-vaticano-ciberataques"
+ },
+ {
+  "t": "2026-12-19T20:14+00:00",
+  "titulo": "EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥",
+  "slug": "1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia"
+ },
+ {
+  "t": "2026-12-19T20:17+00:00",
+  "titulo": "¿Por qué la explosión en Serbia alarma a toda Europa? ⚠️",
+  "slug": "1219-21-claves-sabotaje-fabrica-armas-serbia"
+ },
+ {
+  "t": "2026-12-19T20:20+00:00",
+  "titulo": "Venezuela publica una lista de mil indultados 🇻🇪",
+  "slug": "1219-21-venezuela-lista-oficial-mil-indultos"
+ },
+ {
+  "t": "2026-12-19T20:23+00:00",
+  "titulo": "EE. UU. prepara la deportación de miles de refugiados somalíes 🇺🇸",
+  "slug": "1219-21-eeuu-trump-cancela-asilo-somalies"
+ },
+ {
+  "t": "2026-12-19T20:26+00:00",
+  "titulo": "Dimite un líder de Google alertando de un “Chernóbil de la IA” 🤖",
+  "slug": "1219-21-dimite-cientifico-google-avisa-chernobil-ia"
+ },
+ {
+  "t": "2026-12-19T20:48+00:00",
+  "titulo": "Crisis en Serbia y tensión en Alemania 🌍",
+  "slug": "1219-21-largo-el-mundo-en-4-horas-19-dic"
+ },
+ {
+  "t": "2026-12-19T20:48+00:00",
+  "titulo": "EEUU acusa a la inteligencia rusa de las explosiones en Serbia 💥",
+  "slug": "1219-21-largo-eeuu-acusa-rusia-explosiones-serbia"
  }
 ]

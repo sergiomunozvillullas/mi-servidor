@@ -814,5 +814,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-19",
+  "hora": "01:30",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Tragedia frente a las costas de Lampedusa 🌊» (102 vistas/h).",
+  "funciona": [
+   "«Tragedia frente a las costas de Lampedusa 🌊»: 102 vistas/h",
+   "«Las hipotecas se desploman un 20% en España 📉»: 57 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Hasta dónde llegarías para que Santa entre en tu casa sin c» (2.2 M)",
+   "«¿Qué pasaría si le pones plumas a una serpiente? 🐍🪶» (1.5 M)"
+  ],
+  "mejorar": [
+   "«Alemania examina ilegalizar a la ultraderecha 🇩🇪» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

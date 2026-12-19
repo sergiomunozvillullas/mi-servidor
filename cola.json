@@ -2340,6 +2340,36 @@
    "fecha": "2026-12-18",
    "hora": "22:45",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1219-01-largo-noticias-mundo-19-diciembre-2026",
+   "fecha": "2026-12-19",
+   "hora": "01:55",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1219-01-luigi-mangione-condenado-35-anos-prision",
+   "fecha": "2026-12-19",
+   "hora": "01:45",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1219-01-trump-anuncia-reunion-kim-jong-un-2027",
+   "fecha": "2026-12-19",
+   "hora": "02:05",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1219-01-estonia-advierte-preparativos-rusos-ataque-otan",
+   "fecha": "2026-12-19",
+   "hora": "02:25",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1219-01-onu-aprueba-retirada-cascos-azules-libano",
+   "fecha": "2026-12-19",
+   "hora": "02:45",
+   "ahora": true
   }
  ]
 }

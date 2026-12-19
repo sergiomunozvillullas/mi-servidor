@@ -1,12 +1,5 @@
 [
  {
-  "t": "2026-12-10T14:23:27+00:00",
-  "tipo": "alerta",
-  "texto": "«En Venus un día dura más que un año 🪐» está despegando: +25 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/en-venus-un-dia-dura-mas-que-un-ano",
-  "url": "https://youtu.be/G2i8xTkdxQs"
- },
- {
   "t": "2026-12-10T15:23:28+00:00",
   "tipo": "alerta",
   "texto": "«¿Qué es el efecto Leidenfrost? 💧🔥» está despegando: +33 vistas en la última hora (×5 su media)",
@@ -3948,5 +3941,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami",
   "url": "https://youtu.be/9UA-HyB7fgY"
+ },
+ {
+  "t": "2026-12-19T20:23:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-te-duermas-en-la-nieve",
+  "url": "https://youtu.be/78zDv7PxjqU"
  }
 ]

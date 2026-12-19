@@ -1,18 +1,5 @@
 [
  {
-  "t": "2026-12-10T09:23:25+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «por-que-el-cielo-es-azul» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/por-que-el-cielo-es-azul"
- },
- {
-  "t": "2026-12-10T10:23:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/que-es-el-efecto-leidenfrost",
-  "url": "https://youtu.be/FgSIvelFcUE"
- },
- {
   "t": "2026-12-10T10:23:28+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3947,5 +3934,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
   "url": "https://youtu.be/8ZFiJfj-0_Y"
+ },
+ {
+  "t": "2026-12-19T14:23:25+00:00",
+  "tipo": "alerta",
+  "texto": "«Lo que ves en el cielo YA NO ESTÁ AHÍ ✨» está despegando: +79 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado",
+  "url": "https://youtu.be/8kmK6MH5B88"
+ },
+ {
+  "t": "2026-12-19T14:23:25+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Quién es el GATO DE NAVIDAD de Islandia? 🐈‍⬛» está despegando: +125 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/el-gato-de-navidad-de-islandia",
+  "url": "https://youtu.be/ooFh0wXimYs"
  }
 ]

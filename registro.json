@@ -3447,5 +3447,109 @@
   "texto": "«EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥» está despegando: +112 vistas en la última hora (×6 su media)",
   "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia",
   "url": "https://youtu.be/vm-OpqwroR4"
+ },
+ {
+  "t": "2026-12-20T16:11:53+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis en Israel y tensión internacional 🌍» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/icdgSgRUCgA"
+ },
+ {
+  "t": "2026-12-20T16:11:57+00:00",
+  "tipo": "programado",
+  "texto": "«Graves disturbios en Tel Aviv contra el gobierno 🚨» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/Y25afMRTHqw"
+ },
+ {
+  "t": "2026-12-20T16:12:00+00:00",
+  "tipo": "programado",
+  "texto": "«Israel al límite: protestas y crisis política 🇮🇱 #Shorts» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "shorts/1220-05-protestas-violentas-israel",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/Bq4t81aV8tw"
+ },
+ {
+  "t": "2026-12-20T16:12:02+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves de la tensión en Israel 🇮🇱 #Shorts» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "shorts/1220-05-contexto-crisis-israel",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/nQGkhp9L9WE"
+ },
+ {
+  "t": "2026-12-20T16:12:04+00:00",
+  "tipo": "programado",
+  "texto": "«Jordania ejecuta a terroristas 🇯🇴 #Shorts» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "shorts/1220-05-ejecuciones-jordan",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/d8KXlUmJEO4"
+ },
+ {
+  "t": "2026-12-20T16:12:07+00:00",
+  "tipo": "programado",
+  "texto": "«Globo de contrabando choca con avión ✈️ #Shorts» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/H08ImhqS56I"
+ },
+ {
+  "t": "2026-12-20T16:12:10+00:00",
+  "tipo": "programado",
+  "texto": "«El cardenal Pizzaballa llega a Gaza 🕊️ #Shorts» subido y programado para el 20/12/2026 a las 17:23",
+  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
+  "cuando": "2026-12-20T17:23:49.406978+01:00",
+  "url": "https://youtu.be/mQUi_ALkIbI"
+ },
+ {
+  "t": "2026-12-20T16:12:17+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026"
+ },
+ {
+  "t": "2026-12-20T16:12:17+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu"
+ },
+ {
+  "t": "2026-12-20T16:12:18+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-05-protestas-violentas-israel"
+ },
+ {
+  "t": "2026-12-20T16:12:19+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-05-contexto-crisis-israel"
+ },
+ {
+  "t": "2026-12-20T16:12:20+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-05-ejecuciones-jordan"
+ },
+ {
+  "t": "2026-12-20T16:12:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-05-globo-contrabandista-lituania"
+ },
+ {
+  "t": "2026-12-20T16:12:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad"
+ },
+ {
+  "t": "2026-12-20T16:12:23+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-protestas-violentas-israel» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-05-protestas-violentas-israel"
  }
 ]

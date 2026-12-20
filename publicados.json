@@ -4834,5 +4834,83 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-20T04:28:02+00:00"
+ },
+ {
+  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
+  "franja": "fijo",
+  "youtube": "icdgSgRUCgA",
+  "url": "https://youtu.be/icdgSgRUCgA",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
+  "franja": "fijo",
+  "youtube": "Y25afMRTHqw",
+  "url": "https://youtu.be/Y25afMRTHqw",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1220-05-protestas-violentas-israel",
+  "franja": "fijo",
+  "youtube": "Bq4t81aV8tw",
+  "url": "https://youtu.be/Bq4t81aV8tw",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:11:49+00:00"
+ },
+ {
+  "ruta": "shorts/1220-05-contexto-crisis-israel",
+  "franja": "fijo",
+  "youtube": "nQGkhp9L9WE",
+  "url": "https://youtu.be/nQGkhp9L9WE",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1220-05-ejecuciones-jordan",
+  "franja": "fijo",
+  "youtube": "d8KXlUmJEO4",
+  "url": "https://youtu.be/d8KXlUmJEO4",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
+  "franja": "fijo",
+  "youtube": "H08ImhqS56I",
+  "url": "https://youtu.be/H08ImhqS56I",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
+  "franja": "fijo",
+  "youtube": "mQUi_ALkIbI",
+  "url": "https://youtu.be/mQUi_ALkIbI",
+  "publicar_local": "2026-12-20T17:23:49.406978+01:00",
+  "subido": "2026-12-20T16:11:49+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

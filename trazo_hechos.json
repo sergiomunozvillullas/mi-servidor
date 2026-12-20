@@ -27,5 +27,23 @@
   "titulo": "¿Tapas el grave fallo de tu compañero?",
   "base": "error-del-companero-1219",
   "franja": "que_harias"
+ },
+ {
+  "t": "2026-12-20T05:43+00:00",
+  "titulo": "Te enteras de que van a despedir a tu amigo",
+  "base": "despido-amigo-hipoteca-1220",
+  "franja": "que_harias_2"
+ },
+ {
+  "t": "2026-12-20T06:04+00:00",
+  "titulo": "¿Aceptas poner su nombre en el trabajo?",
+  "base": "trabajo-en-grupo-1220",
+  "franja": "que_harias_3"
+ },
+ {
+  "t": "2026-12-20T06:23+00:00",
+  "titulo": "Tu vecino te pide tu Wi-Fi",
+  "base": "vecino-wifi-lento-1220",
+  "franja": "que_harias_4"
  }
 ]

@@ -1316,7 +1316,8 @@
   "subido": "2026-12-20T07:43:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T14:45:28+00:00"
  },
  {
   "ruta": "shorts/cn-airbus-a300",
@@ -1327,7 +1328,8 @@
   "subido": "2026-12-20T07:43:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T14:45:28+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-9268-metrojet",
@@ -1338,7 +1340,8 @@
   "subido": "2026-12-20T07:43:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T14:45:28+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-587-american-airlines",
@@ -1347,6 +1350,51 @@
   "url": "https://youtu.be/bZpdvHPr2O8",
   "publicar_local": "2026-12-20T14:00:00+01:00",
   "subido": "2026-12-20T07:43:10+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-20T14:45:28+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-610-iberia-monte-oiz",
+  "franja": "fijo",
+  "youtube": "MUTPVnVPDmo",
+  "url": "https://youtu.be/MUTPVnVPDmo",
+  "publicar_local": "2026-12-20T19:30:00+01:00",
+  "subido": "2026-12-20T14:45:28+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-airbus-a320-revolucion-en-cabina",
+  "franja": "fijo",
+  "youtube": "vC90Jv0RjWI",
+  "url": "https://youtu.be/vC90Jv0RjWI",
+  "publicar_local": "2026-12-20T21:00:00+01:00",
+  "subido": "2026-12-20T14:45:28+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-desastre-monte-erebus",
+  "franja": "fijo",
+  "youtube": "acQ0eOngdWY",
+  "url": "https://youtu.be/acQ0eOngdWY",
+  "publicar_local": "2026-12-20T22:30:00+01:00",
+  "subido": "2026-12-20T14:45:28+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-derribo-vuelo-007-korean-air",
+  "franja": "fijo",
+  "youtube": "-S0GEvYH6H0",
+  "url": "https://youtu.be/-S0GEvYH6H0",
+  "publicar_local": "2026-12-20T20:30:00+01:00",
+  "subido": "2026-12-20T14:45:28+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

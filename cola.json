@@ -652,6 +652,26 @@
    "ruta": "largos/cn-vuelo-587-american-airlines",
    "fecha": "2026-12-20",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-610-iberia-monte-oiz",
+   "fecha": "2026-12-20",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-airbus-a320-revolucion-en-cabina",
+   "fecha": "2026-12-20",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-desastre-monte-erebus",
+   "fecha": "2026-12-20",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-derribo-vuelo-007-korean-air",
+   "fecha": "2026-12-20",
+   "hora": "20:30"
   }
  ]
 }

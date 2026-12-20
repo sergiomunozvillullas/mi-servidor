@@ -3963,5 +3963,121 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-tragedia-vuelo-111-swissair» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-tragedia-vuelo-111-swissair"
+ },
+ {
+  "t": "2026-12-20T14:45:30+00:00",
+  "tipo": "programado",
+  "texto": "«El peor accidente de Iberia: Tragedia en el monte Oiz 💥 #Shorts» subido y programado para el 20/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-610-iberia-monte-oiz",
+  "cuando": "2026-12-20T19:30:00+01:00",
+  "url": "https://youtu.be/MUTPVnVPDmo"
+ },
+ {
+  "t": "2026-12-20T14:45:32+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que eliminó el timón clásico ✈️ #Shorts» subido y programado para el 20/12/2026 a las 21:00",
+  "ruta": "shorts/cn-airbus-a320-revolucion-en-cabina",
+  "cuando": "2026-12-20T21:00:00+01:00",
+  "url": "https://youtu.be/vC90Jv0RjWI"
+ },
+ {
+  "t": "2026-12-20T14:45:34+00:00",
+  "tipo": "programado",
+  "texto": "«La trampa de hielo en el Monte Erebus ❄️ #Shorts» subido y programado para el 20/12/2026 a las 22:30",
+  "ruta": "shorts/cn-desastre-monte-erebus",
+  "cuando": "2026-12-20T22:30:00+01:00",
+  "url": "https://youtu.be/acQ0eOngdWY"
+ },
+ {
+  "t": "2026-12-20T14:45:36+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico derribo del vuelo 007 de Korean Air 💥» subido y programado para el 20/12/2026 a las 20:30",
+  "ruta": "largos/cn-derribo-vuelo-007-korean-air",
+  "cuando": "2026-12-20T20:30:00+01:00",
+  "url": "https://youtu.be/-S0GEvYH6H0"
+ },
+ {
+  "t": "2026-12-20T14:45:38+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-tragedia-vuelo-5017-air-algerie",
+  "url": "https://youtu.be/yWeCNxOvwEE"
+ },
+ {
+  "t": "2026-12-20T14:45:38+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-airbus-a300",
+  "url": "https://youtu.be/rRIECP5PIzw"
+ },
+ {
+  "t": "2026-12-20T14:45:38+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-587-american-airlines",
+  "url": "https://youtu.be/bZpdvHPr2O8"
+ },
+ {
+  "t": "2026-12-20T14:45:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-610-iberia-monte-oiz"
+ },
+ {
+  "t": "2026-12-20T14:45:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-airbus-a320-revolucion-en-cabina"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-desastre-monte-erebus"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante bimotor que revolucionó la aviación ✈️» está despegando: +102 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-boeing-777-historia",
+  "url": "https://youtu.be/71oTeXhFi-Q"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "alerta",
+  "texto": "«La historia secreta del Boeing 787 ✈️» está despegando: +130 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-boeing-787-historia",
+  "url": "https://youtu.be/aZ1yBgClmVM"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "alerta",
+  "texto": "«La caída del vuelo 5017 en el Sahel ✈️» está despegando: +168 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-tragedia-vuelo-5017-air-algerie",
+  "url": "https://youtu.be/yWeCNxOvwEE"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-tragedia-vuelo-5017-air-algerie» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-tragedia-vuelo-5017-air-algerie"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-airbus-a300» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-airbus-a300"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-9268-metrojet» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-9268-metrojet"
+ },
+ {
+  "t": "2026-12-20T14:45:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-587-american-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-587-american-airlines"
  }
 ]

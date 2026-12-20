@@ -908,5 +908,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-587-american-airlines",
   "titulo": "El fatídico despegue del Vuelo 587 en Queens ✈️"
+ },
+ {
+  "t": "2026-12-20T14:24+00:00",
+  "tema": "Vuelo 610 de Iberia",
+  "formato": "vertical",
+  "slug": "cn-vuelo-610-iberia-monte-oiz",
+  "titulo": "El peor accidente de Iberia: Tragedia en el monte Oiz 💥"
+ },
+ {
+  "t": "2026-12-20T14:31+00:00",
+  "tema": "Airbus A320",
+  "formato": "vertical",
+  "slug": "cn-airbus-a320-revolucion-en-cabina",
+  "titulo": "El avión que eliminó el timón clásico ✈️"
+ },
+ {
+  "t": "2026-12-20T14:35+00:00",
+  "tema": "Accidente de Mount Erebus",
+  "formato": "vertical",
+  "slug": "cn-desastre-monte-erebus",
+  "titulo": "La trampa de hielo en el Monte Erebus ❄️"
+ },
+ {
+  "t": "2026-12-20T14:45+00:00",
+  "tema": "Vuelo 007 de Korean Air Lines",
+  "formato": "horizontal",
+  "slug": "cn-derribo-vuelo-007-korean-air",
+  "titulo": "El trágico derribo del vuelo 007 de Korean Air 💥"
  }
 ]

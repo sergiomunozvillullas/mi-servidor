@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Por Que El Cielo Es Azul",
+ "escenas": [
+  {
+   "texto": "¿Por qué el cielo es *azul*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32723/32723-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La luz del Sol parece blanca, pero lleva todos los colores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34363/34363-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al entrar en la atmósfera, choca con las moléculas del aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9782/9782-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El azul se *dispersa* mucho más que el rojo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20579/20579-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso lo ves llegar desde todas partes del cielo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51490/51490-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y al atardecer, la luz hace un camino más largo: llega el *rojo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Cuéntamelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2164/2164-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

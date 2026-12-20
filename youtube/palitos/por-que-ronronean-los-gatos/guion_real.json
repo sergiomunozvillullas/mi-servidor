@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Por Que Ronronean Los Gatos",
+ "escenas": [
+  {
+   "texto": "¿Por qué los gatos *ronronean*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No es solo felicidad. Es un truco de su cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los músculos de su laringe vibran muchísimo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7293/7293-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Entre 25 y 150 veces por segundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7097/7097-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ronronean cuando están contentos… ¡y también cuando están *nerviosos*!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se cree que esa vibración les calma. Incluso en el veterinario.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33152/33152-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Ronronea tu gato ahora mismo? Cuéntamelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

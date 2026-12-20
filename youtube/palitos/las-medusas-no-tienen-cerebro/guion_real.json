@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Las Medusas No Tienen Cerebro",
+ "escenas": [
+  {
+   "texto": "Un animal sin cerebro, sin corazón y sin huesos: la *medusa*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Más del 95 % de su cuerpo es agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En vez de cerebro, tiene una red de nervios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25354/25354-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y se mueve contrayendo su cuerpo como un paraguas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25356/25356-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Existen desde hace más de *500 millones de años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46105/46105-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Antes que los dinosaurios… ¡y siguen aquí!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17858/17858-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te atreverías a nadar con ellas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26688/26688-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

@@ -2438,60 +2438,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1219-21-claves-sabotaje-fabrica-armas-serbia",
-   "fecha": "2026-12-19",
-   "hora": "22:23",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1219-21-venezuela-lista-oficial-mil-indultos",
-   "fecha": "2026-12-19",
-   "hora": "22:43",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1219-21-eeuu-trump-cancela-asilo-somalies",
-   "fecha": "2026-12-19",
-   "hora": "23:03",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1219-21-dimite-cientifico-google-avisa-chernobil-ia",
-   "fecha": "2026-12-19",
-   "hora": "23:23",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1220-01-largo-mundo-en-4-horas-20-diciembre-2026",
-   "fecha": "2026-12-20",
-   "hora": "02:00",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1220-01-protestas-tel-aviv-netanyahu-eisenkot",
-   "fecha": "2026-12-20",
-   "hora": "01:50",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1220-01-vivienda-espana-previsiones-2027",
-   "fecha": "2026-12-20",
-   "hora": "02:10",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1220-01-alarma-eeuu-contrabando-chips-china",
-   "fecha": "2026-12-20",
-   "hora": "02:30",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1220-01-jd-vance-abucheado-conferencia-conservadora",
-   "fecha": "2026-12-20",
-   "hora": "02:50",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
    "fecha": "2026-12-20",
    "hora": "05:53",
@@ -2531,6 +2477,36 @@
    "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
    "fecha": "2026-12-20",
    "hora": "07:03",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1220-13-largo-el-mundo-en-4-horas-20-diciembre-2026",
+   "fecha": "2026-12-20",
+   "hora": "13:57",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-13-ia-china-dispara-ciberataques-banca",
+   "fecha": "2026-12-20",
+   "hora": "13:47",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-13-arden-coches-electricos-puerto-gijon",
+   "fecha": "2026-12-20",
+   "hora": "14:07",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-13-banco-espana-alerta-agujero-presupuestario",
+   "fecha": "2026-12-20",
+   "hora": "14:27",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-13-pactos-clave-mesa-del-congreso",
+   "fecha": "2026-12-20",
+   "hora": "14:47",
    "ahora": true
   }
  ]

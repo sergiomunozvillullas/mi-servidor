@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-15T01:01:43+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-15T01:01:44+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1214-09-trump-preside-g20-miami-xi-jinping» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping"
- },
- {
-  "t": "2026-12-15T01:01:44+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez"
- },
- {
-  "t": "2026-12-15T08:58:17+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Colombia rompe relaciones con Cuba y Nic, Marruecos desplegará militares en Gaza 🇲, El Gobierno aprueba una subida media de , Corea del Norte señala a Japón como obje)"
- },
- {
-  "t": "2026-12-15T08:58:21+00:00",
-  "tipo": "programado",
-  "texto": "«Indultos en Venezuela, choque en el G20 y ruptura diplomática en Colom» subido y programado para el 15/12/2026 a las 10:23",
-  "ruta": "largos/1215-09-largo-mundo-en-4-horas-15-diciembre-2026",
-  "cuando": "2026-12-15T10:23:00+01:00",
-  "url": "https://youtu.be/Nu0uq1J95TY"
- },
- {
-  "t": "2026-12-15T08:58:22+00:00",
-  "tipo": "programado",
-  "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴 #Shorts» subido y programado para el 15/12/2026 a las 10:13",
-  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
-  "cuando": "2026-12-15T10:13:00+01:00",
-  "url": "https://youtu.be/NZ-9QVjCF3E"
- },
- {
-  "t": "2026-12-15T08:58:24+00:00",
-  "tipo": "programado",
-  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦 #Shorts» subido y programado para el 15/12/2026 a las 10:33",
-  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
-  "cuando": "2026-12-15T10:33:00+01:00",
-  "url": "https://youtu.be/ruemYc-IVpw"
- },
- {
-  "t": "2026-12-15T08:58:26+00:00",
-  "tipo": "programado",
-  "texto": "«El Gobierno aprueba una subida media de 774 euros en pensiones 🇪🇸 #Shorts» subido y programado para el 15/12/2026 a las 10:53",
-  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
-  "cuando": "2026-12-15T10:53:00+01:00",
-  "url": "https://youtu.be/yWkIs6lm_FU"
- },
- {
   "t": "2026-12-15T08:58:28+00:00",
   "tipo": "programado",
   "texto": "«Corea del Norte señala a Japón como objetivo nuclear 🚨 #Shorts» subido y programado para el 15/12/2026 a las 11:13",
@@ -3413,5 +3357,95 @@
   "tipo": "borrado",
   "texto": "MP4 de «1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia"
+ },
+ {
+  "t": "2026-12-20T12:32:27+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Una IA china desata una oleada de cibera, Arden casi 300 coches eléctricos en el p, El Banco de España aflora un agujero de , Batalla total por el control de la Mesa )"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«La UDEF entra en la sede de Vox por el caso Buxadé ⚖️» está despegando: +48 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
+  "url": "https://youtu.be/VtYdgMwKliY"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Tragedia frente a las costas de Lampedusa 🌊» está despegando: +94 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa",
+  "url": "https://youtu.be/s3kGMZIAXM4"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Ola de ciberataques expone los datos de millones en España 💻» está despegando: +97 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
+  "url": "https://youtu.be/0xNr8rKUyUw"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Francia aprueba sus presupuestos de 2027 tras cuatro mociones 🇫🇷» está despegando: +33 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
+  "url": "https://youtu.be/TQNwgWDsqS8"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia extiende más de cien sabotajes en territorio europeo ⚠️» está despegando: +92 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
+  "url": "https://youtu.be/1MaziVRME8g"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +74 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
+  "url": "https://youtu.be/k7TkIazoD-s"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué Ucrania bombardea el corazón petrolero ruso ⛽» está despegando: +373 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
+  "url": "https://youtu.be/Ed746uiP4Vs"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Francia moviliza a 70.000 agentes ante el riesgo de disturbios 🛡️» está despegando: +67 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
+  "url": "https://youtu.be/WHKhZNI1J4s"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«La borrasca Diane activa la alerta roja en el norte de España 🌊» está despegando: +284 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
+  "url": "https://youtu.be/i7yncQRxuC8"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en Gaza: Israel avisa de un despliegue largo ⚠️» está despegando: +216 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
+  "url": "https://youtu.be/7hXbUFZskr0"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«Choque histórico en Reino Unido por la Cámara de los Lores 🇬🇧» está despegando: +39 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
+  "url": "https://youtu.be/US8c3Q9l5xI"
+ },
+ {
+  "t": "2026-12-20T12:32:34+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥» está despegando: +112 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia",
+  "url": "https://youtu.be/vm-OpqwroR4"
  }
 ]

@@ -2460,6 +2460,36 @@
    "fecha": "2026-12-19",
    "hora": "23:23",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1220-01-largo-mundo-en-4-horas-20-diciembre-2026",
+   "fecha": "2026-12-20",
+   "hora": "02:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-01-protestas-tel-aviv-netanyahu-eisenkot",
+   "fecha": "2026-12-20",
+   "hora": "01:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-01-vivienda-espana-previsiones-2027",
+   "fecha": "2026-12-20",
+   "hora": "02:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-01-alarma-eeuu-contrabando-chips-china",
+   "fecha": "2026-12-20",
+   "hora": "02:30",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-01-jd-vance-abucheado-conferencia-conservadora",
+   "fecha": "2026-12-20",
+   "hora": "02:50",
+   "ahora": true
   }
  ]
 }

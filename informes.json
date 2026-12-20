@@ -841,5 +841,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-20",
+  "hora": "01:35",
+  "auto": true,
+  "resumen": "Lo que mejor va: «La borrasca Diane activa la alerta roja en el no» (143 vistas/h).",
+  "funciona": [
+   "«La borrasca Diane activa la alerta roja en el no»: 143 vistas/h",
+   "«Por qué Ucrania bombardea el corazón petrolero r»: 135 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué tu pichiciego parece cortado por la mitad? 🩷» (2.8 M)",
+   "«¿Hasta dónde llegarías para que Santa entre en tu casa sin c» (2.3 M)"
+  ],
+  "mejorar": [
+   "«Crisis en Serbia y tensión en Alemania 🌍» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, animales increíbles"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

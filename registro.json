@@ -1,159 +1,5 @@
 [
  {
-  "t": "2026-12-14T08:58:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1214-09-caida-mundial-whatsapp-instagram-facebook"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque armado en un centro islámico de EE. UU. 🚨» está despegando: +28 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1212-05-tiroteo-mortal-centro-islamico-milwaukee",
-  "url": "https://youtu.be/9sovVd_W3Q0"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Estonia cierra su frontera con Rusia por seguridad 🇪🇪» está despegando: +61 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1212-10-estonia-cierra-frontera-rusia",
-  "url": "https://youtu.be/Ii7e3dnIG-I"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Irán afirma capturar drones submarinos de EE. UU. en Ormuz ⚠️» está despegando: +33 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1212-13-iran-captura-drones-estados-unidos-ormuz",
-  "url": "https://youtu.be/CSzrjl9MbLs"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Canadá e India firman un histórico acuerdo de libre comercio 🌐» está despegando: +133 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/1213-01-canada-india-acuerdo-comercio",
-  "url": "https://youtu.be/WY4hKjmqNC0"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Protestas en EE. UU. por la muerte de un cocinero en el metro 🚇» está despegando: +137 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1213-01-protestas-eeuu-crimen-metro-nueva-york",
-  "url": "https://youtu.be/2nCBg8Ft6pQ"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Japón despliega misiles y Corea del Norte fija objetivos 🚀» está despegando: +324 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1213-05-japon-despliega-misiles-corea-del-norte-amenaza",
-  "url": "https://youtu.be/Adx3HbI42gw"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«JD Vance proclama el fin del globalismo ante grandes CEOs 🌐» está despegando: +418 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/1213-05-vance-proclama-el-fin-del-globalismo-en-g20",
-  "url": "https://youtu.be/aDNNuh_gd8U"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Giro en el Vaticano: el papa León XIV pide renovar la Iglesia 🇻🇦» está despegando: +360 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1213-05-papa-leon-xiv-exige-renovacion-vaticano",
-  "url": "https://youtu.be/Ik9nKh7_a8E"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Haití evacua a miles de personas en plena batalla 🇭🇹» está despegando: +40 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1213-09-haiti-evacuan-miles-combates-pandillas",
-  "url": "https://youtu.be/xOcRmdRLg9o"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Filtran pasaportes de líderes mundiales y famosos 💻» está despegando: +24 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1213-09-ciberataque-filtra-pasaportes-lideres-mundiales",
-  "url": "https://youtu.be/jk5FDXxPd4s"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensión en Israel: protestas contra el nuevo gobierno 🇮🇱» está despegando: +457 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/1213-09-israel-protestas-disturbios-gobierno-eisenkot",
-  "url": "https://youtu.be/DQKyQYRNbwU"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-13-largo-mundo-en-4-horas-13-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1213-13-largo-mundo-en-4-horas-13-diciembre-2026"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-13-rusia-misil-nuclear-sarmat-operativo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-13-rusia-misil-nuclear-sarmat-operativo"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-13-tragedia-festival-sidney-muertos-sobredosis» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-13-tragedia-festival-sidney-muertos-sobredosis"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-13-traspaso-poderes-espana-feijoo-sanchez» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-13-traspaso-poderes-espana-feijoo-sanchez"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-13-protestas-roma-coste-vida-meloni» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-13-protestas-roma-coste-vida-meloni"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-17-largo-giro-diplomatico-israel-y-crisis-mundial» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1213-17-largo-giro-diplomatico-israel-y-crisis-mundial"
- },
- {
-  "t": "2026-12-14T08:58:54+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1213-17-israel-devuelve-embajadora-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1213-17-israel-devuelve-embajadora-espana"
- },
- {
-  "t": "2026-12-14T16:23:37+00:00",
-  "tipo": "programado",
-  "texto": "«Cumbre del G20 en Miami arranca sin grandes expectativas 🌐 #Shorts» subido y programado para el 14/12/2026 a las 17:35",
-  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping",
-  "cuando": "2026-12-14T17:35:34.267677+01:00",
-  "url": "https://youtu.be/1VatA7IDHGY"
- },
- {
-  "t": "2026-12-14T16:23:39+00:00",
-  "tipo": "programado",
-  "texto": "«La UE pospone la votación sobre Delcy Rodríguez 🇪🇺 #Shorts» subido y programado para el 14/12/2026 a las 17:35",
-  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
-  "cuando": "2026-12-14T17:35:34.267677+01:00",
-  "url": "https://youtu.be/cFMx2Gxbz0M"
- },
- {
-  "t": "2026-12-14T16:23:43+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1214-09-largo-terremoto-china-tension-israel-caida-meta",
-  "url": "https://youtu.be/Kfp_lcA4a9Y"
- },
- {
   "t": "2026-12-14T16:23:43+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3518,6 +3364,238 @@
   "t": "2026-12-19T20:48:54+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic"
+ },
+ {
+  "t": "2026-12-20T00:35:43+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Netanyahu llama a derribar al Gobierno e, Comprar casa seguirá siendo un lujo en 2, Alarma en EE. UU. por la fuga de chips h, JD Vance es abucheado por jóvenes conser)"
+ },
+ {
+  "t": "2026-12-20T00:35:47+00:00",
+  "tipo": "programado",
+  "texto": "«EEUU acusa a la inteligencia rusa de las explosiones en Serbia 💥» subido y programado para el 20/12/2026 a las 01:47",
+  "ruta": "largos/1219-21-largo-eeuu-acusa-rusia-explosiones-serbia",
+  "cuando": "2026-12-20T01:47:43.178071+01:00",
+  "url": "https://youtu.be/BPY1m0I0hUk"
+ },
+ {
+  "t": "2026-12-20T00:35:49+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥 #Shorts» subido y programado para el 20/12/2026 a las 01:47",
+  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia",
+  "cuando": "2026-12-20T01:47:43.178071+01:00",
+  "url": "https://youtu.be/vm-OpqwroR4"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-13-ucrania-ataca-refinerias-rusia-evacuaciones",
+  "url": "https://youtu.be/eOmZhiNKVVE"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
+  "url": "https://youtu.be/Ed746uiP4Vs"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte",
+  "url": "https://youtu.be/PRYNgEIkA2g"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
+  "url": "https://youtu.be/WHKhZNI1J4s"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
+  "url": "https://youtu.be/i7yncQRxuC8"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques",
+  "url": "https://youtu.be/-NOKzSj6MJ4"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
+  "url": "https://youtu.be/7hXbUFZskr0"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
+  "url": "https://youtu.be/US8c3Q9l5xI"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano",
+  "url": "https://youtu.be/38rr-EwqR_8"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro",
+  "url": "https://youtu.be/38HTWydibTA"
+ },
+ {
+  "t": "2026-12-20T00:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic",
+  "url": "https://youtu.be/SzLOEKZhgO4"
+ },
+ {
+  "t": "2026-12-20T00:36:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1219-21-largo-eeuu-acusa-rusia-explosiones-serbia"
+ },
+ {
+  "t": "2026-12-20T00:36:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Ola de ciberataques expone los datos de millones en España 💻» está despegando: +56 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
+  "url": "https://youtu.be/0xNr8rKUyUw"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +123 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
+  "url": "https://youtu.be/k7TkIazoD-s"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué Ucrania bombardea el corazón petrolero ruso ⛽» está despegando: +484 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
+  "url": "https://youtu.be/Ed746uiP4Vs"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Francia moviliza a 70.000 agentes ante el riesgo de disturbios 🛡️» está despegando: +160 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
+  "url": "https://youtu.be/WHKhZNI1J4s"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«La borrasca Diane activa la alerta roja en el norte de España 🌊» está despegando: +515 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
+  "url": "https://youtu.be/i7yncQRxuC8"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en Gaza: Israel avisa de un despliegue largo ⚠️» está despegando: +375 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
+  "url": "https://youtu.be/7hXbUFZskr0"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Choque histórico en Reino Unido por la Cámara de los Lores 🇬🇧» está despegando: +82 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
+  "url": "https://youtu.be/US8c3Q9l5xI"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-ucrania-ataca-refinerias-rusia-evacuaciones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-13-ucrania-ataca-refinerias-rusia-evacuaciones"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-estrategia-ucrania-asfixiar-refinerias-rusas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-china-virus-mers-reaparece-muerte» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-francia-despliegue-policial-masivo-protestas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-13-borrasca-diane-alerta-roja-espana-temporal» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-17-largo-francia-presupuesto-vaticano-ciberataques» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-17-tension-gaza-despliegue-israeli-alto-el-fuego» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-17-choque-buckingham-downing-street-camara-lores» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro"
+ },
+ {
+  "t": "2026-12-20T00:36:16+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1219-21-largo-el-mundo-en-4-horas-19-dic» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic"
  }
 ]

@@ -1,285 +1,5 @@
 [
  {
-  "t": "2026-12-15T08:58:28+00:00",
-  "tipo": "programado",
-  "texto": "«Corea del Norte señala a Japón como objetivo nuclear 🚨 #Shorts» subido y programado para el 15/12/2026 a las 11:13",
-  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
-  "cuando": "2026-12-15T11:13:00+01:00",
-  "url": "https://youtu.be/lP7YY9yvgmE"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1215-01-largo-resumen-ultimas-cuatro-horas-15-diciembre",
-  "url": "https://youtu.be/8JXm6DY_HUk"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia",
-  "url": "https://youtu.be/O28_cQnJxH0"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia",
-  "url": "https://youtu.be/o1ZTZQVM7VY"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
-  "url": "https://youtu.be/hZNLXCVZU7Q"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
-  "url": "https://youtu.be/ZVW8MT214Ik"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
-  "url": "https://youtu.be/pOikBY9XP-4"
- },
- {
-  "t": "2026-12-15T08:58:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa",
-  "url": "https://youtu.be/FksWXWi9JZk"
- },
- {
-  "t": "2026-12-15T08:58:32+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1215-09-largo-mundo-en-4-horas-15-diciembre-2026"
- },
- {
-  "t": "2026-12-15T08:58:33+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua"
- },
- {
-  "t": "2026-12-15T08:58:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza"
- },
- {
-  "t": "2026-12-15T08:58:36+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«El frío extremo complica el rescate tras el sismo en China ❄️» está despegando: +238 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1214-09-claves-rescate-extremo-terremoto-gansu-china",
-  "url": "https://youtu.be/K6_zepVYcio"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«Cumbre del G20 en Miami arranca sin grandes expectativas 🌐» está despegando: +223 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1214-09-trump-preside-g20-miami-xi-jinping",
-  "url": "https://youtu.be/1VatA7IDHGY"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«La UE pospone la votación sobre Delcy Rodríguez 🇪🇺» está despegando: +152 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
-  "url": "https://youtu.be/cFMx2Gxbz0M"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«Muere a los 94 años el cacique Raoni Metuktire 🌿» está despegando: +1003 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia",
-  "url": "https://youtu.be/o1ZTZQVM7VY"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué el cacique Raoni cambió la historia ambiental 🌎» está despegando: +102 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
-  "url": "https://youtu.be/hZNLXCVZU7Q"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensión en el G20: Europa encara a Putin por Ucrania ⚡» está despegando: +216 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
-  "url": "https://youtu.be/ZVW8MT214Ik"
- },
- {
-  "t": "2026-12-15T08:58:37+00:00",
-  "tipo": "alerta",
-  "texto": "«Venezuela: anuncian indulto a más de 1.000 detenidos 🇻🇪» está despegando: +142 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
-  "url": "https://youtu.be/pOikBY9XP-4"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "alerta",
-  "texto": "«Ciberataque masivo a Redsys: 500.000 tarjetas afectadas 💳» está despegando: +86 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa",
-  "url": "https://youtu.be/FksWXWi9JZk"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-largo-resumen-ultimas-cuatro-horas-15-diciembre» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1215-01-largo-resumen-ultimas-cuatro-horas-15-diciembre"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1215-01-largo-muere-cacique-raoni-metuktire-brasil-amazonia"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-muere-cacique-raoni-lider-indigena-amazonia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-01-muere-cacique-raoni-lider-indigena-amazonia"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-legado-cacique-raoni-defensa-amazonia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-g20-miami-choque-putin-lideres-europeos-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos"
- },
- {
-  "t": "2026-12-15T08:58:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-01-ciberataque-redsys-afecta-medio-millon-tarjetas-espa"
- },
- {
-  "t": "2026-12-15T13:09:17+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Rusia y Ucrania ejecutan el mayor canje , Las claves del intercambio de 3.400 pris, El nuevo Gobierno israelí deroga la ley , La Corte Penal Internacional recibe el P, Lanzan una línea de autobús de 32 horas )"
- },
- {
-  "t": "2026-12-15T13:09:21+00:00",
-  "tipo": "programado",
-  "texto": "«G20, canje masivo y nuevo gobierno en Israel 🌍» subido y programado para el 15/12/2026 a las 14:34",
-  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026",
-  "cuando": "2026-12-15T14:34:00+01:00",
-  "url": "https://youtu.be/Z-kS5q5wLjo"
- },
- {
-  "t": "2026-12-15T13:09:23+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros: 3.400 soldados» subido y programado para el 15/12/2026 a las 14:54",
-  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania",
-  "cuando": "2026-12-15T14:54:00+01:00",
-  "url": "https://youtu.be/IWKM_NweykM"
- },
- {
-  "t": "2026-12-15T13:09:26+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra 🇷🇺 #Shorts» subido y programado para el 15/12/2026 a las 14:24",
-  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
-  "cuando": "2026-12-15T14:24:00+01:00",
-  "url": "https://youtu.be/ZAX7JENg4iQ"
- },
- {
-  "t": "2026-12-15T13:09:32+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves del intercambio de 3.400 prisioneros en Bielorrusia 🌍 #Shorts» subido y programado para el 15/12/2026 a las 14:44",
-  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia",
-  "cuando": "2026-12-15T14:44:00+01:00",
-  "url": "https://youtu.be/E7h4IrJWWmc"
- },
- {
-  "t": "2026-12-15T13:09:35+00:00",
-  "tipo": "programado",
-  "texto": "«El nuevo Gobierno israelí deroga la ley de reforma judicial 🇮🇱 #Shorts» subido y programado para el 15/12/2026 a las 15:04",
-  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial",
-  "cuando": "2026-12-15T15:04:00+01:00",
-  "url": "https://youtu.be/OXsU9DzJV6s"
- },
- {
-  "t": "2026-12-15T13:09:38+00:00",
-  "tipo": "programado",
-  "texto": "«La Corte Penal Internacional recibe el Premio Sájarov de la UE 🇪🇺 #Shorts» subido y programado para el 15/12/2026 a las 15:24",
-  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov",
-  "cuando": "2026-12-15T15:24:00+01:00",
-  "url": "https://youtu.be/AUTJsHUSZzI"
- },
- {
-  "t": "2026-12-15T13:09:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1215-09-largo-mundo-en-4-horas-15-diciembre-2026",
-  "url": "https://youtu.be/Nu0uq1J95TY"
- },
- {
-  "t": "2026-12-15T13:09:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
-  "url": "https://youtu.be/NZ-9QVjCF3E"
- },
- {
-  "t": "2026-12-15T13:09:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
-  "url": "https://youtu.be/ruemYc-IVpw"
- },
- {
-  "t": "2026-12-15T13:09:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
-  "url": "https://youtu.be/yWkIs6lm_FU"
- },
- {
-  "t": "2026-12-15T13:09:41+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
-  "url": "https://youtu.be/lP7YY9yvgmE"
- },
- {
-  "t": "2026-12-15T13:09:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1215-13-largo-mundo-en-4-horas-15-diciembre-2026"
- },
- {
   "t": "2026-12-15T13:09:42+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍",
@@ -3636,5 +3356,53 @@
   "tipo": "borrado",
   "texto": "MP4 de «1220-05-pizzaballa-gaza-navidad» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1220-05-pizzaballa-gaza-navidad"
+ },
+ {
+  "t": "2026-12-20T20:25:47+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (OpenAI resuelve otro misterio matemático, Nuevo ataque ucraniano al puente de Crim, La borrasca Diane golpea con fuerza Espa, Detenido un presunto yihadista en Berlín)"
+ },
+ {
+  "t": "2026-12-20T20:25:55+00:00",
+  "tipo": "alerta",
+  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +48 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
+  "url": "https://youtu.be/k7TkIazoD-s"
+ },
+ {
+  "t": "2026-12-20T20:25:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Israel al límite: protestas y crisis política 🇮🇱» está despegando: +184 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1220-05-protestas-violentas-israel",
+  "url": "https://youtu.be/Bq4t81aV8tw"
+ },
+ {
+  "t": "2026-12-20T20:25:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves de la tensión en Israel 🇮🇱» está despegando: +88 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1220-05-contexto-crisis-israel",
+  "url": "https://youtu.be/nQGkhp9L9WE"
+ },
+ {
+  "t": "2026-12-20T20:25:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Jordania ejecuta a terroristas 🇯🇴» está despegando: +138 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1220-05-ejecuciones-jordan",
+  "url": "https://youtu.be/d8KXlUmJEO4"
+ },
+ {
+  "t": "2026-12-20T20:25:55+00:00",
+  "tipo": "alerta",
+  "texto": "«Globo de contrabando choca con avión ✈️» está despegando: +537 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
+  "url": "https://youtu.be/H08ImhqS56I"
+ },
+ {
+  "t": "2026-12-20T20:25:55+00:00",
+  "tipo": "alerta",
+  "texto": "«El cardenal Pizzaballa llega a Gaza 🕊️» está despegando: +107 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
+  "url": "https://youtu.be/mQUi_ALkIbI"
  }
 ]

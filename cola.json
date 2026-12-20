@@ -2513,6 +2513,36 @@
    "ruta": "largos/1220-17-resumen-resumen-semana-20-diciembre-2026",
    "fecha": "2026-12-20",
    "hora": "20:00"
+  },
+  {
+   "ruta": "largos/1220-21-largo-noticias-mundo-borrasca-diane-israel-politica",
+   "fecha": "2026-12-20",
+   "hora": "21:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
+   "fecha": "2026-12-20",
+   "hora": "21:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea",
+   "fecha": "2026-12-20",
+   "hora": "22:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-21-borrasca-diane-temporal-espana",
+   "fecha": "2026-12-20",
+   "hora": "22:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
+   "fecha": "2026-12-20",
+   "hora": "22:40",
+   "ahora": true
   }
  ]
 }

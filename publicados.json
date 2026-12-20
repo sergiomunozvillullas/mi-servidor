@@ -194,7 +194,8 @@
   "publicar_local": "2026-12-21T12:30:00+01:00",
   "subido": "2026-12-19T23:23:23+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-20T00:23:25+00:00"
  },
  {
   "ruta": "shorts/que-harias-el-bloqueo-vecinal-1217-parte-2",
@@ -204,7 +205,8 @@
   "publicar_local": "2026-12-21T15:30:00+01:00",
   "subido": "2026-12-19T23:23:23+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-20T00:23:25+00:00"
  },
  {
   "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-3",
@@ -214,7 +216,8 @@
   "publicar_local": "2026-12-21T19:30:00+01:00",
   "subido": "2026-12-19T23:23:23+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-20T00:23:25+00:00"
  },
  {
   "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-2",
@@ -224,6 +227,7 @@
   "publicar_local": "2026-12-21T21:30:00+01:00",
   "subido": "2026-12-19T23:23:23+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-20T00:23:25+00:00"
  }
 ]

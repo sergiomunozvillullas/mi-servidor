@@ -2490,6 +2490,48 @@
    "fecha": "2026-12-20",
    "hora": "02:50",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
+   "fecha": "2026-12-20",
+   "hora": "05:53",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
+   "fecha": "2026-12-20",
+   "hora": "06:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-05-protestas-violentas-israel",
+   "fecha": "2026-12-20",
+   "hora": "05:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-05-contexto-crisis-israel",
+   "fecha": "2026-12-20",
+   "hora": "06:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-05-ejecuciones-jordan",
+   "fecha": "2026-12-20",
+   "hora": "06:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-05-globo-contrabandista-lituania",
+   "fecha": "2026-12-20",
+   "hora": "06:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
+   "fecha": "2026-12-20",
+   "hora": "07:03",
+   "ahora": true
   }
  ]
 }

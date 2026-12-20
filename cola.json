@@ -632,6 +632,26 @@
    "ruta": "largos/cn-vuelo-191-american-airlines-dc10-chicago",
    "fecha": "2026-12-19",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-tragedia-vuelo-5017-air-algerie",
+   "fecha": "2026-12-20",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-airbus-a300",
+   "fecha": "2026-12-20",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-9268-metrojet",
+   "fecha": "2026-12-20",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-587-american-airlines",
+   "fecha": "2026-12-20",
+   "hora": "14:00"
   }
  ]
 }

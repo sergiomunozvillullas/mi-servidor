@@ -880,5 +880,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-191-american-airlines-dc10-chicago",
   "titulo": "El peor desastre aéreo de Estados Unidos: Vuelo 191 ✈️"
+ },
+ {
+  "t": "2026-12-20T07:25+00:00",
+  "tema": "Vuelo 5017 de Air Algérie",
+  "formato": "vertical",
+  "slug": "cn-tragedia-vuelo-5017-air-algerie",
+  "titulo": "La caída del vuelo 5017 en el Sahel ✈️"
+ },
+ {
+  "t": "2026-12-20T07:28+00:00",
+  "tema": "Airbus A300",
+  "formato": "vertical",
+  "slug": "cn-airbus-a300",
+  "titulo": "El primer Airbus de la historia ✈️"
+ },
+ {
+  "t": "2026-12-20T07:31+00:00",
+  "tema": "Vuelo 9268 de Metrojet",
+  "formato": "vertical",
+  "slug": "cn-vuelo-9268-metrojet",
+  "titulo": "La mayor tragedia aérea en la historia de Egipto ✈️"
+ },
+ {
+  "t": "2026-12-20T07:43+00:00",
+  "tema": "Vuelo 587 de American Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-587-american-airlines",
+  "titulo": "El fatídico despegue del Vuelo 587 en Queens ✈️"
  }
 ]

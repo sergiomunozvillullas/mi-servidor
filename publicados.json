@@ -4844,7 +4844,8 @@
   "subido": "2026-12-20T16:11:49+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:49:08+00:00"
  },
  {
   "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
@@ -4855,7 +4856,8 @@
   "subido": "2026-12-20T16:11:49+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:49:08+00:00"
  },
  {
   "ruta": "shorts/1220-05-protestas-violentas-israel",
@@ -4878,7 +4880,8 @@
   "subido": "2026-12-20T16:11:49+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:49:08+00:00"
  },
  {
   "ruta": "shorts/1220-05-ejecuciones-jordan",
@@ -4889,7 +4892,8 @@
   "subido": "2026-12-20T16:11:49+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:49:08+00:00"
  },
  {
   "ruta": "shorts/1220-05-globo-contrabandista-lituania",
@@ -4900,7 +4904,8 @@
   "subido": "2026-12-20T16:11:49+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:49:08+00:00"
  },
  {
   "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
@@ -4911,6 +4916,7 @@
   "subido": "2026-12-20T16:11:49+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-20T16:49:08+00:00"
  }
 ]

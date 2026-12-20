@@ -3551,5 +3551,90 @@
   "tipo": "borrado",
   "texto": "MP4 de «1220-05-protestas-violentas-israel» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1220-05-protestas-violentas-israel"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
+  "url": "https://youtu.be/icdgSgRUCgA"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
+  "url": "https://youtu.be/Y25afMRTHqw"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1220-05-protestas-violentas-israel",
+  "url": "https://youtu.be/Bq4t81aV8tw"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1220-05-contexto-crisis-israel",
+  "url": "https://youtu.be/nQGkhp9L9WE"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1220-05-ejecuciones-jordan",
+  "url": "https://youtu.be/d8KXlUmJEO4"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
+  "url": "https://youtu.be/H08ImhqS56I"
+ },
+ {
+  "t": "2026-12-20T16:49:13+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
+  "url": "https://youtu.be/mQUi_ALkIbI"
+ },
+ {
+  "t": "2026-12-20T16:49:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-largo-el-mundo-en-4-horas-20-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026"
+ },
+ {
+  "t": "2026-12-20T16:49:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu"
+ },
+ {
+  "t": "2026-12-20T16:49:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-contexto-crisis-israel» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-05-contexto-crisis-israel"
+ },
+ {
+  "t": "2026-12-20T16:49:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-ejecuciones-jordan» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-05-ejecuciones-jordan"
+ },
+ {
+  "t": "2026-12-20T16:49:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-globo-contrabandista-lituania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-05-globo-contrabandista-lituania"
+ },
+ {
+  "t": "2026-12-20T16:49:14+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-05-pizzaballa-gaza-navidad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad"
  }
 ]

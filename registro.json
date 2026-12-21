@@ -1,21 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:12:05+00:00",
-  "tipo": "programado",
-  "texto": "«Wall Street borra todas sus ganancias del año 📉 #Shorts» subido y programado para el 16/12/2026 a las 16:06",
-  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
-  "cuando": "2026-12-16T16:06:00+01:00",
-  "url": "https://youtu.be/pClp3EU0h64"
- },
- {
-  "t": "2026-12-16T14:12:08+00:00",
-  "tipo": "programado",
-  "texto": "«Nuevas guías médicas alertan del alcohol y el cannabis 🩺 #Shorts» subido y programado para el 16/12/2026 a las 16:26",
-  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
-  "cuando": "2026-12-16T16:26:00+01:00",
-  "url": "https://youtu.be/L60u7V5dzd0"
- },
- {
   "t": "2026-12-16T14:12:13+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3369,5 +3353,130 @@
   "texto": "«El Gobierno indultará este lunes al ex fiscal general ⚖️» está despegando: +25 vistas en la última hora (×4 su media)",
   "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
   "url": "https://youtu.be/_EnMpNeA2Fw"
+ },
+ {
+  "t": "2026-12-21T16:49:08+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Explosión mortal en Serbia: sospechan de, Por qué la explosión en Serbia preocupa , Cadena perpetua para el 'Pelicot británi, La IA amenaza la seguridad del dinero ba, PP y Vox acuerdan presidir Congreso y Se)"
+ },
+ {
+  "t": "2026-12-21T16:49:14+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: Últimas Noticias» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "largos/1221-09-largo-el-mundo-en-4-horas-21-dic-2026",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/zqMrEH4WiX0"
+ },
+ {
+  "t": "2026-12-21T16:49:17+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia refuerza Kaliningrado y eleva la tensión con la OTAN» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "largos/1221-09-largo-tension-en-kaliningrado",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/9m_7aqumIa4"
+ },
+ {
+  "t": "2026-12-21T16:49:19+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia militariza Kaliningrado 🇷🇺 #Shorts» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "shorts/1221-09-rusia-refuerza-kaliningrado",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/eBq-4oWdJsk"
+ },
+ {
+  "t": "2026-12-21T16:49:22+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro de Kaliningrado 🗺️ #Shorts» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "shorts/1221-09-por-que-importa-kaliningrado",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/JDVsf67M0O8"
+ },
+ {
+  "t": "2026-12-21T16:49:25+00:00",
+  "tipo": "programado",
+  "texto": "«El ébola acecha una megaciudad 🚨 #Shorts» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "shorts/1221-09-ebola-megaciudad",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/LnPzE9iP_uA"
+ },
+ {
+  "t": "2026-12-21T16:49:28+00:00",
+  "tipo": "programado",
+  "texto": "«Caos en el estrecho de Ormuz 🚢 #Shorts» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "shorts/1221-09-ataques-estrecho-ormuz",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/Im1Z5M1xEoo"
+ },
+ {
+  "t": "2026-12-21T16:49:31+00:00",
+  "tipo": "programado",
+  "texto": "«Adiós a una leyenda del pop 🎤 #Shorts» subido y programado para el 21/12/2026 a las 18:01",
+  "ruta": "shorts/1221-09-muere-frankie-valli",
+  "cuando": "2026-12-21T18:01:09.050550+01:00",
+  "url": "https://youtu.be/gqV5CJFVXk8"
+ },
+ {
+  "t": "2026-12-21T16:49:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1221-09-largo-el-mundo-en-4-horas-21-dic-2026"
+ },
+ {
+  "t": "2026-12-21T16:49:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1221-09-largo-tension-en-kaliningrado"
+ },
+ {
+  "t": "2026-12-21T16:49:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-09-rusia-refuerza-kaliningrado"
+ },
+ {
+  "t": "2026-12-21T16:49:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-09-por-que-importa-kaliningrado"
+ },
+ {
+  "t": "2026-12-21T16:49:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-09-ebola-megaciudad"
+ },
+ {
+  "t": "2026-12-21T16:49:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-09-ataques-estrecho-ormuz"
+ },
+ {
+  "t": "2026-12-21T16:49:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-09-muere-frankie-valli"
+ },
+ {
+  "t": "2026-12-21T16:49:42+00:00",
+  "tipo": "alerta",
+  "texto": "«OpenAI resuelve otro misterio matemático 🧠» está despegando: +33 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
+  "url": "https://youtu.be/KZskyF81ocA"
+ },
+ {
+  "t": "2026-12-21T16:49:42+00:00",
+  "tipo": "alerta",
+  "texto": "«Asesinan a un experto nuclear en Irán con coche bomba 💥» está despegando: +213 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
+  "url": "https://youtu.be/LtxdgC--IFs"
+ },
+ {
+  "t": "2026-12-21T16:49:42+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania bloquea el puente de Crimea 💥» está despegando: +76 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1221-05-ataque-puente-crimea",
+  "url": "https://youtu.be/6sKh3WBoSW8"
  }
 ]

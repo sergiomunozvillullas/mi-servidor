@@ -2563,30 +2563,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1221-05-impacto-estrategico-puente",
-   "fecha": "2026-12-21",
-   "hora": "06:14",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-05-test-cancer-oncologos",
-   "fecha": "2026-12-21",
-   "hora": "06:34",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-05-openai-ia-autonoma",
-   "fecha": "2026-12-21",
-   "hora": "06:54",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-05-auge-astrologia-india",
-   "fecha": "2026-12-21",
-   "hora": "07:14",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1221-09-largo-el-mundo-en-4-horas-21-dic-2026",
    "fecha": "2026-12-21",
    "hora": "10:03",
@@ -2668,6 +2644,48 @@
    "ruta": "shorts/1221-13-dimision-google-ia",
    "fecha": "2026-12-21",
    "hora": "15:15",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1221-17-largo-el-mundo-en-4-horas-21-dic",
+   "fecha": "2026-12-21",
+   "hora": "18:14",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1221-17-largo-sabotaje-explosiones-serbia",
+   "fecha": "2026-12-21",
+   "hora": "18:34",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
+   "fecha": "2026-12-21",
+   "hora": "18:04",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
+   "fecha": "2026-12-21",
+   "hora": "18:24",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
+   "fecha": "2026-12-21",
+   "hora": "18:44",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial",
+   "fecha": "2026-12-21",
+   "hora": "19:04",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
+   "fecha": "2026-12-21",
+   "hora": "19:24",
    "ahora": true
   }
  ]

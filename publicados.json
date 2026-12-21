@@ -5048,7 +5048,8 @@
   "subido": "2026-12-21T04:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T08:38:20+00:00"
  },
  {
   "ruta": "largos/1221-05-largo-ucrania-ataca-puente-crimea",
@@ -5059,7 +5060,8 @@
   "subido": "2026-12-21T04:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T08:38:20+00:00"
  },
  {
   "ruta": "shorts/1221-05-ataque-puente-crimea",
@@ -5070,6 +5072,7 @@
   "subido": "2026-12-21T04:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T08:38:20+00:00"
  }
 ]

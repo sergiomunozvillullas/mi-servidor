@@ -1,210 +1,5 @@
 [
  {
-  "t": "2026-12-15T18:18:28+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-13-corte-penal-internacional-recibe-premio-sajarov» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov"
- },
- {
-  "t": "2026-12-15T20:43:55+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Ataque con drones en Colombia 🇨🇴, El peligro de los drones en conflictos ⚠, Nueva alianza en el G20 🌎, Turquía vuelve a comprar cazas ✈️, Victoria contra el Ébola 🧪)"
- },
- {
-  "t": "2026-12-15T20:44:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam",
-  "url": "https://youtu.be/M8bZNCYnQzs"
- },
- {
-  "t": "2026-12-15T20:44:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026",
-  "url": "https://youtu.be/uFI126g6paw"
- },
- {
-  "t": "2026-12-15T20:44:02+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensión en el G20: Europa encara a Putin por Ucrania ⚡» está despegando: +100 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
-  "url": "https://youtu.be/ZVW8MT214Ik"
- },
- {
-  "t": "2026-12-15T20:44:02+00:00",
-  "tipo": "alerta",
-  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦» está despegando: +80 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
-  "url": "https://youtu.be/ruemYc-IVpw"
- },
- {
-  "t": "2026-12-15T20:44:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1215-13-flixbus-nueva-ruta-autobus-sevilla-amsterdam"
- },
- {
-  "t": "2026-12-15T20:44:03+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1215-19-largo-mundo-en-4-horas-15-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1215-19-largo-mundo-en-4-horas-15-diciembre-2026"
- },
- {
-  "t": "2026-12-16T04:58:59+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Cuba anuncia el indulto de 709 presos 🇨🇺, El trasfondo de los indultos en Cuba, Agente federal acusado de asesinato ⚖️, Brasil, Canadá y México se unen 🤝, La UE negocia las cuotas de pesca 🐟)"
- },
- {
-  "t": "2026-12-16T04:59:02+00:00",
-  "tipo": "programado",
-  "texto": "«Claves de las últimas 4 horas: G20, AfD, Redsys y nuevos euros 🌍» subido y programado para el 16/12/2026 a las 06:10",
-  "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026",
-  "cuando": "2026-12-16T06:10:59.564342+01:00",
-  "url": "https://youtu.be/WU58nOp4PyA"
- },
- {
-  "t": "2026-12-16T04:59:07+00:00",
-  "tipo": "programado",
-  "texto": "«Atentado con drones en Colombia y condena de Kitchen 🚨» subido y programado para el 16/12/2026 a las 06:10",
-  "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen",
-  "cuando": "2026-12-16T06:10:59.564342+01:00",
-  "url": "https://youtu.be/qFZvHjIsKj0"
- },
- {
-  "t": "2026-12-16T04:59:09+00:00",
-  "tipo": "programado",
-  "texto": "«El peligro de los drones en conflictos ⚠️ #Shorts» subido y programado para el 16/12/2026 a las 06:10",
-  "ruta": "shorts/1215-21-contexto-drones-colombia",
-  "cuando": "2026-12-16T06:10:59.564342+01:00",
-  "url": "https://youtu.be/M2TW6Y4i7SU"
- },
- {
-  "t": "2026-12-16T04:59:11+00:00",
-  "tipo": "programado",
-  "texto": "«Nueva alianza en el G20 🌎 #Shorts» subido y programado para el 16/12/2026 a las 06:10",
-  "ruta": "shorts/1215-21-g20-alianza-anti-trump",
-  "cuando": "2026-12-16T06:10:59.564342+01:00",
-  "url": "https://youtu.be/uHWI2kvcQRA"
- },
- {
-  "t": "2026-12-16T04:59:13+00:00",
-  "tipo": "programado",
-  "texto": "«Turquía vuelve a comprar cazas ✈️ #Shorts» subido y programado para el 16/12/2026 a las 06:10",
-  "ruta": "shorts/1215-21-turquia-cazas-f35",
-  "cuando": "2026-12-16T06:10:59.564342+01:00",
-  "url": "https://youtu.be/2w4tVzgC1eE"
- },
- {
-  "t": "2026-12-16T04:59:15+00:00",
-  "tipo": "programado",
-  "texto": "«Victoria contra el Ébola 🧪 #Shorts» subido y programado para el 16/12/2026 a las 06:10",
-  "ruta": "shorts/1215-21-exito-contra-ebola",
-  "cuando": "2026-12-16T06:10:59.564342+01:00",
-  "url": "https://youtu.be/EpC1rnpr3lc"
- },
- {
-  "t": "2026-12-16T04:59:18+00:00",
-  "tipo": "programado",
-  "texto": "«Cuba indulta presos y tensión migratoria 🌍» subido y programado para el 16/12/2026 a las 06:23",
-  "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026",
-  "cuando": "2026-12-16T06:23:00+01:00",
-  "url": "https://youtu.be/w80rxawqj70"
- },
- {
-  "t": "2026-12-16T04:59:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1215-21-largo-el-mundo-en-4-horas-15-diciembre-2026"
- },
- {
-  "t": "2026-12-16T04:59:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1215-21-largo-ataque-drones-colombia-inza-sentencia-kitchen"
- },
- {
-  "t": "2026-12-16T04:59:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-21-contexto-drones-colombia"
- },
- {
-  "t": "2026-12-16T04:59:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-21-g20-alianza-anti-trump"
- },
- {
-  "t": "2026-12-16T04:59:25+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-21-turquia-cazas-f35"
- },
- {
-  "t": "2026-12-16T04:59:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-21-exito-contra-ebola"
- },
- {
-  "t": "2026-12-16T04:59:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1216-05-largo-mundo-en-4-horas-16-diciembre-2026"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«La UE pospone la votación sobre Delcy Rodríguez 🇪🇺» está despegando: +41 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1214-09-bruselas-pospone-votacion-sanciones-delcy-rodriguez",
-  "url": "https://youtu.be/cFMx2Gxbz0M"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué el cacique Raoni cambió la historia ambiental 🌎» está despegando: +42 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1215-01-legado-cacique-raoni-defensa-amazonia",
-  "url": "https://youtu.be/hZNLXCVZU7Q"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensión en el G20: Europa encara a Putin por Ucrania ⚡» está despegando: +279 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1215-01-g20-miami-choque-putin-lideres-europeos-ucrania",
-  "url": "https://youtu.be/ZVW8MT214Ik"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Venezuela: anuncian indulto a más de 1.000 detenidos 🇻🇪» está despegando: +163 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1215-01-venezuela-anuncia-mas-de-mil-indultos-politicos",
-  "url": "https://youtu.be/pOikBY9XP-4"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴» está despegando: +272 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
-  "url": "https://youtu.be/NZ-9QVjCF3E"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦» está despegando: +166 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
-  "url": "https://youtu.be/ruemYc-IVpw"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«El Gobierno aprueba una subida media de 774 euros en pensiones 🇪🇸» está despegando: +191 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1215-09-espana-aprueba-subida-pensiones-2027",
-  "url": "https://youtu.be/yWkIs6lm_FU"
- },
- {
   "t": "2026-12-16T04:59:36+00:00",
   "tipo": "alerta",
   "texto": "«Corea del Norte señala a Japón como objetivo nuclear 🚨» está despegando: +749 vistas en la última hora (×14 su media)",
@@ -3568,5 +3363,64 @@
   "tipo": "borrado",
   "texto": "MP4 de «1221-01-muerte-bebes-hipotermia-gaza» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza"
+ },
+ {
+  "t": "2026-12-21T08:38:19+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Rusia militariza Kaliningrado 🇷🇺, El peligro de Kaliningrado 🗺️, El ébola acecha una megaciudad 🚨, Caos en el estrecho de Ormuz 🚢, Adiós a una leyenda del pop 🎤)"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1221-05-largo-ataques-crimea-tension-ormuz-bloqueo-eeuu",
+  "url": "https://youtu.be/VJLFBnSfrqY"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1221-05-largo-ucrania-ataca-puente-crimea",
+  "url": "https://youtu.be/OJeUtjUZK58"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1221-05-ataque-puente-crimea",
+  "url": "https://youtu.be/6sKh3WBoSW8"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "alerta",
+  "texto": "«OpenAI resuelve otro misterio matemático 🧠» está despegando: +22 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
+  "url": "https://youtu.be/KZskyF81ocA"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania bloquea el puente de Crimea 💥» está despegando: +32 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1221-05-ataque-puente-crimea",
+  "url": "https://youtu.be/6sKh3WBoSW8"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1221-05-largo-ataques-crimea-tension-ormuz-bloqueo-eeuu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1221-05-largo-ataques-crimea-tension-ormuz-bloqueo-eeuu"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1221-05-largo-ucrania-ataca-puente-crimea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1221-05-largo-ucrania-ataca-puente-crimea"
+ },
+ {
+  "t": "2026-12-21T08:38:25+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1221-05-ataque-puente-crimea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1221-05-ataque-puente-crimea"
  }
 ]

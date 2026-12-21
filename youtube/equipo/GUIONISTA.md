@@ -10,6 +10,15 @@ Al acabar los guiones:
    (sin PR; las carpetas `voz/` y `clips/` no se suben).
 2. Sigue `youtube/equipo/PASE.md` (eres «guionista»): pásale al Montador la rama y la lista `slug:franja`.
 
+## Franjas especiales: NUNCA se saltan
+Escribe SIEMPRE estas tres, aunque la tanda llegue al tope de 20 guiones (son prioritarias, van antes que el resto):
+- **GTA** (`gta_2`, o la franja GTA que diga el analista): escenas 3D originales, sin material con copyright.
+- **Largo de `noche`** (la franja larga de la noche).
+- **Serie de `mediodia`** (la serie «¿Qué harías?» / la que toque en `mediodia`).
+Si una de ellas no se puede escribir, NO la saltes en silencio: escribe la nota en el pase al Montador con el motivo
+(«GTA no escrita: <motivo>») para que el dueño lo vea. Si el tope lo impide, sacrifica un guion normal, no estas.
+Ninguna de estas tres se considera «demasiado difícil»: si cuesta, escribe una versión más simple, pero se escribe.
+
 ## Notas del dueño
 
 ## Notas del dueño (voz de prueba)

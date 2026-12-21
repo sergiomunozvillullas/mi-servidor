@@ -238,7 +238,8 @@
   "publicar_local": "2026-12-22T12:30:00+01:00",
   "subido": "2026-12-20T23:23:26+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-21T00:23:24+00:00"
  },
  {
   "ruta": "shorts/que-harias-el-bloqueo-vecinal-1217-parte-3",
@@ -248,7 +249,8 @@
   "publicar_local": "2026-12-22T15:30:00+01:00",
   "subido": "2026-12-20T23:23:26+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-21T00:23:24+00:00"
  },
  {
   "ruta": "shorts/que-harias-error-del-companero-1219-parte-1",
@@ -258,7 +260,8 @@
   "publicar_local": "2026-12-22T19:30:00+01:00",
   "subido": "2026-12-20T23:23:26+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-21T00:23:24+00:00"
  },
  {
   "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-3",
@@ -268,6 +271,7 @@
   "publicar_local": "2026-12-22T21:30:00+01:00",
   "subido": "2026-12-20T23:23:26+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-21T00:23:24+00:00"
  }
 ]

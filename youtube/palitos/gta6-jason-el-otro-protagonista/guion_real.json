@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "JASON, EL OTRO PROTAGONISTA",
+ "escenas": [
+  {
+   "texto": "Él es el otro protagonista de GTA seis: *Jason Duval*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40640/40640-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Según Rockstar, Jason y Lucía forman *una pareja* en la historia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1012/1012-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Todo ocurre en *Leonida*, un estado ficticio inspirado en Florida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y su capital criminal es *Vice City*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30605/30605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ellos dos, contra todo… *y contra todos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47491/47491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "GTA seis salió el *19 de noviembre* de 2026.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tú juegas con Jason o con Lucía? Te leo en *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40746/40746-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ],
+ "tono": "neon"
+}

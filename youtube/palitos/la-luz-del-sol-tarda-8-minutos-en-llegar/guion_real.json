@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "8 MINUTOS DE RETRASO",
+ "escenas": [
+  {
+   "texto": "Si el Sol *desapareciera* ahora… tú seguirías viéndolo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6850/6850-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La luz del Sol tarda *8 minutos y 20 segundos* en llegar a la Tierra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31793/31793-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es decir: lo que ves ahora es el Sol *de hace 8 minutos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26532/26532-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y la gravedad también viaja a esa velocidad. Seguiríamos *en órbita* ocho minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34314/34314-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Después: *oscuridad*. Y frío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26108/26108-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por suerte, el Sol aún tiene combustible para *5.000 millones* de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47094/47094-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué harías en esos 8 minutos? ¡Cuéntalo en *comentarios*!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

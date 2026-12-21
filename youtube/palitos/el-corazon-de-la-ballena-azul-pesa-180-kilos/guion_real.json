@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "CORAZÓN DE 180 KILOS",
+ "escenas": [
+  {
+   "texto": "El corazón de la ballena azul *pesa como una moto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/229/229-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unos *180 kilos*. Es el animal más grande que ha existido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un corazón humano pesa *300 gramos*. Cabrían *600*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46365/46365-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al bucear, baja hasta unos *2 latidos* por minuto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo midieron con sensores pegados con *ventosas*, en 2019.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al subir a respirar, se acelera hasta *25 o 37* latidos por minuto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42498/42498-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te lo imaginabas? Dime en los *comentarios* qué animal te fascina.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

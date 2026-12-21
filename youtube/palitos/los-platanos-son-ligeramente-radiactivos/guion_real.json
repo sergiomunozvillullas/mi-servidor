@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "PLÁTANOS RADIACTIVOS",
+ "escenas": [
+  {
+   "texto": "¿Sabías que cada plátano que te comes es *radiactivo*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3695/3695-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tranquilo: no es peligroso. Solo es *muy, muy poco*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4147/4147-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El plátano tiene mucho *potasio*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10422/10422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y una pequeña parte del potasio de la naturaleza es *potasio-40*, que es radiactivo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/983/983-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La dosis de un plátano es tan baja que los científicos la usan *de broma* como unidad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4719/4719-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Para que te hagas daño tendrías que comer *millones* de plátanos de golpe.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5075/5075-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Y tú, cuántos plátanos comes al día? Cuéntamelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3795/3795-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

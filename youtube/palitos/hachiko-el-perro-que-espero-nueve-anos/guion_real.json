@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "9 AÑOS ESPERANDO",
+ "escenas": [
+  {
+   "texto": "Este perro esperó *nueve años*… a alguien que nunca iba a volver.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se llamaba *Hachiko*, un akita de Tokio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada tarde acompañaba a su dueño, el profesor *Ueno*, a la estación de Shibuya.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1622/1622-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un día de 1925, Ueno *murió* en la universidad. No volvió a la estación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6778/6778-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hachiko siguió yendo *cada tarde*, a la misma hora, durante casi diez años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Murió en 1935. Hoy tiene una *estatua* en Shibuya, donde esperaba.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4839/4839-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tienes o tuviste un perro así? Cuéntalo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

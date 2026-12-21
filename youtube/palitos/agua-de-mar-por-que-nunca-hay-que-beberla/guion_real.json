@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "NUNCA BEBAS AGUA DE MAR",
+ "escenas": [
+  {
+   "texto": "Estás en una balsa, muerto de sed. *Nunca* hagas esto: beber agua del mar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un litro de agua de mar lleva unos *35 gramos de sal*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tus riñones solo pueden hacer orina *menos salada* que el mar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así que para sacar esa sal, necesitan *más agua* de la que acabas de beber.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1164/1164-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Resultado: pierdes agua. Más sed. Más sed… y *más sal*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4285/4285-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso, si estás perdido en el mar: *no* bebas mar. Recoge lluvia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17969/17969-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Cuéntame en *comentarios* si te lo creías.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

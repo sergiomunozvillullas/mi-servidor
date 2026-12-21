@@ -1,0 +1,215 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Antes de dormir",
+ "escenas": [
+  {
+   "texto": "Bienvenido. Apaga la luz, ponte cómodo. Hoy: *cuatro misterios reales* que siguen sin resolverse del todo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40640/40640-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Primero: el *Mary Celeste*. Diciembre de 1872. Un barco aparece a la deriva en el Atlántico, con las velas desplegadas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11937/11937-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El capitán Briggs, su familia y diez tripulantes *habían desaparecido*. Pero el barco estaba en buen estado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El barco *Dei Gratia* lo encontró el *4 de diciembre* y lo remolcó hasta Gibraltar, donde se abrió una larga investigación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9478/9478-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Había comida, provisiones para meses, las pertenencias personales. *Faltaba solo el bote salvavidas.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8680/8680-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se habló de motín, de piratas, de una explosión. Nunca se encontró *una respuesta segura*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hoy se sospecha de una mala medición de combustible o de una tormenta que asustó a todos. Pero nadie puede *demostrarlo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Segundo: el *incidente del paso Dyatlov*. Febrero de 1959, montes Urales. Nueve excursionistas rusos acampan en la nieve.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4283/4283-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los dirigía *Igor Dyatlov*, de 23 años. Todos eran estudiantes y exalumnos de un instituto politécnico, con *mucha experiencia* en montaña.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/114/114-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Semanas después los encuentran: la tienda *rajada desde dentro* y varios cuerpos descalzos, a kilómetros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6774/6774-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Algunos habían salido *sin zapatos y con poca ropa*, a veinte grados bajo cero. Nadie entiende por qué abandonaron su tienda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Durante décadas hubo teorías de todo tipo. En 2019, Rusia reabrió el caso y concluyó que *pudo ser una avalancha*. Pero muchos no lo creen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51689/51689-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tercero: la colonia perdida de *Roanoke*, en la costa de Estados Unidos. Año 1590. Un barco vuelve tras tres años de ausencia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50847/50847-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Habían llegado en *1587*, dirigidos por John White, que volvió a Inglaterra a por provisiones. La guerra con España retrasó su regreso.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30979/30979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El pueblo estaba *vacío*. Ni cuerpos ni lucha. Solo una palabra tallada en un poste: *CROATOAN*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1243/1243-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Croatoan era el nombre de una *isla vecina* y de una tribu local. Muchos creen que los colonos *se fueron con ellos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1188/1188-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Qué le pasó a más de cien colonos, *nadie lo sabe todavía*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9678/9678-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cuarto: *D. B. Cooper*. Noviembre de 1971. Un hombre secuestra un avión en Estados Unidos y pide doscientos mil dólares.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7374/7374-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dijo llamarse *Dan Cooper*. Por un error de prensa, pasó a la historia como *D. B. Cooper*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27988/27988-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Recibe el dinero, ordena despegar… y *salta en paracaídas* sobre una zona de bosque, de noche, bajo la lluvia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26108/26108-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El FBI investigó durante *45 años*, hasta 2016. Nunca se supo quién era. Ni si sobrevivió.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30605/30605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En 1980, un niño halló en el río Columbia *varios fajos de billetes* de aquel rescate. Del hombre, ni rastro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51600/51600-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cuatro casos reales. Cuatro finales abiertos. Si te ha gustado, *cuéntame en comentarios* cuál te ha dado más miedo. Buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

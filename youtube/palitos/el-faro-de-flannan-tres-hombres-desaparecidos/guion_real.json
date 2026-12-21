@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "3 HOMBRES DESAPARECIDOS",
+ "escenas": [
+  {
+   "texto": "Tres hombres. Un faro. Y *ninguno* volvió.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9624/9624-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Diciembre de 1900, islas Flannan, en Escocia. Tres fareros cuidaban la luz.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7903/7903-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un barco de relevo llega el *26 de diciembre*… y nadie sale a recibirlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dentro, la comida *seguía en la mesa*. Una silla estaba caída. El reloj, parado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15064/15064-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Faltaban *dos* abrigos de agua. Y de los tres hombres, *ninguno* volvió.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17969/17969-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se habló de una ola gigante. Se habló de algo peor. *Nunca se supo.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40640/40640-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tú qué crees que pasó esa noche? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31934/31934-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

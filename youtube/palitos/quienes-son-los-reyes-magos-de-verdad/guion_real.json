@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿QUIÉNES SON LOS REYES MAGOS?",
+ "escenas": [
+  {
+   "texto": "¿Sabías que los Reyes Magos *no eran reyes*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44562/44562-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En la Biblia, Mateo solo habla de «*magos de Oriente*». Ni dice cuántos eran… ni cómo se llamaban.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1704/1704-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El número tres sale de los *tres regalos*: oro, incienso y mirra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2861/2861-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los nombres *Melchor, Gaspar y Baltasar* llegaron siglos después, por la tradición.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y lo de *reyes* vino después: se les vio como cumplimiento de profecías antiguas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2862/2862-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hoy, en España, la noche del cinco de enero, millones de niños les *dejan zapatos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3469/3469-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tú de quién eras, de Melchor, Gaspar o Baltasar? Dímelo en *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44579/44579-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

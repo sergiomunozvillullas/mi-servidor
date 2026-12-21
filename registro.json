@@ -1,71 +1,5 @@
 [
  {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Corea del Norte señala a Japón como objetivo nuclear 🚨» está despegando: +749 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1215-09-corea-del-norte-amenaza-nuclear-japon",
-  "url": "https://youtu.be/lP7YY9yvgmE"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra 🇷🇺» está despegando: +403 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros",
-  "url": "https://youtu.be/ZAX7JENg4iQ"
- },
- {
-  "t": "2026-12-16T04:59:36+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-16T14:11:46+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (La ONU acusa a Rusia de crímenes de lesa, El G20 omite por primera vez la guerra d, Wall Street borra todas sus ganancias de, Nuevas guías médicas alertan del alcohol)"
- },
- {
-  "t": "2026-12-16T14:11:51+00:00",
-  "tipo": "programado",
-  "texto": "«Brasil, Canadá y México se unen 🤝 #Shorts» subido y programado para el 16/12/2026 a las 15:23",
-  "ruta": "shorts/1216-05-alianza-comercial-america",
-  "cuando": "2026-12-16T15:23:47.279988+01:00",
-  "url": "https://youtu.be/nxvYcty9Yf4"
- },
- {
-  "t": "2026-12-16T14:11:55+00:00",
-  "tipo": "programado",
-  "texto": "«La UE negocia las cuotas de pesca 🐟 #Shorts» subido y programado para el 16/12/2026 a las 15:23",
-  "ruta": "shorts/1216-05-recortes-pesca-ue",
-  "cuando": "2026-12-16T15:23:47.279988+01:00",
-  "url": "https://youtu.be/2bWEhWPxaIk"
- },
- {
-  "t": "2026-12-16T14:11:58+00:00",
-  "tipo": "programado",
-  "texto": "«Crisis en el G20 y el informe de la ONU 🌍» subido y programado para el 16/12/2026 a las 15:36",
-  "ruta": "largos/1216-15-largo-mundo-en-4-horas-16-dic-2026",
-  "cuando": "2026-12-16T15:36:00+01:00",
-  "url": "https://youtu.be/nOpx5vSMR9o"
- },
- {
-  "t": "2026-12-16T14:12:01+00:00",
-  "tipo": "programado",
-  "texto": "«La ONU acusa a Rusia de crímenes de lesa humanidad 🇺🇦 #Shorts» subido y programado para el 16/12/2026 a las 15:26",
-  "ruta": "shorts/1216-13-onu-rusia-adoctrinamiento-ninos-ucrania",
-  "cuando": "2026-12-16T15:26:00+01:00",
-  "url": "https://youtu.be/VZHk4j6O_pM"
- },
- {
-  "t": "2026-12-16T14:12:03+00:00",
-  "tipo": "programado",
-  "texto": "«El G20 omite por primera vez la guerra de Ucrania 🌐 #Shorts» subido y programado para el 16/12/2026 a las 15:46",
-  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
-  "cuando": "2026-12-16T15:46:00+01:00",
-  "url": "https://youtu.be/DZqivDo7LAg"
- },
- {
   "t": "2026-12-16T14:12:05+00:00",
   "tipo": "programado",
   "texto": "«Wall Street borra todas sus ganancias del año 📉 #Shorts» subido y programado para el 16/12/2026 a las 16:06",
@@ -3422,5 +3356,18 @@
   "tipo": "borrado",
   "texto": "MP4 de «1221-05-ataque-puente-crimea» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1221-05-ataque-puente-crimea"
+ },
+ {
+  "t": "2026-12-21T12:40:14+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (El ébola amenaza a una megaciudad 🚨, Por qué importa el ébola en Congo, Polonia frustra sabotaje ruso 🛡️, 1,7 millones de bajas rusas 📉, Alerta por riesgo de IA 🤖)"
+ },
+ {
+  "t": "2026-12-21T12:40:24+00:00",
+  "tipo": "alerta",
+  "texto": "«El Gobierno indultará este lunes al ex fiscal general ⚖️» está despegando: +25 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
+  "url": "https://youtu.be/_EnMpNeA2Fw"
  }
 ]

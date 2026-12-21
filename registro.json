@@ -1,49 +1,5 @@
 [
  {
-  "t": "2026-12-15T13:09:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1215-14-largo-mayor-intercambio-prisioneros-rusia-ucrania"
- },
- {
-  "t": "2026-12-15T13:09:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-13-rusia-ucrania-mayor-intercambio-prisioneros"
- },
- {
-  "t": "2026-12-15T13:09:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-13-contexto-canje-prisioneros-ucrania-rusia"
- },
- {
-  "t": "2026-12-15T13:09:45+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-13-israel-eisenkot-deroga-ley-reforma-judicial"
- },
- {
-  "t": "2026-12-15T13:09:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1215-13-corte-penal-internacional-recibe-premio-sajarov"
- },
- {
-  "t": "2026-12-15T13:09:47+00:00",
-  "tipo": "alerta",
-  "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴» está despegando: +271 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1215-09-colombia-rompe-relaciones-cuba-nicaragua",
-  "url": "https://youtu.be/NZ-9QVjCF3E"
- },
- {
-  "t": "2026-12-15T13:09:47+00:00",
-  "tipo": "alerta",
-  "texto": "«Marruecos desplegará militares en Gaza 🇲🇦» está despegando: +85 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1215-09-marruecos-desplegara-militares-en-gaza",
-  "url": "https://youtu.be/ruemYc-IVpw"
- },
- {
   "t": "2026-12-15T13:09:47+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1215-09-largo-mundo-en-4-horas-15-diciembre-2026» borrado de GitHub (ya está en YouTube)",
@@ -3404,5 +3360,182 @@
   "texto": "«El cardenal Pizzaballa llega a Gaza 🕊️» está despegando: +107 vistas en la última hora (×4 su media)",
   "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
   "url": "https://youtu.be/mQUi_ALkIbI"
+ },
+ {
+  "t": "2026-12-21T00:28:06+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (El Gobierno indultará este lunes al ex f, Alerta máxima: el ébola se acerca a una , Asesinan a un experto nuclear en Irán co, Tragedia invernal en Gaza: bebés mueren )"
+ },
+ {
+  "t": "2026-12-21T00:28:11+00:00",
+  "tipo": "programado",
+  "texto": "«Temporal Diane en España y grave crisis política en Israel 🌍» subido y programado para el 21/12/2026 a las 01:40",
+  "ruta": "largos/1220-21-largo-noticias-mundo-borrasca-diane-israel-politica",
+  "cuando": "2026-12-21T01:40:07.092786+01:00",
+  "url": "https://youtu.be/wgpBAGfZeKU"
+ },
+ {
+  "t": "2026-12-21T00:28:17+00:00",
+  "tipo": "programado",
+  "texto": "«OpenAI resuelve otro misterio matemático 🧠 #Shorts» subido y programado para el 21/12/2026 a las 01:40",
+  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
+  "cuando": "2026-12-21T01:40:07.092786+01:00",
+  "url": "https://youtu.be/KZskyF81ocA"
+ },
+ {
+  "t": "2026-12-21T00:28:20+00:00",
+  "tipo": "programado",
+  "texto": "«Nuevo ataque ucraniano al puente de Crimea 💥 #Shorts» subido y programado para el 21/12/2026 a las 01:40",
+  "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea",
+  "cuando": "2026-12-21T01:40:07.092786+01:00",
+  "url": "https://youtu.be/LWbDEsk_adg"
+ },
+ {
+  "t": "2026-12-21T00:28:23+00:00",
+  "tipo": "programado",
+  "texto": "«La borrasca Diane golpea con fuerza España 🌊 #Shorts» subido y programado para el 21/12/2026 a las 01:40",
+  "ruta": "shorts/1220-21-borrasca-diane-temporal-espana",
+  "cuando": "2026-12-21T01:40:07.092786+01:00",
+  "url": "https://youtu.be/eNeWXPKvXGk"
+ },
+ {
+  "t": "2026-12-21T00:28:25+00:00",
+  "tipo": "programado",
+  "texto": "«Detenido un presunto yihadista en Berlín 🚨 #Shorts» subido y programado para el 21/12/2026 a las 01:40",
+  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
+  "cuando": "2026-12-21T01:40:07.092786+01:00",
+  "url": "https://youtu.be/r-TGDaTgptY"
+ },
+ {
+  "t": "2026-12-21T00:28:28+00:00",
+  "tipo": "programado",
+  "texto": "«Indulto al ex fiscal general y alerta por ébola 🌍» subido y programado para el 21/12/2026 a las 01:53",
+  "ruta": "largos/1221-01-largo-noticias-resumen-4-horas-espana-mundo-21-dicie",
+  "cuando": "2026-12-21T01:53:00+01:00",
+  "url": "https://youtu.be/H1Y5QGvoxF4"
+ },
+ {
+  "t": "2026-12-21T00:28:31+00:00",
+  "tipo": "programado",
+  "texto": "«El Gobierno indultará este lunes al ex fiscal general ⚖️ #Shorts» subido y programado para el 21/12/2026 a las 01:43",
+  "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
+  "cuando": "2026-12-21T01:43:00+01:00",
+  "url": "https://youtu.be/_EnMpNeA2Fw"
+ },
+ {
+  "t": "2026-12-21T00:28:34+00:00",
+  "tipo": "programado",
+  "texto": "«Alerta máxima: el ébola se acerca a una megaciudad 🚨 #Shorts» subido y programado para el 21/12/2026 a las 02:03",
+  "ruta": "shorts/1221-01-ebola-amenaza-megaciudad-congo",
+  "cuando": "2026-12-21T02:03:00+01:00",
+  "url": "https://youtu.be/PNArX_MKJ6M"
+ },
+ {
+  "t": "2026-12-21T00:28:37+00:00",
+  "tipo": "programado",
+  "texto": "«Asesinan a un experto nuclear en Irán con coche bomba 💥 #Shorts» subido y programado para el 21/12/2026 a las 02:23",
+  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
+  "cuando": "2026-12-21T02:23:00+01:00",
+  "url": "https://youtu.be/LtxdgC--IFs"
+ },
+ {
+  "t": "2026-12-21T00:28:39+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia invernal en Gaza: bebés mueren por hipotermia ❄️ #Shorts» subido y programado para el 21/12/2026 a las 02:43",
+  "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza",
+  "cuando": "2026-12-21T02:43:00+01:00",
+  "url": "https://youtu.be/INzJN4MUCj8"
+ },
+ {
+  "t": "2026-12-21T00:28:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1220-21-largo-noticias-mundo-borrasca-diane-israel-politica"
+ },
+ {
+  "t": "2026-12-21T00:28:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio"
+ },
+ {
+  "t": "2026-12-21T00:28:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea"
+ },
+ {
+  "t": "2026-12-21T00:28:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-21-borrasca-diane-temporal-espana"
+ },
+ {
+  "t": "2026-12-21T00:28:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad"
+ },
+ {
+  "t": "2026-12-21T00:28:55+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1221-01-largo-noticias-resumen-4-horas-espana-mundo-21-dicie"
+ },
+ {
+  "t": "2026-12-21T00:28:56+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana"
+ },
+ {
+  "t": "2026-12-21T00:28:57+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-01-ebola-amenaza-megaciudad-congo"
+ },
+ {
+  "t": "2026-12-21T00:28:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran"
+ },
+ {
+  "t": "2026-12-21T00:29:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza"
+ },
+ {
+  "t": "2026-12-21T00:29:08+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥» está despegando: +46 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia",
+  "url": "https://youtu.be/vm-OpqwroR4"
+ },
+ {
+  "t": "2026-12-21T00:29:08+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-21T00:29:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-21-openai-resuelve-problema-milenio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio"
+ },
+ {
+  "t": "2026-12-21T00:29:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-21-ucrania-ataca-puente-crimea» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea"
+ },
+ {
+  "t": "2026-12-21T00:29:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1220-21-detenido-yihadista-berlin-navidad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad"
  }
 ]

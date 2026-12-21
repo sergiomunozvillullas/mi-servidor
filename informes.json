@@ -868,5 +868,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "hora": "01:28",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Globo de contrabando choca con avión ✈️» (109 vistas/h).",
+  "funciona": [
+   "«Globo de contrabando choca con avión ✈️»: 109 vistas/h",
+   "«Israel al límite: protestas y crisis política 🇮🇱»: 42 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué tu pichiciego parece cortado por la mitad? 🩷» (3.5 M)",
+   "«¿Hasta dónde llegarías para que Santa entre en tu casa sin c» (2.6 M)"
+  ],
+  "mejorar": [
+   "«Graves disturbios en Tel Aviv contra el gobierno» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

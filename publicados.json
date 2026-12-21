@@ -4918,5 +4918,118 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-20T16:49:08+00:00"
+ },
+ {
+  "ruta": "largos/1220-21-largo-noticias-mundo-borrasca-diane-israel-politica",
+  "franja": "fijo",
+  "youtube": "wgpBAGfZeKU",
+  "url": "https://youtu.be/wgpBAGfZeKU",
+  "publicar_local": "2026-12-21T01:40:07.092786+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
+  "franja": "fijo",
+  "youtube": "KZskyF81ocA",
+  "url": "https://youtu.be/KZskyF81ocA",
+  "publicar_local": "2026-12-21T01:40:07.092786+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-21T00:28:07+00:00"
+ },
+ {
+  "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea",
+  "franja": "fijo",
+  "youtube": "LWbDEsk_adg",
+  "url": "https://youtu.be/LWbDEsk_adg",
+  "publicar_local": "2026-12-21T01:40:07.092786+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-21T00:28:07+00:00"
+ },
+ {
+  "ruta": "shorts/1220-21-borrasca-diane-temporal-espana",
+  "franja": "fijo",
+  "youtube": "eNeWXPKvXGk",
+  "url": "https://youtu.be/eNeWXPKvXGk",
+  "publicar_local": "2026-12-21T01:40:07.092786+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
+  "franja": "fijo",
+  "youtube": "r-TGDaTgptY",
+  "url": "https://youtu.be/r-TGDaTgptY",
+  "publicar_local": "2026-12-21T01:40:07.092786+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-21T00:28:07+00:00"
+ },
+ {
+  "ruta": "largos/1221-01-largo-noticias-resumen-4-horas-espana-mundo-21-dicie",
+  "franja": "fijo",
+  "youtube": "H1Y5QGvoxF4",
+  "url": "https://youtu.be/H1Y5QGvoxF4",
+  "publicar_local": "2026-12-21T01:53:00+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
+  "franja": "fijo",
+  "youtube": "_EnMpNeA2Fw",
+  "url": "https://youtu.be/_EnMpNeA2Fw",
+  "publicar_local": "2026-12-21T01:43:00+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1221-01-ebola-amenaza-megaciudad-congo",
+  "franja": "fijo",
+  "youtube": "PNArX_MKJ6M",
+  "url": "https://youtu.be/PNArX_MKJ6M",
+  "publicar_local": "2026-12-21T02:03:00+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
+  "franja": "fijo",
+  "youtube": "LtxdgC--IFs",
+  "url": "https://youtu.be/LtxdgC--IFs",
+  "publicar_local": "2026-12-21T02:23:00+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza",
+  "franja": "fijo",
+  "youtube": "INzJN4MUCj8",
+  "url": "https://youtu.be/INzJN4MUCj8",
+  "publicar_local": "2026-12-21T02:43:00+01:00",
+  "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

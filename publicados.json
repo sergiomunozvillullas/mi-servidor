@@ -4928,7 +4928,8 @@
   "subido": "2026-12-21T00:28:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
  },
  {
   "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
@@ -4963,7 +4964,8 @@
   "subido": "2026-12-21T00:28:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
  },
  {
   "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
@@ -4986,7 +4988,8 @@
   "subido": "2026-12-21T00:28:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
  },
  {
   "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
@@ -4997,7 +5000,8 @@
   "subido": "2026-12-21T00:28:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
  },
  {
   "ruta": "shorts/1221-01-ebola-amenaza-megaciudad-congo",
@@ -5008,7 +5012,8 @@
   "subido": "2026-12-21T00:28:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
  },
  {
   "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
@@ -5019,7 +5024,8 @@
   "subido": "2026-12-21T00:28:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
  },
  {
   "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza",
@@ -5028,6 +5034,40 @@
   "url": "https://youtu.be/INzJN4MUCj8",
   "publicar_local": "2026-12-21T02:43:00+01:00",
   "subido": "2026-12-21T00:28:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-21T04:39:38+00:00"
+ },
+ {
+  "ruta": "largos/1221-05-largo-ataques-crimea-tension-ormuz-bloqueo-eeuu",
+  "franja": "fijo",
+  "youtube": "VJLFBnSfrqY",
+  "url": "https://youtu.be/VJLFBnSfrqY",
+  "publicar_local": "2026-12-21T06:04:00+01:00",
+  "subido": "2026-12-21T04:39:38+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1221-05-largo-ucrania-ataca-puente-crimea",
+  "franja": "fijo",
+  "youtube": "OJeUtjUZK58",
+  "url": "https://youtu.be/OJeUtjUZK58",
+  "publicar_local": "2026-12-21T06:24:00+01:00",
+  "subido": "2026-12-21T04:39:38+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1221-05-ataque-puente-crimea",
+  "franja": "fijo",
+  "youtube": "6sKh3WBoSW8",
+  "url": "https://youtu.be/6sKh3WBoSW8",
+  "publicar_local": "2026-12-21T05:54:00+01:00",
+  "subido": "2026-12-21T04:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

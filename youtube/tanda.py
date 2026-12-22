@@ -6,7 +6,7 @@
     python youtube/tanda.py encolar slug1:franja slug2:franja …   # a la cola de YouTube + avisa a la web
 
 Cada slug es una carpeta de youtube/palitos/ con guion_real.json (realista), guion3d.json (motor 3D) o
-storyboard_short|largo|serie.json (Sticklore / serie). La hora límite (07:30 Madrid) se respeta sola en «grabar».
+storyboard_short|largo|serie.json (Sticklore / serie). La hora límite (07:30 Madrid) es aproximada: si se llega tarde, se graba igualmente.
 """
 import json
 import subprocess
@@ -101,8 +101,7 @@ def hoja(slug):
 
 
 def grabar_uno(slug):
-    if datetime.now(ZONA).strftime("%H:%M") >= LIMITE and datetime.now(ZONA).hour < 9:
-        return slug, "⛔ no empezado (hora límite)", None
+    # La hora límite es aproximada (dueño, 22/12): si se llega tarde, se graba igualmente.
     tipo, cmd = tipo_de(slug)
     if not cmd:
         return slug, "✗ sin guion", None

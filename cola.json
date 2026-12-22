@@ -2605,48 +2605,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1221-13-largo-el-mundo-en-4-horas-21-diciembre-2026",
-   "fecha": "2026-12-21",
-   "hora": "14:05",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1221-13-largo-ebola-congo-megaciudad-violencia",
-   "fecha": "2026-12-21",
-   "hora": "14:25",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-13-ebola-congo-megaciudad",
-   "fecha": "2026-12-21",
-   "hora": "13:55",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-13-contexto-ebola-congo",
-   "fecha": "2026-12-21",
-   "hora": "14:15",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-13-sabotaje-ruso-polonia",
-   "fecha": "2026-12-21",
-   "hora": "14:35",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-13-bajas-rusas-ucrania",
-   "fecha": "2026-12-21",
-   "hora": "14:55",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-13-dimision-google-ia",
-   "fecha": "2026-12-21",
-   "hora": "15:15",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1221-17-largo-el-mundo-en-4-horas-21-dic",
    "fecha": "2026-12-21",
    "hora": "18:14",
@@ -2728,6 +2686,48 @@
    "ruta": "shorts/1221-21-polonia-detiene-sabotaje-ruso",
    "fecha": "2026-12-21",
    "hora": "23:13",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026",
+   "fecha": "2026-12-22",
+   "hora": "01:58",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard",
+   "fecha": "2026-12-22",
+   "hora": "02:18",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-01-onu-secretaria-general-interina",
+   "fecha": "2026-12-22",
+   "hora": "01:48",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-01-que-significa-crisis-onu",
+   "fecha": "2026-12-22",
+   "hora": "02:08",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-01-sheinbaum-cuba-intervencion",
+   "fecha": "2026-12-22",
+   "hora": "02:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-01-colombia-reforma-fiscal",
+   "fecha": "2026-12-22",
+   "hora": "02:48",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-01-ia-clona-videojuegos",
+   "fecha": "2026-12-22",
+   "hora": "03:08",
    "ahora": true
   }
  ]

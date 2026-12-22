@@ -894,5 +894,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "01:33",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El peligro de Kaliningrado 🗺️» (60 vistas/h).",
+  "funciona": [
+   "«El peligro de Kaliningrado 🗺️»: 60 vistas/h",
+   "«La borrasca Diane golpea con fuerza España 🌊»: 31 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué tu pichiciego parece cortado por la mitad? 🩷» (4.4 M)",
+   "«¿Hasta dónde llegarías para que Santa entre en tu casa sin c» (2.7 M)"
+  ],
+  "mejorar": [
+   "«El ébola acecha una megaciudad 🚨» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

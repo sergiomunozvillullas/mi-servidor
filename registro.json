@@ -2,20 +2,6 @@
  {
   "t": "2026-12-17T12:30:16+00:00",
   "tipo": "alerta",
-  "texto": "«Por qué importa el Estrecho de Hormuz 🌍» está despegando: +32 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-05-impacto-economico-hormuz",
-  "url": "https://youtu.be/LrydEO8qFiA"
- },
- {
-  "t": "2026-12-17T12:30:16+00:00",
-  "tipo": "alerta",
-  "texto": "«Corte francesa rechaza recurso de Le Pen ⚖️» está despegando: +110 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-05-le-pen-batalla-judicial",
-  "url": "https://youtu.be/6piYKFAxxxE"
- },
- {
-  "t": "2026-12-17T12:30:16+00:00",
-  "tipo": "alerta",
   "texto": "«EE.UU. prohíbe coches chinos hasta 2042 🚗» está despegando: +102 vistas en la última hora (×4 su media)",
   "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
   "url": "https://youtu.be/8ae_F8bnwkI"
@@ -3372,5 +3358,130 @@
   "texto": "«Por qué la explosión en Serbia preocupa a Europa 🌍» está despegando: +28 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
   "url": "https://youtu.be/qyHrY8JplNM"
+ },
+ {
+  "t": "2026-12-22T20:43:58+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Al menos 23 muertos por avalancha en Per, Claves de la tragedia en Perú 🌍, EEUU realiza ejercicios militares cerca , Irán promete venganza tras ataque en Ira, Polonia frustra complot de espionaje rus)"
+ },
+ {
+  "t": "2026-12-22T20:44:02+00:00",
+  "tipo": "programado",
+  "texto": "«Lotería, tensión geopolítica y crisis en la ONU 🌍» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/vLDLwNd_bkw"
+ },
+ {
+  "t": "2026-12-22T20:44:05+00:00",
+  "tipo": "programado",
+  "texto": "«Irán ataca base de EE.UU. en Kuwait: escalada crítica 🚨» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/goiuya-gfbg"
+ },
+ {
+  "t": "2026-12-22T20:44:08+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. bloquea chips a China 💻 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "shorts/1222-13-eeuu-restringe-chips-china",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/oa03oVoMkAo"
+ },
+ {
+  "t": "2026-12-22T20:44:11+00:00",
+  "tipo": "programado",
+  "texto": "«Irán ataca base de EE. UU. ⚠️ #Shorts» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "shorts/1222-13-ataque-iran-kuwait",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/M4DJ9inh4-s"
+ },
+ {
+  "t": "2026-12-22T20:44:15+00:00",
+  "tipo": "programado",
+  "texto": "«El trasfondo del ataque 🌍 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "shorts/1222-13-contexto-ataque-iran",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/D5v7eGQvgJ0"
+ },
+ {
+  "t": "2026-12-22T20:44:17+00:00",
+  "tipo": "programado",
+  "texto": "«Nueva líder en la ONU 🇺🇳 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "shorts/1222-13-catherine-pollard-onu",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/MrFzfdMs6hU"
+ },
+ {
+  "t": "2026-12-22T20:44:20+00:00",
+  "tipo": "programado",
+  "texto": "«Emergencia en el espacio 🚀 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "cuando": "2026-12-22T21:55:58.561161+01:00",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-22T20:44:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026"
+ },
+ {
+  "t": "2026-12-22T20:44:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global"
+ },
+ {
+  "t": "2026-12-22T20:44:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-13-eeuu-restringe-chips-china"
+ },
+ {
+  "t": "2026-12-22T20:44:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-13-ataque-iran-kuwait"
+ },
+ {
+  "t": "2026-12-22T20:44:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-13-contexto-ataque-iran"
+ },
+ {
+  "t": "2026-12-22T20:44:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-13-catherine-pollard-onu"
+ },
+ {
+  "t": "2026-12-22T20:44:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-13-averia-estacion-espacial"
+ },
+ {
+  "t": "2026-12-22T20:44:32+00:00",
+  "tipo": "alerta",
+  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +88 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
+  "url": "https://youtu.be/B1HV9_jehCU"
+ },
+ {
+  "t": "2026-12-22T20:44:32+00:00",
+  "tipo": "alerta",
+  "texto": "«PP y Vox acuerdan presidir Congreso y Senado 🏛️» está despegando: +151 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
+  "url": "https://youtu.be/lZFhdC7NJ00"
+ },
+ {
+  "t": "2026-12-22T20:44:32+00:00",
+  "tipo": "alerta",
+  "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍» está despegando: +24 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
+  "url": "https://youtu.be/YVSSL7bLzRo"
  }
 ]

@@ -317,5 +317,45 @@
   "estado": "private",
   "listas_ok": true,
   "borrado": "2026-12-22T00:23:26+00:00"
+ },
+ {
+  "ruta": "shorts/que-harias-despido-amigo-hipoteca-1220-parte-2",
+  "franja": "que_harias_2",
+  "youtube": "89J-0ia-D8E",
+  "url": "https://youtu.be/89J-0ia-D8E",
+  "publicar_local": "2026-12-24T12:30:00+01:00",
+  "subido": "2026-12-22T23:23:19+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-trabajo-en-grupo-1220-parte-2",
+  "franja": "que_harias_3",
+  "youtube": "UEursr-UxOM",
+  "url": "https://youtu.be/UEursr-UxOM",
+  "publicar_local": "2026-12-24T15:30:00+01:00",
+  "subido": "2026-12-22T23:23:19+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-error-del-companero-1219-parte-3",
+  "franja": "que_harias",
+  "youtube": "y3g4W_uup9Q",
+  "url": "https://youtu.be/y3g4W_uup9Q",
+  "publicar_local": "2026-12-24T19:30:00+01:00",
+  "subido": "2026-12-22T23:23:19+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-2",
+  "franja": "que_harias_4",
+  "youtube": "E_7uqvipSkA",
+  "url": "https://youtu.be/E_7uqvipSkA",
+  "publicar_local": "2026-12-24T21:30:00+01:00",
+  "subido": "2026-12-22T23:23:19+00:00",
+  "estado": "private",
+  "listas_ok": true
  }
 ]

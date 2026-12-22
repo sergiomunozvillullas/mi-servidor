@@ -885,5 +885,61 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-3",
   "url": "https://youtu.be/2LOI2hNg_Q8"
+ },
+ {
+  "t": "2026-12-22T23:23:22+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Te enteras de que van a despedir a tu amigo · Parte 2/3 🤔 #Shorts» subido y programado para el 24/12/2026 a las 12:30",
+  "ruta": "shorts/que-harias-despido-amigo-hipoteca-1220-parte-2",
+  "cuando": "2026-12-24T12:30:00+01:00",
+  "url": "https://youtu.be/89J-0ia-D8E"
+ },
+ {
+  "t": "2026-12-22T23:23:24+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? ¿Aceptas poner su nombre en el trabajo? · Parte 2/3 🤔 #Shorts» subido y programado para el 24/12/2026 a las 15:30",
+  "ruta": "shorts/que-harias-trabajo-en-grupo-1220-parte-2",
+  "cuando": "2026-12-24T15:30:00+01:00",
+  "url": "https://youtu.be/UEursr-UxOM"
+ },
+ {
+  "t": "2026-12-22T23:23:26+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? ¿Tapas el grave fallo de tu compañero? · Parte 3/3 🤔 #Shorts» subido y programado para el 24/12/2026 a las 19:30",
+  "ruta": "shorts/que-harias-error-del-companero-1219-parte-3",
+  "cuando": "2026-12-24T19:30:00+01:00",
+  "url": "https://youtu.be/y3g4W_uup9Q"
+ },
+ {
+  "t": "2026-12-22T23:23:27+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Tu vecino te pide tu Wi-Fi · Parte 2/3 🤔 #Shorts» subido y programado para el 24/12/2026 a las 21:30",
+  "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-2",
+  "cuando": "2026-12-24T21:30:00+01:00",
+  "url": "https://youtu.be/E_7uqvipSkA"
+ },
+ {
+  "t": "2026-12-22T23:23:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-despido-amigo-hipoteca-1220-parte-2"
+ },
+ {
+  "t": "2026-12-22T23:23:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-trabajo-en-grupo-1220-parte-2"
+ },
+ {
+  "t": "2026-12-22T23:23:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-error-del-companero-1219-parte-3"
+ },
+ {
+  "t": "2026-12-22T23:23:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-2"
  }
 ]

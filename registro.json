@@ -850,5 +850,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-vecino-wifi-lento-1220-parte-1» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-1"
+ },
+ {
+  "t": "2026-12-22T09:23:25+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Un gato entra en casa · Parte 2/3 🤔» está despegando: +148 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/que-harias-el-gato-vecino-1215-parte-2",
+  "url": "https://youtu.be/T0o-lwmi4Hw"
  }
 ]

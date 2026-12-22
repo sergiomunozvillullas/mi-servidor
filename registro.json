@@ -1,188 +1,5 @@
 [
  {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«Turquía vuelve a comprar cazas ✈️» está despegando: +74 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1215-21-turquia-cazas-f35",
-  "url": "https://youtu.be/2w4tVzgC1eE"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«Brasil, Canadá y México se unen 🤝» está despegando: +160 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1216-05-alianza-comercial-america",
-  "url": "https://youtu.be/nxvYcty9Yf4"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«La UE negocia las cuotas de pesca 🐟» está despegando: +40 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1216-05-recortes-pesca-ue",
-  "url": "https://youtu.be/2bWEhWPxaIk"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«La ONU acusa a Rusia de crímenes de lesa humanidad 🇺🇦» está despegando: +38 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1216-13-onu-rusia-adoctrinamiento-ninos-ucrania",
-  "url": "https://youtu.be/VZHk4j6O_pM"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El G20 omite por primera vez la guerra de Ucrania 🌐» está despegando: +47 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
-  "url": "https://youtu.be/DZqivDo7LAg"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«Wall Street borra todas sus ganancias del año 📉» está despegando: +41 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
-  "url": "https://youtu.be/pClp3EU0h64"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "alerta",
-  "texto": "«Nuevas guías médicas alertan del alcohol y el cannabis 🩺» está despegando: +80 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
-  "url": "https://youtu.be/L60u7V5dzd0"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1216-17-largo-macron-ucrania-supremo-trump-pesca» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1216-17-largo-macron-ucrania-supremo-trump-pesca"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1216-17-largo-macron-zelenski-defensa-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1216-17-largo-macron-zelenski-defensa-ucrania"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1216-17-macron-defiende-ucrania-ante-trump» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1216-17-macron-defiende-ucrania-ante-trump"
- },
- {
-  "t": "2026-12-16T20:46:50+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1216-17-contexto-defensa-europea» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1216-17-contexto-defensa-europea"
- },
- {
-  "t": "2026-12-17T04:39:06+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Ataque a buques en el Estrecho de Hormuz, Por qué importa el Estrecho de Hormuz 🌍, Corte francesa rechaza recurso de Le Pen, EE.UU. prohíbe coches chinos hasta 2042 , Demandan a gigantes de la IA en EE.UU. 🤖)"
- },
- {
-  "t": "2026-12-17T04:39:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1216-17-ataque-onu-siria",
-  "url": "https://youtu.be/tKDwwcIGKB8"
- },
- {
-  "t": "2026-12-17T04:39:12+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1216-17-test-sangre-cancer",
-  "url": "https://youtu.be/6khIsTfph_s"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Nueva alianza en el G20 🌎» está despegando: +130 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1215-21-g20-alianza-anti-trump",
-  "url": "https://youtu.be/uHWI2kvcQRA"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Turquía vuelve a comprar cazas ✈️» está despegando: +320 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1215-21-turquia-cazas-f35",
-  "url": "https://youtu.be/2w4tVzgC1eE"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Brasil, Canadá y México se unen 🤝» está despegando: +68 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1216-05-alianza-comercial-america",
-  "url": "https://youtu.be/nxvYcty9Yf4"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "alerta",
-  "texto": "«El G20 omite por primera vez la guerra de Ucrania 🌐» está despegando: +91 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1216-13-g20-omite-ucrania-declaracion-doral",
-  "url": "https://youtu.be/DZqivDo7LAg"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Wall Street borra todas sus ganancias del año 📉» está despegando: +55 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1216-14-wall-street-borra-ganancias-2026",
-  "url": "https://youtu.be/pClp3EU0h64"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Nuevas guías médicas alertan del alcohol y el cannabis 🩺» está despegando: +96 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1216-14-nuevas-guias-alcohol-cannabis-corazon",
-  "url": "https://youtu.be/L60u7V5dzd0"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1216-17-ataque-onu-siria» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1216-17-ataque-onu-siria"
- },
- {
-  "t": "2026-12-17T04:39:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1216-17-test-sangre-cancer» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1216-17-test-sangre-cancer"
- },
- {
-  "t": "2026-12-17T08:36:05+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Trump veta los archivos de Epstein 🚨, El alcance del veto de Trump ⚖️, Argentina entra en recesión 📉, Ataque a la TV pública en Alemania 📺)"
- },
- {
-  "t": "2026-12-17T08:36:08+00:00",
-  "tipo": "programado",
-  "texto": "«Noticias clave de las últimas horas 🌍» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "largos/1217-05-largo-mundo-en-4-horas-17-diciembre-2026",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/WQJPSoDoVYg"
- },
- {
-  "t": "2026-12-17T08:36:11+00:00",
-  "tipo": "programado",
-  "texto": "«Crisis en Hormuz: Irán amplía sus ataques 🚢» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "largos/1217-05-largo-iran-amplia-ataques-estrecho-hormuz",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/dUz-AKe0C5I"
- },
- {
-  "t": "2026-12-17T08:36:14+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque a buques en el Estrecho de Hormuz 🚢 #Shorts» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/EooZMkmKJz4"
- },
- {
   "t": "2026-12-17T08:36:17+00:00",
   "tipo": "programado",
   "texto": "«Por qué importa el Estrecho de Hormuz 🌍 #Shorts» subido y programado para el 17/12/2026 a las 09:48",
@@ -3543,5 +3360,81 @@
   "tipo": "borrado",
   "texto": "MP4 de «1221-21-plan-contingencia-groenlandia-eeuu» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu"
+ },
+ {
+  "t": "2026-12-22T08:35:22+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Ataque iraní a base de EE. UU. en Kuwait, El trasfondo del ataque en Kuwait 🌍, EE. UU. endurece el veto a China 💻, El Gobierno prorroga el escudo social 🇪🇸)"
+ },
+ {
+  "t": "2026-12-22T08:35:27+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis en la ONU y pactos políticos en España 🌍» subido y programado para el 22/12/2026 a las 09:47",
+  "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026",
+  "cuando": "2026-12-22T09:47:23.086853+01:00",
+  "url": "https://youtu.be/BeG7FtQ6IuY"
+ },
+ {
+  "t": "2026-12-22T08:35:29+00:00",
+  "tipo": "programado",
+  "texto": "«ONU: ¿Quién es Catherine Pollard? 🌍» subido y programado para el 22/12/2026 a las 09:47",
+  "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard",
+  "cuando": "2026-12-22T09:47:23.086853+01:00",
+  "url": "https://youtu.be/A_FX-IRodPA"
+ },
+ {
+  "t": "2026-12-22T08:35:32+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍 #Shorts» subido y programado para el 22/12/2026 a las 09:47",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
+  "cuando": "2026-12-22T09:47:23.086853+01:00",
+  "url": "https://youtu.be/YVSSL7bLzRo"
+ },
+ {
+  "t": "2026-12-22T08:35:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026"
+ },
+ {
+  "t": "2026-12-22T08:35:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard"
+ },
+ {
+  "t": "2026-12-22T08:35:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina"
+ },
+ {
+  "t": "2026-12-22T08:35:39+00:00",
+  "tipo": "alerta",
+  "texto": "«Asesinan a un experto nuclear en Irán con coche bomba 💥» está despegando: +160 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
+  "url": "https://youtu.be/LtxdgC--IFs"
+ },
+ {
+  "t": "2026-12-22T08:35:39+00:00",
+  "tipo": "alerta",
+  "texto": "«Tragedia invernal en Gaza: bebés mueren por hipotermia ❄️» está despegando: +51 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza",
+  "url": "https://youtu.be/INzJN4MUCj8"
+ },
+ {
+  "t": "2026-12-22T08:35:39+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligro de Kaliningrado 🗺️» está despegando: +191 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1221-09-por-que-importa-kaliningrado",
+  "url": "https://youtu.be/JDVsf67M0O8"
+ },
+ {
+  "t": "2026-12-22T08:35:39+00:00",
+  "tipo": "alerta",
+  "texto": "«La IA amenaza la seguridad del dinero bancario 🤖» está despegando: +24 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial",
+  "url": "https://youtu.be/p1ZutoUzkm8"
  }
 ]

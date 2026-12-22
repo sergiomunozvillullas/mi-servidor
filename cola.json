@@ -2665,30 +2665,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1221-21-por-que-importa-tensa-relacion-groenlandia",
-   "fecha": "2026-12-21",
-   "hora": "22:13",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-21-openai-resuelve-enigma-matematico",
-   "fecha": "2026-12-21",
-   "hora": "22:33",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-21-bce-alerta-ciberataques-banca",
-   "fecha": "2026-12-21",
-   "hora": "22:53",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1221-21-polonia-detiene-sabotaje-ruso",
-   "fecha": "2026-12-21",
-   "hora": "23:13",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026",
    "fecha": "2026-12-22",
    "hora": "01:58",
@@ -2764,6 +2740,42 @@
    "ruta": "shorts/1222-05-polonia-sabotaje-ruso",
    "fecha": "2026-12-22",
    "hora": "06:41",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-09-largo-el-mundo-en-4-horas-22-diciembre-2026",
+   "fecha": "2026-12-22",
+   "hora": "10:00",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-09-largo-ataque-iran-kuwait-escalada",
+   "fecha": "2026-12-22",
+   "hora": "10:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-09-ataque-iran-base-eeuu-kuwait",
+   "fecha": "2026-12-22",
+   "hora": "09:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-09-contexto-ataque-iran-kuwait",
+   "fecha": "2026-12-22",
+   "hora": "10:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-09-guerra-chips-china-eeuu",
+   "fecha": "2026-12-22",
+   "hora": "10:30",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-09-prorroga-escudo-social-espana",
+   "fecha": "2026-12-22",
+   "hora": "10:50",
    "ahora": true
   }
  ]

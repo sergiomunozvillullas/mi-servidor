@@ -1,79 +1,5 @@
 [
  {
-  "t": "2026-12-17T08:36:17+00:00",
-  "tipo": "programado",
-  "texto": "«Por qué importa el Estrecho de Hormuz 🌍 #Shorts» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "shorts/1217-05-impacto-economico-hormuz",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/LrydEO8qFiA"
- },
- {
-  "t": "2026-12-17T08:36:19+00:00",
-  "tipo": "programado",
-  "texto": "«Corte francesa rechaza recurso de Le Pen ⚖️ #Shorts» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "shorts/1217-05-le-pen-batalla-judicial",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/6piYKFAxxxE"
- },
- {
-  "t": "2026-12-17T08:36:23+00:00",
-  "tipo": "programado",
-  "texto": "«EE.UU. prohíbe coches chinos hasta 2042 🚗 #Shorts» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/8ae_F8bnwkI"
- },
- {
-  "t": "2026-12-17T08:36:25+00:00",
-  "tipo": "programado",
-  "texto": "«Demandan a gigantes de la IA en EE.UU. 🤖 #Shorts» subido y programado para el 17/12/2026 a las 09:48",
-  "ruta": "shorts/1217-05-estados-demandan-empresas-ia",
-  "cuando": "2026-12-17T09:48:05.201697+01:00",
-  "url": "https://youtu.be/h_Ak45z9n1A"
- },
- {
-  "t": "2026-12-17T08:36:29+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-05-largo-mundo-en-4-horas-17-diciembre-2026"
- },
- {
-  "t": "2026-12-17T08:36:29+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-05-largo-iran-amplia-ataques-estrecho-hormuz"
- },
- {
-  "t": "2026-12-17T08:36:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz"
- },
- {
-  "t": "2026-12-17T08:36:32+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-05-impacto-economico-hormuz"
- },
- {
-  "t": "2026-12-17T08:36:33+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-05-le-pen-batalla-judicial"
- },
- {
-  "t": "2026-12-17T08:36:34+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos"
- },
- {
-  "t": "2026-12-17T08:36:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-05-estados-demandan-empresas-ia"
- },
- {
   "t": "2026-12-17T08:36:35+00:00",
   "tipo": "alerta",
   "texto": "«Colombia rompe relaciones con Cuba y Nicaragua 🇨🇴» está despegando: +112 vistas en la última hora (×5 su media)",
@@ -3436,5 +3362,78 @@
   "texto": "«La IA amenaza la seguridad del dinero bancario 🤖» está despegando: +24 vistas en la última hora (×6 su media)",
   "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial",
   "url": "https://youtu.be/p1ZutoUzkm8"
+ },
+ {
+  "t": "2026-12-22T12:56:31+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE. UU. bloquea chips a China 💻, Irán ataca base de EE. UU. ⚠️, El trasfondo del ataque 🌍, Nueva líder en la ONU 🇺🇳, Emergencia en el espacio 🚀)"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026",
+  "url": "https://youtu.be/BeG7FtQ6IuY"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard",
+  "url": "https://youtu.be/A_FX-IRodPA"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
+  "url": "https://youtu.be/YVSSL7bLzRo"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "alerta",
+  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +117 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
+  "url": "https://youtu.be/B1HV9_jehCU"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "alerta",
+  "texto": "«PP y Vox acuerdan presidir Congreso y Senado 🏛️» está despegando: +82 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
+  "url": "https://youtu.be/lZFhdC7NJ00"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "alerta",
+  "texto": "«Groenlandia temió un secuestro de EE.UU. ❄️» está despegando: +43 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu",
+  "url": "https://youtu.be/hMggSMTTkOA"
+ },
+ {
+  "t": "2026-12-22T12:56:39+00:00",
+  "tipo": "alerta",
+  "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍» está despegando: +22 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
+  "url": "https://youtu.be/YVSSL7bLzRo"
+ },
+ {
+  "t": "2026-12-22T12:56:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-01-largo-el-mundo-en-4-horas-22-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026"
+ },
+ {
+  "t": "2026-12-22T12:56:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-01-largo-crisis-onu-catherine-pollard» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard"
+ },
+ {
+  "t": "2026-12-22T12:56:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-01-onu-secretaria-general-interina» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina"
  }
 ]

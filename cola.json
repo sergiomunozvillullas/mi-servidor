@@ -2683,45 +2683,9 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1222-01-que-significa-crisis-onu",
-   "fecha": "2026-12-22",
-   "hora": "02:08",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1222-01-sheinbaum-cuba-intervencion",
-   "fecha": "2026-12-22",
-   "hora": "02:28",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1222-01-colombia-reforma-fiscal",
-   "fecha": "2026-12-22",
-   "hora": "02:48",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1222-01-ia-clona-videojuegos",
-   "fecha": "2026-12-22",
-   "hora": "03:08",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1222-05-largo-el-mundo-en-4-horas-22-diciembre-2026",
-   "fecha": "2026-12-22",
-   "hora": "05:51",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1222-05-largo-israel-tension-politica-protestas",
    "fecha": "2026-12-22",
    "hora": "06:11",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1222-05-israel-protestas-violentas",
-   "fecha": "2026-12-22",
-   "hora": "05:41",
    "ahora": true
   },
   {
@@ -2776,6 +2740,48 @@
    "ruta": "shorts/1222-09-prorroga-escudo-social-espana",
    "fecha": "2026-12-22",
    "hora": "10:50",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026",
+   "fecha": "2026-12-22",
+   "hora": "14:21",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global",
+   "fecha": "2026-12-22",
+   "hora": "14:41",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-13-eeuu-restringe-chips-china",
+   "fecha": "2026-12-22",
+   "hora": "14:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-13-ataque-iran-kuwait",
+   "fecha": "2026-12-22",
+   "hora": "14:31",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-13-contexto-ataque-iran",
+   "fecha": "2026-12-22",
+   "hora": "14:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-13-catherine-pollard-onu",
+   "fecha": "2026-12-22",
+   "hora": "15:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-13-averia-estacion-espacial",
+   "fecha": "2026-12-22",
+   "hora": "15:31",
    "ahora": true
   }
  ]

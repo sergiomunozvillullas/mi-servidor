@@ -5288,7 +5288,8 @@
   "subido": "2026-12-22T08:35:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T12:56:31+00:00"
  },
  {
   "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard",
@@ -5299,7 +5300,8 @@
   "subido": "2026-12-22T08:35:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T12:56:31+00:00"
  },
  {
   "ruta": "shorts/1222-01-onu-secretaria-general-interina",
@@ -5310,6 +5312,7 @@
   "subido": "2026-12-22T08:35:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T12:56:31+00:00"
  }
 ]

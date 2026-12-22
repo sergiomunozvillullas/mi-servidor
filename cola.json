@@ -2729,6 +2729,42 @@
    "fecha": "2026-12-22",
    "hora": "03:08",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1222-05-largo-el-mundo-en-4-horas-22-diciembre-2026",
+   "fecha": "2026-12-22",
+   "hora": "05:51",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1222-05-largo-israel-tension-politica-protestas",
+   "fecha": "2026-12-22",
+   "hora": "06:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-05-israel-protestas-violentas",
+   "fecha": "2026-12-22",
+   "hora": "05:41",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-05-brote-mers-china",
+   "fecha": "2026-12-22",
+   "hora": "06:01",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-05-eeuu-chips-exportacion",
+   "fecha": "2026-12-22",
+   "hora": "06:21",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1222-05-polonia-sabotaje-ruso",
+   "fecha": "2026-12-22",
+   "hora": "06:41",
+   "ahora": true
   }
  ]
 }

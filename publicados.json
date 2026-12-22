@@ -5168,7 +5168,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "largos/1221-17-largo-sabotaje-explosiones-serbia",
@@ -5179,7 +5180,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
@@ -5190,7 +5192,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
@@ -5201,7 +5204,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
@@ -5212,7 +5216,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial",
@@ -5223,7 +5228,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
@@ -5234,7 +5240,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "largos/1221-21-largo-groenlandia-plan-eeuu-noticias-mundo",
@@ -5245,7 +5252,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "largos/1221-21-largo-groenlandia-plan-contingencia-eeuu-crisis-glob",
@@ -5256,7 +5264,8 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  },
  {
   "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu",
@@ -5267,6 +5276,7 @@
   "subido": "2026-12-22T00:33:55+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T04:26:02+00:00"
  }
 ]

@@ -820,5 +820,35 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-1"
+ },
+ {
+  "t": "2026-12-22T00:23:36+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-22T00:23:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-despido-amigo-hipoteca-1220-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-despido-amigo-hipoteca-1220-parte-1"
+ },
+ {
+  "t": "2026-12-22T00:23:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-trabajo-en-grupo-1220-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-trabajo-en-grupo-1220-parte-1"
+ },
+ {
+  "t": "2026-12-22T00:23:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-error-del-companero-1219-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-error-del-companero-1219-parte-2"
+ },
+ {
+  "t": "2026-12-22T00:23:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-vecino-wifi-lento-1220-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-1"
  }
 ]

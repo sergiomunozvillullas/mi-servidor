@@ -19,11 +19,15 @@ UA = {"User-Agent": "Mozilla/5.0"}
 
 
 def get(url, metodo="GET"):
+    """Usa curl (urllib recibe 429 de Mixkit)."""
+    if metodo == "GET":
+        r = subprocess.run(["curl", "-sSL", "-m", "25", "-A", "Mozilla/5.0", url], capture_output=True)
+        return r.stdout.decode("utf-8", "ignore") if r.returncode == 0 else ""
+    r = subprocess.run(["curl", "-sSI", "-m", "20", "-A", "Mozilla/5.0", "-o", "/dev/null", "-w", "%{http_code}", url], capture_output=True)
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA, method=metodo), timeout=20) as r:
-            return r.read().decode("utf-8", "ignore") if metodo == "GET" else r.status
-    except Exception:
-        return "" if metodo == "GET" else 0
+        return int(r.stdout.decode()[-3:])
+    except ValueError:
+        return 0
 
 
 def buscar(q, maximo=12):

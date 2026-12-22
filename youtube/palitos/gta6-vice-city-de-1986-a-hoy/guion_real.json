@@ -1,0 +1,75 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Vice City",
+ "escenas": [
+  {
+   "texto": "Vice City no es nueva: *nació en dos mil dos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Fue la ciudad de Grand Theft Auto: Vice City, ambientada en mil novecientos ochenta y seis.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44544/44544-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Su inspiración era *Miami*: palmeras, neones, coches deportivos y mucha música de los ochenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44555/44555-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Más de veinte años después, Rockstar ha vuelto a esa ciudad en GTA seis.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Esta vez, dentro del estado ficticio de *Leonida*, inspirado en Florida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   },
+   "destello": true
+  },
+  {
+   "texto": "La ciudad ha cambiado: móviles, redes sociales, otra época. Pero el espíritu *sigue siendo Miami*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "¿Tú de qué Vice City te acuerdas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6222/6222-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  }
+ ],
+ "tono": "neon"
+}

@@ -692,6 +692,26 @@
    "ruta": "largos/cn-vuelo-103-pan-am-lockerbie",
    "fecha": "2026-12-22",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-historia-airbus-a350",
+   "fecha": "2026-12-22",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-historia-airbus-a220",
+   "fecha": "2026-12-22",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-embraer-e-jets",
+   "fecha": "2026-12-22",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-32-qantas",
+   "fecha": "2026-12-22",
+   "hora": "20:30"
   }
  ]
 }

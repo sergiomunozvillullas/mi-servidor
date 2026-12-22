@@ -1412,7 +1412,8 @@
   "subido": "2026-12-22T08:05:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T14:38:16+00:00"
  },
  {
   "ruta": "shorts/cn-airbus-a330-historia",
@@ -1423,7 +1424,8 @@
   "subido": "2026-12-22T08:05:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T14:38:16+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-409-ethiopian-airlines",
@@ -1434,7 +1436,8 @@
   "subido": "2026-12-22T08:05:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-22T14:38:16+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-103-pan-am-lockerbie",
@@ -1443,6 +1446,51 @@
   "url": "https://youtu.be/Czq3MDjRDtI",
   "publicar_local": "2026-12-22T14:00:00+01:00",
   "subido": "2026-12-22T08:05:02+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-22T14:38:16+00:00"
+ },
+ {
+  "ruta": "shorts/cn-historia-airbus-a350",
+  "franja": "fijo",
+  "youtube": "w3-pCWcJd3k",
+  "url": "https://youtu.be/w3-pCWcJd3k",
+  "publicar_local": "2026-12-22T19:30:00+01:00",
+  "subido": "2026-12-22T14:38:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-historia-airbus-a220",
+  "franja": "fijo",
+  "youtube": "P7FSbwaFdyo",
+  "url": "https://youtu.be/P7FSbwaFdyo",
+  "publicar_local": "2026-12-22T21:00:00+01:00",
+  "subido": "2026-12-22T14:38:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-embraer-e-jets",
+  "franja": "fijo",
+  "youtube": "RUh8VYQ9RnM",
+  "url": "https://youtu.be/RUh8VYQ9RnM",
+  "publicar_local": "2026-12-22T22:30:00+01:00",
+  "subido": "2026-12-22T14:38:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-32-qantas",
+  "franja": "fijo",
+  "youtube": "9Xp8I9_E1EU",
+  "url": "https://youtu.be/9Xp8I9_E1EU",
+  "publicar_local": "2026-12-22T20:30:00+01:00",
+  "subido": "2026-12-22T14:38:16+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

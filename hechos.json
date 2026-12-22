@@ -964,5 +964,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-103-pan-am-lockerbie",
   "titulo": "La tragedia del Vuelo 103 de Pan Am ✈️"
+ },
+ {
+  "t": "2026-12-22T14:23+00:00",
+  "tema": "Airbus A350",
+  "formato": "vertical",
+  "slug": "cn-historia-airbus-a350",
+  "titulo": "El avión que Airbus tuvo que rediseñar por completo ✈️"
+ },
+ {
+  "t": "2026-12-22T14:27+00:00",
+  "tema": "Airbus A220",
+  "formato": "vertical",
+  "slug": "cn-historia-airbus-a220",
+  "titulo": "El avión que casi destruye a Bombardier ✈️"
+ },
+ {
+  "t": "2026-12-22T14:30+00:00",
+  "tema": "Embraer E-Jets",
+  "formato": "vertical",
+  "slug": "cn-embraer-e-jets",
+  "titulo": "✈️ El avión que cambió la aviación"
+ },
+ {
+  "t": "2026-12-22T14:38+00:00",
+  "tema": "Vuelo 32 de Qantas",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-32-qantas",
+  "titulo": "El milagro del A380: Vuelo 32 de Qantas ✈️"
  }
 ]

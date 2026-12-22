@@ -1,121 +1,5 @@
 [
  {
-  "t": "2026-12-04T14:33:20+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-el-fin-del-concorde",
-  "url": "https://youtu.be/TobC2SZJSCQ"
- },
- {
-  "t": "2026-12-04T14:33:20+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-9525-germanwings» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-9525-germanwings"
- },
- {
-  "t": "2026-12-04T14:33:20+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-airbus-a380-el-gigante-de-los-cielos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos"
- },
- {
-  "t": "2026-12-04T14:33:20+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-370-malaysia-airlines-desaparicion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion"
- },
- {
-  "t": "2026-12-04T14:33:20+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-5022-spanair-accidente» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/cn-vuelo-5022-spanair-accidente"
- },
- {
-  "t": "2026-12-05T07:56:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
-  "url": "https://youtu.be/VWyRHVm8PgI"
- },
- {
-  "t": "2026-12-05T07:56:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-1549-us-airways",
-  "url": "https://youtu.be/n-Ypk5bQbUU"
- },
- {
-  "t": "2026-12-05T07:56:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-9525-germanwings",
-  "url": "https://youtu.be/KpYSFweBZUg"
- },
- {
-  "t": "2026-12-05T07:56:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-airbus-a380-el-gigante-de-los-cielos",
-  "url": "https://youtu.be/y4z5tPboEG8"
- },
- {
-  "t": "2026-12-05T07:56:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
-  "url": "https://youtu.be/XoRP4Iu1qgA"
- },
- {
-  "t": "2026-12-05T07:56:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/cn-vuelo-5022-spanair-accidente",
-  "url": "https://youtu.be/0IUkTbiQXuQ"
- },
- {
-  "t": "2026-12-05T07:56:23+00:00",
-  "tipo": "alerta",
-  "texto": "«El secreto del SR-71 Blackbird ✈️» está despegando: +1518 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/cn-el-mito-del-sr-71",
-  "url": "https://youtu.be/dK8pLDKon0Q"
- },
- {
-  "t": "2026-12-05T07:56:23+00:00",
-  "tipo": "alerta",
-  "texto": "«El ocaso del Concorde: gloria y tragedia ✈️» está despegando: +910 vistas en la última hora (×17 su media)",
-  "ruta": "shorts/cn-el-fin-del-concorde",
-  "url": "https://youtu.be/TobC2SZJSCQ"
- },
- {
-  "t": "2026-12-05T07:56:23+00:00",
-  "tipo": "alerta",
-  "texto": "«El amerizaje perfecto del vuelo 1549 ✈️» está despegando: +886 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/cn-vuelo-1549-us-airways",
-  "url": "https://youtu.be/n-Ypk5bQbUU"
- },
- {
-  "t": "2026-12-05T07:56:23+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-05T14:52:28+00:00",
-  "tipo": "programado",
-  "texto": "«¡El planeo sin motores más largo de la historia! ✈️ #Shorts» subido y programado para el 05/12/2026 a las 17:30",
-  "ruta": "shorts/cn-vuelo-236-air-transat",
-  "cuando": "2026-12-05T17:30:00+01:00",
-  "url": "https://youtu.be/Qg-4iIXaILk"
- },
- {
-  "t": "2026-12-05T14:52:31+00:00",
-  "tipo": "programado",
-  "texto": "«El avión que perdió el techo en pleno vuelo ✈️ #Shorts» subido y programado para el 05/12/2026 a las 19:30",
-  "ruta": "shorts/cn-aloha-airlines-243-descompresion",
-  "cuando": "2026-12-05T19:30:00+01:00",
-  "url": "https://youtu.be/ve47GpAxrHU"
- },
- {
   "t": "2026-12-05T14:52:33+00:00",
   "tipo": "programado",
   "texto": "«El caza supersónico diseñado sin cañón 🚀 #Shorts» subido y programado para el 05/12/2026 a las 21:00",
@@ -4093,5 +3977,121 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-derribo-vuelo-007-korean-air» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-derribo-vuelo-007-korean-air"
+ },
+ {
+  "t": "2026-12-22T14:38:20+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que Airbus tuvo que rediseñar por completo ✈️ #Shorts» subido y programado para el 22/12/2026 a las 19:30",
+  "ruta": "shorts/cn-historia-airbus-a350",
+  "cuando": "2026-12-22T19:30:00+01:00",
+  "url": "https://youtu.be/w3-pCWcJd3k"
+ },
+ {
+  "t": "2026-12-22T14:38:25+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que casi destruye a Bombardier ✈️ #Shorts» subido y programado para el 22/12/2026 a las 21:00",
+  "ruta": "shorts/cn-historia-airbus-a220",
+  "cuando": "2026-12-22T21:00:00+01:00",
+  "url": "https://youtu.be/P7FSbwaFdyo"
+ },
+ {
+  "t": "2026-12-22T14:38:27+00:00",
+  "tipo": "programado",
+  "texto": "«✈️ El avión que cambió la aviación #Shorts» subido y programado para el 22/12/2026 a las 22:30",
+  "ruta": "shorts/cn-embraer-e-jets",
+  "cuando": "2026-12-22T22:30:00+01:00",
+  "url": "https://youtu.be/RUh8VYQ9RnM"
+ },
+ {
+  "t": "2026-12-22T14:38:32+00:00",
+  "tipo": "programado",
+  "texto": "«El milagro del A380: Vuelo 32 de Qantas ✈️» subido y programado para el 22/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-32-qantas",
+  "cuando": "2026-12-22T20:30:00+01:00",
+  "url": "https://youtu.be/9Xp8I9_E1EU"
+ },
+ {
+  "t": "2026-12-22T14:38:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-901-air-new-zealand",
+  "url": "https://youtu.be/Zd2EFZIuCvs"
+ },
+ {
+  "t": "2026-12-22T14:38:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-airbus-a330-historia",
+  "url": "https://youtu.be/SY5LF16KebU"
+ },
+ {
+  "t": "2026-12-22T14:38:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-103-pan-am-lockerbie",
+  "url": "https://youtu.be/Czq3MDjRDtI"
+ },
+ {
+  "t": "2026-12-22T14:38:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-historia-airbus-a350"
+ },
+ {
+  "t": "2026-12-22T14:38:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-historia-airbus-a220"
+ },
+ {
+  "t": "2026-12-22T14:38:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-embraer-e-jets"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "alerta",
+  "texto": "«La mayor tragedia aérea en la historia de Egipto ✈️» está despegando: +81 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-9268-metrojet",
+  "url": "https://youtu.be/4qH8fbE5xYY"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "alerta",
+  "texto": "«La trampa de hielo en el Monte Erebus ❄️» está despegando: +77 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-desastre-monte-erebus",
+  "url": "https://youtu.be/acQ0eOngdWY"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico vuelo turístico a la Antártida» está despegando: +38 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-901-air-new-zealand",
+  "url": "https://youtu.be/Zd2EFZIuCvs"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-901-air-new-zealand» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-901-air-new-zealand"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-airbus-a330-historia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-airbus-a330-historia"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-409-ethiopian-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-409-ethiopian-airlines"
+ },
+ {
+  "t": "2026-12-22T14:38:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-103-pan-am-lockerbie» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-103-pan-am-lockerbie"
  }
 ]

@@ -936,5 +936,33 @@
   "formato": "horizontal",
   "slug": "cn-derribo-vuelo-007-korean-air",
   "titulo": "El trágico derribo del vuelo 007 de Korean Air 💥"
+ },
+ {
+  "t": "2026-12-22T07:42+00:00",
+  "tema": "Vuelo 901 de Air New Zealand",
+  "formato": "vertical",
+  "slug": "cn-vuelo-901-air-new-zealand",
+  "titulo": "El trágico vuelo turístico a la Antártida"
+ },
+ {
+  "t": "2026-12-22T07:51+00:00",
+  "tema": "Airbus A330",
+  "formato": "vertical",
+  "slug": "cn-airbus-a330-historia",
+  "titulo": "El bimotor que desafió a los cuatrimotores ✈️"
+ },
+ {
+  "t": "2026-12-22T07:54+00:00",
+  "tema": "Vuelo 409 de Ethiopian Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-409-ethiopian-airlines",
+  "titulo": "El misterio del vuelo 409 ✈️"
+ },
+ {
+  "t": "2026-12-22T08:05+00:00",
+  "tema": "Vuelo 103 de Pan Am",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-103-pan-am-lockerbie",
+  "titulo": "La tragedia del Vuelo 103 de Pan Am ✈️"
  }
 ]

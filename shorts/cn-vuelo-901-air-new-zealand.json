@@ -1,5 +1,5 @@
 {
- "titulo": "El vuelo sin retorno a la Antártida 🏔️",
+ "titulo": "El trágico vuelo turístico a la Antártida",
  "tema": "cn vuelo 901 air new zealand",
  "slug": "cn-vuelo-901-air-new-zealand",
  "formato": "short",
@@ -8,19 +8,22 @@
  "estilo": "cine",
  "hashtags": [
   "#aviacion",
-  "#historia",
   "#cajanegra",
+  "#historia",
   "#antartida"
  ],
- "miniatura": "TRAGEDIA en el *Erebus*",
+ "miniatura": "Vuelo *901*",
  "prueba": "",
  "carpeta": "accidentes",
- "duracion": 48.5,
+ "duracion": 65.0,
  "gancho": "",
- "descripcion": "El 28 de noviembre de 1979, el vuelo 901 de Air New Zealand desapareció mientras sobrevolaba la Antártida. Un error en las coordenadas de navegación cambió el destino de 257 personas. Este es el desastre aéreo más mortífero en la historia de Nueva Zelanda. Imágenes de archivo (Mixkit): no son imágenes reales de los hechos.",
+ "descripcion": "Descubre la historia del Vuelo 901 de Air New Zealand y el desastre del Monte Erebus en 1979. Un viaje panorámico que terminó en tragedia debido a un cambio de coordenadas no comunicado a la tripulación. Conoce los detalles de este trágico accidente aéreo. Imágenes de archivo (Mixkit): no son imágenes reales de los hechos.",
  "fuentes": [
   "Wikipedia – Vuelo 901 de Air New Zealand https://es.wikipedia.org/wiki/Vuelo_901_de_Air_New_Zealand"
  ],
- "creado": "2026-12-21T14:30:59",
- "ambiente": "misterio"
+ "creado": "2026-12-22T07:42:01",
+ "ambiente": "misterio",
+ "youtube": "Zd2EFZIuCvs",
+ "youtube_url": "https://youtu.be/Zd2EFZIuCvs",
+ "publicar": "2026-12-22T12:30:00+01:00"
 }

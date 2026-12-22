@@ -433,5 +433,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "09:05",
+  "auto": true,
+  "resumen": "Lo que mejor va: «La trampa de hielo en el Monte Erebus ❄️» (27 vistas/h).",
+  "funciona": [
+   "«La trampa de hielo en el Monte Erebus ❄️»: 27 vistas/h",
+   "«La mayor tragedia aérea en la historia de Egipto»: 23 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué tu pichiciego parece cortado por la mitad? 🩷» (4.5 M)",
+   "«¿Hasta dónde llegarías para que Santa entre en tu casa sin c» (2.7 M)"
+  ],
+  "mejorar": [
+   "«El fatídico despegue del Vuelo 587 en Queens ✈️» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «La historia secreta del Boeing 787 ✈️» (38.0 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

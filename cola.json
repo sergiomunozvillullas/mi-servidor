@@ -672,6 +672,26 @@
    "ruta": "largos/cn-derribo-vuelo-007-korean-air",
    "fecha": "2026-12-20",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-901-air-new-zealand",
+   "fecha": "2026-12-22",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-airbus-a330-historia",
+   "fecha": "2026-12-22",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-409-ethiopian-airlines",
+   "fecha": "2026-12-22",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-103-pan-am-lockerbie",
+   "fecha": "2026-12-22",
+   "hora": "14:00"
   }
  ]
 }

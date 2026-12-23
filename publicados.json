@@ -5324,7 +5324,8 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  },
  {
   "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global",
@@ -5335,7 +5336,8 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  },
  {
   "ruta": "shorts/1222-13-eeuu-restringe-chips-china",
@@ -5346,7 +5348,8 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  },
  {
   "ruta": "shorts/1222-13-ataque-iran-kuwait",
@@ -5357,7 +5360,8 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  },
  {
   "ruta": "shorts/1222-13-contexto-ataque-iran",
@@ -5368,7 +5372,8 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  },
  {
   "ruta": "shorts/1222-13-catherine-pollard-onu",
@@ -5379,7 +5384,8 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  },
  {
   "ruta": "shorts/1222-13-averia-estacion-espacial",
@@ -5390,6 +5396,7 @@
   "subido": "2026-12-22T20:43:58+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T00:29:50+00:00"
  }
 ]

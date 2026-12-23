@@ -1,131 +1,5 @@
 [
  {
-  "t": "2026-12-17T12:30:16+00:00",
-  "tipo": "alerta",
-  "texto": "«EE.UU. prohíbe coches chinos hasta 2042 🚗» está despegando: +102 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
-  "url": "https://youtu.be/8ae_F8bnwkI"
- },
- {
-  "t": "2026-12-17T12:30:16+00:00",
-  "tipo": "alerta",
-  "texto": "«Demandan a gigantes de la IA en EE.UU. 🤖» está despegando: +24 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-05-estados-demandan-empresas-ia",
-  "url": "https://youtu.be/h_Ak45z9n1A"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-largo-mundo-en-4-horas-17-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-05-largo-mundo-en-4-horas-17-diciembre-2026"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-largo-iran-amplia-ataques-estrecho-hormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-05-largo-iran-amplia-ataques-estrecho-hormuz"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-tension-extrema-estrecho-hormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-impacto-economico-hormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-05-impacto-economico-hormuz"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-le-pen-batalla-judicial» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-05-le-pen-batalla-judicial"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-senado-eeuu-prohibe-coches-chinos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos"
- },
- {
-  "t": "2026-12-17T12:30:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-05-estados-demandan-empresas-ia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-05-estados-demandan-empresas-ia"
- },
- {
-  "t": "2026-12-17T16:45:09+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Multa histórica a TikTok por adicción 📱, El futuro de las redes sociales ⚖️, Reino Unido: adiós a los Lores 🇬🇧, El BCE sube los tipos al 2,75% 🏦)"
- },
- {
-  "t": "2026-12-17T16:45:13+00:00",
-  "tipo": "programado",
-  "texto": "«Trump veta a Epstein y Barcelona despide a Maragall 📰» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "largos/1217-09-largo-mundo-en-4-horas-17-diciembre-2026",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/4CqDmns_sNU"
- },
- {
-  "t": "2026-12-17T16:45:17+00:00",
-  "tipo": "programado",
-  "texto": "«Trump veta la ley de los archivos de Epstein en el último minuto 📄» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "largos/1217-09-largo-trump-veta-archivos-epstein-congreso",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/gdgzqDjSxcY"
- },
- {
-  "t": "2026-12-17T16:45:20+00:00",
-  "tipo": "programado",
-  "texto": "«Trump veta los archivos de Epstein 🚨 #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-09-trump-veta-archivos-epstein",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/F_Ufg_lwgXw"
- },
- {
-  "t": "2026-12-17T16:45:22+00:00",
-  "tipo": "programado",
-  "texto": "«El alcance del veto de Trump ⚖️ #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-09-contexto-archivos-epstein",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/jEVwLFeG-Yw"
- },
- {
-  "t": "2026-12-17T16:45:24+00:00",
-  "tipo": "programado",
-  "texto": "«Argentina entra en recesión 📉 #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-09-argentina-recesion-tecnica",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/4Dgnra__Nx0"
- },
- {
-  "t": "2026-12-17T16:45:26+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque a la TV pública en Alemania 📺 #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-09-ultraderecha-alemania-medios-publicos",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/6_uCdjCRCZ4"
- },
- {
-  "t": "2026-12-17T16:45:32+00:00",
-  "tipo": "programado",
-  "texto": "«Juicio a Duterte, veto de Trump a Epstein y multa récord a TikTok 🌍» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "largos/1217-13-largo-resumen-noticias-17-diciembre-2026",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/Yk-hYGpmbyc"
- },
- {
-  "t": "2026-12-17T16:45:35+00:00",
-  "tipo": "programado",
-  "texto": "«Filipinas destituye a la vicepresidenta Sara Duterte ⚖️ #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-13-filipinas-destituye-e-inhabilita-a-sara-duterte",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/7gLgQHERoPU"
- },
- {
   "t": "2026-12-17T16:45:38+00:00",
   "tipo": "programado",
   "texto": "«Bruselas multa a TikTok con casi 2.000 millones de euros 📱 #Shorts» subido y programado para el 17/12/2026 a las 17:57",
@@ -3483,5 +3357,129 @@
   "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍» está despegando: +24 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1222-01-onu-secretaria-general-interina",
   "url": "https://youtu.be/YVSSL7bLzRo"
+ },
+ {
+  "t": "2026-12-23T00:29:50+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Hito histórico: SpaceX recupera todo su , Trump se reúne con el nuevo primer minis, Alerta en Serbia por explosión mortal en, Álvarez de Toledo presidirá el Congreso )"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026",
+  "url": "https://youtu.be/vLDLwNd_bkw"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global",
+  "url": "https://youtu.be/goiuya-gfbg"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-13-eeuu-restringe-chips-china",
+  "url": "https://youtu.be/oa03oVoMkAo"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-13-ataque-iran-kuwait",
+  "url": "https://youtu.be/M4DJ9inh4-s"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-13-contexto-ataque-iran",
+  "url": "https://youtu.be/D5v7eGQvgJ0"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-13-catherine-pollard-onu",
+  "url": "https://youtu.be/MrFzfdMs6hU"
+ },
+ {
+  "t": "2026-12-23T00:29:55+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-23T00:30:02+00:00",
+  "tipo": "alerta",
+  "texto": "«El Gobierno indultará este lunes al ex fiscal general ⚖️» está despegando: +27 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
+  "url": "https://youtu.be/_EnMpNeA2Fw"
+ },
+ {
+  "t": "2026-12-23T00:30:02+00:00",
+  "tipo": "alerta",
+  "texto": "«Por qué la explosión en Serbia preocupa a Europa 🌍» está despegando: +25 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
+  "url": "https://youtu.be/qyHrY8JplNM"
+ },
+ {
+  "t": "2026-12-23T00:30:02+00:00",
+  "tipo": "alerta",
+  "texto": "«Emergencia en el espacio 🚀» está despegando: +52 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-23T00:30:02+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-largo-el-mundo-en-4-horas-22-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026"
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-largo-ataque-iran-kuwait-tension-global» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global"
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-eeuu-restringe-chips-china» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-13-eeuu-restringe-chips-china"
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-ataque-iran-kuwait» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-13-ataque-iran-kuwait"
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-contexto-ataque-iran» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-13-contexto-ataque-iran"
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-catherine-pollard-onu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-13-catherine-pollard-onu"
+ },
+ {
+  "t": "2026-12-23T00:30:03+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-13-averia-estacion-espacial» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-13-averia-estacion-espacial"
  }
 ]

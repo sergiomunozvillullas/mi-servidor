@@ -51,5 +51,23 @@
   "titulo": "¿Vas a la boda sin tu pareja?",
   "base": "boda-sin-pareja-1222",
   "franja": "que_harias"
+ },
+ {
+  "t": "2026-12-23T05:45+00:00",
+  "titulo": "Tu vecino ensaya música a diario",
+  "base": "vecino-ruidoso-1223",
+  "franja": "que_harias_2"
+ },
+ {
+  "t": "2026-12-23T06:02+00:00",
+  "titulo": "El viaje compartido",
+  "base": "coche-compartido-1223",
+  "franja": "que_harias_3"
+ },
+ {
+  "t": "2026-12-23T06:20+00:00",
+  "titulo": "¿Devolverías la ropa usada?",
+  "base": "devolver-ropa-usada-1223",
+  "franja": "que_harias_4"
  }
 ]

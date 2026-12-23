@@ -971,5 +971,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-vecino-wifi-lento-1220-parte-2» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-2"
+ },
+ {
+  "t": "2026-12-23T06:20:33+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? Regalo caro de grupo · Parte 2/3 🤔» está despegando: +84 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/que-harias-el-regalo-comun-1217-parte-2",
+  "url": "https://youtu.be/yUnShSVLKik"
  }
 ]

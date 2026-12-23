@@ -1,152 +1,5 @@
 [
  {
-  "t": "2026-12-05T14:52:33+00:00",
-  "tipo": "programado",
-  "texto": "«El caza supersónico diseñado sin cañón 🚀 #Shorts» subido y programado para el 05/12/2026 a las 21:00",
-  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
-  "cuando": "2026-12-05T21:00:00+01:00",
-  "url": "https://youtu.be/dA1woXbkyZo"
- },
- {
-  "t": "2026-12-05T14:52:36+00:00",
-  "tipo": "programado",
-  "texto": "«¿Qué pasa si se apagan los 4 motores? 🌋 #Shorts» subido y programado para el 05/12/2026 a las 22:30",
-  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
-  "cuando": "2026-12-05T22:30:00+01:00",
-  "url": "https://youtu.be/hiSB2N8j4Ew"
- },
- {
-  "t": "2026-12-05T14:52:39+00:00",
-  "tipo": "programado",
-  "texto": "«La tragedia del vuelo 9525 de Germanwings ✈️» subido y programado para el 05/12/2026 a las 20:30",
-  "ruta": "largos/cn-vuelo-9525-germanwings",
-  "cuando": "2026-12-05T20:30:00+01:00",
-  "url": "https://youtu.be/wGVdzztLhIQ"
- },
- {
-  "t": "2026-12-05T14:52:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-236-air-transat"
- },
- {
-  "t": "2026-12-05T14:52:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-aloha-airlines-243-descompresion"
- },
- {
-  "t": "2026-12-05T14:52:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon"
- },
- {
-  "t": "2026-12-05T14:52:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica"
- },
- {
-  "t": "2026-12-06T07:43:44+00:00",
-  "tipo": "programado",
-  "texto": "«El aterrizaje imposible del DC-10 ✈️ #Shorts» subido y programado para el 06/12/2026 a las 12:30",
-  "ruta": "shorts/cn-vuelo-232-united-airlines",
-  "cuando": "2026-12-06T12:30:00+01:00",
-  "url": "https://youtu.be/yQWF8ZfFE30"
- },
- {
-  "t": "2026-12-06T07:43:46+00:00",
-  "tipo": "programado",
-  "texto": "«El bombardero nuclear que nunca lanzó una atómica ✈️ #Shorts» subido y programado para el 06/12/2026 a las 15:00",
-  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno",
-  "cuando": "2026-12-06T15:00:00+01:00",
-  "url": "https://youtu.be/kx7N--oesEg"
- },
- {
-  "t": "2026-12-06T07:43:49+00:00",
-  "tipo": "programado",
-  "texto": "«El vuelo que nadie pudo detener ✈️ #Shorts» subido y programado para el 06/12/2026 a las 17:30",
-  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines",
-  "cuando": "2026-12-06T17:30:00+01:00",
-  "url": "https://youtu.be/FzdHB5p5K4s"
- },
- {
-  "t": "2026-12-06T07:43:51+00:00",
-  "tipo": "programado",
-  "texto": "«El vuelo que desapareció sin dejar rastro: MH370 ✈️» subido y programado para el 06/12/2026 a las 14:00",
-  "ruta": "largos/cn-vuelo-370-malaysia-airlines-mh370",
-  "cuando": "2026-12-06T14:00:00+01:00",
-  "url": "https://youtu.be/U-BuWi3IXjI"
- },
- {
-  "t": "2026-12-06T07:43:52+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-236-air-transat",
-  "url": "https://youtu.be/Qg-4iIXaILk"
- },
- {
-  "t": "2026-12-06T07:43:52+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-aloha-airlines-243-descompresion",
-  "url": "https://youtu.be/ve47GpAxrHU"
- },
- {
-  "t": "2026-12-06T07:43:52+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
-  "url": "https://youtu.be/dA1woXbkyZo"
- },
- {
-  "t": "2026-12-06T07:43:52+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-9-british-airways-ceniza-volcanica",
-  "url": "https://youtu.be/hiSB2N8j4Ew"
- },
- {
-  "t": "2026-12-06T07:43:52+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/cn-vuelo-9525-germanwings",
-  "url": "https://youtu.be/wGVdzztLhIQ"
- },
- {
-  "t": "2026-12-06T07:43:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-232-united-airlines"
- },
- {
-  "t": "2026-12-06T07:43:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-b52-stratofortress-el-bombardero-eterno"
- },
- {
-  "t": "2026-12-06T07:43:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-302-ethiopian-airlines"
- },
- {
-  "t": "2026-12-06T07:44:02+00:00",
-  "tipo": "alerta",
-  "texto": "«El secreto del SR-71 Blackbird ✈️» está despegando: +403 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/cn-el-mito-del-sr-71",
-  "url": "https://youtu.be/dK8pLDKon0Q"
- },
- {
-  "t": "2026-12-06T07:44:02+00:00",
-  "tipo": "alerta",
-  "texto": "«El accidente más mortal de la historia ✈️» está despegando: +389 vistas en la última hora (×38 su media)",
-  "ruta": "shorts/cn-desastre-aereo-tenerife-1977",
-  "url": "https://youtu.be/VWyRHVm8PgI"
- },
- {
   "t": "2026-12-06T07:44:02+00:00",
   "tipo": "alerta",
   "texto": "«El ocaso del Concorde: gloria y tragedia ✈️» está despegando: +412 vistas en la última hora (×13 su media)",
@@ -4093,5 +3946,147 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-103-pan-am-lockerbie» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-103-pan-am-lockerbie"
+ },
+ {
+  "t": "2026-12-23T07:40:59+00:00",
+  "tipo": "programado",
+  "texto": "«El avión que cambió la aviación regional ✈️ #Shorts» subido y programado para el 23/12/2026 a las 12:30",
+  "ruta": "shorts/cn-historia-del-bombardier-crj",
+  "cuando": "2026-12-23T12:30:00+01:00",
+  "url": "https://youtu.be/LMI-3cV4jJg"
+ },
+ {
+  "t": "2026-12-23T07:41:01+00:00",
+  "tipo": "programado",
+  "texto": "«ATR 72: El gigante regional ✈️ #Shorts» subido y programado para el 23/12/2026 a las 15:00",
+  "ruta": "shorts/cn-atr-72-historia-aviacion",
+  "cuando": "2026-12-23T15:00:00+01:00",
+  "url": "https://youtu.be/tjdn3Z9X5y0"
+ },
+ {
+  "t": "2026-12-23T07:41:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-409-ethiopian-airlines",
+  "url": "https://youtu.be/o-xPDAhhsJc"
+ },
+ {
+  "t": "2026-12-23T07:41:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-historia-airbus-a350",
+  "url": "https://youtu.be/w3-pCWcJd3k"
+ },
+ {
+  "t": "2026-12-23T07:41:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-historia-airbus-a220",
+  "url": "https://youtu.be/P7FSbwaFdyo"
+ },
+ {
+  "t": "2026-12-23T07:41:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-embraer-e-jets",
+  "url": "https://youtu.be/RUh8VYQ9RnM"
+ },
+ {
+  "t": "2026-12-23T07:41:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-32-qantas",
+  "url": "https://youtu.be/9Xp8I9_E1EU"
+ },
+ {
+  "t": "2026-12-23T07:41:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-historia-del-bombardier-crj"
+ },
+ {
+  "t": "2026-12-23T07:41:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-atr-72-historia-aviacion"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El peor accidente de Iberia: Tragedia en el monte Oiz 💥» está despegando: +46 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/cn-vuelo-610-iberia-monte-oiz",
+  "url": "https://youtu.be/MUTPVnVPDmo"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico vuelo turístico a la Antártida» está despegando: +238 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/cn-vuelo-901-air-new-zealand",
+  "url": "https://youtu.be/Zd2EFZIuCvs"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El bimotor que desafió a los cuatrimotores ✈️» está despegando: +171 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/cn-airbus-a330-historia",
+  "url": "https://youtu.be/SY5LF16KebU"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del vuelo 409 ✈️» está despegando: +429 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-409-ethiopian-airlines",
+  "url": "https://youtu.be/o-xPDAhhsJc"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que Airbus tuvo que rediseñar por completo ✈️» está despegando: +303 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-historia-airbus-a350",
+  "url": "https://youtu.be/w3-pCWcJd3k"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que casi destruye a Bombardier ✈️» está despegando: +159 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-historia-airbus-a220",
+  "url": "https://youtu.be/P7FSbwaFdyo"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "alerta",
+  "texto": "«✈️ El avión que cambió la aviación» está despegando: +92 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-embraer-e-jets",
+  "url": "https://youtu.be/RUh8VYQ9RnM"
+ },
+ {
+  "t": "2026-12-23T07:41:10+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-23T07:41:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-historia-airbus-a350» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-historia-airbus-a350"
+ },
+ {
+  "t": "2026-12-23T07:41:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-historia-airbus-a220» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-historia-airbus-a220"
+ },
+ {
+  "t": "2026-12-23T07:41:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-embraer-e-jets» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-embraer-e-jets"
+ },
+ {
+  "t": "2026-12-23T07:41:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-32-qantas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-32-qantas"
  }
 ]

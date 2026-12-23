@@ -1460,7 +1460,8 @@
   "subido": "2026-12-22T14:38:16+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T07:40:56+00:00"
  },
  {
   "ruta": "shorts/cn-historia-airbus-a220",
@@ -1471,7 +1472,8 @@
   "subido": "2026-12-22T14:38:16+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T07:40:56+00:00"
  },
  {
   "ruta": "shorts/cn-embraer-e-jets",
@@ -1482,7 +1484,8 @@
   "subido": "2026-12-22T14:38:16+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T07:40:56+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-32-qantas",
@@ -1491,6 +1494,29 @@
   "url": "https://youtu.be/9Xp8I9_E1EU",
   "publicar_local": "2026-12-22T20:30:00+01:00",
   "subido": "2026-12-22T14:38:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-23T07:40:56+00:00"
+ },
+ {
+  "ruta": "shorts/cn-historia-del-bombardier-crj",
+  "franja": "fijo",
+  "youtube": "LMI-3cV4jJg",
+  "url": "https://youtu.be/LMI-3cV4jJg",
+  "publicar_local": "2026-12-23T12:30:00+01:00",
+  "subido": "2026-12-23T07:40:56+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-atr-72-historia-aviacion",
+  "franja": "fijo",
+  "youtube": "tjdn3Z9X5y0",
+  "url": "https://youtu.be/tjdn3Z9X5y0",
+  "publicar_local": "2026-12-23T15:00:00+01:00",
+  "subido": "2026-12-23T07:40:56+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

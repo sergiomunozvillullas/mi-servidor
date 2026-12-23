@@ -712,6 +712,26 @@
    "ruta": "largos/cn-vuelo-32-qantas",
    "fecha": "2026-12-22",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-historia-del-bombardier-crj",
+   "fecha": "2026-12-23",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-atr-72-historia-aviacion",
+   "fecha": "2026-12-23",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-douglas-dc-3-leyenda",
+   "fecha": "2026-12-23",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-72-qantas-incidente",
+   "fecha": "2026-12-23",
+   "hora": "14:00"
   }
  ]
 }

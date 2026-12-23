@@ -992,5 +992,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-32-qantas",
   "titulo": "El milagro del A380: Vuelo 32 de Qantas ✈️"
+ },
+ {
+  "t": "2026-12-23T07:27+00:00",
+  "tema": "Bombardier CRJ",
+  "formato": "vertical",
+  "slug": "cn-historia-del-bombardier-crj",
+  "titulo": "El avión que cambió la aviación regional ✈️"
+ },
+ {
+  "t": "2026-12-23T07:30+00:00",
+  "tema": "ATR 72",
+  "formato": "vertical",
+  "slug": "cn-atr-72-historia-aviacion",
+  "titulo": "ATR 72: El gigante regional ✈️"
+ },
+ {
+  "t": "2026-12-23T07:33+00:00",
+  "tema": "Douglas DC-3",
+  "formato": "vertical",
+  "slug": "cn-douglas-dc-3-leyenda",
+  "titulo": "El avión que cambió el mundo ✈️"
+ },
+ {
+  "t": "2026-12-23T07:40+00:00",
+  "tema": "Vuelo 72 de Qantas",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-72-qantas-incidente",
+  "titulo": "El día que el piloto automático se volvió loco: Vuelo 72 de Qantas ✈️"
  }
 ]

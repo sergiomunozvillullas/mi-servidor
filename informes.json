@@ -460,5 +460,31 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "08:40",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El misterio del vuelo 409 ✈️» (28 vistas/h).",
+  "funciona": [
+   "«El misterio del vuelo 409 ✈️»: 28 vistas/h",
+   "«El avión que Airbus tuvo que rediseñar por compl»: 23 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué tu pichiciego parece cortado por la mitad? 🩷» (5.1 M)",
+   "«¿Cuántos PAÍSES caben en la LUNA? 🌕» (2.9 M)"
+  ],
+  "mejorar": [
+   "«El milagro del A380: Vuelo 32 de Qantas ✈️» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El gigante bimotor que revolucionó la aviación ✈» (37.7 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

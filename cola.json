@@ -2785,18 +2785,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1223-01-mortal-explosion-fabrica-armas-serbia",
-   "fecha": "2026-12-23",
-   "hora": "02:24",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1223-01-cayetana-alvarez-de-toledo-congreso",
-   "fecha": "2026-12-23",
-   "hora": "02:44",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026",
    "fecha": "2026-12-23",
    "hora": "05:53",
@@ -2860,6 +2848,48 @@
    "ruta": "shorts/1223-09-ataques-pakistan-afganistan-muertos",
    "fecha": "2026-12-23",
    "hora": "10:45",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1223-13-largo-noticias-23-diciembre-2026",
+   "fecha": "2026-12-23",
+   "hora": "14:05",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1223-13-largo-ataques-rusia-ucrania-navidad",
+   "fecha": "2026-12-23",
+   "hora": "14:25",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1223-13-ataques-ucrania-rusia-visperas-tregua-navidad",
+   "fecha": "2026-12-23",
+   "hora": "13:55",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1223-13-claves-escalada-ucrania-tregua-navidad",
+   "fecha": "2026-12-23",
+   "hora": "14:15",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1223-13-china-multa-empresas-japon-galio-chips",
+   "fecha": "2026-12-23",
+   "hora": "14:35",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1223-13-nasa-emergencia-estacion-espacial-refrigeracion",
+   "fecha": "2026-12-23",
+   "hora": "14:55",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1223-13-audiencia-nacional-absuelve-ignacio-gonzalez-caso-le",
+   "fecha": "2026-12-23",
+   "hora": "15:15",
    "ahora": true
   }
  ]

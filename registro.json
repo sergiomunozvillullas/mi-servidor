@@ -1,173 +1,5 @@
 [
  {
-  "t": "2026-12-18T00:24:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-17-largo-el-mundo-en-4-horas-17-dic-2026"
- },
- {
-  "t": "2026-12-18T00:24:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo"
- },
- {
-  "t": "2026-12-18T00:24:49+00:00",
-  "tipo": "alerta",
-  "texto": "«EE.UU. prohíbe coches chinos hasta 2042 🚗» está despegando: +127 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-05-senado-eeuu-prohibe-coches-chinos",
-  "url": "https://youtu.be/8ae_F8bnwkI"
- },
- {
-  "t": "2026-12-18T00:24:49+00:00",
-  "tipo": "alerta",
-  "texto": "«Bruselas multa a TikTok con casi 2.000 millones de euros 📱» está despegando: +21 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo",
-  "url": "https://youtu.be/I8cQVkHC3NY"
- },
- {
-  "t": "2026-12-18T00:24:49+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-18T04:35:23+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Acciona reabsorbe su filial verde tras p, Tensa audiencia en el Senado por el escá, Libre tras 30 años en el corredor de la , Alerta en California por un agresivo bro)"
- },
- {
-  "t": "2026-12-18T04:35:29+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1217-17-largo-el-mundo-en-4-horas-17-dic-2026",
-  "url": "https://youtu.be/dkaOZT0ceFo"
- },
- {
-  "t": "2026-12-18T04:35:29+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo",
-  "url": "https://youtu.be/uE9WJZ2fEnk"
- },
- {
-  "t": "2026-12-18T04:35:29+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-17-largo-el-mundo-en-4-horas-17-dic-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-17-largo-el-mundo-en-4-horas-17-dic-2026"
- },
- {
-  "t": "2026-12-18T04:35:29+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo"
- },
- {
-  "t": "2026-12-18T08:41:05+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Tragedia en una mina de la India 🇮🇳, El riesgo de la minería en India ⚠️, Ataque ucraniano en Lugansk 🇺🇦, Arranca la Operación Salida 🚗)"
- },
- {
-  "t": "2026-12-18T08:41:07+00:00",
-  "tipo": "programado",
-  "texto": "«El Congreso anula el veto de Trump 🚨» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/OgsHyTLKYFk"
- },
- {
-  "t": "2026-12-18T08:41:10+00:00",
-  "tipo": "programado",
-  "texto": "«La UDEF entra en la sede de Vox por el caso Buxadé ⚖️ #Shorts» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/VtYdgMwKliY"
- },
- {
-  "t": "2026-12-18T08:41:12+00:00",
-  "tipo": "programado",
-  "texto": "«Israel ordena evacuar puestos de colonos en Cisjordania 🇮🇱 #Shorts» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/ltCcDfoDGCk"
- },
- {
-  "t": "2026-12-18T08:41:15+00:00",
-  "tipo": "programado",
-  "texto": "«Anthropic avisa: la singularidad de la IA ya ha comenzado 🤖 #Shorts» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/7pXJYPmEdAk"
- },
- {
-  "t": "2026-12-18T08:41:17+00:00",
-  "tipo": "programado",
-  "texto": "«El Congreso anula el veto de Trump ⚖️» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/Wq1EMCe6LhQ"
- },
- {
-  "t": "2026-12-18T08:41:19+00:00",
-  "tipo": "programado",
-  "texto": "«Acciona reabsorbe su filial verde tras perder 2.400 millones 📉 #Shorts» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/0Y0A6y0qc2I"
- },
- {
-  "t": "2026-12-18T08:41:22+00:00",
-  "tipo": "programado",
-  "texto": "«Tensa audiencia en el Senado por el escándalo de los microchips ⚡ #Shorts» subido y programado para el 18/12/2026 a las 09:53",
-  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips",
-  "cuando": "2026-12-18T09:53:05.449962+01:00",
-  "url": "https://youtu.be/2XmTlhYF82g"
- },
- {
-  "t": "2026-12-18T08:41:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026"
- },
- {
-  "t": "2026-12-18T08:41:27+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade"
- },
- {
-  "t": "2026-12-18T08:41:28+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania"
- },
- {
-  "t": "2026-12-18T08:41:28+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027"
- },
- {
-  "t": "2026-12-18T08:41:29+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026"
- },
- {
-  "t": "2026-12-18T08:41:30+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables"
- },
- {
-  "t": "2026-12-18T08:41:30+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips"
- },
- {
   "t": "2026-12-18T12:30:31+00:00",
   "tipo": "cola",
   "ruta": null,
@@ -3530,5 +3362,53 @@
   "tipo": "borrado",
   "texto": "MP4 de «1223-01-trump-recibe-a-eisenkot-en-florida» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida"
+ },
+ {
+  "t": "2026-12-23T12:40:37+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Ataques mortales en Ucrania antes de la , Claves: ofensivas cruzadas al límite de , China golpea a Japón con el control de c, Emergencia en la Estación Espacial para , Absuelven a Ignacio González en el caso )"
+ },
+ {
+  "t": "2026-12-23T12:40:41+00:00",
+  "tipo": "programado",
+  "texto": "«Trump y Eisenkot sin plan contra Irán y Ucrania lanza misil FP-7 🌍» subido y programado para el 23/12/2026 a las 13:52",
+  "ruta": "largos/1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026",
+  "cuando": "2026-12-23T13:52:37.747429+01:00",
+  "url": "https://youtu.be/5S75iJ7LI-k"
+ },
+ {
+  "t": "2026-12-23T12:40:43+00:00",
+  "tipo": "programado",
+  "texto": "«Adiós a una leyenda: muere Clint Eastwood a los 96 años 🎬 #Shorts» subido y programado para el 23/12/2026 a las 13:52",
+  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine",
+  "cuando": "2026-12-23T13:52:37.747429+01:00",
+  "url": "https://youtu.be/VWYnM5fhS8I"
+ },
+ {
+  "t": "2026-12-23T12:40:45+00:00",
+  "tipo": "programado",
+  "texto": "«El legado imborrable de Clint Eastwood 🎥 #Shorts» subido y programado para el 23/12/2026 a las 13:52",
+  "ruta": "shorts/1223-05-legado-clint-eastwood-cine",
+  "cuando": "2026-12-23T13:52:37.747429+01:00",
+  "url": "https://youtu.be/w1nZFYU18hY"
+ },
+ {
+  "t": "2026-12-23T12:40:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026"
+ },
+ {
+  "t": "2026-12-23T12:40:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine"
+ },
+ {
+  "t": "2026-12-23T12:40:54+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1223-05-legado-clint-eastwood-cine"
  }
 ]

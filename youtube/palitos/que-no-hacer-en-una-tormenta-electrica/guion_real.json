@@ -1,0 +1,57 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "NUNCA ASÍ",
+ "escenas": [
+  {
+   "texto": "Si hay tormenta, *no hagas esto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No te refugies bajo un árbol solo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Evita duchas y aparatos conectados a la corriente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47947/47947-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo seguro es un edificio cerrado, o un coche con techo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Espera treinta minutos desde el último trueno. ¿Lo sabías? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47698/47698-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

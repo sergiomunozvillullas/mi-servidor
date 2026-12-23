@@ -1,0 +1,75 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "VICE CITY 1986 → HOY",
+ "escenas": [
+  {
+   "texto": "Vice City tiene casi *veinticinco años* de historia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nació en el juego de dos mil dos, y se ambientaba en *mil novecientos ochenta y seis*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Estaba inspirada en *Miami*: palmeras, neón y música de los ochenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Durante dos décadas, los fans pidieron *una sola cosa*: volver.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11814/11814-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y con GTA seis, Vice City regresa, pero *en la actualidad*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12023/12023-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Mismo mar, mismo neón… y una ciudad *muy distinta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12022/12022-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Qué Vice City prefieres: la de los ochenta o la de hoy? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12027/12027-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

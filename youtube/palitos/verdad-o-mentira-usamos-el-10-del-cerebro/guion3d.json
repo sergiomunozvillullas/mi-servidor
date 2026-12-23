@@ -1,0 +1,378 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "escenas": [
+  {
+   "texto": "¿Verdad o mentira? Solo usamos el diez por ciento del cerebro.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "¿VERDAD O",
+    "MENTIRA?"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "silla",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "color": "#ffd84a"
+    },
+    {
+     "tipo": "silla",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado_movil",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado",
+     "mirada": [
+      -1,
+      0
+     ]
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      0.25,
+      0.82,
+      0.35
+     ],
+     "color": "#4aa3ff"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "Mentira. Usamos todo el cerebro, aunque no todas las zonas a la vez.",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "MENTIRA",
+    "USAS TODO"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "silla",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "color": "#ffd84a"
+    },
+    {
+     "tipo": "silla",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado_movil",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado",
+     "mirada": [
+      -1,
+      0
+     ]
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      0.25,
+      0.82,
+      0.35
+     ],
+     "color": "#4aa3ff"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Incluso dormido, tu cerebro trabaja. ¿Te lo creías? Cuéntalo en los comentarios.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "TU CEREBRO",
+    "NUNCA PARA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "silla",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "color": "#ffd84a"
+    },
+    {
+     "tipo": "silla",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "color": "#4aa3ff"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      55,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado_movil",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.95,
+      0,
+      -0.15
+     ],
+     "rot": [
+      0,
+      -55,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado",
+     "mirada": [
+      -1,
+      0
+     ]
+    },
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      0.25,
+      0.82,
+      0.35
+     ],
+     "color": "#4aa3ff"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  }
+ ]
+}

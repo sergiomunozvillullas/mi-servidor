@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips",
-  "url": "https://youtu.be/2XmTlhYF82g"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "alerta",
-  "texto": "«La UDEF entra en la sede de Vox por el caso Buxadé ⚖️» está despegando: +164 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
-  "url": "https://youtu.be/VtYdgMwKliY"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensa audiencia en el Senado por el escándalo de los microchips ⚡» está despegando: +41 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips",
-  "url": "https://youtu.be/2XmTlhYF82g"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-01-largo-mundo-en-4-horas-18-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-01-policia-registra-sede-vox-caso-buxade» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-01-cofundador-anthropic-alerta-singularidad-ia-2027» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-05-acciona-reabsorbe-filial-renovables» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables"
- },
- {
-  "t": "2026-12-18T12:30:38+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-05-senado-eeuu-escandalo-chips» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-05-senado-eeuu-escandalo-chips"
- },
- {
-  "t": "2026-12-18T16:42:23+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Alemania busca ilegalizar a la ultradere, El futuro de la AfD en Alemania ⚖️, Tragedia frente a las costas de Lampedus, Ucrania y Moldavia, más cerca de la UE 🇪, Terremoto de magnitud 7.1 en Japón 🇯🇵)"
- },
- {
-  "t": "2026-12-18T20:30:14+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (EE. UU. planifica una posible operación , La CPI ordena detener a dos altos mandos, El frío extremo causa muertes de bebés e, El Gobierno remite 2.200 folios para el )"
- },
- {
   "t": "2026-12-18T20:30:19+00:00",
   "tipo": "programado",
   "texto": "«Alemania evalúa ilegalizar a AfD y nuevo ataque en Crimea 🔴» subido y programado para el 18/12/2026 a las 21:42",
@@ -3442,5 +3367,32 @@
   "tipo": "borrado",
   "texto": "MP4 de «1223-05-legado-clint-eastwood-cine» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1223-05-legado-clint-eastwood-cine"
+ },
+ {
+  "t": "2026-12-23T20:38:01+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Ataque masivo en Ucrania antes de la tre, El impacto de la guerra en Ucrania 🛡️, Francia adelanta sus elecciones 🇫🇷, Cambio político en Serbia 🇷🇸)"
+ },
+ {
+  "t": "2026-12-23T20:38:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Emergencia en el espacio 🚀» está despegando: +155 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-23T20:38:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán promete venganza tras ataque en Irak 🇮🇷» está despegando: +174 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1222-21-iran-venganza-irak",
+  "url": "https://youtu.be/24yamIwWrtE"
+ },
+ {
+  "t": "2026-12-23T20:38:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Hito histórico: SpaceX recupera todo su megacohete 🚀» está despegando: +27 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
+  "url": "https://youtu.be/8pwYUpvLXT0"
  }
 ]

@@ -1,127 +1,5 @@
 [
  {
-  "t": "2026-12-17T16:45:38+00:00",
-  "tipo": "programado",
-  "texto": "«Bruselas multa a TikTok con casi 2.000 millones de euros 📱 #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/I8cQVkHC3NY"
- },
- {
-  "t": "2026-12-17T16:45:40+00:00",
-  "tipo": "programado",
-  "texto": "«Bloqueo histórico en la ONU para elegir nuevo líder 🇺🇳 #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-13-la-onu-se-encamina-a-un-liderazgo-interino-inedito",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/Klrn7RK8fj4"
- },
- {
-  "t": "2026-12-17T16:45:43+00:00",
-  "tipo": "programado",
-  "texto": "«La fábrica serbia que estalló iba a enviar armas a Ucrania ⚠️ #Shorts» subido y programado para el 17/12/2026 a las 17:57",
-  "ruta": "shorts/1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u",
-  "cuando": "2026-12-17T17:57:10.097893+01:00",
-  "url": "https://youtu.be/QrFk0FsjRjg"
- },
- {
-  "t": "2026-12-17T16:45:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-09-largo-mundo-en-4-horas-17-diciembre-2026"
- },
- {
-  "t": "2026-12-17T16:45:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-09-largo-trump-veta-archivos-epstein-congreso"
- },
- {
-  "t": "2026-12-17T16:45:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-09-trump-veta-archivos-epstein"
- },
- {
-  "t": "2026-12-17T16:45:51+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-09-contexto-archivos-epstein"
- },
- {
-  "t": "2026-12-17T16:45:52+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-09-argentina-recesion-tecnica"
- },
- {
-  "t": "2026-12-17T16:45:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-09-ultraderecha-alemania-medios-publicos"
- },
- {
-  "t": "2026-12-17T16:45:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1217-13-largo-resumen-noticias-17-diciembre-2026"
- },
- {
-  "t": "2026-12-17T16:45:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-13-filipinas-destituye-e-inhabilita-a-sara-duterte"
- },
- {
-  "t": "2026-12-17T16:45:55+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo"
- },
- {
-  "t": "2026-12-17T16:45:56+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-13-la-onu-se-encamina-a-un-liderazgo-interino-inedito"
- },
- {
-  "t": "2026-12-17T16:45:57+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u"
- },
- {
-  "t": "2026-12-17T16:45:58+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-09-contexto-archivos-epstein» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-09-contexto-archivos-epstein"
- },
- {
-  "t": "2026-12-17T16:45:58+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-09-argentina-recesion-tecnica» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-09-argentina-recesion-tecnica"
- },
- {
-  "t": "2026-12-17T20:27:21+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (El Congreso anula el veto de Trump a los, Maduro defiende su inmunidad ante la jus, La UE aprueba su paquete 22 de sanciones, Ciberataque masivo a la web de la Agenci)"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1217-09-largo-mundo-en-4-horas-17-diciembre-2026",
-  "url": "https://youtu.be/4CqDmns_sNU"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1217-09-largo-trump-veta-archivos-epstein-congreso",
-  "url": "https://youtu.be/gdgzqDjSxcY"
- },
- {
   "t": "2026-12-17T20:27:26+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3481,5 +3359,198 @@
   "tipo": "borrado",
   "texto": "MP4 de «1222-13-averia-estacion-espacial» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1222-13-averia-estacion-espacial"
+ },
+ {
+  "t": "2026-12-23T04:28:02+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Adiós a una leyenda: muere Clint Eastwoo, El legado imborrable de Clint Eastwood 🎥, Tragedia en Perú: aludes dejan casi 50 m, Deportados por EE. UU. varados en África)"
+ },
+ {
+  "t": "2026-12-23T04:28:06+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Perú y Lotería 🎄» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/-NcAMMxMtTs"
+ },
+ {
+  "t": "2026-12-23T04:28:09+00:00",
+  "tipo": "programado",
+  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/ISCCZVyJ_NI"
+ },
+ {
+  "t": "2026-12-23T04:28:11+00:00",
+  "tipo": "programado",
+  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/tEMcuPG_tc0"
+ },
+ {
+  "t": "2026-12-23T04:28:13+00:00",
+  "tipo": "programado",
+  "texto": "«Claves de la tragedia en Perú 🌍 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1222-21-contexto-avalancha-peru",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/fBz2_rX8h1E"
+ },
+ {
+  "t": "2026-12-23T04:28:17+00:00",
+  "tipo": "programado",
+  "texto": "«EEUU realiza ejercicios militares cerca de Cuba 🇺🇸 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/-_jVC5vw6g4"
+ },
+ {
+  "t": "2026-12-23T04:28:19+00:00",
+  "tipo": "programado",
+  "texto": "«Irán promete venganza tras ataque en Irak 🇮🇷 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1222-21-iran-venganza-irak",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/24yamIwWrtE"
+ },
+ {
+  "t": "2026-12-23T04:28:21+00:00",
+  "tipo": "programado",
+  "texto": "«Polonia frustra complot de espionaje ruso 🇵🇱 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1222-21-polonia-frustra-sabotaje",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/72L49wbYK1k"
+ },
+ {
+  "t": "2026-12-23T04:28:24+00:00",
+  "tipo": "programado",
+  "texto": "«Irán promete venganza, misil ucraniano y resaca de Lotería 🌍» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/oSvTI8DOdsw"
+ },
+ {
+  "t": "2026-12-23T04:28:26+00:00",
+  "tipo": "programado",
+  "texto": "«Hito histórico: SpaceX recupera todo su megacohete 🚀 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/8pwYUpvLXT0"
+ },
+ {
+  "t": "2026-12-23T04:28:29+00:00",
+  "tipo": "programado",
+  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
+  "cuando": "2026-12-23T05:40:02.135884+01:00",
+  "url": "https://youtu.be/9LQXNcHcxNs"
+ },
+ {
+  "t": "2026-12-23T04:28:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026"
+ },
+ {
+  "t": "2026-12-23T04:28:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru"
+ },
+ {
+  "t": "2026-12-23T04:28:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru"
+ },
+ {
+  "t": "2026-12-23T04:28:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-21-contexto-avalancha-peru"
+ },
+ {
+  "t": "2026-12-23T04:28:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba"
+ },
+ {
+  "t": "2026-12-23T04:28:40+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-21-iran-venganza-irak"
+ },
+ {
+  "t": "2026-12-23T04:28:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1222-21-polonia-frustra-sabotaje"
+ },
+ {
+  "t": "2026-12-23T04:28:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026"
+ },
+ {
+  "t": "2026-12-23T04:28:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship"
+ },
+ {
+  "t": "2026-12-23T04:28:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida"
+ },
+ {
+  "t": "2026-12-23T04:28:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Detenido un presunto yihadista en Berlín 🚨» está despegando: +22 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
+  "url": "https://youtu.be/r-TGDaTgptY"
+ },
+ {
+  "t": "2026-12-23T04:28:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +106 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
+  "url": "https://youtu.be/B1HV9_jehCU"
+ },
+ {
+  "t": "2026-12-23T04:28:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Cadena perpetua para el 'Pelicot británico' ⚖️» está despegando: +20 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
+  "url": "https://youtu.be/lzICkVLXfkg"
+ },
+ {
+  "t": "2026-12-23T04:28:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍» está despegando: +25 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
+  "url": "https://youtu.be/YVSSL7bLzRo"
+ },
+ {
+  "t": "2026-12-23T04:28:43+00:00",
+  "tipo": "alerta",
+  "texto": "«El trasfondo del ataque 🌍» está despegando: +79 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1222-13-contexto-ataque-iran",
+  "url": "https://youtu.be/D5v7eGQvgJ0"
+ },
+ {
+  "t": "2026-12-23T04:28:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-largo-mundo-en-4-horas-22-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026"
+ },
+ {
+  "t": "2026-12-23T04:28:44+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-deslizamiento-tierra-peru» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru"
  }
 ]

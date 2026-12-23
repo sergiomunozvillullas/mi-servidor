@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:30:31+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Alemania abre la vía a ilegalizar la ult, Japón prepara un gasto de defensa récord, Puigdemont renuncia a su escaño en el Pa, Las hipotecas se desploman un 20% en Esp)"
- },
- {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1218-01-largo-mundo-en-4-horas-18-diciembre-2026",
-  "url": "https://youtu.be/OgsHyTLKYFk"
- },
- {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
-  "url": "https://youtu.be/VtYdgMwKliY"
- },
- {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-01-israel-ordena-desalojo-puestos-colonos-cisjordania",
-  "url": "https://youtu.be/ltCcDfoDGCk"
- },
- {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-01-cofundador-anthropic-alerta-singularidad-ia-2027",
-  "url": "https://youtu.be/7pXJYPmEdAk"
- },
- {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1218-05-largo-el-mundo-en-4-horas-18-diciembre-2026",
-  "url": "https://youtu.be/Wq1EMCe6LhQ"
- },
- {
-  "t": "2026-12-18T12:30:37+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-05-acciona-reabsorbe-filial-renovables",
-  "url": "https://youtu.be/0Y0A6y0qc2I"
- },
- {
   "t": "2026-12-18T12:30:37+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3409,6 +3361,86 @@
   "t": "2026-12-23T12:40:54+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1223-05-legado-clint-eastwood-cine"
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Trump se reúne con el nuevo líder israel, Las claves del giro de Israel con EEUU 🌍, Finlandia derriba un dron procedente de , La economía española crece un 2,7% 📈, Adiós a la leyenda del cine Clint Eastwo)"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026",
+  "url": "https://youtu.be/5S75iJ7LI-k"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine",
+  "url": "https://youtu.be/VWYnM5fhS8I"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1223-05-legado-clint-eastwood-cine",
+  "url": "https://youtu.be/w1nZFYU18hY"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪» está despegando: +55 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
+  "url": "https://youtu.be/tEMcuPG_tc0"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "alerta",
+  "texto": "«EEUU realiza ejercicios militares cerca de Cuba 🇺🇸» está despegando: +362 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
+  "url": "https://youtu.be/-_jVC5vw6g4"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱» está despegando: +26 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
+  "url": "https://youtu.be/9LQXNcHcxNs"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Adiós a una leyenda: muere Clint Eastwood a los 96 años 🎬» está despegando: +53 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine",
+  "url": "https://youtu.be/VWYnM5fhS8I"
+ },
+ {
+  "t": "2026-12-23T16:34:12+00:00",
+  "tipo": "alerta",
+  "texto": "«El legado imborrable de Clint Eastwood 🎥» está despegando: +115 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1223-05-legado-clint-eastwood-cine",
+  "url": "https://youtu.be/w1nZFYU18hY"
+ },
+ {
+  "t": "2026-12-23T16:34:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026"
+ },
+ {
+  "t": "2026-12-23T16:34:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1223-05-muere-clint-eastwood-leyenda-cine» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine"
+ },
+ {
+  "t": "2026-12-23T16:34:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1223-05-legado-clint-eastwood-cine» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1223-05-legado-clint-eastwood-cine"
  }
 ]

@@ -5528,7 +5528,8 @@
   "subido": "2026-12-23T12:40:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T16:34:05+00:00"
  },
  {
   "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine",
@@ -5539,7 +5540,8 @@
   "subido": "2026-12-23T12:40:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T16:34:05+00:00"
  },
  {
   "ruta": "shorts/1223-05-legado-clint-eastwood-cine",
@@ -5550,6 +5552,7 @@
   "subido": "2026-12-23T12:40:37+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T16:34:05+00:00"
  }
 ]

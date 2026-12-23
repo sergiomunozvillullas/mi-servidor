@@ -326,7 +326,8 @@
   "publicar_local": "2026-12-24T12:30:00+01:00",
   "subido": "2026-12-22T23:23:19+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-23T00:23:20+00:00"
  },
  {
   "ruta": "shorts/que-harias-trabajo-en-grupo-1220-parte-2",
@@ -336,7 +337,8 @@
   "publicar_local": "2026-12-24T15:30:00+01:00",
   "subido": "2026-12-22T23:23:19+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-23T00:23:20+00:00"
  },
  {
   "ruta": "shorts/que-harias-error-del-companero-1219-parte-3",
@@ -346,7 +348,8 @@
   "publicar_local": "2026-12-24T19:30:00+01:00",
   "subido": "2026-12-22T23:23:19+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-23T00:23:20+00:00"
  },
  {
   "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-2",
@@ -356,6 +359,7 @@
   "publicar_local": "2026-12-24T21:30:00+01:00",
   "subido": "2026-12-22T23:23:19+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-23T00:23:20+00:00"
  }
 ]

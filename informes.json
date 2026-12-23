@@ -192,5 +192,30 @@
    "MÍO: historias en estilo juguete (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "01:23",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿Qué harías? ¿Le cedes tu turno festivo a un com» (172 vistas/h).",
+  "funciona": [
+   "«¿Qué harías? ¿Le cedes tu turno festivo a un com»: 172 vistas/h",
+   "«¿Qué harías? La furgoneta bloquea el garaje · Pa»: 88 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por qué tu pichiciego parece cortado por la mitad? 🩷» (4.9 M)",
+   "«¿Cuántos PAÍSES caben en la LUNA? 🌕» (2.8 M)"
+  ],
+  "mejorar": [
+   "«¿Qué harías? Encuentras una cartera con 200 € · » va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: animales increíbles, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: historias en estilo juguete (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

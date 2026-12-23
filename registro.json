@@ -1,193 +1,5 @@
 [
  {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-09-trump-veta-archivos-epstein",
-  "url": "https://youtu.be/F_Ufg_lwgXw"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-09-contexto-archivos-epstein",
-  "url": "https://youtu.be/jEVwLFeG-Yw"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-09-argentina-recesion-tecnica",
-  "url": "https://youtu.be/4Dgnra__Nx0"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-09-ultraderecha-alemania-medios-publicos",
-  "url": "https://youtu.be/6_uCdjCRCZ4"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1217-13-largo-resumen-noticias-17-diciembre-2026",
-  "url": "https://youtu.be/Yk-hYGpmbyc"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-13-filipinas-destituye-e-inhabilita-a-sara-duterte",
-  "url": "https://youtu.be/7gLgQHERoPU"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo",
-  "url": "https://youtu.be/I8cQVkHC3NY"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-13-la-onu-se-encamina-a-un-liderazgo-interino-inedito",
-  "url": "https://youtu.be/Klrn7RK8fj4"
- },
- {
-  "t": "2026-12-17T20:27:26+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u",
-  "url": "https://youtu.be/QrFk0FsjRjg"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«Ataque a buques en el Estrecho de Hormuz 🚢» está despegando: +99 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1217-05-tension-extrema-estrecho-hormuz",
-  "url": "https://youtu.be/EooZMkmKJz4"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué importa el Estrecho de Hormuz 🌍» está despegando: +26 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1217-05-impacto-economico-hormuz",
-  "url": "https://youtu.be/LrydEO8qFiA"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«Demandan a gigantes de la IA en EE.UU. 🤖» está despegando: +35 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1217-05-estados-demandan-empresas-ia",
-  "url": "https://youtu.be/h_Ak45z9n1A"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump veta los archivos de Epstein 🚨» está despegando: +252 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-09-trump-veta-archivos-epstein",
-  "url": "https://youtu.be/F_Ufg_lwgXw"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«El alcance del veto de Trump ⚖️» está despegando: +64 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-09-contexto-archivos-epstein",
-  "url": "https://youtu.be/jEVwLFeG-Yw"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«Filipinas destituye a la vicepresidenta Sara Duterte ⚖️» está despegando: +87 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-13-filipinas-destituye-e-inhabilita-a-sara-duterte",
-  "url": "https://youtu.be/7gLgQHERoPU"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "alerta",
-  "texto": "«Bloqueo histórico en la ONU para elegir nuevo líder 🇺🇳» está despegando: +26 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1217-13-la-onu-se-encamina-a-un-liderazgo-interino-inedito",
-  "url": "https://youtu.be/Klrn7RK8fj4"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-09-largo-mundo-en-4-horas-17-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-09-largo-mundo-en-4-horas-17-diciembre-2026"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-09-largo-trump-veta-archivos-epstein-congreso» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-09-largo-trump-veta-archivos-epstein-congreso"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-09-trump-veta-archivos-epstein» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-09-trump-veta-archivos-epstein"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-09-ultraderecha-alemania-medios-publicos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-09-ultraderecha-alemania-medios-publicos"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-13-largo-resumen-noticias-17-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1217-13-largo-resumen-noticias-17-diciembre-2026"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-13-filipinas-destituye-e-inhabilita-a-sara-duterte» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-13-filipinas-destituye-e-inhabilita-a-sara-duterte"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-13-bruselas-multa-record-a-tiktok-por-diseno-adictivo"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-13-la-onu-se-encamina-a-un-liderazgo-interino-inedito» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-13-la-onu-se-encamina-a-un-liderazgo-interino-inedito"
- },
- {
-  "t": "2026-12-17T20:27:27+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1217-13-fabrica-serbia-que-estallo-iba-a-enviar-explosivos-u"
- },
- {
-  "t": "2026-12-18T00:24:27+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Zelenski ofrece dimitir si Putin pone fi, La UDEF entra en la sede de Vox por el c, Israel ordena evacuar puestos de colonos, Anthropic avisa: la singularidad de la I)"
- },
- {
-  "t": "2026-12-18T00:24:31+00:00",
-  "tipo": "programado",
-  "texto": "«Multa récord a TikTok y crisis en Reino Unido 🌍» subido y programado para el 18/12/2026 a las 01:36",
-  "ruta": "largos/1217-17-largo-el-mundo-en-4-horas-17-dic-2026",
-  "cuando": "2026-12-18T01:36:28.041149+01:00",
-  "url": "https://youtu.be/dkaOZT0ceFo"
- },
- {
-  "t": "2026-12-18T00:24:35+00:00",
-  "tipo": "programado",
-  "texto": "«Bruselas multa con 1.910 millones a TikTok por su diseño 📱» subido y programado para el 18/12/2026 a las 01:36",
-  "ruta": "largos/1217-17-largo-bruselas-multa-record-tiktok-diseno-adictivo",
-  "cuando": "2026-12-18T01:36:28.041149+01:00",
-  "url": "https://youtu.be/uE9WJZ2fEnk"
- },
- {
   "t": "2026-12-18T00:24:40+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍",
@@ -3552,5 +3364,171 @@
   "tipo": "borrado",
   "texto": "MP4 de «1222-21-deslizamiento-tierra-peru» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1222-21-deslizamiento-tierra-peru"
+ },
+ {
+  "t": "2026-12-23T08:30:05+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Muere Clint Eastwood a los 96 años 🎬, El impacto y legado de Clint Eastwood 🎥, Ataque mortal en fábrica de Serbia 💥, Ataque aéreo de Pakistán en Afganistán ✈)"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026",
+  "url": "https://youtu.be/-NcAMMxMtTs"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru",
+  "url": "https://youtu.be/ISCCZVyJ_NI"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
+  "url": "https://youtu.be/tEMcuPG_tc0"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-21-contexto-avalancha-peru",
+  "url": "https://youtu.be/fBz2_rX8h1E"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
+  "url": "https://youtu.be/-_jVC5vw6g4"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-21-iran-venganza-irak",
+  "url": "https://youtu.be/24yamIwWrtE"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1222-21-polonia-frustra-sabotaje",
+  "url": "https://youtu.be/72L49wbYK1k"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026",
+  "url": "https://youtu.be/oSvTI8DOdsw"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
+  "url": "https://youtu.be/8pwYUpvLXT0"
+ },
+ {
+  "t": "2026-12-23T08:30:11+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
+  "url": "https://youtu.be/9LQXNcHcxNs"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Emergencia en el espacio 🚀» está despegando: +136 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪» está despegando: +24 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
+  "url": "https://youtu.be/tEMcuPG_tc0"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Claves de la tragedia en Perú 🌍» está despegando: +49 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-21-contexto-avalancha-peru",
+  "url": "https://youtu.be/fBz2_rX8h1E"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "alerta",
+  "texto": "«EEUU realiza ejercicios militares cerca de Cuba 🇺🇸» está despegando: +212 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
+  "url": "https://youtu.be/-_jVC5vw6g4"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán promete venganza tras ataque en Irak 🇮🇷» está despegando: +47 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1222-21-iran-venganza-irak",
+  "url": "https://youtu.be/24yamIwWrtE"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱» está despegando: +24 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
+  "url": "https://youtu.be/9LQXNcHcxNs"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-largo-deslizamiento-tierra-peru» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-contexto-avalancha-peru» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-21-contexto-avalancha-peru"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-eeuu-ejercicios-cuba» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-iran-venganza-irak» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-21-iran-venganza-irak"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1222-21-polonia-frustra-sabotaje» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1222-21-polonia-frustra-sabotaje"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1223-01-largo-resumen-noticias-23-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1223-01-spacex-recupera-ambas-partes-starship» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship"
+ },
+ {
+  "t": "2026-12-23T08:30:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1223-01-trump-recibe-a-eisenkot-en-florida» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida"
  }
 ]

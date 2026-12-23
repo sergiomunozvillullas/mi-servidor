@@ -5420,7 +5420,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
@@ -5443,7 +5444,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
@@ -5454,7 +5456,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "shorts/1222-21-iran-venganza-irak",
@@ -5465,7 +5468,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "shorts/1222-21-polonia-frustra-sabotaje",
@@ -5476,7 +5480,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026",
@@ -5487,7 +5492,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
@@ -5498,7 +5504,8 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  },
  {
   "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
@@ -5509,6 +5516,7 @@
   "subido": "2026-12-23T04:28:02+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T08:30:05+00:00"
  }
 ]

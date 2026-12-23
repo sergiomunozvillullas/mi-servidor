@@ -1020,5 +1020,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-72-qantas-incidente",
   "titulo": "El día que el piloto automático se volvió loco: Vuelo 72 de Qantas ✈️"
+ },
+ {
+  "t": "2026-12-23T14:25+00:00",
+  "tema": "Douglas DC-10",
+  "formato": "vertical",
+  "slug": "cn-el-defecto-oculto-del-dc-10",
+  "titulo": "El peligroso defecto del DC-10 ✈️"
+ },
+ {
+  "t": "2026-12-23T14:28+00:00",
+  "tema": "McDonnell Douglas MD-11",
+  "formato": "vertical",
+  "slug": "cn-historia-del-md11",
+  "titulo": "El trirreactor que cambió la aviación ✈️"
+ },
+ {
+  "t": "2026-12-23T14:32+00:00",
+  "tema": "Lockheed L-1011 TriStar",
+  "formato": "vertical",
+  "slug": "cn-la-historia-del-lockheed-tristar",
+  "titulo": "El avión que casi quiebra a un gigante ✈️"
+ },
+ {
+  "t": "2026-12-23T14:46+00:00",
+  "tema": "Vuelo 1380 de Southwest Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-1380-southwest-airlines",
+  "titulo": "La tragedia del vuelo 1380 de Southwest Airlines ✈️"
  }
 ]

@@ -1508,7 +1508,8 @@
   "subido": "2026-12-23T07:40:56+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-23T14:46:36+00:00"
  },
  {
   "ruta": "shorts/cn-atr-72-historia-aviacion",
@@ -1517,6 +1518,62 @@
   "url": "https://youtu.be/tjdn3Z9X5y0",
   "publicar_local": "2026-12-23T15:00:00+01:00",
   "subido": "2026-12-23T07:40:56+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-23T14:46:36+00:00"
+ },
+ {
+  "ruta": "shorts/cn-douglas-dc-3-leyenda",
+  "franja": "fijo",
+  "youtube": "5JFxHeOssS4",
+  "url": "https://youtu.be/5JFxHeOssS4",
+  "publicar_local": "2026-12-23T17:30:00+01:00",
+  "subido": "2026-12-23T14:46:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-defecto-oculto-del-dc-10",
+  "franja": "fijo",
+  "youtube": "pLI7MBDL230",
+  "url": "https://youtu.be/pLI7MBDL230",
+  "publicar_local": "2026-12-23T19:30:00+01:00",
+  "subido": "2026-12-23T14:46:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-historia-del-md11",
+  "franja": "fijo",
+  "youtube": "Y8yqFHRXhuQ",
+  "url": "https://youtu.be/Y8yqFHRXhuQ",
+  "publicar_local": "2026-12-23T21:00:00+01:00",
+  "subido": "2026-12-23T14:46:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-la-historia-del-lockheed-tristar",
+  "franja": "fijo",
+  "youtube": "D3-BcZX2yT4",
+  "url": "https://youtu.be/D3-BcZX2yT4",
+  "publicar_local": "2026-12-23T22:30:00+01:00",
+  "subido": "2026-12-23T14:46:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-1380-southwest-airlines",
+  "franja": "fijo",
+  "youtube": "MM9AAlCFS1s",
+  "url": "https://youtu.be/MM9AAlCFS1s",
+  "publicar_local": "2026-12-23T20:30:00+01:00",
+  "subido": "2026-12-23T14:46:36+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

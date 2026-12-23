@@ -732,6 +732,26 @@
    "ruta": "largos/cn-vuelo-72-qantas-incidente",
    "fecha": "2026-12-23",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-el-defecto-oculto-del-dc-10",
+   "fecha": "2026-12-23",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-historia-del-md11",
+   "fecha": "2026-12-23",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-la-historia-del-lockheed-tristar",
+   "fecha": "2026-12-23",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-1380-southwest-airlines",
+   "fecha": "2026-12-23",
+   "hora": "20:30"
   }
  ]
 }

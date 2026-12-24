@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Nunca: vela encendida",
+ "escenas": [
+  {
+   "texto": "*NUNCA* te duermas con una vela encendida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48919/48919-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En Navidad se usan más velas, y muchos incendios domésticos empiezan por *una llama olvidada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17426/17426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Una cortina, un adorno o el papel de regalo *prenden en segundos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3453/3453-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Apágala siempre al salir de la habitación, y mejor usa velas *LED*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41741/41741-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y si algo se prende, sal y llama al *uno uno dos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17376/17376-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

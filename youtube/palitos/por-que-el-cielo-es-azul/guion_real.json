@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Cielo azul",
+ "escenas": [
+  {
+   "texto": "¿Por qué el cielo es *azul* si el Sol es blanco?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26112/26112-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La luz blanca lleva *todos los colores* mezclados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30908/30908-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al chocar con el aire, la luz azul se *dispersa* mucho más que la roja.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9624/9624-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es la *dispersión de Rayleigh*: el azul llega a tus ojos desde todas partes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9704/9704-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y al atardecer, la luz cruza más aire: queda el *rojo*. ¿Lo habías pensado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

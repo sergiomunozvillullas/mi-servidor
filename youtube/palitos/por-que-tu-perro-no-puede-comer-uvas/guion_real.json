@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Perro y uvas?",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu perro NO puede comer *uvas* en Nochevieja?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las uvas y las pasas pueden causar *fallo renal* en perros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo más raro: durante años no se sabía *qué sustancia* era la culpable.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y la dosis peligrosa *varía*: a algunos perros les afectan pocas uvas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45868/45868-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si se come alguna, llama al veterinario *ya*, aunque parezca estar bien.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42736/42736-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las doce uvas, solo para humanos. ¿Se lo contarás a tu familia?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42148/42148-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

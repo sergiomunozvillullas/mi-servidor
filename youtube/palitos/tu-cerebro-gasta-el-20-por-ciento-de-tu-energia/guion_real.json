@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tu cerebro",
+ "escenas": [
+  {
+   "texto": "Tu cerebro pesa solo *el dos por ciento* de tu cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5665/5665-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero consume cerca del *veinte por ciento* de tu energía en reposo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5839/5839-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y funciona con unos *veinte vatios*, como una bombilla pequeña.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5630/5630-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Incluso mientras *duermes*, no se apaga.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6127/6127-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Verdad o mentira? Verdad. Ahora piensa en *tu cena*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5642/5642-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

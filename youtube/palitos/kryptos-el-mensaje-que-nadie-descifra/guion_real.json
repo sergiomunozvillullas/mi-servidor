@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Kryptos",
+ "escenas": [
+  {
+   "texto": "En la sede de la CIA hay una escultura con un mensaje que *nadie ha descifrado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9757/9757-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llama *Kryptos*. La hizo el artista Jim Sanborn y se instaló en mil novecientos noventa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34838/34838-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tiene cuatro mensajes cifrados. Los tres primeros se resolvieron.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1728/1728-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El cuarto, de noventa y siete caracteres, *sigue sin resolverse*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46635/46635-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Aun así, el propio artista ha dado *pistas*. ¿Tú sabrías descifrarlo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21593/21593-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "oscuro"
+}

@@ -1,175 +1,5 @@
 [
  {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-13-puigdemont-renuncia-escano-parlament",
-  "url": "https://youtu.be/ayfKRh2LEyI"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-13-hipotecas-caen-veinte-por-ciento-octubre",
-  "url": "https://youtu.be/3YKN2xWYRq8"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1218-17-largo-resumen-noticias-internacional-espana-18-dicie",
-  "url": "https://youtu.be/mVe9lu6davI"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1218-17-largo-alemania-examina-afd-rusia",
-  "url": "https://youtu.be/0gSdh5i594o"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-17-alemania-estudia-ilegalizar-afd",
-  "url": "https://youtu.be/F3axjpIwgA4"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-17-que-implica-ilegalizar-afd",
-  "url": "https://youtu.be/aeXZL5ux0eM"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa",
-  "url": "https://youtu.be/s3kGMZIAXM4"
- },
- {
-  "t": "2026-12-19T00:30:30+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-17-ucrania-moldavia-ue",
-  "url": "https://youtu.be/PTv7hBdLXiE"
- },
- {
-  "t": "2026-12-19T00:30:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1218-17-terremoto-hokkaido-japon"
- },
- {
-  "t": "2026-12-19T00:30:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1218-21-largo-terremoto-japon-traspaso-espana-fiscalia-vox"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "alerta",
-  "texto": "«Alemania abre la vía a ilegalizar la ultraderecha de AfD 🇩🇪» está despegando: +72 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd",
-  "url": "https://youtu.be/V2mr7qOlbtM"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "alerta",
-  "texto": "«Las hipotecas se desploman un 20% en España 📉» está despegando: +216 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-13-hipotecas-caen-veinte-por-ciento-octubre",
-  "url": "https://youtu.be/3YKN2xWYRq8"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "alerta",
-  "texto": "«El futuro de la AfD en Alemania ⚖️» está despegando: +88 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-17-que-implica-ilegalizar-afd",
-  "url": "https://youtu.be/aeXZL5ux0eM"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "alerta",
-  "texto": "«Tragedia frente a las costas de Lampedusa 🌊» está despegando: +386 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa",
-  "url": "https://youtu.be/s3kGMZIAXM4"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania y Moldavia, más cerca de la UE 🇪🇺» está despegando: +66 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-17-ucrania-moldavia-ue",
-  "url": "https://youtu.be/PTv7hBdLXiE"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-13-japon-acelera-rearme-militar-record» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-13-japon-acelera-rearme-militar-record"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-13-puigdemont-renuncia-escano-parlament» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-13-puigdemont-renuncia-escano-parlament"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-13-hipotecas-caen-veinte-por-ciento-octubre» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-13-hipotecas-caen-veinte-por-ciento-octubre"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-17-largo-resumen-noticias-internacional-espana-18-dicie» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1218-17-largo-resumen-noticias-internacional-espana-18-dicie"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-17-largo-alemania-examina-afd-rusia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1218-17-largo-alemania-examina-afd-rusia"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-17-alemania-estudia-ilegalizar-afd» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-17-alemania-estudia-ilegalizar-afd"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-17-que-implica-ilegalizar-afd» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-17-que-implica-ilegalizar-afd"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-17-tragedia-migrantes-lampedusa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa"
- },
- {
-  "t": "2026-12-19T00:30:41+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1218-17-ucrania-moldavia-ue» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1218-17-ucrania-moldavia-ue"
- },
- {
-  "t": "2026-12-19T04:12:27+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1218-17-terremoto-hokkaido-japon",
-  "url": "https://youtu.be/ohMYx_i5Yjs"
- },
- {
   "t": "2026-12-19T04:12:27+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3539,5 +3369,181 @@
   "tipo": "borrado",
   "texto": "MP4 de «1224-09-hacienda-record-recaudacion-irpf-espana» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana"
+ },
+ {
+  "t": "2026-12-24T16:35:40+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Histórico: La ONU nombra a su primera lí, El reto de la nueva líder de la ONU 🏛️, Atentado suicida en un funeral en Pakist, Retiran más de 80 productos de pimienta )"
+ },
+ {
+  "t": "2026-12-24T16:35:44+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: Últimas Noticias 🎄» subido y programado para el 24/12/2026 a las 18:00",
+  "ruta": "largos/1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026",
+  "cuando": "2026-12-24T18:00:00+01:00",
+  "url": "https://youtu.be/d2IssgT5gFA"
+ },
+ {
+  "t": "2026-12-24T16:35:46+00:00",
+  "tipo": "programado",
+  "texto": "«La ONU nombra a su primera líder interina en plena crisis 🌐» subido y programado para el 24/12/2026 a las 18:20",
+  "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard",
+  "cuando": "2026-12-24T18:20:00+01:00",
+  "url": "https://youtu.be/KrUw9GOZlbs"
+ },
+ {
+  "t": "2026-12-24T16:35:49+00:00",
+  "tipo": "programado",
+  "texto": "«Histórico: La ONU nombra a su primera líder 🌍 #Shorts» subido y programado para el 24/12/2026 a las 17:50",
+  "ruta": "shorts/1224-17-onu-nombra-lider-temporal",
+  "cuando": "2026-12-24T17:50:00+01:00",
+  "url": "https://youtu.be/f-wdp3XsFfI"
+ },
+ {
+  "t": "2026-12-24T16:35:51+00:00",
+  "tipo": "programado",
+  "texto": "«El reto de la nueva líder de la ONU 🏛️ #Shorts» subido y programado para el 24/12/2026 a las 18:10",
+  "ruta": "shorts/1224-17-contexto-liderazgo-onu",
+  "cuando": "2026-12-24T18:10:00+01:00",
+  "url": "https://youtu.be/iiID5smm_mQ"
+ },
+ {
+  "t": "2026-12-24T16:35:54+00:00",
+  "tipo": "programado",
+  "texto": "«Atentado suicida en un funeral en Pakistán 🇵🇰 #Shorts» subido y programado para el 24/12/2026 a las 18:30",
+  "ruta": "shorts/1224-17-atentado-funeral-pakistan",
+  "cuando": "2026-12-24T18:30:00+01:00",
+  "url": "https://youtu.be/23UsH7jPjcE"
+ },
+ {
+  "t": "2026-12-24T16:35:57+00:00",
+  "tipo": "programado",
+  "texto": "«Retiran más de 80 productos de pimienta 🌶️ #Shorts» subido y programado para el 24/12/2026 a las 18:50",
+  "ruta": "shorts/1224-17-alerta-pimienta-toxica",
+  "cuando": "2026-12-24T18:50:00+01:00",
+  "url": "https://youtu.be/3K6ByKx-WZ0"
+ },
+ {
+  "t": "2026-12-24T16:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026",
+  "url": "https://youtu.be/WWf9tzbn-os"
+ },
+ {
+  "t": "2026-12-24T16:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1224-13-tiroteo-singapur-autobus",
+  "url": "https://youtu.be/Iv0M8rA-YSU"
+ },
+ {
+  "t": "2026-12-24T16:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1224-13-atentado-pakistan-funeral",
+  "url": "https://youtu.be/2b1yNsm_CYo"
+ },
+ {
+  "t": "2026-12-24T16:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1224-13-supremo-perspectiva-trauma",
+  "url": "https://youtu.be/si6GhLzrMzc"
+ },
+ {
+  "t": "2026-12-24T16:36:02+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1224-13-bajada-precio-combustible",
+  "url": "https://youtu.be/EiboBaFpuno"
+ },
+ {
+  "t": "2026-12-24T16:36:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026"
+ },
+ {
+  "t": "2026-12-24T16:36:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard"
+ },
+ {
+  "t": "2026-12-24T16:36:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-17-onu-nombra-lider-temporal"
+ },
+ {
+  "t": "2026-12-24T16:36:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-17-contexto-liderazgo-onu"
+ },
+ {
+  "t": "2026-12-24T16:36:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-17-atentado-funeral-pakistan"
+ },
+ {
+  "t": "2026-12-24T16:36:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-17-alerta-pimienta-toxica"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Emergencia en el espacio 🚀» está despegando: +71 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. y China prorrogan su tregua comercial 🇺🇸🇨🇳» está despegando: +86 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial",
+  "url": "https://youtu.be/SotKjT5KoQg"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "alerta",
+  "texto": "«Hacienda roza los 160.000 millones de IRPF 🇪🇸» está despegando: +62 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
+  "url": "https://youtu.be/bwtyJsZi3S0"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-13-tiroteo-singapur-autobus» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1224-13-tiroteo-singapur-autobus"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-13-atentado-pakistan-funeral» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1224-13-atentado-pakistan-funeral"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-13-supremo-perspectiva-trauma» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1224-13-supremo-perspectiva-trauma"
+ },
+ {
+  "t": "2026-12-24T16:36:08+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-13-bajada-precio-combustible» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1224-13-bajada-precio-combustible"
  }
 ]

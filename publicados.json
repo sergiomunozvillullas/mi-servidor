@@ -5648,7 +5648,8 @@
   "subido": "2026-12-24T12:24:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T16:35:40+00:00"
  },
  {
   "ruta": "shorts/1224-13-tiroteo-singapur-autobus",
@@ -5659,7 +5660,8 @@
   "subido": "2026-12-24T12:24:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T16:35:40+00:00"
  },
  {
   "ruta": "shorts/1224-13-atentado-pakistan-funeral",
@@ -5670,7 +5672,8 @@
   "subido": "2026-12-24T12:24:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T16:35:40+00:00"
  },
  {
   "ruta": "shorts/1224-13-supremo-perspectiva-trauma",
@@ -5681,7 +5684,8 @@
   "subido": "2026-12-24T12:24:10+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T16:35:40+00:00"
  },
  {
   "ruta": "shorts/1224-13-bajada-precio-combustible",
@@ -5690,6 +5694,73 @@
   "url": "https://youtu.be/EiboBaFpuno",
   "publicar_local": "2026-12-24T14:39:00+01:00",
   "subido": "2026-12-24T12:24:10+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-24T16:35:40+00:00"
+ },
+ {
+  "ruta": "largos/1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "d2IssgT5gFA",
+  "url": "https://youtu.be/d2IssgT5gFA",
+  "publicar_local": "2026-12-24T18:00:00+01:00",
+  "subido": "2026-12-24T16:35:40+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard",
+  "franja": "fijo",
+  "youtube": "KrUw9GOZlbs",
+  "url": "https://youtu.be/KrUw9GOZlbs",
+  "publicar_local": "2026-12-24T18:20:00+01:00",
+  "subido": "2026-12-24T16:35:40+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-17-onu-nombra-lider-temporal",
+  "franja": "fijo",
+  "youtube": "f-wdp3XsFfI",
+  "url": "https://youtu.be/f-wdp3XsFfI",
+  "publicar_local": "2026-12-24T17:50:00+01:00",
+  "subido": "2026-12-24T16:35:40+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-17-contexto-liderazgo-onu",
+  "franja": "fijo",
+  "youtube": "iiID5smm_mQ",
+  "url": "https://youtu.be/iiID5smm_mQ",
+  "publicar_local": "2026-12-24T18:10:00+01:00",
+  "subido": "2026-12-24T16:35:40+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-17-atentado-funeral-pakistan",
+  "franja": "fijo",
+  "youtube": "23UsH7jPjcE",
+  "url": "https://youtu.be/23UsH7jPjcE",
+  "publicar_local": "2026-12-24T18:30:00+01:00",
+  "subido": "2026-12-24T16:35:40+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-17-alerta-pimienta-toxica",
+  "franja": "fijo",
+  "youtube": "3K6ByKx-WZ0",
+  "url": "https://youtu.be/3K6ByKx-WZ0",
+  "publicar_local": "2026-12-24T18:50:00+01:00",
+  "subido": "2026-12-24T16:35:40+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

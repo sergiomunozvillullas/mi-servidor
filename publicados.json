@@ -5564,7 +5564,8 @@
   "subido": "2026-12-24T08:39:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
  },
  {
   "ruta": "largos/1224-09-largo-tregua-comercial-eeuu-china-navidad",
@@ -5575,7 +5576,8 @@
   "subido": "2026-12-24T08:39:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
  },
  {
   "ruta": "shorts/1224-09-rescate-mineros-bolivia-inundacion",
@@ -5586,7 +5588,8 @@
   "subido": "2026-12-24T08:39:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
  },
  {
   "ruta": "shorts/1224-09-navidad-sin-esperanza-gaza-pizzaballa",
@@ -5597,7 +5600,8 @@
   "subido": "2026-12-24T08:39:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
  },
  {
   "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial",
@@ -5608,7 +5612,8 @@
   "subido": "2026-12-24T08:39:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
  },
  {
   "ruta": "shorts/1224-09-claves-tregua-comercial-eeuu-china",
@@ -5619,7 +5624,8 @@
   "subido": "2026-12-24T08:39:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
  },
  {
   "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
@@ -5628,6 +5634,62 @@
   "url": "https://youtu.be/bwtyJsZi3S0",
   "publicar_local": "2026-12-24T11:14:00+01:00",
   "subido": "2026-12-24T08:39:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-24T12:24:10+00:00"
+ },
+ {
+  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "WWf9tzbn-os",
+  "url": "https://youtu.be/WWf9tzbn-os",
+  "publicar_local": "2026-12-24T13:49:00+01:00",
+  "subido": "2026-12-24T12:24:10+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-13-tiroteo-singapur-autobus",
+  "franja": "fijo",
+  "youtube": "Iv0M8rA-YSU",
+  "url": "https://youtu.be/Iv0M8rA-YSU",
+  "publicar_local": "2026-12-24T13:39:00+01:00",
+  "subido": "2026-12-24T12:24:10+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-13-atentado-pakistan-funeral",
+  "franja": "fijo",
+  "youtube": "2b1yNsm_CYo",
+  "url": "https://youtu.be/2b1yNsm_CYo",
+  "publicar_local": "2026-12-24T13:59:00+01:00",
+  "subido": "2026-12-24T12:24:10+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-13-supremo-perspectiva-trauma",
+  "franja": "fijo",
+  "youtube": "si6GhLzrMzc",
+  "url": "https://youtu.be/si6GhLzrMzc",
+  "publicar_local": "2026-12-24T14:19:00+01:00",
+  "subido": "2026-12-24T12:24:10+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-13-bajada-precio-combustible",
+  "franja": "fijo",
+  "youtube": "EiboBaFpuno",
+  "url": "https://youtu.be/EiboBaFpuno",
+  "publicar_local": "2026-12-24T14:39:00+01:00",
+  "subido": "2026-12-24T12:24:10+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

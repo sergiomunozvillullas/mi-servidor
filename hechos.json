@@ -1076,5 +1076,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-1282-alaska-airlines",
   "titulo": "El terrorífico vuelo 1282 de Alaska Airlines 🩵"
+ },
+ {
+  "t": "2026-12-24T14:26+00:00",
+  "tema": "Boeing B-17 Flying Fortress",
+  "formato": "vertical",
+  "slug": "cn-boeing-b17-fortaleza-volante",
+  "titulo": "El bombardero que cambió la guerra ✈️"
+ },
+ {
+  "t": "2026-12-24T14:30+00:00",
+  "tema": "Messerschmitt Me 262",
+  "formato": "vertical",
+  "slug": "cn-messerschmitt-me-262-historia",
+  "titulo": "El primer caza a reacción de la historia ✈️"
+ },
+ {
+  "t": "2026-12-24T14:33+00:00",
+  "tema": "Zepelín",
+  "formato": "vertical",
+  "slug": "cn-caja-negra-dirigible",
+  "titulo": "El misterio de los zepelines y el Hindenburg 🎈"
+ },
+ {
+  "t": "2026-12-24T14:45+00:00",
+  "tema": "Vuelo 990 de EgyptAir",
+  "formato": "horizontal",
+  "slug": "cn-tragedia-del-vuelo-990-de-egyptair",
+  "titulo": "La oscura caída del vuelo 990 de EgyptAir ✈️"
  }
 ]

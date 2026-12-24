@@ -772,6 +772,26 @@
    "ruta": "largos/cn-vuelo-1282-alaska-airlines",
    "fecha": "2026-12-24",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-boeing-b17-fortaleza-volante",
+   "fecha": "2026-12-24",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-messerschmitt-me-262-historia",
+   "fecha": "2026-12-24",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-caja-negra-dirigible",
+   "fecha": "2026-12-24",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-tragedia-del-vuelo-990-de-egyptair",
+   "fecha": "2026-12-24",
+   "hora": "20:30"
   }
  ]
 }

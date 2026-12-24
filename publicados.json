@@ -1592,7 +1592,8 @@
   "subido": "2026-12-24T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T14:45:30+00:00"
  },
  {
   "ruta": "shorts/cn-antonov-an-124-historia",
@@ -1603,7 +1604,8 @@
   "subido": "2026-12-24T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T14:45:30+00:00"
  },
  {
   "ruta": "shorts/cn-ilyushin-il-76",
@@ -1614,7 +1616,8 @@
   "subido": "2026-12-24T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T14:45:30+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-1282-alaska-airlines",
@@ -1623,6 +1626,18 @@
   "url": "https://youtu.be/bs6fRAz7-w4",
   "publicar_local": "2026-12-24T14:00:00+01:00",
   "subido": "2026-12-24T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-24T14:45:30+00:00"
+ },
+ {
+  "ruta": "shorts/cn-boeing-b17-fortaleza-volante",
+  "franja": "fijo",
+  "youtube": "rNLg2TGK_74",
+  "url": "https://youtu.be/rNLg2TGK_74",
+  "publicar_local": "2026-12-24T19:30:00+01:00",
+  "subido": "2026-12-24T14:45:30+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

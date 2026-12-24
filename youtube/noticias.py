@@ -142,7 +142,10 @@ def gemini(prompt):
                 r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                            data=cuerpo, headers={"Content-Type": "application/json", "x-goog-api-key": clave})
                 texto = json.load(urllib.request.urlopen(r, timeout=180))["candidates"][0]["content"]["parts"][0]["text"]
-                return json.loads(texto)
+                res = json.loads(texto)
+                if not isinstance(res, dict):  # a veces devuelve una lista suelta: se reintenta
+                    raise ValueError(f"respuesta no es un objeto JSON: {type(res).__name__}")
+                return res
             except Exception as e:  # cuota agotada, saturado o modelo no disponible: probamos el siguiente
                 ultimo = e
                 if "404" in str(e):

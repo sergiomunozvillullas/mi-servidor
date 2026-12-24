@@ -752,6 +752,26 @@
    "ruta": "largos/cn-vuelo-1380-southwest-airlines",
    "fecha": "2026-12-23",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-lockheed-c-130-hercules",
+   "fecha": "2026-12-24",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-antonov-an-124-historia",
+   "fecha": "2026-12-24",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-ilyushin-il-76",
+   "fecha": "2026-12-24",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-1282-alaska-airlines",
+   "fecha": "2026-12-24",
+   "hora": "14:00"
   }
  ]
 }

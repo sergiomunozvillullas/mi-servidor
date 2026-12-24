@@ -1048,5 +1048,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-1380-southwest-airlines",
   "titulo": "La tragedia del vuelo 1380 de Southwest Airlines ✈️"
+ },
+ {
+  "t": "2026-12-24T07:26+00:00",
+  "tema": "Lockheed C-130 Hercules",
+  "formato": "vertical",
+  "slug": "cn-lockheed-c-130-hercules",
+  "titulo": "El icónico transporte militar que lleva 70 años volando ✈️"
+ },
+ {
+  "t": "2026-12-24T07:31+00:00",
+  "tema": "Antonov An-124",
+  "formato": "vertical",
+  "slug": "cn-antonov-an-124-historia",
+  "titulo": "El gigante de carga que transporta locomotoras ✈️"
+ },
+ {
+  "t": "2026-12-24T07:33+00:00",
+  "tema": "Ilyushin Il-76",
+  "formato": "vertical",
+  "slug": "cn-ilyushin-il-76",
+  "titulo": "El gigante soviético que desafió al destino ✈️"
+ },
+ {
+  "t": "2026-12-24T07:42+00:00",
+  "tema": "Vuelo 1282 de Alaska Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-1282-alaska-airlines",
+  "titulo": "El terrorífico vuelo 1282 de Alaska Airlines 🩵"
  }
 ]

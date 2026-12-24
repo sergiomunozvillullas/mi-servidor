@@ -486,5 +486,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "08:42",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El peligroso defecto del DC-10 ✈️» (15 vistas/h).",
+  "funciona": [
+   "«El peligroso defecto del DC-10 ✈️»: 15 vistas/h",
+   "«El avión que Airbus tuvo que rediseñar por compl»: 14 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Cuántos PAÍSES caben en la LUNA? 🌕» (3.0 M)",
+   "«¿Realmente puede nadar aquí?» (2.3 M)"
+  ],
+  "mejorar": [
+   "«La tragedia del vuelo 1380 de Southwest Airlines» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El gigante bimotor que revolucionó la aviación ✈» (37.8 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

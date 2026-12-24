@@ -1532,7 +1532,8 @@
   "subido": "2026-12-23T14:46:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T07:42:53+00:00"
  },
  {
   "ruta": "shorts/cn-el-defecto-oculto-del-dc-10",
@@ -1543,7 +1544,8 @@
   "subido": "2026-12-23T14:46:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T07:42:53+00:00"
  },
  {
   "ruta": "shorts/cn-historia-del-md11",
@@ -1554,7 +1556,8 @@
   "subido": "2026-12-23T14:46:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T07:42:53+00:00"
  },
  {
   "ruta": "shorts/cn-la-historia-del-lockheed-tristar",
@@ -1565,7 +1568,8 @@
   "subido": "2026-12-23T14:46:36+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T07:42:53+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-1380-southwest-airlines",
@@ -1574,6 +1578,51 @@
   "url": "https://youtu.be/MM9AAlCFS1s",
   "publicar_local": "2026-12-23T20:30:00+01:00",
   "subido": "2026-12-23T14:46:36+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-24T07:42:53+00:00"
+ },
+ {
+  "ruta": "shorts/cn-lockheed-c-130-hercules",
+  "franja": "fijo",
+  "youtube": "3XbbWnatsP4",
+  "url": "https://youtu.be/3XbbWnatsP4",
+  "publicar_local": "2026-12-24T12:30:00+01:00",
+  "subido": "2026-12-24T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-antonov-an-124-historia",
+  "franja": "fijo",
+  "youtube": "nXP9EY4HGGI",
+  "url": "https://youtu.be/nXP9EY4HGGI",
+  "publicar_local": "2026-12-24T15:00:00+01:00",
+  "subido": "2026-12-24T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-ilyushin-il-76",
+  "franja": "fijo",
+  "youtube": "vJA30wq_vX0",
+  "url": "https://youtu.be/vJA30wq_vX0",
+  "publicar_local": "2026-12-24T17:30:00+01:00",
+  "subido": "2026-12-24T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-1282-alaska-airlines",
+  "franja": "fijo",
+  "youtube": "bs6fRAz7-w4",
+  "url": "https://youtu.be/bs6fRAz7-w4",
+  "publicar_local": "2026-12-24T14:00:00+01:00",
+  "subido": "2026-12-24T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

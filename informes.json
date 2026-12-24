@@ -217,5 +217,31 @@
    "MÍO: historias en estilo juguete (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "01:23",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿Qué harías? Te enteras de que van a despedir a » (67 vistas/h).",
+  "funciona": [
+   "«¿Qué harías? Te enteras de que van a despedir a »: 67 vistas/h",
+   "«¿Qué harías? ¿Le cedes tu turno festivo a un com»: 31 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Por que la playa no es de cristal?» (2.8 M)",
+   "«¿Hasta dónde llegarías para atrapar a Santa en Nochebuena?» (2.2 M)"
+  ],
+  "mejorar": [
+   "«¿Qué harías? Encuentras una cartera con 200 € · » va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: historias en estilo juguete (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

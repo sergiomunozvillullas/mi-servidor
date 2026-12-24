@@ -947,5 +947,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "09:39",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El legado imborrable de Clint Eastwood 🎥» (40 vistas/h).",
+  "funciona": [
+   "«El legado imborrable de Clint Eastwood 🎥»: 40 vistas/h",
+   "«EEUU realiza ejercicios militares cerca de Cuba »: 35 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Cuántos PAÍSES caben en la LUNA? 🌕» (3.0 M)",
+   "«¿Realmente puede nadar aquí?» (2.3 M)"
+  ],
+  "mejorar": [
+   "«Trump y Eisenkot sin plan contra Irán y Ucrania » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

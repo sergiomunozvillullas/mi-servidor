@@ -1,37 +1,5 @@
 [
  {
-  "t": "2026-12-18T20:30:19+00:00",
-  "tipo": "programado",
-  "texto": "«Alemania evalúa ilegalizar a AfD y nuevo ataque en Crimea 🔴» subido y programado para el 18/12/2026 a las 21:42",
-  "ruta": "largos/1218-13-largo-el-mundo-en-4-horas-18-diciembre-2026",
-  "cuando": "2026-12-18T21:42:14.756486+01:00",
-  "url": "https://youtu.be/6ZgU27vYoto"
- },
- {
-  "t": "2026-12-18T20:30:22+00:00",
-  "tipo": "programado",
-  "texto": "«Alemania abre la vía a ilegalizar la ultraderecha de AfD 🇩🇪 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
-  "ruta": "shorts/1218-13-alemania-estudia-ilegalizar-partido-afd",
-  "cuando": "2026-12-18T21:42:14.756486+01:00",
-  "url": "https://youtu.be/V2mr7qOlbtM"
- },
- {
-  "t": "2026-12-18T20:30:24+00:00",
-  "tipo": "programado",
-  "texto": "«Japón prepara un gasto de defensa récord ante China 🇯🇵 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
-  "ruta": "shorts/1218-13-japon-acelera-rearme-militar-record",
-  "cuando": "2026-12-18T21:42:14.756486+01:00",
-  "url": "https://youtu.be/nbkB9XVZi1Y"
- },
- {
-  "t": "2026-12-18T20:30:27+00:00",
-  "tipo": "programado",
-  "texto": "«Puigdemont renuncia a su escaño en el Parlament 🇪🇸 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
-  "ruta": "shorts/1218-13-puigdemont-renuncia-escano-parlament",
-  "cuando": "2026-12-18T21:42:14.756486+01:00",
-  "url": "https://youtu.be/ayfKRh2LEyI"
- },
- {
   "t": "2026-12-18T20:30:30+00:00",
   "tipo": "programado",
   "texto": "«Las hipotecas se desploman un 20% en España 📉 #Shorts» subido y programado para el 18/12/2026 a las 21:42",
@@ -3394,5 +3362,185 @@
   "texto": "«Hito histórico: SpaceX recupera todo su megacohete 🚀» está despegando: +27 vistas en la última hora (×8 su media)",
   "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
   "url": "https://youtu.be/8pwYUpvLXT0"
+ },
+ {
+  "t": "2026-12-24T08:39:47+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Dramático rescate de mineros en Bolivia , Desoladora Navidad entre las ruinas de G, EE. UU. y China prorrogan su tregua come, Las claves del pacto comercial entre Was, Hacienda roza los 160.000 millones de IR)"
+ },
+ {
+  "t": "2026-12-24T08:39:50+00:00",
+  "tipo": "programado",
+  "texto": "«Noticias de última hora: Navidad en Gaza y trágico rescate 🌍» subido y programado para el 24/12/2026 a las 10:04",
+  "ruta": "largos/1224-09-largo-el-mundo-en-4-horas-24-diciembre-2026",
+  "cuando": "2026-12-24T10:04:00+01:00",
+  "url": "https://youtu.be/e4rP2oLNwKE"
+ },
+ {
+  "t": "2026-12-24T08:39:52+00:00",
+  "tipo": "programado",
+  "texto": "«Tregua comercial: EE. UU. y China pactan 6 meses más 🤝» subido y programado para el 24/12/2026 a las 10:24",
+  "ruta": "largos/1224-09-largo-tregua-comercial-eeuu-china-navidad",
+  "cuando": "2026-12-24T10:24:00+01:00",
+  "url": "https://youtu.be/lTpXG0ppf0Y"
+ },
+ {
+  "t": "2026-12-24T08:39:54+00:00",
+  "tipo": "programado",
+  "texto": "«Dramático rescate de mineros en Bolivia ⛏️ #Shorts» subido y programado para el 24/12/2026 a las 09:54",
+  "ruta": "shorts/1224-09-rescate-mineros-bolivia-inundacion",
+  "cuando": "2026-12-24T09:54:00+01:00",
+  "url": "https://youtu.be/vngHtaAkLzc"
+ },
+ {
+  "t": "2026-12-24T08:39:55+00:00",
+  "tipo": "programado",
+  "texto": "«Desoladora Navidad entre las ruinas de Gaza 🇵🇸 #Shorts» subido y programado para el 24/12/2026 a las 10:14",
+  "ruta": "shorts/1224-09-navidad-sin-esperanza-gaza-pizzaballa",
+  "cuando": "2026-12-24T10:14:00+01:00",
+  "url": "https://youtu.be/dOhcDK3ACNI"
+ },
+ {
+  "t": "2026-12-24T08:39:57+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. y China prorrogan su tregua comercial 🇺🇸🇨🇳 #Shorts» subido y programado para el 24/12/2026 a las 10:34",
+  "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial",
+  "cuando": "2026-12-24T10:34:00+01:00",
+  "url": "https://youtu.be/SotKjT5KoQg"
+ },
+ {
+  "t": "2026-12-24T08:39:59+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del pacto comercial entre Washington y Pekín 📉 #Shorts» subido y programado para el 24/12/2026 a las 10:54",
+  "ruta": "shorts/1224-09-claves-tregua-comercial-eeuu-china",
+  "cuando": "2026-12-24T10:54:00+01:00",
+  "url": "https://youtu.be/SGqNLMY0zss"
+ },
+ {
+  "t": "2026-12-24T08:40:01+00:00",
+  "tipo": "programado",
+  "texto": "«Hacienda roza los 160.000 millones de IRPF 🇪🇸 #Shorts» subido y programado para el 24/12/2026 a las 11:14",
+  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
+  "cuando": "2026-12-24T11:14:00+01:00",
+  "url": "https://youtu.be/bwtyJsZi3S0"
+ },
+ {
+  "t": "2026-12-24T08:40:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1224-09-largo-el-mundo-en-4-horas-24-diciembre-2026"
+ },
+ {
+  "t": "2026-12-24T08:40:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1224-09-largo-tregua-comercial-eeuu-china-navidad"
+ },
+ {
+  "t": "2026-12-24T08:40:07+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-09-rescate-mineros-bolivia-inundacion"
+ },
+ {
+  "t": "2026-12-24T08:40:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-09-navidad-sin-esperanza-gaza-pizzaballa"
+ },
+ {
+  "t": "2026-12-24T08:40:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial"
+ },
+ {
+  "t": "2026-12-24T08:40:11+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-09-claves-tregua-comercial-eeuu-china"
+ },
+ {
+  "t": "2026-12-24T08:40:12+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Cadena perpetua para el 'Pelicot británico' ⚖️» está despegando: +28 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
+  "url": "https://youtu.be/lzICkVLXfkg"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Emergencia en el espacio 🚀» está despegando: +136 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1222-13-averia-estacion-espacial",
+  "url": "https://youtu.be/GuM3GrPcI6k"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪» está despegando: +163 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
+  "url": "https://youtu.be/tEMcuPG_tc0"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Claves de la tragedia en Perú 🌍» está despegando: +107 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/1222-21-contexto-avalancha-peru",
+  "url": "https://youtu.be/fBz2_rX8h1E"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán promete venganza tras ataque en Irak 🇮🇷» está despegando: +188 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1222-21-iran-venganza-irak",
+  "url": "https://youtu.be/24yamIwWrtE"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Polonia frustra complot de espionaje ruso 🇵🇱» está despegando: +41 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/1222-21-polonia-frustra-sabotaje",
+  "url": "https://youtu.be/72L49wbYK1k"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Hito histórico: SpaceX recupera todo su megacohete 🚀» está despegando: +26 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
+  "url": "https://youtu.be/8pwYUpvLXT0"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱» está despegando: +49 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
+  "url": "https://youtu.be/9LQXNcHcxNs"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«Adiós a una leyenda: muere Clint Eastwood a los 96 años 🎬» está despegando: +104 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine",
+  "url": "https://youtu.be/VWYnM5fhS8I"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "alerta",
+  "texto": "«El legado imborrable de Clint Eastwood 🎥» está despegando: +441 vistas en la última hora (×11 su media)",
+  "ruta": "shorts/1223-05-legado-clint-eastwood-cine",
+  "url": "https://youtu.be/w1nZFYU18hY"
+ },
+ {
+  "t": "2026-12-24T08:40:19+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

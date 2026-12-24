@@ -1092,5 +1092,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-vecino-wifi-lento-1220-parte-3» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-vecino-wifi-lento-1220-parte-3"
+ },
+ {
+  "t": "2026-12-24T04:23:31+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? ¿Le cedes tu turno festivo a un compañero? · Parte 3/3 🤔» está despegando: +133 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/que-harias-turno-de-navidad-1217-parte-3",
+  "url": "https://youtu.be/2LOI2hNg_Q8"
  }
 ]

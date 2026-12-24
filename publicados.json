@@ -5708,7 +5708,8 @@
   "subido": "2026-12-24T16:35:40+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T20:29:46+00:00"
  },
  {
   "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard",
@@ -5719,7 +5720,8 @@
   "subido": "2026-12-24T16:35:40+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T20:29:46+00:00"
  },
  {
   "ruta": "shorts/1224-17-onu-nombra-lider-temporal",
@@ -5730,7 +5732,8 @@
   "subido": "2026-12-24T16:35:40+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T20:29:46+00:00"
  },
  {
   "ruta": "shorts/1224-17-contexto-liderazgo-onu",
@@ -5741,7 +5744,8 @@
   "subido": "2026-12-24T16:35:40+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T20:29:46+00:00"
  },
  {
   "ruta": "shorts/1224-17-atentado-funeral-pakistan",
@@ -5752,7 +5756,8 @@
   "subido": "2026-12-24T16:35:40+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-24T20:29:46+00:00"
  },
  {
   "ruta": "shorts/1224-17-alerta-pimienta-toxica",
@@ -5761,6 +5766,29 @@
   "url": "https://youtu.be/3K6ByKx-WZ0",
   "publicar_local": "2026-12-24T18:50:00+01:00",
   "subido": "2026-12-24T16:35:40+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-24T20:29:46+00:00"
+ },
+ {
+  "ruta": "largos/1224-21-largo-el-mundo-en-4-horas-24-dic-2026",
+  "franja": "fijo",
+  "youtube": "lHMQIzOE42c",
+  "url": "https://youtu.be/lHMQIzOE42c",
+  "publicar_local": "2026-12-24T21:54:00+01:00",
+  "subido": "2026-12-24T20:29:46+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial",
+  "franja": "fijo",
+  "youtube": "VdvSspv3e2w",
+  "url": "https://youtu.be/VdvSspv3e2w",
+  "publicar_local": "2026-12-24T21:44:00+01:00",
+  "subido": "2026-12-24T20:29:46+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Nunca",
+ "escenas": [
+  {
+   "texto": "NUNCA dejes a tu perro fuera cuando hay tormenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si oyes un trueno, el rayo *ya puede alcanzarte*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Nunca lo ates a un árbol o a una valla: son lo más peligroso.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Muchos perros sufren con el ruido: se esconden, tiemblan, jadean.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Métele en casa, lejos de ventanas, y quédate con él.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿A tu perro le dan miedo las tormentas? Cuéntalo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

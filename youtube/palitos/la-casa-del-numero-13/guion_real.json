@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Relato de ficción original.",
+ "cine": true,
+ "titulo": "Número 13",
+ "escenas": [
+  {
+   "texto": "Te mudas a la calle Olmo, número trece. Es *muy barata*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3456/3456-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La primera noche oyes pasos en el piso de arriba.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5300/5300-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero *no hay piso de arriba*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41512/41512-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "A la mañana siguiente, la vecina te mira desde la ventana.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "«¿Sigues ahí?», te dice. «Nadie dura más de una semana.»",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2362/2362-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Esa noche, los pasos *bajan por la escalera*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3461/3461-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y se paran… *detrás de tu puerta*. ¿Abrirías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35189/35189-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

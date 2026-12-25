@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Ojos",
+ "escenas": [
+  {
+   "texto": "Acabas de parpadear. Y *no te has dado cuenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32325/32325-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo haces entre *quince y veinte veces por minuto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22979/22979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Más de *catorce mil veces al día*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20962/20962-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Sirve para limpiar y mantener húmedo el ojo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y al mirar una pantalla parpadeas *menos*. Parpadea ahora.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32325/32325-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

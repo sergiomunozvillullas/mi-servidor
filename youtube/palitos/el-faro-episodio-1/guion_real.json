@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ficción original.",
+ "cine": true,
+ "titulo": "El Faro",
+ "escenas": [
+  {
+   "texto": "Eres el nuevo farero. Llegas en barca, de *noche*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8123/8123-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El anterior no está. Solo te ha dejado una nota.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "«No apagues la luz. *Nunca*.»",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48919/48919-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Subes los 112 escalones. La lámpara gira sola.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4451/4451-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y entonces, desde el mar, alguien *te saluda con una linterna*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero tú estás solo en la isla. ¿Contestas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

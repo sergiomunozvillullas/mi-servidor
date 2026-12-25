@@ -1,0 +1,20 @@
+{
+ "carpeta": "terror",
+ "serie": "El Faro",
+ "episodio": 1,
+ "tema": "el faro episodio 1",
+ "titulo": "EL FARO · Episodio 1: El relevo 🌊",
+ "descripcion": "Mini serie original de terror en segunda persona (ficción creada con IA). Imágenes reales de Mixkit; no son de ningún lugar real. Eres el nuevo farero y llegas a una isla donde algo no va bien.",
+ "fuentes": [
+  "Ficción original del canal"
+ ],
+ "hashtags": [
+  "#terror",
+  "#miniserie",
+  "#elfaro",
+  "#ficcion"
+ ],
+ "miniatura": "EL *FARO*",
+ "ambiente_forzado": "terror",
+ "estilo": "cine"
+}

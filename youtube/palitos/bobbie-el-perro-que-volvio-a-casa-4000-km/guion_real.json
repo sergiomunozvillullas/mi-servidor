@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes de Bobbie.",
+ "cine": true,
+ "titulo": "Bobbie",
+ "escenas": [
+  {
+   "texto": "Un perro perdido a 4.000 kilómetros de casa. Esta Navidad, su historia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33018/33018-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Bobbie, un collie, se perdió en Indiana en 1923 durante un viaje familiar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26054/26054-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Su familia lo buscó… y pensó que *no volvería*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero Bobbie *echó a andar* hacia su casa, en Oregón.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25225/25225-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Meses después, en pleno invierno, apareció a la puerta: *flaco, con las patas heridas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45826/45826-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Un perro que cruzó el país por volver con los suyos. Feliz Navidad, y abraza a tu mascota.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2707/2707-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-18T20:21+00:00",
-  "titulo": "El Gobierno remite 2.200 folios para el traspaso de poderes 🇪🇸",
-  "slug": "1218-21-gobierno-envia-2200-paginas-para-traspaso-de-poderes"
- },
- {
-  "t": "2026-12-18T20:30+00:00",
-  "titulo": "Terremoto en Japón y 2.200 páginas de traspaso político 🌍",
-  "slug": "1218-21-largo-terremoto-japon-traspaso-espana-fiscalia-vox"
- },
- {
-  "t": "2026-12-19T00:13+00:00",
-  "titulo": "Luigi Mangione, condenado a 35 años de prisión ⚖️",
-  "slug": "1219-01-luigi-mangione-condenado-35-anos-prision"
- },
- {
-  "t": "2026-12-19T00:15+00:00",
-  "titulo": "Trump anuncia una cumbre con Kim Jong-un en 2027 🌐",
-  "slug": "1219-01-trump-anuncia-reunion-kim-jong-un-2027"
- },
- {
-  "t": "2026-12-19T00:18+00:00",
-  "titulo": "Estonia advierte: Moscú prepara un posible ataque a la OTAN ⚠️",
-  "slug": "1219-01-estonia-advierte-preparativos-rusos-ataque-otan"
- },
- {
-  "t": "2026-12-19T00:20+00:00",
-  "titulo": "La ONU aprueba retirar sus cascos azules de Líbano 🇺🇳",
-  "slug": "1219-01-onu-aprueba-retirada-cascos-azules-libano"
- },
- {
-  "t": "2026-12-19T00:30+00:00",
-  "titulo": "Mangione condenado, cumbre Trump-Kim y alarma en la OTAN 🌍",
-  "slug": "1219-01-largo-noticias-mundo-19-diciembre-2026"
- },
- {
   "t": "2026-12-19T08:13+00:00",
   "titulo": "Ola de ciberataques expone los datos de millones en España 💻",
   "slug": "1219-09-ciberataques-masivos-datos-espana"
@@ -998,5 +963,40 @@
   "t": "2026-12-25T00:38+00:00",
   "titulo": "Tormenta invernal golpea EE.UU. 🎄",
   "slug": "1225-01-largo-tormenta-navidad-eeuu"
+ },
+ {
+  "t": "2026-12-25T04:13+00:00",
+  "titulo": "Tregua de Navidad en Ucrania bajo acusaciones mutuas 🕊️",
+  "slug": "1225-05-tregua-navidad-ucrania-rusia-acusaciones"
+ },
+ {
+  "t": "2026-12-25T04:15+00:00",
+  "titulo": "Las claves de la tregua navideña en Ucrania 🇺🇸",
+  "slug": "1225-05-claves-tregua-navidad-ucrania-eeuu"
+ },
+ {
+  "t": "2026-12-25T04:16+00:00",
+  "titulo": "Veinte muertos en una fábrica militar en Serbia 💥",
+  "slug": "1225-05-serbia-explosion-fabrica-armas-rusia"
+ },
+ {
+  "t": "2026-12-25T04:18+00:00",
+  "titulo": "Llegan los precios dinámicos al supermercado 🛒",
+  "slug": "1225-05-precios-dinamicos-supermercados-espana-ia"
+ },
+ {
+  "t": "2026-12-25T04:20+00:00",
+  "titulo": "León XIV pide paz y dignidad en su segunda Navidad 🇻🇦",
+  "slug": "1225-05-papa-leon-xiv-mensaje-navidad-paz"
+ },
+ {
+  "t": "2026-12-25T04:31+00:00",
+  "titulo": "Tregua frágil en Ucrania, emergencia espacial y tensión en Serbia 🌍",
+  "slug": "1225-05-largo-mundo-4-horas-25-diciembre-2026"
+ },
+ {
+  "t": "2026-12-25T04:31+00:00",
+  "titulo": "Tregua de Navidad en Ucrania: ¿Paz o pausa? 🎄",
+  "slug": "1225-05-largo-tregua-navidad-ucrania-rusia"
  }
 ]

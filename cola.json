@@ -2981,6 +2981,48 @@
    "fecha": "2026-12-25",
    "hora": "03:13",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026",
+   "fecha": "2026-12-25",
+   "hora": "05:56",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia",
+   "fecha": "2026-12-25",
+   "hora": "06:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones",
+   "fecha": "2026-12-25",
+   "hora": "05:46",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu",
+   "fecha": "2026-12-25",
+   "hora": "06:06",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia",
+   "fecha": "2026-12-25",
+   "hora": "06:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia",
+   "fecha": "2026-12-25",
+   "hora": "06:46",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz",
+   "fecha": "2026-12-25",
+   "hora": "07:06",
+   "ahora": true
   }
  ]
 }

@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-19T20:48:26+00:00",
-  "tipo": "programado",
-  "texto": "«Francia moviliza a 70.000 agentes ante el riesgo de disturbios 🛡️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/WHKhZNI1J4s"
- },
- {
-  "t": "2026-12-19T20:48:28+00:00",
-  "tipo": "programado",
-  "texto": "«La borrasca Diane activa la alerta roja en el norte de España 🌊 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/i7yncQRxuC8"
- },
- {
-  "t": "2026-12-19T20:48:31+00:00",
-  "tipo": "programado",
-  "texto": "«Francia se blinda y España mira a la Lotería 🚨» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/-NOKzSj6MJ4"
- },
- {
-  "t": "2026-12-19T20:48:32+00:00",
-  "tipo": "programado",
-  "texto": "«Tensión en Gaza: Israel avisa de un despliegue largo ⚠️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/7hXbUFZskr0"
- },
- {
-  "t": "2026-12-19T20:48:34+00:00",
-  "tipo": "programado",
-  "texto": "«Choque histórico en Reino Unido por la Cámara de los Lores 🇬🇧 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/US8c3Q9l5xI"
- },
- {
-  "t": "2026-12-19T20:48:36+00:00",
-  "tipo": "programado",
-  "texto": "«El papa León XIV recibe a Juan Carlos I en el Vaticano 🇻🇦 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/38rr-EwqR_8"
- },
- {
-  "t": "2026-12-19T20:48:37+00:00",
-  "tipo": "programado",
-  "texto": "«Llegan casi 300 migrantes a El Hierro en dos cayucos 🌊 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/38HTWydibTA"
- },
- {
   "t": "2026-12-19T20:48:39+00:00",
   "tipo": "programado",
   "texto": "«Crisis en Serbia y tensión en Alemania 🌍» subido y programado para el 19/12/2026 a las 22:13",
@@ -3411,5 +3355,18 @@
   "tipo": "borrado",
   "texto": "MP4 de «1224-21-emergencia-navidena-en-la-estacion-espacial» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial"
+ },
+ {
+  "t": "2026-12-25T04:31:28+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Tregua de Navidad en Ucrania bajo acusac, Las claves de la tregua navideña en Ucra, Veinte muertos en una fábrica militar en, Llegan los precios dinámicos al supermer, León XIV pide paz y dignidad en su segun)"
+ },
+ {
+  "t": "2026-12-25T04:31:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Atentado suicida en un funeral en Pakistán 🇵🇰» está despegando: +67 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/1224-13-atentado-pakistan-funeral",
+  "url": "https://youtu.be/2b1yNsm_CYo"
  }
 ]

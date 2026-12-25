@@ -1,0 +1,23 @@
+{
+ "archivo": "y_no_lo_voy_a_hacer.wav",
+ "titulo": "Y no lo voy a hacer",
+ "letra": "",
+ "descripcion": "",
+ "hashtags": "#musica #cantante #nuevamusica #parati #fyp",
+ "inicio": 45.0,
+ "duracion": 41.0,
+ "paleta": "neon",
+ "escena": "rojo",
+ "estilo": "estetico",
+ "tematica": "chica aesthetic",
+ "filtro": "calido",
+ "letra_animada": "rojo",
+ "modos_mezcla": [],
+ "idioma": "es",
+ "modelo": "large-v3",
+ "separar_voz": true,
+ "solo_letra": false,
+ "publicar": false,
+ "modo": "directo",
+ "privacidad": "PUBLIC_TO_EVERYONE"
+}

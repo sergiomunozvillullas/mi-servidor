@@ -1,17 +1,5 @@
 [
  {
-  "t": "2026-12-19T20:48:46+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas"
- },
- {
-  "t": "2026-12-19T20:48:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte"
- },
- {
   "t": "2026-12-19T20:48:48+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3367,5 +3355,179 @@
   "texto": "«Hacienda roza los 160.000 millones de IRPF 🇪🇸» está despegando: +28 vistas en la última hora (×3 su media)",
   "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
   "url": "https://youtu.be/bwtyJsZi3S0"
+ },
+ {
+  "t": "2026-12-25T12:34:47+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Irán amenaza con paralizar el petróleo s, Rusia frustra un atentado contra un alto, Huelga nacional de repartidores de comid, Sánchez se despide de las tropas y desta)"
+ },
+ {
+  "t": "2026-12-25T12:34:49+00:00",
+  "tipo": "programado",
+  "texto": "«Tregua frágil en Ucrania, emergencia espacial y tensión en Serbia 🌍» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/H0cnUuOIaMY"
+ },
+ {
+  "t": "2026-12-25T12:34:51+00:00",
+  "tipo": "programado",
+  "texto": "«Tregua de Navidad en Ucrania: ¿Paz o pausa? 🎄» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/2F1H5oXwS_w"
+ },
+ {
+  "t": "2026-12-25T12:34:53+00:00",
+  "tipo": "programado",
+  "texto": "«Tregua de Navidad en Ucrania bajo acusaciones mutuas 🕊️ #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/CZZaU9zHqEo"
+ },
+ {
+  "t": "2026-12-25T12:34:55+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves de la tregua navideña en Ucrania 🇺🇸 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/ZYGdp_WbQG0"
+ },
+ {
+  "t": "2026-12-25T12:34:57+00:00",
+  "tipo": "programado",
+  "texto": "«Veinte muertos en una fábrica militar en Serbia 💥 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/VZtBjrwv6PI"
+ },
+ {
+  "t": "2026-12-25T12:34:58+00:00",
+  "tipo": "programado",
+  "texto": "«Llegan los precios dinámicos al supermercado 🛒 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/-Ja5OR9OUN4"
+ },
+ {
+  "t": "2026-12-25T12:35:00+00:00",
+  "tipo": "programado",
+  "texto": "«León XIV pide paz y dignidad en su segunda Navidad 🇻🇦 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/BKSzt-hb_Xk"
+ },
+ {
+  "t": "2026-12-25T12:35:02+00:00",
+  "tipo": "programado",
+  "texto": "«España arranca legislatura y el mundo celebra Navidad 🎄» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "largos/1225-09-largo-navidad-2026-actualidad",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/pjOwCz7e_II"
+ },
+ {
+  "t": "2026-12-25T12:35:05+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania ataca con su nuevo misil 🚀» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/eDjQV5j4CR0"
+ },
+ {
+  "t": "2026-12-25T12:35:07+00:00",
+  "tipo": "programado",
+  "texto": "«Ucrania estrena misil propio contra Rusia 🚀 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/Jxzq-NEZm7Q"
+ },
+ {
+  "t": "2026-12-25T12:35:09+00:00",
+  "tipo": "programado",
+  "texto": "«El impacto del nuevo misil ucraniano 🎯 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-09-contexto-misil-ucrania",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/7Wdd2T-Axo0"
+ },
+ {
+  "t": "2026-12-25T12:35:10+00:00",
+  "tipo": "programado",
+  "texto": "«Trump frenará la exportación de chips IA 💻 #Shorts» subido y programado para el 25/12/2026 a las 13:46",
+  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
+  "cuando": "2026-12-25T13:46:47.178850+01:00",
+  "url": "https://youtu.be/p4_Lkcpzj-U"
+ },
+ {
+  "t": "2026-12-25T12:35:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026"
+ },
+ {
+  "t": "2026-12-25T12:35:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-25T12:35:18+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones"
+ },
+ {
+  "t": "2026-12-25T12:35:18+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu"
+ },
+ {
+  "t": "2026-12-25T12:35:20+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia"
+ },
+ {
+  "t": "2026-12-25T12:35:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia"
+ },
+ {
+  "t": "2026-12-25T12:35:23+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz"
+ },
+ {
+  "t": "2026-12-25T12:35:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1225-09-largo-navidad-2026-actualidad"
+ },
+ {
+  "t": "2026-12-25T12:35:24+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad"
+ },
+ {
+  "t": "2026-12-25T12:35:25+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico"
+ },
+ {
+  "t": "2026-12-25T12:35:26+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-09-contexto-misil-ucrania"
+ },
+ {
+  "t": "2026-12-25T12:35:27+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-09-trump-restriccion-chips-ia"
  }
 ]

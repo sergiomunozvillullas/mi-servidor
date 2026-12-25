@@ -13,6 +13,8 @@ import json
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -53,7 +55,14 @@ def rellenar_temas(rama, todos, ya):
     ok = []
     for n in nuevos:
         tit, tipo = str(n.get("titulo", "")).strip(), n.get("tipo")
-        if tipo in ("accidente", "avion") and tit and tit.lower() not in vistos and wikipedia(tit)[1]:
+        if tipo not in ("accidente", "avion") or not tit or tit.lower() in vistos:
+            continue
+        try:
+            existe = wikipedia(tit)[1]
+        except Exception as e:  # un tema que no se puede comprobar se salta; no para la tanda
+            N.aviso(f"  (tema saltado, Wikipedia no respondió: {tit[:60]} {str(e)[:60]})")
+            continue
+        if existe:
             ok.append(f"{tipo}|{tit}")
             vistos.add(tit.lower())
     if ok:
@@ -66,7 +75,13 @@ def wikipedia(titulo, max_chars=9000):
     """Texto del artículo de Wikipedia en español (si el título exacto no existe, el primer resultado de búsqueda)."""
     def q(**p):
         url = "https://es.wikipedia.org/w/api.php?" + urllib.parse.urlencode({"format": "json", **p})
-        return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
+        for intento in range(4):  # Wikipedia limita las peticiones (429) o se satura (5xx): espera y vuelve a probar
+            try:
+                return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 500, 502, 503, 504) or intento == 3:
+                    raise
+                time.sleep(10 * (intento + 1))
     for t in (titulo, None):
         if t is None:
             hits = q(action="query", list="search", srsearch=titulo, srlimit=1).get("query", {}).get("search", [])

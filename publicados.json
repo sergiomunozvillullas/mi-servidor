@@ -5780,7 +5780,8 @@
   "subido": "2026-12-24T20:29:46+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-25T00:38:43+00:00"
  },
  {
   "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial",
@@ -5791,6 +5792,7 @@
   "subido": "2026-12-24T20:29:46+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-25T00:38:43+00:00"
  }
 ]

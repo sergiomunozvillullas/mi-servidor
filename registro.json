@@ -1,126 +1,5 @@
 [
  {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
-  "url": "https://youtu.be/k7TkIazoD-s"
- },
- {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di",
-  "url": "https://youtu.be/cFg9nakK6so"
- },
- {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros",
-  "url": "https://youtu.be/110bocjpyO8"
- },
- {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "alerta",
-  "texto": "«Ola de ciberataques expone los datos de millones en España 💻» está despegando: +118 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
-  "url": "https://youtu.be/0xNr8rKUyUw"
- },
- {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "alerta",
-  "texto": "«Francia aprueba sus presupuestos de 2027 tras cuatro mociones 🇫🇷» está despegando: +40 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
-  "url": "https://youtu.be/TQNwgWDsqS8"
- },
- {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia extiende más de cien sabotajes en territorio europeo ⚠️» está despegando: +113 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
-  "url": "https://youtu.be/1MaziVRME8g"
- },
- {
-  "t": "2026-12-19T16:35:01+00:00",
-  "tipo": "alerta",
-  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +98 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
-  "url": "https://youtu.be/k7TkIazoD-s"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-09-largo-eeuu-cuba-ciberataques-psoe-vox» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1219-09-largo-eeuu-cuba-ciberataques-psoe-vox"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-09-ciberataques-masivos-datos-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-09-francia-presupuestos-2027-lecornu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-09-rusia-guerra-hibrida-sabotajes-europa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-09-fiscalia-europea-investigacion-vox-fondos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1219-13-largo-ataques-en-rusia-amenazas-a-cuba-y-borrasca-di"
- },
- {
-  "t": "2026-12-19T16:35:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1219-13-largo-ataques-ucrania-refinerias-rusia-evacuados-ros"
- },
- {
-  "t": "2026-12-19T20:48:18+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (EE. UU. culpa al espionaje ruso de la ex, ¿Por qué la explosión en Serbia alarma a, Venezuela publica una lista de mil indul, EE. UU. prepara la deportación de miles , Dimite un líder de Google alertando de u)"
- },
- {
-  "t": "2026-12-19T20:48:20+00:00",
-  "tipo": "programado",
-  "texto": "«Ucrania golpea refinerías rusas y fuerza evacuaciones 💥 #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-13-ucrania-ataca-refinerias-rusia-evacuaciones",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/eOmZhiNKVVE"
- },
- {
-  "t": "2026-12-19T20:48:22+00:00",
-  "tipo": "programado",
-  "texto": "«Por qué Ucrania bombardea el corazón petrolero ruso ⛽ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/Ed746uiP4Vs"
- },
- {
-  "t": "2026-12-19T20:48:24+00:00",
-  "tipo": "programado",
-  "texto": "«El virus MERS reaparece en China tras más de diez años ⚠️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte",
-  "cuando": "2026-12-19T22:00:18.524879+01:00",
-  "url": "https://youtu.be/PRYNgEIkA2g"
- },
- {
   "t": "2026-12-19T20:48:26+00:00",
   "tipo": "programado",
   "texto": "«Francia moviliza a 70.000 agentes ante el riesgo de disturbios 🛡️ #Shorts» subido y programado para el 19/12/2026 a las 22:00",
@@ -3487,5 +3366,50 @@
   "tipo": "borrado",
   "texto": "MP4 de «1224-17-alerta-pimienta-toxica» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1224-17-alerta-pimienta-toxica"
+ },
+ {
+  "t": "2026-12-25T00:38:43+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Caos en EE. UU. por tormenta invernal ❄️, El impacto de la tormenta en EE. UU., El mensaje de paz del Rey Felipe VI 👑, Corea del Norte frena el envío de armas , Tragedia rusa en Dubái 🇦🇪)"
+ },
+ {
+  "t": "2026-12-25T00:38:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1224-21-largo-el-mundo-en-4-horas-24-dic-2026",
+  "url": "https://youtu.be/lHMQIzOE42c"
+ },
+ {
+  "t": "2026-12-25T00:38:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial",
+  "url": "https://youtu.be/VdvSspv3e2w"
+ },
+ {
+  "t": "2026-12-25T00:38:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Hacienda roza los 160.000 millones de IRPF 🇪🇸» está despegando: +39 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
+  "url": "https://youtu.be/bwtyJsZi3S0"
+ },
+ {
+  "t": "2026-12-25T00:38:57+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-25T00:38:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-21-largo-el-mundo-en-4-horas-24-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1224-21-largo-el-mundo-en-4-horas-24-dic-2026"
+ },
+ {
+  "t": "2026-12-25T00:38:58+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1224-21-emergencia-navidena-en-la-estacion-espacial» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial"
  }
 ]

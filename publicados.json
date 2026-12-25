@@ -1640,6 +1640,51 @@
   "subido": "2026-12-24T14:45:30+00:00",
   "estado": "private",
   "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-25T15:36:15+00:00"
+ },
+ {
+  "ruta": "shorts/cn-desastre-aereo-de-munich",
+  "franja": "fijo",
+  "youtube": "R6hNSMS5Yeg",
+  "url": "https://youtu.be/R6hNSMS5Yeg",
+  "publicar_local": "2026-12-25T19:30:00+01:00",
+  "subido": "2026-12-25T15:36:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-lz-129-hindenburg",
+  "franja": "fijo",
+  "youtube": "PlEwXkJa1aM",
+  "url": "https://youtu.be/PlEwXkJa1aM",
+  "publicar_local": "2026-12-25T21:00:00+01:00",
+  "subido": "2026-12-25T15:36:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-733-asiana-airlines",
+  "franja": "fijo",
+  "youtube": "F-0Bo5aXLI4",
+  "url": "https://youtu.be/F-0Bo5aXLI4",
+  "publicar_local": "2026-12-25T22:30:00+01:00",
+  "subido": "2026-12-25T15:36:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-611-china-airlines",
+  "franja": "fijo",
+  "youtube": "DNjoCuUVM1w",
+  "url": "https://youtu.be/DNjoCuUVM1w",
+  "publicar_local": "2026-12-25T20:30:00+01:00",
+  "subido": "2026-12-25T15:36:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
   "mini_ok": true
  }
 ]

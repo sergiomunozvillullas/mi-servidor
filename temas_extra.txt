@@ -1,0 +1,24 @@
+accidente|Desastre aéreo de Múnich
+accidente|Vuelo 733 de Asiana Airlines
+accidente|Vuelo 8250 de Aires
+accidente|Vuelo 518 de Santa Bárbara Airlines
+accidente|Vuelo 301 de Birgenair
+accidente|Vuelo 201 de Copa Airlines
+accidente|Vuelo 90 de Air Florida
+accidente|Vuelo 222 de TransAsia Airways
+accidente|Vuelo 125 de Aeroflot
+accidente|Accidente del C-130 de la Fuerza Aérea Chilena en 2019
+accidente|Vuelo 92 de British Midland
+avion|Aeropuerto de Heathrow
+avion|Eurofighter Typhoon
+avion|Aeropuerto de Barajas
+avion|Chuck Yeager
+avion|Sukhoi Su-57
+avion|Aeropuerto de París-Charles de Gaulle
+avion|Bessie Coleman
+avion|Saab 340
+avion|Aeropuerto Internacional de Los Ángeles
+avion|Igor Sikorsky
+avion|Dassault Rafale
+avion|Aeropuerto de Kansai
+avion|Fokker 100

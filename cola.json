@@ -792,6 +792,26 @@
    "ruta": "largos/cn-tragedia-del-vuelo-990-de-egyptair",
    "fecha": "2026-12-24",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-desastre-aereo-de-munich",
+   "fecha": "2026-12-25",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-lz-129-hindenburg",
+   "fecha": "2026-12-25",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-733-asiana-airlines",
+   "fecha": "2026-12-25",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-611-china-airlines",
+   "fecha": "2026-12-25",
+   "hora": "20:30"
   }
  ]
 }

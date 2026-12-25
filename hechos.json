@@ -1104,5 +1104,33 @@
   "formato": "horizontal",
   "slug": "cn-tragedia-del-vuelo-990-de-egyptair",
   "titulo": "La oscura caída del vuelo 990 de EgyptAir ✈️"
+ },
+ {
+  "t": "2026-12-25T15:15+00:00",
+  "tema": "Desastre aéreo de Múnich",
+  "formato": "vertical",
+  "slug": "cn-desastre-aereo-de-munich",
+  "titulo": "La tragedia secreta del Manchester United ✈️"
+ },
+ {
+  "t": "2026-12-25T15:22+00:00",
+  "tema": "LZ 129 Hindenburg",
+  "formato": "vertical",
+  "slug": "cn-lz-129-hindenburg",
+  "titulo": "¿Sabías que el mayor dirigible de la historia acabó en tragedia? 📉"
+ },
+ {
+  "t": "2026-12-25T15:26+00:00",
+  "tema": "Vuelo 733 de Asiana Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-733-asiana-airlines",
+  "titulo": "El trágico error del vuelo 733 ✈️"
+ },
+ {
+  "t": "2026-12-25T15:36+00:00",
+  "tema": "Vuelo 611 de China Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-611-china-airlines",
+  "titulo": "La tragedia del Boeing 747 que se desintegró en el aire ✈️"
  }
 ]

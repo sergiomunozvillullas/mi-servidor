@@ -1,141 +1,5 @@
 [
  {
-  "t": "2026-12-07T07:48:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-hughes-h-4-hercules-spruce-goose» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-hughes-h-4-hercules-spruce-goose"
- },
- {
-  "t": "2026-12-07T07:48:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-el-derribo-del-vuelo-mh17» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-el-derribo-del-vuelo-mh17"
- },
- {
-  "t": "2026-12-07T07:48:45+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-571-fuerza-aerea-uruguaya» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/cn-vuelo-571-fuerza-aerea-uruguaya"
- },
- {
-  "t": "2026-12-07T14:55:09+00:00",
-  "tipo": "programado",
-  "texto": "«El trágico error del vuelo 593 de Aeroflot ✈️ #Shorts» subido y programado para el 07/12/2026 a las 19:30",
-  "ruta": "shorts/cn-vuelo-593-aeroflot",
-  "cuando": "2026-12-07T19:30:00+01:00",
-  "url": "https://youtu.be/5ca_ad8XtAs"
- },
- {
-  "t": "2026-12-07T14:55:13+00:00",
-  "tipo": "programado",
-  "texto": "«El secreto del F-117 Nighthawk ✈️ #Shorts» subido y programado para el 07/12/2026 a las 21:00",
-  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
-  "cuando": "2026-12-07T21:00:00+01:00",
-  "url": "https://youtu.be/IdOMH_1hCPA"
- },
- {
-  "t": "2026-12-07T14:55:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
-  "url": "https://youtu.be/XD5wAYcJfbE"
- },
- {
-  "t": "2026-12-07T14:55:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
-  "url": "https://youtu.be/aLbVUPusnME"
- },
- {
-  "t": "2026-12-07T14:55:14+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka",
-  "url": "https://youtu.be/L8zR31BHo7c"
- },
- {
-  "t": "2026-12-07T14:55:15+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-593-aeroflot"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "alerta",
-  "texto": "«El caza supersónico diseñado sin cañón 🚀» está despegando: +133 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/cn-f4-phantom-ii-caza-sin-canon",
-  "url": "https://youtu.be/dA1woXbkyZo"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "alerta",
-  "texto": "«El TRÁGICO final del Concorde ✈️» está despegando: +405 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
-  "url": "https://youtu.be/XD5wAYcJfbE"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-4590-air-france-concorde» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-4590-air-france-concorde"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-el-accidente-mas-caro-de-la-historia-b2» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-5390-british-airways» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-5390-british-airways"
- },
- {
-  "t": "2026-12-07T14:55:16+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-123-japan-airlines-desastre-osutaka» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/cn-vuelo-123-japan-airlines-desastre-osutaka"
- },
- {
-  "t": "2026-12-08T07:44:37+00:00",
-  "tipo": "programado",
-  "texto": "«LaMia 2933: La tragedia del Chapecoense ✈️ #Shorts» subido y programado para el 08/12/2026 a las 12:30",
-  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
-  "cuando": "2026-12-08T12:30:00+01:00",
-  "url": "https://youtu.be/YQ0OLO_YYsA"
- },
- {
-  "t": "2026-12-08T07:44:39+00:00",
-  "tipo": "programado",
-  "texto": "«El primer vuelo supersónico de la historia 🚀 #Shorts» subido y programado para el 08/12/2026 a las 15:00",
-  "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
-  "cuando": "2026-12-08T15:00:00+01:00",
-  "url": "https://youtu.be/BH16eQGTMvY"
- },
- {
-  "t": "2026-12-08T07:44:41+00:00",
-  "tipo": "programado",
-  "texto": "«La ALARMA que sonó 52 SEGUNDOS sin ser escuchada ✈️ #Shorts» subido y programado para el 08/12/2026 a las 17:30",
-  "ruta": "shorts/cn-vuelo-3142-lapa",
-  "cuando": "2026-12-08T17:30:00+01:00",
-  "url": "https://youtu.be/_UzXTfjafJk"
- },
- {
-  "t": "2026-12-08T07:44:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-5390-british-airways",
-  "url": "https://youtu.be/U4aJ4NLEHRE"
- },
- {
   "t": "2026-12-08T07:44:42+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -4088,5 +3952,144 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-1282-alaska-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-1282-alaska-airlines"
+ },
+ {
+  "t": "2026-12-25T15:36:19+00:00",
+  "tipo": "programado",
+  "texto": "«La tragedia secreta del Manchester United ✈️ #Shorts» subido y programado para el 25/12/2026 a las 19:30",
+  "ruta": "shorts/cn-desastre-aereo-de-munich",
+  "cuando": "2026-12-25T19:30:00+01:00",
+  "url": "https://youtu.be/R6hNSMS5Yeg"
+ },
+ {
+  "t": "2026-12-25T15:36:22+00:00",
+  "tipo": "programado",
+  "texto": "«¿Sabías que el mayor dirigible de la historia acabó en tragedia? 📉 #Shorts» subido y programado para el 25/12/2026 a las 21:00",
+  "ruta": "shorts/cn-lz-129-hindenburg",
+  "cuando": "2026-12-25T21:00:00+01:00",
+  "url": "https://youtu.be/PlEwXkJa1aM"
+ },
+ {
+  "t": "2026-12-25T15:36:25+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico error del vuelo 733 ✈️ #Shorts» subido y programado para el 25/12/2026 a las 22:30",
+  "ruta": "shorts/cn-vuelo-733-asiana-airlines",
+  "cuando": "2026-12-25T22:30:00+01:00",
+  "url": "https://youtu.be/F-0Bo5aXLI4"
+ },
+ {
+  "t": "2026-12-25T15:36:29+00:00",
+  "tipo": "programado",
+  "texto": "«La tragedia del Boeing 747 que se desintegró en el aire ✈️» subido y programado para el 25/12/2026 a las 20:30",
+  "ruta": "largos/cn-vuelo-611-china-airlines",
+  "cuando": "2026-12-25T20:30:00+01:00",
+  "url": "https://youtu.be/DNjoCuUVM1w"
+ },
+ {
+  "t": "2026-12-25T15:36:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-ilyushin-il-76",
+  "url": "https://youtu.be/vJA30wq_vX0"
+ },
+ {
+  "t": "2026-12-25T15:36:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-boeing-b17-fortaleza-volante",
+  "url": "https://youtu.be/rNLg2TGK_74"
+ },
+ {
+  "t": "2026-12-25T15:36:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-desastre-aereo-de-munich"
+ },
+ {
+  "t": "2026-12-25T15:36:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-lz-129-hindenburg"
+ },
+ {
+  "t": "2026-12-25T15:36:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-733-asiana-airlines"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que cambió la aviación regional ✈️» está despegando: +33 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-historia-del-bombardier-crj",
+  "url": "https://youtu.be/LMI-3cV4jJg"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que cambió el mundo ✈️» está despegando: +22 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-douglas-dc-3-leyenda",
+  "url": "https://youtu.be/5JFxHeOssS4"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligroso defecto del DC-10 ✈️» está despegando: +111 vistas en la última hora (×14 su media)",
+  "ruta": "shorts/cn-el-defecto-oculto-del-dc-10",
+  "url": "https://youtu.be/pLI7MBDL230"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El trirreactor que cambió la aviación ✈️» está despegando: +178 vistas en la última hora (×28 su media)",
+  "ruta": "shorts/cn-historia-del-md11",
+  "url": "https://youtu.be/Y8yqFHRXhuQ"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que casi quiebra a un gigante ✈️» está despegando: +47 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-la-historia-del-lockheed-tristar",
+  "url": "https://youtu.be/D3-BcZX2yT4"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El icónico transporte militar que lleva 70 años volando ✈️» está despegando: +212 vistas en la última hora (×21 su media)",
+  "ruta": "shorts/cn-lockheed-c-130-hercules",
+  "url": "https://youtu.be/3XbbWnatsP4"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante de carga que transporta locomotoras ✈️» está despegando: +278 vistas en la última hora (×25 su media)",
+  "ruta": "shorts/cn-antonov-an-124-historia",
+  "url": "https://youtu.be/nXP9EY4HGGI"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante soviético que desafió al destino ✈️» está despegando: +275 vistas en la última hora (×23 su media)",
+  "ruta": "shorts/cn-ilyushin-il-76",
+  "url": "https://youtu.be/vJA30wq_vX0"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El bombardero que cambió la guerra ✈️» está despegando: +365 vistas en la última hora (×21 su media)",
+  "ruta": "shorts/cn-boeing-b17-fortaleza-volante",
+  "url": "https://youtu.be/rNLg2TGK_74"
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-25T15:36:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-boeing-b17-fortaleza-volante» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-boeing-b17-fortaleza-volante"
  }
 ]

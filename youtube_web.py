@@ -276,6 +276,8 @@ def _datos():
                        + ([f"{meta['serie']} · Serie completa"] if meta.get("serie") else [])
                        + (["Shorts ⚡"] if ruta.startswith("shorts/") else []),
              "episodio": meta.get("episodio")}
+        if p and p.get("youtube"):  # ya está en YouTube: la miniatura la sirve YouTube (no ocupa el servidor)
+            v["miniatura"] = f"https://i.ytimg.com/vi/{p['youtube']}/mqdefault.jpg"
         if p:
             s = est.get("videos", {}).get(p["youtube"], {})
             cuando_pub = datetime.fromisoformat(p["publicar_local"])
@@ -423,7 +425,10 @@ def miniatura():
         return "", 404
     def traer():  # la miniatura de diseño (la misma que en YouTube) y, si no hay, el fotograma
         for ext in (".mini.jpg", ".jpg"):
-            r = vc._gh("GET", f"/contents/{ruta}{ext}?ref={_rama()}", timeout=30, headers={"Accept": "application/vnd.github.raw"})
+            try:  # raw: rápido y sin cupo
+                r = requests.get(f"https://raw.githubusercontent.com/{vc.almacen.REPO}/{_rama()}/{ruta}{ext}", timeout=10)
+            except requests.RequestException:
+                continue
             if r.status_code == 200:
                 return r.content
         return b""

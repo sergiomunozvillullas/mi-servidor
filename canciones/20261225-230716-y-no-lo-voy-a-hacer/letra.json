@@ -1,0 +1,574 @@
+[
+ [
+  {
+   "texto": "Escúchame,",
+   "inicio": 0.0,
+   "fin": 0.44
+  },
+  {
+   "texto": "no",
+   "inicio": 0.82,
+   "fin": 1.62
+  },
+  {
+   "texto": "pares",
+   "inicio": 1.62,
+   "fin": 2.08
+  }
+ ],
+ [
+  {
+   "texto": "de",
+   "inicio": 2.08,
+   "fin": 2.2
+  },
+  {
+   "texto": "llamar,",
+   "inicio": 2.2,
+   "fin": 2.62
+  },
+  {
+   "texto": "tengo",
+   "inicio": 2.62,
+   "fin": 2.92
+  }
+ ],
+ [
+  {
+   "texto": "en",
+   "inicio": 2.92,
+   "fin": 3.1
+  },
+  {
+   "texto": "mi",
+   "inicio": 3.1,
+   "fin": 3.24
+  },
+  {
+   "texto": "cama,",
+   "inicio": 3.24,
+   "fin": 3.44
+  },
+  {
+   "texto": "su",
+   "inicio": 3.58,
+   "fin": 3.68
+  },
+  {
+   "texto": "ropa",
+   "inicio": 3.68,
+   "fin": 4.0
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 4.0,
+   "fin": 4.16
+  },
+  {
+   "texto": "ya",
+   "inicio": 4.16,
+   "fin": 4.34
+  },
+  {
+   "texto": "he",
+   "inicio": 4.34,
+   "fin": 4.46
+  },
+  {
+   "texto": "doblado.",
+   "inicio": 4.46,
+   "fin": 5.18
+  }
+ ],
+ [
+  {
+   "texto": "Bícele",
+   "inicio": 5.6,
+   "fin": 6.02
+  },
+  {
+   "texto": "o",
+   "inicio": 6.02,
+   "fin": 6.16
+  },
+  {
+   "texto": "dragón,",
+   "inicio": 6.16,
+   "fin": 6.52
+  },
+  {
+   "texto": "no",
+   "inicio": 6.66,
+   "fin": 6.74
+  },
+  {
+   "texto": "importa",
+   "inicio": 6.74,
+   "fin": 7.02
+  },
+  {
+   "texto": "nada,",
+   "inicio": 7.02,
+   "fin": 7.44
+  }
+ ],
+ [
+  {
+   "texto": "vea",
+   "inicio": 7.58,
+   "fin": 7.88
+  },
+  {
+   "texto": "tu",
+   "inicio": 7.88,
+   "fin": 8.0
+  },
+  {
+   "texto": "cara",
+   "inicio": 8.0,
+   "fin": 8.32
+  },
+  {
+   "texto": "en",
+   "inicio": 8.32,
+   "fin": 8.5
+  },
+  {
+   "texto": "el",
+   "inicio": 8.5,
+   "fin": 8.56
+  },
+  {
+   "texto": "bajo.",
+   "inicio": 8.56,
+   "fin": 8.84
+  }
+ ],
+ [
+  {
+   "texto": "No",
+   "inicio": 9.32,
+   "fin": 9.48
+  },
+  {
+   "texto": "sé",
+   "inicio": 9.48,
+   "fin": 9.66
+  },
+  {
+   "texto": "si",
+   "inicio": 9.66,
+   "fin": 9.8
+  },
+  {
+   "texto": "la",
+   "inicio": 9.8,
+   "fin": 9.98
+  },
+  {
+   "texto": "afo,",
+   "inicio": 9.98,
+   "fin": 10.26
+  },
+  {
+   "texto": "si",
+   "inicio": 10.32,
+   "fin": 10.66
+  },
+  {
+   "texto": "es",
+   "inicio": 10.66,
+   "fin": 10.84
+  },
+  {
+   "texto": "el",
+   "inicio": 10.84,
+   "fin": 10.98
+  },
+  {
+   "texto": "fondo,",
+   "inicio": 10.98,
+   "fin": 11.26
+  }
+ ],
+ [
+  {
+   "texto": "que",
+   "inicio": 11.54,
+   "fin": 11.54
+  },
+  {
+   "texto": "tengo",
+   "inicio": 11.54,
+   "fin": 11.76
+  },
+  {
+   "texto": "ahora",
+   "inicio": 11.76,
+   "fin": 12.08
+  },
+  {
+   "texto": "trabajado.",
+   "inicio": 12.08,
+   "fin": 12.98
+  }
+ ],
+ [
+  {
+   "texto": "Visita",
+   "inicio": 13.24,
+   "fin": 13.7
+  },
+  {
+   "texto": "mi",
+   "inicio": 13.7,
+   "fin": 13.88
+  },
+  {
+   "texto": "almohada.",
+   "inicio": 13.88,
+   "fin": 14.52
+  }
+ ],
+ [
+  {
+   "texto": "Venga",
+   "inicio": 15.44,
+   "fin": 16.0
+  },
+  {
+   "texto": "a",
+   "inicio": 16.0,
+   "fin": 16.42
+  },
+  {
+   "texto": "la",
+   "inicio": 16.42,
+   "fin": 16.52
+  },
+  {
+   "texto": "canción,",
+   "inicio": 16.52,
+   "fin": 16.84
+  }
+ ],
+ [
+  {
+   "texto": "sé",
+   "inicio": 17.08,
+   "fin": 17.26
+  },
+  {
+   "texto": "que",
+   "inicio": 17.26,
+   "fin": 17.48
+  },
+  {
+   "texto": "estás",
+   "inicio": 17.48,
+   "fin": 17.74
+  },
+  {
+   "texto": "escuchando",
+   "inicio": 17.74,
+   "fin": 18.7
+  }
+ ],
+ [
+  {
+   "texto": "por",
+   "inicio": 18.7,
+   "fin": 19.04
+  },
+  {
+   "texto": "si",
+   "inicio": 19.04,
+   "fin": 19.32
+  },
+  {
+   "texto": "vuelvo",
+   "inicio": 19.32,
+   "fin": 19.8
+  },
+  {
+   "texto": "a",
+   "inicio": 19.8,
+   "fin": 20.1
+  },
+  {
+   "texto": "tus",
+   "inicio": 20.1,
+   "fin": 20.28
+  },
+  {
+   "texto": "pies",
+   "inicio": 20.28,
+   "fin": 20.54
+  }
+ ],
+ [
+  {
+   "texto": "y",
+   "inicio": 20.54,
+   "fin": 20.72
+  },
+  {
+   "texto": "no",
+   "inicio": 20.72,
+   "fin": 21.0
+  },
+  {
+   "texto": "lo",
+   "inicio": 21.0,
+   "fin": 21.22
+  },
+  {
+   "texto": "puedo",
+   "inicio": 21.22,
+   "fin": 21.54
+  },
+  {
+   "texto": "hacer.",
+   "inicio": 21.54,
+   "fin": 22.0
+  }
+ ],
+ [
+  {
+   "texto": "Que",
+   "inicio": 22.28,
+   "fin": 22.42
+  },
+  {
+   "texto": "estás",
+   "inicio": 22.42,
+   "fin": 22.74
+  },
+  {
+   "texto": "esperando",
+   "inicio": 22.74,
+   "fin": 23.44
+  },
+  {
+   "texto": "por",
+   "inicio": 23.44,
+   "fin": 23.88
+  },
+  {
+   "texto": "si",
+   "inicio": 23.88,
+   "fin": 24.16
+  },
+  {
+   "texto": "llamo,",
+   "inicio": 24.16,
+   "fin": 24.56
+  }
+ ],
+ [
+  {
+   "texto": "te",
+   "inicio": 24.8,
+   "fin": 24.92
+  },
+  {
+   "texto": "veo",
+   "inicio": 24.92,
+   "fin": 25.34
+  },
+  {
+   "texto": "y",
+   "inicio": 25.34,
+   "fin": 26.12
+  },
+  {
+   "texto": "no,",
+   "inicio": 26.12,
+   "fin": 26.36
+  },
+  {
+   "texto": "y",
+   "inicio": 26.42,
+   "fin": 26.62
+  },
+  {
+   "texto": "no",
+   "inicio": 26.62,
+   "fin": 26.82
+  },
+  {
+   "texto": "lo",
+   "inicio": 26.82,
+   "fin": 27.18
+  },
+  {
+   "texto": "puedo",
+   "inicio": 27.18,
+   "fin": 27.4
+  },
+  {
+   "texto": "hacer.",
+   "inicio": 27.4,
+   "fin": 28.08
+  }
+ ],
+ [
+  {
+   "texto": "Este",
+   "inicio": 28.08,
+   "fin": 29.2
+  },
+  {
+   "texto": "camino",
+   "inicio": 29.2,
+   "fin": 29.8
+  },
+  {
+   "texto": "es",
+   "inicio": 29.8,
+   "fin": 30.14
+  },
+  {
+   "texto": "mágico,",
+   "inicio": 30.14,
+   "fin": 30.82
+  }
+ ],
+ [
+  {
+   "texto": "voy",
+   "inicio": 31.18,
+   "fin": 31.38
+  },
+  {
+   "texto": "envuelto",
+   "inicio": 31.38,
+   "fin": 31.92
+  },
+  {
+   "texto": "en",
+   "inicio": 31.92,
+   "fin": 32.1
+  },
+  {
+   "texto": "la",
+   "inicio": 32.1,
+   "fin": 32.32
+  },
+  {
+   "texto": "vida",
+   "inicio": 32.32,
+   "fin": 32.6
+  }
+ ],
+ [
+  {
+   "texto": "No",
+   "inicio": 32.6,
+   "fin": 32.98
+  },
+  {
+   "texto": "puedo",
+   "inicio": 32.98,
+   "fin": 33.12
+  },
+  {
+   "texto": "pensar",
+   "inicio": 33.12,
+   "fin": 33.68
+  },
+  {
+   "texto": "de",
+   "inicio": 33.68,
+   "fin": 33.92
+  },
+  {
+   "texto": "tanto",
+   "inicio": 33.92,
+   "fin": 34.4
+  }
+ ],
+ [
+  {
+   "texto": "hasta",
+   "inicio": 34.4,
+   "fin": 34.64
+  },
+  {
+   "texto": "que",
+   "inicio": 34.64,
+   "fin": 34.86
+  },
+  {
+   "texto": "se",
+   "inicio": 34.86,
+   "fin": 35.14
+  },
+  {
+   "texto": "me",
+   "inicio": 35.14,
+   "fin": 35.6
+  },
+  {
+   "texto": "vi",
+   "inicio": 35.6,
+   "fin": 35.92
+  },
+  {
+   "texto": "bien",
+   "inicio": 35.92,
+   "fin": 36.34
+  }
+ ],
+ [
+  {
+   "texto": "Mami,",
+   "inicio": 36.34,
+   "fin": 36.82
+  },
+  {
+   "texto": "pésame,",
+   "inicio": 37.02,
+   "fin": 37.66
+  },
+  {
+   "texto": "vuélveme",
+   "inicio": 37.94,
+   "fin": 38.5
+  }
+ ],
+ [
+  {
+   "texto": "a",
+   "inicio": 38.5,
+   "fin": 38.62
+  },
+  {
+   "texto": "engañar",
+   "inicio": 38.62,
+   "fin": 39.12
+  },
+  {
+   "texto": "como",
+   "inicio": 39.12,
+   "fin": 39.44
+  },
+  {
+   "texto": "si",
+   "inicio": 39.44,
+   "fin": 39.74
+  },
+  {
+   "texto": "fuera",
+   "inicio": 39.74,
+   "fin": 40.16
+  },
+  {
+   "texto": "la...",
+   "inicio": 40.16,
+   "fin": 40.66
+  }
+ ]
+]

@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-19T20:14+00:00",
-  "titulo": "EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥",
-  "slug": "1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia"
- },
- {
-  "t": "2026-12-19T20:17+00:00",
-  "titulo": "¿Por qué la explosión en Serbia alarma a toda Europa? ⚠️",
-  "slug": "1219-21-claves-sabotaje-fabrica-armas-serbia"
- },
- {
-  "t": "2026-12-19T20:20+00:00",
-  "titulo": "Venezuela publica una lista de mil indultados 🇻🇪",
-  "slug": "1219-21-venezuela-lista-oficial-mil-indultos"
- },
- {
-  "t": "2026-12-19T20:23+00:00",
-  "titulo": "EE. UU. prepara la deportación de miles de refugiados somalíes 🇺🇸",
-  "slug": "1219-21-eeuu-trump-cancela-asilo-somalies"
- },
- {
-  "t": "2026-12-19T20:26+00:00",
-  "titulo": "Dimite un líder de Google alertando de un “Chernóbil de la IA” 🤖",
-  "slug": "1219-21-dimite-cientifico-google-avisa-chernobil-ia"
- },
- {
-  "t": "2026-12-19T20:48+00:00",
-  "titulo": "Crisis en Serbia y tensión en Alemania 🌍",
-  "slug": "1219-21-largo-el-mundo-en-4-horas-19-dic"
- },
- {
   "t": "2026-12-19T20:48+00:00",
   "titulo": "EEUU acusa a la inteligencia rusa de las explosiones en Serbia 💥",
   "slug": "1219-21-largo-eeuu-acusa-rusia-explosiones-serbia"
@@ -998,5 +968,35 @@
   "t": "2026-12-25T16:33+00:00",
   "titulo": "Finlandia confirma que derribó un misil ruso 🚨",
   "slug": "1225-17-largo-finlandia-confirma-misil-ruso"
+ },
+ {
+  "t": "2026-12-25T20:11+00:00",
+  "titulo": "Tragedia en Nigeria: 19 muertos en reparto navideño 🇳🇬",
+  "slug": "1225-21-estampida-tragedia-nigeria"
+ },
+ {
+  "t": "2026-12-25T20:12+00:00",
+  "titulo": "El peligro de las aglomeraciones en Nigeria ⚠️",
+  "slug": "1225-21-contexto-tragedia-nigeria"
+ },
+ {
+  "t": "2026-12-25T20:13+00:00",
+  "titulo": "Perú: 73 muertos tras avalancha de lodo 🇵🇪",
+  "slug": "1225-21-alud-peru-victimas"
+ },
+ {
+  "t": "2026-12-25T20:14+00:00",
+  "titulo": "Ciberataque a Iberia: datos expuestos ✈️",
+  "slug": "1225-21-ciberataque-iberia"
+ },
+ {
+  "t": "2026-12-25T20:29+00:00",
+  "titulo": "El Mundo en 4 Horas: 19 muertos en Nigeria",
+  "slug": "1225-21-largo-el-mundo-en-4-horas-25-diciembre-2026"
+ },
+ {
+  "t": "2026-12-25T20:29+00:00",
+  "titulo": "Tragedia en Nigeria: 19 muertos en una estampida navideña 🕯️",
+  "slug": "1225-21-largo-tragedia-navidad-nigeria-estampida"
  }
 ]

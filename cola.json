@@ -2995,12 +2995,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1225-09-trinidad-tobago-cuba",
-   "fecha": "2026-12-25",
-   "hora": "10:50",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1225-13-largo-mundo-en-4-horas-25-diciembre-2026",
    "fecha": "2026-12-25",
    "hora": "13:59",
@@ -3064,6 +3058,42 @@
    "ruta": "shorts/1225-17-china-avisa-trump-chips",
    "fecha": "2026-12-25",
    "hora": "18:48",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1225-21-largo-el-mundo-en-4-horas-25-diciembre-2026",
+   "fecha": "2026-12-25",
+   "hora": "21:54",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1225-21-largo-tragedia-navidad-nigeria-estampida",
+   "fecha": "2026-12-25",
+   "hora": "22:14",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-21-estampida-tragedia-nigeria",
+   "fecha": "2026-12-25",
+   "hora": "21:44",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-21-contexto-tragedia-nigeria",
+   "fecha": "2026-12-25",
+   "hora": "22:04",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-21-alud-peru-victimas",
+   "fecha": "2026-12-25",
+   "hora": "22:24",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-21-ciberataque-iberia",
+   "fecha": "2026-12-25",
+   "hora": "22:44",
    "ahora": true
   }
  ]

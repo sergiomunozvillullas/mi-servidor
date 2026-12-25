@@ -95,3 +95,11 @@ Palabras cortas («la», «no», «que», «te») pequeñas y finas; las importa
 La última palabra de la frase en cursiva de color (rojo, azul) y más grande. Cada palabra aparece justo cuando se
 canta, deslizándose con desenfoque. Notas largas: la palabra se estira mientras dura («amarteeee») con un ❤️ si es
 de amor. La frase sale con zoom y desenfoque. En un golpe fuerte, explosión de letras. Logo/sello en un parón.
+
+## 7. «Rojo y negro» — @knmilitao («Doubt», lyric video motion graphics) · 18 s · YA HECHO: `rojo`
+
+Paleta: negro verdoso (#0A1A1A), rojo intenso (#C01C1C) y blanco menta (#DEEAE8). Una o dos palabras por pantalla,
+GIGANTES, ultra condensadas y en mayúsculas, que aparecen letra a letra al cantarse (DOU→DOUB→DOUBT, lo que falta en
+gris); entran abombadas (ojo de pez) con desenfoque y una copia fantasma más grande detrás. Palabras cortas («you»,
+«no») finas en minúscula al lado. Esfera roja que bota y tapa una letra. Fogonazo rojo a pantalla completa con la
+silueta del artista. Franjas blancas en 3D con texto negro. Final: silueta (cuervo) que se desvanece.

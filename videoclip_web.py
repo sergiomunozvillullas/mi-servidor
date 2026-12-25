@@ -51,6 +51,7 @@ LETRAS = {"mezcla": "🔀 Mezcla: cambia de estilo cada 2-3 frases", **ESTILOS_L
 ESCENARIOS = {"realista": "🎥 Realista: vídeos reales según tu letra (como las noticias)",
               "chicas": "💖 Chicas: hyperpop, gótico, Pinterest y focos (vídeo real)",
               "urbano": "🖤 Lyric urbano (palabras grandes y pequeñas, final en cursiva de color)",
+              "rojo": "🔴 Rojo y negro (palabra gigante letra a letra, esfera roja, ojo de pez)",
               "pro": "🎬 Editor profesional: vídeos reales según tu letra",
               "app": "📱 App de música en 3D (reproductor, tarjeta Lyrics, chat…)",
               "poster": "🟩 Póster verde (letras gigantes de revista, duotono, cortes rápidos)",

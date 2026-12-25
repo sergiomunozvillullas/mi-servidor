@@ -1038,10 +1038,17 @@ class UrbanoFondo(Escena):
         return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
 
 
+class RojoFondo(Plano):
+    acento = (192, 28, 28)
+
+    def __init__(self, semilla=0, analisis=None):
+        super().__init__(semilla, analisis, "rojo", (10, 26, 26))
+
+
 JUEGOS = ["carrera", "corredor", "plataformas", "naves", "gemas"]
 
 ESCENAS = {"mundo3d": Mundo3D, "lago": Lago, "paisaje": Paisaje, "lluvia": Lluvia, "galaxia": Galaxia,
-           "app": AppFondo, "tipografia": TipografiaFondo, "poster": PosterFondo, "urbano": UrbanoFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
+           "app": AppFondo, "tipografia": TipografiaFondo, "poster": PosterFondo, "urbano": UrbanoFondo, "rojo": RojoFondo, "carrera": Carrera, "corredor": Corredor, "plataformas": Plataformas, "naves": Naves, "gemas": Gemas}
 
 
 def crear(nombre, semilla=0, analisis=None):

@@ -2358,10 +2358,124 @@ class Urbano(Base):
         return img.convert("RGB")
 
 
+class Rojo(App):
+    """«Rojo y negro» (referencia: lyric video de «Doubt»): negro verdoso, rojo y blanco menta. Una palabra gigante
+    condensada por pantalla que aparece letra a letra al cantarse, abombada (ojo de pez) y con desenfoque al entrar,
+    copia fantasma detrás, palabras cortas finas en minúscula al lado, esfera roja que bota, fogonazos rojos con la
+    silueta de la portada y franjas blancas en 3D."""
+    FONDO, ROJO, MENTA, FANTASMA = (10, 26, 26), (192, 28, 28), (222, 234, 232), (28, 58, 58)
+    CORTAS = {"you", "me", "no", "yo", "tú", "tu", "te", "mi", "el", "la", "y", "a", "de", "que", "se", "lo", "un",
+              "una", "en", "por", "sin", "con", "ya", "si", "sí"}
+
+    def __init__(self, lineas, **op):
+        super().__init__(lineas, **op)
+        self._cw = {}
+
+    def _palabra(self, texto, alto, color):
+        """Palabra en mayúsculas ultra condensada (se estrecha la tipografía negra)."""
+        clave = (texto, alto, color)
+        if clave not in self._cw:
+            f = fuente("negra", int(alto * 1.3))
+            caja = f.getbbox(texto)
+            capa = Image.new("RGBA", (int(caja[2] - caja[0]) + 20, int(alto * 1.45)))
+            ImageDraw.Draw(capa).text((10 - caja[0], alto * 1.3), texto, font=f, anchor="ls", fill=(*color, 255))
+            capa = capa.resize((max(1, int(capa.width * 0.58)), capa.height), Image.LANCZOS)
+            if len(self._cw) > 60:
+                self._cw.clear()
+            self._cw[clave] = capa
+        return self._cw[clave]
+
+    def _abombar(self, capa, k):
+        """Ojo de pez: el centro se hincha (k=0 nada, k=1 mucho)."""
+        if k < 0.02:
+            return capa
+        import numpy as np
+        import cv2
+        a = np.asarray(capa)
+        h, w = a.shape[:2]
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        nx, ny = (xx - w / 2) / (w / 2), (yy - h / 2) / (h / 2)
+        r = np.sqrt(nx * nx + ny * ny)
+        f = 1 - 0.45 * k * np.clip(1 - r, 0, 1)
+        return Image.fromarray(cv2.remap(a, (nx * f * w / 2 + w / 2).astype(np.float32),
+                                         (ny * f * h / 2 + h / 2).astype(np.float32), cv2.INTER_LINEAR))
+
+    def _esfera(self, img, x, y, r):
+        d = ImageDraw.Draw(img)
+        for k in range(14):  # sombreado: de oscuro a claro hacia arriba a la izquierda
+            rr = r * (1 - k / 16)
+            c = tuple(int(v * (0.55 + 0.45 * k / 14)) for v in self.ROJO)
+            ox = (r - rr) * 0.45  # el brillo se va hacia arriba a la izquierda
+            d.ellipse((x - ox - rr, y - ox - rr, x - ox + rr, y - ox + rr), fill=(*c, 255))
+        d.ellipse((x - r * 0.7, y + r * 1.15, x + r * 0.7, y + r * 1.3), fill=(*self.FANTASMA, 255))
+
+    def dibujar(self, img, t, golpe):
+        img = img.convert("RGBA")
+        img.paste((*self.FONDO, 255), (0, 0, W, H))
+        k = linea_activa(self.lineas, t, antes=0.1, despues=0.4) if self.lineas else None
+        if k is None:  # entre frases: la esfera roja botando
+            self._esfera(img, W / 2, H * 0.45 - 120 * abs(math.sin(t * 3)), 110)
+            return img.convert("RGB")
+        l = self.lineas[k]
+        r = random.Random(self.semilla * 13 + k)
+        modo = ("silueta" if k % 5 == 2 else "franja" if k % 5 == 4 else "palabra")
+        local = t - l.inicio
+        if modo == "silueta" and local < 0.45:  # fogonazo rojo con la silueta (portada en rojo y negro)
+            img.paste((*self.ROJO, 255), (0, 0, W, H))
+            import numpy as np
+            g = np.asarray(self.portada.convert("L").resize((760, 760)), np.float32)[..., None] / 255
+            duo = (np.array((40, 6, 6), np.float32) * (1 - g) + np.array(self.ROJO, np.float32) * g).astype(np.uint8)
+            img.paste(Image.fromarray(duo), (W // 2 - 380, int(H * 0.45) - 380))
+            return img.convert("RGB")
+        # palabra actual (y la corta que la acompaña)
+        n = 0
+        for j, p in enumerate(l.palabras):
+            if t >= p.inicio - 0.05:
+                n = j
+        p = l.palabras[n]
+        tx = self.tx(p)
+        corta = tx.lower().strip(",.!?¿¡") in self.CORTAS and n > 0
+        principal = l.palabras[n - 1] if corta else p
+        ptx = self.tx(principal).upper().strip(",.!?¿¡")
+        alto = 420 if len(ptx) <= 5 else 330 if len(ptx) <= 8 else 250
+        e = _lim((t - (principal.inicio - 0.05)) / 0.18)
+        dur = max(0.25, principal.fin - principal.inicio)
+        visibles = max(1, math.ceil(len(ptx) * _lim((t - principal.inicio + 0.05) / (dur * 0.6))))
+        cx, cy = W / 2 + r.uniform(-60, 60), H * r.choice((0.4, 0.46, 0.52))
+        if modo == "franja":  # franja blanca en 3D con la palabra en negro
+            franja = Image.new("RGBA", (1500, 360), (*self.MENTA, 255))
+            pal = self._palabra(ptx, 280, (12, 12, 12))
+            franja.alpha_composite(pal, (750 - pal.width // 2, 20))
+            pegar_3d(img, self._np(franja), W / 2, cy, 0.3, -0.7 + 0.5 * e, -0.18, 0.75, 1.0)
+        else:
+            fantasma = self._palabra(ptx, int(alto * 1.5), self.FANTASMA)  # copia fantasma detrás, más grande
+            img.alpha_composite(fantasma, (int(cx - fantasma.width / 2 + 40 * math.sin(t)), int(cy - fantasma.height * 0.55)))
+            vista = self._palabra(ptx[:visibles], alto, self.MENTA)
+            resto = self._palabra(ptx, alto, self.FANTASMA)
+            capa = Image.new("RGBA", resto.size)
+            capa.alpha_composite(resto)
+            capa.alpha_composite(vista)
+            capa = self._abombar(capa, (1 - e) * 0.9 + 0.12 * golpe)
+            if e < 1:
+                capa = capa.filter(ImageFilter.GaussianBlur(10 * (1 - e)))
+            esc = min(1.0, (W - 100) / capa.width) * (1 + 0.25 * (1 - suave(e)))
+            capa = capa.resize((max(1, int(capa.width * esc)), max(1, int(capa.height * esc))), Image.BILINEAR)
+            img.alpha_composite(capa, (int(cx - capa.width / 2), int(cy - capa.height / 2)))
+            if r.random() < 0.45:  # la esfera roja tapa una letra
+                self._esfera(img, cx + r.uniform(-0.3, 0.3) * capa.width, cy - 40 * abs(math.sin(t * 4)), 130 + 25 * golpe)
+        if corta:  # palabra corta fina en minúscula al lado/abajo
+            fc = fuente("fina", 140)
+            ImageDraw.Draw(img).text((cx + 60, cy + alto * 0.55), tx.lower(), font=fc, anchor="lm",
+                                     fill=(*self.MENTA, int(255 * _lim((t - p.inicio + 0.05) / 0.15))))
+        if golpe > 0.85 and local > 0.2:  # fogonazo rojo corto en los golpes fuertes
+            img.alpha_composite(Image.new("RGBA", (W, H), (*self.ROJO, int(120 * golpe))))
+        return img.convert("RGB")
+
+
 class Mezcla(Base):
     def __init__(self, lineas, modos=None, **op):
         super().__init__(lineas, **op)
-        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado", "urbano")]
+        disponibles = [m for m in (modos or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado", "urbano", "rojo")]
         self.rng.shuffle(disponibles)
         cola = []
         self.bloques = []
@@ -2412,7 +2526,7 @@ class Mezcla(Base):
 MODOS = {"chat": Chat, "notificaciones": Notificaciones, "notas": Notas, "buscador": Buscador,
          "reproductor": Reproductor, "postits": Postits, "polaroid": Polaroid, "ventanas": Ventanas,
          "neon": Neon, "maquina": Maquina, "pantalla": Pantalla, "camara": Camara, "letras3d": Letras3D, "pro": Pro, "app": App,
-         "tipografia": Tipografia, "poster": Poster, "combinado": Combinado, "urbano": Urbano,
+         "tipografia": Tipografia, "poster": Poster, "combinado": Combinado, "urbano": Urbano, "rojo": Rojo,
          "mezcla": Mezcla}
 
 
@@ -2420,6 +2534,6 @@ def crear(modo, lineas, **opciones):
     if not lineas or modo in (None, "", "clasica"):
         return None
     if modo == "aleatorio":
-        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado", "urbano")]
+        posibles = [m for m in (opciones.get("modos") or MODOS) if m in MODOS and m not in ("mezcla", "app", "tipografia", "poster", "combinado", "urbano", "rojo")]
         modo = random.Random(opciones.get("semilla", 0)).choice(posibles)
     return MODOS.get(modo, Mezcla)(lineas, **opciones)

@@ -1197,5 +1197,35 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-devolver-ropa-usada-1223-parte-1"
+ },
+ {
+  "t": "2026-12-25T00:23:54+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-25T00:23:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-vecino-ruidoso-1223-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-vecino-ruidoso-1223-parte-1"
+ },
+ {
+  "t": "2026-12-25T00:23:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-coche-compartido-1223-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-coche-compartido-1223-parte-1"
+ },
+ {
+  "t": "2026-12-25T00:23:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-boda-sin-pareja-1222-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-boda-sin-pareja-1222-parte-2"
+ },
+ {
+  "t": "2026-12-25T00:23:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-devolver-ropa-usada-1223-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-devolver-ropa-usada-1223-parte-1"
  }
 ]

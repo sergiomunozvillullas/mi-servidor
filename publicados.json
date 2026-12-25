@@ -414,7 +414,8 @@
   "publicar_local": "2026-12-26T12:30:00+01:00",
   "subido": "2026-12-24T23:23:58+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-25T00:23:44+00:00"
  },
  {
   "ruta": "shorts/que-harias-coche-compartido-1223-parte-1",
@@ -424,7 +425,8 @@
   "publicar_local": "2026-12-26T15:30:00+01:00",
   "subido": "2026-12-24T23:23:58+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-25T00:23:44+00:00"
  },
  {
   "ruta": "shorts/que-harias-boda-sin-pareja-1222-parte-2",
@@ -434,7 +436,8 @@
   "publicar_local": "2026-12-26T19:30:00+01:00",
   "subido": "2026-12-24T23:23:58+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-25T00:23:44+00:00"
  },
  {
   "ruta": "shorts/que-harias-devolver-ropa-usada-1223-parte-1",
@@ -444,6 +447,7 @@
   "publicar_local": "2026-12-26T21:30:00+01:00",
   "subido": "2026-12-24T23:23:58+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-25T00:23:44+00:00"
  }
 ]

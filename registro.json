@@ -1,171 +1,5 @@
 [
  {
-  "t": "2026-12-19T20:48:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas"
- },
- {
-  "t": "2026-12-19T20:48:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal"
- },
- {
-  "t": "2026-12-19T20:48:49+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques"
- },
- {
-  "t": "2026-12-19T20:48:50+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego"
- },
- {
-  "t": "2026-12-19T20:48:51+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores"
- },
- {
-  "t": "2026-12-19T20:48:53+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano"
- },
- {
-  "t": "2026-12-19T20:48:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro"
- },
- {
-  "t": "2026-12-19T20:48:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic"
- },
- {
-  "t": "2026-12-20T00:35:43+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Netanyahu llama a derribar al Gobierno e, Comprar casa seguirá siendo un lujo en 2, Alarma en EE. UU. por la fuga de chips h, JD Vance es abucheado por jóvenes conser)"
- },
- {
-  "t": "2026-12-20T00:35:47+00:00",
-  "tipo": "programado",
-  "texto": "«EEUU acusa a la inteligencia rusa de las explosiones en Serbia 💥» subido y programado para el 20/12/2026 a las 01:47",
-  "ruta": "largos/1219-21-largo-eeuu-acusa-rusia-explosiones-serbia",
-  "cuando": "2026-12-20T01:47:43.178071+01:00",
-  "url": "https://youtu.be/BPY1m0I0hUk"
- },
- {
-  "t": "2026-12-20T00:35:49+00:00",
-  "tipo": "programado",
-  "texto": "«EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥 #Shorts» subido y programado para el 20/12/2026 a las 01:47",
-  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia",
-  "cuando": "2026-12-20T01:47:43.178071+01:00",
-  "url": "https://youtu.be/vm-OpqwroR4"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-13-ucrania-ataca-refinerias-rusia-evacuaciones",
-  "url": "https://youtu.be/eOmZhiNKVVE"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
-  "url": "https://youtu.be/Ed746uiP4Vs"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-13-china-virus-mers-reaparece-muerte",
-  "url": "https://youtu.be/PRYNgEIkA2g"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
-  "url": "https://youtu.be/WHKhZNI1J4s"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
-  "url": "https://youtu.be/i7yncQRxuC8"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1219-17-largo-francia-presupuesto-vaticano-ciberataques",
-  "url": "https://youtu.be/-NOKzSj6MJ4"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
-  "url": "https://youtu.be/7hXbUFZskr0"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
-  "url": "https://youtu.be/US8c3Q9l5xI"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-17-papa-leon-xiv-recibe-rey-juan-carlos-vaticano",
-  "url": "https://youtu.be/38rr-EwqR_8"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1219-17-llegan-casi-trescientos-migrantes-cayucos-el-hierro",
-  "url": "https://youtu.be/38HTWydibTA"
- },
- {
-  "t": "2026-12-20T00:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1219-21-largo-el-mundo-en-4-horas-19-dic",
-  "url": "https://youtu.be/SzLOEKZhgO4"
- },
- {
-  "t": "2026-12-20T00:36:03+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1219-21-largo-eeuu-acusa-rusia-explosiones-serbia"
- },
- {
-  "t": "2026-12-20T00:36:05+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia"
- },
- {
-  "t": "2026-12-20T00:36:16+00:00",
-  "tipo": "alerta",
-  "texto": "«Ola de ciberataques expone los datos de millones en España 💻» está despegando: +56 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
-  "url": "https://youtu.be/0xNr8rKUyUw"
- },
- {
   "t": "2026-12-20T00:36:16+00:00",
   "tipo": "alerta",
   "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +123 vistas en la última hora (×6 su media)",
@@ -3528,6 +3362,182 @@
   "t": "2026-12-25T12:35:27+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-09-trump-restriccion-chips-ia"
+ },
+ {
+  "t": "2026-12-25T16:33:09+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (¡Crisis en Finlandia por un misil ruso! , ¿Qué significa el misil derribado? 🎯, La advertencia del rey Carlos III sobre , China amenaza a Trump por los chips 💻)"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026",
+  "url": "https://youtu.be/H0cnUuOIaMY"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia",
+  "url": "https://youtu.be/2F1H5oXwS_w"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones",
+  "url": "https://youtu.be/CZZaU9zHqEo"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu",
+  "url": "https://youtu.be/ZYGdp_WbQG0"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia",
+  "url": "https://youtu.be/VZtBjrwv6PI"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia",
+  "url": "https://youtu.be/-Ja5OR9OUN4"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz",
+  "url": "https://youtu.be/BKSzt-hb_Xk"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-09-largo-navidad-2026-actualidad",
+  "url": "https://youtu.be/pjOwCz7e_II"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad",
+  "url": "https://youtu.be/eDjQV5j4CR0"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+  "url": "https://youtu.be/Jxzq-NEZm7Q"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-09-contexto-misil-ucrania",
+  "url": "https://youtu.be/7Wdd2T-Axo0"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
+  "url": "https://youtu.be/p4_Lkcpzj-U"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Tregua de Navidad en Ucrania bajo acusaciones mutuas 🕊️» está despegando: +23 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones",
+  "url": "https://youtu.be/CZZaU9zHqEo"
+ },
+ {
+  "t": "2026-12-25T16:33:16+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +38 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+  "url": "https://youtu.be/Jxzq-NEZm7Q"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-largo-mundo-4-horas-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-largo-tregua-navidad-ucrania-rusia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-tregua-navidad-ucrania-rusia-acusaciones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-claves-tregua-navidad-ucrania-eeuu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-serbia-explosion-fabrica-armas-rusia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-precios-dinamicos-supermercados-espana-ia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-05-papa-leon-xiv-mensaje-navidad-paz» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-09-largo-navidad-2026-actualidad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-09-largo-navidad-2026-actualidad"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-09-largo-ucrania-misil-balistico-navidad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-09-ucrania-lanza-misil-balistico» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-09-contexto-misil-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-09-contexto-misil-ucrania"
+ },
+ {
+  "t": "2026-12-25T16:33:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-09-trump-restriccion-chips-ia» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1225-09-trump-restriccion-chips-ia"
  }
 ]

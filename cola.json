@@ -2923,24 +2923,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1224-21-caos-aereo-tormenta-invernal-estados-unidos",
-   "fecha": "2026-12-24",
-   "hora": "22:04",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1224-21-trump-y-rubio-frenan-intervencion-militar-en-cuba",
-   "fecha": "2026-12-24",
-   "hora": "22:24",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1224-21-sam-altman-pide-agencia-federal-regular-ia",
-   "fecha": "2026-12-24",
-   "hora": "22:44",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1225-01-largo-el-mundo-en-4-horas-25-dic-2026",
    "fecha": "2026-12-25",
    "hora": "02:03",
@@ -3022,6 +3004,42 @@
    "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz",
    "fecha": "2026-12-25",
    "hora": "07:06",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1225-09-largo-navidad-2026-actualidad",
+   "fecha": "2026-12-25",
+   "hora": "10:00",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad",
+   "fecha": "2026-12-25",
+   "hora": "10:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+   "fecha": "2026-12-25",
+   "hora": "09:50",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-09-contexto-misil-ucrania",
+   "fecha": "2026-12-25",
+   "hora": "10:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
+   "fecha": "2026-12-25",
+   "hora": "10:30",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1225-09-trinidad-tobago-cuba",
+   "fecha": "2026-12-25",
+   "hora": "10:50",
    "ahora": true
   }
  ]

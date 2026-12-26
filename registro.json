@@ -2,20 +2,6 @@
  {
   "t": "2026-12-19T03:24:19+00:00",
   "tipo": "programado",
-  "texto": "«¿Por qué los PERROS huelen tanto? 🐕 #Shorts» programado para el 19/12/2026 a las 07:00",
-  "ruta": "shorts/por-que-los-perros-huelen-tanto",
-  "cuando": "2026-12-19T07:00:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
-  "texto": "«¿Quién es GRÝLA, la ogresa de Navidad? 👹 #Shorts» programado para el 19/12/2026 a las 22:00",
-  "ruta": "shorts/quien-es-gryla-la-ogresa-de-navidad",
-  "cuando": "2026-12-19T22:00:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
   "texto": "«Cada segundo caen unos 100 RAYOS ⚡ #Shorts» programado para el 19/12/2026 a las 09:30",
   "ruta": "shorts/cada-segundo-caen-100-rayos",
   "cuando": "2026-12-19T09:30:00+01:00"
@@ -3961,5 +3947,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/que-ve-tu-gato-de-noche",
   "url": "https://youtu.be/wR73qOEQbRs"
+ },
+ {
+  "t": "2026-12-26T09:23:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/las-medusas-son-mas-viejas-que-los-dinosaurios",
+  "url": "https://youtu.be/3Civcavbde8"
+ },
+ {
+  "t": "2026-12-26T09:23:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/oxford-es-mas-antigua-que-el-imperio-azteca",
+  "url": "https://youtu.be/MKQ6u2EtANc"
  }
 ]

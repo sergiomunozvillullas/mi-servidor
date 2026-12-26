@@ -1,58 +1,5 @@
 [
  {
-  "t": "2026-12-20T16:49:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-globo-contrabandista-lituania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1220-05-globo-contrabandista-lituania"
- },
- {
-  "t": "2026-12-20T16:49:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-pizzaballa-gaza-navidad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad"
- },
- {
-  "t": "2026-12-20T20:25:47+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (OpenAI resuelve otro misterio matemático, Nuevo ataque ucraniano al puente de Crim, La borrasca Diane golpea con fuerza Espa, Detenido un presunto yihadista en Berlín)"
- },
- {
-  "t": "2026-12-20T20:25:55+00:00",
-  "tipo": "alerta",
-  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +48 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
-  "url": "https://youtu.be/k7TkIazoD-s"
- },
- {
-  "t": "2026-12-20T20:25:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Israel al límite: protestas y crisis política 🇮🇱» está despegando: +184 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-05-protestas-violentas-israel",
-  "url": "https://youtu.be/Bq4t81aV8tw"
- },
- {
-  "t": "2026-12-20T20:25:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves de la tensión en Israel 🇮🇱» está despegando: +88 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-05-contexto-crisis-israel",
-  "url": "https://youtu.be/nQGkhp9L9WE"
- },
- {
-  "t": "2026-12-20T20:25:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Jordania ejecuta a terroristas 🇯🇴» está despegando: +138 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-05-ejecuciones-jordan",
-  "url": "https://youtu.be/d8KXlUmJEO4"
- },
- {
-  "t": "2026-12-20T20:25:55+00:00",
-  "tipo": "alerta",
-  "texto": "«Globo de contrabando choca con avión ✈️» está despegando: +537 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
-  "url": "https://youtu.be/H08ImhqS56I"
- },
- {
   "t": "2026-12-20T20:25:55+00:00",
   "tipo": "alerta",
   "texto": "«El cardenal Pizzaballa llega a Gaza 🕊️» está despegando: +107 vistas en la última hora (×4 su media)",
@@ -3415,5 +3362,18 @@
   "tipo": "borrado",
   "texto": "MP4 de «1225-17-finlandia-misil-ruso» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1225-17-finlandia-misil-ruso"
+ },
+ {
+  "t": "2026-12-26T08:41:11+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Finlandia derriba un misil ruso 🚀, Claves del misil ruso abatido 🎯, Rumanía alerta por drones rusos ⚠️, China advierte a EE. UU. por chips 💻, Nuevos ataques rusos contra Kiev ❄️)"
+ },
+ {
+  "t": "2026-12-26T08:41:18+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +101 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+  "url": "https://youtu.be/Jxzq-NEZm7Q"
  }
 ]

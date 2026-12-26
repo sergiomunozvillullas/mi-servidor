@@ -2,13 +2,6 @@
  {
   "t": "2026-12-19T03:24:19+00:00",
   "tipo": "programado",
-  "texto": "«Respiras gracias al OCÉANO 🌊 #Shorts» programado para el 19/12/2026 a las 11:30",
-  "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
-  "cuando": "2026-12-19T11:30:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
   "texto": "«Tu CEREBRO gasta el 20 % de tu energía 🧠 #Shorts» programado para el 19/12/2026 a las 08:15",
   "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento",
   "cuando": "2026-12-19T08:15:00+01:00"
@@ -3961,5 +3954,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/nunca-des-chocolate-a-tu-perro",
   "url": "https://youtu.be/mpyI1E2hbSk"
+ },
+ {
+  "t": "2026-12-26T11:23:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/las-estrellas-que-ves-pueden-estar-muertas",
+  "url": "https://youtu.be/UkmSNeHrrKg"
  }
 ]

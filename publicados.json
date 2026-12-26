@@ -1652,7 +1652,8 @@
   "subido": "2026-12-25T15:36:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T07:45:47+00:00"
  },
  {
   "ruta": "shorts/cn-lz-129-hindenburg",
@@ -1663,7 +1664,8 @@
   "subido": "2026-12-25T15:36:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T07:45:47+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-733-asiana-airlines",
@@ -1674,7 +1676,8 @@
   "subido": "2026-12-25T15:36:15+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T07:45:47+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-611-china-airlines",
@@ -1683,6 +1686,51 @@
   "url": "https://youtu.be/DNjoCuUVM1w",
   "publicar_local": "2026-12-25T20:30:00+01:00",
   "subido": "2026-12-25T15:36:15+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-26T07:45:47+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-aires-8250",
+  "franja": "fijo",
+  "youtube": "a8SJk5mATos",
+  "url": "https://youtu.be/a8SJk5mATos",
+  "publicar_local": "2026-12-26T12:30:00+01:00",
+  "subido": "2026-12-26T07:45:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-caja-negra-historia",
+  "franja": "fijo",
+  "youtube": "ohaEFhpCmlk",
+  "url": "https://youtu.be/ohaEFhpCmlk",
+  "publicar_local": "2026-12-26T15:00:00+01:00",
+  "subido": "2026-12-26T07:45:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-518-santa-barbara",
+  "franja": "fijo",
+  "youtube": "b7oNja6PJXA",
+  "url": "https://youtu.be/b7oNja6PJXA",
+  "publicar_local": "2026-12-26T17:30:00+01:00",
+  "subido": "2026-12-26T07:45:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-006-china-airlines",
+  "franja": "fijo",
+  "youtube": "vVvOjax5xSg",
+  "url": "https://youtu.be/vVvOjax5xSg",
+  "publicar_local": "2026-12-26T14:00:00+01:00",
+  "subido": "2026-12-26T07:45:47+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

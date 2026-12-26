@@ -1,175 +1,5 @@
 [
  {
-  "t": "2026-12-08T07:44:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-593-aeroflot",
-  "url": "https://youtu.be/5ca_ad8XtAs"
- },
- {
-  "t": "2026-12-08T07:44:42+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
-  "url": "https://youtu.be/IdOMH_1hCPA"
- },
- {
-  "t": "2026-12-08T07:44:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense"
- },
- {
-  "t": "2026-12-08T07:44:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-bell-x1-barrera-del-sonido"
- },
- {
-  "t": "2026-12-08T07:44:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-3142-lapa"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El mayor misterio de la aviación: Vuelo 370 ✈️» está despegando: +292 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/cn-vuelo-370-malaysia-airlines-desaparicion",
-  "url": "https://youtu.be/XoRP4Iu1qgA"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El sistema oculto del 737 MAX: Lion Air 610 ⚠️» está despegando: +65 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-vuelo-610-lion-air-tragedia-mcas",
-  "url": "https://youtu.be/SYjSkxlUROc"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El TRÁGICO final del Concorde ✈️» está despegando: +165 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/cn-vuelo-4590-air-france-concorde",
-  "url": "https://youtu.be/XD5wAYcJfbE"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El accidente más caro de la aviación ✈️» está despegando: +448 vistas en la última hora (×17 su media)",
-  "ruta": "shorts/cn-el-accidente-mas-caro-de-la-historia-b2",
-  "url": "https://youtu.be/aLbVUPusnME"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«Succionado fuera del avión a 5000 metros ✈️» está despegando: +536 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/cn-vuelo-5390-british-airways",
-  "url": "https://youtu.be/U4aJ4NLEHRE"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El trágico error del vuelo 593 de Aeroflot ✈️» está despegando: +446 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/cn-vuelo-593-aeroflot",
-  "url": "https://youtu.be/5ca_ad8XtAs"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "alerta",
-  "texto": "«El secreto del F-117 Nighthawk ✈️» está despegando: +492 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto",
-  "url": "https://youtu.be/IdOMH_1hCPA"
- },
- {
-  "t": "2026-12-08T07:44:50+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-08T07:44:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-593-aeroflot» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-593-aeroflot"
- },
- {
-  "t": "2026-12-08T07:44:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-lockheed-f117-nighthawk-secreto» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-lockheed-f117-nighthawk-secreto"
- },
- {
-  "t": "2026-12-08T14:55:46+00:00",
-  "tipo": "programado",
-  "texto": "«El trágico desastre del vuelo 3054 de TAM ✈️ #Shorts» subido y programado para el 08/12/2026 a las 19:30",
-  "ruta": "shorts/cn-vuelo-3054-tam",
-  "cuando": "2026-12-08T19:30:00+01:00",
-  "url": "https://youtu.be/RoX_DJcYGc0"
- },
- {
-  "t": "2026-12-08T14:55:48+00:00",
-  "tipo": "programado",
-  "texto": "«El avión cohete que tocó el espacio 🚀 #Shorts» subido y programado para el 08/12/2026 a las 21:00",
-  "ruta": "shorts/cn-x-15-avion-cohete-espacio",
-  "cuando": "2026-12-08T21:00:00+01:00",
-  "url": "https://youtu.be/ZS9poV6wCW8"
- },
- {
-  "t": "2026-12-08T14:55:50+00:00",
-  "tipo": "programado",
-  "texto": "«El choque aéreo que paralizó a Brasil ✈️ #Shorts» subido y programado para el 08/12/2026 a las 22:30",
-  "ruta": "shorts/cn-choque-gol-1907-brasil",
-  "cuando": "2026-12-08T22:30:00+01:00",
-  "url": "https://youtu.be/hXxre3c7yWQ"
- },
- {
-  "t": "2026-12-08T14:55:52+00:00",
-  "tipo": "programado",
-  "texto": "«¡El MAYOR planeo de la historia! Vuelo 236 de Air Transat ✈️» subido y programado para el 08/12/2026 a las 20:30",
-  "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
-  "cuando": "2026-12-08T20:30:00+01:00",
-  "url": "https://youtu.be/JNLs4MMqqzQ"
- },
- {
-  "t": "2026-12-08T14:55:53+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
-  "url": "https://youtu.be/YQ0OLO_YYsA"
- },
- {
-  "t": "2026-12-08T14:55:53+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-bell-x1-barrera-del-sonido",
-  "url": "https://youtu.be/BH16eQGTMvY"
- },
- {
-  "t": "2026-12-08T14:55:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-3054-tam"
- },
- {
-  "t": "2026-12-08T14:55:54+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-x-15-avion-cohete-espacio"
- },
- {
-  "t": "2026-12-08T14:55:55+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-choque-gol-1907-brasil"
- },
- {
-  "t": "2026-12-08T14:55:55+00:00",
-  "tipo": "alerta",
-  "texto": "«LaMia 2933: La tragedia del Chapecoense ✈️» está despegando: +310 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense",
-  "url": "https://youtu.be/YQ0OLO_YYsA"
- },
- {
   "t": "2026-12-08T14:55:56+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-2933-lamia-chapecoense» borrado de GitHub (ya está en YouTube)",
@@ -4091,5 +3921,176 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-boeing-b17-fortaleza-volante» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-boeing-b17-fortaleza-volante"
+ },
+ {
+  "t": "2026-12-26T07:45:50+00:00",
+  "tipo": "programado",
+  "texto": "«El misterio del Vuelo 8250 ✈️ #Shorts» subido y programado para el 26/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-aires-8250",
+  "cuando": "2026-12-26T12:30:00+01:00",
+  "url": "https://youtu.be/a8SJk5mATos"
+ },
+ {
+  "t": "2026-12-26T07:45:53+00:00",
+  "tipo": "programado",
+  "texto": "«¿Sabías que la caja negra no es negra? 🟠 #Shorts» subido y programado para el 26/12/2026 a las 15:00",
+  "ruta": "shorts/cn-caja-negra-historia",
+  "cuando": "2026-12-26T15:00:00+01:00",
+  "url": "https://youtu.be/ohaEFhpCmlk"
+ },
+ {
+  "t": "2026-12-26T07:45:56+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico error que condenó al vuelo 518 #Shorts» subido y programado para el 26/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-518-santa-barbara",
+  "cuando": "2026-12-26T17:30:00+01:00",
+  "url": "https://youtu.be/b7oNja6PJXA"
+ },
+ {
+  "t": "2026-12-26T07:45:58+00:00",
+  "tipo": "programado",
+  "texto": "«La caída de 30,000 pies del vuelo 006 ✈️» subido y programado para el 26/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-006-china-airlines",
+  "cuando": "2026-12-26T14:00:00+01:00",
+  "url": "https://youtu.be/vVvOjax5xSg"
+ },
+ {
+  "t": "2026-12-26T07:46:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-desastre-aereo-de-munich",
+  "url": "https://youtu.be/R6hNSMS5Yeg"
+ },
+ {
+  "t": "2026-12-26T07:46:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-lz-129-hindenburg",
+  "url": "https://youtu.be/PlEwXkJa1aM"
+ },
+ {
+  "t": "2026-12-26T07:46:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-733-asiana-airlines",
+  "url": "https://youtu.be/F-0Bo5aXLI4"
+ },
+ {
+  "t": "2026-12-26T07:46:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-611-china-airlines",
+  "url": "https://youtu.be/DNjoCuUVM1w"
+ },
+ {
+  "t": "2026-12-26T07:46:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-aires-8250"
+ },
+ {
+  "t": "2026-12-26T07:46:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-caja-negra-historia"
+ },
+ {
+  "t": "2026-12-26T07:46:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-518-santa-barbara"
+ },
+ {
+  "t": "2026-12-26T07:46:09+00:00",
+  "tipo": "alerta",
+  "texto": "«El trirreactor que cambió la aviación ✈️» está despegando: +29 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-historia-del-md11",
+  "url": "https://youtu.be/Y8yqFHRXhuQ"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El avión que casi quiebra a un gigante ✈️» está despegando: +20 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/cn-la-historia-del-lockheed-tristar",
+  "url": "https://youtu.be/D3-BcZX2yT4"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El icónico transporte militar que lleva 70 años volando ✈️» está despegando: +191 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-lockheed-c-130-hercules",
+  "url": "https://youtu.be/3XbbWnatsP4"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante de carga que transporta locomotoras ✈️» está despegando: +57 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/cn-antonov-an-124-historia",
+  "url": "https://youtu.be/nXP9EY4HGGI"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante soviético que desafió al destino ✈️» está despegando: +52 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/cn-ilyushin-il-76",
+  "url": "https://youtu.be/vJA30wq_vX0"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El bombardero que cambió la guerra ✈️» está despegando: +104 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-boeing-b17-fortaleza-volante",
+  "url": "https://youtu.be/rNLg2TGK_74"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«La tragedia secreta del Manchester United ✈️» está despegando: +188 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-desastre-aereo-de-munich",
+  "url": "https://youtu.be/R6hNSMS5Yeg"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Sabías que el mayor dirigible de la historia acabó en tragedia? 📉» está despegando: +133 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-lz-129-hindenburg",
+  "url": "https://youtu.be/PlEwXkJa1aM"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico error del vuelo 733 ✈️» está despegando: +320 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-vuelo-733-asiana-airlines",
+  "url": "https://youtu.be/F-0Bo5aXLI4"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-desastre-aereo-de-munich» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-desastre-aereo-de-munich"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-lz-129-hindenburg» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-lz-129-hindenburg"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-733-asiana-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-733-asiana-airlines"
+ },
+ {
+  "t": "2026-12-26T07:46:10+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-611-china-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-611-china-airlines"
  }
 ]

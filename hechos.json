@@ -1132,5 +1132,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-611-china-airlines",
   "titulo": "La tragedia del Boeing 747 que se desintegró en el aire ✈️"
+ },
+ {
+  "t": "2026-12-26T07:25+00:00",
+  "tema": "Vuelo 8250 de Aires",
+  "formato": "vertical",
+  "slug": "cn-vuelo-aires-8250",
+  "titulo": "El misterio del Vuelo 8250 ✈️"
+ },
+ {
+  "t": "2026-12-26T07:31+00:00",
+  "tema": "Caja negra (aviación)",
+  "formato": "vertical",
+  "slug": "cn-caja-negra-historia",
+  "titulo": "¿Sabías que la caja negra no es negra? 🟠"
+ },
+ {
+  "t": "2026-12-26T07:35+00:00",
+  "tema": "Vuelo 518 de Santa Bárbara Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-518-santa-barbara",
+  "titulo": "El trágico error que condenó al vuelo 518"
+ },
+ {
+  "t": "2026-12-26T07:45+00:00",
+  "tema": "Vuelo 006 de China Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-006-china-airlines",
+  "titulo": "La caída de 30,000 pies del vuelo 006 ✈️"
  }
 ]

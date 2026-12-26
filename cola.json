@@ -812,6 +812,26 @@
    "ruta": "largos/cn-vuelo-611-china-airlines",
    "fecha": "2026-12-25",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-aires-8250",
+   "fecha": "2026-12-26",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-caja-negra-historia",
+   "fecha": "2026-12-26",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-518-santa-barbara",
+   "fecha": "2026-12-26",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-006-china-airlines",
+   "fecha": "2026-12-26",
+   "hora": "14:00"
   }
  ]
 }

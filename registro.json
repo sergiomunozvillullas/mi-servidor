@@ -1,96 +1,5 @@
 [
  {
-  "t": "2026-12-08T14:55:56+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-2933-lamia-chapecoense» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-2933-lamia-chapecoense"
- },
- {
-  "t": "2026-12-08T14:55:56+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-bell-x1-barrera-del-sonido» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-bell-x1-barrera-del-sonido"
- },
- {
-  "t": "2026-12-08T14:55:56+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-3142-lapa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-3142-lapa"
- },
- {
-  "t": "2026-12-09T07:55:22+00:00",
-  "tipo": "programado",
-  "texto": "«El vuelo que cayó por no decir UNA palabra ✈️ #Shorts» subido y programado para el 09/12/2026 a las 12:30",
-  "ruta": "shorts/cn-vuelo-52-avianca-combustible",
-  "cuando": "2026-12-09T12:30:00+01:00",
-  "url": "https://youtu.be/8m6w8igK9kc"
- },
- {
-  "t": "2026-12-09T07:55:25+00:00",
-  "tipo": "programado",
-  "texto": "«El Tu-144: El primer avión supersónico de la historia ✈️ #Shorts» subido y programado para el 09/12/2026 a las 15:00",
-  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
-  "cuando": "2026-12-09T15:00:00+01:00",
-  "url": "https://youtu.be/jop4PpuBjis"
- },
- {
-  "t": "2026-12-09T07:55:27+00:00",
-  "tipo": "programado",
-  "texto": "«La LUCHA del vuelo 261 de Alaska Airlines ✈️ #Shorts» subido y programado para el 09/12/2026 a las 17:30",
-  "ruta": "shorts/cn-vuelo-261-alaska-airlines",
-  "cuando": "2026-12-09T17:30:00+01:00",
-  "url": "https://youtu.be/DFtz1NmVsiM"
- },
- {
-  "t": "2026-12-09T07:55:30+00:00",
-  "tipo": "programado",
-  "texto": "«El MILAGRO del Vuelo 243 de Aloha Airlines ✈️» subido y programado para el 09/12/2026 a las 14:00",
-  "ruta": "largos/cn-vuelo-243-aloha-airlines",
-  "cuando": "2026-12-09T14:00:00+01:00",
-  "url": "https://youtu.be/UiOc1OQOFk0"
- },
- {
-  "t": "2026-12-09T07:55:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-3142-lapa",
-  "url": "https://youtu.be/_UzXTfjafJk"
- },
- {
-  "t": "2026-12-09T07:55:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-3054-tam",
-  "url": "https://youtu.be/RoX_DJcYGc0"
- },
- {
-  "t": "2026-12-09T07:55:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-x-15-avion-cohete-espacio",
-  "url": "https://youtu.be/ZS9poV6wCW8"
- },
- {
-  "t": "2026-12-09T07:55:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-choque-gol-1907-brasil",
-  "url": "https://youtu.be/hXxre3c7yWQ"
- },
- {
-  "t": "2026-12-09T07:55:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/cn-vuelo-236-air-transat-planeo-azores",
-  "url": "https://youtu.be/JNLs4MMqqzQ"
- },
- {
-  "t": "2026-12-09T07:55:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-52-avianca-combustible"
- },
- {
   "t": "2026-12-09T07:55:32+00:00",
   "tipo": "lista",
   "texto": "Añadido a Shorts ⚡",
@@ -4092,5 +4001,92 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-611-china-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-611-china-airlines"
+ },
+ {
+  "t": "2026-12-26T14:41:59+00:00",
+  "tipo": "programado",
+  "texto": "«El trágico error de un nido de avispas 🐝 #Shorts» subido y programado para el 26/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-301-birgenair",
+  "cuando": "2026-12-26T19:30:00+01:00",
+  "url": "https://youtu.be/Rdu_ONylYeA"
+ },
+ {
+  "t": "2026-12-26T14:42:01+00:00",
+  "tipo": "programado",
+  "texto": "«¿Sabías que los coches frenan solos? 🚗 #Shorts» subido y programado para el 26/12/2026 a las 21:00",
+  "ruta": "shorts/cn-sistema-frenado-emergencia",
+  "cuando": "2026-12-26T21:00:00+01:00",
+  "url": "https://youtu.be/h7ZIDVkbKa0"
+ },
+ {
+  "t": "2026-12-26T14:42:03+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-aires-8250",
+  "url": "https://youtu.be/a8SJk5mATos"
+ },
+ {
+  "t": "2026-12-26T14:42:03+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-caja-negra-historia",
+  "url": "https://youtu.be/ohaEFhpCmlk"
+ },
+ {
+  "t": "2026-12-26T14:42:03+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-006-china-airlines",
+  "url": "https://youtu.be/vVvOjax5xSg"
+ },
+ {
+  "t": "2026-12-26T14:42:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-301-birgenair"
+ },
+ {
+  "t": "2026-12-26T14:42:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-sistema-frenado-emergencia"
+ },
+ {
+  "t": "2026-12-26T14:42:04+00:00",
+  "tipo": "alerta",
+  "texto": "«El icónico transporte militar que lleva 70 años volando ✈️» está despegando: +31 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-lockheed-c-130-hercules",
+  "url": "https://youtu.be/3XbbWnatsP4"
+ },
+ {
+  "t": "2026-12-26T14:42:04+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del Vuelo 8250 ✈️» está despegando: +64 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-vuelo-aires-8250",
+  "url": "https://youtu.be/a8SJk5mATos"
+ },
+ {
+  "t": "2026-12-26T14:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-aires-8250» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-aires-8250"
+ },
+ {
+  "t": "2026-12-26T14:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-caja-negra-historia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-caja-negra-historia"
+ },
+ {
+  "t": "2026-12-26T14:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-518-santa-barbara» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-518-santa-barbara"
+ },
+ {
+  "t": "2026-12-26T14:42:04+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-006-china-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-006-china-airlines"
  }
 ]

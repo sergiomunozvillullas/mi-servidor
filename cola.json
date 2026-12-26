@@ -832,6 +832,26 @@
    "ruta": "largos/cn-vuelo-006-china-airlines",
    "fecha": "2026-12-26",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-301-birgenair",
+   "fecha": "2026-12-26",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-sistema-frenado-emergencia",
+   "fecha": "2026-12-26",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-201-copa-airlines",
+   "fecha": "2026-12-26",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-255-northwest-airlines",
+   "fecha": "2026-12-26",
+   "hora": "20:30"
   }
  ]
 }

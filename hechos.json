@@ -1160,5 +1160,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-006-china-airlines",
   "titulo": "La caída de 30,000 pies del vuelo 006 ✈️"
+ },
+ {
+  "t": "2026-12-26T14:24+00:00",
+  "tema": "Vuelo 301 de Birgenair",
+  "formato": "vertical",
+  "slug": "cn-vuelo-301-birgenair",
+  "titulo": "El trágico error de un nido de avispas 🐝"
+ },
+ {
+  "t": "2026-12-26T14:29+00:00",
+  "tema": "Sistema anticolisión de tráfico",
+  "formato": "vertical",
+  "slug": "cn-sistema-frenado-emergencia",
+  "titulo": "¿Sabías que los coches frenan solos? 🚗"
+ },
+ {
+  "t": "2026-12-26T14:33+00:00",
+  "tema": "Vuelo 201 de Copa Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-201-copa-airlines",
+  "titulo": "El misterio del vuelo 201 ✈️"
+ },
+ {
+  "t": "2026-12-26T14:41+00:00",
+  "tema": "Vuelo 255 de Northwest Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-255-northwest-airlines",
+  "titulo": "La tragedia del Vuelo 255: El error que cambió la aviación ✈️"
  }
 ]

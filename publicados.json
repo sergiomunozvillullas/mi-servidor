@@ -1700,7 +1700,8 @@
   "subido": "2026-12-26T07:45:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T14:41:56+00:00"
  },
  {
   "ruta": "shorts/cn-caja-negra-historia",
@@ -1711,7 +1712,8 @@
   "subido": "2026-12-26T07:45:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T14:41:56+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-518-santa-barbara",
@@ -1722,7 +1724,8 @@
   "subido": "2026-12-26T07:45:47+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T14:41:56+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-006-china-airlines",
@@ -1731,6 +1734,29 @@
   "url": "https://youtu.be/vVvOjax5xSg",
   "publicar_local": "2026-12-26T14:00:00+01:00",
   "subido": "2026-12-26T07:45:47+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-26T14:41:56+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-301-birgenair",
+  "franja": "fijo",
+  "youtube": "Rdu_ONylYeA",
+  "url": "https://youtu.be/Rdu_ONylYeA",
+  "publicar_local": "2026-12-26T19:30:00+01:00",
+  "subido": "2026-12-26T14:41:56+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-sistema-frenado-emergencia",
+  "franja": "fijo",
+  "youtube": "h7ZIDVkbKa0",
+  "url": "https://youtu.be/h7ZIDVkbKa0",
+  "publicar_local": "2026-12-26T21:00:00+01:00",
+  "subido": "2026-12-26T14:41:56+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

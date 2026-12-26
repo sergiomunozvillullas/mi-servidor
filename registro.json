@@ -2,13 +2,6 @@
  {
   "t": "2026-12-19T03:24:19+00:00",
   "tipo": "programado",
-  "texto": "«Cada segundo caen unos 100 RAYOS ⚡ #Shorts» programado para el 19/12/2026 a las 09:30",
-  "ruta": "shorts/cada-segundo-caen-100-rayos",
-  "cuando": "2026-12-19T09:30:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
   "texto": "«Respiras gracias al OCÉANO 🌊 #Shorts» programado para el 19/12/2026 a las 11:30",
   "ruta": "shorts/el-oceano-da-la-mitad-del-oxigeno",
   "cuando": "2026-12-19T11:30:00+01:00"
@@ -3961,5 +3954,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/oxford-es-mas-antigua-que-el-imperio-azteca",
   "url": "https://youtu.be/MKQ6u2EtANc"
+ },
+ {
+  "t": "2026-12-26T10:23:40+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-des-chocolate-a-tu-perro",
+  "url": "https://youtu.be/mpyI1E2hbSk"
  }
 ]

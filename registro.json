@@ -2,20 +2,6 @@
  {
   "t": "2026-12-19T03:24:19+00:00",
   "tipo": "programado",
-  "texto": "«Tu CEREBRO gasta el 20 % de tu energía 🧠 #Shorts» programado para el 19/12/2026 a las 08:15",
-  "ruta": "shorts/tu-cerebro-gasta-el-20-por-ciento",
-  "cuando": "2026-12-19T08:15:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
-  "texto": "«Tu CORAZÓN late 100.000 veces al día ❤️ #Shorts» programado para el 19/12/2026 a las 19:00",
-  "ruta": "shorts/el-corazon-late-100000-veces-al-dia",
-  "cuando": "2026-12-19T19:00:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
   "texto": "«¿Quién es el GATO DE NAVIDAD de Islandia? 🐈‍⬛ #Shorts» programado para el 19/12/2026 a las 10:30",
   "ruta": "shorts/el-gato-de-navidad-de-islandia",
   "cuando": "2026-12-19T10:30:00+01:00"
@@ -3961,5 +3947,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/las-estrellas-que-ves-pueden-estar-muertas",
   "url": "https://youtu.be/UkmSNeHrrKg"
+ },
+ {
+  "t": "2026-12-26T12:23:45+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-buho-gira-la-cabeza-270-grados",
+  "url": "https://youtu.be/5QvrZRuGbFI"
+ },
+ {
+  "t": "2026-12-26T12:23:45+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/no-mires-por-la-ventana-a-las-3",
+  "url": "https://youtu.be/Ee7D6gKC8yk"
  }
 ]

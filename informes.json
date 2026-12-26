@@ -1001,5 +1001,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "hora": "01:30",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Irán amenaza con paralizar el petróleo si EE. UU» (26 vistas/h).",
+  "funciona": [
+   "«Irán amenaza con paralizar el petróleo si EE. UU»: 26 vistas/h",
+   "«El legado imborrable de Clint Eastwood 🎥»: 16 vistas/h"
+  ],
+  "ganchos": [
+   "«Está PROHIBIDO decir \"¿por qué te tatuatis?\" 😳🚨» (6.3 M)",
+   "«¿Y si gritaras «¡MAMÁ, NO HAY PAPEL!»… con visitas en casa? » (6.1 M)"
+  ],
+  "mejorar": [
+   "«Crisis en Finlandia y mensajes de Navidad 🎄» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: animales increíbles, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de animales increíbles, lo que más sube esta semana"
+  ]
  }
 ]

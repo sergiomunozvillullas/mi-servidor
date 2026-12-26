@@ -1,129 +1,5 @@
 [
  {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«La UDEF entra en la sede de Vox por el caso Buxadé ⚖️» está despegando: +48 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1218-01-policia-registra-sede-vox-caso-buxade",
-  "url": "https://youtu.be/VtYdgMwKliY"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Tragedia frente a las costas de Lampedusa 🌊» está despegando: +94 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1218-17-tragedia-migrantes-lampedusa",
-  "url": "https://youtu.be/s3kGMZIAXM4"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Ola de ciberataques expone los datos de millones en España 💻» está despegando: +97 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1219-09-ciberataques-masivos-datos-espana",
-  "url": "https://youtu.be/0xNr8rKUyUw"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Francia aprueba sus presupuestos de 2027 tras cuatro mociones 🇫🇷» está despegando: +33 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1219-09-francia-presupuestos-2027-lecornu",
-  "url": "https://youtu.be/TQNwgWDsqS8"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia extiende más de cien sabotajes en territorio europeo ⚠️» está despegando: +92 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1219-09-rusia-guerra-hibrida-sabotajes-europa",
-  "url": "https://youtu.be/1MaziVRME8g"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«La Fiscalía Europea pide investigar a un diputado de Vox ⚖️» está despegando: +74 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1219-09-fiscalia-europea-investigacion-vox-fondos",
-  "url": "https://youtu.be/k7TkIazoD-s"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué Ucrania bombardea el corazón petrolero ruso ⛽» está despegando: +373 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1219-13-estrategia-ucrania-asfixiar-refinerias-rusas",
-  "url": "https://youtu.be/Ed746uiP4Vs"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Francia moviliza a 70.000 agentes ante el riesgo de disturbios 🛡️» está despegando: +67 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-13-francia-despliegue-policial-masivo-protestas",
-  "url": "https://youtu.be/WHKhZNI1J4s"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«La borrasca Diane activa la alerta roja en el norte de España 🌊» está despegando: +284 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-13-borrasca-diane-alerta-roja-espana-temporal",
-  "url": "https://youtu.be/i7yncQRxuC8"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Tensión en Gaza: Israel avisa de un despliegue largo ⚠️» está despegando: +216 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1219-17-tension-gaza-despliegue-israeli-alto-el-fuego",
-  "url": "https://youtu.be/7hXbUFZskr0"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«Choque histórico en Reino Unido por la Cámara de los Lores 🇬🇧» está despegando: +39 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1219-17-choque-buckingham-downing-street-camara-lores",
-  "url": "https://youtu.be/US8c3Q9l5xI"
- },
- {
-  "t": "2026-12-20T12:32:34+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. culpa al espionaje ruso de la explosión en Serbia 💥» está despegando: +112 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1219-21-eeuu-acusa-espionaje-ruso-explosion-serbia",
-  "url": "https://youtu.be/vm-OpqwroR4"
- },
- {
-  "t": "2026-12-20T16:11:53+00:00",
-  "tipo": "programado",
-  "texto": "«Crisis en Israel y tensión internacional 🌍» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/icdgSgRUCgA"
- },
- {
-  "t": "2026-12-20T16:11:57+00:00",
-  "tipo": "programado",
-  "texto": "«Graves disturbios en Tel Aviv contra el gobierno 🚨» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/Y25afMRTHqw"
- },
- {
-  "t": "2026-12-20T16:12:00+00:00",
-  "tipo": "programado",
-  "texto": "«Israel al límite: protestas y crisis política 🇮🇱 #Shorts» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "shorts/1220-05-protestas-violentas-israel",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/Bq4t81aV8tw"
- },
- {
-  "t": "2026-12-20T16:12:02+00:00",
-  "tipo": "programado",
-  "texto": "«Las claves de la tensión en Israel 🇮🇱 #Shorts» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "shorts/1220-05-contexto-crisis-israel",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/nQGkhp9L9WE"
- },
- {
-  "t": "2026-12-20T16:12:04+00:00",
-  "tipo": "programado",
-  "texto": "«Jordania ejecuta a terroristas 🇯🇴 #Shorts» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "shorts/1220-05-ejecuciones-jordan",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/d8KXlUmJEO4"
- },
- {
   "t": "2026-12-20T16:12:07+00:00",
   "tipo": "programado",
   "texto": "«Globo de contrabando choca con avión ✈️ #Shorts» subido y programado para el 20/12/2026 a las 17:23",
@@ -3484,5 +3360,144 @@
   "texto": "«Trump frenará la exportación de chips IA 💻» está despegando: +20 vistas en la última hora (×5 su media)",
   "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
   "url": "https://youtu.be/p4_Lkcpzj-U"
+ },
+ {
+  "t": "2026-12-26T00:30:09+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Tragedia en Francia: un hombre lanza a d, El impacto de la violencia machista en F, Tensión en Europa: Finlandia confirma mi, Caos en EE. UU.: tormenta invernal arrui, China alerta de caos por las nuevas rest)"
+ },
+ {
+  "t": "2026-12-26T00:30:13+00:00",
+  "tipo": "programado",
+  "texto": "«Finlandia confirma que derribó un misil ruso 🚨» subido y programado para el 26/12/2026 a las 01:42",
+  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso",
+  "cuando": "2026-12-26T01:42:09.698262+01:00",
+  "url": "https://youtu.be/AsX4_mIIWsg"
+ },
+ {
+  "t": "2026-12-26T00:30:15+00:00",
+  "tipo": "programado",
+  "texto": "«¡Crisis en Finlandia por un misil ruso! 🚨 #Shorts» subido y programado para el 26/12/2026 a las 01:42",
+  "ruta": "shorts/1225-17-finlandia-misil-ruso",
+  "cuando": "2026-12-26T01:42:09.698262+01:00",
+  "url": "https://youtu.be/XtDORV3vGyM"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-13-largo-mundo-en-4-horas-25-diciembre-2026",
+  "url": "https://youtu.be/k98D2Y7mlYo"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio",
+  "url": "https://youtu.be/GPE2Rc0sCt0"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
+  "url": "https://youtu.be/EaFNkYeBUQA"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana",
+  "url": "https://youtu.be/nSTAqSGbmJY"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso",
+  "url": "https://youtu.be/R8WDQyE2mg4"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026",
+  "url": "https://youtu.be/dB3xhLDOkUA"
+ },
+ {
+  "t": "2026-12-26T00:30:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso"
+ },
+ {
+  "t": "2026-12-26T00:30:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1225-17-finlandia-misil-ruso"
+ },
+ {
+  "t": "2026-12-26T00:30:29+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +71 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+  "url": "https://youtu.be/Jxzq-NEZm7Q"
+ },
+ {
+  "t": "2026-12-26T00:30:29+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán amenaza con paralizar el petróleo si EE. UU. ataca 🛢️» está despegando: +97 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio",
+  "url": "https://youtu.be/GPE2Rc0sCt0"
+ },
+ {
+  "t": "2026-12-26T00:30:29+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia frustra un atentado contra un alto militar en Moscú 🚨» está despegando: +44 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
+  "url": "https://youtu.be/EaFNkYeBUQA"
+ },
+ {
+  "t": "2026-12-26T00:30:29+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-26T00:30:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-13-largo-mundo-en-4-horas-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-13-largo-mundo-en-4-horas-25-diciembre-2026"
+ },
+ {
+  "t": "2026-12-26T00:30:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-13-iran-amenaza-paralizar-petroleo-oriente-medio» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio"
+ },
+ {
+  "t": "2026-12-26T00:30:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-13-rusia-frustra-atentado-alto-militar-moscu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu"
+ },
+ {
+  "t": "2026-12-26T00:30:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-13-primera-huelga-nacional-repartidores-espana» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana"
+ },
+ {
+  "t": "2026-12-26T00:30:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-13-sanchez-despedida-tropas-buque-ruso» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso"
+ },
+ {
+  "t": "2026-12-26T00:30:30+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-17-largo-noticias-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026"
  }
 ]

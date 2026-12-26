@@ -5948,7 +5948,8 @@
   "subido": "2026-12-25T20:29:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T00:30:09+00:00"
  },
  {
   "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio",
@@ -5959,7 +5960,8 @@
   "subido": "2026-12-25T20:29:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T00:30:09+00:00"
  },
  {
   "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
@@ -5970,7 +5972,8 @@
   "subido": "2026-12-25T20:29:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T00:30:09+00:00"
  },
  {
   "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana",
@@ -5981,7 +5984,8 @@
   "subido": "2026-12-25T20:29:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T00:30:09+00:00"
  },
  {
   "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso",
@@ -5992,7 +5996,8 @@
   "subido": "2026-12-25T20:29:43+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T00:30:09+00:00"
  },
  {
   "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026",
@@ -6001,6 +6006,29 @@
   "url": "https://youtu.be/dB3xhLDOkUA",
   "publicar_local": "2026-12-25T21:41:43.914010+01:00",
   "subido": "2026-12-25T20:29:43+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-26T00:30:09+00:00"
+ },
+ {
+  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso",
+  "franja": "fijo",
+  "youtube": "AsX4_mIIWsg",
+  "url": "https://youtu.be/AsX4_mIIWsg",
+  "publicar_local": "2026-12-26T01:42:09.698262+01:00",
+  "subido": "2026-12-26T00:30:09+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1225-17-finlandia-misil-ruso",
+  "franja": "fijo",
+  "youtube": "XtDORV3vGyM",
+  "url": "https://youtu.be/XtDORV3vGyM",
+  "publicar_local": "2026-12-26T01:42:09.698262+01:00",
+  "subido": "2026-12-26T00:30:09+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

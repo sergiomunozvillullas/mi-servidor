@@ -1,142 +1,5 @@
 [
  {
-  "t": "2026-12-20T16:12:07+00:00",
-  "tipo": "programado",
-  "texto": "«Globo de contrabando choca con avión ✈️ #Shorts» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/H08ImhqS56I"
- },
- {
-  "t": "2026-12-20T16:12:10+00:00",
-  "tipo": "programado",
-  "texto": "«El cardenal Pizzaballa llega a Gaza 🕊️ #Shorts» subido y programado para el 20/12/2026 a las 17:23",
-  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
-  "cuando": "2026-12-20T17:23:49.406978+01:00",
-  "url": "https://youtu.be/mQUi_ALkIbI"
- },
- {
-  "t": "2026-12-20T16:12:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026"
- },
- {
-  "t": "2026-12-20T16:12:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-20T16:12:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1220-05-protestas-violentas-israel"
- },
- {
-  "t": "2026-12-20T16:12:19+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1220-05-contexto-crisis-israel"
- },
- {
-  "t": "2026-12-20T16:12:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1220-05-ejecuciones-jordan"
- },
- {
-  "t": "2026-12-20T16:12:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1220-05-globo-contrabandista-lituania"
- },
- {
-  "t": "2026-12-20T16:12:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad"
- },
- {
-  "t": "2026-12-20T16:12:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-protestas-violentas-israel» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1220-05-protestas-violentas-israel"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026",
-  "url": "https://youtu.be/icdgSgRUCgA"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu",
-  "url": "https://youtu.be/Y25afMRTHqw"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1220-05-protestas-violentas-israel",
-  "url": "https://youtu.be/Bq4t81aV8tw"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1220-05-contexto-crisis-israel",
-  "url": "https://youtu.be/nQGkhp9L9WE"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1220-05-ejecuciones-jordan",
-  "url": "https://youtu.be/d8KXlUmJEO4"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1220-05-globo-contrabandista-lituania",
-  "url": "https://youtu.be/H08ImhqS56I"
- },
- {
-  "t": "2026-12-20T16:49:13+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1220-05-pizzaballa-gaza-navidad",
-  "url": "https://youtu.be/mQUi_ALkIbI"
- },
- {
-  "t": "2026-12-20T16:49:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-largo-el-mundo-en-4-horas-20-dic-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1220-05-largo-el-mundo-en-4-horas-20-dic-2026"
- },
- {
-  "t": "2026-12-20T16:49:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1220-05-largo-israel-protestas-violentas-eisenkot-netanyahu"
- },
- {
-  "t": "2026-12-20T16:49:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-contexto-crisis-israel» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1220-05-contexto-crisis-israel"
- },
- {
-  "t": "2026-12-20T16:49:14+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1220-05-ejecuciones-jordan» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1220-05-ejecuciones-jordan"
- },
- {
   "t": "2026-12-20T16:49:14+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1220-05-globo-contrabandista-lituania» borrado de GitHub (ya está en YouTube)",
@@ -3499,5 +3362,58 @@
   "tipo": "borrado",
   "texto": "MP4 de «1225-17-largo-noticias-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026"
+ },
+ {
+  "t": "2026-12-26T04:36:53+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Finlandia derriba un misil ruso 🚀, El peligro tras el misil ruso ⚠️, El mensaje del Papa por Navidad 🕊️, Tragedia por lluvias en Ecuador 🌧️, Avance contra el cáncer 🧬)"
+ },
+ {
+  "t": "2026-12-26T04:37:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso",
+  "url": "https://youtu.be/AsX4_mIIWsg"
+ },
+ {
+  "t": "2026-12-26T04:37:01+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1225-17-finlandia-misil-ruso",
+  "url": "https://youtu.be/XtDORV3vGyM"
+ },
+ {
+  "t": "2026-12-26T04:37:01+00:00",
+  "tipo": "alerta",
+  "texto": "«Las claves de la tregua navideña en Ucrania 🇺🇸» está despegando: +20 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu",
+  "url": "https://youtu.be/ZYGdp_WbQG0"
+ },
+ {
+  "t": "2026-12-26T04:37:01+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump frenará la exportación de chips IA 💻» está despegando: +20 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
+  "url": "https://youtu.be/p4_Lkcpzj-U"
+ },
+ {
+  "t": "2026-12-26T04:37:01+00:00",
+  "tipo": "alerta",
+  "texto": "«¡Crisis en Finlandia por un misil ruso! 🚨» está despegando: +306 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-17-finlandia-misil-ruso",
+  "url": "https://youtu.be/XtDORV3vGyM"
+ },
+ {
+  "t": "2026-12-26T04:37:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-17-largo-finlandia-confirma-misil-ruso» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso"
+ },
+ {
+  "t": "2026-12-26T04:37:02+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1225-17-finlandia-misil-ruso» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1225-17-finlandia-misil-ruso"
  }
 ]

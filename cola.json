@@ -3043,24 +3043,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1225-17-contexto-misil-finlandia",
-   "fecha": "2026-12-25",
-   "hora": "18:08",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1225-17-rey-carlos-ia-navidad",
-   "fecha": "2026-12-25",
-   "hora": "18:28",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1225-17-china-avisa-trump-chips",
-   "fecha": "2026-12-25",
-   "hora": "18:48",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1225-21-largo-el-mundo-en-4-horas-25-diciembre-2026",
    "fecha": "2026-12-25",
    "hora": "21:54",
@@ -3136,6 +3118,48 @@
    "ruta": "shorts/1226-01-guerra-chips-china-eeuu",
    "fecha": "2026-12-26",
    "hora": "03:05",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1226-05-largo-el-mundo-en-4-horas-26-diciembre-2026",
+   "fecha": "2026-12-26",
+   "hora": "06:01",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1226-05-largo-finlandia-derriba-misil-ruso",
+   "fecha": "2026-12-26",
+   "hora": "06:21",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-05-finlandia-derriba-misil-ruso",
+   "fecha": "2026-12-26",
+   "hora": "05:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-05-que-significa-incidente-finlandia",
+   "fecha": "2026-12-26",
+   "hora": "06:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-05-mensaje-paz-papa-francisco",
+   "fecha": "2026-12-26",
+   "hora": "06:31",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-05-tragedia-ecuador-lluvias",
+   "fecha": "2026-12-26",
+   "hora": "06:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-05-avance-cancer-prostata",
+   "fecha": "2026-12-26",
+   "hora": "07:11",
    "ahora": true
   }
  ]

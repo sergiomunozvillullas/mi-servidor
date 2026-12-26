@@ -1348,5 +1348,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-devolver-ropa-usada-1223-parte-2» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-devolver-ropa-usada-1223-parte-2"
+ },
+ {
+  "t": "2026-12-26T12:23:50+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-vecino-ruidoso-1223-parte-1",
+  "url": "https://youtu.be/i3Jx6ZmZhlQ"
  }
 ]

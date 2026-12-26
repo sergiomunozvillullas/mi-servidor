@@ -2,13 +2,6 @@
  {
   "t": "2026-12-19T03:24:19+00:00",
   "tipo": "programado",
-  "texto": "«Lo que ves en el cielo YA NO ESTÁ AHÍ ✨ #Shorts» programado para el 19/12/2026 a las 10:00",
-  "ruta": "shorts/la-luz-de-las-estrellas-es-del-pasado",
-  "cuando": "2026-12-19T10:00:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
   "texto": "«Parpadeas UNAS 15.000 VECES al día 👁️ #Shorts» programado para el 19/12/2026 a las 11:00",
   "ruta": "shorts/parpadeas-15000-veces-al-dia",
   "cuando": "2026-12-19T11:00:00+01:00"
@@ -3961,5 +3954,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «un-dia-en-venus-dura-mas-que-un-ano» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/un-dia-en-venus-dura-mas-que-un-ano"
+ },
+ {
+  "t": "2026-12-26T07:23:44+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-luz-del-sol-tarda-8-minutos",
+  "url": "https://youtu.be/hL0P-OL0yec"
  }
 ]

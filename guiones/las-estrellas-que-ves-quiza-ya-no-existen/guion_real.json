@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Estrellas del pasado",
+ "escenas": [
+  {
+   "texto": "Algunas estrellas que ves esta noche *ya no existen*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La luz tarda en llegar: la estrella más cercana, Próxima Centauri, está a *cuatro años luz*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4148/4148-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Otras están a cientos o miles de años luz. Ves *su pasado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1704/1704-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si alguna se apagó mientras la luz viajaba, *aún la ves*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45669/45669-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Mira esta noche al cielo. ¿Cuál será *la más antigua*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4124/4124-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

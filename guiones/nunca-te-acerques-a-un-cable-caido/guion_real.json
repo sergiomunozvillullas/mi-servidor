@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Cable caído",
+ "escenas": [
+  {
+   "texto": "Tras una tormenta ves un *cable* en el suelo. NUNCA hagas esto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16199/16199-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No te acerques ni lo toques, aunque parezca *muerto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47558/47558-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El suelo cercano puede estar *electrificado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28078/28078-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Aléjate al menos *diez metros* y avisa a emergencias.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si ya estás cerca, no corras: *da pasos muy cortos* con los pies juntos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y nunca toques a una persona en contacto con él.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47949/47949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

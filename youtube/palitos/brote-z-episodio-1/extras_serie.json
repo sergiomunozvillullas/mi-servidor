@@ -1,0 +1,19 @@
+{
+  "insignia": "BROTE Z · EPISODIO 1",
+  "escenas": {
+    "radio":     {"dia": "DÍA 1", "hora": "7:40 a. m."},
+    "edificio":  {"tarjeta": {"tipo": "edificio", "pisos": 10, "titulo": "TU EDIFICIO", "marcas": [
+                   {"piso": 7, "texto": "TÚ", "color": "verde", "en": "séptimo"},
+                   {"piso": 1, "texto": "ZOMBIS", "color": "rojo", "en": "decenas"}]}},
+    "grifo":     {"hora": "9:02 a. m."},
+    "problema":  {"tarjeta": {"tipo": "problema", "n": 1, "titulo": "EL AGUA", "icono": "💧"}},
+    "litros":    {"tarjeta": {"tipo": "dato", "icono": "🚰", "grande": "4 LITROS", "pequeno": "por persona y día", "en": "cuatro"}},
+    "escondida": {"tarjeta": {"tipo": "lista", "titulo": "AGUA ESCONDIDA EN CASA", "color": "azul", "items": [
+                   {"texto": "Tuberías", "en": "tuberías"},
+                   {"texto": "Botellas de la nevera", "en": "botellas"},
+                   {"texto": "Termo del agua caliente", "en": "termo"}]}},
+    "regla":     {"tarjeta": {"tipo": "regla", "n": 1, "texto": "El agua del termo, mejor hervida antes de beberla."}},
+    "puerta":    {"hora": "6:15 p. m."},
+    "final":     {"tarjeta": {"tipo": "final", "titulo": "EPISODIO 2", "pregunta": "¿QUIÉN SABE TU NOMBRE?"}}
+  }
+}

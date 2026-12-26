@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tunguska",
+ "escenas": [
+  {
+   "texto": "Siberia, *1908*. Un destello cruzó el cielo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y una *explosión* en el aire arrasó el bosque.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47949/47949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Unos *ochenta millones* de árboles, derribados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35078/35078-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Más de *dos mil kilómetros* cuadrados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19470/19470-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y *ningún cráter*: estalló antes de tocar el suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  }
+ ]
+}

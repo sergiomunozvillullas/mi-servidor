@@ -1,0 +1,1316 @@
+{
+ "estilo": "explicativo",
+ "formato": "vertical",
+ "marca": "GTA 6 · CUENTA ATRÁS",
+ "escenas": [
+  {
+   "texto": "GTA seis sale *este jueves*. Pero ¿a qué hora exacta vas a poder jugar en España?",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.2,
+      0.4
+     ],
+     "mira": [
+      12,
+      4.5,
+      0
+     ],
+     "fov": 62
+    },
+    {
+     "t": 1,
+     "pos": [
+      -18,
+      2.6,
+      -0.4
+     ],
+     "mira": [
+      12,
+      4.5,
+      0
+     ],
+     "fov": 62
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "rotulos": [
+    {
+     "texto": "JUEVES 19 NOV",
+     "x": 0.5,
+     "y": 0.16,
+     "tam": 110,
+     "fuente": "anton",
+     "color": "#ffc81f",
+     "fondo": "rgba(0,0,0,.55)",
+     "t": 0.25
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "En la península se desbloquea a las *doce de la noche*, justo cuando el miércoles pasa a jueves diecinueve.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "00:00",
+    "pequeno": "jueves 19 · España peninsular",
+    "icono": "🕛",
+    "encima": true
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "En Canarias, una hora antes: a las *once de la noche* del miércoles.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "23:00",
+    "pequeno": "miércoles 18 · Canarias",
+    "icono": "🏝️",
+    "encima": true
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Rockstar lo lanza a medianoche de cada país. Así que los primeros en jugar serán los de *Nueva Zelanda*, unas doce horas antes que tú.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -8,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      6,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      20,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.2,
+      0.4
+     ],
+     "mira": [
+      12,
+      4.5,
+      0
+     ],
+     "fov": 62
+    },
+    {
+     "t": 1,
+     "pos": [
+      -18,
+      2.6,
+      -0.4
+     ],
+     "mira": [
+      12,
+      4.5,
+      0
+     ],
+     "fov": 62
+    }
+   ],
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e3"
+  },
+  {
+   "texto": "Solo en PS5 y Xbox Series. Y ve haciendo sitio: varios medios hablan de *más de doscientos gigas* de descarga.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "+200 GB",
+    "pequeno": "según varios medios (sin confirmar)",
+    "icono": "💾",
+    "encima": true
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "¿Vas a jugar esa misma noche o esperas al día siguiente? Te leo en los *comentarios*.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "GTA 6",
+    "pregunta": "¿JUGARÁS ESA NOCHE?",
+    "aviso": "TE LEO EN LOS COMENTARIOS"
+   },
+   "id": "e5"
+  }
+ ]
+}

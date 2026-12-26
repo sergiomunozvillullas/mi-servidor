@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Silencio",
+ "escenas": [
+  {
+   "texto": "¿Por qué nevando todo suena *tan callado*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La nieve fresca es *aire atrapado* entre cristales.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ese aire *absorbe el sonido*, en vez de rebotarlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25106/25106-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Es como un *aislante* gigante sobre la ciudad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3317/3317-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Has oído ese silencio alguna vez? Cuéntalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

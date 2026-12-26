@@ -1,0 +1,146 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mary Celeste",
+ "escenas": [
+  {
+   "texto": "Esta noche, antes de dormir, voy a contarte la historia de un barco que apareció *sin nadie dentro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llamaba Mary Celeste: un bergantín de unos treinta metros que zarpó de Nueva York el siete de noviembre de mil ochocientos setenta y dos, rumbo a Génova.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "A bordo iban el capitán Benjamin Briggs, su esposa, su hija de dos años y ocho tripulantes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44482/44482-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la bodega, mil setecientos un barriles de alcohol industrial.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7491/7491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El cuatro de diciembre, otro barco, el Dei Gratia, vio al Mary Celeste a la deriva, cerca de las Azores, navegando de forma extraña.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuando subieron a bordo, no había *nadie*. Ni vivo ni muerto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51496/51496-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las velas estaban en parte rotas, la bomba de agua desmontada y había algo de agua en la bodega, pero el barco *seguía flotando*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Faltaban el bote salvavidas y los instrumentos de navegación. Pero la carga seguía allí, casi intacta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4078/4078-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nueve barriles estaban vacíos. Esa es *una pista*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una teoría: el alcohol emitió vapores, y el capitán temió una explosión y ordenó abandonar el barco en el bote.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Otra: una tormenta, un error de cálculo, o el miedo a que el barco se hundiera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44482/44482-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hubo quien habló de piratas, monstruos marinos o fantasmas. Pero no hay *ninguna prueba*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7491/7491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Lo que sí sabemos es que el barco siguió navegando durante años, y que nunca se encontró a nadie de a bordo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Hoy, el caso del Mary Celeste sigue siendo uno de los grandes *misterios del mar*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51496/51496-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y ahora, apaga la luz. Buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

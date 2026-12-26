@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "youtube#video",
+  "etag": "I7WGysB2F1Q71OuU4hyeJ84vUss",
+  "id": "LGwSEqAREHU",
+  "snippet": {
+   "publishedAt": "2026-07-04T15:00:09Z",
+   "channelId": "UCSddJr_JbHStqnm2uYTwTcg",
+   "title": "Mom was right... it was that damn phone",
+   "description": "Go outside and enjoy nature\n\nEdited in Davinci\nBody: Sony FX3\n\n#nature #cinematic #fypシ゚viral #sony #hiking",
+   "thumbnails": {
+    "default": {
+     "url": "https://i.ytimg.com/vi/LGwSEqAREHU/default.jpg",
+     "width": 120,
+     "height": 90
+    },
+    "medium": {
+     "url": "https://i.ytimg.com/vi/LGwSEqAREHU/mqdefault.jpg",
+     "width": 320,
+     "height": 180
+    },
+    "high": {
+     "url": "https://i.ytimg.com/vi/LGwSEqAREHU/hqdefault.jpg",
+     "width": 480,
+     "height": 360
+    },
+    "standard": {
+     "url": "https://i.ytimg.com/vi/LGwSEqAREHU/sddefault.jpg",
+     "width": 640,
+     "height": 480
+    },
+    "maxres": {
+     "url": "https://i.ytimg.com/vi/LGwSEqAREHU/maxresdefault.jpg",
+     "width": 1280,
+     "height": 720
+    },
+    "uhd": {
+     "url": "https://i.ytimg.com/vi/LGwSEqAREHU/uhddefault.jpg",
+     "width": 3840,
+     "height": 2160
+    }
+   },
+   "channelTitle": "Julian Valencia",
+   "categoryId": "1",
+   "liveBroadcastContent": "none",
+   "defaultLanguage": "en",
+   "localized": {
+    "title": "Mom was right... it was that damn phone",
+    "description": "Go outside and enjoy nature\n\nEdited in Davinci\nBody: Sony FX3\n\n#nature #cinematic #fypシ゚viral #sony #hiking"
+   }
+  },
+  "contentDetails": {
+   "duration": "PT1M10S",
+   "dimension": "2d",
+   "definition": "hd",
+   "caption": "false",
+   "licensedContent": true,
+   "contentRating": {},
+   "projection": "rectangular"
+  },
+  "statistics": {
+   "viewCount": "432521",
+   "likeCount": "10686",
+   "favoriteCount": "0",
+   "commentCount": "380"
+  }
+ }
+]

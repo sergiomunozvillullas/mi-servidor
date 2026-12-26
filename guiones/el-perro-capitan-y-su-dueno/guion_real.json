@@ -1,0 +1,22 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son del perro de la historia.",
+ "cine": true,
+ "titulo": "Capitán",
+ "escenas": [
+  {"texto": "Su dueño murió. Y *él no se fue*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33164/33164-720.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Se llamaba *Capitán*, un pastor alemán de Argentina.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/9464/9464-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "En dos mil seis murió su dueño, *Miguel Guzmán*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33011/33011-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Días después, Capitán *apareció en el cementerio*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/26184/26184-720.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Se quedó junto a la tumba *más de diez años*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Los vecinos le daban comida, pero *él nunca volvió a casa*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33164/33164-720.mp4", "desde": 4, "velocidad": 0.7}},
+  {"texto": "Murió en dos mil dieciocho. *Fiel hasta el final*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4", "desde": 1, "velocidad": 0.6, "fundido": true}}
+ ]
+}

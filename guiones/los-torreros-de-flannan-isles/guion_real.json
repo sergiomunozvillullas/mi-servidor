@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Faro",
+ "escenas": [
+  {
+   "texto": "Diciembre de mil novecientos, islas Flannan, Escocia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El barco de relevo llega al faro. *Nadie sale* a recibirlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los *tres torreros* han desaparecido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   },
+   "destello": true
+  },
+  {
+   "texto": "Se cree que *una ola gigante* se los llevó.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero nadie lo ha confirmado. ¿Tú qué piensas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

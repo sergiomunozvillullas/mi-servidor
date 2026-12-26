@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "Memoria",
+ "escenas": [
+  {
+   "texto": "Tres animales con una memoria *increíble*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11088/11088-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Uno: el *elefante*. Recuerda dónde hay agua tras años de sequía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dos: el *caballo*. Reconoce a quien lo cuida, aunque pase tiempo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17790/17790-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tres: el *cuervo*. Recuerda la cara de quien lo molesta, durante años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1157/1157-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Y tú, ¿recuerdas qué comiste *hace tres días*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46741/46741-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,1287 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Abres el mapa y, en un segundo, sabe dónde estás. Incluso sin internet. ¿Cómo lo hace?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 2",
+    "titulo": "¿Cómo sabe tu móvil dónde estás?",
+    "subtitulo": "El GPS por dentro (y por qué necesita a Einstein)"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Sobre tu cabeza giran unos *treinta y un* satélites GPS, a unos *veinte mil kilómetros* de altura.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 3,
+     "gira": 8,
+     "atmosfera": "#7fc4ff"
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -0.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 0.0
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -59.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 1.0471975511965976
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      -2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -119.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 2.0943951023931953
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -6.0,
+      -0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -180.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 3.141592653589793
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      2.17,
+      -5.2
+     ],
+     "rot": [
+      0,
+      -239.99999999999997,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 4.1887902047863905
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      -2.17,
+      -5.2
+     ],
+     "rot": [
+      0,
+      -300.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 5.235987755982989
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      4,
+      16
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40,
+     "orbita": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      4,
+      16
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los satélites"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Cada satélite da *dos vueltas* a la Tierra al día, y están repartidos para que, desde casi cualquier sitio, veas al menos cuatro.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 3,
+     "gira": 8,
+     "atmosfera": "#7fc4ff"
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -0.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 0.0
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -59.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 1.0471975511965976
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      -2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -119.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 2.0943951023931953
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -6.0,
+      -0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -180.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 3.141592653589793
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      2.17,
+      -5.2
+     ],
+     "rot": [
+      0,
+      -239.99999999999997,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 4.1887902047863905
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      -2.17,
+      -5.2
+     ],
+     "rot": [
+      0,
+      -300.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 5.235987755982989
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      9,
+      12
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40,
+     "orbita": 60
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      9,
+      12
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los satélites"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Cada uno lleva *relojes atómicos* y emite sin parar el mismo mensaje: quién soy, y qué hora es exactamente.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "satelite",
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "rot": [
+      10,
+      30,
+      10
+     ],
+     "gira": 10,
+     "etiqueta": "Reloj atómico",
+     "etiquetaT": "@atómicos",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "color": "#ffc81f",
+     "radio": 3.5,
+     "aparece": "@emite"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      6
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      1.5,
+      1.8,
+      5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los satélites"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "El GPS es de Estados Unidos y es gratis para todo el mundo. Europa tiene el suyo, *Galileo*, y tu móvil seguramente usa los dos.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 3,
+     "gira": 8
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -0.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 0.0,
+     "etiqueta": "Galileo",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -59.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 1.0471975511965976,
+     "etiqueta": "GPS",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      -2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -119.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 2.0943951023931953,
+     "etiqueta": "Galileo",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -6.0,
+      -0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -180.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 3.141592653589793,
+     "etiqueta": "GPS",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      4,
+      15
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40,
+     "orbita": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      4,
+      15
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los satélites"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "Tu móvil solo escucha. La señal viaja a la *velocidad de la luz*, así que el retraso le dice a qué distancia está cada satélite.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "satelite",
+     "pos": [
+      -4,
+      3.5,
+      -2
+     ],
+     "rot": [
+      10,
+      30,
+      10
+     ],
+     "esc": 0.7
+    },
+    {
+     "tipo": "telefono",
+     "pos": [
+      3,
+      0.9,
+      0
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -4,
+       3.3,
+       -2
+      ],
+      [
+       3,
+       1.2,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 10,
+     "velocidad": 0.8,
+     "carril": "#ffc81f"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "distancia = tiempo × velocidad de la luz",
+     "color": "#15171c",
+     "ancho": 7,
+     "alto": 0.6,
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "aparece": "@retraso"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      11
+     ],
+     "mira": [
+      0,
+      1.4,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Medir distancias"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Con *un* satélite, solo sabes que estás en algún punto de una esfera. Con *dos*, en un círculo. Con *tres*, en un solo punto.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "esfera",
+     "radio": 2.4,
+     "color": "#2f7fe0",
+     "op": 0.22,
+     "pos": [
+      -1.2,
+      1.5,
+      0
+     ],
+     "aparece": "@un"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.4,
+     "color": "#e23b2e",
+     "op": 0.22,
+     "pos": [
+      1.2,
+      1.5,
+      0
+     ],
+     "aparece": "@dos"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.4,
+     "color": "#2fb85a",
+     "op": 0.22,
+     "pos": [
+      0,
+      3.3,
+      -0.6
+     ],
+     "aparece": "@tres"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.18,
+     "color": "#ffc81f",
+     "brillo": 1,
+     "pos": [
+      0,
+      1.25,
+      1.75
+     ],
+     "aparece": "@punto",
+     "late": [
+      0.2,
+      8
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      11
+     ],
+     "mira": [
+      0,
+      1.8,
+      0
+     ],
+     "fov": 40,
+     "orbita": 30
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      3,
+      11
+     ],
+     "mira": [
+      0,
+      1.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Trilateración"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Pero hace falta un *cuarto* satélite: tu móvil no tiene reloj atómico, y ese cuarto sirve para corregir su hora.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "satelite",
+     "pos": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -0.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 0.0
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -59.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 1.0471975511965976
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      -2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -119.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 2.0943951023931953
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -6.0,
+      -0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -180.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 3.141592653589793
+    },
+    {
+     "tipo": "telefono",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      -60,
+      0,
+      0
+     ],
+     "esc": 1.3
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      3,
+      5,
+      14
+     ],
+     "mira": [
+      3.4,
+      0.5,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Trilateración"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "4",
+    "pequeno": "satélites como mínimo",
+    "encima": true,
+    "en": "cuarto"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "Y aquí entra *Einstein*. Allí arriba la gravedad es menor y el tiempo pasa algo más rápido. Pero como van tan deprisa, también va algo más lento.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 3,
+     "gira": 8
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      5,
+      2,
+      0
+     ],
+     "esc": 0.7,
+     "etiqueta": "+45 µs / día por la gravedad",
+     "etiquetaT": "@rápido",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      5,
+      0.6,
+      0
+     ],
+     "etiqueta": "−7 µs / día por la velocidad",
+     "etiquetaT": "@lento",
+     "etiquetaClase": "azul"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2,
+      2,
+      13
+     ],
+     "mira": [
+      2,
+      0.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Einstein"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "El resultado: sus relojes adelantan unos *treinta y ocho microsegundos* al día. Sin corregirlo, el GPS se equivocaría unos _diez kilómetros_ cada día.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 2.6,
+     "gira": 8,
+     "pos": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.6,
+      1,
+      12
+     ],
+     "mira": [
+      3,
+      0,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Einstein"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "10 km/día",
+    "pequeno": "de error sin la relatividad",
+    "encima": true,
+    "en": "kilómetros",
+    "icono": "⏱️"
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "Con todo eso, un móvil al aire libre suele situarte con un margen de unos *cinco metros*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#2f7fe0",
+     "pantalon": "#2d3446",
+     "pose": "telefono"
+    },
+    {
+     "tipo": "toro",
+     "radio": 2.2,
+     "grosor": 0.05,
+     "color": "#ffc81f",
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "aparece": "@margen"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      6,
+      8
+     ],
+     "mira": [
+      0,
+      0.5,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      7,
+      6
+     ],
+     "mira": [
+      0,
+      0.5,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Precisión"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "Dentro de un edificio la señal llega muy débil. Por eso el móvil se ayuda del *wifi* y de las antenas de telefonía cercanas.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "edificio",
+     "ancho": 4,
+     "alto": 4,
+     "fondo": 4,
+     "color": "#c9ced6",
+     "pos": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "tipo": "router",
+     "pos": [
+      3.4,
+      0.2,
+      1.4
+     ],
+     "aparece": "@wifi"
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      3.4,
+      0.7,
+      1.4
+     ],
+     "color": "#2f7fe0",
+     "radio": 2.5,
+     "aparece": "@wifi"
+    },
+    {
+     "tipo": "antena",
+     "alto": 5,
+     "pos": [
+      -4,
+      0,
+      0
+     ],
+     "aparece": "@antenas"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      13
+     ],
+     "mira": [
+      0,
+      1.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Precisión"
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "En resumen: satélites que dicen la hora, distancias medidas con el tiempo, cuatro satélites, y Einstein corrigiendo los relojes.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 2.6,
+     "gira": 8,
+     "pos": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -0.0,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 0.0
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      3.0,
+      2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -59.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 1.0471975511965976
+    },
+    {
+     "tipo": "satelite",
+     "pos": [
+      -3.0,
+      -2.17,
+      5.2
+     ],
+     "rot": [
+      0,
+      -119.99999999999999,
+      20
+     ],
+     "esc": 0.6,
+     "flota": 0.1,
+     "fase": 2.0943951023931953
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.6,
+      1,
+      13
+     ],
+     "mira": [
+      3,
+      0,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Satélites que dan la hora",
+      "en": "satélites"
+     },
+     {
+      "texto": "Tiempo = distancia",
+      "en": "distancias"
+     },
+     {
+      "texto": "4 satélites",
+      "en": "cuatro"
+     },
+     {
+      "texto": "Corrección de Einstein",
+      "en": "einstein"
+     }
+    ]
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "Y fíjate: tu móvil no envía nada a los satélites, solo escucha. Por eso ellos no saben dónde estás.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "telefono",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "rot": [
+      0,
+      20,
+      0
+     ],
+     "gira": 15
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "👂",
+     "ancho": 1.6,
+     "tamLetra": 200,
+     "pos": [
+      1.4,
+      2.3,
+      0
+     ],
+     "aparece": "@escucha"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      5
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Precisión"
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "Y todo eso pasa cada vez que abres el mapa. En el próximo vídeo: qué hace de verdad un microondas con tu comida.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Cómo calienta un microondas?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e14"
+  },
+  {
+   "texto": "Además, aviones, barcos, bancos y hasta las redes eléctricas usan la hora exacta del GPS para ponerse de acuerdo.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "avion",
+     "pos": [
+      -3,
+      2.5,
+      0
+     ],
+     "esc": 0.5,
+     "rot": [
+      0,
+      -20,
+      0
+     ]
+    },
+    {
+     "tipo": "barco",
+     "pos": [
+      3,
+      0,
+      0
+     ],
+     "esc": 0.5
+    },
+    {
+     "tipo": "antena",
+     "alto": 4,
+     "pos": [
+      0,
+      0,
+      -2
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      12
+     ],
+     "mira": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Precisión"
+   },
+   "id": "e15"
+  }
+ ]
+}

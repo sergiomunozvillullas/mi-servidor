@@ -1,0 +1,53 @@
+{
+  "title": "Brote Z · Episodio 3",
+  "style": "whiteboard",
+  "style_overrides": { "bg": "#ece5d8", "accent": "#e23b2e", "accent2": "#f2a51c", "pattern": "none" },
+  "scenes": [
+    { "id": "herida", "duration": 6,
+      "caption": "Le pides que se remangue. Es un corte de _cristal_, no un mordisco. Lo escondía por miedo.",
+      "actors": [
+        { "id": "yo", "x": 330, "pose": "point", "expression": "thinking",
+          "keys": [ { "at": 3.0, "pose": "stand", "expression": "happy" } ] },
+        { "id": "marcos", "x": 820, "pose": "sad", "expression": "sad", "color": "accent2", "label": "MARCOS", "face": "left",
+          "keys": [ { "at": 3.0, "pose": "shrug", "expression": "neutral" } ] }
+      ],
+      "props": [ { "type": "icon", "name": "check", "x": 580, "y": 220, "size": 100, "color": "accent2", "appear": 2.8 } ] },
+    { "id": "helicoptero", "duration": 5,
+      "caption": "La tercera noche, a lo lejos, oyes un _helicóptero._",
+      "actors": [ { "id": "yo", "x": 330, "pose": "point_up", "expression": "surprised" },
+                  { "id": "marcos", "x": 520, "pose": "point_up", "expression": "surprised", "color": "accent2" } ],
+      "props": [ { "type": "path", "x": 880, "y": 220, "size": 170, "color": "muted", "appear": 0.3,
+        "d": "M20 50 C20 38 60 34 72 46 L92 46 M72 50 L92 50 M30 60 L70 60 M10 30 L80 30 M45 30 L45 38",
+        "keys": [ { "at": 0.3, "x": 760, "dur": 4.0 } ] } ] },
+    { "id": "problema", "duration": 4, "caption": "Tercer problema: pedir ayuda sin hacer _ruido._" },
+    { "id": "edificio", "duration": 6,
+      "caption": "Subís a la *azotea*. Abajo ya los oyes: llegan hasta el _tercero._" },
+    { "id": "tres", "duration": 5,
+      "caption": "Y aquí va el truco: *tres* de cualquier cosa es la señal de _socorro._" },
+    { "id": "lista", "duration": 6,
+      "caption": "*Tres* destellos de linterna, *tres* pitidos de silbato, o *tres* hogueras en triángulo." },
+    { "id": "regla", "duration": 5,
+      "caption": "Regla número *tres*: un silbato se oye más lejos que tu voz, y _no te cansa._" },
+    { "id": "linterna", "duration": 6,
+      "caption": "Encendéis la linterna. Una, dos, tres. Pausa. Y otra vez.",
+      "actors": [ { "id": "yo", "x": 330, "pose": "hold_up", "expression": "neutral" },
+                  { "id": "marcos", "x": 560, "pose": "think", "expression": "thinking", "color": "accent2" } ],
+      "props": [
+        { "type": "icon", "name": "sun", "x": 330, "y": 150, "size": 70, "color": "accent2", "appear": 1.0, "disappear": 1.4 },
+        { "type": "icon", "name": "sun", "x": 330, "y": 150, "size": 70, "color": "accent2", "appear": 1.8, "disappear": 2.2 },
+        { "type": "icon", "name": "sun", "x": 330, "y": 150, "size": 70, "color": "accent2", "appear": 2.6, "disappear": 3.0 }
+      ] },
+    { "id": "respuesta", "duration": 6,
+      "caption": "Y entonces, desde un edificio lejano, una luz contesta. *Tres* destellos. Pero ahí no _debería_ quedar nadie.",
+      "actors": [ { "id": "yo", "x": 300, "pose": "surprised", "expression": "surprised" },
+                  { "id": "marcos", "x": 480, "pose": "surprised", "expression": "surprised", "color": "accent2" } ],
+      "props": [
+        { "type": "box", "x": 900, "y": 470, "w": 160, "h": 240, "color": "muted", "label": "lejos" },
+        { "type": "icon", "name": "star", "x": 900, "y": 300, "size": 60, "color": "accent", "appear": 2.0, "disappear": 2.4 },
+        { "type": "icon", "name": "star", "x": 900, "y": 300, "size": 60, "color": "accent", "appear": 2.8, "disappear": 3.2 },
+        { "type": "icon", "name": "star", "x": 900, "y": 300, "size": 60, "color": "accent", "appear": 3.6 }
+      ] },
+    { "id": "final", "duration": 4,
+      "caption": "En el episodio *cuatro*: ¿quién te está _respondiendo_?" }
+  ]
+}

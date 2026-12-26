@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Tunguska",
+ "escenas": [
+  {
+   "texto": "30 de junio de 1908. *Siberia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Algo estalla en el aire y no deja *ningún cráter*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Derriba unos *80 millones* de árboles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Se cree que fue un asteroide *que se rompió* antes de caer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45015/45015-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si pasara hoy, ¿lo verías venir? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9623/9623-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

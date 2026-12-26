@@ -1,0 +1,1206 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Tu móvil aguantaba todo el día... y ahora no llega ni a la tarde. ¿Qué le ha pasado a la *batería*?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 7",
+    "titulo": "¿Por qué se gasta tu batería?",
+    "subtitulo": "Iones de litio viajando de un lado a otro"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Dentro hay dos capas: el *ánodo*, de grafito, y el *cátodo*, de un óxido metálico. Entre ellas, un líquido llamado *electrolito*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "redondo": true,
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Ánodo (grafito)",
+     "etiquetaT": "@ánodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      2.4,
+      1.5
+     ],
+     "color": "#bfe6ff",
+     "op": 0.35,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "etiqueta": "Electrolito",
+     "etiquetaT": "@electrolito",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.9,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#8a6fb3",
+     "redondo": true,
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Cátodo (óxido metálico)",
+     "etiquetaT": "@cátodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.6,
+      8
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40,
+     "orbita": 25
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      2.6,
+      8
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Por dentro"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Al *cargar*, unas partículas llamadas iones de litio viajan del cátodo al ánodo y se quedan ahí guardadas, como agua en una presa.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "redondo": true,
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Ánodo (grafito)",
+     "etiquetaT": "@ánodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      2.4,
+      1.5
+     ],
+     "color": "#bfe6ff",
+     "op": 0.35,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "etiqueta": "Electrolito",
+     "etiquetaT": "@electrolito",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.9,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#8a6fb3",
+     "redondo": true,
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Cátodo (óxido metálico)",
+     "etiquetaT": "@cátodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       2,
+       1.0,
+       0.3
+      ],
+      [
+       0,
+       1.5,
+       0.3
+      ],
+      [
+       -2,
+       1.0,
+       0.3
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 10,
+     "tam": 0.13,
+     "vuelta": false,
+     "aparece": "@cargar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.4,
+      8
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Cargar"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Los iones de litio son átomos de litio a los que les falta un electrón; por eso tienen carga y se pueden mover empujados por la electricidad.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "esfera",
+     "radio": 0.6,
+     "color": "#ffc81f",
+     "pos": [
+      0,
+      1.2,
+      0
+     ],
+     "etiqueta": "Li⁺",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.15,
+     "color": "#2f7fe0",
+     "brillo": 1,
+     "pos": [
+      1.6,
+      1.2,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.3,
+       "pos": [
+        3.5,
+        1.8,
+        0
+       ],
+       "dur": 0.4
+      }
+     ],
+     "etiqueta": "e⁻",
+     "etiquetaClase": "azul"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.8,
+      1.6,
+      5
+     ],
+     "mira": [
+      0.8,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Cargar"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Al usar el móvil hacen el viaje de vuelta. Y los electrones, que no pueden cruzar el líquido, dan la vuelta por fuera, por el circuito... y eso alimenta tu móvil.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "redondo": true,
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Ánodo (grafito)",
+     "etiquetaT": "@ánodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      2.4,
+      1.5
+     ],
+     "color": "#bfe6ff",
+     "op": 0.35,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "etiqueta": "Electrolito",
+     "etiquetaT": "@electrolito",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.9,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#8a6fb3",
+     "redondo": true,
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Cátodo (óxido metálico)",
+     "etiquetaT": "@cátodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       2,
+       1.0,
+       0.3
+      ],
+      [
+       0,
+       1.5,
+       0.3
+      ],
+      [
+       -2,
+       1.0,
+       0.3
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 10,
+     "tam": 0.13,
+     "vuelta": true
+    },
+    {
+     "tipo": "cable",
+     "puntos": [
+      [
+       -2.2,
+       2.6,
+       0
+      ],
+      [
+       -2,
+       3.8,
+       0
+      ],
+      [
+       2,
+       3.8,
+       0
+      ],
+      [
+       2.2,
+       2.6,
+       0
+      ]
+     ],
+     "color": "#2a2d34",
+     "grosor": 0.06
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -2.2,
+       2.6,
+       0.1
+      ],
+      [
+       -2,
+       3.8,
+       0.1
+      ],
+      [
+       2,
+       3.8,
+       0.1
+      ],
+      [
+       2.2,
+       2.6,
+       0.1
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 8,
+     "tam": 0.1,
+     "aparece": "@electrones"
+    },
+    {
+     "tipo": "telefono",
+     "pos": [
+      0,
+      3.8,
+      0.3
+     ],
+     "esc": 0.5,
+     "aparece": "@alimenta"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.8,
+      9
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Usar el móvil"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "El grafito del ánodo es como un hotel de muchas plantas: los iones se meten entre sus capas y se quedan ahí, esperando.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.12,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "pos": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.12,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "pos": [
+      0,
+      0.45,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.12,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "pos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.12,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "pos": [
+      0,
+      1.35,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.12,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "pos": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      0.12,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "pos": [
+      0,
+      2.25,
+      0
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      -1.2,
+      0.3,
+      0.3
+     ],
+     "aparece": 0.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      -0.4,
+      0.3,
+      0.3
+     ],
+     "aparece": 0.25
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "aparece": 0.3
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      1.2,
+      0.3,
+      0.3
+     ],
+     "aparece": 0.35
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      -1.2,
+      0.75,
+      0.3
+     ],
+     "aparece": 0.4
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      -0.4,
+      0.75,
+      0.3
+     ],
+     "aparece": 0.45
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      0.4,
+      0.75,
+      0.3
+     ],
+     "aparece": 0.5
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      1.2,
+      0.75,
+      0.3
+     ],
+     "aparece": 0.55
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      -1.2,
+      1.2,
+      0.3
+     ],
+     "aparece": 0.6
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      -0.4,
+      1.2,
+      0.3
+     ],
+     "aparece": 0.65
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      0.4,
+      1.2,
+      0.3
+     ],
+     "aparece": 0.7
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#ffc81f",
+     "pos": [
+      1.2,
+      1.2,
+      0.3
+     ],
+     "aparece": 0.75
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      1.5,
+      2,
+      5
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Cargar"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "El problema: cada viaje desgasta un poco los materiales, y parte del litio se queda _atrapado_ y ya no vuelve. Por eso la capacidad baja con los años.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#3a3d44",
+     "redondo": true,
+     "pos": [
+      -2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Ánodo (grafito)",
+     "etiquetaT": "@ánodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      2.4,
+      1.5
+     ],
+     "color": "#bfe6ff",
+     "op": 0.35,
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "etiqueta": "Electrolito",
+     "etiquetaT": "@electrolito",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.9,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      2.6,
+      1.6
+     ],
+     "color": "#8a6fb3",
+     "redondo": true,
+     "pos": [
+      2.2,
+      0,
+      0
+     ],
+     "etiqueta": "Cátodo (óxido metálico)",
+     "etiquetaT": "@cátodo",
+     "etiquetaPos": [
+      0,
+      3.1,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       2,
+       1.0,
+       0.3
+      ],
+      [
+       0,
+       1.5,
+       0.3
+      ],
+      [
+       -2,
+       1.0,
+       0.3
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 10,
+     "tam": 0.13,
+     "vuelta": false
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#9aa1ab",
+     "pos": [
+      -1.25,
+      0.4,
+      0.6
+     ],
+     "aparece": "@atrapado"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#9aa1ab",
+     "pos": [
+      -1.25,
+      0.8500000000000001,
+      0.6
+     ],
+     "aparece": "@atrapado"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#9aa1ab",
+     "pos": [
+      -1.25,
+      1.3,
+      0.6
+     ],
+     "aparece": "@atrapado"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.13,
+     "color": "#9aa1ab",
+     "pos": [
+      -1.25,
+      1.75,
+      0.6
+     ],
+     "aparece": "@atrapado"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -1,
+      2,
+      6
+     ],
+     "mira": [
+      -1,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El desgaste"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Y lo que más la desgasta es el *calor*. Dejarla al sol o jugar mientras carga es de lo peor que puedes hacerle.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bateria",
+     "pos": [
+      -0.5,
+      1,
+      0
+     ],
+     "gira": 20
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El desgaste"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "🔥",
+    "pequeno": "el calor es su peor enemigo",
+    "encima": true,
+    "en": "calor"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "Un *ciclo* de carga es gastar el cien por cien de la capacidad, aunque sea en varias veces. Y los fabricantes diseñan las baterías para conservar alrededor del ochenta por ciento tras cientos de ciclos.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bateria",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "gira": 20
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      6
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El desgaste"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "Para cuidarla: evita el calor, no la tengas muchas horas al *cien* por cien y no la apures hasta el *cero*. Por eso muchos móviles traen carga optimizada.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bateria",
+     "pos": [
+      -0.5,
+      1,
+      0
+     ],
+     "gira": 20
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Cómo cuidarla"
+   },
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "CÓMO CUIDARLA",
+    "color": "rojo",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Evita el calor",
+      "en": "calor"
+     },
+     {
+      "texto": "No muchas horas al 100 %",
+      "en": "cien"
+     },
+     {
+      "texto": "No la apures al 0 %",
+      "en": "cero"
+     },
+     {
+      "texto": "Usa la carga optimizada",
+      "en": "optimizada"
+     }
+    ]
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "Por cierto: este invento valió el *Premio Nobel de Química* de dos mil diecinueve.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bateria",
+     "pos": [
+      -0.5,
+      1,
+      0
+     ],
+     "gira": 20
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "NOBEL 2019",
+    "pequeno": "Química: baterías de iones de litio",
+    "encima": true,
+    "en": "nobel",
+    "icono": "🏅"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "En resumen: iones de litio que van y vienen entre dos capas, electrones que te dan energía, desgaste en cada ciclo, y el calor como peor enemigo.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "bateria",
+     "pos": [
+      -0.5,
+      1,
+      0
+     ],
+     "gira": 20
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Iones que van y vienen",
+      "en": "iones"
+     },
+     {
+      "texto": "Electrones = energía",
+      "en": "electrones"
+     },
+     {
+      "texto": "Desgaste en cada ciclo",
+      "en": "desgaste"
+     },
+     {
+      "texto": "El calor, su enemigo",
+      "en": "calor"
+     }
+    ]
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "Y si ves que tu batería se _hincha_, deja de usar el aparato y llévalo a reparar: una batería abombada es peligrosa.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "telefono",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "rot": [
+      -20,
+      20,
+      0
+     ],
+     "esc": 1.4
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "⚠",
+     "color": "#e23b2e",
+     "ancho": 1.8,
+     "tamLetra": 220,
+     "pos": [
+      1.5,
+      2.4,
+      0.3
+     ],
+     "aparece": "@hincha",
+     "late": [
+      0.08,
+      6
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      5
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Cómo cuidarla"
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "Ahora ya sabes por qué tu batería envejece. En el próximo vídeo: cómo es posible que vuele un avión de cientos de toneladas.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Cómo vuela un avión?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e13"
+  }
+ ]
+}

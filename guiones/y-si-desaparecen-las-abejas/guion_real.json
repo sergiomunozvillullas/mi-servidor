@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Abejas",
+ "escenas": [
+  {
+   "texto": "¿Y si mañana desaparecen *todas las abejas*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hoy polinizan gran parte de lo que *comes*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4777/4777-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tres de cada cuatro tipos de cultivo dependen *en parte* de polinizadores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25173/25173-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Cerca del *35 %* de la comida del mundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14769/14769-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Habría menos frutas, menos verduras y *más caro* todo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/36460/36460-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Las cuidarías? Dímelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7628/7628-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  }
+ ]
+}

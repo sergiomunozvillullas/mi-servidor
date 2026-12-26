@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Perro soñando",
+ "escenas": [
+  {
+   "texto": "¿Y si tu perro *sueña* contigo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuando duerme, sus patas se mueven y *gimotea* bajito.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tiene fase *REM*, la misma etapa en la que nosotros soñamos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los científicos creen que repasa lo que vivió: *paseos* y juegos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y a quién ve más cada día… *a ti*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Hoy, cuando se mueva dormido, *piensa* en eso. ¿Cómo se llama tu perro?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

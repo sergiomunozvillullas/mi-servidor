@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Gatos",
+ "escenas": [
+  {
+   "texto": "Dale a tu gato una tarta. Ni se inmuta. Hay una razón.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los gatos *no pueden saborear lo dulce*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Les falta un gen funcional que detecta el azúcar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Evolucionaron como *carnívoros estrictos*: no lo necesitaban.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32469/32469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así que si ronda tu helado, quizá solo quiere la grasa o la leche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tu gato ha probado algo raro? Cuéntalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33951/33951-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "3 DESAPARICIONES",
+ "escenas": [
+  {
+   "texto": "Esta noche, tres desapariciones reales que nadie ha podido explicar del todo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Primera: diciembre de mil novecientos, islas Flannan, en Escocia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un barco llega con provisiones al faro, y no hay nadie esperándolo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30416/30416-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tres guardianes habían desaparecido. Según los informes de la época, la puerta estaba cerrada y había una silla caída en la cocina.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hoy se cree que una ola enorme pudo llevárselos mientras aseguraban el equipo, pero nadie lo ha podido probar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Segunda: la isla de Roanoke, en la actual Carolina del Norte, año mil quinientos noventa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2362/2362-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El gobernador John White regresa de Inglaterra tras tres años y encuentra el poblado vacío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35078/35078-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Solo hay una palabra tallada en un poste: *Croatoan*. Más de cien colonos, y ni rastro de ellos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se piensa que se unieron a tribus vecinas, pero sigue sin haber una prueba concluyente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44291/44291-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tercera: diciembre de mil ochocientos setenta y dos, océano Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2636/2636-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un barco encuentra al Mary Celeste a la deriva. La carga está intacta, falta el bote salvavidas, y no queda nadie a bordo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5301/5301-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se han propuesto tormentas, miedo a una explosión o un error de navegación, pero ninguna teoría se ha confirmado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1987/1987-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Tres historias reales, tres finales abiertos. ¿Cuál te inquieta más? Cuéntamelo en los *comentarios*, y duerme bien.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1986/1986-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

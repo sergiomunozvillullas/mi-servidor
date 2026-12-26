@@ -1,0 +1,333 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 2/3",
+ "escenas": [
+  {
+   "texto": "Elegiste la A: te guardas la cartera.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ELEGISTE",
+    "LA A"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "confiado"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Te la quedas: nadie te ha visto",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "La devuelves",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "A",
+   "elegidaT": 0.2,
+   "id": "e0"
+  },
+  {
+   "texto": "Esa noche no paras de pensar en Manuel. ¿Y si ese dinero era para el alquiler?",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "dormitorio",
+   "titular": [
+    "NO PEGAS",
+    "OJO"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "cama",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      -0.4
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado",
+     "cara": "triste"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "etiqueta": "😟",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Al día siguiente ves un cartel en el parque: «Perdí mi cartera. Era el dinero de mi nieta».",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": [
+    "EL CARTEL",
+    "DEL PARQUE"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.5,
+      0,
+      0.6
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sorpresa"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.9,
+      1.2,
+      0.06
+     ],
+     "color": "#ffffff",
+     "pos": [
+      0.7,
+      0.9,
+      0
+     ],
+     "apoyado": false,
+     "etiqueta": "¡SE BUSCA CARTERA!",
+     "etiquetaPos": [
+      0,
+      0.8,
+      0
+     ],
+     "etiquetaT": 0.1
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Doscientos euros no valen esa sensación. Y en España, quedarte algo que te has encontrado no es «suerte»: lo que aparece se devuelve o se lleva a objetos perdidos.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": [
+    "NO ERA",
+    "SUERTE"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "triste"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  },
+  {
+   "texto": "¿Te la habrías quedado? Comenta y mira la parte tres: qué pasa si la devuelves.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿HICISTE BIEN?",
+    "COMENTA 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "pensar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.45,
+      0
+     ],
+     "etiqueta": "🤔",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Te la quedas: nadie te ha visto",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "La devuelves",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "A",
+   "id": "e4"
+  }
+ ]
+}

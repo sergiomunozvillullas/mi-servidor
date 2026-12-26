@@ -1,0 +1,16 @@
+TÍTULO:
+¿Qué hay dentro de un chip? | Tecnología por dentro #6
+
+DESCRIPCIÓN:
+Qué hay dentro de un chip: transistores que funcionan como interruptores, binario, puertas lógicas, de 2.300 transistores en 1971 a más de 19.000 millones en un móvil, y cómo se fabrican con luz. Animación 3D explicativa.
+
+Fuentes:
+- Intel – El Intel 4004 (1971), 2.300 transistores https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html
+- Apple (2023) – A17 Pro, 19.000 millones de transistores https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/
+- Wikipedia – Extreme ultraviolet lithography https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography
+
+Voz y animación generadas con IA.
+
+---
+Duración: 102.0 s · formato largo
+RECORDATORIO al subir a YouTube: marcar «Contenido alterado o sintético» (contenido generado con IA) = Sí.

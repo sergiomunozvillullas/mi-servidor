@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Nunca Bebas Agua De Mar",
+ "escenas": [
+  {
+   "texto": "Estás en el mar y tienes sed. *Nunca* bebas agua salada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44482/44482-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El agua de mar tiene un 3,5 % de sal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Mucho más que la sal de tu cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tus riñones necesitan más agua para eliminarla.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51496/51496-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y acabas más *deshidratado* que antes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7491/7491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso los náufragos mueren de sed rodeados de agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4078/4078-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Cuéntame: ¿lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

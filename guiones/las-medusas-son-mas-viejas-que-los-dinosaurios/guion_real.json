@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Medusas",
+ "escenas": [
+  {
+   "texto": "Las medusas existían *mucho antes* que los dinosaurios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Llevan en el mar más de *quinientos millones de años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25354/25354-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y sobreviven sin *cerebro, sin corazón y sin huesos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Casi todo su cuerpo es agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46105/46105-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Han visto pasar cinco extinciones masivas. ¿Quién da más?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

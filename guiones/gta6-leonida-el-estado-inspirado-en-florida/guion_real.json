@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Leonida",
+ "escenas": [
+  {
+   "texto": "Leonida *no existe*. Pero te sonará muchísimo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Es el estado ficticio donde transcurre GTA seis, inspirado en *Florida*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Playas, pantanos, carreteras eternas y una ciudad de neones: *Vice City*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Los islotes del sur recuerdan a los Cayos de Florida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6222/6222-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   },
+   "destello": true
+  },
+  {
+   "texto": "Rockstar lo ha hecho a su manera: exagerado, divertido y lleno de *personajes extremos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "¿Con qué rincón de Leonida te quedas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44544/44544-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  }
+ ],
+ "tono": "neon"
+}

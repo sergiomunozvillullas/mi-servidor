@@ -1,0 +1,76 @@
+{
+  "title": "Brote Z · Episodio 1",
+  "style": "whiteboard",
+  "style_overrides": { "bg": "#ece5d8", "accent": "#e23b2e", "accent2": "#f2a51c", "pattern": "none" },
+  "scenes": [
+    { "id": "radio", "duration": 6,
+      "caption": "Son las *siete y cuarenta* de la mañana. La radio repite lo mismo: _no salgas de casa._",
+      "actors": [ { "id": "yo", "x": 330, "pose": "think", "expression": "thinking", "label": "TÚ",
+        "keys": [ { "at": 3.2, "pose": "surprised", "expression": "surprised" } ] } ],
+      "props": [
+        { "type": "box", "x": 640, "y": 470, "w": 150, "h": 90, "label": "RADIO", "appear": 0.3 },
+        { "type": "icon", "name": "warning", "x": 640, "y": 330, "size": 100, "appear": 2.6 }
+      ] },
+    { "id": "ventana", "duration": 7,
+      "caption": "Desde tu ventana ves gente que camina raro. _Muy raro._",
+      "actors": [
+        { "id": "yo", "x": 300, "pose": "stand", "expression": "neutral", "label": "TÚ",
+          "keys": [ { "at": 2.8, "pose": "surprised", "expression": "surprised" } ] },
+        { "id": "z1", "x": 700, "pose": "sad", "color": "muted", "expression": "none", "scale": 0.75,
+          "keys": [ { "at": 0.3, "x": 860, "dur": 6.0, "pose": "sad" } ] },
+        { "id": "z2", "x": 980, "pose": "sad", "color": "muted", "expression": "none", "scale": 0.7, "face": "left",
+          "keys": [ { "at": 0.8, "x": 900, "dur": 5.5, "pose": "sad" } ] }
+      ],
+      "props": [ { "type": "box", "x": 480, "y": 330, "w": 40, "h": 420, "color": "muted" } ] },
+    { "id": "edificio", "duration": 6,
+      "caption": "Tu edificio tiene *diez pisos*. Tú vives en el *séptimo*. Y en la calle ya hay _decenas._" },
+    { "id": "grifo", "duration": 6,
+      "caption": "A las *nueve*, el grifo tose, escupe, y deja de salir _agua._",
+      "actors": [ { "id": "yo", "x": 330, "pose": "point", "expression": "neutral",
+        "keys": [ { "at": 3.0, "pose": "shrug", "expression": "sad" } ] } ],
+      "props": [
+        { "type": "box", "x": 640, "y": 520, "w": 220, "h": 140, "label": "FREGADERO" },
+        { "type": "path", "x": 600, "y": 360, "size": 120, "d": "M10 90 L10 30 C10 10 60 10 60 30 L60 45" },
+        { "type": "icon", "name": "drop", "x": 640, "y": 420, "size": 60, "color": "accent2", "appear": 0.2, "disappear": 3.0 },
+        { "type": "icon", "name": "cross", "x": 820, "y": 380, "size": 90, "appear": 3.2 }
+      ] },
+    { "id": "problema", "duration": 3, "caption": "Primer problema: _el agua._" },
+    { "id": "litros", "duration": 6,
+      "caption": "Una persona necesita unos *cuatro litros* al día, contando beber, cocinar y lavarse." },
+    { "id": "escondida", "duration": 7,
+      "caption": "Pero tu casa esconde agua: la que queda en las *tuberías*, las *botellas* de la nevera y el *termo* del agua caliente." },
+    { "id": "regla", "duration": 5,
+      "caption": "Regla número *uno*: el agua del termo, mejor _hervida_ antes de beberla." },
+    { "id": "hervir", "duration": 6,
+      "caption": "*Un minuto* hirviendo a borbotones basta para matar los gérmenes que causan enfermedades.",
+      "actors": [ { "id": "yo", "x": 330, "pose": "explain", "expression": "happy",
+        "keys": [ { "at": 3.4, "pose": "confident" } ] } ],
+      "props": [
+        { "type": "icon", "name": "fire", "x": 680, "y": 540, "size": 90, "color": "accent" },
+        { "type": "box", "x": 680, "y": 440, "w": 160, "h": 100, "label": "OLLA" },
+        { "type": "icon", "name": "clock", "x": 880, "y": 330, "size": 90, "appear": 0.6 },
+        { "type": "text", "x": 880, "y": 430, "text": "1 MIN", "size": "l", "color": "accent", "appear": 1.0 }
+      ] },
+    { "id": "puerta", "duration": 6,
+      "caption": "Ya de noche, llenas cubos con el agua del termo... cuando alguien _llama a tu puerta._",
+      "actors": [ { "id": "yo", "x": 330, "pose": "carry", "expression": "neutral",
+        "keys": [ { "at": 3.4, "pose": "surprised", "expression": "surprised" } ] } ],
+      "props": [
+        { "type": "box", "x": 440, "w": 70, "h": 70, "label": "cubo" },
+        { "type": "box", "x": 900, "y": 430, "w": 170, "h": 320, "label": "PUERTA" },
+        { "type": "icon", "name": "exclaim", "x": 900, "y": 210, "size": 90, "appear": 3.4 }
+      ] },
+    { "id": "voz", "duration": 6,
+      "caption": "*Tres* golpes. Despacio. Y una voz, al otro lado, que dice tu _nombre._",
+      "actors": [ { "id": "yo", "x": 330, "pose": "surprised", "expression": "surprised",
+        "keys": [ { "at": 3.0, "x": 260, "pose": "sad", "expression": "sad" } ] } ],
+      "props": [
+        { "type": "box", "x": 900, "y": 430, "w": 170, "h": 320, "label": "PUERTA" },
+        { "type": "text", "x": 700, "y": 260, "text": "TOC", "size": "l", "color": "accent", "appear": 0.2 },
+        { "type": "text", "x": 700, "y": 340, "text": "TOC", "size": "l", "color": "accent", "appear": 0.7 },
+        { "type": "text", "x": 700, "y": 420, "text": "TOC", "size": "l", "color": "accent", "appear": 1.2 }
+      ] },
+    { "id": "final", "duration": 4,
+      "caption": "En el episodio *dos*: ¿quién sabe cómo te _llamas_?" }
+  ]
+}

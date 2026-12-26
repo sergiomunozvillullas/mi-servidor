@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Ventana",
+ "escenas": [
+  {
+   "texto": "¿Por qué amanecen *empañadas* las ventanas en invierno?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18308/18308-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dentro, el aire es *cálido* y lleva *vapor de agua*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Respirar, cocinar o ducharse *lo aumenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32101/32101-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El cristal está *frío*. El aire se enfría al tocarlo y *no puede guardar* tanto vapor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21144/21144-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El vapor se *condensa* en miles de gotitas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18308/18308-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Truco: *ventila 5 minutos* al día. Baja la humedad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24668/24668-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

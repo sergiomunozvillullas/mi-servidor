@@ -1,0 +1,462 @@
+{
+ "estilo": "plano",
+ "insignia": "NAUFRAGIO · EPISODIO 2",
+ "escenas": [
+  {
+   "texto": "Lo que se movía era un *cangrejo*. Pero esta mañana tienes un problema peor: la _sed_.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "triste"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.22,
+     "color": "#e2533a",
+     "pos": [
+      1.2,
+      0.35,
+      0.4
+     ],
+     "anim": [
+      {
+       "t": 0.2,
+       "pos": [
+        2.6,
+        0.35,
+        0.4
+       ],
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      2,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.9,
+     "color": "#ffd34d",
+     "pos": [
+      2.6,
+      7.5,
+      -30
+     ]
+    }
+   ],
+   "dia": "DÍA 2",
+   "hora": "8:05 a. m.",
+   "id": "e0"
+  },
+  {
+   "texto": "Segundo problema: el _agua_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "problema",
+    "n": 2,
+    "titulo": "EL AGUA",
+    "icono": "💧"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "El mar está ahí mismo. Millones de litros. Y es muy _tentador_.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.2,
+      20
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "zoom": 9
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.2,
+      20
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "zoom": 7
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "pensar",
+     "rot": [
+      0,
+      180,
+      0
+     ]
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Pero el agua de mar tiene más sal de la que tus riñones pueden eliminar. Para quitarla gastan más agua de la que bebiste. Te deshidrata _más_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "dato",
+    "icono": "🌊",
+    "grande": "¡NO!",
+    "pequeno": "el agua de mar te deshidrata más",
+    "en": "deshidrata"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "La solución está en lo alto de las palmeras: los *cocos verdes* llevan agua dentro.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.8,
+      20
+     ],
+     "mira": [
+      0,
+      1.8,
+      0
+     ],
+     "zoom": 9
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.9,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "senalar_arriba"
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0.8,
+      0.2,
+      -0.8
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.22,
+     "color": "#5fae3a",
+     "pos": [
+      1.25,
+      4.3,
+      -0.4
+     ],
+     "late": [
+      0.12,
+      6
+     ],
+     "aparece": "@cocos"
+    }
+   ],
+   "id": "e4"
+  },
+  {
+   "texto": "Regla número *dos*: el agua de coco, a sorbos y con _moderación_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "regla",
+    "n": 2,
+    "texto": "El agua de coco, a sorbos y con moderación."
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "En una isla, el agua segura sale de tres sitios: la *lluvia*, el *rocío* de las hojas al amanecer y los *cocos*.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "AGUA SEGURA EN UNA ISLA",
+    "color": "azul",
+    "items": [
+     {
+      "texto": "Lluvia (con hojas de embudo)",
+      "en": "lluvia"
+     },
+     {
+      "texto": "Rocío de las hojas",
+      "en": "rocío"
+     },
+     {
+      "texto": "Cocos verdes",
+      "en": "cocos"
+     }
+    ]
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Por la tarde, el cielo se pone negro. Llueve. Haces un embudo con hojas grandes y llenas la mochila de *agua*.",
+   "mundo": "playa",
+   "cielo": "#7d8ea3",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.6,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "brazos_arriba"
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      2,
+      0.2,
+      -1.5
+     ],
+     "alto": 4.2
+    },
+    {
+     "tipo": "nube",
+     "pos": [
+      0,
+      6.2,
+      -6
+     ],
+     "color": "#7d8794",
+     "esc": 1.4
+    },
+    {
+     "tipo": "particulas",
+     "cuantas": 500,
+     "radio": 6,
+     "alto": 8,
+     "tam": 0.05,
+     "lluvia": 9,
+     "color": "#cfe3ff",
+     "pos": [
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "hora": "5:20 p. m.",
+   "id": "e7"
+  },
+  {
+   "texto": "Y entonces, en la arena mojada, ves _huellas_ de pies descalzos. No son tuyas.",
+   "mundo": "playa",
+   "cielo": "#8fb7cf",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.3,
+      0.6,
+      20
+     ],
+     "mira": [
+      0.3,
+      0.6,
+      0
+     ],
+     "zoom": 6.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.4,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "sorpresa",
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.22,
+      0.02,
+      0.36
+     ],
+     "color": "#c9a86e",
+     "pos": [
+      -0.2,
+      0.2,
+      0.6
+     ],
+     "aparece": 0.1
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.22,
+      0.02,
+      0.36
+     ],
+     "color": "#c9a86e",
+     "pos": [
+      0.4,
+      0.2,
+      0.2
+     ],
+     "aparece": 0.18
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.22,
+      0.02,
+      0.36
+     ],
+     "color": "#c9a86e",
+     "pos": [
+      1.0,
+      0.2,
+      0.6
+     ],
+     "aparece": 0.26
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.22,
+      0.02,
+      0.36
+     ],
+     "color": "#c9a86e",
+     "pos": [
+      1.6,
+      0.2,
+      0.2
+     ],
+     "aparece": 0.33999999999999997
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.22,
+      0.02,
+      0.36
+     ],
+     "color": "#c9a86e",
+     "pos": [
+      2.2,
+      0.2,
+      0.6
+     ],
+     "aparece": 0.42000000000000004
+    }
+   ],
+   "id": "e8"
+  },
+  {
+   "texto": "En el episodio *tres*: ¿de quién son las _huellas_?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "EPISODIO 3",
+    "pregunta": "¿DE QUIÉN SON LAS HUELLAS?"
+   },
+   "id": "e9"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+TÍTULO:
+¿Cómo vuela un avión? | Tecnología por dentro #8
+
+DESCRIPCIÓN:
+Por qué vuela un avión: las cuatro fuerzas, cómo el ala desvía el aire hacia abajo (Newton) y crea una diferencia de presión, el falso mito del 'mismo tiempo de tránsito', y la velocidad necesaria. Animación 3D explicativa.
+
+Fuentes:
+- NASA Glenn – Incorrect Lift Theory (equal transit) https://www.grc.nasa.gov/www/k-12/airplane/wrong1.html
+- NASA Glenn – What is Lift? https://www.grc.nasa.gov/www/k-12/airplane/lift1.html
+- NASA Glenn – Four Forces on an Airplane https://www.grc.nasa.gov/www/k-12/airplane/forces.html
+
+Voz y animación generadas con IA.
+
+---
+Duración: 98.5 s · formato largo
+RECORDATORIO al subir a YouTube: marcar «Contenido alterado o sintético» (contenido generado con IA) = Sí.

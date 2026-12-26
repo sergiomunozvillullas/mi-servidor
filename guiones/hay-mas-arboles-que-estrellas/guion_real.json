@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Árboles",
+ "escenas": [
+  {
+   "texto": "En la Tierra hay más *árboles* que estrellas en nuestra galaxia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44635/44635-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En dos mil quince, un estudio de la revista *Nature* los contó: unos *tres billones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/121/121-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La Vía Láctea tiene, según las estimaciones, entre cien mil y cuatrocientos mil *millones* de estrellas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39770/39770-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero antes de la civilización había casi el *doble* de árboles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35078/35078-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y cada año se talan unos *quince mil millones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32491/32491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31626/31626-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

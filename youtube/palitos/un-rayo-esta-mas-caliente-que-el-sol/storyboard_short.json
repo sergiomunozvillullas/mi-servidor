@@ -1,0 +1,231 @@
+{
+ "title": "Un rayo, más caliente que el Sol",
+ "style": "chalkboard",
+ "scenes": [
+  {
+   "id": "gancho",
+   "duration": 5,
+   "caption": "Un rayo está unas cinco veces más caliente que la superficie del Sol. En serio.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "surprised",
+     "expression": "surprised",
+     "keys": [
+      {
+       "at": 2.6,
+       "pose": "point",
+       "expression": "happy",
+       "say": "¡En serio!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "x": 640,
+     "y": 360,
+     "size": 200,
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 770,
+     "y": 360,
+     "text": ">",
+     "size": "xl",
+     "appear": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "sun",
+     "x": 900,
+     "y": 360,
+     "size": 160,
+     "color": "accent2",
+     "appear": 1.8
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "duration": 6,
+   "caption": "La superficie del Sol está a unos cinco mil quinientos grados. Ya es muchísimo.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "sun",
+     "x": 700,
+     "y": 330,
+     "size": 200,
+     "color": "accent2",
+     "appear": 0.2,
+     "spin": 10
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 530,
+     "text": "5.500 °C",
+     "size": "l",
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rayo",
+   "duration": 6,
+   "caption": "Pero el aire por el que pasa un rayo llega a unos treinta mil grados, aunque solo durante un instante.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "surprised",
+     "expression": "surprised",
+     "keys": [
+      {
+       "at": 3.0,
+       "pose": "point_up"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 720,
+     "y": 230,
+     "size": 180,
+     "color": "muted",
+     "appear": 0.1
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "x": 720,
+     "y": 430,
+     "size": 220,
+     "appear": 0.6
+    },
+    {
+     "type": "text",
+     "x": 900,
+     "y": 540,
+     "text": "30.000 °C",
+     "size": "l",
+     "color": "accent",
+     "appear": 1.4
+    }
+   ]
+  },
+  {
+   "id": "compara",
+   "duration": 6,
+   "caption": "Cinco mil quinientos contra treinta mil. El rayo gana de calle: unas cinco veces más.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "point",
+     "expression": "happy",
+     "keys": [
+      {
+       "at": 3.6,
+       "pose": "cheer"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "bar",
+     "x": 620,
+     "h": 70,
+     "w": 110,
+     "label": "Sol",
+     "value": "5.500 °C",
+     "color": "accent2",
+     "appear": 0.4
+    },
+    {
+     "type": "bar",
+     "x": 880,
+     "h": 380,
+     "w": 110,
+     "label": "Rayo",
+     "value": "30.000 °C",
+     "color": "accent",
+     "appear": 1.6
+    }
+   ]
+  },
+  {
+   "id": "trueno",
+   "duration": 7,
+   "caption": "Ese aire tan caliente se expande de golpe, como una explosión. Y eso es el trueno que oyes después.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "think",
+     "expression": "thinking",
+     "keys": [
+      {
+       "at": 3.0,
+       "pose": "surprised",
+       "expression": "surprised",
+       "say": "¡BUM!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "x": 720,
+     "y": 380,
+     "size": 180,
+     "appear": 0.2,
+     "disappear": 3.0
+    },
+    {
+     "type": "circle",
+     "x": 720,
+     "y": 380,
+     "r": 60,
+     "color": "accent",
+     "appear": 1.4,
+     "keys": [
+      {
+       "at": 1.4,
+       "scale": 3.0,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 390,
+     "text": "¡TRUENO!",
+     "size": "xl",
+     "color": "accent",
+     "appear": 3.0
+    }
+   ]
+  }
+ ]
+}

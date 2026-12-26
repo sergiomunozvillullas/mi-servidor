@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "La Explosion De Tunguska",
+ "escenas": [
+  {
+   "texto": "30 de junio de 1908. Siberia. Una *explosión*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19239/19239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un destello cruza el cielo…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45669/45669-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "…y el bosque queda *arrasado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47818/47818-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unos 80 millones de árboles, en más de 2.000 kilómetros cuadrados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No hay cráter. Se cree que algo estalló *en el aire*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31613/31613-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un asteroide o un cometa, a unos 5 a 10 kilómetros de altura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Y si hubiera caído sobre una ciudad? Piénsalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45337/45337-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

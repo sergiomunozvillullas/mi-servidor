@@ -1,0 +1,20 @@
+{
+ "carpeta": "animales",
+ "tema": "y si desaparecen los tiburones",
+ "titulo": "¿Y si desaparecen los tiburones? 🦈",
+ "descripcion": "Los tiburones llevan en los océanos más de 400 millones de años, antes de que existieran los árboles. Como grandes depredadores, ayudan a mantener sanas las poblaciones de otras especies. Vídeos reales de Mixkit (licencia gratuita). Contenido con voz sintética (IA).",
+ "fuentes": [
+  "National Geographic https://www.nationalgeographic.com",
+  "Smithsonian https://www.si.edu"
+ ],
+ "hashtags": [
+  "#tiburones",
+  "#oceano",
+  "#animales",
+  "#shorts"
+ ],
+ "miniatura": "¿Y SI NO HAY *TIBURONES*?",
+ "prueba": "MÍO: animales cine «¿Y si desaparecen…?», gancho pregunta, 30 s",
+ "estilo": "cine",
+ "ambiente_forzado": "misterio"
+}

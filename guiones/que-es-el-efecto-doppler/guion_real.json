@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Doppler",
+ "escenas": [
+  {
+   "texto": "¿Por qué una ambulancia *cambia de sonido* al pasar?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26834/26834-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Se llama efecto *Doppler*, y lo propuso Christian Doppler en 1842.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41537/41537-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al acercarse, las ondas del sonido se *comprimen*: suena más agudo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26833/26833-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al alejarse, se *estiran*: suena más grave.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41537/41537-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y los astrónomos lo usan con la *luz* para ver si una estrella se aleja. ¿Lo habías notado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14151/14151-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

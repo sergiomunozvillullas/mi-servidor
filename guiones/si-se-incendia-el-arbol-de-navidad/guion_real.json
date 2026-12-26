@@ -1,0 +1,57 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "ÁRBOL EN LLAMAS",
+ "escenas": [
+  {
+   "texto": "Un árbol de Navidad seco puede arder en *segundos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2707/2707-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si pasa, no pierdas tiempo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44579/44579-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No lo intentes apagar con agua si hay cables conectados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2720/2720-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Sal de casa y llama al ciento doce.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2710/2710-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Antes: riega el árbol y apaga las luces al irte. ¿Lo sabías? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18111/18111-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

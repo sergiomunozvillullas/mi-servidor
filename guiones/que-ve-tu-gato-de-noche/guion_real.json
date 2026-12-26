@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tu gato",
+ "escenas": [
+  {
+   "texto": "¿Qué ve tu gato cuando apagas la luz?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Mucho más que tú: necesita unas *seis veces menos luz*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tiene detrás del ojo una capa que *rebota la luz*: el tapetum lucidum.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Por eso sus ojos brillan en la oscuridad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32469/32469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Eso sí: ve menos colores y peor de cerca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un cazador nocturno dormido en tu sofá. ¿Tu gato también te vigila?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33951/33951-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

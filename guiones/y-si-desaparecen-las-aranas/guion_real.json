@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Sin arañas",
+ "escenas": [
+  {
+   "texto": "¿Y si desaparecen las *arañas*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7002/7002-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Parecen pocas, pero hay más de cincuenta mil *especies*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1488/1488-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Entre todas, se comen cada año entre *cuatrocientos y ochocientos millones de toneladas* de presas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7003/7003-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Casi todo son *insectos*, incluidos mosquitos y plagas de cultivos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7220/7220-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Más que todo lo que come la humanidad en *carne y pescado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7225/7225-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sin arañas, los insectos se *multiplicarían* sin freno.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45639/45639-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La próxima vez, deja a esa araña *en paz*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1477/1477-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

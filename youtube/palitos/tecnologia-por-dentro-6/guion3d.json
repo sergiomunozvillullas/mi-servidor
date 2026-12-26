@@ -1,0 +1,1973 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Tu móvil tiene un chip del tamaño de una uña que hace miles de millones de cuentas por segundo. ¿Qué hay *dentro*?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 6",
+    "titulo": "¿Qué hay dentro de un chip?",
+    "subtitulo": "Miles de millones de interruptores diminutos"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Si pudieras abrir uno y hacer zoom, encontrarías miles de millones de piezas iguales: los *transistores*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "chip",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "gira": 15
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      4,
+      6
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.6,
+      1.6
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "fov": 30
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El transistor"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Un transistor es un interruptor diminuto, sin partes que se muevan. O deja pasar la corriente... o no la deja.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      0.8,
+      1
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      -2,
+      0.3,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.4,
+      0.8,
+      1
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      2,
+      0.3,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.5,
+      1
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0,
+      0.45,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.6,
+       "pos": [
+        0,
+        1.8,
+        0
+       ],
+       "dur": 0.15
+      }
+     ],
+     "etiqueta": "Puerta",
+     "etiquetaClase": "acento"
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -2.6,
+       1.0,
+       0.6
+      ],
+      [
+       2.6,
+       1.0,
+       0.6
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 8,
+     "desaparece": "@deja"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.2,
+      7
+     ],
+     "mira": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El transistor"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Uno moderno es tan pequeño que, en el grosor de un pelo, cabrían *más de mil* en fila.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.2,
+     "alto": 8,
+     "color": "#3a2516",
+     "rot": [
+      0,
+      0,
+      90
+     ],
+     "apoyado": false,
+     "pos": [
+      0,
+      1.4,
+      -1.5
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -1.4,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -1.24,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -1.08,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -0.92,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -0.76,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -0.6,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -0.44,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -0.28,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      -0.12,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      0.04,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      0.2,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      0.36,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      0.52,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      0.68,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      0.84,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      1.0,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      1.16,
+      1.4,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#ffc81f",
+     "pos": [
+      1.32,
+      1.4,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      4.5
+     ],
+     "mira": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El transistor"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Pasa corriente: *uno*. No pasa: *cero*. Con unos y ceros, el sistema binario, se puede escribir cualquier cosa.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "texto3d",
+     "texto": "1",
+     "color": "#2f7fe0",
+     "ancho": 2.5,
+     "alto": 1.02,
+     "pos": [
+      -2,
+      1.4,
+      0
+     ],
+     "aparece": "@uno"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "0",
+     "color": "#e23b2e",
+     "ancho": 2.5,
+     "alto": 1.02,
+     "pos": [
+      2,
+      1.4,
+      0
+     ],
+     "aparece": "@cero"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "01001000 01101111 01101100 01100001",
+     "color": "#15171c",
+     "ancho": 8,
+     "alto": 0.6,
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "aparece": "@binario"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.2,
+      7
+     ],
+     "mira": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Unos y ceros"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "Juntando transistores se forman *puertas lógicas*: piezas que deciden cosas como: si esto y aquello, entonces sí.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.6,
+      1.4,
+      0.8
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "etiqueta": "Y",
+     "etiquetaClase": "azul"
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -3,
+       1.6,
+       0
+      ],
+      [
+       -0.8,
+       1.6,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 4
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -3,
+       0.9,
+       0
+      ],
+      [
+       -0.8,
+       0.9,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 4
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.8,
+       1.3,
+       0
+      ],
+      [
+       3,
+       1.3,
+       0
+      ]
+     ],
+     "color": "#2fb85a",
+     "cuantas": 4,
+     "aparece": "@entonces"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      7
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Puertas lógicas"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Con puertas se suman números. Y con sumas, muchísimas y muy rápido, se hace todo lo demás: fotos, juegos, vídeos.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -2,
+      0.3,
+      0
+     ],
+     "aparece": 0.05,
+     "flota": 0.06,
+     "fase": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -1,
+      0.3,
+      0
+     ],
+     "aparece": 0.09,
+     "flota": 0.06,
+     "fase": 1
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "aparece": 0.13,
+     "flota": 0.06,
+     "fase": 2
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      1,
+      0.3,
+      0
+     ],
+     "aparece": 0.17,
+     "flota": 0.06,
+     "fase": 3
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#e23b2e",
+     "redondo": true,
+     "pos": [
+      2,
+      0.3,
+      0
+     ],
+     "aparece": 0.21,
+     "flota": 0.06,
+     "fase": 4
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2fb85a",
+     "redondo": true,
+     "pos": [
+      -1.5,
+      1.1,
+      0
+     ],
+     "aparece": 0.25,
+     "flota": 0.06,
+     "fase": 5
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -0.5,
+      1.1,
+      0
+     ],
+     "aparece": 0.29,
+     "flota": 0.06,
+     "fase": 6
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0.5,
+      1.1,
+      0
+     ],
+     "aparece": 0.33,
+     "flota": 0.06,
+     "fase": 7
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      1.5,
+      1.1,
+      0
+     ],
+     "aparece": 0.37,
+     "flota": 0.06,
+     "fase": 8
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#e23b2e",
+     "redondo": true,
+     "pos": [
+      -1,
+      1.9000000000000001,
+      0
+     ],
+     "aparece": 0.41,
+     "flota": 0.06,
+     "fase": 9
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      0,
+      1.9000000000000001,
+      0
+     ],
+     "aparece": 0.45,
+     "flota": 0.06,
+     "fase": 10
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#2fb85a",
+     "redondo": true,
+     "pos": [
+      1,
+      1.9000000000000001,
+      0
+     ],
+     "aparece": 0.49,
+     "flota": 0.06,
+     "fase": 11
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      7.5
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40,
+     "orbita": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      2,
+      7.5
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Puertas lógicas"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "El primer microprocesador, de mil novecientos setenta y uno, tenía *dos mil trescientos* transistores. El chip de un móvil de dos mil veintitrés, más de *diecinueve mil millones*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "chip",
+     "pos": [
+      -0.6,
+      0.3,
+      0
+     ],
+     "gira": 15
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Cada vez más"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "19.000 M",
+    "pequeno": "transistores (A17 Pro, 2023) vs 2.300 en 1971",
+    "encima": true,
+    "en": "diecinueve"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "Se fabrican sobre discos de silicio muy puro, dibujando los circuitos con luz *ultravioleta extrema*, capa a capa, como una fotografía.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 2.4,
+     "alto": 0.06,
+     "color": "#b9c2d0",
+     "metal": 0.8,
+     "rugoso": 0.2,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "gira": 10
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.8,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.8,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.8,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.2,
+      0.07,
+      -1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.2,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.2,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.2,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -1.2,
+      0.07,
+      1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      -1.8
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      -1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.6,
+      0.07,
+      1.8
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      -1.8
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      -1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      -0.0,
+      0.07,
+      1.8
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      -1.8
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      -1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      0.6,
+      0.07,
+      1.8
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.2,
+      0.07,
+      -1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.2,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.2,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.2,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.2,
+      0.07,
+      1.2
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.8,
+      0.07,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.8,
+      0.07,
+      -0.0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.02,
+      0.5
+     ],
+     "color": "#6b7fa8",
+     "metal": 0.6,
+     "pos": [
+      1.8,
+      0.07,
+      0.6
+     ]
+    },
+    {
+     "tipo": "cono",
+     "radio": 0.8,
+     "alto": 3,
+     "color": "#b77cff",
+     "op": 0.35,
+     "brillo": 1,
+     "pos": [
+      0,
+      0.1,
+      0
+     ],
+     "aparece": "@ultravioleta"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      4,
+      6
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40,
+     "orbita": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      4,
+      6
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Cómo se fabrica"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "Es la famosa *ley de Moore*: desde los años setenta, el número de transistores en un chip se ha duplicado, más o menos, cada dos años.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      0.1,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "aparece": 0.1
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      0.2,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -2.25,
+      0,
+      0
+     ],
+     "aparece": 0.18
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      0.4,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -1.5,
+      0,
+      0
+     ],
+     "aparece": 0.26
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      0.8,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -0.75,
+      0,
+      0
+     ],
+     "aparece": 0.34
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      1.2,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      0.0,
+      0,
+      0
+     ],
+     "aparece": 0.42
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      1.7,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "aparece": 0.5
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      2.3,
+      0.6
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      1.5,
+      0,
+      0
+     ],
+     "aparece": 0.58
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      3.1,
+      0.6
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      2.25,
+      0,
+      0
+     ],
+     "aparece": 0.66
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      4,
+      0.6
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      3.0,
+      0,
+      0
+     ],
+     "aparece": 0.74
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.4,
+      9
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Cada vez más"
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "Son tan pequeños que una mota de polvo puede arruinar un chip. Por eso se fabrican en salas *ultralimpias*, con trajes de cuerpo entero.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "camisa": "#f2f4f7",
+     "pantalon": "#f2f4f7",
+     "pose": "explicar",
+     "pelo": "no",
+     "gorra": "#f2f4f7"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1,
+      0,
+      0
+     ],
+     "camisa": "#f2f4f7",
+     "pantalon": "#2d3446",
+     "pose": "cargar",
+     "pelo": "no",
+     "gorra": "#f2f4f7"
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.5,
+     "alto": 0.03,
+     "color": "#b9c2d0",
+     "metal": 0.8,
+     "pos": [
+      1,
+      1.25,
+      0.45
+     ],
+     "apoyado": false
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.8,
+      6
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Cómo se fabrica"
+   },
+   "cielo": "#e8f0ff",
+   "id": "e10"
+  },
+  {
+   "texto": "Y cuando oigas que un chip es de *tres nanómetros*, ojo: hoy es más un nombre comercial que una medida real de nada dentro del chip.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "chip",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "gira": 15,
+     "etiqueta": "\"3 nm\"",
+     "etiquetaT": "@nanómetros",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      0.4,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Los nanómetros"
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "Los chips más avanzados se fabrican sobre todo en *Taiwán*. Y las máquinas que dibujan con esa luz solo las fabrica una empresa, la neerlandesa *ASML*: cada una cuesta cientos de millones.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      2.2,
+      2
+     ],
+     "color": "#e9ebee",
+     "redondo": true,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.5,
+     "alto": 1,
+     "color": "#b77cff",
+     "brillo": 0.6,
+     "pos": [
+      0,
+      2.2,
+      0
+     ],
+     "aparece": "@luz"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      3,
+      3,
+      6
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40,
+     "orbita": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      3,
+      3,
+      6
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Cómo se fabrica"
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "En resumen: transistores que hacen de interruptores, unos y ceros, puertas lógicas que suman, y miles de millones de ellos dibujados con luz.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "chip",
+     "pos": [
+      -0.6,
+      0.3,
+      0
+     ],
+     "gira": 15
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Transistores = interruptores",
+      "en": "transistores"
+     },
+     {
+      "texto": "Unos y ceros",
+      "en": "ceros"
+     },
+     {
+      "texto": "Puertas lógicas que suman",
+      "en": "puertas"
+     },
+     {
+      "texto": "Dibujados con luz",
+      "en": "luz"
+     }
+    ]
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "Miles de millones de interruptores, en una uña. En el próximo vídeo: por qué la batería de tu móvil dura cada vez menos.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Por qué se gasta tu batería?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e14"
+  }
+ ]
+}

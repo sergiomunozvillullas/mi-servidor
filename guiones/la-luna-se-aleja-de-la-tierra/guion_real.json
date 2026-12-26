@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "La Luna Se Aleja De La Tierra",
+ "escenas": [
+  {
+   "texto": "La Luna se está *alejando* de ti.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48025/48025-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unos 3,8 centímetros cada año.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Más o menos lo que crecen tus uñas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45585/45585-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo sabemos por espejos que dejaron los astronautas del Apolo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9603/9603-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se les lanza un láser desde la Tierra y se mide cuánto tarda en volver.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30316/30316-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hace millones de años estaba mucho más cerca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45587/45587-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te imaginas una Luna enorme? Cuéntamelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40047/40047-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

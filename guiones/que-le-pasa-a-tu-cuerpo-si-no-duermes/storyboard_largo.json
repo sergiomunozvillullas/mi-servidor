@@ -1,0 +1,808 @@
+{
+ "title": "¿Qué le pasa a tu cuerpo si no duermes?",
+ "style": "blueprint",
+ "scenes": [
+  {
+   "id": "e1",
+   "duration": 8,
+   "caption": "Un chico de diecisiete años estuvo once días seguidos sin dormir. Al final veía cosas que no existían. ¿Qué le pasa a tu cuerpo cuando no duermes?",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "counter",
+     "x": 700,
+     "y": 280,
+     "to": 11,
+     "from": 0,
+     "start": 0.5,
+     "dur": 2.0,
+     "suffix": " días",
+     "size": "xl"
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 1020,
+     "y": 300,
+     "size": 140,
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "duration": 8,
+   "caption": "Vamos hora a hora, desde que suena el despertador hasta el límite. Y al final te cuento qué hace tu cerebro mientras duermes, que es lo más sorprendente.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 620,
+     "y": 300,
+     "size": 170,
+     "appear": 0.3,
+     "spin": 6
+    },
+    {
+     "type": "arrow",
+     "x": 760,
+     "y": 300,
+     "x2": 1050,
+     "y2": 300,
+     "appear": 1.5,
+     "label": "horas despierto"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "duration": 8,
+   "caption": "Hora dieciséis. Te levantaste a las siete y son las once de la noche. Tu cuerpo lleva todo el día acumulando una sustancia llamada adenosina.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 600,
+     "y": 220,
+     "text": "16 h",
+     "size": "xl",
+     "appear": 0.2
+    },
+    {
+     "type": "icon",
+     "name": "sun",
+     "x": 820,
+     "y": 300,
+     "size": 100,
+     "appear": 1.0
+    },
+    {
+     "type": "arrow",
+     "x": 880,
+     "y": 300,
+     "x2": 980,
+     "y2": 300,
+     "appear": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 1050,
+     "y": 300,
+     "size": 100,
+     "appear": 2.0
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "duration": 10,
+   "caption": "Cuanta más adenosina, más presión por dormir. Por eso bostezas. Y el café funciona porque la cafeína bloquea, durante un rato, el sitio donde encaja la adenosina.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "bar",
+     "x": 600,
+     "y": 560,
+     "w": 110,
+     "h": 80,
+     "appear": 0.3,
+     "label": "8:00"
+    },
+    {
+     "type": "bar",
+     "x": 760,
+     "y": 560,
+     "w": 110,
+     "h": 180,
+     "appear": 0.8,
+     "label": "15:00"
+    },
+    {
+     "type": "bar",
+     "x": 920,
+     "y": 560,
+     "w": 110,
+     "h": 300,
+     "appear": 1.3,
+     "label": "23:00"
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 180,
+     "text": "adenosina",
+     "size": "m",
+     "appear": 2.0
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "duration": 8,
+   "caption": "Entre las diecisiete y las diecinueve horas despierto pasa algo serio.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 280,
+     "text": "17-19 h",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "x": 720,
+     "y": 480,
+     "size": 110,
+     "appear": 1.6
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "duration": 12,
+   "caption": "En un estudio australiano del año dos mil, las personas que llevaban ese tiempo sin dormir hicieron pruebas de atención igual de mal, o peor, que con una tasa de alcohol en sangre de cero coma cinco gramos por litro.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 560,
+     "y": 300,
+     "size": 120,
+     "appear": 0.4
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 300,
+     "text": "=",
+     "size": "xl",
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 900,
+     "y": 300,
+     "text": "0,5 g/l",
+     "size": "l",
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "duration": 8,
+   "caption": "Es justo el límite legal para conducir en España. Y si sigues más horas despierto, el resultado se parece al de alguien con el doble.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "x": 620,
+     "y": 300,
+     "size": 140,
+     "appear": 0.4
+    },
+    {
+     "type": "text",
+     "x": 900,
+     "y": 300,
+     "text": "x2",
+     "size": "xl",
+     "appear": 3.5
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "duration": 5,
+   "caption": "Hora veinticuatro. Una noche entera en vela.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "sad",
+     "expression": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 280,
+     "text": "24 h",
+     "size": "xl",
+     "appear": 0.3
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "duration": 8,
+   "caption": "Te cuesta concentrarte, se te olvidan cosas, estás más irritable. Y tu cerebro empieza a hacer trampas: los microsueños.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "shrug",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "bulb",
+     "x": 560,
+     "y": 300,
+     "size": 110,
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 560,
+     "y": 300,
+     "size": 140,
+     "appear": 1.0
+    },
+    {
+     "type": "icon",
+     "name": "book",
+     "x": 760,
+     "y": 300,
+     "size": 110,
+     "appear": 1.8
+    },
+    {
+     "type": "text",
+     "x": 980,
+     "y": 280,
+     "text": "zZz",
+     "size": "l",
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "duration": 11,
+   "caption": "Un microsueño es dormirte unos segundos sin darte cuenta, con los ojos abiertos incluso. Al volante, un par de segundos a cien por hora son más de cincuenta metros a ciegas.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 520,
+     "y": 470,
+     "x2": 1100,
+     "y2": 470,
+     "appear": 0.4,
+     "dashed": true,
+     "label": "más de 50 m"
+    },
+    {
+     "type": "text",
+     "x": 810,
+     "y": 300,
+     "text": "2 s · 100 km/h",
+     "size": "l",
+     "appear": 2.6
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "duration": 5,
+   "caption": "Y algo que casi nadie sabe: dormir poco te da hambre.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 720,
+     "y": 300,
+     "size": 150,
+     "appear": 0.3
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "duration": 10,
+   "caption": "En la Universidad de Chicago, chicos jóvenes que durmieron solo cuatro horas dos noches tenían menos leptina, la hormona que dice «estoy lleno»…",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 580,
+     "y": 260,
+     "text": "4 h",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "bar",
+     "x": 860,
+     "y": 560,
+     "w": 110,
+     "h": 200,
+     "appear": 1.0,
+     "label": "leptina"
+    },
+    {
+     "type": "bar",
+     "x": 860,
+     "y": 560,
+     "w": 110,
+     "h": 160,
+     "appear": 4.0,
+     "value": "-18 %"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "duration": 8,
+   "caption": "…más grelina, la hormona del hambre, y les apetecían más los dulces y la comida con muchos hidratos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "explain",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "bar",
+     "x": 860,
+     "y": 560,
+     "w": 110,
+     "h": 160,
+     "appear": 0.3,
+     "label": "grelina"
+    },
+    {
+     "type": "bar",
+     "x": 860,
+     "y": 560,
+     "w": 110,
+     "h": 210,
+     "appear": 1.5,
+     "value": "+28 %"
+    },
+    {
+     "type": "icon",
+     "name": "coin",
+     "x": 1080,
+     "y": 250,
+     "size": 80,
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "duration": 6,
+   "caption": "Hora cuarenta y ocho y más allá. Aquí ya no se recomienda llegar nunca.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "sad",
+     "expression": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 280,
+     "text": "48 h +",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "x": 720,
+     "y": 480,
+     "size": 100,
+     "appear": 1.4
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "duration": 12,
+   "caption": "Volvamos a aquel chico. Se llamaba Randy Gardner y, en el invierno de mil novecientos sesenta y tres, estuvo despierto doscientas sesenta y cuatro horas para un trabajo de ciencias del instituto.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "counter",
+     "x": 720,
+     "y": 280,
+     "to": 264,
+     "from": 0,
+     "start": 0.4,
+     "dur": 3.0,
+     "suffix": " h",
+     "size": "xl"
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 470,
+     "text": "1963-64",
+     "size": "m",
+     "appear": 2.0
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "duration": 11,
+   "caption": "Con los días le costaba hablar, olvidaba lo que estaba haciendo, se volvía irritable y llegó a tener alucinaciones: confundió una señal de tráfico con una persona.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "flag",
+     "x": 640,
+     "y": 300,
+     "size": 150,
+     "appear": 0.6
+    },
+    {
+     "type": "arrow",
+     "x": 740,
+     "y": 300,
+     "x2": 880,
+     "y2": 300,
+     "appear": 4.0
+    },
+    {
+     "type": "circle",
+     "x": 960,
+     "y": 240,
+     "r": 30,
+     "appear": 4.5
+    },
+    {
+     "type": "line",
+     "x": 960,
+     "y": 270,
+     "x2": 960,
+     "y2": 380,
+     "appear": 4.6
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "duration": 8,
+   "caption": "Se recuperó durmiendo, pero Guinness dejó de aceptar este récord porque es peligroso. No lo intentes.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 720,
+     "y": 300,
+     "size": 170,
+     "appear": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e18",
+   "duration": 6,
+   "caption": "Y ahora lo prometido: ¿qué hace tu cerebro mientras duermes?",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "point_up",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "bulb",
+     "x": 720,
+     "y": 300,
+     "size": 180,
+     "appear": 0.3
+    }
+   ]
+  },
+  {
+   "id": "e19",
+   "duration": 10,
+   "caption": "En dos mil trece, unos científicos vieron en ratones que, al dormir, los espacios entre las neuronas se agrandan alrededor de un sesenta por ciento.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 260,
+     "text": "+60 %",
+     "size": "xl",
+     "appear": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 980,
+     "y": 300,
+     "size": 120,
+     "appear": 2.6
+    }
+   ]
+  },
+  {
+   "id": "e20",
+   "duration": 10,
+   "caption": "Por esos huecos corre más líquido y se lleva los desechos que se acumulan en el día, como la proteína beta amiloide. Es como un turno de limpieza nocturno.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "push",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 600,
+     "y": 300,
+     "size": 100,
+     "appear": 0.3,
+     "keys": [
+      {
+       "at": 0.5,
+       "x": 1000,
+       "dur": 3.0
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 600,
+     "y": 400,
+     "size": 80,
+     "appear": 0.8,
+     "keys": [
+      {
+       "at": 1.0,
+       "x": 1000,
+       "dur": 3.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "x": 800,
+     "y": 520,
+     "text": "limpieza",
+     "size": "l",
+     "appear": 3.5
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "duration": 8,
+   "caption": "Además, mientras duermes tu cerebro ordena lo que aprendiste. Dormir no es perder el tiempo: es cuando el cuerpo se repara.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "confident",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "book",
+     "x": 640,
+     "y": 300,
+     "size": 130,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 900,
+     "y": 300,
+     "size": 130,
+     "appear": 2.5
+    }
+   ]
+  },
+  {
+   "id": "e22",
+   "duration": 10,
+   "caption": "Resumen: los expertos recomiendan a los adultos al menos siete horas cada noche. Menos que eso, de forma habitual, se nota en la atención, el hambre y la salud.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "counter",
+     "x": 720,
+     "y": 280,
+     "to": 7,
+     "from": 0,
+     "start": 0.4,
+     "dur": 1.5,
+     "suffix": " h",
+     "size": "xl"
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 980,
+     "y": 280,
+     "size": 100,
+     "appear": 2.0
+    }
+   ]
+  },
+  {
+   "id": "e23",
+   "duration": 8,
+   "caption": "¿Cuántas horas duermes tú de verdad? Dímelo en comentarios, y suscríbete para el próximo vídeo.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 230,
+     "pose": "wave",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 720,
+     "y": 300,
+     "size": 170,
+     "appear": 0.3
+    }
+   ]
+  }
+ ]
+}

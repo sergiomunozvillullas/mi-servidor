@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Los Buhos No Pueden Mover Los Ojos",
+ "escenas": [
+  {
+   "texto": "¿Sabías que los búhos *no pueden mover los ojos*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11171/11171-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Sus ojos son como tubos, fijos en el cráneo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11183/11183-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso giran la *cabeza entera*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16155/16155-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hasta unos 270 grados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11393/11393-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tienen más vértebras en el cuello que tú… ¡y vasos especiales para no desmayarse!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7323/7323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cazan de noche con una vista y un oído increíbles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11176/11176-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué animal te fascina a ti? Te leo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11228/11228-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

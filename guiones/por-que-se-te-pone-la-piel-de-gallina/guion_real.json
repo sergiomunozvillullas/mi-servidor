@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Piel de gallina",
+ "escenas": [
+  {
+   "texto": "¿Por qué se te pone la piel de *gallina*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3894/3894-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada vello tiene un músculo diminuto que *lo levanta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16428/16428-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se activa con el *frío* o con una emoción fuerte.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3413/3413-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En animales con pelo, eso *esponja* el pelaje y abriga o impone.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3370/3370-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En nosotros casi no sirve: es un *recuerdo evolutivo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20685/20685-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Te ha pasado hoy?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

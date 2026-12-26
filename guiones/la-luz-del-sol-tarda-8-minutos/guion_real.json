@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "La luz del Sol tarda 8",
+ "escenas": [
+  {
+   "texto": "El Sol que ves *ya no está ahí*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6850/6850-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Su luz tarda *8 minutos* en llegar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31793/31793-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Está a 150 millones de kilómetros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34352/34352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Si se apagara, no lo sabrías *hasta 8 minutos después*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué harías en esos 8 minutos? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9582/9582-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

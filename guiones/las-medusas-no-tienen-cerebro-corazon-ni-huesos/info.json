@@ -1,0 +1,20 @@
+{
+ "carpeta": "animales",
+ "tema": "las medusas no tienen cerebro corazon ni huesos",
+ "titulo": "¿Un animal SIN cerebro ni corazón? 🪼",
+ "miniatura": "SIN *CEREBRO*, SIN CORAZÓN",
+ "hashtags": [
+  "#medusa",
+  "#animales",
+  "#oceano",
+  "#curiosidades"
+ ],
+ "estilo": "realista",
+ "prueba": "MÍO: realista NOAA de animales marinos con pregunta",
+ "descripcion": "Las medusas no tienen cerebro, corazón ni huesos: su cuerpo es agua en más de un 95 %, tienen una red de nervios y se desplazan contrayendo la campana. Son un grupo con más de 500 millones de años. Vídeos reales: NOAA Ocean Exploration (dominio público).",
+ "fuentes": [
+  "Smithsonian Ocean – Jellyfish and comb jellies https://ocean.si.edu/ocean-life/invertebrates/jellyfish-and-comb-jellies",
+  "NOAA – Jellyfish https://oceanservice.noaa.gov/facts/jellyfish.html"
+ ],
+ "ambiente_forzado": "misterio"
+}

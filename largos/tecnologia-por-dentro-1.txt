@@ -1,0 +1,16 @@
+TÍTULO:
+¿Cómo funciona ChatGPT? | Tecnología por dentro #1
+
+DESCRIPCIÓN:
+Cómo funciona por dentro una IA como ChatGPT: tokens, predicción de la siguiente palabra, redes neuronales, entrenamiento, atención y alucinaciones. Animación 3D explicativa.
+
+Fuentes:
+- Vaswani et al. (2017) – Attention Is All You Need https://arxiv.org/abs/1706.03762
+- Brown et al. (2020) – Language Models are Few-Shot Learners (GPT-3, 175.000 millones de parámetros) https://arxiv.org/abs/2005.14165
+- Ouyang et al. (2022) – Training language models to follow instructions with human feedback https://arxiv.org/abs/2203.02155
+
+Voz y animación generadas con IA.
+
+---
+Duración: 125.7 s · formato largo
+RECORDATORIO al subir a YouTube: marcar «Contenido alterado o sintético» (contenido generado con IA) = Sí.

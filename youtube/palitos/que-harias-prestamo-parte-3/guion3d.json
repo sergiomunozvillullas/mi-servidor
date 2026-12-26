@@ -1,0 +1,402 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 3/3",
+ "escenas": [
+  {
+   "texto": "Elegiste la B: le dices que no.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ELEGISTE",
+    "LA B"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "brazos_cruzados"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Se los dejas: es tu mejor amigo",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Le dices que no",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "B",
+   "elegidaT": 0.2,
+   "id": "e0"
+  },
+  {
+   "texto": "Venga, ¿en serio? Pensaba que eras mi amigo.",
+   "voz": "es-MX-JorgeNeural",
+   "mundo": "salon",
+   "titular": [
+    "«PENSABA QUE ERAS",
+    "MI AMIGO»"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "manos_arriba",
+     "cara": "triste"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "enfadado",
+     "habla": true
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      2.45,
+      0
+     ],
+     "etiqueta": "😠",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Le explicas que no es por desconfianza: que primero quieres que te devuelva los cien.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "salon",
+   "titular": [
+    "TU",
+    "RAZÓN"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "brazos_cruzados"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Una semana después, aparece con los cien euros y una pizza. Os reís del mal rato. La amistad sigue intacta.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "salon",
+   "titular": [
+    "DEUDA",
+    "SALDADA 🍕"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "radio": 0.6
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      40,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "celebrar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.9,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -40,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "celebrar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      1.3,
+      0.3
+     ],
+     "etiqueta": "🍕",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  },
+  {
+   "texto": "¿Y tú? ¿A o B? Comenta y sigue la serie para el próximo dilema.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿A O B?",
+    "COMENTA 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "saludar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "saludar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "etiqueta": "👇",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Se los dejas: es tu mejor amigo",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Le dices que no",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "id": "e4"
+  }
+ ]
+}

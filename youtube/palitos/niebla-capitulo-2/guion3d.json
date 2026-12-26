@@ -1,0 +1,537 @@
+{
+ "estilo": "ps2",
+ "hud": "CAP. 2 · VALDENIEBLA",
+ "escenas": [
+  {
+   "id": "titulo",
+   "texto": "Capítulo dos: Valdeniebla.",
+   "tarjeta": {
+    "tipo": "capitulo",
+    "antetitulo": "CAPÍTULO 2",
+    "titulo": "VALDENIEBLA"
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "vacio",
+   "texto": "Valdeniebla está *vacío*. Farolas encendidas, puertas abiertas... y nadie.",
+   "mundo": "pueblo",
+   "luz": "noche",
+   "cielo": "#1f252e",
+   "niebla": [
+    3,
+    26
+   ],
+   "colorNiebla": "#343b45",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -14,
+      4,
+      1
+     ],
+     "mira": [
+      0,
+      -0.5,
+      0
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -8,
+      3,
+      1
+     ],
+     "mira": [
+      6,
+      -0.5,
+      0
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -6,
+      0,
+      0.5
+     ],
+     "pose": "linterna",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.1,
+       "pos": [
+        -2,
+        0,
+        0.5
+       ],
+       "dur": 0.8,
+       "lineal": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pasos",
+   "texto": "Tus pasos suenan demasiado fuerte. Como si el pueblo _escuchara_.",
+   "mundo": "pueblo",
+   "luz": "noche",
+   "cielo": "#1f252e",
+   "niebla": [
+    2,
+    20
+   ],
+   "colorNiebla": "#343b45",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      4.5,
+      0.7,
+      6.5
+     ],
+     "mira": [
+      -0.5,
+      0.2,
+      0
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      4.0,
+      0.7,
+      5.5
+     ],
+     "mira": [
+      0.5,
+      0.3,
+      0
+     ],
+     "fov": 45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -3,
+      0,
+      0.5
+     ],
+     "pose": "linterna",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "anim": [
+      {
+       "t": 0.05,
+       "pos": [
+        1,
+        0,
+        0.5
+       ],
+       "dur": 0.9,
+       "lineal": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cabina",
+   "texto": "En la plaza, una cabina de teléfono empieza a _sonar_.",
+   "mundo": "pueblo",
+   "luz": "noche",
+   "cielo": "#1f252e",
+   "niebla": [
+    2,
+    22
+   ],
+   "colorNiebla": "#343b45",
+   "temblor": 0.015,
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -5,
+      2.6,
+      10
+     ],
+     "mira": [
+      1,
+      0.0,
+      1.5
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      -4,
+      2.3,
+      8.5
+     ],
+     "mira": [
+      1,
+      0.2,
+      1.5
+     ],
+     "fov": 42
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.1,
+      2.4,
+      1.1
+     ],
+     "color": "#8e2b22",
+     "pos": [
+      2,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.8,
+      1.2,
+      0.05
+     ],
+     "color": "#e8d48a",
+     "brillo": 0.8,
+     "pos": [
+      2,
+      0.8,
+      2.06
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      2
+     ],
+     "pose": "sorpresa",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      70,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      2,
+      2.6,
+      1.5
+     ],
+     "color": "#ffd84a",
+     "radio": 1.6,
+     "aparece": "@sonar"
+    }
+   ]
+  },
+  {
+   "id": "voz",
+   "texto": "Descuelgas. Una voz de niña susurra: *la niebla es una nube que se ha caído al suelo*.",
+   "hablante": "VOZ",
+   "mundo": "pueblo",
+   "luz": "noche",
+   "cielo": "#1f252e",
+   "niebla": [
+    2,
+    18
+   ],
+   "colorNiebla": "#343b45",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -1.8,
+      1.9,
+      6.5
+     ],
+     "mira": [
+      1.8,
+      0.6,
+      1
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      -1.4,
+      1.8,
+      5.6
+     ],
+     "mira": [
+      1.8,
+      0.8,
+      1
+     ],
+     "fov": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.1,
+      2.4,
+      1.1
+     ],
+     "color": "#8e2b22",
+     "pos": [
+      2.4,
+      0,
+      0.6
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1.6,
+      0,
+      1.6
+     ],
+     "pose": "telefono",
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      160,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consejo",
+   "texto": "Y es verdad. La niebla es una nube a ras de suelo: aire húmedo que se *enfría* hasta que el vapor se convierte en *gotitas*.",
+   "tarjeta": {
+    "tipo": "consejo",
+    "cabecera": "¿SABÍAS QUE...?",
+    "texto": "La niebla es una nube a ras de suelo: aire húmedo que se enfría hasta que el vapor de agua se convierte en gotitas."
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "kilometro",
+   "texto": "Y solo se llama niebla cuando no ves más allá de *un kilómetro*. Si ves más, es neblina.",
+   "tarjeta": {
+    "tipo": "consejo",
+    "cabecera": "¿SABÍAS QUE...?",
+    "texto": "Los meteorólogos solo la llaman niebla cuando no se ve a más de 1 kilómetro. Si se ve más lejos, es neblina."
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "silueta",
+   "texto": "Al colgar, la ves. Una _silueta_, quieta, al final de la calle.",
+   "mundo": "pueblo",
+   "luz": "noche",
+   "cielo": "#1f252e",
+   "niebla": [
+    2,
+    24
+   ],
+   "colorNiebla": "#343b45",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -4,
+      1.8,
+      1.2
+     ],
+     "mira": [
+      12,
+      -0.5,
+      0.5
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      -3.6,
+      1.7,
+      1.0
+     ],
+     "mira": [
+      12,
+      -0.2,
+      0.5
+     ],
+     "fov": 30
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -2.6,
+      0,
+      1.6
+     ],
+     "pose": "miedo",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      11,
+      0,
+      0.5
+     ],
+     "pose": "de_pie",
+     "camisa": "#0d0f12",
+     "pantalon": "#0d0f12",
+     "piel": "#0d0f12",
+     "pelo": "#0d0f12",
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corres",
+   "texto": "Corres. Y la silueta... _te sigue_.",
+   "mundo": "pueblo",
+   "luz": "noche",
+   "cielo": "#1f252e",
+   "niebla": [
+    2,
+    22
+   ],
+   "colorNiebla": "#343b45",
+   "temblor": 0.03,
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -12,
+      2.4,
+      4
+     ],
+     "mira": [
+      -4,
+      -0.2,
+      0.5
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.2,
+      4
+     ],
+     "mira": [
+      -12,
+      0,
+      0.5
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -2,
+      0,
+      0.5
+     ],
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "anim": [
+      {
+       "t": 0.05,
+       "pos": [
+        -14,
+        0,
+        0.5
+       ],
+       "dur": 0.9,
+       "correr": true,
+       "lineal": true
+      }
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      6,
+      0,
+      0.5
+     ],
+     "camisa": "#0d0f12",
+     "pantalon": "#0d0f12",
+     "piel": "#0d0f12",
+     "pelo": "#0d0f12",
+     "anim": [
+      {
+       "t": 0.25,
+       "pos": [
+        -5,
+        0,
+        0.5
+       ],
+       "dur": 0.75,
+       "lineal": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "texto": "En el capítulo *tres*: ¿quién es la _silueta_?",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "CAPÍTULO 3",
+    "pregunta": "¿QUIÉN ES LA SILUETA?"
+   },
+   "mundo": "vacio"
+  }
+ ]
+}

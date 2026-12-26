@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Koalas",
+ "escenas": [
+  {
+   "texto": "Un koala puede dormir hasta *veintidós horas* al día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11056/11056-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y no es por vago. La culpa es de lo que come: hojas de *eucalipto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11000/11000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tienen muy pocos nutrientes y son *tóxicas* para casi cualquier otro animal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11029/11029-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Digerirlas cuesta mucho y da poquísima *energía*, así que el koala ahorra durmiendo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11066/11066-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y no, no está *drogado* con el eucalipto: eso es un mito.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11112/11112-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Cuántas horas duermes tú? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11021/11021-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

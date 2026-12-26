@@ -1,0 +1,79 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: NASA (dominio público)",
+ "escenas": [
+  {
+   "texto": "Si vivieras aquí arriba, verías salir el sol *dieciséis veces* al día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/NHQ_2020_1221_Earth%20Views/NHQ_2020_1221_Earth%20Views~large.mp4",
+    "desde": 2,
+    "velocidad": 1,
+    "encuadre": "completo"
+   }
+  },
+  {
+   "texto": "Esto es la Estación Espacial Internacional, a unos *cuatrocientos kilómetros* de altura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 2070
+   }
+  },
+  {
+   "texto": "Va tan rápido, unos veintiocho mil kilómetros por hora, que da *una vuelta a la Tierra* cada noventa minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 632,
+    "velocidad": 3
+   }
+  },
+  {
+   "texto": "Así que, cada hora y media, ven un *amanecer*... y un atardecer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/NHQ_2020_1221_Earth%20Views/NHQ_2020_1221_Earth%20Views~large.mp4",
+    "desde": 2470,
+    "velocidad": 30,
+    "encuadre": "completo"
+   }
+  },
+  {
+   "texto": "Mientras tanto, bajo sus pies pasan océanos, desiertos y *tormentas* en cuestión de minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 1230,
+    "velocidad": 4
+   }
+  },
+  {
+   "texto": "Y cuando salen a trabajar fuera, en un solo paseo espacial pueden ver *varios amaneceres*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/NHQ_2019_1018_all%20woman%20spacewalk/NHQ_2019_1018_all%20woman%20spacewalk~large.mp4",
+    "desde": 14.5,
+    "velocidad": 1
+   }
+  },
+  {
+   "texto": "Para no volverse locos, a bordo siguen la hora de *Greenwich*, como si vivieran en Londres.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 1830,
+    "velocidad": 2
+   }
+  },
+  {
+   "texto": "¿Tú te acostumbrarías a *dieciséis amaneceres* al día?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~large.mp4",
+    "desde": 640,
+    "velocidad": 2
+   }
+  }
+ ]
+}

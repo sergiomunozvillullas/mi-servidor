@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Sobrevive",
+ "escenas": [
+  {
+   "texto": "Nieva sin parar y *te quedas atrapado* en el coche. ¿Qué haces?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15500/15500-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Primero: *no salgas*. El coche es tu refugio y se te ve mejor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10258/10258-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Llama al *ciento doce* y di dónde estás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31612/31612-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Enciende el motor unos *diez minutos cada hora*, con el tubo de escape libre de nieve.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14394/14394-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y entreabre una ventanilla: el humo del escape *mata en silencio*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2197/2197-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Guarda esto: un día puede salvarte.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34870/34870-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

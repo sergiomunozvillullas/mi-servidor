@@ -1,0 +1,130 @@
+{
+  "title": "El pulpo tiene 3 corazones (y sangre azul)",
+  "style": "blueprint",
+  "scenes": [
+    {
+      "id": "pregunta", "duration": 6, "title": "¿Cuántos corazones?",
+      "caption": "¿Cuántos corazones tienes tú? Uno, ¿verdad? Pues un pulpo tiene tres, y cada uno tiene su trabajo.",
+      "actors": [ { "id": "yo", "x": 260, "pose": "think", "expression": "thinking",
+        "keys": [ { "at": 2.5, "pose": "surprised", "expression": "surprised", "say": "¿¡Tres!?" } ] } ],
+      "props": [
+        { "type": "icon", "name": "heart", "x": 260, "y": 180, "size": 60, "color": "accent2", "appear": 0.5, "disappear": 2.4 },
+        { "type": "path", "x": 820, "y": 400, "size": 300, "appear": 2.4,
+          "d": "M28 55 C28 15 72 15 72 55 M28 55 C22 70 16 80 6 84 M38 58 C36 72 32 84 24 94 M50 59 C50 74 50 86 50 96 M62 58 C64 72 68 84 76 94 M72 55 C78 70 84 80 94 84 M41 40 L41 44 M59 40 L59 44" },
+        { "type": "counter", "x": 1080, "y": 300, "from": 1, "to": 3, "start": 3.0, "dur": 1.2, "size": "xl", "color": "accent", "appear": 3.0 }
+      ]
+    },
+    {
+      "id": "branquiales", "duration": 7, "title": "Dos corazones branquiales",
+      "caption": "Dos de ellos se llaman corazones branquiales. Están junto a las branquias y empujan la sangre a través de ellas.",
+      "actors": [ { "id": "yo", "x": 240, "pose": "explain", "expression": "happy",
+        "keys": [ { "at": 3.0, "pose": "point" } ] } ],
+      "props": [
+        { "type": "icon", "name": "heart", "x": 560, "y": 300, "size": 90, "color": "accent2", "appear": 0.4, "label": "1" },
+        { "type": "icon", "name": "heart", "x": 560, "y": 480, "size": 90, "color": "accent2", "appear": 0.8, "label": "2" },
+        { "type": "arrow", "x": 620, "y": 300, "x2": 880, "y2": 380, "bend": -30, "appear": 2.6 },
+        { "type": "arrow", "x": 620, "y": 480, "x2": 880, "y2": 410, "bend": 30, "appear": 2.8 },
+        { "type": "box", "x": 1020, "y": 395, "w": 230, "h": 110, "label": "Branquias", "appear": 2.2 }
+      ]
+    },
+    {
+      "id": "oxigeno", "duration": 6, "title": "Cargar oxígeno",
+      "caption": "En las branquias la sangre recoge el oxígeno del agua, igual que nuestros pulmones lo recogen del aire.",
+      "actors": [ { "id": "yo", "x": 240, "pose": "point", "expression": "happy" } ],
+      "props": [
+        { "type": "box", "x": 640, "y": 400, "w": 230, "h": 110, "label": "Branquias", "appear": 0.2 },
+        { "type": "text", "x": 640, "y": 250, "text": "agua → O₂", "size": "m", "color": "accent", "appear": 1.0 },
+        { "type": "box", "x": 1000, "y": 400, "w": 230, "h": 110, "label": "Pulmones", "color": "muted", "appear": 3.0 },
+        { "type": "text", "x": 1000, "y": 250, "text": "aire → O₂", "size": "m", "color": "muted", "appear": 3.4 }
+      ]
+    },
+    {
+      "id": "sistemico", "duration": 7, "title": "El corazón sistémico",
+      "caption": "El tercero es el corazón sistémico, el más grande. Recibe esa sangre ya cargada de oxígeno y la reparte por todo el cuerpo.",
+      "actors": [ { "id": "yo", "x": 240, "pose": "explain", "expression": "happy",
+        "keys": [ { "at": 3.5, "pose": "confident" } ] } ],
+      "props": [
+        { "type": "icon", "name": "heart", "x": 700, "y": 390, "size": 200, "color": "accent", "appear": 0.3 },
+        { "type": "arrow", "x": 820, "y": 330, "x2": 1100, "y2": 210, "appear": 3.4 },
+        { "type": "arrow", "x": 830, "y": 400, "x2": 1130, "y2": 400, "appear": 3.6 },
+        { "type": "arrow", "x": 820, "y": 470, "x2": 1100, "y2": 570, "appear": 3.8 },
+        { "type": "text", "x": 1100, "y": 150, "text": "a todo el cuerpo", "size": "s", "appear": 4.2 }
+      ]
+    },
+    {
+      "id": "azul", "duration": 7, "title": "Sangre azul",
+      "caption": "Y aquí viene lo raro: su sangre es azul. Nuestra sangre usa hierro para llevar el oxígeno. La del pulpo usa cobre.",
+      "actors": [ { "id": "yo", "x": 240, "pose": "surprised", "expression": "surprised",
+        "keys": [ { "at": 3.0, "pose": "explain", "expression": "happy" } ] } ],
+      "props": [
+        { "type": "icon", "name": "drop", "x": 620, "y": 380, "size": 150, "color": "accent2", "appear": 0.3, "label": "pulpo" },
+        { "type": "icon", "name": "drop", "x": 980, "y": 380, "size": 150, "color": "muted", "appear": 2.6, "label": "humano" },
+        { "type": "text", "x": 620, "y": 200, "text": "Cobre", "size": "l", "color": "accent", "appear": 4.6 },
+        { "type": "text", "x": 980, "y": 200, "text": "Hierro", "size": "l", "color": "muted", "appear": 3.4 }
+      ]
+    },
+    {
+      "id": "hemocianina", "duration": 7, "title": "Hemocianina",
+      "caption": "Esa proteína con cobre se llama hemocianina. Atrapa el oxígeno peor que nuestra hemoglobina, así que la sangre necesita un buen empujón.",
+      "actors": [ { "id": "yo", "x": 240, "pose": "point", "expression": "thinking",
+        "keys": [ { "at": 3.8, "pose": "push", "expression": "neutral" } ] } ],
+      "props": [
+        { "type": "bar", "x": 700, "h": 120, "w": 100, "label": "Hemocianina", "value": "cobre", "color": "accent2", "appear": 0.6 },
+        { "type": "bar", "x": 960, "h": 260, "w": 100, "label": "Hemoglobina", "value": "hierro", "color": "muted", "appear": 1.6 },
+        { "type": "text", "x": 830, "y": 170, "text": "¿Quién lleva más O₂?", "size": "s", "appear": 2.2 }
+      ]
+    },
+    {
+      "id": "nadar", "duration": 7, "title": "Nadar a chorro",
+      "caption": "Cuando el pulpo nada a chorro, su corazón sistémico se detiene unos instantes. Nadar le sale caro.",
+      "actors": [ { "id": "yo", "x": 220, "pose": "think", "expression": "thinking",
+        "keys": [ { "at": 3.8, "pose": "surprised", "expression": "surprised" } ] } ],
+      "props": [
+        { "type": "path", "x": 560, "y": 450, "size": 200, "appear": 0.2,
+          "d": "M28 55 C28 15 72 15 72 55 M28 55 C22 70 16 80 6 84 M38 58 C36 72 32 84 24 94 M50 59 C50 74 50 86 50 96 M62 58 C64 72 68 84 76 94 M72 55 C78 70 84 80 94 84 M41 40 L41 44 M59 40 L59 44",
+          "keys": [ { "at": 0.6, "x": 1000, "y": 220, "dur": 1.4 } ] },
+        { "type": "icon", "name": "heart", "x": 760, "y": 470, "size": 100, "color": "accent", "appear": 2.0 },
+        { "type": "icon", "name": "cross", "x": 760, "y": 470, "size": 130, "appear": 2.8 },
+        { "type": "icon", "name": "clock", "x": 900, "y": 500, "size": 80, "color": "muted", "appear": 3.4 }
+      ]
+    },
+    {
+      "id": "arrastrarse", "duration": 6, "title": "Mejor gateando",
+      "caption": "Por eso, la mayor parte del tiempo, el pulpo prefiere arrastrarse por el fondo en lugar de nadar.",
+      "actors": [ { "id": "yo", "x": 220, "pose": "confident", "expression": "happy",
+        "keys": [ { "at": 3.2, "pose": "point", "say": "¡Más barato!" } ] } ],
+      "props": [
+        { "type": "path", "x": 480, "y": 545, "size": 150, "appear": 0.2,
+          "d": "M28 55 C28 15 72 15 72 55 M28 55 C22 70 16 80 6 84 M38 58 C36 72 32 84 24 94 M50 59 C50 74 50 86 50 96 M62 58 C64 72 68 84 76 94 M72 55 C78 70 84 80 94 84 M41 40 L41 44 M59 40 L59 44",
+          "keys": [ { "at": 0.6, "x": 1000, "dur": 4.5 } ] },
+        { "type": "icon", "name": "mountain", "x": 1120, "y": 540, "size": 110, "color": "muted", "appear": 0.2 }
+      ]
+    },
+    {
+      "id": "brazos", "duration": 7, "title": "Brazos que piensan",
+      "caption": "Y otro dato: tiene unos quinientos millones de neuronas, y unas dos terceras partes están en sus brazos, no en la cabeza.",
+      "actors": [ { "id": "yo", "x": 220, "pose": "point_up", "expression": "surprised",
+        "keys": [ { "at": 3.5, "pose": "explain", "expression": "happy" } ] } ],
+      "props": [
+        { "type": "counter", "x": 640, "y": 220, "from": 0, "to": 500, "dur": 1.8, "suffix": " millones", "size": "l", "color": "accent", "appear": 0.5 },
+        { "type": "bar", "x": 640, "h": 110, "w": 120, "label": "Cabeza", "value": "1/3", "color": "muted", "appear": 3.0 },
+        { "type": "bar", "x": 880, "h": 220, "w": 120, "label": "Brazos", "value": "2/3", "color": "accent", "appear": 3.6 }
+      ]
+    },
+    {
+      "id": "resumen", "duration": 7, "title": "Resumen",
+      "caption": "Resumen: dos corazones para las branquias, uno para el cuerpo, sangre azul con cobre y brazos muy listos. Un auténtico alienígena del mar.",
+      "actors": [ { "id": "yo", "x": 220, "pose": "explain", "expression": "happy",
+        "keys": [ { "at": 5.0, "pose": "cheer" } ] } ],
+      "props": [
+        { "type": "path", "x": 700, "y": 400, "size": 260, "appear": 0.2,
+          "d": "M28 55 C28 15 72 15 72 55 M28 55 C22 70 16 80 6 84 M38 58 C36 72 32 84 24 94 M50 59 C50 74 50 86 50 96 M62 58 C64 72 68 84 76 94 M72 55 C78 70 84 80 94 84 M41 40 L41 44 M59 40 L59 44" },
+        { "type": "icon", "name": "heart", "x": 940, "y": 220, "size": 60, "color": "accent2", "appear": 0.8 },
+        { "type": "icon", "name": "heart", "x": 1020, "y": 220, "size": 60, "color": "accent2", "appear": 1.0 },
+        { "type": "icon", "name": "heart", "x": 1110, "y": 220, "size": 80, "color": "accent", "appear": 1.6 },
+        { "type": "icon", "name": "drop", "x": 980, "y": 350, "size": 70, "color": "accent2", "appear": 2.4 },
+        { "type": "icon", "name": "bulb", "x": 1100, "y": 350, "size": 70, "appear": 3.6 }
+      ]
+    }
+  ]
+}

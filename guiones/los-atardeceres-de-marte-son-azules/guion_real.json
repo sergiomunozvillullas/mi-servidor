@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "ATARDECER AZUL EN MARTE",
+ "escenas": [
+  {
+   "texto": "En la Tierra, los atardeceres son *rojos*. En Marte, son *azules*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2168/2168-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo han fotografiado los róvers de la *NASA*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14202/14202-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En la Tierra, la luz azul se dispersa y el cielo se ve azul de día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26108/26108-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En Marte, el polvo fino dispersa la luz *roja*, y deja pasar el *azul* cerca del Sol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9624/9624-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso el cielo de Marte es rosado de día… y el Sol se ve rodeado de *azul* al ocaso.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44968/44968-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Imagina un atardecer azul, en *otro mundo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1704/1704-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te irías a verlo? Cuéntamelo en *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

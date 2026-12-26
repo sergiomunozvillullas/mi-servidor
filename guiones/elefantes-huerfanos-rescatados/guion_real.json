@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Huérfano",
+ "escenas": [
+  {"texto": "Este bebé elefante *perdió a su madre*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/3662/3662-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Sin manada, una cría *no sobrevive* sola.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "En Kenia, *cuidadores* los rescatan y los crían.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11059/11059-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Duermen junto a ellos *cada noche*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/3667/3667-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Y se *turnan*, para que no dependan de uno solo.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Años después, muchos *vuelven a la sabana*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/3683/3683-1080.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}}
+ ]
+}

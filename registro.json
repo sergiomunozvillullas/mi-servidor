@@ -2,20 +2,6 @@
  {
   "t": "2026-12-19T03:24:19+00:00",
   "tipo": "programado",
-  "texto": "«Parpadeas UNAS 15.000 VECES al día 👁️ #Shorts» programado para el 19/12/2026 a las 11:00",
-  "ruta": "shorts/parpadeas-15000-veces-al-dia",
-  "cuando": "2026-12-19T11:00:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
-  "texto": "«¿Por qué los PERROS inclinan la cabeza? 🐶 #Shorts» programado para el 19/12/2026 a las 12:00",
-  "ruta": "shorts/por-que-los-perros-inclinan-la-cabeza",
-  "cuando": "2026-12-19T12:00:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
   "texto": "«¿Por qué los PERROS huelen tanto? 🐕 #Shorts» programado para el 19/12/2026 a las 07:00",
   "ruta": "shorts/por-que-los-perros-huelen-tanto",
   "cuando": "2026-12-19T07:00:00+01:00"
@@ -3961,5 +3947,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/la-luz-del-sol-tarda-8-minutos",
   "url": "https://youtu.be/hL0P-OL0yec"
+ },
+ {
+  "t": "2026-12-26T08:23:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-dejes-a-tu-perro-fuera-en-una-tormenta",
+  "url": "https://youtu.be/-WXcWQgi1O8"
+ },
+ {
+  "t": "2026-12-26T08:23:39+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-ve-tu-gato-de-noche",
+  "url": "https://youtu.be/wR73qOEQbRs"
  }
 ]

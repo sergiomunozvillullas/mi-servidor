@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-19T03:24:19+00:00",
-  "tipo": "programado",
-  "texto": "«¿Quién es el GATO DE NAVIDAD de Islandia? 🐈‍⬛ #Shorts» programado para el 19/12/2026 a las 10:30",
-  "ruta": "shorts/el-gato-de-navidad-de-islandia",
-  "cuando": "2026-12-19T10:30:00+01:00"
- },
- {
-  "t": "2026-12-19T03:24:24+00:00",
-  "tipo": "programado",
-  "texto": "«VICE CITY: la Miami de los 80 🌴 #Shorts» subido y programado para el 19/12/2026 a las 20:00",
-  "ruta": "shorts/vice-city-la-ciudad-inspirada-en-miami",
-  "cuando": "2026-12-19T20:00:00+01:00",
-  "url": "https://youtu.be/9UA-HyB7fgY"
- },
- {
-  "t": "2026-12-19T03:24:30+00:00",
-  "tipo": "programado",
-  "texto": "«Los 3 FAREROS que desaparecieron 🏝️ #Shorts» subido y programado para el 19/12/2026 a las 18:30",
-  "ruta": "shorts/los-3-fareros-que-desaparecieron",
-  "cuando": "2026-12-19T18:30:00+01:00",
-  "url": "https://youtu.be/nrP2va9AgZg"
- },
- {
-  "t": "2026-12-19T03:24:35+00:00",
-  "tipo": "programado",
-  "texto": "«NUNCA te duermas en la nieve ❄️ #Shorts» subido y programado para el 19/12/2026 a las 20:30",
-  "ruta": "shorts/nunca-te-duermas-en-la-nieve",
-  "cuando": "2026-12-19T20:30:00+01:00",
-  "url": "https://youtu.be/78zDv7PxjqU"
- },
- {
   "t": "2026-12-19T03:24:40+00:00",
   "tipo": "programado",
   "texto": "«¿Verdad o mentira? Los BEBÉS tienen más huesos 🦴 #Shorts» subido y programado para el 20/12/2026 a las 11:00",
@@ -3961,5 +3930,33 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/no-mires-por-la-ventana-a-las-3",
   "url": "https://youtu.be/Ee7D6gKC8yk"
+ },
+ {
+  "t": "2026-12-26T13:28:54+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-pongas-lirios-donde-este-tu-gato",
+  "url": "https://youtu.be/KZpXjbTnyKc"
+ },
+ {
+  "t": "2026-12-26T13:28:54+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/la-casa-del-final-de-la-calle-capitulo-1",
+  "url": "https://youtu.be/iE0kKh40Uas"
+ },
+ {
+  "t": "2026-12-26T13:28:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Oxford es más antigua que el Imperio azteca 🏛️» está despegando: +24 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/oxford-es-mas-antigua-que-el-imperio-azteca",
+  "url": "https://youtu.be/MKQ6u2EtANc"
+ },
+ {
+  "t": "2026-12-26T13:28:54+00:00",
+  "tipo": "alerta",
+  "texto": "«NUNCA des chocolate a tu perro 🍫🐕» está despegando: +30 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/nunca-des-chocolate-a-tu-perro",
+  "url": "https://youtu.be/mpyI1E2hbSk"
  }
 ]

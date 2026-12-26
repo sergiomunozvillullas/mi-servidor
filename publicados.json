@@ -6056,7 +6056,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso",
@@ -6067,7 +6068,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-09-por-que-importa-misil-finlandia",
@@ -6078,7 +6080,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-09-rumania-amenaza-drones-rusos",
@@ -6101,7 +6104,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-09-ataques-rusos-kiev-tregua",
@@ -6112,7 +6116,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "largos/1226-17-largo-mundo-en-4-horas-26-diciembre-2026",
@@ -6123,7 +6128,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "largos/1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad",
@@ -6134,7 +6140,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
@@ -6145,7 +6152,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-17-impacto-fin-tregua-ucrania",
@@ -6156,7 +6164,8 @@
   "subido": "2026-12-26T16:38:42+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
  },
  {
   "ruta": "shorts/1226-17-ebola-congo-7000-muertos",
@@ -6165,6 +6174,75 @@
   "url": "https://youtu.be/Gq08TPiMRdo",
   "publicar_local": "2026-12-26T18:33:00+01:00",
   "subido": "2026-12-26T16:38:42+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
+ },
+ {
+  "ruta": "shorts/1226-17-ataque-boko-haram-chad",
+  "franja": "fijo",
+  "youtube": "J6uf_FyQR2Y",
+  "url": "https://youtu.be/J6uf_FyQR2Y",
+  "publicar_local": "2026-12-26T21:46:52.707157+01:00",
+  "subido": "2026-12-26T20:34:52+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
+ },
+ {
+  "ruta": "shorts/1226-17-apu-alamiento-bilbao",
+  "franja": "fijo",
+  "youtube": "DrtPeYEb-ro",
+  "url": "https://youtu.be/DrtPeYEb-ro",
+  "publicar_local": "2026-12-26T21:46:52.707157+01:00",
+  "subido": "2026-12-26T20:34:52+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-26T20:34:52+00:00"
+ },
+ {
+  "ruta": "largos/1226-21-largo-mundo-4-horas-ataque-kiev-tregua-tension-globa",
+  "franja": "fijo",
+  "youtube": "9t3Mnc8A1h8",
+  "url": "https://youtu.be/9t3Mnc8A1h8",
+  "publicar_local": "2026-12-26T21:59:00+01:00",
+  "subido": "2026-12-26T20:34:52+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1226-21-largo-ataques-kiev-tregua-zelenski-rusia",
+  "franja": "fijo",
+  "youtube": "IFg9lMGv_PU",
+  "url": "https://youtu.be/IFg9lMGv_PU",
+  "publicar_local": "2026-12-26T22:19:00+01:00",
+  "subido": "2026-12-26T20:34:52+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1226-21-ataques-masivos-kiev",
+  "franja": "fijo",
+  "youtube": "L14rUbGYs0o",
+  "url": "https://youtu.be/L14rUbGYs0o",
+  "publicar_local": "2026-12-26T21:49:00+01:00",
+  "subido": "2026-12-26T20:34:52+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1226-21-contexto-guerra-ucrania",
+  "franja": "fijo",
+  "youtube": "3hLjYGQ-vb8",
+  "url": "https://youtu.be/3hLjYGQ-vb8",
+  "publicar_local": "2026-12-26T22:09:00+01:00",
+  "subido": "2026-12-26T20:34:52+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

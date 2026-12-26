@@ -1,13 +1,5 @@
 [
  {
-  "t": "2026-12-19T03:24:40+00:00",
-  "tipo": "programado",
-  "texto": "«¿Verdad o mentira? Los BEBÉS tienen más huesos 🦴 #Shorts» subido y programado para el 20/12/2026 a las 11:00",
-  "ruta": "shorts/verdad-o-mentira-bebes-mas-huesos",
-  "cuando": "2026-12-20T11:00:00+01:00",
-  "url": "https://youtu.be/6K2S4bDhRIQ"
- },
- {
   "t": "2026-12-19T03:24:45+00:00",
   "tipo": "programado",
   "texto": "«La niebla del bosque (historia de terror) 🌫️ #Shorts» subido y programado para el 20/12/2026 a las 22:00",
@@ -3958,5 +3950,12 @@
   "texto": "«NUNCA des chocolate a tu perro 🍫🐕» está despegando: +30 vistas en la última hora (×3 su media)",
   "ruta": "shorts/nunca-des-chocolate-a-tu-perro",
   "url": "https://youtu.be/mpyI1E2hbSk"
+ },
+ {
+  "t": "2026-12-26T14:23:48+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/4-misterios-reales-sin-resolver",
+  "url": "https://youtu.be/ZvkXLUBKHqc"
  }
 ]

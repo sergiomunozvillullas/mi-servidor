@@ -3043,90 +3043,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1226-01-largo-el-mundo-en-4-horas-26-diciembre-2026",
-   "fecha": "2026-12-26",
-   "hora": "01:55",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1226-01-largo-bebes-arrojadas-francia",
-   "fecha": "2026-12-26",
-   "hora": "02:15",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-01-tragedia-bebes-francia",
-   "fecha": "2026-12-26",
-   "hora": "01:45",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-01-contexto-violencia-francia",
-   "fecha": "2026-12-26",
-   "hora": "02:05",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-01-misil-ruso-finlandia",
-   "fecha": "2026-12-26",
-   "hora": "02:25",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-01-tormenta-eeuu-navidad",
-   "fecha": "2026-12-26",
-   "hora": "02:45",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-01-guerra-chips-china-eeuu",
-   "fecha": "2026-12-26",
-   "hora": "03:05",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1226-05-largo-el-mundo-en-4-horas-26-diciembre-2026",
-   "fecha": "2026-12-26",
-   "hora": "06:01",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1226-05-largo-finlandia-derriba-misil-ruso",
-   "fecha": "2026-12-26",
-   "hora": "06:21",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-05-finlandia-derriba-misil-ruso",
-   "fecha": "2026-12-26",
-   "hora": "05:51",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-05-que-significa-incidente-finlandia",
-   "fecha": "2026-12-26",
-   "hora": "06:11",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-05-mensaje-paz-papa-francisco",
-   "fecha": "2026-12-26",
-   "hora": "06:31",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-05-tragedia-ecuador-lluvias",
-   "fecha": "2026-12-26",
-   "hora": "06:51",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1226-05-avance-cancer-prostata",
-   "fecha": "2026-12-26",
-   "hora": "07:11",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1226-09-largo-el-mundo-en-4-horas-26-diciembre-2026",
    "fecha": "2026-12-26",
    "hora": "10:06",
@@ -3166,6 +3082,48 @@
    "ruta": "shorts/1226-09-ataques-rusos-kiev-tregua",
    "fecha": "2026-12-26",
    "hora": "11:16",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1226-17-largo-mundo-en-4-horas-26-diciembre-2026",
+   "fecha": "2026-12-26",
+   "hora": "18:03",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad",
+   "fecha": "2026-12-26",
+   "hora": "18:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
+   "fecha": "2026-12-26",
+   "hora": "17:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-17-impacto-fin-tregua-ucrania",
+   "fecha": "2026-12-26",
+   "hora": "18:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-17-ebola-congo-7000-muertos",
+   "fecha": "2026-12-26",
+   "hora": "18:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-17-ataque-boko-haram-chad",
+   "fecha": "2026-12-26",
+   "hora": "18:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1226-17-apu-alamiento-bilbao",
+   "fecha": "2026-12-26",
+   "hora": "19:13",
    "ahora": true
   }
  ]

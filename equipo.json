@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-21T12:40:14+00:00",
-  "de": "noticias",
-  "para": "dueño",
-  "texto": "5 Shorts + 2 largos: El ébola amenaza a una megaciudad 🚨 · Por qué importa el ébola en Congo · Polonia frustra sabotaje ruso 🛡️ · 1,7 millones de bajas rusas 📉 · Alerta por riesgo de IA 🤖"
- },
- {
   "t": "2026-12-21T16:49:08+00:00",
   "de": "noticias",
   "para": "dueño",
@@ -242,5 +236,11 @@
   "de": "aviacion",
   "para": "dueño",
   "texto": "Caja Negra: 4 vídeos: El misterio del Vuelo 8250 ✈️ · ¿Sabías que la caja negra no es neg · El trágico error que condenó al vue · La caída de 30,000 pies del vuelo 0"
+ },
+ {
+  "t": "2026-12-26T08:41:11+00:00",
+  "de": "noticias",
+  "para": "dueño",
+  "texto": "5 Shorts + 2 largos: Finlandia derriba un misil ruso 🚀 · Claves del misil ruso abatido 🎯 · Rumanía alerta por drones rusos ⚠️ · China advierte a EE. UU. por chips 💻 · Nuevos ataques rusos contra Kiev ❄️"
  }
 ]

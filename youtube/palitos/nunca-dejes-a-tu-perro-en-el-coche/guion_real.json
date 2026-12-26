@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "NUNCA dejes a tu perro",
+ "escenas": [
+  {
+   "texto": "NUNCA dejes a tu perro en el coche. *Ni cinco minutos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Con 21 grados fuera, dentro sube unos *10 grados* en diez minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49817/49817-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Y con la ventanilla entreabierta casi *no mejora*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47745/47745-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Tu perro no suda como tú: solo puede *jadear*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Si ves uno encerrado y mal, *llama a emergencias*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4812/4812-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Compártelo: puede salvar *una vida*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42736/42736-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

@@ -3163,42 +3163,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1227-01-largo-el-mundo-en-4-horas-27-dic-2026",
-   "fecha": "2026-12-27",
-   "hora": "02:01",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1227-01-largo-israel-hezbola-eeuu-cuba-tension",
-   "fecha": "2026-12-27",
-   "hora": "02:21",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1227-01-contexto-conflicto-israel-hezbola",
-   "fecha": "2026-12-27",
-   "hora": "02:11",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1227-01-tension-cuba-eeuu",
-   "fecha": "2026-12-27",
-   "hora": "02:31",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1227-01-tragedia-familiar-florida",
-   "fecha": "2026-12-27",
-   "hora": "02:51",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1227-01-ataque-houthi-riyadh",
-   "fecha": "2026-12-27",
-   "hora": "03:11",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1227-05-largo-mundo-en-4-horas-27-dic-2026",
    "fecha": "2026-12-27",
    "hora": "06:14",
@@ -3268,6 +3232,36 @@
    "ruta": "shorts/1227-09-senial-secreta-salva-vida",
    "fecha": "2026-12-27",
    "hora": "11:09",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1227-13-largo-resumen-noticias-27-diciembre-2026",
+   "fecha": "2026-12-27",
+   "hora": "13:55",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-13-crisis-vivienda-2027-precios-alquiler",
+   "fecha": "2026-12-27",
+   "hora": "13:45",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-13-alerta-oleada-ciberataques-bancos-fraude",
+   "fecha": "2026-12-27",
+   "hora": "14:05",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-13-erc-bildu-bng-grupo-conjunto-senado",
+   "fecha": "2026-12-27",
+   "hora": "14:25",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-13-tragedia-sierra-nevada-pico-veleta",
+   "fecha": "2026-12-27",
+   "hora": "14:45",
    "ahora": true
   }
  ]

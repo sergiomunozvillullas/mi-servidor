@@ -2,24 +2,6 @@
  {
   "t": "2026-12-21T20:38:51+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «1221-09-largo-tension-en-kaliningrado» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1221-09-largo-tension-en-kaliningrado"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-09-rusia-refuerza-kaliningrado» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-09-rusia-refuerza-kaliningrado"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-09-por-que-importa-kaliningrado» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-09-por-que-importa-kaliningrado"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «1221-09-ebola-megaciudad» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1221-09-ebola-megaciudad"
  },
@@ -3377,5 +3359,18 @@
   "texto": "«Finlandia derriba un misil ruso 🚀» está despegando: +58 vistas en la última hora (×7 su media)",
   "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso",
   "url": "https://youtu.be/Wa53m0PvuqU"
+ },
+ {
+  "t": "2026-12-27T12:30:15+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (¿Vivir en habitaciones? La vivienda enca, Alerta por ciberataques: cómo proteger t, ERC, Bildu y BNG se unen en el Senado y , Tragedia en Sierra Nevada: muere un mont)"
+ },
+ {
+  "t": "2026-12-27T12:30:24+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia ataca Kyiv tras la tregua 🚀» está despegando: +21 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
+  "url": "https://youtu.be/Lf4k51q94aQ"
  }
 ]

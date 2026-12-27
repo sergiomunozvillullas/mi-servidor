@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Peligro",
+ "escenas": [
+  {
+   "texto": "*Nunca* le des chocolate a tu perro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lucas dejó la tableta en la mesa. Su perro, *Toby*, la vio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50665/50665-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Para ti es un capricho. Para él es *veneno*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50687/50687-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Contiene *teobromina*, y los perros la eliminan muy despacio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Cuanto más oscuro el chocolate, *más peligroso*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33012/33012-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Vómitos, temblores y hasta *convulsiones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33018/33018-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si se lo come, llama al *veterinario* ya. ¿Y tu perro, qué roba?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

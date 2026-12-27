@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Peligro",
+ "escenas": [
+  {
+   "texto": "*Nunca* pongas lirios si tienes gato.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un ramo precioso. Para tu gato, *veneno*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7053/7053-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Basta con lamer el *polen*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47243/47243-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "O beber el agua del *jarrón*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33949/33949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Puede provocar un *fallo renal*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47552/47552-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si lo ha tocado, ve al *veterinario* ya. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

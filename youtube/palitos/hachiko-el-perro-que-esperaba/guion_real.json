@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Hachikō",
+ "escenas": [
+  {
+   "texto": "Tokio, 1924. Un profesor y su perro, *Hachikō*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada tarde, el perro lo esperaba en la *estación*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33164/33164-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En 1925 el profesor murió en el trabajo. *Nunca volvió*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2846/2846-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hachikō siguió yendo a la estación. *Todos los días*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32335/32335-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Casi diez años esperando, hasta que murió en *1935*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31982/31982-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hoy hay una *estatua* suya en Shibuya. ¿Tendrías un amigo así?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43327/43327-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

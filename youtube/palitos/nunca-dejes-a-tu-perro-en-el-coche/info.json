@@ -1,0 +1,19 @@
+{
+ "carpeta": "animales",
+ "titulo": "NUNCA dejes a tu perro en el coche 🚗🐕",
+ "descripcion": "En un día de 22 °C, el interior de un coche cerrado puede llegar a unos 47 °C en una hora, y la mayor parte del aumento ocurre en los primeros 30 minutos. Abrir un poco la ventanilla casi no ayuda. Un perro empieza a sufrir un golpe de calor hacia los 41 °C. Vídeo creado con IA a partir de imágenes reales de Mixkit (licencia gratuita).",
+ "fuentes": [
+  "AVMA – Pets in vehicles https://www.avma.org/resources/pet-owners/petcare/pets-vehicles",
+  "RSPCA – Dogs in hot cars https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/hotcars"
+ ],
+ "hashtags": [
+  "#perros",
+  "#mascotas",
+  "#verano",
+  "#nuncahagasesto"
+ ],
+ "miniatura": "*NUNCA* HAGAS ESTO",
+ "ambiente_forzado": "terror",
+ "tema": "nunca dejes a tu perro en el coche",
+ "prueba": "MÍO: «NUNCA hagas…» peligro con mascota, cine, gancho 1 s"
+}

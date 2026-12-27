@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tierra",
+ "escenas": [
+  {
+   "texto": "Ahora mismo *no estás quieto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La Tierra gira sobre sí misma a *1.670 km/h* en el ecuador.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34352/34352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y además orbita el Sol a unos *30 kilómetros por segundo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45033/45033-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Son unos *107.000 kilómetros por hora*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45032/45032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "No lo notas porque *todo* se mueve contigo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47398/47398-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un viaje en el que *nunca* bajas. ¿Te mareas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45037/45037-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

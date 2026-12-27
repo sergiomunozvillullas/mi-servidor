@@ -1,0 +1,19 @@
+{
+ "carpeta": "animales",
+ "titulo": "NUNCA le des chocolate a tu perro 🍫",
+ "descripcion": "El chocolate contiene teobromina, que los perros eliminan muy despacio. Cuanto más oscuro y puro, más peligroso. Puede causar vómitos, temblores y convulsiones. Si crees que se ha comido chocolate, llama al veterinario sin esperar. Vídeo creado con IA a partir de imágenes reales de Mixkit (licencia gratuita).",
+ "fuentes": [
+  "ASPCA – Chocolate toxicity https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets",
+  "Merck Veterinary Manual – Chocolate toxicity https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicity"
+ ],
+ "hashtags": [
+  "#perros",
+  "#mascotas",
+  "#veterinaria",
+  "#nuncahagasesto"
+ ],
+ "miniatura": "*NUNCA* CHOCOLATE",
+ "ambiente_forzado": "terror",
+ "tema": "nunca des chocolate a tu perro",
+ "prueba": "MÍO: «NUNCA hagas…» peligro con mascota, cine, gancho 1 s"
+}

@@ -1,0 +1,19 @@
+{
+ "carpeta": "ciencia",
+ "titulo": "NUNCA bebas agua del mar, aunque tengas sed 🌊",
+ "descripcion": "El agua del mar tiene un 3,5 % de sal, más de lo que tus riñones pueden eliminar: para expulsar la sal necesitan más agua de la que bebiste, y acabas más deshidratado. En una emergencia, no la bebas. Vídeo creado con IA a partir de imágenes reales de Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NOAA – Can humans drink seawater? https://oceanservice.noaa.gov/facts/drinksw.html",
+  "NHS / Cruz Roja – Supervivencia en el mar https://www.cruzroja.es/"
+ ],
+ "hashtags": [
+  "#supervivencia",
+  "#ciencia",
+  "#mar",
+  "#nuncahagasesto"
+ ],
+ "miniatura": "*NUNCA* BEBAS ESTO",
+ "ambiente_forzado": "terror",
+ "tema": "nunca bebas agua del mar",
+ "prueba": ""
+}

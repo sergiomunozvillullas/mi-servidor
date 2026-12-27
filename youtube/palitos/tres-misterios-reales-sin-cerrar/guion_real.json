@@ -1,0 +1,157 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "3 misterios",
+ "escenas": [
+  {
+   "texto": "Tres casos reales. Tres historias *sin cerrar*. Preparado: empezamos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30910/30910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Primer caso: el *Mary Celeste*. Diciembre de 1872, en pleno Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1089/1089-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un barco navega a la deriva. A bordo, *no hay nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Había salido de Nueva York con diez personas: el capitán, su familia y siete marineros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2091/2091-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La carga estaba intacta. Faltaba *el bote salvavidas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Teorías: miedo a una explosión del alcohol que llevaba, o una tormenta. *Nunca se supo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Segundo caso: el *paso Diátlov*, Rusia, febrero de 1959.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44610/44610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Nueve excursionistas acampan en la montaña. Ninguno *regresó*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su tienda apareció *cortada desde dentro*. Algunos huyeron sin zapatos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En 2020 una investigación rusa habló de una *avalancha*. No todos lo aceptan.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50871/50871-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un estudio de 2021 sugirió que una avalancha de losa es *posible*. Pero quedan *dudas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tercer caso: *Tunguska*, Siberia, 30 de junio de 1908.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50863/50863-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una explosión en el aire derribó unos *ochenta millones de árboles*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "No hubo cráter. Hoy se cree que un *asteroide o cometa* estalló antes de tocar el suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45037/45037-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tres misterios, tres explicaciones *posibles*, ninguna cerrada del todo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Cuál te intriga más? Cuéntamelo en *comentarios*. Buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19239/19239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

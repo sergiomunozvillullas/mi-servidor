@@ -3,10 +3,10 @@
   "titulo": "El Mundo en 4 Horas",
   "foto": "https://yt3.ggpht.com/D-SSNEDyMAcI6L7tTcak6lSdVJpYfiGNR1NqLi0KQcXeUkqyx71Onh5czoR2Mndr7aJoYUJs=s88-c-k-c0x00ffffff-no-rj",
   "suscriptores": 137,
-  "vistas": 133328,
-  "vistas_youtube": 132976,
-  "vistas_suma_videos": 133328,
-  "videos": 523,
+  "vistas": 134126,
+  "vistas_youtube": 133343,
+  "vistas_suma_videos": 134126,
+  "videos": 534,
   "ocultos": false
  },
  "videos": {
@@ -219184,8 +219184,8 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
+   "privacidad": "public",
+   "publicar": null,
    "estado_subida": "processed",
    "duracion": "PT3M22S"
   },
@@ -219200,9 +219200,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT2M26S"
   },
   "Ep-wycT9qDA": {
@@ -219216,9 +219216,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT26S"
   },
   "Pqvyr-8zeAQ": {
@@ -219232,9 +219232,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT25S"
   },
   "HUg-lAFhbmU": {
@@ -219248,9 +219248,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT25S"
   },
   "LlS2Uey3Ecw": {
@@ -219264,9 +219264,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT25S"
   },
   "NMbIkXNx-Yw": {
@@ -219280,9 +219280,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT2M11S"
   },
   "82zJN97RyEc": {
@@ -219296,9 +219296,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT41S"
   },
   "QigXuvOFgT4": {
@@ -219312,9 +219312,9 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
    "duracion": "PT38S"
   },
   "wXA6zoCKT9E": {
@@ -219328,10 +219328,10 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT38S"
   },
   "tLD-IZB16ok": {
    "historial": [
@@ -219344,10 +219344,10 @@
    "vistas": 0,
    "megusta": 0,
    "comentarios": 0,
-   "privacidad": "private",
-   "publicar": "2026-12-27T16:54:01Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "privacidad": "public",
+   "publicar": null,
+   "estado_subida": "processed",
+   "duracion": "PT34S"
   },
   "dFdGA7gdHh8": {
    "historial": [
@@ -219362,8 +219362,8 @@
    "comentarios": 0,
    "privacidad": "private",
    "publicar": "2026-12-27T17:07:00Z",
-   "estado_subida": "uploaded",
-   "duracion": "P0D"
+   "estado_subida": "processed",
+   "duracion": "PT2M4S"
   }
  },
  "historial_canal": [
@@ -220148,5 +220148,5 @@
    "suscriptores": 137
   }
  ],
- "actualizado": "2026-12-27T16:42:01+00:00"
+ "actualizado": "2026-12-27T16:56:34+00:00"
 }

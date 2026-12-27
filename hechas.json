@@ -1,10 +1,5 @@
 [
  {
-  "t": "2026-12-22T00:16+00:00",
-  "titulo": "Crisis en la ONU: Catherine Pollard asume el mando 🌍",
-  "slug": "1222-01-onu-secretaria-general-interina"
- },
- {
   "t": "2026-12-22T00:17+00:00",
   "titulo": "El futuro de la ONU tras el bloqueo 🏛️",
   "slug": "1222-01-que-significa-crisis-onu"
@@ -998,5 +993,10 @@
   "t": "2026-12-27T16:42+00:00",
   "titulo": "Tragedia en Camerún: mueren varias personas en un concierto 🚨",
   "slug": "1227-17-largo-estampida-concierto-camerun"
+ },
+ {
+  "t": "2026-12-27T16:56+00:00",
+  "titulo": "Resumen de la semana: Tensión internacional y crisis global 🌍",
+  "slug": "1227-17-resumen-resumen-semana-27-diciembre-2026"
  }
 ]

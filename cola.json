@@ -3161,6 +3161,48 @@
    "fecha": "2026-12-26",
    "hora": "22:49",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1227-01-largo-el-mundo-en-4-horas-27-dic-2026",
+   "fecha": "2026-12-27",
+   "hora": "02:01",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1227-01-largo-israel-hezbola-eeuu-cuba-tension",
+   "fecha": "2026-12-27",
+   "hora": "02:21",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-01-israel-elimina-jefe-hezbola",
+   "fecha": "2026-12-27",
+   "hora": "01:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-01-contexto-conflicto-israel-hezbola",
+   "fecha": "2026-12-27",
+   "hora": "02:11",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-01-tension-cuba-eeuu",
+   "fecha": "2026-12-27",
+   "hora": "02:31",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-01-tragedia-familiar-florida",
+   "fecha": "2026-12-27",
+   "hora": "02:51",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-01-ataque-houthi-riyadh",
+   "fecha": "2026-12-27",
+   "hora": "03:11",
+   "ahora": true
   }
  ]
 }

@@ -6212,7 +6212,8 @@
   "subido": "2026-12-26T20:34:52+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T00:36:16+00:00"
  },
  {
   "ruta": "largos/1226-21-largo-ataques-kiev-tregua-zelenski-rusia",
@@ -6223,7 +6224,8 @@
   "subido": "2026-12-26T20:34:52+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T00:36:16+00:00"
  },
  {
   "ruta": "shorts/1226-21-ataques-masivos-kiev",
@@ -6234,7 +6236,8 @@
   "subido": "2026-12-26T20:34:52+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T00:36:16+00:00"
  },
  {
   "ruta": "shorts/1226-21-contexto-guerra-ucrania",
@@ -6243,6 +6246,29 @@
   "url": "https://youtu.be/3hLjYGQ-vb8",
   "publicar_local": "2026-12-26T22:09:00+01:00",
   "subido": "2026-12-26T20:34:52+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-27T00:36:16+00:00"
+ },
+ {
+  "ruta": "shorts/1226-21-tension-irak-eeuu",
+  "franja": "fijo",
+  "youtube": "ILZhbaxYAoo",
+  "url": "https://youtu.be/ILZhbaxYAoo",
+  "publicar_local": "2026-12-27T01:48:16.702506+01:00",
+  "subido": "2026-12-27T00:36:16+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1226-21-economia-espana-2027",
+  "franja": "fijo",
+  "youtube": "BJTanSt4T-8",
+  "url": "https://youtu.be/BJTanSt4T-8",
+  "publicar_local": "2026-12-27T01:48:16.702506+01:00",
+  "subido": "2026-12-27T00:36:16+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

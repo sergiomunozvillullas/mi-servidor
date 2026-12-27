@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-21T04:39+00:00",
-  "titulo": "Ataques en Crimea y tensión máxima en Ormuz 🌍",
-  "slug": "1221-05-largo-ataques-crimea-tension-ormuz-bloqueo-eeuu"
- },
- {
-  "t": "2026-12-21T04:39+00:00",
-  "titulo": "Nuevos ataques de Ucrania al puente de Crimea 🌉",
-  "slug": "1221-05-largo-ucrania-ataca-puente-crimea"
- },
- {
-  "t": "2026-12-21T08:16+00:00",
-  "titulo": "Rusia militariza Kaliningrado 🇷🇺",
-  "slug": "1221-09-rusia-refuerza-kaliningrado"
- },
- {
-  "t": "2026-12-21T08:17+00:00",
-  "titulo": "El peligro de Kaliningrado 🗺️",
-  "slug": "1221-09-por-que-importa-kaliningrado"
- },
- {
-  "t": "2026-12-21T08:19+00:00",
-  "titulo": "El ébola acecha una megaciudad 🚨",
-  "slug": "1221-09-ebola-megaciudad"
- },
- {
-  "t": "2026-12-21T08:20+00:00",
-  "titulo": "Caos en el estrecho de Ormuz 🚢",
-  "slug": "1221-09-ataques-estrecho-ormuz"
- },
- {
-  "t": "2026-12-21T08:21+00:00",
-  "titulo": "Adiós a una leyenda del pop 🎤",
-  "slug": "1221-09-muere-frankie-valli"
- },
- {
   "t": "2026-12-21T08:38+00:00",
   "titulo": "El Mundo en 4 Horas: Últimas Noticias",
   "slug": "1221-09-largo-el-mundo-en-4-horas-21-dic-2026"
@@ -998,5 +963,40 @@
   "t": "2026-12-26T20:34+00:00",
   "titulo": "Ataques en Kiev tras el fin de la tregua 🔴",
   "slug": "1226-21-largo-ataques-kiev-tregua-zelenski-rusia"
+ },
+ {
+  "t": "2026-12-27T00:12+00:00",
+  "titulo": "Israel elimina al jefe militar de Hizbulá 🚨",
+  "slug": "1227-01-israel-elimina-jefe-hezbola"
+ },
+ {
+  "t": "2026-12-27T00:14+00:00",
+  "titulo": "Consecuencias de la caída del jefe de Hizbulá",
+  "slug": "1227-01-contexto-conflicto-israel-hezbola"
+ },
+ {
+  "t": "2026-12-27T00:15+00:00",
+  "titulo": "Cuba responde a las amenazas de EE. UU. 🇨🇺",
+  "slug": "1227-01-tension-cuba-eeuu"
+ },
+ {
+  "t": "2026-12-27T00:17+00:00",
+  "titulo": "Masacre familiar en Florida 🏠",
+  "slug": "1227-01-tragedia-familiar-florida"
+ },
+ {
+  "t": "2026-12-27T00:18+00:00",
+  "titulo": "Ataque con misiles en Arabia Saudí 🇸🇦",
+  "slug": "1227-01-ataque-houthi-riyadh"
+ },
+ {
+  "t": "2026-12-27T00:36+00:00",
+  "titulo": "Tensión global: ataques y protestas 🚨",
+  "slug": "1227-01-largo-el-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-27T00:36+00:00",
+  "titulo": "Israel ataca a Hizbulá y EE. UU. cerca militarmente a Cuba 🔴",
+  "slug": "1227-01-largo-israel-hezbola-eeuu-cuba-tension"
  }
 ]

@@ -1772,7 +1772,8 @@
   "subido": "2026-12-27T07:40:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T14:45:11+00:00"
  },
  {
   "ruta": "shorts/cn-caja-negra-turbulencia",
@@ -1783,7 +1784,8 @@
   "subido": "2026-12-27T07:40:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T14:45:11+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-222-transasia-airways",
@@ -1794,7 +1796,8 @@
   "subido": "2026-12-27T07:40:59+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T14:45:11+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-1420-american-airlines",
@@ -1803,6 +1806,51 @@
   "url": "https://youtu.be/9hbnlfE9wnQ",
   "publicar_local": "2026-12-27T14:00:00+01:00",
   "subido": "2026-12-27T07:40:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-27T14:45:11+00:00"
+ },
+ {
+  "ruta": "shorts/cn-historia-negra-de-aeroflot",
+  "franja": "fijo",
+  "youtube": "KWvr4pmEtp0",
+  "url": "https://youtu.be/KWvr4pmEtp0",
+  "publicar_local": "2026-12-27T19:30:00+01:00",
+  "subido": "2026-12-27T14:45:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-cizalladura-del-viento-peligro",
+  "franja": "fijo",
+  "youtube": "rJd57REz9LY",
+  "url": "https://youtu.be/rJd57REz9LY",
+  "publicar_local": "2026-12-27T21:00:00+01:00",
+  "subido": "2026-12-27T14:45:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-accidente-c130-fach-2019",
+  "franja": "fijo",
+  "youtube": "9x72UobrPGU",
+  "url": "https://youtu.be/9x72UobrPGU",
+  "publicar_local": "2026-12-27T22:30:00+01:00",
+  "subido": "2026-12-27T14:45:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-427-usair",
+  "franja": "fijo",
+  "youtube": "0-5pq-iJjMg",
+  "url": "https://youtu.be/0-5pq-iJjMg",
+  "publicar_local": "2026-12-27T20:30:00+01:00",
+  "subido": "2026-12-27T14:45:11+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

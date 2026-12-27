@@ -1216,5 +1216,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-1420-american-airlines",
   "titulo": "El trágico final del vuelo 1420 ✈️"
+ },
+ {
+  "t": "2026-12-27T14:24+00:00",
+  "tema": "Vuelo 125 de Aeroflot",
+  "formato": "vertical",
+  "slug": "cn-historia-negra-de-aeroflot",
+  "titulo": "✈️ La aerolínea con más accidentes de la historia"
+ },
+ {
+  "t": "2026-12-27T14:29+00:00",
+  "tema": "Cizalladura del viento",
+  "formato": "vertical",
+  "slug": "cn-cizalladura-del-viento-peligro",
+  "titulo": "El peligro invisible del viento en aviación ⚠️"
+ },
+ {
+  "t": "2026-12-27T14:36+00:00",
+  "tema": "Accidente del C-130 de la Fuerza Aérea Chilena en 2019",
+  "formato": "vertical",
+  "slug": "cn-accidente-c130-fach-2019",
+  "titulo": "El misterio del C-130 en el Mar de Drake 🇨🇱"
+ },
+ {
+  "t": "2026-12-27T14:45+00:00",
+  "tema": "Vuelo 427 de USAir",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-427-usair",
+  "titulo": "El misterio que paralizó a los Boeing 737"
  }
 ]

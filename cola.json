@@ -872,6 +872,26 @@
    "ruta": "largos/cn-vuelo-1420-american-airlines",
    "fecha": "2026-12-27",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-historia-negra-de-aeroflot",
+   "fecha": "2026-12-27",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-cizalladura-del-viento-peligro",
+   "fecha": "2026-12-27",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-accidente-c130-fach-2019",
+   "fecha": "2026-12-27",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-427-usair",
+   "fecha": "2026-12-27",
+   "hora": "20:30"
   }
  ]
 }

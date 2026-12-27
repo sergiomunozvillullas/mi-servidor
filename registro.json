@@ -1,125 +1,5 @@
 [
  {
-  "t": "2026-12-21T16:49:28+00:00",
-  "tipo": "programado",
-  "texto": "«Caos en el estrecho de Ormuz 🚢 #Shorts» subido y programado para el 21/12/2026 a las 18:01",
-  "ruta": "shorts/1221-09-ataques-estrecho-ormuz",
-  "cuando": "2026-12-21T18:01:09.050550+01:00",
-  "url": "https://youtu.be/Im1Z5M1xEoo"
- },
- {
-  "t": "2026-12-21T16:49:31+00:00",
-  "tipo": "programado",
-  "texto": "«Adiós a una leyenda del pop 🎤 #Shorts» subido y programado para el 21/12/2026 a las 18:01",
-  "ruta": "shorts/1221-09-muere-frankie-valli",
-  "cuando": "2026-12-21T18:01:09.050550+01:00",
-  "url": "https://youtu.be/gqV5CJFVXk8"
- },
- {
-  "t": "2026-12-21T16:49:37+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1221-09-largo-el-mundo-en-4-horas-21-dic-2026"
- },
- {
-  "t": "2026-12-21T16:49:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1221-09-largo-tension-en-kaliningrado"
- },
- {
-  "t": "2026-12-21T16:49:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-09-rusia-refuerza-kaliningrado"
- },
- {
-  "t": "2026-12-21T16:49:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-09-por-que-importa-kaliningrado"
- },
- {
-  "t": "2026-12-21T16:49:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-09-ebola-megaciudad"
- },
- {
-  "t": "2026-12-21T16:49:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-09-ataques-estrecho-ormuz"
- },
- {
-  "t": "2026-12-21T16:49:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-09-muere-frankie-valli"
- },
- {
-  "t": "2026-12-21T16:49:42+00:00",
-  "tipo": "alerta",
-  "texto": "«OpenAI resuelve otro misterio matemático 🧠» está despegando: +33 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1220-21-openai-resuelve-problema-milenio",
-  "url": "https://youtu.be/KZskyF81ocA"
- },
- {
-  "t": "2026-12-21T16:49:42+00:00",
-  "tipo": "alerta",
-  "texto": "«Asesinan a un experto nuclear en Irán con coche bomba 💥» está despegando: +213 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
-  "url": "https://youtu.be/LtxdgC--IFs"
- },
- {
-  "t": "2026-12-21T16:49:42+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania bloquea el puente de Crimea 💥» está despegando: +76 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1221-05-ataque-puente-crimea",
-  "url": "https://youtu.be/6sKh3WBoSW8"
- },
- {
-  "t": "2026-12-21T20:38:45+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Groenlandia temió un secuestro de EE.UU., La importancia estratégica de Groenlandi, La IA resuelve un enigma matemático 🧠, El BCE recomienda tener efectivo en casa, Polonia frustra sabotaje ruso 🛡️)"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1221-09-largo-el-mundo-en-4-horas-21-dic-2026",
-  "url": "https://youtu.be/zqMrEH4WiX0"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1221-09-largo-tension-en-kaliningrado",
-  "url": "https://youtu.be/9m_7aqumIa4"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-09-rusia-refuerza-kaliningrado",
-  "url": "https://youtu.be/eBq-4oWdJsk"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-09-por-que-importa-kaliningrado",
-  "url": "https://youtu.be/JDVsf67M0O8"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-09-ebola-megaciudad",
-  "url": "https://youtu.be/LnPzE9iP_uA"
- },
- {
   "t": "2026-12-21T20:38:51+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3479,5 +3359,51 @@
   "tipo": "borrado",
   "texto": "MP4 de «1226-21-contexto-guerra-ucrania» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1226-21-contexto-guerra-ucrania"
+ },
+ {
+  "t": "2026-12-27T04:49:39+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Israel golpea a la cúpula de Hezbolá 🚨, El impacto del ataque en Beirut 📉, Serbia vota bajo el shock de Baric 🗳️, Brasil bajo alerta por calor extremo 🌡️)"
+ },
+ {
+  "t": "2026-12-27T04:49:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1226-21-tension-irak-eeuu",
+  "url": "https://youtu.be/ILZhbaxYAoo"
+ },
+ {
+  "t": "2026-12-27T04:49:46+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1226-21-economia-espana-2027",
+  "url": "https://youtu.be/BJTanSt4T-8"
+ },
+ {
+  "t": "2026-12-27T04:49:47+00:00",
+  "tipo": "alerta",
+  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +35 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
+  "url": "https://youtu.be/Jxzq-NEZm7Q"
+ },
+ {
+  "t": "2026-12-27T04:49:47+00:00",
+  "tipo": "alerta",
+  "texto": "«Tu bolsillo en 2027 💶» está despegando: +367 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1226-21-economia-espana-2027",
+  "url": "https://youtu.be/BJTanSt4T-8"
+ },
+ {
+  "t": "2026-12-27T04:49:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1226-21-tension-irak-eeuu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1226-21-tension-irak-eeuu"
+ },
+ {
+  "t": "2026-12-27T04:49:47+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1226-21-economia-espana-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1226-21-economia-espana-2027"
  }
 ]

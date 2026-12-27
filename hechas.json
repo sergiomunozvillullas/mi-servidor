@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-21T08:38+00:00",
-  "titulo": "El Mundo en 4 Horas: Últimas Noticias",
-  "slug": "1221-09-largo-el-mundo-en-4-horas-21-dic-2026"
- },
- {
-  "t": "2026-12-21T08:38+00:00",
-  "titulo": "Rusia refuerza Kaliningrado y eleva la tensión con la OTAN",
-  "slug": "1221-09-largo-tension-en-kaliningrado"
- },
- {
-  "t": "2026-12-21T12:16+00:00",
-  "titulo": "El ébola amenaza a una megaciudad 🚨",
-  "slug": "1221-13-ebola-congo-megaciudad"
- },
- {
-  "t": "2026-12-21T12:17+00:00",
-  "titulo": "Por qué importa el ébola en Congo",
-  "slug": "1221-13-contexto-ebola-congo"
- },
- {
-  "t": "2026-12-21T12:19+00:00",
-  "titulo": "Polonia frustra sabotaje ruso 🛡️",
-  "slug": "1221-13-sabotaje-ruso-polonia"
- },
- {
-  "t": "2026-12-21T12:21+00:00",
-  "titulo": "1,7 millones de bajas rusas 📉",
-  "slug": "1221-13-bajas-rusas-ucrania"
- },
- {
   "t": "2026-12-21T12:22+00:00",
   "titulo": "Alerta por riesgo de IA 🤖",
   "slug": "1221-13-dimision-google-ia"
@@ -998,5 +968,35 @@
   "t": "2026-12-27T00:36+00:00",
   "titulo": "Israel ataca a Hizbulá y EE. UU. cerca militarmente a Cuba 🔴",
   "slug": "1227-01-largo-israel-hezbola-eeuu-cuba-tension"
+ },
+ {
+  "t": "2026-12-27T04:18+00:00",
+  "titulo": "Israel golpea a la cúpula de Hezbolá 🚨",
+  "slug": "1227-05-israel-ataca-jefe-hezbollah"
+ },
+ {
+  "t": "2026-12-27T04:20+00:00",
+  "titulo": "El impacto del ataque en Beirut 📉",
+  "slug": "1227-05-contexto-israel-hezbollah"
+ },
+ {
+  "t": "2026-12-27T04:21+00:00",
+  "titulo": "Serbia vota bajo el shock de Baric 🗳️",
+  "slug": "1227-05-elecciones-serbia-baric"
+ },
+ {
+  "t": "2026-12-27T04:23+00:00",
+  "titulo": "Brasil bajo alerta por calor extremo 🌡️",
+  "slug": "1227-05-calor-extremo-brasil"
+ },
+ {
+  "t": "2026-12-27T04:49+00:00",
+  "titulo": "Tensión en Beirut y protestas en Tel Aviv 🌍",
+  "slug": "1227-05-largo-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-27T04:49+00:00",
+  "titulo": "Israel ataca a jefe militar de Hezbolá en Beirut 🚨",
+  "slug": "1227-05-largo-ataque-israel-beirut-hezbola"
  }
 ]

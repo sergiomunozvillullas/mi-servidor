@@ -3175,12 +3175,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1227-01-israel-elimina-jefe-hezbola",
-   "fecha": "2026-12-27",
-   "hora": "01:51",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1227-01-contexto-conflicto-israel-hezbola",
    "fecha": "2026-12-27",
    "hora": "02:11",
@@ -3238,6 +3232,42 @@
    "ruta": "shorts/1227-05-calor-extremo-brasil",
    "fecha": "2026-12-27",
    "hora": "07:04",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1227-09-largo-mundo-en-4-horas-27-dic-2026",
+   "fecha": "2026-12-27",
+   "hora": "10:19",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1227-09-largo-serbia-elecciones-rusia-chips-eeuu",
+   "fecha": "2026-12-27",
+   "hora": "10:39",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-09-elecciones-serbia-tras-tragedia",
+   "fecha": "2026-12-27",
+   "hora": "10:09",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-09-contexto-elecciones-serbia",
+   "fecha": "2026-12-27",
+   "hora": "10:29",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-09-protestas-tel-aviv",
+   "fecha": "2026-12-27",
+   "hora": "10:49",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-09-senial-secreta-salva-vida",
+   "fecha": "2026-12-27",
+   "hora": "11:09",
    "ahora": true
   }
  ]

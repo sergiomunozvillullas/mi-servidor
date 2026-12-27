@@ -1,54 +1,6 @@
 [
  {
   "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-09-ataques-estrecho-ormuz",
-  "url": "https://youtu.be/Im1Z5M1xEoo"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-09-muere-frankie-valli",
-  "url": "https://youtu.be/gqV5CJFVXk8"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Nuevo ataque ucraniano al puente de Crimea 💥» está despegando: +115 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea",
-  "url": "https://youtu.be/LWbDEsk_adg"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "alerta",
-  "texto": "«Detenido un presunto yihadista en Berlín 🚨» está despegando: +37 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
-  "url": "https://youtu.be/r-TGDaTgptY"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "alerta",
-  "texto": "«El Gobierno indultará este lunes al ex fiscal general ⚖️» está despegando: +60 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1221-01-indulto-ex-fiscal-general-espana",
-  "url": "https://youtu.be/_EnMpNeA2Fw"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "alerta",
-  "texto": "«El peligro de Kaliningrado 🗺️» está despegando: +207 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1221-09-por-que-importa-kaliningrado",
-  "url": "https://youtu.be/JDVsf67M0O8"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-09-largo-el-mundo-en-4-horas-21-dic-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1221-09-largo-el-mundo-en-4-horas-21-dic-2026"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1221-09-largo-tension-en-kaliningrado» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1221-09-largo-tension-en-kaliningrado"
@@ -3405,5 +3357,25 @@
   "tipo": "borrado",
   "texto": "MP4 de «1226-21-economia-espana-2027» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1226-21-economia-espana-2027"
+ },
+ {
+  "t": "2026-12-27T08:54:27+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Serbia vota en medio del caos 🗳️, El peso de las elecciones serbias 🇷🇸, Caos en las calles de Israel 🇮🇱, Salva su vida con un gesto ✋)"
+ },
+ {
+  "t": "2026-12-27T08:54:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia frustra un atentado contra un alto militar en Moscú 🚨» está despegando: +42 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
+  "url": "https://youtu.be/EaFNkYeBUQA"
+ },
+ {
+  "t": "2026-12-27T08:54:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Finlandia derriba un misil ruso 🚀» está despegando: +58 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso",
+  "url": "https://youtu.be/Wa53m0PvuqU"
  }
 ]

@@ -2,18 +2,6 @@
  {
   "t": "2026-12-21T20:38:51+00:00",
   "tipo": "borrado",
-  "texto": "MP4 de «1221-09-ebola-megaciudad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-09-ebola-megaciudad"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-09-ataques-estrecho-ormuz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-09-ataques-estrecho-ormuz"
- },
- {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
   "texto": "MP4 de «1221-09-muere-frankie-valli» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1221-09-muere-frankie-valli"
  },
@@ -3372,5 +3360,185 @@
   "texto": "«Rusia ataca Kyiv tras la tregua 🚀» está despegando: +21 vistas en la última hora (×4 su media)",
   "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
   "url": "https://youtu.be/Lf4k51q94aQ"
+ },
+ {
+  "t": "2026-12-27T16:42:01+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Tragedia en Camerún: al menos nueve muer, El peligro de las aglomeraciones masivas, Serbia vota: los estudiantes buscan el p, El piloto Diogo Moreira, denunciado por )"
+ },
+ {
+  "t": "2026-12-27T16:42:04+00:00",
+  "tipo": "programado",
+  "texto": "«Israel mata a jefe militar de Hizbulá 🚨» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "largos/1227-09-largo-mundo-en-4-horas-27-dic-2026",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/YZxCofBtlb4"
+ },
+ {
+  "t": "2026-12-27T16:42:07+00:00",
+  "tipo": "programado",
+  "texto": "«Serbia vota tras explosiones letales y crece la pugna por chips 🗳️» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "largos/1227-09-largo-serbia-elecciones-rusia-chips-eeuu",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/2dIxqcmCj1s"
+ },
+ {
+  "t": "2026-12-27T16:42:09+00:00",
+  "tipo": "programado",
+  "texto": "«Serbia vota en medio del caos 🗳️ #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-09-elecciones-serbia-tras-tragedia",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/Ep-wycT9qDA"
+ },
+ {
+  "t": "2026-12-27T16:42:12+00:00",
+  "tipo": "programado",
+  "texto": "«El peso de las elecciones serbias 🇷🇸 #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-09-contexto-elecciones-serbia",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/Pqvyr-8zeAQ"
+ },
+ {
+  "t": "2026-12-27T16:42:13+00:00",
+  "tipo": "programado",
+  "texto": "«Caos en las calles de Israel 🇮🇱 #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-09-protestas-tel-aviv",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/HUg-lAFhbmU"
+ },
+ {
+  "t": "2026-12-27T16:42:16+00:00",
+  "tipo": "programado",
+  "texto": "«Salva su vida con un gesto ✋ #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-09-senial-secreta-salva-vida",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/LlS2Uey3Ecw"
+ },
+ {
+  "t": "2026-12-27T16:42:18+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques en Líbano, protestas en Israel y crisis de vivienda 🔴» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "largos/1227-13-largo-resumen-noticias-27-diciembre-2026",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/NMbIkXNx-Yw"
+ },
+ {
+  "t": "2026-12-27T16:42:21+00:00",
+  "tipo": "programado",
+  "texto": "«¿Vivir en habitaciones? La vivienda encara un 2027 al límite 🏠 #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-13-crisis-vivienda-2027-precios-alquiler",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/82zJN97RyEc"
+ },
+ {
+  "t": "2026-12-27T16:42:23+00:00",
+  "tipo": "programado",
+  "texto": "«Alerta por ciberataques: cómo proteger tu dinero 💻 #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-13-alerta-oleada-ciberataques-bancos-fraude",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/QigXuvOFgT4"
+ },
+ {
+  "t": "2026-12-27T16:42:24+00:00",
+  "tipo": "programado",
+  "texto": "«ERC, Bildu y BNG se unen en el Senado y superan a Vox 🏛️ #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-13-erc-bildu-bng-grupo-conjunto-senado",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/wXA6zoCKT9E"
+ },
+ {
+  "t": "2026-12-27T16:42:27+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Sierra Nevada: muere un montañero y salvan a su hijo 🏔️ #Shorts» subido y programado para el 27/12/2026 a las 17:54",
+  "ruta": "shorts/1227-13-tragedia-sierra-nevada-pico-veleta",
+  "cuando": "2026-12-27T17:54:01.296431+01:00",
+  "url": "https://youtu.be/tLD-IZB16ok"
+ },
+ {
+  "t": "2026-12-27T16:42:30+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Camerún y tensión en Ucrania 🌍» subido y programado para el 27/12/2026 a las 18:07",
+  "ruta": "largos/1227-17-largo-mundo-en-4-horas-27-dic-2026",
+  "cuando": "2026-12-27T18:07:00+01:00",
+  "url": "https://youtu.be/dFdGA7gdHh8"
+ },
+ {
+  "t": "2026-12-27T16:42:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1227-09-largo-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-27T16:42:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1227-09-largo-serbia-elecciones-rusia-chips-eeuu"
+ },
+ {
+  "t": "2026-12-27T16:42:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-09-elecciones-serbia-tras-tragedia"
+ },
+ {
+  "t": "2026-12-27T16:42:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-09-contexto-elecciones-serbia"
+ },
+ {
+  "t": "2026-12-27T16:42:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-09-protestas-tel-aviv"
+ },
+ {
+  "t": "2026-12-27T16:42:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-09-senial-secreta-salva-vida"
+ },
+ {
+  "t": "2026-12-27T16:42:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1227-13-largo-resumen-noticias-27-diciembre-2026"
+ },
+ {
+  "t": "2026-12-27T16:42:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-13-crisis-vivienda-2027-precios-alquiler"
+ },
+ {
+  "t": "2026-12-27T16:42:42+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-13-alerta-oleada-ciberataques-bancos-fraude"
+ },
+ {
+  "t": "2026-12-27T16:42:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-13-erc-bildu-bng-grupo-conjunto-senado"
+ },
+ {
+  "t": "2026-12-27T16:42:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-13-tragedia-sierra-nevada-pico-veleta"
+ },
+ {
+  "t": "2026-12-27T16:42:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1227-17-largo-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-27T16:42:46+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1227-09-largo-mundo-en-4-horas-27-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1227-09-largo-mundo-en-4-horas-27-dic-2026"
  }
 ]

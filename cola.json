@@ -3268,6 +3268,42 @@
    "ruta": "largos/1227-17-resumen-resumen-semana-27-diciembre-2026",
    "fecha": "2026-12-27",
    "hora": "20:00"
+  },
+  {
+   "ruta": "largos/1227-21-largo-el-mundo-en-4-horas-27-dic-2026",
+   "fecha": "2026-12-27",
+   "hora": "21:58",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1227-21-largo-tragedia-estadio-camerun-tiakola",
+   "fecha": "2026-12-27",
+   "hora": "22:18",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-21-tragedia-concierto-camerun",
+   "fecha": "2026-12-27",
+   "hora": "21:48",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-21-contexto-tragedia-camerun",
+   "fecha": "2026-12-27",
+   "hora": "22:08",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-21-informe-eeuu-iran",
+   "fecha": "2026-12-27",
+   "hora": "22:28",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1227-21-inundaciones-ecuador",
+   "fecha": "2026-12-27",
+   "hora": "22:48",
+   "ahora": true
   }
  ]
 }

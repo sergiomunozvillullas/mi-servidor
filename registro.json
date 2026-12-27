@@ -1,332 +1,5 @@
 [
  {
-  "t": "2026-12-21T20:38:51+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-09-muere-frankie-valli» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-09-muere-frankie-valli"
- },
- {
-  "t": "2026-12-22T00:33:55+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Crisis en la ONU: Catherine Pollard asum, El futuro de la ONU tras el bloqueo 🏛️, México rechaza intervención militar en C, Colombia aprueba su reforma fiscal 🇨🇴, IA clona juegos en minutos: el fin de un)"
- },
- {
-  "t": "2026-12-22T00:34:01+00:00",
-  "tipo": "programado",
-  "texto": "«Crisis en Serbia y condena histórica 🌍» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "largos/1221-17-largo-el-mundo-en-4-horas-21-dic",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/CdOmf5rNTcc"
- },
- {
-  "t": "2026-12-22T00:34:04+00:00",
-  "tipo": "programado",
-  "texto": "«Sabotaje en Serbia: ¿Rusia tras la explosión mortal? 💣» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "largos/1221-17-largo-sabotaje-explosiones-serbia",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/qfOEdxeXUvE"
- },
- {
-  "t": "2026-12-22T00:34:07+00:00",
-  "tipo": "programado",
-  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥 #Shorts» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/B1HV9_jehCU"
- },
- {
-  "t": "2026-12-22T00:34:09+00:00",
-  "tipo": "programado",
-  "texto": "«Por qué la explosión en Serbia preocupa a Europa 🌍 #Shorts» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/qyHrY8JplNM"
- },
- {
-  "t": "2026-12-22T00:34:13+00:00",
-  "tipo": "programado",
-  "texto": "«Cadena perpetua para el 'Pelicot británico' ⚖️ #Shorts» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/lzICkVLXfkg"
- },
- {
-  "t": "2026-12-22T00:34:16+00:00",
-  "tipo": "programado",
-  "texto": "«La IA amenaza la seguridad del dinero bancario 🤖 #Shorts» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/p1ZutoUzkm8"
- },
- {
-  "t": "2026-12-22T00:34:19+00:00",
-  "tipo": "programado",
-  "texto": "«PP y Vox acuerdan presidir Congreso y Senado 🏛️ #Shorts» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/lZFhdC7NJ00"
- },
- {
-  "t": "2026-12-22T00:34:22+00:00",
-  "tipo": "programado",
-  "texto": "«El plan secreto de Groenlandia y las claves del día 🌍» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-eeuu-noticias-mundo",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/IDv9yJKFeU4"
- },
- {
-  "t": "2026-12-22T00:34:25+00:00",
-  "tipo": "programado",
-  "texto": "«Groenlandia revela que temió un secuestro de EE.UU. ❄️» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-contingencia-eeuu-crisis-glob",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/44kgzBcVBG0"
- },
- {
-  "t": "2026-12-22T00:34:28+00:00",
-  "tipo": "programado",
-  "texto": "«Groenlandia temió un secuestro de EE.UU. ❄️ #Shorts» subido y programado para el 22/12/2026 a las 01:45",
-  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu",
-  "cuando": "2026-12-22T01:45:55.913315+01:00",
-  "url": "https://youtu.be/hMggSMTTkOA"
- },
- {
-  "t": "2026-12-22T00:34:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1221-17-largo-el-mundo-en-4-horas-21-dic"
- },
- {
-  "t": "2026-12-22T00:34:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1221-17-largo-sabotaje-explosiones-serbia"
- },
- {
-  "t": "2026-12-22T00:34:36+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso"
- },
- {
-  "t": "2026-12-22T00:34:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia"
- },
- {
-  "t": "2026-12-22T00:34:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young"
- },
- {
-  "t": "2026-12-22T00:34:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial"
- },
- {
-  "t": "2026-12-22T00:34:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana"
- },
- {
-  "t": "2026-12-22T00:34:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-eeuu-noticias-mundo"
- },
- {
-  "t": "2026-12-22T00:34:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-contingencia-eeuu-crisis-glob"
- },
- {
-  "t": "2026-12-22T00:34:44+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu"
- },
- {
-  "t": "2026-12-22T00:34:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Asesinan a un experto nuclear en Irán con coche bomba 💥» está despegando: +203 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/1221-01-asesinato-experto-nuclear-iran",
-  "url": "https://youtu.be/LtxdgC--IFs"
- },
- {
-  "t": "2026-12-22T00:34:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Tragedia invernal en Gaza: bebés mueren por hipotermia ❄️» está despegando: +27 vistas en la última hora (×11 su media)",
-  "ruta": "shorts/1221-01-muerte-bebes-hipotermia-gaza",
-  "url": "https://youtu.be/INzJN4MUCj8"
- },
- {
-  "t": "2026-12-22T00:34:53+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania bloquea el puente de Crimea 💥» está despegando: +78 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1221-05-ataque-puente-crimea",
-  "url": "https://youtu.be/6sKh3WBoSW8"
- },
- {
-  "t": "2026-12-22T00:34:53+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-22T04:26:02+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Israel: tensión al límite 🇮🇱, Alerta sanitaria en China 🦠, EE. UU. restringe chips 💻, Polonia frustra sabotaje 🛡️)"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1221-17-largo-el-mundo-en-4-horas-21-dic",
-  "url": "https://youtu.be/CdOmf5rNTcc"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1221-17-largo-sabotaje-explosiones-serbia",
-  "url": "https://youtu.be/qfOEdxeXUvE"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
-  "url": "https://youtu.be/B1HV9_jehCU"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
-  "url": "https://youtu.be/qyHrY8JplNM"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
-  "url": "https://youtu.be/lzICkVLXfkg"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial",
-  "url": "https://youtu.be/p1ZutoUzkm8"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
-  "url": "https://youtu.be/lZFhdC7NJ00"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-eeuu-noticias-mundo",
-  "url": "https://youtu.be/IDv9yJKFeU4"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-contingencia-eeuu-crisis-glob",
-  "url": "https://youtu.be/44kgzBcVBG0"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu",
-  "url": "https://youtu.be/hMggSMTTkOA"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Nuevo ataque ucraniano al puente de Crimea 💥» está despegando: +99 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-21-ucrania-ataca-puente-crimea",
-  "url": "https://youtu.be/LWbDEsk_adg"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Detenido un presunto yihadista en Berlín 🚨» está despegando: +24 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
-  "url": "https://youtu.be/r-TGDaTgptY"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +92 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
-  "url": "https://youtu.be/B1HV9_jehCU"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué la explosión en Serbia preocupa a Europa 🌍» está despegando: +24 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
-  "url": "https://youtu.be/qyHrY8JplNM"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "alerta",
-  "texto": "«PP y Vox acuerdan presidir Congreso y Senado 🏛️» está despegando: +92 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
-  "url": "https://youtu.be/lZFhdC7NJ00"
- },
- {
-  "t": "2026-12-22T04:26:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Groenlandia temió un secuestro de EE.UU. ❄️» está despegando: +59 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu",
-  "url": "https://youtu.be/hMggSMTTkOA"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-largo-el-mundo-en-4-horas-21-dic» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1221-17-largo-el-mundo-en-4-horas-21-dic"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-largo-sabotaje-explosiones-serbia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1221-17-largo-sabotaje-explosiones-serbia"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-cadena-perpetua-pelicot-britanico-philip-young» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young"
- },
- {
   "t": "2026-12-22T04:26:09+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1221-17-ciberataques-inteligencia-artificial-banca-mundial» borrado de GitHub (ya está en YouTube)",
@@ -3683,5 +3356,46 @@
   "tipo": "borrado",
   "texto": "MP4 de «1227-17-largo-mundo-en-4-horas-27-dic-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1227-17-largo-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-27T20:33:36+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Tragedia en Camerún: al menos 21 muertos, El peligro de las aglomeraciones ⚠️, EE. UU. no estaba listo ante Irán 🇺🇸, Tragedia por lluvias en Ecuador 🇪🇨)"
+ },
+ {
+  "t": "2026-12-27T20:33:42+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1227-17-largo-mundo-en-4-horas-27-dic-2026",
+  "url": "https://youtu.be/dFdGA7gdHh8"
+ },
+ {
+  "t": "2026-12-27T20:33:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Finlandia derriba un misil ruso 🚀» está despegando: +31 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso",
+  "url": "https://youtu.be/Wa53m0PvuqU"
+ },
+ {
+  "t": "2026-12-27T20:33:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Rusia ataca Kyiv tras la tregua 🚀» está despegando: +23 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
+  "url": "https://youtu.be/Lf4k51q94aQ"
+ },
+ {
+  "t": "2026-12-27T20:33:43+00:00",
+  "tipo": "alerta",
+  "texto": "«ERC, Bildu y BNG se unen en el Senado y superan a Vox 🏛️» está despegando: +66 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1227-13-erc-bildu-bng-grupo-conjunto-senado",
+  "url": "https://youtu.be/wXA6zoCKT9E"
+ },
+ {
+  "t": "2026-12-27T20:33:43+00:00",
+  "tipo": "alerta",
+  "texto": "«Tragedia en Sierra Nevada: muere un montañero y salvan a su hijo 🏔️» está despegando: +39 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1227-13-tragedia-sierra-nevada-pico-veleta",
+  "url": "https://youtu.be/tLD-IZB16ok"
  }
 ]

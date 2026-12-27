@@ -502,7 +502,8 @@
   "publicar_local": "2026-12-28T12:30:00+01:00",
   "subido": "2026-12-26T23:23:37+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-27T00:23:35+00:00"
  },
  {
   "ruta": "shorts/que-harias-coche-compartido-1223-parte-3",
@@ -512,7 +513,8 @@
   "publicar_local": "2026-12-28T15:30:00+01:00",
   "subido": "2026-12-26T23:23:37+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-27T00:23:35+00:00"
  },
  {
   "ruta": "shorts/que-harias-el-apunte-prestado-1225-parte-1",
@@ -522,7 +524,8 @@
   "publicar_local": "2026-12-28T19:30:00+01:00",
   "subido": "2026-12-26T23:23:37+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-27T00:23:35+00:00"
  },
  {
   "ruta": "shorts/que-harias-devolver-ropa-usada-1223-parte-3",
@@ -532,6 +535,7 @@
   "publicar_local": "2026-12-28T21:30:00+01:00",
   "subido": "2026-12-26T23:23:37+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-27T00:23:35+00:00"
  }
 ]

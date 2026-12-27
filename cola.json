@@ -852,6 +852,26 @@
    "ruta": "largos/cn-vuelo-255-northwest-airlines",
    "fecha": "2026-12-26",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-90-air-florida",
+   "fecha": "2026-12-27",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-caja-negra-turbulencia",
+   "fecha": "2026-12-27",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-222-transasia-airways",
+   "fecha": "2026-12-27",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-1420-american-airlines",
+   "fecha": "2026-12-27",
+   "hora": "14:00"
   }
  ]
 }

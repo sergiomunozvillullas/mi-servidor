@@ -567,5 +567,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de animales increíbles, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "hora": "08:40",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El trágico error de un nido de avispas 🐝» (32 vistas/h).",
+  "funciona": [
+   "«El trágico error de un nido de avispas 🐝»: 32 vistas/h",
+   "«El misterio del Vuelo 8250 ✈️»: 16 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Y si gritaras «¡MAMÁ, NO HAY PAPEL!»… con visitas en casa? » (6.5 M)",
+   "«¿Y si en Nochebuena tu madre dijera que TODO «es para la cen» (4.2 M)"
+  ],
+  "mejorar": [
+   "«La caída de 30,000 pies del vuelo 006 ✈️» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El gigante soviético que desafió al destino ✈️» (38.2 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

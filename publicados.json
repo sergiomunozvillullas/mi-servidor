@@ -1748,7 +1748,8 @@
   "subido": "2026-12-26T14:41:56+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-27T07:40:59+00:00"
  },
  {
   "ruta": "shorts/cn-sistema-frenado-emergencia",
@@ -1757,6 +1758,51 @@
   "url": "https://youtu.be/h7ZIDVkbKa0",
   "publicar_local": "2026-12-26T21:00:00+01:00",
   "subido": "2026-12-26T14:41:56+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-27T07:40:59+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-90-air-florida",
+  "franja": "fijo",
+  "youtube": "Gx5RAQzWLnE",
+  "url": "https://youtu.be/Gx5RAQzWLnE",
+  "publicar_local": "2026-12-27T12:30:00+01:00",
+  "subido": "2026-12-27T07:40:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-caja-negra-turbulencia",
+  "franja": "fijo",
+  "youtube": "Mml-yjhhphg",
+  "url": "https://youtu.be/Mml-yjhhphg",
+  "publicar_local": "2026-12-27T15:00:00+01:00",
+  "subido": "2026-12-27T07:40:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-222-transasia-airways",
+  "franja": "fijo",
+  "youtube": "6OTM1y3MBx4",
+  "url": "https://youtu.be/6OTM1y3MBx4",
+  "publicar_local": "2026-12-27T17:30:00+01:00",
+  "subido": "2026-12-27T07:40:59+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-1420-american-airlines",
+  "franja": "fijo",
+  "youtube": "9hbnlfE9wnQ",
+  "url": "https://youtu.be/9hbnlfE9wnQ",
+  "publicar_local": "2026-12-27T14:00:00+01:00",
+  "subido": "2026-12-27T07:40:59+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

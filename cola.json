@@ -912,6 +912,26 @@
    "ruta": "largos/cn-vuelo-585-united-airlines",
    "fecha": "2026-12-28",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-el-milagro-del-vuelo-taca-110",
+   "fecha": "2026-12-28",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-fly-by-wire-caja-negra",
+   "fecha": "2026-12-28",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-kai-tak",
+   "fecha": "2026-12-28",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-1951-turkish-airlines",
+   "fecha": "2026-12-28",
+   "hora": "20:30"
   }
  ]
 }

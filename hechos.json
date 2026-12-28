@@ -1272,5 +1272,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-585-united-airlines",
   "titulo": "El misterio oculto del vuelo 585 ✈️"
+ },
+ {
+  "t": "2026-12-28T14:30+00:00",
+  "tema": "Motor turbofán",
+  "formato": "vertical",
+  "slug": "cn-el-milagro-del-vuelo-taca-110",
+  "titulo": "¡Se apagaron los motores a 16.500 pies! ✈️"
+ },
+ {
+  "t": "2026-12-28T14:33+00:00",
+  "tema": "Fly-by-wire",
+  "formato": "vertical",
+  "slug": "cn-fly-by-wire-caja-negra",
+  "titulo": "✈️ ¿Cómo vuelan los aviones inestables?"
+ },
+ {
+  "t": "2026-12-28T14:36+00:00",
+  "tema": "Aeropuerto Internacional de Kai Tak",
+  "formato": "vertical",
+  "slug": "cn-aeropuerto-kai-tak",
+  "titulo": "El aeropuerto más peligroso de la historia ✈️"
+ },
+ {
+  "t": "2026-12-28T14:48+00:00",
+  "tema": "Vuelo 1951 de Turkish Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-1951-turkish-airlines",
+  "titulo": "El error que cambió la aviación: Vuelo 1951 ✈️"
  }
 ]

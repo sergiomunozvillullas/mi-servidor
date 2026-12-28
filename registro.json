@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-22T20:44:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026"
- },
- {
-  "t": "2026-12-22T20:44:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global"
- },
- {
-  "t": "2026-12-22T20:44:27+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-13-eeuu-restringe-chips-china"
- },
- {
-  "t": "2026-12-22T20:44:28+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-13-ataque-iran-kuwait"
- },
- {
-  "t": "2026-12-22T20:44:29+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-13-contexto-ataque-iran"
- },
- {
   "t": "2026-12-22T20:44:30+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3383,5 +3353,11 @@
   "tipo": "borrado",
   "texto": "MP4 de «1227-21-tragedia-concierto-camerun» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1227-21-tragedia-concierto-camerun"
+ },
+ {
+  "t": "2026-12-28T12:37:45+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (EE. UU. ataca Cuba: ¿qué está pasando? 🇨, El historial de tensión EE. UU.-Cuba 🚢, Caos en Bangladés por el regreso de Hasi, Tiroteo en un templo de California 🇺🇸)"
  }
 ]

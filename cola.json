@@ -3288,48 +3288,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1228-01-largo-el-mundo-en-4-horas-28-dic-2026",
-   "fecha": "2026-12-28",
-   "hora": "01:56",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1228-01-largo-trump-cuba-tensiones-2026",
-   "fecha": "2026-12-28",
-   "hora": "02:16",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-01-trump-amenaza-cuba",
-   "fecha": "2026-12-28",
-   "hora": "01:46",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-01-contexto-crisis-cuba",
-   "fecha": "2026-12-28",
-   "hora": "02:06",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-01-ucrania-misiles-propios",
-   "fecha": "2026-12-28",
-   "hora": "02:26",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-01-elecciones-serbia-cambio",
-   "fecha": "2026-12-28",
-   "hora": "02:46",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-01-barco-lanzarote-fisura",
-   "fecha": "2026-12-28",
-   "hora": "03:06",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1228-05-largo-el-mundo-en-4-horas-28-dic-2026",
    "fecha": "2026-12-28",
    "hora": "05:53",
@@ -3411,6 +3369,42 @@
    "ruta": "shorts/1228-09-tiroteo-templo-sikh",
    "fecha": "2026-12-28",
    "hora": "11:19",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026",
+   "fecha": "2026-12-28",
+   "hora": "14:02",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-reacciones",
+   "fecha": "2026-12-28",
+   "hora": "14:22",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-13-ataque-eeuu-cuba",
+   "fecha": "2026-12-28",
+   "hora": "13:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-13-contexto-conflicto-cuba",
+   "fecha": "2026-12-28",
+   "hora": "14:12",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-13-crisis-bangladesh",
+   "fecha": "2026-12-28",
+   "hora": "14:32",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-13-tiroteo-california",
+   "fecha": "2026-12-28",
+   "hora": "14:52",
    "ahora": true
   }
  ]

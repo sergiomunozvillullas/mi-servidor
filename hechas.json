@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-22T16:18+00:00",
-  "titulo": "EE. UU. bloquea chips a China 💻",
-  "slug": "1222-17-guerra-chips-ia-china"
- },
- {
-  "t": "2026-12-22T16:20+00:00",
-  "titulo": "Irán promete venganza tras ataque ⚠️",
-  "slug": "1222-17-tension-iran-eeuu-irak"
- },
- {
-  "t": "2026-12-22T16:21+00:00",
-  "titulo": "Supremo ratifica condena a Rubiales ⚖️",
-  "slug": "1222-17-supremo-condena-rubiales"
- },
- {
-  "t": "2026-12-22T16:40+00:00",
-  "titulo": "El Gordo en Burgos y tensión política | El Mundo en 4 Horas",
-  "slug": "1222-17-largo-el-mundo-en-4-horas-22-diciembre-2026"
- },
- {
-  "t": "2026-12-22T16:40+00:00",
-  "titulo": "Ucrania lanza su primer misil balístico FP-7 🚀",
-  "slug": "1222-17-largo-ucrania-misil-balistico-fp7"
- },
- {
-  "t": "2026-12-22T20:14+00:00",
-  "titulo": "Al menos 23 muertos por avalancha en Perú 🇵🇪",
-  "slug": "1222-21-deslizamiento-tierra-peru"
- },
- {
   "t": "2026-12-22T20:16+00:00",
   "titulo": "Claves de la tragedia en Perú 🌍",
   "slug": "1222-21-contexto-avalancha-peru"
@@ -998,5 +968,35 @@
   "t": "2026-12-28T08:44+00:00",
   "titulo": "EEUU ataca objetivos militares en Cuba 🚨",
   "slug": "1228-09-largo-eeuu-ataca-cuba"
+ },
+ {
+  "t": "2026-12-28T12:18+00:00",
+  "titulo": "EE. UU. ataca Cuba: ¿qué está pasando? 🇨🇺",
+  "slug": "1228-13-ataque-eeuu-cuba"
+ },
+ {
+  "t": "2026-12-28T12:20+00:00",
+  "titulo": "El historial de tensión EE. UU.-Cuba 🚢",
+  "slug": "1228-13-contexto-conflicto-cuba"
+ },
+ {
+  "t": "2026-12-28T12:21+00:00",
+  "titulo": "Caos en Bangladés por el regreso de Hasina 🇧🇩",
+  "slug": "1228-13-crisis-bangladesh"
+ },
+ {
+  "t": "2026-12-28T12:23+00:00",
+  "titulo": "Tiroteo en un templo de California 🇺🇸",
+  "slug": "1228-13-tiroteo-california"
+ },
+ {
+  "t": "2026-12-28T12:37+00:00",
+  "titulo": "EE.UU. ataca Cuba y desata una crisis global 🇨🇺",
+  "slug": "1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026"
+ },
+ {
+  "t": "2026-12-28T12:37+00:00",
+  "titulo": "Ataque de EE.UU. a Cuba: reacciones globales 🇨🇺",
+  "slug": "1228-13-largo-ataque-eeuu-cuba-reacciones"
  }
 ]

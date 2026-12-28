@@ -1820,7 +1820,8 @@
   "subido": "2026-12-27T14:45:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T07:35:21+00:00"
  },
  {
   "ruta": "shorts/cn-cizalladura-del-viento-peligro",
@@ -1831,7 +1832,8 @@
   "subido": "2026-12-27T14:45:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T07:35:21+00:00"
  },
  {
   "ruta": "shorts/cn-accidente-c130-fach-2019",
@@ -1842,7 +1844,8 @@
   "subido": "2026-12-27T14:45:11+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T07:35:21+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-427-usair",
@@ -1851,6 +1854,29 @@
   "url": "https://youtu.be/0-5pq-iJjMg",
   "publicar_local": "2026-12-27T20:30:00+01:00",
   "subido": "2026-12-27T14:45:11+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-28T07:35:21+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-92-british-midland",
+  "franja": "fijo",
+  "youtube": "ttCUVTVCh0o",
+  "url": "https://youtu.be/ttCUVTVCh0o",
+  "publicar_local": "2026-12-28T12:30:00+01:00",
+  "subido": "2026-12-28T07:35:21+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-sistema-proteccion-antihielo",
+  "franja": "fijo",
+  "youtube": "zQ6Q4sZ2RNs",
+  "url": "https://youtu.be/zQ6Q4sZ2RNs",
+  "publicar_local": "2026-12-28T15:00:00+01:00",
+  "subido": "2026-12-28T07:35:21+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

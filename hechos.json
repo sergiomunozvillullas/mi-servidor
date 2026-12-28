@@ -1244,5 +1244,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-427-usair",
   "titulo": "El misterio que paralizó a los Boeing 737"
+ },
+ {
+  "t": "2026-12-28T07:24+00:00",
+  "tema": "Vuelo 92 de British Midland",
+  "formato": "vertical",
+  "slug": "cn-vuelo-92-british-midland",
+  "titulo": "¿Apagar el motor bueno? El error del Vuelo 92"
+ },
+ {
+  "t": "2026-12-28T07:26+00:00",
+  "tema": "Engelamiento de aeronaves",
+  "formato": "vertical",
+  "slug": "cn-sistema-proteccion-antihielo",
+  "titulo": "El peligro invisible: ¿Cómo evitamos el hielo en vuelo? ❄️"
+ },
+ {
+  "t": "2026-12-28T07:28+00:00",
+  "tema": "Aterrizaje forzoso",
+  "formato": "vertical",
+  "slug": "cn-aterrizaje-de-emergencia",
+  "titulo": "🛫 Aterrizajes de emergencia: Cuando todo sale mal"
+ },
+ {
+  "t": "2026-12-28T07:35+00:00",
+  "tema": "Vuelo 585 de United Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-585-united-airlines",
+  "titulo": "El misterio oculto del vuelo 585 ✈️"
  }
 ]

@@ -1,160 +1,5 @@
 [
  {
-  "t": "2026-12-10T08:08:25+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-misterio-vuelo-800-twa"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "alerta",
-  "texto": "«El vuelo que cayó por no decir UNA palabra ✈️» está despegando: +425 vistas en la última hora (×21 su media)",
-  "ruta": "shorts/cn-vuelo-52-avianca-combustible",
-  "url": "https://youtu.be/8m6w8igK9kc"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "alerta",
-  "texto": "«El Tu-144: El primer avión supersónico de la historia ✈️» está despegando: +265 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/cn-tupolev-tu-144-el-supersonico-sovietico",
-  "url": "https://youtu.be/jop4PpuBjis"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "alerta",
-  "texto": "«La LUCHA del vuelo 261 de Alaska Airlines ✈️» está despegando: +148 vistas en la última hora (×16 su media)",
-  "ruta": "shorts/cn-vuelo-261-alaska-airlines",
-  "url": "https://youtu.be/DFtz1NmVsiM"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "alerta",
-  "texto": "«El helicóptero más grande y su mayor tragedia 💥» está despegando: +304 vistas en la última hora (×20 su media)",
-  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia",
-  "url": "https://youtu.be/qOCAT0Qc1Hs"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "alerta",
-  "texto": "«La fatiga oculta del Vuelo 3407 ✈️» está despegando: +246 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/cn-vuelo-3407-colgan-air",
-  "url": "https://youtu.be/aNwy-Kpqng8"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-tragedia-mil-mi-26-chechenia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-tragedia-mil-mi-26-chechenia"
- },
- {
-  "t": "2026-12-10T08:08:32+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-3407-colgan-air» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-3407-colgan-air"
- },
- {
-  "t": "2026-12-10T14:46:22+00:00",
-  "tipo": "programado",
-  "texto": "«El trágico Vuelo 191 de American Airlines ✈️ #Shorts» subido y programado para el 10/12/2026 a las 19:30",
-  "ruta": "shorts/cn-vuelo-191-american-airlines",
-  "cuando": "2026-12-10T19:30:00+01:00",
-  "url": "https://youtu.be/zrXl39HX3xg"
- },
- {
-  "t": "2026-12-10T14:46:25+00:00",
-  "tipo": "programado",
-  "texto": "«El oscuro secreto del Boeing 737 MAX ✈️ #Shorts» subido y programado para el 10/12/2026 a las 21:00",
-  "ruta": "shorts/cn-el-escandalo-del-boeing-737-max",
-  "cuando": "2026-12-10T21:00:00+01:00",
-  "url": "https://youtu.be/GZ3tG138NGE"
- },
- {
-  "t": "2026-12-10T14:46:27+00:00",
-  "tipo": "programado",
-  "texto": "«El trágico secreto del vuelo 587 en Nueva York ✈️ #Shorts» subido y programado para el 10/12/2026 a las 22:30",
-  "ruta": "shorts/cn-vuelo-587-american-airlines",
-  "cuando": "2026-12-10T22:30:00+01:00",
-  "url": "https://youtu.be/u2IxMF5cItg"
- },
- {
-  "t": "2026-12-10T14:46:30+00:00",
-  "tipo": "programado",
-  "texto": "«El fallo del 737 MAX que costó 157 vidas ✈️» subido y programado para el 10/12/2026 a las 20:30",
-  "ruta": "largos/cn-vuelo-302-ethiopian-airlines-mcas",
-  "cuando": "2026-12-10T20:30:00+01:00",
-  "url": "https://youtu.be/cKpWkKDCJfE"
- },
- {
-  "t": "2026-12-10T14:46:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-asiana-214-san-francisco",
-  "url": "https://youtu.be/QIYsVS8jM7s"
- },
- {
-  "t": "2026-12-10T14:46:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes",
-  "url": "https://youtu.be/kQGRgpIczvQ"
- },
- {
-  "t": "2026-12-10T14:46:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/cn-vuelo-232-united-airlines",
-  "url": "https://youtu.be/5B7QpAe8MmM"
- },
- {
-  "t": "2026-12-10T14:46:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-191-american-airlines"
- },
- {
-  "t": "2026-12-10T14:46:32+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-el-escandalo-del-boeing-737-max"
- },
- {
-  "t": "2026-12-10T14:46:32+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-587-american-airlines"
- },
- {
-  "t": "2026-12-10T14:46:33+00:00",
-  "tipo": "alerta",
-  "texto": "«El primer accidente fatal del Boeing 777 ✈️» está despegando: +76 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-asiana-214-san-francisco",
-  "url": "https://youtu.be/QIYsVS8jM7s"
- },
- {
-  "t": "2026-12-10T14:46:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-asiana-214-san-francisco» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-asiana-214-san-francisco"
- },
- {
-  "t": "2026-12-10T14:46:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-lockheed-c5-galaxy-sobrecostes» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-lockheed-c5-galaxy-sobrecostes"
- },
- {
-  "t": "2026-12-10T14:46:33+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-misterio-vuelo-800-twa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-misterio-vuelo-800-twa"
- },
- {
   "t": "2026-12-10T14:46:33+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-232-united-airlines» borrado de GitHub (ya está en YouTube)",
@@ -4092,5 +3937,161 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-1420-american-airlines» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-1420-american-airlines"
+ },
+ {
+  "t": "2026-12-28T07:35:26+00:00",
+  "tipo": "programado",
+  "texto": "«¿Apagar el motor bueno? El error del Vuelo 92 #Shorts» subido y programado para el 28/12/2026 a las 12:30",
+  "ruta": "shorts/cn-vuelo-92-british-midland",
+  "cuando": "2026-12-28T12:30:00+01:00",
+  "url": "https://youtu.be/ttCUVTVCh0o"
+ },
+ {
+  "t": "2026-12-28T07:35:28+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro invisible: ¿Cómo evitamos el hielo en vuelo? ❄️ #Shorts» subido y programado para el 28/12/2026 a las 15:00",
+  "ruta": "shorts/cn-sistema-proteccion-antihielo",
+  "cuando": "2026-12-28T15:00:00+01:00",
+  "url": "https://youtu.be/zQ6Q4sZ2RNs"
+ },
+ {
+  "t": "2026-12-28T07:35:30+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-222-transasia-airways",
+  "url": "https://youtu.be/6OTM1y3MBx4"
+ },
+ {
+  "t": "2026-12-28T07:35:30+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-historia-negra-de-aeroflot",
+  "url": "https://youtu.be/KWvr4pmEtp0"
+ },
+ {
+  "t": "2026-12-28T07:35:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-cizalladura-del-viento-peligro",
+  "url": "https://youtu.be/rJd57REz9LY"
+ },
+ {
+  "t": "2026-12-28T07:35:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-accidente-c130-fach-2019",
+  "url": "https://youtu.be/9x72UobrPGU"
+ },
+ {
+  "t": "2026-12-28T07:35:31+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-427-usair",
+  "url": "https://youtu.be/0-5pq-iJjMg"
+ },
+ {
+  "t": "2026-12-28T07:35:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-92-british-midland"
+ },
+ {
+  "t": "2026-12-28T07:35:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-sistema-proteccion-antihielo"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del Vuelo 8250 ✈️» está despegando: +89 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/cn-vuelo-aires-8250",
+  "url": "https://youtu.be/a8SJk5mATos"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Sabías que la caja negra no es negra? 🟠» está despegando: +32 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-caja-negra-historia",
+  "url": "https://youtu.be/ohaEFhpCmlk"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico error de un nido de avispas 🐝» está despegando: +156 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-vuelo-301-birgenair",
+  "url": "https://youtu.be/Rdu_ONylYeA"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El trágico error en la nieve ✈️ Vuelo 90» está despegando: +478 vistas en la última hora (×20 su media)",
+  "ruta": "shorts/cn-vuelo-90-air-florida",
+  "url": "https://youtu.be/Gx5RAQzWLnE"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Sabías que la turbulencia esconde una cascada de energía? 🌪️» está despegando: +96 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/cn-caja-negra-turbulencia",
+  "url": "https://youtu.be/Mml-yjhhphg"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El error fatal del vuelo 222 ✈️» está despegando: +79 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-vuelo-222-transasia-airways",
+  "url": "https://youtu.be/6OTM1y3MBx4"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«✈️ La aerolínea con más accidentes de la historia» está despegando: +232 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-historia-negra-de-aeroflot",
+  "url": "https://youtu.be/KWvr4pmEtp0"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligro invisible del viento en aviación ⚠️» está despegando: +123 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-cizalladura-del-viento-peligro",
+  "url": "https://youtu.be/rJd57REz9LY"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del C-130 en el Mar de Drake 🇨🇱» está despegando: +87 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-accidente-c130-fach-2019",
+  "url": "https://youtu.be/9x72UobrPGU"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-historia-negra-de-aeroflot» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-historia-negra-de-aeroflot"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-cizalladura-del-viento-peligro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-cizalladura-del-viento-peligro"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-accidente-c130-fach-2019» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-accidente-c130-fach-2019"
+ },
+ {
+  "t": "2026-12-28T07:35:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-427-usair» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-427-usair"
  }
 ]

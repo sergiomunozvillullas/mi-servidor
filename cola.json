@@ -892,6 +892,26 @@
    "ruta": "largos/cn-vuelo-427-usair",
    "fecha": "2026-12-27",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-92-british-midland",
+   "fecha": "2026-12-28",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-sistema-proteccion-antihielo",
+   "fecha": "2026-12-28",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-aterrizaje-de-emergencia",
+   "fecha": "2026-12-28",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-585-united-airlines",
+   "fecha": "2026-12-28",
+   "hora": "14:00"
   }
  ]
 }

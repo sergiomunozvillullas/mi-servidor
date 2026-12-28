@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "NUNCA",
+ "escenas": [
+  {
+   "texto": "NUNCA toques una medusa en la arena.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No tiene cerebro ni corazón.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero sus células urticantes siguen activas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46105/46105-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   },
+   "destello": true
+  },
+  {
+   "texto": "Aunque esté muerta, puede picar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si te pica: agua salada, no dulce. No frotes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20885/20885-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y ve a socorristas. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

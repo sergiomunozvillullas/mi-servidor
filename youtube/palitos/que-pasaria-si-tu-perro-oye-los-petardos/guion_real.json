@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Qué",
+ "escenas": [
+  {
+   "texto": "¿Qué pasa si tu perro oye petardos en Año Nuevo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4244/4244-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Oye mucho más fino que tú.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Para él, cada estallido es una amenaza.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4155/4155-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   },
+   "destello": true
+  },
+  {
+   "texto": "Muchos tiemblan, jadean o se esconden.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tenlo dentro, con ventanas cerradas y música suave.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39732/39732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Nunca lo dejes solo en la calle esa noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

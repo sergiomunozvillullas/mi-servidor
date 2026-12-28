@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Las",
+ "escenas": [
+  {
+   "texto": "Las hormigas casi nunca duermen… o eso se creía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7421/7421-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Estudios con hormigas de fuego lo han medido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30263/30263-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Duermen cientos de siestas cortas al día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7421/7421-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Cada siesta dura apenas un minuto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30263/30263-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Sumadas, descansan varias horas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7421/7421-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La reina duerme muchas más veces. ¿Quién lo diría?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30263/30263-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

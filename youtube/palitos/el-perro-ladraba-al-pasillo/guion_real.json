@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El",
+ "escenas": [
+  {
+   "texto": "Mi perro llevaba una hora *ladrando* al pasillo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Allí no había nadie. Solo oscuridad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3558/3558-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Le dije: «Tranquilo, no pasa nada».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se calló de golpe. Y miró detrás de *mí*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50665/50665-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Entonces recordé: yo no tengo perro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41748/41748-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  }
+ ],
+ "tono": "oscuro"
+}

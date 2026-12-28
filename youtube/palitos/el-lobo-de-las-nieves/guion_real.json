@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El",
+ "escenas": [
+  {
+   "texto": "Caminaba solo por el bosque nevado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3399/3399-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Vi huellas de lobo, siguiéndome.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2476/2476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Eran recientes. Muy recientes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Aceleré. Las huellas también.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2740/2740-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Entonces vi que *mis* huellas… eran las suyas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17942/17942-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  }
+ ],
+ "tono": "oscuro"
+}

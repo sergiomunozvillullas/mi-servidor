@@ -1567,5 +1567,42 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-1"
+ },
+ {
+  "t": "2026-12-28T00:23:45+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? ¿Devolverías la ropa usada? · Parte 1/3 🤔» está despegando: +47 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/que-harias-devolver-ropa-usada-1223-parte-1",
+  "url": "https://youtu.be/PGkgYJxQ3Zc"
+ },
+ {
+  "t": "2026-12-28T00:23:45+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-28T00:23:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-la-planta-del-vecino-1226-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-la-planta-del-vecino-1226-parte-1"
+ },
+ {
+  "t": "2026-12-28T00:23:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-la-bici-plegable-1226-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-la-bici-plegable-1226-parte-1"
+ },
+ {
+  "t": "2026-12-28T00:23:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-el-apunte-prestado-1225-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-el-apunte-prestado-1225-parte-2"
+ },
+ {
+  "t": "2026-12-28T00:23:45+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-coche-nuevo-hermano-1226-parte-1» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-1"
  }
 ]

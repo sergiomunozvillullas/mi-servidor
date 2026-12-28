@@ -1,126 +1,5 @@
 [
  {
-  "t": "2026-12-22T12:56:39+00:00",
-  "tipo": "alerta",
-  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +117 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
-  "url": "https://youtu.be/B1HV9_jehCU"
- },
- {
-  "t": "2026-12-22T12:56:39+00:00",
-  "tipo": "alerta",
-  "texto": "«PP y Vox acuerdan presidir Congreso y Senado 🏛️» está despegando: +82 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana",
-  "url": "https://youtu.be/lZFhdC7NJ00"
- },
- {
-  "t": "2026-12-22T12:56:39+00:00",
-  "tipo": "alerta",
-  "texto": "«Groenlandia temió un secuestro de EE.UU. ❄️» está despegando: +43 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu",
-  "url": "https://youtu.be/hMggSMTTkOA"
- },
- {
-  "t": "2026-12-22T12:56:39+00:00",
-  "tipo": "alerta",
-  "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍» está despegando: +22 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
-  "url": "https://youtu.be/YVSSL7bLzRo"
- },
- {
-  "t": "2026-12-22T12:56:40+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1222-01-largo-el-mundo-en-4-horas-22-dic-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1222-01-largo-el-mundo-en-4-horas-22-dic-2026"
- },
- {
-  "t": "2026-12-22T12:56:40+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1222-01-largo-crisis-onu-catherine-pollard» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1222-01-largo-crisis-onu-catherine-pollard"
- },
- {
-  "t": "2026-12-22T12:56:40+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1222-01-onu-secretaria-general-interina» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1222-01-onu-secretaria-general-interina"
- },
- {
-  "t": "2026-12-22T16:40:29+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Ucrania estrena su propio misil balístic, ¿Qué implica el nuevo misil ucraniano? 🛡, EE. UU. bloquea chips a China 💻, Irán promete venganza tras ataque ⚠️, Supremo ratifica condena a Rubiales ⚖️)"
- },
- {
-  "t": "2026-12-22T16:40:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué la explosión en Serbia preocupa a Europa 🌍» está despegando: +28 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1221-17-clave-sabotaje-ruso-fabrica-tnt-serbia",
-  "url": "https://youtu.be/qyHrY8JplNM"
- },
- {
-  "t": "2026-12-22T20:43:58+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Al menos 23 muertos por avalancha en Per, Claves de la tragedia en Perú 🌍, EEUU realiza ejercicios militares cerca , Irán promete venganza tras ataque en Ira, Polonia frustra complot de espionaje rus)"
- },
- {
-  "t": "2026-12-22T20:44:02+00:00",
-  "tipo": "programado",
-  "texto": "«Lotería, tensión geopolítica y crisis en la ONU 🌍» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "largos/1222-13-largo-el-mundo-en-4-horas-22-dic-2026",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/vLDLwNd_bkw"
- },
- {
-  "t": "2026-12-22T20:44:05+00:00",
-  "tipo": "programado",
-  "texto": "«Irán ataca base de EE.UU. en Kuwait: escalada crítica 🚨» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "largos/1222-13-largo-ataque-iran-kuwait-tension-global",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/goiuya-gfbg"
- },
- {
-  "t": "2026-12-22T20:44:08+00:00",
-  "tipo": "programado",
-  "texto": "«EE. UU. bloquea chips a China 💻 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "shorts/1222-13-eeuu-restringe-chips-china",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/oa03oVoMkAo"
- },
- {
-  "t": "2026-12-22T20:44:11+00:00",
-  "tipo": "programado",
-  "texto": "«Irán ataca base de EE. UU. ⚠️ #Shorts» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "shorts/1222-13-ataque-iran-kuwait",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/M4DJ9inh4-s"
- },
- {
-  "t": "2026-12-22T20:44:15+00:00",
-  "tipo": "programado",
-  "texto": "«El trasfondo del ataque 🌍 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "shorts/1222-13-contexto-ataque-iran",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/D5v7eGQvgJ0"
- },
- {
-  "t": "2026-12-22T20:44:17+00:00",
-  "tipo": "programado",
-  "texto": "«Nueva líder en la ONU 🇺🇳 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "shorts/1222-13-catherine-pollard-onu",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/MrFzfdMs6hU"
- },
- {
-  "t": "2026-12-22T20:44:20+00:00",
-  "tipo": "programado",
-  "texto": "«Emergencia en el espacio 🚀 #Shorts» subido y programado para el 22/12/2026 a las 21:55",
-  "ruta": "shorts/1222-13-averia-estacion-espacial",
-  "cuando": "2026-12-22T21:55:58.561161+01:00",
-  "url": "https://youtu.be/GuM3GrPcI6k"
- },
- {
   "t": "2026-12-22T20:44:26+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍",
@@ -3472,5 +3351,37 @@
   "tipo": "borrado",
   "texto": "MP4 de «1227-21-largo-el-mundo-en-4-horas-27-dic-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1227-21-largo-el-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-28T08:44:34+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE. UU. ataca objetivos militares en Cub, Las claves del ataque a Cuba 🚢, Vuelco histórico en Serbia 🇷🇸, Japón ejecuta a dos reos 🇯🇵, Tiroteo en templo de California 🇺🇸)"
+ },
+ {
+  "t": "2026-12-28T08:44:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1227-21-largo-tragedia-estadio-camerun-tiakola",
+  "url": "https://youtu.be/xcEP6ZDLf3I"
+ },
+ {
+  "t": "2026-12-28T08:44:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1227-21-tragedia-concierto-camerun",
+  "url": "https://youtu.be/WO_7jDzDAGc"
+ },
+ {
+  "t": "2026-12-28T08:44:41+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1227-21-largo-tragedia-estadio-camerun-tiakola» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1227-21-largo-tragedia-estadio-camerun-tiakola"
+ },
+ {
+  "t": "2026-12-28T08:44:42+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1227-21-tragedia-concierto-camerun» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1227-21-tragedia-concierto-camerun"
  }
 ]

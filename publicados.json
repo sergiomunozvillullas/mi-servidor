@@ -6428,7 +6428,8 @@
   "subido": "2026-12-28T00:31:06+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T04:28:17+00:00"
  },
  {
   "ruta": "shorts/1227-17-tragedia-concierto-camerun",
@@ -6439,7 +6440,8 @@
   "subido": "2026-12-28T00:31:06+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T04:28:17+00:00"
  },
  {
   "ruta": "shorts/1227-17-contexto-estampida-camerun",
@@ -6450,7 +6452,8 @@
   "subido": "2026-12-28T00:31:06+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T04:28:17+00:00"
  },
  {
   "ruta": "shorts/1227-17-elecciones-serbia-estudiantes",
@@ -6461,7 +6464,8 @@
   "subido": "2026-12-28T00:31:06+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T04:28:17+00:00"
  },
  {
   "ruta": "shorts/1227-17-diogo-moreira-accidente",
@@ -6472,7 +6476,8 @@
   "subido": "2026-12-28T00:31:06+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-28T04:28:17+00:00"
  },
  {
   "ruta": "largos/1227-21-largo-el-mundo-en-4-horas-27-dic-2026",
@@ -6481,6 +6486,29 @@
   "url": "https://youtu.be/ugsNbB5_kSk",
   "publicar_local": "2026-12-28T01:43:06.752760+01:00",
   "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-28T04:28:17+00:00"
+ },
+ {
+  "ruta": "largos/1227-21-largo-tragedia-estadio-camerun-tiakola",
+  "franja": "fijo",
+  "youtube": "xcEP6ZDLf3I",
+  "url": "https://youtu.be/xcEP6ZDLf3I",
+  "publicar_local": "2026-12-28T05:40:17.451741+01:00",
+  "subido": "2026-12-28T04:28:17+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1227-21-tragedia-concierto-camerun",
+  "franja": "fijo",
+  "youtube": "WO_7jDzDAGc",
+  "url": "https://youtu.be/WO_7jDzDAGc",
+  "publicar_local": "2026-12-28T05:40:17.451741+01:00",
+  "subido": "2026-12-28T04:28:17+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

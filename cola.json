@@ -3304,6 +3304,48 @@
    "fecha": "2026-12-27",
    "hora": "22:48",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1228-01-largo-el-mundo-en-4-horas-28-dic-2026",
+   "fecha": "2026-12-28",
+   "hora": "01:56",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1228-01-largo-trump-cuba-tensiones-2026",
+   "fecha": "2026-12-28",
+   "hora": "02:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-01-trump-amenaza-cuba",
+   "fecha": "2026-12-28",
+   "hora": "01:46",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-01-contexto-crisis-cuba",
+   "fecha": "2026-12-28",
+   "hora": "02:06",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-01-ucrania-misiles-propios",
+   "fecha": "2026-12-28",
+   "hora": "02:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-01-elecciones-serbia-cambio",
+   "fecha": "2026-12-28",
+   "hora": "02:46",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-01-barco-lanzarote-fisura",
+   "fecha": "2026-12-28",
+   "hora": "03:06",
+   "ahora": true
   }
  ]
 }

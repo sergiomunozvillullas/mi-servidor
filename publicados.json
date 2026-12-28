@@ -6418,5 +6418,71 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-27T16:56:34+00:00"
+ },
+ {
+  "ruta": "largos/1227-17-largo-estampida-concierto-camerun",
+  "franja": "fijo",
+  "youtube": "xNEoqwS6fJQ",
+  "url": "https://youtu.be/xNEoqwS6fJQ",
+  "publicar_local": "2026-12-28T01:43:06.752760+01:00",
+  "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1227-17-tragedia-concierto-camerun",
+  "franja": "fijo",
+  "youtube": "KHg983z5UeA",
+  "url": "https://youtu.be/KHg983z5UeA",
+  "publicar_local": "2026-12-28T01:43:06.752760+01:00",
+  "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1227-17-contexto-estampida-camerun",
+  "franja": "fijo",
+  "youtube": "BHrThvLwdN0",
+  "url": "https://youtu.be/BHrThvLwdN0",
+  "publicar_local": "2026-12-28T01:43:06.752760+01:00",
+  "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1227-17-elecciones-serbia-estudiantes",
+  "franja": "fijo",
+  "youtube": "oOUyAp0ru5Y",
+  "url": "https://youtu.be/oOUyAp0ru5Y",
+  "publicar_local": "2026-12-28T01:43:06.752760+01:00",
+  "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1227-17-diogo-moreira-accidente",
+  "franja": "fijo",
+  "youtube": "BTsO_FeRkxU",
+  "url": "https://youtu.be/BTsO_FeRkxU",
+  "publicar_local": "2026-12-28T01:43:06.752760+01:00",
+  "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1227-21-largo-el-mundo-en-4-horas-27-dic-2026",
+  "franja": "fijo",
+  "youtube": "ugsNbB5_kSk",
+  "url": "https://youtu.be/ugsNbB5_kSk",
+  "publicar_local": "2026-12-28T01:43:06.752760+01:00",
+  "subido": "2026-12-28T00:31:06+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

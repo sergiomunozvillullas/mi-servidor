@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-22T04:12+00:00",
-  "titulo": "Israel: tensión al límite 🇮🇱",
-  "slug": "1222-05-israel-protestas-violentas"
- },
- {
-  "t": "2026-12-22T04:13+00:00",
-  "titulo": "Alerta sanitaria en China 🦠",
-  "slug": "1222-05-brote-mers-china"
- },
- {
-  "t": "2026-12-22T04:14+00:00",
-  "titulo": "EE. UU. restringe chips 💻",
-  "slug": "1222-05-eeuu-chips-exportacion"
- },
- {
-  "t": "2026-12-22T04:15+00:00",
-  "titulo": "Polonia frustra sabotaje 🛡️",
-  "slug": "1222-05-polonia-sabotaje-ruso"
- },
- {
-  "t": "2026-12-22T04:26+00:00",
-  "titulo": "Alerta en Israel y aviso del BCE por ciberataques 🔴",
-  "slug": "1222-05-largo-el-mundo-en-4-horas-22-diciembre-2026"
- },
- {
-  "t": "2026-12-22T04:26+00:00",
-  "titulo": "Tensión y protestas violentas en Israel 🇮🇱",
-  "slug": "1222-05-largo-israel-tension-politica-protestas"
- },
- {
-  "t": "2026-12-22T08:15+00:00",
-  "titulo": "Ataque iraní a base de EE. UU. en Kuwait ⚠️",
-  "slug": "1222-09-ataque-iran-base-eeuu-kuwait"
- },
- {
   "t": "2026-12-22T08:16+00:00",
   "titulo": "El trasfondo del ataque en Kuwait 🌍",
   "slug": "1222-09-contexto-ataque-iran-kuwait"
@@ -998,5 +963,40 @@
   "t": "2026-12-27T20:33+00:00",
   "titulo": "Tragedia mortal en Camerún: al menos 21 muertos 🇨🇲",
   "slug": "1227-21-largo-tragedia-estadio-camerun-tiakola"
+ },
+ {
+  "t": "2026-12-28T00:12+00:00",
+  "titulo": "Trump amenaza con intervenir en Cuba 🇨🇺",
+  "slug": "1228-01-trump-amenaza-cuba"
+ },
+ {
+  "t": "2026-12-28T00:13+00:00",
+  "titulo": "Las opciones de EE.UU. en Cuba 🚢",
+  "slug": "1228-01-contexto-crisis-cuba"
+ },
+ {
+  "t": "2026-12-28T00:14+00:00",
+  "titulo": "Ucrania golpea Rusia con misiles propios 🚀",
+  "slug": "1228-01-ucrania-misiles-propios"
+ },
+ {
+  "t": "2026-12-28T00:15+00:00",
+  "titulo": "Giro histórico en Serbia 🇷🇸",
+  "slug": "1228-01-elecciones-serbia-cambio"
+ },
+ {
+  "t": "2026-12-28T00:16+00:00",
+  "titulo": "Emergencia ambiental en Lanzarote 🚢",
+  "slug": "1228-01-barco-lanzarote-fisura"
+ },
+ {
+  "t": "2026-12-28T00:31+00:00",
+  "titulo": "Trump amenaza a Cuba y crisis nuclear | El Mundo en 4 Horas",
+  "slug": "1228-01-largo-el-mundo-en-4-horas-28-dic-2026"
+ },
+ {
+  "t": "2026-12-28T00:31+00:00",
+  "titulo": "EE. UU. amenaza a Cuba: ¿ataque inminente? 🇨🇺",
+  "slug": "1228-01-largo-trump-cuba-tensiones-2026"
  }
 ]

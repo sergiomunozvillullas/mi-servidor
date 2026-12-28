@@ -1,41 +1,5 @@
 [
  {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-ciberataques-inteligencia-artificial-banca-mundial» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-17-ciberataques-inteligencia-artificial-banca-mundial"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-17-acuerdo-pp-vox-presidencias-congreso-senado-espana"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-21-largo-groenlandia-plan-eeuu-noticias-mundo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-eeuu-noticias-mundo"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-21-largo-groenlandia-plan-contingencia-eeuu-crisis-glob» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1221-21-largo-groenlandia-plan-contingencia-eeuu-crisis-glob"
- },
- {
-  "t": "2026-12-22T04:26:09+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1221-21-plan-contingencia-groenlandia-eeuu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1221-21-plan-contingencia-groenlandia-eeuu"
- },
- {
-  "t": "2026-12-22T08:35:22+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Ataque iraní a base de EE. UU. en Kuwait, El trasfondo del ataque en Kuwait 🌍, EE. UU. endurece el veto a China 💻, El Gobierno prorroga el escudo social 🇪🇸)"
- },
- {
   "t": "2026-12-22T08:35:27+00:00",
   "tipo": "programado",
   "texto": "«Crisis en la ONU y pactos políticos en España 🌍» subido y programado para el 22/12/2026 a las 09:47",
@@ -3397,5 +3361,101 @@
   "texto": "«Tragedia en Sierra Nevada: muere un montañero y salvan a su hijo 🏔️» está despegando: +39 vistas en la última hora (×4 su media)",
   "ruta": "shorts/1227-13-tragedia-sierra-nevada-pico-veleta",
   "url": "https://youtu.be/tLD-IZB16ok"
+ },
+ {
+  "t": "2026-12-28T00:31:06+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Trump amenaza con intervenir en Cuba 🇨🇺, Las opciones de EE.UU. en Cuba 🚢, Ucrania golpea Rusia con misiles propios, Giro histórico en Serbia 🇷🇸, Emergencia ambiental en Lanzarote 🚢)"
+ },
+ {
+  "t": "2026-12-28T00:31:09+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Camerún: mueren varias personas en un concierto 🚨» subido y programado para el 28/12/2026 a las 01:43",
+  "ruta": "largos/1227-17-largo-estampida-concierto-camerun",
+  "cuando": "2026-12-28T01:43:06.752760+01:00",
+  "url": "https://youtu.be/xNEoqwS6fJQ"
+ },
+ {
+  "t": "2026-12-28T00:31:12+00:00",
+  "tipo": "programado",
+  "texto": "«Tragedia en Camerún: al menos nueve muertos en una estampida 🚨 #Shorts» subido y programado para el 28/12/2026 a las 01:43",
+  "ruta": "shorts/1227-17-tragedia-concierto-camerun",
+  "cuando": "2026-12-28T01:43:06.752760+01:00",
+  "url": "https://youtu.be/KHg983z5UeA"
+ },
+ {
+  "t": "2026-12-28T00:31:14+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro de las aglomeraciones masivas #Shorts» subido y programado para el 28/12/2026 a las 01:43",
+  "ruta": "shorts/1227-17-contexto-estampida-camerun",
+  "cuando": "2026-12-28T01:43:06.752760+01:00",
+  "url": "https://youtu.be/BHrThvLwdN0"
+ },
+ {
+  "t": "2026-12-28T00:31:16+00:00",
+  "tipo": "programado",
+  "texto": "«Serbia vota: los estudiantes buscan el poder 🗳️ #Shorts» subido y programado para el 28/12/2026 a las 01:43",
+  "ruta": "shorts/1227-17-elecciones-serbia-estudiantes",
+  "cuando": "2026-12-28T01:43:06.752760+01:00",
+  "url": "https://youtu.be/oOUyAp0ru5Y"
+ },
+ {
+  "t": "2026-12-28T00:31:18+00:00",
+  "tipo": "programado",
+  "texto": "«El piloto Diogo Moreira, denunciado por conducir ebrio 🏍️ #Shorts» subido y programado para el 28/12/2026 a las 01:43",
+  "ruta": "shorts/1227-17-diogo-moreira-accidente",
+  "cuando": "2026-12-28T01:43:06.752760+01:00",
+  "url": "https://youtu.be/BTsO_FeRkxU"
+ },
+ {
+  "t": "2026-12-28T00:31:21+00:00",
+  "tipo": "programado",
+  "texto": "«Israel mata al jefe de Hezbolá y tensión con Cuba 🌍» subido y programado para el 28/12/2026 a las 01:43",
+  "ruta": "largos/1227-21-largo-el-mundo-en-4-horas-27-dic-2026",
+  "cuando": "2026-12-28T01:43:06.752760+01:00",
+  "url": "https://youtu.be/ugsNbB5_kSk"
+ },
+ {
+  "t": "2026-12-28T00:31:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1227-17-largo-estampida-concierto-camerun"
+ },
+ {
+  "t": "2026-12-28T00:31:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-17-tragedia-concierto-camerun"
+ },
+ {
+  "t": "2026-12-28T00:31:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-17-contexto-estampida-camerun"
+ },
+ {
+  "t": "2026-12-28T00:31:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-17-elecciones-serbia-estudiantes"
+ },
+ {
+  "t": "2026-12-28T00:31:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1227-17-diogo-moreira-accidente"
+ },
+ {
+  "t": "2026-12-28T00:31:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1227-21-largo-el-mundo-en-4-horas-27-dic-2026"
+ },
+ {
+  "t": "2026-12-28T00:31:42+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

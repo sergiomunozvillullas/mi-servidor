@@ -1055,5 +1055,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de por qué, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-28",
+  "hora": "01:31",
+  "auto": true,
+  "resumen": "Lo que mejor va: «ERC, Bildu y BNG se unen en el Senado y superan » (31 vistas/h).",
+  "funciona": [
+   "«ERC, Bildu y BNG se unen en el Senado y superan »: 31 vistas/h",
+   "«Tu bolsillo en 2027 💶»: 23 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Y si gritaras «¡MAMÁ, NO HAY PAPEL!»… con visitas en casa? » (6.7 M)",
+   "«¿Y si en Nochebuena tu madre dijera que TODO «es para la cen» (4.3 M)"
+  ],
+  "mejorar": [
+   "«Tragedia en Camerún y tensión en Ucrania 🌍» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-22T20:44:30+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-13-catherine-pollard-onu"
- },
- {
   "t": "2026-12-22T20:44:31+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3359,5 +3353,11 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (EE. UU. ataca Cuba: ¿qué está pasando? 🇨, El historial de tensión EE. UU.-Cuba 🚢, Caos en Bangladés por el regreso de Hasi, Tiroteo en un templo de California 🇺🇸)"
+ },
+ {
+  "t": "2026-12-28T16:38:17+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Cuba bajo ataque: espacio aéreo cerrado , El impacto económico del ataque a Cuba 📉, Serbia: fin de la era Vucic 🇷🇸, Rusia ataca Ucrania tras la tregua 🚀)"
  }
 ]

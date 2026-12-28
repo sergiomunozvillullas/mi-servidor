@@ -3288,48 +3288,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1228-09-largo-mundo-en-4-horas-28-dic-2026",
-   "fecha": "2026-12-28",
-   "hora": "10:09",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1228-09-largo-eeuu-ataca-cuba",
-   "fecha": "2026-12-28",
-   "hora": "10:29",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-09-ataque-eeuu-cuba",
-   "fecha": "2026-12-28",
-   "hora": "09:59",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-09-contexto-ataque-cuba",
-   "fecha": "2026-12-28",
-   "hora": "10:19",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-09-vuelco-electoral-serbia",
-   "fecha": "2026-12-28",
-   "hora": "10:39",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-09-ejecuciones-japon",
-   "fecha": "2026-12-28",
-   "hora": "10:59",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1228-09-tiroteo-templo-sikh",
-   "fecha": "2026-12-28",
-   "hora": "11:19",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026",
    "fecha": "2026-12-28",
    "hora": "14:02",
@@ -3399,6 +3357,48 @@
    "ruta": "shorts/1228-17-ataques-rusia-ucrania",
    "fecha": "2026-12-28",
    "hora": "18:53",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-canje-prisioneros-investidura",
+   "fecha": "2026-12-28",
+   "hora": "22:04",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-claves",
+   "fecha": "2026-12-28",
+   "hora": "22:24",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-21-ataque-eeuu-cuba-claves",
+   "fecha": "2026-12-28",
+   "hora": "21:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-21-contexto-crisis-cuba",
+   "fecha": "2026-12-28",
+   "hora": "22:14",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-21-intercambio-prisioneros-ucrania",
+   "fecha": "2026-12-28",
+   "hora": "22:34",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-21-derrumbe-edificio-alemania",
+   "fecha": "2026-12-28",
+   "hora": "22:54",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1228-21-ciberataque-nature-harvard",
+   "fecha": "2026-12-28",
+   "hora": "23:14",
    "ahora": true
   }
  ]

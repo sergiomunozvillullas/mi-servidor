@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-23T00:15+00:00",
-  "titulo": "Hito histórico: SpaceX recupera todo su megacohete 🚀",
-  "slug": "1223-01-spacex-recupera-ambas-partes-starship"
- },
- {
-  "t": "2026-12-23T00:17+00:00",
-  "titulo": "Trump se reúne con el nuevo primer ministro de Israel 🇮🇱",
-  "slug": "1223-01-trump-recibe-a-eisenkot-en-florida"
- },
- {
-  "t": "2026-12-23T00:19+00:00",
-  "titulo": "Alerta en Serbia por explosión mortal en fábrica militar 💥",
-  "slug": "1223-01-mortal-explosion-fabrica-armas-serbia"
- },
- {
-  "t": "2026-12-23T00:21+00:00",
-  "titulo": "Álvarez de Toledo presidirá el Congreso de los Diputados 🇪🇸",
-  "slug": "1223-01-cayetana-alvarez-de-toledo-congreso"
- },
- {
-  "t": "2026-12-23T00:29+00:00",
-  "titulo": "Irán promete venganza, misil ucraniano y resaca de Lotería 🌍",
-  "slug": "1223-01-largo-resumen-noticias-23-diciembre-2026"
- },
- {
-  "t": "2026-12-23T04:14+00:00",
-  "titulo": "Adiós a una leyenda: muere Clint Eastwood a los 96 años 🎬",
-  "slug": "1223-05-muere-clint-eastwood-leyenda-cine"
- },
- {
-  "t": "2026-12-23T04:15+00:00",
-  "titulo": "El legado imborrable de Clint Eastwood 🎥",
-  "slug": "1223-05-legado-clint-eastwood-cine"
- },
- {
   "t": "2026-12-23T04:16+00:00",
   "titulo": "Tragedia en Perú: aludes dejan casi 50 muertos 🇵🇪",
   "slug": "1223-05-tragedia-aludes-peru"
@@ -998,5 +963,40 @@
   "t": "2026-12-28T16:38+00:00",
   "titulo": "Crisis en Cuba: Ataque de EE.UU. y cierre del espacio aéreo ✈️",
   "slug": "1228-17-largo-ataque-eeuu-cuba-cierre-aereo"
+ },
+ {
+  "t": "2026-12-28T20:17+00:00",
+  "titulo": "EE. UU. ataca Cuba: la situación actual 🇨🇺",
+  "slug": "1228-21-ataque-eeuu-cuba-claves"
+ },
+ {
+  "t": "2026-12-28T20:19+00:00",
+  "titulo": "El impacto del ataque a Cuba 📉",
+  "slug": "1228-21-contexto-crisis-cuba"
+ },
+ {
+  "t": "2026-12-28T20:20+00:00",
+  "titulo": "Nuevo canje de prisioneros: Ucrania y Rusia 🤝",
+  "slug": "1228-21-intercambio-prisioneros-ucrania"
+ },
+ {
+  "t": "2026-12-28T20:22+00:00",
+  "titulo": "Tragedia en Alemania: derrumbe en Leverkusen 🇩🇪",
+  "slug": "1228-21-derrumbe-edificio-alemania"
+ },
+ {
+  "t": "2026-12-28T20:23+00:00",
+  "titulo": "Ciberataque tumba revistas científicas 💻",
+  "slug": "1228-21-ciberataque-nature-harvard"
+ },
+ {
+  "t": "2026-12-28T20:39+00:00",
+  "titulo": "Ataque militar a Cuba y canje de prisioneros en Ucrania ⚠️",
+  "slug": "1228-21-largo-ataque-eeuu-cuba-canje-prisioneros-investidura"
+ },
+ {
+  "t": "2026-12-28T20:39+00:00",
+  "titulo": "Ataque de EE.UU. a Cuba: claves y reacciones internacionales 🇨🇺",
+  "slug": "1228-21-largo-ataque-eeuu-cuba-claves"
  }
 ]

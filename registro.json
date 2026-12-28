@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-22T20:44:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-13-averia-estacion-espacial"
- },
- {
   "t": "2026-12-22T20:44:32+00:00",
   "tipo": "alerta",
   "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +88 vistas en la última hora (×4 su media)",
@@ -3359,5 +3353,209 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (Cuba bajo ataque: espacio aéreo cerrado , El impacto económico del ataque a Cuba 📉, Serbia: fin de la era Vucic 🇷🇸, Rusia ataca Ucrania tras la tregua 🚀)"
+ },
+ {
+  "t": "2026-12-28T20:39:48+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE. UU. ataca Cuba: la situación actual , El impacto del ataque a Cuba 📉, Nuevo canje de prisioneros: Ucrania y Ru, Tragedia en Alemania: derrumbe en Leverk, Ciberataque tumba revistas científicas 💻)"
+ },
+ {
+  "t": "2026-12-28T20:39:57+00:00",
+  "tipo": "programado",
+  "texto": "«EE.UU. ataca Cuba y desata una crisis global 🇨🇺» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/kx-42Zt6z3E"
+ },
+ {
+  "t": "2026-12-28T20:39:59+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque de EE.UU. a Cuba: reacciones globales 🇨🇺» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-reacciones",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/lWQfRm6pkf0"
+ },
+ {
+  "t": "2026-12-28T20:40:02+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. ataca Cuba: ¿qué está pasando? 🇨🇺 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-13-ataque-eeuu-cuba",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/YsIDeprby8A"
+ },
+ {
+  "t": "2026-12-28T20:40:05+00:00",
+  "tipo": "programado",
+  "texto": "«El historial de tensión EE. UU.-Cuba 🚢 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-13-contexto-conflicto-cuba",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/Hqw9mklWqsM"
+ },
+ {
+  "t": "2026-12-28T20:40:07+00:00",
+  "tipo": "programado",
+  "texto": "«Caos en Bangladés por el regreso de Hasina 🇧🇩 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-13-crisis-bangladesh",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/OyoAlVvN_lU"
+ },
+ {
+  "t": "2026-12-28T20:40:10+00:00",
+  "tipo": "programado",
+  "texto": "«Tiroteo en un templo de California 🇺🇸 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-13-tiroteo-california",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/3_YbPTB_sK4"
+ },
+ {
+  "t": "2026-12-28T20:40:16+00:00",
+  "tipo": "programado",
+  "texto": "«Ataque de EE.UU. a Cuba y tensión internacional 🌍» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "largos/1228-17-largo-el-mundo-en-4-horas-28-diciembre-2026",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/f11b3UUEhLQ"
+ },
+ {
+  "t": "2026-12-28T20:40:21+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis en Cuba: Ataque de EE.UU. y cierre del espacio aéreo ✈️» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "largos/1228-17-largo-ataque-eeuu-cuba-cierre-aereo",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/E-9EyVtx5zg"
+ },
+ {
+  "t": "2026-12-28T20:40:23+00:00",
+  "tipo": "programado",
+  "texto": "«Cuba bajo ataque: espacio aéreo cerrado 🇨🇺 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-17-cuba-bajo-ataque-aereo",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/2g8eXHUophY"
+ },
+ {
+  "t": "2026-12-28T20:40:26+00:00",
+  "tipo": "programado",
+  "texto": "«El impacto económico del ataque a Cuba 📉 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-17-impacto-economico-cuba",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/hchx-nXINgQ"
+ },
+ {
+  "t": "2026-12-28T20:40:29+00:00",
+  "tipo": "programado",
+  "texto": "«Serbia: fin de la era Vucic 🇷🇸 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-17-cambio-historico-serbia",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/TxRvMcgzKPM"
+ },
+ {
+  "t": "2026-12-28T20:40:32+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia ataca Ucrania tras la tregua 🚀 #Shorts» subido y programado para el 28/12/2026 a las 21:51",
+  "ruta": "shorts/1228-17-ataques-rusia-ucrania",
+  "cuando": "2026-12-28T21:51:48.613838+01:00",
+  "url": "https://youtu.be/UrjOFFysi0k"
+ },
+ {
+  "t": "2026-12-28T20:40:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026"
+ },
+ {
+  "t": "2026-12-28T20:40:41+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-reacciones"
+ },
+ {
+  "t": "2026-12-28T20:40:43+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-13-ataque-eeuu-cuba"
+ },
+ {
+  "t": "2026-12-28T20:40:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-13-contexto-conflicto-cuba"
+ },
+ {
+  "t": "2026-12-28T20:40:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-13-crisis-bangladesh"
+ },
+ {
+  "t": "2026-12-28T20:40:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-13-tiroteo-california"
+ },
+ {
+  "t": "2026-12-28T20:40:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1228-17-largo-el-mundo-en-4-horas-28-diciembre-2026"
+ },
+ {
+  "t": "2026-12-28T20:40:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1228-17-largo-ataque-eeuu-cuba-cierre-aereo"
+ },
+ {
+  "t": "2026-12-28T20:40:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-17-cuba-bajo-ataque-aereo"
+ },
+ {
+  "t": "2026-12-28T20:40:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-17-impacto-economico-cuba"
+ },
+ {
+  "t": "2026-12-28T20:40:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-17-cambio-historico-serbia"
+ },
+ {
+  "t": "2026-12-28T20:40:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-17-ataques-rusia-ucrania"
+ },
+ {
+  "t": "2026-12-28T20:40:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-y-actualidad-28-dic-2026"
+ },
+ {
+  "t": "2026-12-28T20:40:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-13-largo-ataque-eeuu-cuba-reacciones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1228-13-largo-ataque-eeuu-cuba-reacciones"
+ },
+ {
+  "t": "2026-12-28T20:40:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-13-ataque-eeuu-cuba» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-13-ataque-eeuu-cuba"
+ },
+ {
+  "t": "2026-12-28T20:40:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-13-contexto-conflicto-cuba» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-13-contexto-conflicto-cuba"
+ },
+ {
+  "t": "2026-12-28T20:40:53+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-13-crisis-bangladesh» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-13-crisis-bangladesh"
  }
 ]

@@ -347,5 +347,30 @@
    "MÍO: historias en estilo juguete (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "01:23",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿Qué harías? ¿Devolverías la ropa usada? · Parte» (200 vistas/h).",
+  "funciona": [
+   "«¿Qué harías? ¿Devolverías la ropa usada? · Parte»: 200 vistas/h",
+   "«¿Qué harías? ¿Vas a la boda sin tu pareja? · Par»: 27 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (5.1 M)",
+   "«¿Qué pasa si te arrancas una costra? Lo que hay debajo» (4.7 M)"
+  ],
+  "mejorar": [
+   "«¿Qué harías? Encuentras una cartera con 200 € · » va flojo (0.0 vistas/h): gancho más directo"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: historias en estilo juguete (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

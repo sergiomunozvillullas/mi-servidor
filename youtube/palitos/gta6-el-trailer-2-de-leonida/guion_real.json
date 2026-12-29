@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "GTA 6 TRÁILER 2",
+ "escenas": [
+  {
+   "texto": "El tráiler dos de GTA seis llegó el *seis de mayo* de dos mil veinticinco.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Enseñó mucho más de *Vice City*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44544/44544-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y de sus protagonistas, *Lucía y Jason*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una pareja, un golpe… y *todo se tuerce*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4",
+    "desde": 1,
+    "velocidad": 1.0,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Todo ocurre en *Leonida*, un estado inspirado en Florida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El juego ya salió, el *diecinueve* de noviembre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6222/6222-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tráiler uno o *tráiler dos*? Te leo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44555/44555-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "neon"
+}

@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "3 FAREROS DESAPARECIDOS",
+ "escenas": [
+  {
+   "texto": "Diciembre de mil novecientos: un faro en una isla de Escocia *queda vacío*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4202/4202-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Eran *tres* fareros: Marshall, Ducat y McArthur.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuando llegó el barco de relevo, *nadie* salió a recibirlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4202/4202-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La puerta estaba cerrada, los relojes parados y *faltaban* dos abrigos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se habló de fantasmas, de piratas y de *monstruos marinos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9704/9704-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La explicación más aceptada: una *ola gigante* los arrastró.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y tú, ¿te quedarías *en un faro* así?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25469/25469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

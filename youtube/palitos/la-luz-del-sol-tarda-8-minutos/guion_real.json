@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "EL SOL DEL PASADO",
+ "escenas": [
+  {
+   "texto": "El Sol que ves *ya no es* el de ahora.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32910/32910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Está a *ciento cincuenta millones* de kilómetros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14540/14540-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y su luz tarda *ocho minutos* y veinte segundos en llegar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10417/10417-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si el Sol *se apagara* ahora…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14185/14185-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "…lo seguirías viendo *ocho minutos* más.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32910/32910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y la gravedad también tardaría *lo mismo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10417/10417-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Mira al cielo: *todo* es pasado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

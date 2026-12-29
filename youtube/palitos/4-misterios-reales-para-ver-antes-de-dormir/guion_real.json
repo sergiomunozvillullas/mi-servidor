@@ -1,0 +1,156 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "4 MISTERIOS REALES",
+ "escenas": [
+  {
+   "texto": "Cuatro misterios *reales*, para antes de dormir. Empezamos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47299/47299-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Uno. Cinco de diciembre de mil novecientos cuarenta y cinco: cinco bombarderos de la Marina de Estados Unidos despegan en *entrenamiento*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4202/4202-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Son catorce aviadores. Pierden el rumbo, la radio *se llena de dudas*, y nunca *regresan*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un hidroavión sale a buscarlos con trece hombres. *Tampoco vuelve*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La causa más probable: *desorientación*, mal tiempo y falta de combustible.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9704/9704-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Dos. Diciembre de mil ochocientos setenta y dos: un barco, el *Mary Celeste*, aparece a la deriva en el Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4202/4202-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No hay *nadie* a bordo: diez personas, incluida una niña de dos años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50936/50936-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El cargamento seguía allí, y el bote salvavidas *no estaba*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nunca se supo qué pasó *de verdad*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50957/50957-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tres. Mil quinientos ochenta y siete: ciento quince colonos fundan una colonia en *Roanoke*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5039/5039-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tres años después, el gobernador vuelve y *no queda nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50861/50861-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Solo una palabra tallada en un poste: *CROATOAN*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22729/22729-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuatro. Treinta de junio de mil novecientos ocho: algo explota sobre *Siberia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46898/46898-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Derriba unos ochenta millones de árboles en *dos mil kilómetros cuadrados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5040/5040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No hay cráter. Se cree que fue un *asteroide* o cometa que estalló en el aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuatro casos, ninguna respuesta *definitiva*. ¿Cuál te inquieta más? Te leo en *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47299/47299-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

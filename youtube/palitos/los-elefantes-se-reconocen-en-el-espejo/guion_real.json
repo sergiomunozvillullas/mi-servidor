@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "ELLA SE RECONOCE",
+ "escenas": [
+  {
+   "texto": "¿Sabías que los elefantes *se reconocen* en un espejo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11018/11018-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pocos animales lo logran: *simios*, delfines, urracas…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11059/11059-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En dos mil seis, una elefanta llamada *Happy* lo consiguió.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11067/11067-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Le pintaron una *marca* en la frente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3667/3667-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y ella se la *tocó* con la trompa, mirándose.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11255/11255-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Eso indica *autoconciencia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3681/3681-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Quién te iba a decir que *ellos* también?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10999/10999-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

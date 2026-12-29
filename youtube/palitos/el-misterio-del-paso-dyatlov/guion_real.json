@@ -1,0 +1,81 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "DYATLOV: 9 MUERTOS",
+ "escenas": [
+  {
+   "texto": "Febrero de mil novecientos cincuenta y nueve, Urales rusos: *nueve jóvenes* no volvieron.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Eran excursionistas experimentados, y acamparon en *plena nevada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Semanas después, encontraron su tienda *cortada desde dentro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50957/50957-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los cuerpos estaban lejos, con *poca ropa* y sin zapatos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Durante décadas se habló de *todo*: de armas, de yetis y de pruebas secretas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50861/50861-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En dos mil diecinueve Rusia *reabrió* la investigación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28343/28343-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y un estudio de dos mil veintiuno apunta a un *alud de nieve*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tú qué crees que pasó *esa noche*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47299/47299-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

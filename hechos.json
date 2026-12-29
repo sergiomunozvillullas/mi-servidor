@@ -1300,5 +1300,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-1951-turkish-airlines",
   "titulo": "El error que cambió la aviación: Vuelo 1951 ✈️"
+ },
+ {
+  "t": "2026-12-29T07:24+00:00",
+  "tema": "Solar Impulse",
+  "formato": "vertical",
+  "slug": "cn-solar-impulse-vuelta-al-mundo",
+  "titulo": "✈️ El avión que dio la vuelta al mundo sin una sola gota de combustible"
+ },
+ {
+  "t": "2026-12-29T07:27+00:00",
+  "tema": "Voyager (avión)",
+  "formato": "vertical",
+  "slug": "cn-disco-oro-voyager",
+  "titulo": "El mensaje de la humanidad en el espacio 📀"
+ },
+ {
+  "t": "2026-12-29T07:30+00:00",
+  "tema": "Aeropuerto de Heathrow",
+  "formato": "vertical",
+  "slug": "cn-aeropuerto-londres-heathrow",
+  "titulo": "✈️ El gigante de Londres que batió récords"
+ },
+ {
+  "t": "2026-12-29T07:40+00:00",
+  "tema": "Vuelo 101 de Air India",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-101-air-india",
+  "titulo": "La tragedia del Mont Blanc: Vuelo 101 de Air India ✈️"
  }
 ]

@@ -1892,7 +1892,8 @@
   "subido": "2026-12-28T14:48:54+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T07:40:39+00:00"
  },
  {
   "ruta": "shorts/cn-el-milagro-del-vuelo-taca-110",
@@ -1903,7 +1904,8 @@
   "subido": "2026-12-28T14:48:54+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T07:40:39+00:00"
  },
  {
   "ruta": "shorts/cn-fly-by-wire-caja-negra",
@@ -1914,7 +1916,8 @@
   "subido": "2026-12-28T14:48:54+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T07:40:39+00:00"
  },
  {
   "ruta": "shorts/cn-aeropuerto-kai-tak",
@@ -1925,7 +1928,8 @@
   "subido": "2026-12-28T14:48:54+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T07:40:39+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-1951-turkish-airlines",
@@ -1934,6 +1938,51 @@
   "url": "https://youtu.be/Dzm7Qz-ebVg",
   "publicar_local": "2026-12-28T20:30:00+01:00",
   "subido": "2026-12-28T14:48:54+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-29T07:40:39+00:00"
+ },
+ {
+  "ruta": "shorts/cn-solar-impulse-vuelta-al-mundo",
+  "franja": "fijo",
+  "youtube": "D9VdnBSIDOE",
+  "url": "https://youtu.be/D9VdnBSIDOE",
+  "publicar_local": "2026-12-29T12:30:00+01:00",
+  "subido": "2026-12-29T07:40:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-disco-oro-voyager",
+  "franja": "fijo",
+  "youtube": "KyWlLDo1Hr0",
+  "url": "https://youtu.be/KyWlLDo1Hr0",
+  "publicar_local": "2026-12-29T15:00:00+01:00",
+  "subido": "2026-12-29T07:40:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-aeropuerto-londres-heathrow",
+  "franja": "fijo",
+  "youtube": "VJh8fvJlK0M",
+  "url": "https://youtu.be/VJh8fvJlK0M",
+  "publicar_local": "2026-12-29T17:30:00+01:00",
+  "subido": "2026-12-29T07:40:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-101-air-india",
+  "franja": "fijo",
+  "youtube": "5DEN1BvKwsc",
+  "url": "https://youtu.be/5DEN1BvKwsc",
+  "publicar_local": "2026-12-29T14:00:00+01:00",
+  "subido": "2026-12-29T07:40:39+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

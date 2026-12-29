@@ -620,5 +620,31 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "08:40",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¡Se apagaron los motores a 16.500 pies! ✈️» (38 vistas/h).",
+  "funciona": [
+   "«¡Se apagaron los motores a 16.500 pies! ✈️»: 38 vistas/h",
+   "«✈️ ¿Cómo vuelan los aviones inestables?»: 20 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (5.7 M)",
+   "«¿Qué pasa si te arrancas una costra? Lo que hay debajo» (5.0 M)"
+  ],
+  "mejorar": [
+   "«El error que cambió la aviación: Vuelo 1951 ✈️» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El gigante bimotor que revolucionó la aviación ✈» (37.8 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

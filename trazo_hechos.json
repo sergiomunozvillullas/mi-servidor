@@ -99,5 +99,23 @@
   "titulo": "¿Compartir cuenta de streaming con tu hermana?",
   "base": "la-cuenta-compartida-1228",
   "franja": "que_harias"
+ },
+ {
+  "t": "2026-12-29T05:38+00:00",
+  "titulo": "Las entradas dobles del festival",
+  "base": "la-entrada-doble-1229",
+  "franja": "que_harias_2"
+ },
+ {
+  "t": "2026-12-29T05:51+00:00",
+  "titulo": "¿Devuelves el perro o lo adoptas?",
+  "base": "la-mascota-perdida-1229",
+  "franja": "que_harias_3"
+ },
+ {
+  "t": "2026-12-29T06:06+00:00",
+  "titulo": "El vecino hace obras en fin de semana",
+  "base": "vecino-ruidoso-reforma-1229",
+  "franja": "que_harias_4"
  }
 ]

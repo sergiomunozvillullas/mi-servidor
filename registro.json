@@ -1739,5 +1739,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-coche-nuevo-hermano-1226-parte-2» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-2"
+ },
+ {
+  "t": "2026-12-29T06:06:23+00:00",
+  "tipo": "alerta",
+  "texto": "«¿Qué harías? ¿Vas a la boda sin tu pareja? · Parte 3/3 🤔» está despegando: +118 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/que-harias-boda-sin-pareja-1222-parte-3",
+  "url": "https://youtu.be/ZOgh1_kuE9I"
  }
 ]

@@ -6740,7 +6740,8 @@
   "subido": "2026-12-29T04:37:08+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T08:37:25+00:00"
  },
  {
   "ruta": "largos/1229-01-largo-resumen-noticias-29-diciembre-2026",
@@ -6751,6 +6752,7 @@
   "subido": "2026-12-29T04:37:08+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T08:37:25+00:00"
  }
 ]

@@ -1328,5 +1328,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-101-air-india",
   "titulo": "La tragedia del Mont Blanc: Vuelo 101 de Air India ✈️"
+ },
+ {
+  "t": "2026-12-29T14:29+00:00",
+  "tema": "Vuelo 5735 de China Eastern Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-5735-china-eastern",
+  "titulo": "El misterioso y trágico descenso del vuelo 5735 ✈️"
+ },
+ {
+  "t": "2026-12-29T14:37+00:00",
+  "tema": "Eurofighter Typhoon",
+  "formato": "vertical",
+  "slug": "cn-eurofighter-typhoon-historia",
+  "titulo": "El caza europeo que nació dividido ✈️"
+ },
+ {
+  "t": "2026-12-29T14:42+00:00",
+  "tema": "Desastre aéreo de Le Bourget de 1973",
+  "formato": "vertical",
+  "slug": "cn-accidente-tu-144-paris-1973",
+  "titulo": "La tragedia del Tu-144 en París ✈️"
+ },
+ {
+  "t": "2026-12-29T14:56+00:00",
+  "tema": "Vuelo 182 de Air India",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-182-air-india",
+  "titulo": "El atentado olvidado del vuelo 182 de Air India ✈️"
  }
 ]

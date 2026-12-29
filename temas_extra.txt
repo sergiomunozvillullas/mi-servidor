@@ -22,3 +22,30 @@ avion|Igor Sikorsky
 avion|Dassault Rafale
 avion|Aeropuerto de Kansai
 avion|Fokker 100
+accidente|Vuelo 5735 de China Eastern Airlines
+accidente|Desastre aéreo de Le Bourget de 1973
+accidente|Accidente del Learjet 35 en Dakota del South de 1999
+accidente|Vuelo 77 de American Airlines
+accidente|Vuelo 93 de United Airlines
+accidente|Vuelo 11 de American Airlines
+accidente|Vuelo 175 de United Airlines
+accidente|Vuelo 296 de Air France
+accidente|Vuelo 1285 de Arrow Air
+accidente|Vuelo 214 de Pan Am
+accidente|Vuelo 548 de BEA
+accidente|Vuelo 822 de Varig
+accidente|Vuelo 394 de Partnair
+avion|Boeing B-29 Superfortress
+avion|Lockheed P-38 Lightning
+avion|Fokker Dr.I
+avion|Sopwith Camel
+avion|Messerschmitt Bf 109
+avion|Mitsubishi A6M Zero
+avion|Aeropuerto de Adolfo Suárez Madrid-Barajas
+avion|Aeropuerto de Londres-Heathrow
+avion|Aeropuerto de Gran Canaria
+avion|Louis Blériot
+avion|Yuri Gagarin
+avion|Hidroavión
+avion|Portaaviones
+avion|Lista de aviones más grandes

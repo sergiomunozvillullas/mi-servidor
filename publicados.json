@@ -1952,7 +1952,8 @@
   "subido": "2026-12-29T07:40:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T14:56:19+00:00"
  },
  {
   "ruta": "shorts/cn-disco-oro-voyager",
@@ -1963,7 +1964,8 @@
   "subido": "2026-12-29T07:40:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T14:56:19+00:00"
  },
  {
   "ruta": "shorts/cn-aeropuerto-londres-heathrow",
@@ -1974,7 +1976,8 @@
   "subido": "2026-12-29T07:40:39+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T14:56:19+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-101-air-india",
@@ -1983,6 +1986,51 @@
   "url": "https://youtu.be/5DEN1BvKwsc",
   "publicar_local": "2026-12-29T14:00:00+01:00",
   "subido": "2026-12-29T07:40:39+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-29T14:56:19+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-5735-china-eastern",
+  "franja": "fijo",
+  "youtube": "e1zcXbA1P7g",
+  "url": "https://youtu.be/e1zcXbA1P7g",
+  "publicar_local": "2026-12-29T19:30:00+01:00",
+  "subido": "2026-12-29T14:56:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-eurofighter-typhoon-historia",
+  "franja": "fijo",
+  "youtube": "OEEX747hLs4",
+  "url": "https://youtu.be/OEEX747hLs4",
+  "publicar_local": "2026-12-29T21:00:00+01:00",
+  "subido": "2026-12-29T14:56:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-accidente-tu-144-paris-1973",
+  "franja": "fijo",
+  "youtube": "To3nwgEwqLM",
+  "url": "https://youtu.be/To3nwgEwqLM",
+  "publicar_local": "2026-12-29T22:30:00+01:00",
+  "subido": "2026-12-29T14:56:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-182-air-india",
+  "franja": "fijo",
+  "youtube": "mEx0vL7IuLY",
+  "url": "https://youtu.be/mEx0vL7IuLY",
+  "publicar_local": "2026-12-29T20:30:00+01:00",
+  "subido": "2026-12-29T14:56:19+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

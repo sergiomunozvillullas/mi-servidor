@@ -952,6 +952,26 @@
    "ruta": "largos/cn-vuelo-101-air-india",
    "fecha": "2026-12-29",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-5735-china-eastern",
+   "fecha": "2026-12-29",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-eurofighter-typhoon-historia",
+   "fecha": "2026-12-29",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-accidente-tu-144-paris-1973",
+   "fecha": "2026-12-29",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-182-air-india",
+   "fecha": "2026-12-29",
+   "hora": "20:30"
   }
  ]
 }

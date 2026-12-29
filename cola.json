@@ -3408,72 +3408,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1229-01-largo-putin-admite-misil-ruso-finlandia-fallo-tecnic",
-   "fecha": "2026-12-29",
-   "hora": "02:23",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-01-misil-ruso-finlandia",
-   "fecha": "2026-12-29",
-   "hora": "01:53",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-01-contexto-misil-finlandia",
-   "fecha": "2026-12-29",
-   "hora": "02:13",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-01-crisis-ambiental-chile",
-   "fecha": "2026-12-29",
-   "hora": "02:33",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-01-cicl-n-bomba-eeuu",
-   "fecha": "2026-12-29",
-   "hora": "02:53",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-01-canje-prisioneros-brasil",
-   "fecha": "2026-12-29",
-   "hora": "03:13",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1229-05-largo-mundo-en-4-horas-29-dic-2026",
-   "fecha": "2026-12-29",
-   "hora": "06:02",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-05-eeuu-destruye-dron-irani-ormuz-ataques-kuwait",
-   "fecha": "2026-12-29",
-   "hora": "05:52",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-05-espana-nueva-ley-atencion-cliente-tres-minutos",
-   "fecha": "2026-12-29",
-   "hora": "06:12",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-05-agentes-inteligencia-artificial-hackean-servidores",
-   "fecha": "2026-12-29",
-   "hora": "06:32",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1229-05-bombardeos-saudies-en-yemen-dejan-fallecidos",
-   "fecha": "2026-12-29",
-   "hora": "06:52",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1229-09-largo-mundo-en-4-horas-29-diciembre-2026",
    "fecha": "2026-12-29",
    "hora": "10:02",
@@ -3507,6 +3441,36 @@
    "ruta": "shorts/1229-09-ataque-mercado-yemen",
    "fecha": "2026-12-29",
    "hora": "10:52",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1229-17-largo-mundo-en-4-horas-29-dic-2026",
+   "fecha": "2026-12-29",
+   "hora": "18:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-17-cifra-muertos-gaza-supera-setenta-y-cinco-mil",
+   "fecha": "2026-12-29",
+   "hora": "18:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-17-mongolia-entroniza-nino-lider-budista",
+   "fecha": "2026-12-29",
+   "hora": "18:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-17-nasa-ensayos-cohete-artemis-tres",
+   "fecha": "2026-12-29",
+   "hora": "18:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-17-rey-encarga-investidura-a-feijoo",
+   "fecha": "2026-12-29",
+   "hora": "19:03",
    "ahora": true
   }
  ]

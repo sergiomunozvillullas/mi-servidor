@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-23T16:34:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪» está despegando: +55 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
-  "url": "https://youtu.be/tEMcuPG_tc0"
- },
- {
-  "t": "2026-12-23T16:34:12+00:00",
-  "tipo": "alerta",
-  "texto": "«EEUU realiza ejercicios militares cerca de Cuba 🇺🇸» está despegando: +362 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
-  "url": "https://youtu.be/-_jVC5vw6g4"
- },
- {
-  "t": "2026-12-23T16:34:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱» está despegando: +26 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
-  "url": "https://youtu.be/9LQXNcHcxNs"
- },
- {
-  "t": "2026-12-23T16:34:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Adiós a una leyenda: muere Clint Eastwood a los 96 años 🎬» está despegando: +53 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1223-05-muere-clint-eastwood-leyenda-cine",
-  "url": "https://youtu.be/VWYnM5fhS8I"
- },
- {
-  "t": "2026-12-23T16:34:12+00:00",
-  "tipo": "alerta",
-  "texto": "«El legado imborrable de Clint Eastwood 🎥» está despegando: +115 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1223-05-legado-clint-eastwood-cine",
-  "url": "https://youtu.be/w1nZFYU18hY"
- },
- {
-  "t": "2026-12-23T16:34:13+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026"
- },
- {
   "t": "2026-12-23T16:34:13+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1223-05-muere-clint-eastwood-leyenda-cine» borrado de GitHub (ya está en YouTube)",
@@ -3393,5 +3352,11 @@
   "tipo": "borrado",
   "texto": "MP4 de «1229-01-largo-resumen-noticias-29-diciembre-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1229-01-largo-resumen-noticias-29-diciembre-2026"
+ },
+ {
+  "t": "2026-12-29T16:48:04+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (La cifra de muertos en Gaza supera los 7, Mongolia entroniza a un niño de 11 años , La NASA inicia las pruebas del cohete de, El rey encarga la investidura a Feijóo 🏛)"
  }
 ]

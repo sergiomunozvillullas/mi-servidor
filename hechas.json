@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-23T04:16+00:00",
-  "titulo": "Tragedia en Perú: aludes dejan casi 50 muertos 🇵🇪",
-  "slug": "1223-05-tragedia-aludes-peru"
- },
- {
-  "t": "2026-12-23T04:17+00:00",
-  "titulo": "Deportados por EE. UU. varados en África 🌍",
-  "slug": "1223-05-deportados-eeuu-africa"
- },
- {
-  "t": "2026-12-23T04:28+00:00",
-  "titulo": "Trump y Eisenkot sin plan contra Irán y Ucrania lanza misil FP-7 🌍",
-  "slug": "1223-05-largo-el-mundo-en-4-horas-23-diciembre-2026"
- },
- {
-  "t": "2026-12-23T08:13+00:00",
-  "titulo": "Muere Clint Eastwood a los 96 años 🎬",
-  "slug": "1223-09-muere-clint-eastwood-leyenda-hollywood"
- },
- {
-  "t": "2026-12-23T08:14+00:00",
-  "titulo": "El impacto y legado de Clint Eastwood 🎥",
-  "slug": "1223-09-legado-y-despedidas-a-clint-eastwood"
- },
- {
-  "t": "2026-12-23T08:16+00:00",
-  "titulo": "Ataque mortal en fábrica de Serbia 💥",
-  "slug": "1223-09-explosion-fabrica-militar-serbia-rusia"
- },
- {
-  "t": "2026-12-23T08:18+00:00",
-  "titulo": "Ataque aéreo de Pakistán en Afganistán ✈️",
-  "slug": "1223-09-ataques-pakistan-afganistan-muertos"
- },
- {
   "t": "2026-12-23T08:30+00:00",
   "titulo": "El Mundo en 4 Horas: Claves del día 🌍",
   "slug": "1223-09-largo-mundo-en-4-horas-23-diciembre-2026"
@@ -998,5 +963,40 @@
   "t": "2026-12-28T20:39+00:00",
   "titulo": "Ataque de EE.UU. a Cuba: claves y reacciones internacionales 🇨🇺",
   "slug": "1228-21-largo-ataque-eeuu-cuba-claves"
+ },
+ {
+  "t": "2026-12-29T00:13+00:00",
+  "titulo": "Misil ruso entra en Finlandia 🚀",
+  "slug": "1229-01-misil-ruso-finlandia"
+ },
+ {
+  "t": "2026-12-29T00:15+00:00",
+  "titulo": "El peligro del misil ruso ⚠️",
+  "slug": "1229-01-contexto-misil-finlandia"
+ },
+ {
+  "t": "2026-12-29T00:16+00:00",
+  "titulo": "Crisis tóxica en Chile 🇨🇱",
+  "slug": "1229-01-crisis-ambiental-chile"
+ },
+ {
+  "t": "2026-12-29T00:17+00:00",
+  "titulo": "Ciclón bomba azota EE. UU. 🌪️",
+  "slug": "1229-01-cicl-n-bomba-eeuu"
+ },
+ {
+  "t": "2026-12-29T00:19+00:00",
+  "titulo": "Canje de prisioneros 🤝",
+  "slug": "1229-01-canje-prisioneros-brasil"
+ },
+ {
+  "t": "2026-12-29T00:38+00:00",
+  "titulo": "Crisis en Cuba y tensión en Finlandia 🌍",
+  "slug": "1229-01-largo-resumen-noticias-29-diciembre-2026"
+ },
+ {
+  "t": "2026-12-29T00:38+00:00",
+  "titulo": "Misil ruso en Finlandia: Putin alega fallo técnico",
+  "slug": "1229-01-largo-putin-admite-misil-ruso-finlandia-fallo-tecnic"
  }
 ]

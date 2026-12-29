@@ -1081,5 +1081,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "01:38",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El historial de tensión EE. UU.-Cuba 🚢» (203 vistas/h).",
+  "funciona": [
+   "«El historial de tensión EE. UU.-Cuba 🚢»: 203 vistas/h",
+   "«ERC, Bildu y BNG se unen en el Senado y superan »: 15 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (5.1 M)",
+   "«¿Qué pasa si te arrancas una costra? Lo que hay debajo» (4.7 M)"
+  ],
+  "mejorar": [
+   "«Cuba bajo ataque: espacio aéreo cerrado 🇨🇺» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

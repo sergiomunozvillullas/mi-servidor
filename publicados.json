@@ -6584,7 +6584,8 @@
   "subido": "2026-12-28T20:39:48+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
  },
  {
   "ruta": "largos/1228-17-largo-el-mundo-en-4-horas-28-diciembre-2026",
@@ -6595,7 +6596,8 @@
   "subido": "2026-12-28T20:39:48+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
  },
  {
   "ruta": "largos/1228-17-largo-ataque-eeuu-cuba-cierre-aereo",
@@ -6606,7 +6608,8 @@
   "subido": "2026-12-28T20:39:48+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
  },
  {
   "ruta": "shorts/1228-17-cuba-bajo-ataque-aereo",
@@ -6617,7 +6620,8 @@
   "subido": "2026-12-28T20:39:48+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
  },
  {
   "ruta": "shorts/1228-17-impacto-economico-cuba",
@@ -6628,7 +6632,8 @@
   "subido": "2026-12-28T20:39:48+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
  },
  {
   "ruta": "shorts/1228-17-cambio-historico-serbia",
@@ -6639,7 +6644,8 @@
   "subido": "2026-12-28T20:39:48+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
  },
  {
   "ruta": "shorts/1228-17-ataques-rusia-ucrania",
@@ -6648,6 +6654,73 @@
   "url": "https://youtu.be/UrjOFFysi0k",
   "publicar_local": "2026-12-28T21:51:48.613838+01:00",
   "subido": "2026-12-28T20:39:48+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-29T00:38:44+00:00"
+ },
+ {
+  "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-canje-prisioneros-investidura",
+  "franja": "fijo",
+  "youtube": "YKr2COjF6JY",
+  "url": "https://youtu.be/YKr2COjF6JY",
+  "publicar_local": "2026-12-29T01:50:44.665997+01:00",
+  "subido": "2026-12-29T00:38:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-claves",
+  "franja": "fijo",
+  "youtube": "n312NQ3fb4Y",
+  "url": "https://youtu.be/n312NQ3fb4Y",
+  "publicar_local": "2026-12-29T01:50:44.665997+01:00",
+  "subido": "2026-12-29T00:38:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1228-21-ataque-eeuu-cuba-claves",
+  "franja": "fijo",
+  "youtube": "ESjtbK-YnXY",
+  "url": "https://youtu.be/ESjtbK-YnXY",
+  "publicar_local": "2026-12-29T01:50:44.665997+01:00",
+  "subido": "2026-12-29T00:38:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1228-21-contexto-crisis-cuba",
+  "franja": "fijo",
+  "youtube": "hRuJcoB_7fU",
+  "url": "https://youtu.be/hRuJcoB_7fU",
+  "publicar_local": "2026-12-29T01:50:44.665997+01:00",
+  "subido": "2026-12-29T00:38:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1228-21-intercambio-prisioneros-ucrania",
+  "franja": "fijo",
+  "youtube": "rJZ7J6ZzPJI",
+  "url": "https://youtu.be/rJZ7J6ZzPJI",
+  "publicar_local": "2026-12-29T01:50:44.665997+01:00",
+  "subido": "2026-12-29T00:38:44+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1228-21-derrumbe-edificio-alemania",
+  "franja": "fijo",
+  "youtube": "4D6eCYCk2Jw",
+  "url": "https://youtu.be/4D6eCYCk2Jw",
+  "publicar_local": "2026-12-29T01:50:44.665997+01:00",
+  "subido": "2026-12-29T00:38:44+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

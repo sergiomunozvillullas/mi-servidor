@@ -625,5 +625,45 @@
   "estado": "private",
   "listas_ok": true,
   "borrado": "2026-12-29T00:23:34+00:00"
+ },
+ {
+  "ruta": "shorts/que-harias-la-planta-del-vecino-1226-parte-3",
+  "franja": "que_harias_2",
+  "youtube": "iTZBdJ_Omks",
+  "url": "https://youtu.be/iTZBdJ_Omks",
+  "publicar_local": "2026-12-31T12:30:00+01:00",
+  "subido": "2026-12-29T23:23:39+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-la-bici-plegable-1226-parte-3",
+  "franja": "que_harias_3",
+  "youtube": "7wDbX0k2C6c",
+  "url": "https://youtu.be/7wDbX0k2C6c",
+  "publicar_local": "2026-12-31T15:30:00+01:00",
+  "subido": "2026-12-29T23:23:39+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-la-cuenta-compartida-1228-parte-1",
+  "franja": "que_harias",
+  "youtube": "ooAJLmAigbc",
+  "url": "https://youtu.be/ooAJLmAigbc",
+  "publicar_local": "2026-12-31T19:30:00+01:00",
+  "subido": "2026-12-29T23:23:39+00:00",
+  "estado": "private",
+  "listas_ok": true
+ },
+ {
+  "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-3",
+  "franja": "que_harias_4",
+  "youtube": "JCfqhV-T5eY",
+  "url": "https://youtu.be/JCfqhV-T5eY",
+  "publicar_local": "2026-12-31T21:30:00+01:00",
+  "subido": "2026-12-29T23:23:39+00:00",
+  "estado": "private",
+  "listas_ok": true
  }
 ]

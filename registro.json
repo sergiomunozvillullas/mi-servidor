@@ -1,260 +1,5 @@
 [
  {
-  "t": "2026-12-23T04:28:24+00:00",
-  "tipo": "programado",
-  "texto": "«Irán promete venganza, misil ucraniano y resaca de Lotería 🌍» subido y programado para el 23/12/2026 a las 05:40",
-  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026",
-  "cuando": "2026-12-23T05:40:02.135884+01:00",
-  "url": "https://youtu.be/oSvTI8DOdsw"
- },
- {
-  "t": "2026-12-23T04:28:26+00:00",
-  "tipo": "programado",
-  "texto": "«Hito histórico: SpaceX recupera todo su megacohete 🚀 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
-  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
-  "cuando": "2026-12-23T05:40:02.135884+01:00",
-  "url": "https://youtu.be/8pwYUpvLXT0"
- },
- {
-  "t": "2026-12-23T04:28:29+00:00",
-  "tipo": "programado",
-  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱 #Shorts» subido y programado para el 23/12/2026 a las 05:40",
-  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
-  "cuando": "2026-12-23T05:40:02.135884+01:00",
-  "url": "https://youtu.be/9LQXNcHcxNs"
- },
- {
-  "t": "2026-12-23T04:28:36+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026"
- },
- {
-  "t": "2026-12-23T04:28:36+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru"
- },
- {
-  "t": "2026-12-23T04:28:37+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-21-deslizamiento-tierra-peru"
- },
- {
-  "t": "2026-12-23T04:28:38+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-21-contexto-avalancha-peru"
- },
- {
-  "t": "2026-12-23T04:28:39+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba"
- },
- {
-  "t": "2026-12-23T04:28:40+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-21-iran-venganza-irak"
- },
- {
-  "t": "2026-12-23T04:28:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1222-21-polonia-frustra-sabotaje"
- },
- {
-  "t": "2026-12-23T04:28:41+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026"
- },
- {
-  "t": "2026-12-23T04:28:42+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship"
- },
- {
-  "t": "2026-12-23T04:28:43+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida"
- },
- {
-  "t": "2026-12-23T04:28:43+00:00",
-  "tipo": "alerta",
-  "texto": "«Detenido un presunto yihadista en Berlín 🚨» está despegando: +22 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1220-21-detenido-yihadista-berlin-navidad",
-  "url": "https://youtu.be/r-TGDaTgptY"
- },
- {
-  "t": "2026-12-23T04:28:43+00:00",
-  "tipo": "alerta",
-  "texto": "«Explosión mortal en Serbia: sospechan de Rusia 💥» está despegando: +106 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1221-17-explosion-fabrica-tnt-serbia-sabotaje-ruso",
-  "url": "https://youtu.be/B1HV9_jehCU"
- },
- {
-  "t": "2026-12-23T04:28:43+00:00",
-  "tipo": "alerta",
-  "texto": "«Cadena perpetua para el 'Pelicot británico' ⚖️» está despegando: +20 vistas en la última hora (×17 su media)",
-  "ruta": "shorts/1221-17-cadena-perpetua-pelicot-britanico-philip-young",
-  "url": "https://youtu.be/lzICkVLXfkg"
- },
- {
-  "t": "2026-12-23T04:28:43+00:00",
-  "tipo": "alerta",
-  "texto": "«Crisis en la ONU: Catherine Pollard asume el mando 🌍» está despegando: +25 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1222-01-onu-secretaria-general-interina",
-  "url": "https://youtu.be/YVSSL7bLzRo"
- },
- {
-  "t": "2026-12-23T04:28:43+00:00",
-  "tipo": "alerta",
-  "texto": "«El trasfondo del ataque 🌍» está despegando: +79 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1222-13-contexto-ataque-iran",
-  "url": "https://youtu.be/D5v7eGQvgJ0"
- },
- {
-  "t": "2026-12-23T04:28:44+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1222-21-largo-mundo-en-4-horas-22-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026"
- },
- {
-  "t": "2026-12-23T04:28:44+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1222-21-deslizamiento-tierra-peru» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1222-21-deslizamiento-tierra-peru"
- },
- {
-  "t": "2026-12-23T08:30:05+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Muere Clint Eastwood a los 96 años 🎬, El impacto y legado de Clint Eastwood 🎥, Ataque mortal en fábrica de Serbia 💥, Ataque aéreo de Pakistán en Afganistán ✈)"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1222-21-largo-mundo-en-4-horas-22-diciembre-2026",
-  "url": "https://youtu.be/-NcAMMxMtTs"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru",
-  "url": "https://youtu.be/ISCCZVyJ_NI"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
-  "url": "https://youtu.be/tEMcuPG_tc0"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1222-21-contexto-avalancha-peru",
-  "url": "https://youtu.be/fBz2_rX8h1E"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
-  "url": "https://youtu.be/-_jVC5vw6g4"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1222-21-iran-venganza-irak",
-  "url": "https://youtu.be/24yamIwWrtE"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1222-21-polonia-frustra-sabotaje",
-  "url": "https://youtu.be/72L49wbYK1k"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1223-01-largo-resumen-noticias-23-diciembre-2026",
-  "url": "https://youtu.be/oSvTI8DOdsw"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1223-01-spacex-recupera-ambas-partes-starship",
-  "url": "https://youtu.be/8pwYUpvLXT0"
- },
- {
-  "t": "2026-12-23T08:30:11+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
-  "url": "https://youtu.be/9LQXNcHcxNs"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Emergencia en el espacio 🚀» está despegando: +136 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1222-13-averia-estacion-espacial",
-  "url": "https://youtu.be/GuM3GrPcI6k"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Al menos 23 muertos por avalancha en Perú 🇵🇪» está despegando: +24 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1222-21-deslizamiento-tierra-peru",
-  "url": "https://youtu.be/tEMcuPG_tc0"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Claves de la tragedia en Perú 🌍» está despegando: +49 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1222-21-contexto-avalancha-peru",
-  "url": "https://youtu.be/fBz2_rX8h1E"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "alerta",
-  "texto": "«EEUU realiza ejercicios militares cerca de Cuba 🇺🇸» está despegando: +212 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1222-21-eeuu-ejercicios-cuba",
-  "url": "https://youtu.be/-_jVC5vw6g4"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Irán promete venganza tras ataque en Irak 🇮🇷» está despegando: +47 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1222-21-iran-venganza-irak",
-  "url": "https://youtu.be/24yamIwWrtE"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump se reúne con el nuevo primer ministro de Israel 🇮🇱» está despegando: +24 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1223-01-trump-recibe-a-eisenkot-en-florida",
-  "url": "https://youtu.be/9LQXNcHcxNs"
- },
- {
-  "t": "2026-12-23T08:30:12+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1222-21-largo-deslizamiento-tierra-peru» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1222-21-largo-deslizamiento-tierra-peru"
- },
- {
   "t": "2026-12-23T08:30:12+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1222-21-contexto-avalancha-peru» borrado de GitHub (ya está en YouTube)",
@@ -3607,5 +3352,124 @@
   "tipo": "borrado",
   "texto": "MP4 de «1228-17-ataques-rusia-ucrania» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1228-17-ataques-rusia-ucrania"
+ },
+ {
+  "t": "2026-12-29T04:37:08+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (EE. UU. destruye dron iraní en el estrec, Llamadas de atención al cliente en menos, Agentes de IA hackean docenas de servido, Ataques saudíes en Yemen dejan muertos e)"
+ },
+ {
+  "t": "2026-12-29T04:37:10+00:00",
+  "tipo": "programado",
+  "texto": "«Ciberataque tumba revistas científicas 💻 #Shorts» subido y programado para el 29/12/2026 a las 05:49",
+  "ruta": "shorts/1228-21-ciberataque-nature-harvard",
+  "cuando": "2026-12-29T05:49:08.189556+01:00",
+  "url": "https://youtu.be/uHKay4PllYk"
+ },
+ {
+  "t": "2026-12-29T04:37:13+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis en Cuba y tensión en Finlandia 🌍» subido y programado para el 29/12/2026 a las 05:49",
+  "ruta": "largos/1229-01-largo-resumen-noticias-29-diciembre-2026",
+  "cuando": "2026-12-29T05:49:08.189556+01:00",
+  "url": "https://youtu.be/iVEkrMdhEMY"
+ },
+ {
+  "t": "2026-12-29T04:37:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-canje-prisioneros-investidura",
+  "url": "https://youtu.be/YKr2COjF6JY"
+ },
+ {
+  "t": "2026-12-29T04:37:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-claves",
+  "url": "https://youtu.be/n312NQ3fb4Y"
+ },
+ {
+  "t": "2026-12-29T04:37:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1228-21-ataque-eeuu-cuba-claves",
+  "url": "https://youtu.be/ESjtbK-YnXY"
+ },
+ {
+  "t": "2026-12-29T04:37:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1228-21-contexto-crisis-cuba",
+  "url": "https://youtu.be/hRuJcoB_7fU"
+ },
+ {
+  "t": "2026-12-29T04:37:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1228-21-intercambio-prisioneros-ucrania",
+  "url": "https://youtu.be/rJZ7J6ZzPJI"
+ },
+ {
+  "t": "2026-12-29T04:37:20+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1228-21-derrumbe-edificio-alemania",
+  "url": "https://youtu.be/4D6eCYCk2Jw"
+ },
+ {
+  "t": "2026-12-29T04:37:21+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1228-21-ciberataque-nature-harvard"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1229-01-largo-resumen-noticias-29-diciembre-2026"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El impacto del ataque a Cuba 📉» está despegando: +709 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1228-21-contexto-crisis-cuba",
+  "url": "https://youtu.be/hRuJcoB_7fU"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-21-largo-ataque-eeuu-cuba-canje-prisioneros-investidura» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-canje-prisioneros-investidura"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-21-largo-ataque-eeuu-cuba-claves» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1228-21-largo-ataque-eeuu-cuba-claves"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-21-ataque-eeuu-cuba-claves» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-21-ataque-eeuu-cuba-claves"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-21-contexto-crisis-cuba» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-21-contexto-crisis-cuba"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-21-intercambio-prisioneros-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-21-intercambio-prisioneros-ucrania"
+ },
+ {
+  "t": "2026-12-29T04:37:22+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1228-21-derrumbe-edificio-alemania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1228-21-derrumbe-edificio-alemania"
  }
 ]

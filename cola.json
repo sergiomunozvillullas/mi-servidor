@@ -3442,6 +3442,36 @@
    "fecha": "2026-12-29",
    "hora": "03:13",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1229-05-largo-mundo-en-4-horas-29-dic-2026",
+   "fecha": "2026-12-29",
+   "hora": "06:02",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-05-eeuu-destruye-dron-irani-ormuz-ataques-kuwait",
+   "fecha": "2026-12-29",
+   "hora": "05:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-05-espana-nueva-ley-atencion-cliente-tres-minutos",
+   "fecha": "2026-12-29",
+   "hora": "06:12",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-05-agentes-inteligencia-artificial-hackean-servidores",
+   "fecha": "2026-12-29",
+   "hora": "06:32",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1229-05-bombardeos-saudies-en-yemen-dejan-fallecidos",
+   "fecha": "2026-12-29",
+   "hora": "06:52",
+   "ahora": true
   }
  ]
 }

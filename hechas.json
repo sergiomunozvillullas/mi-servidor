@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-23T08:30+00:00",
-  "titulo": "El Mundo en 4 Horas: Claves del día 🌍",
-  "slug": "1223-09-largo-mundo-en-4-horas-23-diciembre-2026"
- },
- {
-  "t": "2026-12-23T08:30+00:00",
-  "titulo": "Muere Clint Eastwood a los 96 años 🎬",
-  "slug": "1223-09-largo-muere-clint-eastwood-a-los-96-anos"
- },
- {
-  "t": "2026-12-23T12:14+00:00",
-  "titulo": "Ataques mortales en Ucrania antes de la tregua 💥",
-  "slug": "1223-13-ataques-ucrania-rusia-visperas-tregua-navidad"
- },
- {
-  "t": "2026-12-23T12:16+00:00",
-  "titulo": "Claves: ofensivas cruzadas al límite de la tregua 🛡️",
-  "slug": "1223-13-claves-escalada-ucrania-tregua-navidad"
- },
- {
-  "t": "2026-12-23T12:19+00:00",
-  "titulo": "China golpea a Japón con el control de chips 💻",
-  "slug": "1223-13-china-multa-empresas-japon-galio-chips"
- },
- {
   "t": "2026-12-23T12:21+00:00",
   "titulo": "Emergencia en la Estación Espacial para Nochebuena 🚀",
   "slug": "1223-13-nasa-emergencia-estacion-espacial-refrigeracion"
@@ -998,5 +973,30 @@
   "t": "2026-12-29T00:38+00:00",
   "titulo": "Misil ruso en Finlandia: Putin alega fallo técnico",
   "slug": "1229-01-largo-putin-admite-misil-ruso-finlandia-fallo-tecnic"
+ },
+ {
+  "t": "2026-12-29T04:18+00:00",
+  "titulo": "EE. UU. destruye dron iraní en el estrecho de Ormuz 🚢",
+  "slug": "1229-05-eeuu-destruye-dron-irani-ormuz-ataques-kuwait"
+ },
+ {
+  "t": "2026-12-29T04:21+00:00",
+  "titulo": "Llamadas de atención al cliente en menos de 3 minutos 📞",
+  "slug": "1229-05-espana-nueva-ley-atencion-cliente-tres-minutos"
+ },
+ {
+  "t": "2026-12-29T04:24+00:00",
+  "titulo": "Agentes de IA hackean docenas de servidores 💻",
+  "slug": "1229-05-agentes-inteligencia-artificial-hackean-servidores"
+ },
+ {
+  "t": "2026-12-29T04:26+00:00",
+  "titulo": "Ataques saudíes en Yemen dejan muertos en un mercado 💥",
+  "slug": "1229-05-bombardeos-saudies-en-yemen-dejan-fallecidos"
+ },
+ {
+  "t": "2026-12-29T04:37+00:00",
+  "titulo": "Noticias de última hora: Tensión global 🌍",
+  "slug": "1229-05-largo-mundo-en-4-horas-29-dic-2026"
  }
 ]

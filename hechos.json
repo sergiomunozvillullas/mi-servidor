@@ -1356,5 +1356,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-182-air-india",
   "titulo": "El atentado olvidado del vuelo 182 de Air India ✈️"
+ },
+ {
+  "t": "2026-12-30T07:25+00:00",
+  "tema": "Accidente del Learjet 35 en Dakota del South de 1999",
+  "formato": "vertical",
+  "slug": "cn-accidente-learjet-dakota-1999",
+  "titulo": "El misterio del vuelo fantasma de Payne Stewart ✈️"
+ },
+ {
+  "t": "2026-12-30T07:28+00:00",
+  "tema": "Aeropuerto de Barajas",
+  "formato": "vertical",
+  "slug": "cn-aeropuerto-madrid-barajas",
+  "titulo": "La increíble historia de Barajas ✈️"
+ },
+ {
+  "t": "2026-12-30T07:34+00:00",
+  "tema": "Vuelo 77 de American Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-77-american-airlines-pentagono",
+  "titulo": "El secuestro del Vuelo 77 y el impacto en El Pentágono ✈️"
+ },
+ {
+  "t": "2026-12-30T07:42+00:00",
+  "tema": "Vuelo 811 de United Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-811-united-airlines",
+  "titulo": "El terrorífico vuelo 811 de United Airlines ✈️"
  }
 ]

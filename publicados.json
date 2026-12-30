@@ -2000,7 +2000,8 @@
   "subido": "2026-12-29T14:56:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T07:42:53+00:00"
  },
  {
   "ruta": "shorts/cn-eurofighter-typhoon-historia",
@@ -2011,7 +2012,8 @@
   "subido": "2026-12-29T14:56:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T07:42:53+00:00"
  },
  {
   "ruta": "shorts/cn-accidente-tu-144-paris-1973",
@@ -2022,7 +2024,8 @@
   "subido": "2026-12-29T14:56:19+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T07:42:53+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-182-air-india",
@@ -2031,6 +2034,51 @@
   "url": "https://youtu.be/mEx0vL7IuLY",
   "publicar_local": "2026-12-29T20:30:00+01:00",
   "subido": "2026-12-29T14:56:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-30T07:42:53+00:00"
+ },
+ {
+  "ruta": "shorts/cn-accidente-learjet-dakota-1999",
+  "franja": "fijo",
+  "youtube": "z0sIfgpGdZI",
+  "url": "https://youtu.be/z0sIfgpGdZI",
+  "publicar_local": "2026-12-30T12:30:00+01:00",
+  "subido": "2026-12-30T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-aeropuerto-madrid-barajas",
+  "franja": "fijo",
+  "youtube": "xQc_v1nlh-Q",
+  "url": "https://youtu.be/xQc_v1nlh-Q",
+  "publicar_local": "2026-12-30T15:00:00+01:00",
+  "subido": "2026-12-30T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-77-american-airlines-pentagono",
+  "franja": "fijo",
+  "youtube": "UBoTIVozCLE",
+  "url": "https://youtu.be/UBoTIVozCLE",
+  "publicar_local": "2026-12-30T17:30:00+01:00",
+  "subido": "2026-12-30T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-811-united-airlines",
+  "franja": "fijo",
+  "youtube": "FMNaZl7Vbpc",
+  "url": "https://youtu.be/FMNaZl7Vbpc",
+  "publicar_local": "2026-12-30T14:00:00+01:00",
+  "subido": "2026-12-30T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

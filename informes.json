@@ -646,5 +646,31 @@
    "MÍO: aviones en estilo cine (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "08:42",
+  "auto": true,
+  "resumen": "Lo que mejor va: «La tragedia del Tu-144 en París ✈️» (26 vistas/h).",
+  "funciona": [
+   "«La tragedia del Tu-144 en París ✈️»: 26 vistas/h",
+   "«¡Se apagaron los motores a 16.500 pies! ✈️»: 17 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (6.6 M)",
+   "«¿Por qué DOCTOR DOOM se llama MUERTE en España? 💀» (3.6 M)"
+  ],
+  "mejorar": [
+   "«El atentado olvidado del vuelo 182 de Air India » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «El gigante bimotor que revolucionó la aviación ✈» (37.8 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

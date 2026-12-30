@@ -972,6 +972,26 @@
    "ruta": "largos/cn-vuelo-182-air-india",
    "fecha": "2026-12-29",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-accidente-learjet-dakota-1999",
+   "fecha": "2026-12-30",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-madrid-barajas",
+   "fecha": "2026-12-30",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-77-american-airlines-pentagono",
+   "fecha": "2026-12-30",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-811-united-airlines",
+   "fecha": "2026-12-30",
+   "hora": "14:00"
   }
  ]
 }

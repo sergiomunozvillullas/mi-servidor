@@ -1,181 +1,5 @@
 [
  {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "alerta",
-  "texto": "«El peor desastre aéreo del Reino Unido: Vuelo 103 ✈️» está despegando: +181 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
-  "url": "https://youtu.be/Ky4qt4lz55c"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "alerta",
-  "texto": "«El día que un A380 casi se estrella ✈️» está despegando: +398 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/cn-vuelo-32-qantas-a380",
-  "url": "https://youtu.be/fOX5VpDbg2I"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "alerta",
-  "texto": "«El peligro oculto en el ala del Spitfire ✈️» está despegando: +150 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
-  "url": "https://youtu.be/Z4gtiQPk9OI"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "alerta",
-  "texto": "«El avión que atacó a sus propios pilotos ✈️» está despegando: +447 vistas en la última hora (×10 su media)",
-  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
-  "url": "https://youtu.be/FMdqViD3FTE"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-el-atentado-de-lockerbie-pan-am-103» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-32-qantas-a380» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-32-qantas-a380"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-secreto-del-supermarine-spitfire» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-secreto-del-supermarine-spitfire"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-72-qantas-picada-a330» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330"
- },
- {
-  "t": "2026-12-12T07:55:55+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-610-lion-air-boeing-737-max» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/cn-vuelo-610-lion-air-boeing-737-max"
- },
- {
-  "t": "2026-12-12T15:08:56+00:00",
-  "tipo": "programado",
-  "texto": "«El misterio del vuelo 990 de EgyptAir ✈️ #Shorts» subido y programado para el 12/12/2026 a las 19:30",
-  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
-  "cuando": "2026-12-12T19:30:00+01:00",
-  "url": "https://youtu.be/fqSApWVWPDQ"
- },
- {
-  "t": "2026-12-12T15:08:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
-  "url": "https://youtu.be/eb_P1z5N7X4"
- },
- {
-  "t": "2026-12-12T15:08:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-el-peligroso-harrier",
-  "url": "https://youtu.be/cIY9DR4dfV4"
- },
- {
-  "t": "2026-12-12T15:08:57+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/cn-vuelo-17-malaysia-airlines",
-  "url": "https://youtu.be/_Wa-BdVamuQ"
- },
- {
-  "t": "2026-12-12T15:08:57+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-misterio-vuelo-990-egyptair"
- },
- {
-  "t": "2026-12-12T15:08:58+00:00",
-  "tipo": "alerta",
-  "texto": "«Por qué frenaron al caza más temido ✈️» está despegando: +80 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/cn-por-que-frenaron-al-f22-raptor",
-  "url": "https://youtu.be/H7UQgGZYh3k"
- },
- {
-  "t": "2026-12-12T15:08:58+00:00",
-  "tipo": "alerta",
-  "texto": "«El aterrador incidente del vuelo 1380 ✈️» está despegando: +102 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
-  "url": "https://youtu.be/eb_P1z5N7X4"
- },
- {
-  "t": "2026-12-12T15:08:58+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-1380-southwest-airlines» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-1380-southwest-airlines"
- },
- {
-  "t": "2026-12-12T15:08:58+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-el-peligroso-harrier» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-el-peligroso-harrier"
- },
- {
-  "t": "2026-12-12T15:08:58+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-1282-alaska-airlines» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-vuelo-1282-alaska-airlines"
- },
- {
-  "t": "2026-12-12T15:08:58+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-vuelo-17-malaysia-airlines» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/cn-vuelo-17-malaysia-airlines"
- },
- {
-  "t": "2026-12-13T07:58:12+00:00",
-  "tipo": "programado",
-  "texto": "«¡Un 747 cayó 9.000 metros fuera de control! ✈️ #Shorts» subido y programado para el 13/12/2026 a las 12:30",
-  "ruta": "shorts/cn-vuelo-006-china-airlines",
-  "cuando": "2026-12-13T12:30:00+01:00",
-  "url": "https://youtu.be/I2_g3YVverI"
- },
- {
-  "t": "2026-12-13T07:58:14+00:00",
-  "tipo": "programado",
-  "texto": "«El invento que los pilotos rechazaron ✈️ #Shorts» subido y programado para el 13/12/2026 a las 15:00",
-  "ruta": "shorts/cn-origen-caja-negra-vuelo",
-  "cuando": "2026-12-13T15:00:00+01:00",
-  "url": "https://youtu.be/QJVKCKqnZYs"
- },
- {
-  "t": "2026-12-13T07:58:17+00:00",
-  "tipo": "programado",
-  "texto": "«La tragedia del Vuelo 255 y la única superviviente ✈️ #Shorts» subido y programado para el 13/12/2026 a las 17:30",
-  "ruta": "shorts/cn-vuelo-255-northwest-airlines",
-  "cuando": "2026-12-13T17:30:00+01:00",
-  "url": "https://youtu.be/vXFMb28VGe0"
- },
- {
-  "t": "2026-12-13T07:58:19+00:00",
-  "tipo": "programado",
-  "texto": "«Succionado fuera del avión a 5000 metros: Vuelo 5390 😱» subido y programado para el 13/12/2026 a las 14:00",
-  "ruta": "largos/cn-vuelo-5390-british-airways",
-  "cuando": "2026-12-13T14:00:00+01:00",
-  "url": "https://youtu.be/WjWXcmtI-po"
- },
- {
-  "t": "2026-12-13T07:58:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-vuelo-1282-alaska-airlines",
-  "url": "https://youtu.be/C_IzcSSPltc"
- },
- {
   "t": "2026-12-13T07:58:21+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -4090,5 +3914,183 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-101-air-india» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-101-air-india"
+ },
+ {
+  "t": "2026-12-30T07:42:57+00:00",
+  "tipo": "programado",
+  "texto": "«El misterio del vuelo fantasma de Payne Stewart ✈️ #Shorts» subido y programado para el 30/12/2026 a las 12:30",
+  "ruta": "shorts/cn-accidente-learjet-dakota-1999",
+  "cuando": "2026-12-30T12:30:00+01:00",
+  "url": "https://youtu.be/z0sIfgpGdZI"
+ },
+ {
+  "t": "2026-12-30T07:43:00+00:00",
+  "tipo": "programado",
+  "texto": "«La increíble historia de Barajas ✈️ #Shorts» subido y programado para el 30/12/2026 a las 15:00",
+  "ruta": "shorts/cn-aeropuerto-madrid-barajas",
+  "cuando": "2026-12-30T15:00:00+01:00",
+  "url": "https://youtu.be/xQc_v1nlh-Q"
+ },
+ {
+  "t": "2026-12-30T07:43:03+00:00",
+  "tipo": "programado",
+  "texto": "«El secuestro del Vuelo 77 y el impacto en El Pentágono ✈️ #Shorts» subido y programado para el 30/12/2026 a las 17:30",
+  "ruta": "shorts/cn-vuelo-77-american-airlines-pentagono",
+  "cuando": "2026-12-30T17:30:00+01:00",
+  "url": "https://youtu.be/UBoTIVozCLE"
+ },
+ {
+  "t": "2026-12-30T07:43:06+00:00",
+  "tipo": "programado",
+  "texto": "«El terrorífico vuelo 811 de United Airlines ✈️» subido y programado para el 30/12/2026 a las 14:00",
+  "ruta": "largos/cn-vuelo-811-united-airlines",
+  "cuando": "2026-12-30T14:00:00+01:00",
+  "url": "https://youtu.be/FMNaZl7Vbpc"
+ },
+ {
+  "t": "2026-12-30T07:43:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-aeropuerto-londres-heathrow",
+  "url": "https://youtu.be/VJh8fvJlK0M"
+ },
+ {
+  "t": "2026-12-30T07:43:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-5735-china-eastern",
+  "url": "https://youtu.be/e1zcXbA1P7g"
+ },
+ {
+  "t": "2026-12-30T07:43:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-eurofighter-typhoon-historia",
+  "url": "https://youtu.be/OEEX747hLs4"
+ },
+ {
+  "t": "2026-12-30T07:43:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-accidente-tu-144-paris-1973",
+  "url": "https://youtu.be/To3nwgEwqLM"
+ },
+ {
+  "t": "2026-12-30T07:43:08+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-182-air-india",
+  "url": "https://youtu.be/mEx0vL7IuLY"
+ },
+ {
+  "t": "2026-12-30T07:43:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-accidente-learjet-dakota-1999"
+ },
+ {
+  "t": "2026-12-30T07:43:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-aeropuerto-madrid-barajas"
+ },
+ {
+  "t": "2026-12-30T07:43:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-77-american-airlines-pentagono"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El peligro invisible: ¿Cómo evitamos el hielo en vuelo? ❄️» está despegando: +37 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-sistema-proteccion-antihielo",
+  "url": "https://youtu.be/zQ6Q4sZ2RNs"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«¡Se apagaron los motores a 16.500 pies! ✈️» está despegando: +118 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/cn-el-milagro-del-vuelo-taca-110",
+  "url": "https://youtu.be/u9nzCzmsKxo"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El aeropuerto más peligroso de la historia ✈️» está despegando: +59 vistas en la última hora (×8 su media)",
+  "ruta": "shorts/cn-aeropuerto-kai-tak",
+  "url": "https://youtu.be/thzwcfxvxhQ"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«✈️ El avión que dio la vuelta al mundo sin una sola gota de combustibl» está despegando: +95 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-solar-impulse-vuelta-al-mundo",
+  "url": "https://youtu.be/D9VdnBSIDOE"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El mensaje de la humanidad en el espacio 📀» está despegando: +38 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-disco-oro-voyager",
+  "url": "https://youtu.be/KyWlLDo1Hr0"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«✈️ El gigante de Londres que batió récords» está despegando: +25 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-aeropuerto-londres-heathrow",
+  "url": "https://youtu.be/VJh8fvJlK0M"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterioso y trágico descenso del vuelo 5735 ✈️» está despegando: +147 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-5735-china-eastern",
+  "url": "https://youtu.be/e1zcXbA1P7g"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El caza europeo que nació dividido ✈️» está despegando: +65 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-eurofighter-typhoon-historia",
+  "url": "https://youtu.be/OEEX747hLs4"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "alerta",
+  "texto": "«La tragedia del Tu-144 en París ✈️» está despegando: +269 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-accidente-tu-144-paris-1973",
+  "url": "https://youtu.be/To3nwgEwqLM"
+ },
+ {
+  "t": "2026-12-30T07:43:17+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-30T07:43:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-5735-china-eastern» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-5735-china-eastern"
+ },
+ {
+  "t": "2026-12-30T07:43:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-eurofighter-typhoon-historia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-eurofighter-typhoon-historia"
+ },
+ {
+  "t": "2026-12-30T07:43:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-accidente-tu-144-paris-1973» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-accidente-tu-144-paris-1973"
+ },
+ {
+  "t": "2026-12-30T07:43:18+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-182-air-india» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-182-air-india"
  }
 ]

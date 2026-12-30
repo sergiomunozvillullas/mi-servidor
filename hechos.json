@@ -1384,5 +1384,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-811-united-airlines",
   "titulo": "El terrorífico vuelo 811 de United Airlines ✈️"
+ },
+ {
+  "t": "2026-12-30T14:26+00:00",
+  "tema": "Vuelo 93 de United Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-93-united-airlines",
+  "titulo": "El único avión del 11S que no alcanzó su objetivo ✈️"
+ },
+ {
+  "t": "2026-12-30T14:33+00:00",
+  "tema": "Chuck Yeager",
+  "formato": "vertical",
+  "slug": "cn-chuck-yeager-barrera-sonido",
+  "titulo": "El hombre que rompió el sonido ✈️"
+ },
+ {
+  "t": "2026-12-30T14:44+00:00",
+  "tema": "Vuelo 11 de American Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-11-american-airlines",
+  "titulo": "El fatal error del vuelo 11 de American Airlines ✈️"
+ },
+ {
+  "t": "2026-12-30T14:55+00:00",
+  "tema": "Vuelo 38 de British Airways",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-38-british-airways",
+  "titulo": "El día que un Boeing 777 planeó sobre Londres ✈️"
  }
 ]

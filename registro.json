@@ -1,92 +1,5 @@
 [
  {
-  "t": "2026-12-13T07:58:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
-  "url": "https://youtu.be/fqSApWVWPDQ"
- },
- {
-  "t": "2026-12-13T07:58:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-006-china-airlines"
- },
- {
-  "t": "2026-12-13T07:58:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-origen-caja-negra-vuelo"
- },
- {
-  "t": "2026-12-13T07:58:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-vuelo-255-northwest-airlines"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El trágico derribo del vuelo 007 de Korean Air ✈️» está despegando: +52 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/cn-vuelo-007-korean-air",
-  "url": "https://youtu.be/KFqkKf_W15E"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El peor desastre aéreo del Reino Unido: Vuelo 103 ✈️» está despegando: +109 vistas en la última hora (×14 su media)",
-  "ruta": "shorts/cn-el-atentado-de-lockerbie-pan-am-103",
-  "url": "https://youtu.be/Ky4qt4lz55c"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El peligro oculto en el ala del Spitfire ✈️» está despegando: +59 vistas en la última hora (×9 su media)",
-  "ruta": "shorts/cn-secreto-del-supermarine-spitfire",
-  "url": "https://youtu.be/Z4gtiQPk9OI"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El avión que atacó a sus propios pilotos ✈️» está despegando: +54 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/cn-vuelo-72-qantas-picada-a330",
-  "url": "https://youtu.be/FMdqViD3FTE"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El aterrador incidente del vuelo 1380 ✈️» está despegando: +141 vistas en la última hora (×12 su media)",
-  "ruta": "shorts/cn-vuelo-1380-southwest-airlines",
-  "url": "https://youtu.be/eb_P1z5N7X4"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El caza que despegaba en vertical ✈️» está despegando: +659 vistas en la última hora (×18 su media)",
-  "ruta": "shorts/cn-el-peligroso-harrier",
-  "url": "https://youtu.be/cIY9DR4dfV4"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Por qué explotó esta puerta en pleno vuelo? ✈️» está despegando: +450 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/cn-vuelo-1282-alaska-airlines",
-  "url": "https://youtu.be/C_IzcSSPltc"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "alerta",
-  "texto": "«El misterio del vuelo 990 de EgyptAir ✈️» está despegando: +314 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/cn-misterio-vuelo-990-egyptair",
-  "url": "https://youtu.be/fqSApWVWPDQ"
- },
- {
-  "t": "2026-12-13T07:58:30+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
   "t": "2026-12-13T07:58:31+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «cn-misterio-vuelo-990-egyptair» borrado de GitHub (ya está en YouTube)",
@@ -4092,5 +4005,92 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-vuelo-182-air-india» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/cn-vuelo-182-air-india"
+ },
+ {
+  "t": "2026-12-30T14:55:10+00:00",
+  "tipo": "programado",
+  "texto": "«El único avión del 11S que no alcanzó su objetivo ✈️ #Shorts» subido y programado para el 30/12/2026 a las 19:30",
+  "ruta": "shorts/cn-vuelo-93-united-airlines",
+  "cuando": "2026-12-30T19:30:00+01:00",
+  "url": "https://youtu.be/xNCSM1USl4M"
+ },
+ {
+  "t": "2026-12-30T14:55:13+00:00",
+  "tipo": "programado",
+  "texto": "«El hombre que rompió el sonido ✈️ #Shorts» subido y programado para el 30/12/2026 a las 21:00",
+  "ruta": "shorts/cn-chuck-yeager-barrera-sonido",
+  "cuando": "2026-12-30T21:00:00+01:00",
+  "url": "https://youtu.be/YtmPWbaLV_g"
+ },
+ {
+  "t": "2026-12-30T14:55:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-accidente-learjet-dakota-1999",
+  "url": "https://youtu.be/z0sIfgpGdZI"
+ },
+ {
+  "t": "2026-12-30T14:55:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-aeropuerto-madrid-barajas",
+  "url": "https://youtu.be/xQc_v1nlh-Q"
+ },
+ {
+  "t": "2026-12-30T14:55:15+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-811-united-airlines",
+  "url": "https://youtu.be/FMNaZl7Vbpc"
+ },
+ {
+  "t": "2026-12-30T14:55:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-vuelo-93-united-airlines"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-chuck-yeager-barrera-sonido"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "alerta",
+  "texto": "«La tragedia del Tu-144 en París ✈️» está despegando: +70 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-accidente-tu-144-paris-1973",
+  "url": "https://youtu.be/To3nwgEwqLM"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "alerta",
+  "texto": "«El misterio del vuelo fantasma de Payne Stewart ✈️» está despegando: +40 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/cn-accidente-learjet-dakota-1999",
+  "url": "https://youtu.be/z0sIfgpGdZI"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-accidente-learjet-dakota-1999» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-accidente-learjet-dakota-1999"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-aeropuerto-madrid-barajas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-aeropuerto-madrid-barajas"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-77-american-airlines-pentagono» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-77-american-airlines-pentagono"
+ },
+ {
+  "t": "2026-12-30T14:55:17+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-811-united-airlines» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-811-united-airlines"
  }
 ]

@@ -2048,7 +2048,8 @@
   "subido": "2026-12-30T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T14:55:07+00:00"
  },
  {
   "ruta": "shorts/cn-aeropuerto-madrid-barajas",
@@ -2059,7 +2060,8 @@
   "subido": "2026-12-30T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T14:55:07+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-77-american-airlines-pentagono",
@@ -2070,7 +2072,8 @@
   "subido": "2026-12-30T07:42:53+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T14:55:07+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-811-united-airlines",
@@ -2079,6 +2082,29 @@
   "url": "https://youtu.be/FMNaZl7Vbpc",
   "publicar_local": "2026-12-30T14:00:00+01:00",
   "subido": "2026-12-30T07:42:53+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-30T14:55:07+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-93-united-airlines",
+  "franja": "fijo",
+  "youtube": "xNCSM1USl4M",
+  "url": "https://youtu.be/xNCSM1USl4M",
+  "publicar_local": "2026-12-30T19:30:00+01:00",
+  "subido": "2026-12-30T14:55:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-chuck-yeager-barrera-sonido",
+  "franja": "fijo",
+  "youtube": "YtmPWbaLV_g",
+  "url": "https://youtu.be/YtmPWbaLV_g",
+  "publicar_local": "2026-12-30T21:00:00+01:00",
+  "subido": "2026-12-30T14:55:07+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

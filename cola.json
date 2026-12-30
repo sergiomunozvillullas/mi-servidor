@@ -992,6 +992,26 @@
    "ruta": "largos/cn-vuelo-811-united-airlines",
    "fecha": "2026-12-30",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-93-united-airlines",
+   "fecha": "2026-12-30",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-chuck-yeager-barrera-sonido",
+   "fecha": "2026-12-30",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-11-american-airlines",
+   "fecha": "2026-12-30",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-38-british-airways",
+   "fecha": "2026-12-30",
+   "hora": "20:30"
   }
  ]
 }

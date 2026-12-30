@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-24T16:35+00:00",
-  "titulo": "El Mundo en 4 Horas: Últimas Noticias 🎄",
-  "slug": "1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026"
- },
- {
-  "t": "2026-12-24T16:35+00:00",
-  "titulo": "La ONU nombra a su primera líder interina en plena crisis 🌐",
-  "slug": "1224-17-largo-onu-lider-interina-catherine-pollard"
- },
- {
-  "t": "2026-12-24T20:14+00:00",
-  "titulo": "Caminata espacial de emergencia en Nochebuena 🚀",
-  "slug": "1224-21-emergencia-navidena-en-la-estacion-espacial"
- },
- {
-  "t": "2026-12-24T20:17+00:00",
-  "titulo": "Una tormenta invernal paraliza Estados Unidos en Navidad ❄️",
-  "slug": "1224-21-caos-aereo-tormenta-invernal-estados-unidos"
- },
- {
-  "t": "2026-12-24T20:20+00:00",
-  "titulo": "Trump y Rubio enfrían una invasión militar a Cuba 🇨🇺",
-  "slug": "1224-21-trump-y-rubio-frenan-intervencion-militar-en-cuba"
- },
- {
-  "t": "2026-12-24T20:22+00:00",
-  "titulo": "Sam Altman pide regular la IA: ya supera a los humanos 🤖",
-  "slug": "1224-21-sam-altman-pide-agencia-federal-regular-ia"
- },
- {
   "t": "2026-12-24T20:29+00:00",
   "titulo": "Noticias de última hora: Navidad en Belén y la ONU",
   "slug": "1224-21-largo-el-mundo-en-4-horas-24-dic-2026"
@@ -998,5 +968,35 @@
   "t": "2026-12-30T08:32+00:00",
   "titulo": "Disputa por la residencia oficial en Israel tras elecciones 🗳️",
   "slug": "1230-09-largo-disputa-residencia-oficial-israel-netanyahu-ei"
+ },
+ {
+  "t": "2026-12-30T12:17+00:00",
+  "titulo": "Trump promete una 'Cuba libre' tras los ataques 🇨🇺",
+  "slug": "1230-13-trump-promete-cuba-libre"
+ },
+ {
+  "t": "2026-12-30T12:18+00:00",
+  "titulo": "La conexión iraní tras el ataque a Cuba 🇮🇷",
+  "slug": "1230-13-contexto-ataque-cuba"
+ },
+ {
+  "t": "2026-12-30T12:20+00:00",
+  "titulo": "Rusia intensifica ataques antes de la tregua 🇷🇺",
+  "slug": "1230-13-rusia-ataca-ucrania-tregua"
+ },
+ {
+  "t": "2026-12-30T12:21+00:00",
+  "titulo": "Ataque a un petrolero en Arabia Saudí 🚢",
+  "slug": "1230-13-ataque-petrolero-arabia"
+ },
+ {
+  "t": "2026-12-30T12:46+00:00",
+  "titulo": "El mundo en 4 horas: Tensión por Cuba y Ucrania 🌍",
+  "slug": "1230-13-largo-mundo-en-4-horas-30-diciembre-2026"
+ },
+ {
+  "t": "2026-12-30T12:46+00:00",
+  "titulo": "Trump defiende ataques en Cuba: ¿Qué está pasando? 🇨🇺",
+  "slug": "1230-13-largo-trump-cuba-ataque-aereo"
  }
 ]

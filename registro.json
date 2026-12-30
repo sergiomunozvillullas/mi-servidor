@@ -1,123 +1,5 @@
 [
  {
-  "t": "2026-12-24T16:36:04+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-17-onu-nombra-lider-temporal"
- },
- {
-  "t": "2026-12-24T16:36:05+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-17-contexto-liderazgo-onu"
- },
- {
-  "t": "2026-12-24T16:36:06+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-17-atentado-funeral-pakistan"
- },
- {
-  "t": "2026-12-24T16:36:07+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-17-alerta-pimienta-toxica"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Emergencia en el espacio 🚀» está despegando: +71 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1222-13-averia-estacion-espacial",
-  "url": "https://youtu.be/GuM3GrPcI6k"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "alerta",
-  "texto": "«EE. UU. y China prorrogan su tregua comercial 🇺🇸🇨🇳» está despegando: +86 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial",
-  "url": "https://youtu.be/SotKjT5KoQg"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "alerta",
-  "texto": "«Hacienda roza los 160.000 millones de IRPF 🇪🇸» está despegando: +62 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
-  "url": "https://youtu.be/bwtyJsZi3S0"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-13-tiroteo-singapur-autobus» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-13-tiroteo-singapur-autobus"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-13-atentado-pakistan-funeral» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-13-atentado-pakistan-funeral"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-13-supremo-perspectiva-trauma» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-13-supremo-perspectiva-trauma"
- },
- {
-  "t": "2026-12-24T16:36:08+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-13-bajada-precio-combustible» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-13-bajada-precio-combustible"
- },
- {
-  "t": "2026-12-24T20:29:46+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Caminata espacial de emergencia en Noche, Una tormenta invernal paraliza Estados U, Trump y Rubio enfrían una invasión milit, Sam Altman pide regular la IA: ya supera)"
- },
- {
-  "t": "2026-12-24T20:29:50+00:00",
-  "tipo": "programado",
-  "texto": "«Noticias de última hora: Navidad en Belén y la ONU» subido y programado para el 24/12/2026 a las 21:54",
-  "ruta": "largos/1224-21-largo-el-mundo-en-4-horas-24-dic-2026",
-  "cuando": "2026-12-24T21:54:00+01:00",
-  "url": "https://youtu.be/lHMQIzOE42c"
- },
- {
-  "t": "2026-12-24T20:29:53+00:00",
-  "tipo": "programado",
-  "texto": "«Caminata espacial de emergencia en Nochebuena 🚀 #Shorts» subido y programado para el 24/12/2026 a las 21:44",
-  "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial",
-  "cuando": "2026-12-24T21:44:00+01:00",
-  "url": "https://youtu.be/VdvSspv3e2w"
- },
- {
-  "t": "2026-12-24T20:29:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026",
-  "url": "https://youtu.be/d2IssgT5gFA"
- },
- {
-  "t": "2026-12-24T20:29:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard",
-  "url": "https://youtu.be/KrUw9GOZlbs"
- },
- {
-  "t": "2026-12-24T20:29:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-17-onu-nombra-lider-temporal",
-  "url": "https://youtu.be/f-wdp3XsFfI"
- },
- {
   "t": "2026-12-24T20:29:59+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3462,5 +3344,18 @@
   "tipo": "borrado",
   "texto": "MP4 de «1230-05-ataques-rusia-ucrania-ano-nuevo» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1230-05-ataques-rusia-ucrania-ano-nuevo"
+ },
+ {
+  "t": "2026-12-30T12:46:45+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Trump promete una 'Cuba libre' tras los , La conexión iraní tras el ataque a Cuba , Rusia intensifica ataques antes de la tr, Ataque a un petrolero en Arabia Saudí 🚢)"
+ },
+ {
+  "t": "2026-12-30T12:46:52+00:00",
+  "tipo": "alerta",
+  "texto": "«Marco Rubio contacta al nieto de Raúl Castro tras el ataque 🇨🇺» está despegando: +112 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1230-01-rubio-contacta-nieto-castro-cuba",
+  "url": "https://youtu.be/FOdfNzCLZ40"
  }
 ]

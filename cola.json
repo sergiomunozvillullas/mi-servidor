@@ -3528,18 +3528,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1230-05-hackeo-google-gemini",
-   "fecha": "2026-12-30",
-   "hora": "06:56",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1230-05-ceo-ia-congreso-eeuu",
-   "fecha": "2026-12-30",
-   "hora": "07:16",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1230-09-largo-crisis-residencia-israel-y-tension-china",
    "fecha": "2026-12-30",
    "hora": "09:57",
@@ -3603,6 +3591,42 @@
    "ruta": "shorts/1230-13-ataque-petrolero-arabia",
    "fecha": "2026-12-30",
    "hora": "15:01",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1230-17-largo-mundo-en-4-horas-30-diciembre-2026",
+   "fecha": "2026-12-30",
+   "hora": "18:03",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1230-17-largo-tormenta-historica-california",
+   "fecha": "2026-12-30",
+   "hora": "18:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-17-tormenta-historica-california",
+   "fecha": "2026-12-30",
+   "hora": "17:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-17-impacto-tormenta-california",
+   "fecha": "2026-12-30",
+   "hora": "18:13",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-17-terror-en-mozambique",
+   "fecha": "2026-12-30",
+   "hora": "18:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-17-hackeo-google-gemini",
+   "fecha": "2026-12-30",
+   "hora": "18:53",
    "ahora": true
   }
  ]

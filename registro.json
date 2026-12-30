@@ -1,13 +1,6 @@
 [
  {
   "t": "2026-12-24T20:29:59+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-17-alerta-pimienta-toxica",
-  "url": "https://youtu.be/3K6ByKx-WZ0"
- },
- {
-  "t": "2026-12-24T20:29:59+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍",
   "ruta": "largos/1224-21-largo-el-mundo-en-4-horas-24-dic-2026"
@@ -3349,5 +3342,25 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (California bajo amenaza de inundaciones , El peligro tras la tormenta ⛈️, Masacre de cristianos en Mozambique 🕊️, Roban código de inteligencia artificial )"
+ },
+ {
+  "t": "2026-12-30T20:32:31+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (La Fed prevé más subidas de tipos y Wall, Escándalo con el jefe de IA de Meta tras, PlayStation entrenará su IA con datos de, Escándalo en Gucci: vídeo filtrado insul)"
+ },
+ {
+  "t": "2026-12-30T20:32:39+00:00",
+  "tipo": "alerta",
+  "texto": "«El rey encarga la investidura a Feijóo 🏛️» está despegando: +71 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1229-17-rey-encarga-investidura-a-feijoo",
+  "url": "https://youtu.be/yGAXhyxYZqs"
+ },
+ {
+  "t": "2026-12-30T20:32:39+00:00",
+  "tipo": "alerta",
+  "texto": "«Marco Rubio contacta al nieto de Raúl Castro tras el ataque 🇨🇺» está despegando: +231 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1230-01-rubio-contacta-nieto-castro-cuba",
+  "url": "https://youtu.be/FOdfNzCLZ40"
  }
 ]

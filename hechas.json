@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-25T00:38+00:00",
-  "titulo": "Noticias clave: Tormenta en EE.UU., Navidad y tregua 🌍",
-  "slug": "1225-01-largo-el-mundo-en-4-horas-25-dic-2026"
- },
- {
-  "t": "2026-12-25T00:38+00:00",
-  "titulo": "Tormenta invernal golpea EE.UU. 🎄",
-  "slug": "1225-01-largo-tormenta-navidad-eeuu"
- },
- {
-  "t": "2026-12-25T04:13+00:00",
-  "titulo": "Tregua de Navidad en Ucrania bajo acusaciones mutuas 🕊️",
-  "slug": "1225-05-tregua-navidad-ucrania-rusia-acusaciones"
- },
- {
-  "t": "2026-12-25T04:15+00:00",
-  "titulo": "Las claves de la tregua navideña en Ucrania 🇺🇸",
-  "slug": "1225-05-claves-tregua-navidad-ucrania-eeuu"
- },
- {
-  "t": "2026-12-25T04:16+00:00",
-  "titulo": "Veinte muertos en una fábrica militar en Serbia 💥",
-  "slug": "1225-05-serbia-explosion-fabrica-armas-rusia"
- },
- {
   "t": "2026-12-25T04:18+00:00",
   "titulo": "Llegan los precios dinámicos al supermercado 🛒",
   "slug": "1225-05-precios-dinamicos-supermercados-espana-ia"
@@ -998,5 +973,30 @@
   "t": "2026-12-30T16:38+00:00",
   "titulo": "California bajo amenaza: tormenta extrema ⛈️",
   "slug": "1230-17-largo-tormenta-historica-california"
+ },
+ {
+  "t": "2026-12-30T20:15+00:00",
+  "titulo": "La Fed prevé más subidas de tipos y Wall Street cae 📉",
+  "slug": "1230-21-fed-preve-nuevas-subidas-tipos-wall-street-cae"
+ },
+ {
+  "t": "2026-12-30T20:17+00:00",
+  "titulo": "Escándalo con el jefe de IA de Meta tras graves insultos 🤖",
+  "slug": "1230-21-jefe-ia-meta-polemica-insultos-humanos-disculpa"
+ },
+ {
+  "t": "2026-12-30T20:19+00:00",
+  "titulo": "PlayStation entrenará su IA con datos de usuarios 🎮",
+  "slug": "1230-21-playstation-usara-datos-personales-entrenar-ia"
+ },
+ {
+  "t": "2026-12-30T20:22+00:00",
+  "titulo": "Escándalo en Gucci: vídeo filtrado insulta a clientes 👜",
+  "slug": "1230-21-escandalo-gucci-video-filtrado-clientes-vacas"
+ },
+ {
+  "t": "2026-12-30T20:32+00:00",
+  "titulo": "El Mundo en 4 Horas: 30 de diciembre 🌪️",
+  "slug": "1230-21-largo-el-mundo-en-4-horas-30-dic-2026"
  }
 ]

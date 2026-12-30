@@ -28,6 +28,33 @@ despertador.arrancar()
 programador.arrancar()
 
 
+def _limpieza_memoria():
+    """Cada 5 min devuelve al sistema la memoria que Python ya no usa. Si aun así pasa de 420 MB y no hay
+    ninguna terminal abierta, reinicia solo este proceso (gunicorn lo levanta en segundos) antes de que Render lo mate."""
+    import ctypes, gc, signal, threading, time
+    try:
+        libc = ctypes.CDLL("libc.so.6")
+    except OSError:
+        libc = None
+    def bucle():
+        while True:
+            time.sleep(300)
+            gc.collect()
+            if libc:
+                libc.malloc_trim(0)
+            try:
+                usado = recursos()["ram_mb"]
+            except Exception:  # noqa: BLE001
+                continue
+            if usado > 420 and terminal.ABIERTAS == 0:
+                print(f"[memoria] {usado:.0f} MB: reinicio el proceso para liberarla", flush=True)
+                os.kill(os.getpid(), signal.SIGTERM)
+    threading.Thread(target=bucle, daemon=True).start()
+
+
+_limpieza_memoria()
+
+
 ARRANQUE = datetime.now(timezone.utc)
 TODOS = ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"]
 

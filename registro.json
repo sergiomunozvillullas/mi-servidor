@@ -1860,5 +1860,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «que-harias-coche-nuevo-hermano-1226-parte-3» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-3"
+ },
+ {
+  "t": "2026-12-30T12:23:17+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-harias-la-planta-del-vecino-1226-parte-2",
+  "url": "https://youtu.be/GbuFDNjkjjg"
  }
 ]

@@ -1902,5 +1902,61 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-2",
   "url": "https://youtu.be/Xc5V2GSUN7I"
+ },
+ {
+  "t": "2026-12-30T23:23:23+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? Las entradas dobles del festival · Parte 1/3 🤔 #Shorts» subido y programado para el 01/01/2027 a las 12:30",
+  "ruta": "shorts/que-harias-la-entrada-doble-1229-parte-1",
+  "cuando": "2027-01-01T12:30:00+01:00",
+  "url": "https://youtu.be/-uUb1ebuWk8"
+ },
+ {
+  "t": "2026-12-30T23:23:24+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? ¿Devuelves el perro o lo adoptas? · Parte 1/3 🤔 #Shorts» subido y programado para el 01/01/2027 a las 15:30",
+  "ruta": "shorts/que-harias-la-mascota-perdida-1229-parte-1",
+  "cuando": "2027-01-01T15:30:00+01:00",
+  "url": "https://youtu.be/n9u5QdH5Xso"
+ },
+ {
+  "t": "2026-12-30T23:23:26+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? ¿Compartir cuenta de streaming con tu hermana? · Parte 2/3 🤔 #Shorts» subido y programado para el 01/01/2027 a las 19:30",
+  "ruta": "shorts/que-harias-la-cuenta-compartida-1228-parte-2",
+  "cuando": "2027-01-01T19:30:00+01:00",
+  "url": "https://youtu.be/DEojEoTS6DU"
+ },
+ {
+  "t": "2026-12-30T23:23:30+00:00",
+  "tipo": "programado",
+  "texto": "«¿Qué harías? El vecino hace obras en fin de semana · Parte 1/3 🤔 #Shorts» subido y programado para el 01/01/2027 a las 21:30",
+  "ruta": "shorts/que-harias-vecino-ruidoso-reforma-1229-parte-1",
+  "cuando": "2027-01-01T21:30:00+01:00",
+  "url": "https://youtu.be/TEm6oAFPeVA"
+ },
+ {
+  "t": "2026-12-30T23:23:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-la-entrada-doble-1229-parte-1"
+ },
+ {
+  "t": "2026-12-30T23:23:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-la-mascota-perdida-1229-parte-1"
+ },
+ {
+  "t": "2026-12-30T23:23:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-la-cuenta-compartida-1228-parte-2"
+ },
+ {
+  "t": "2026-12-30T23:23:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
+  "ruta": "shorts/que-harias-vecino-ruidoso-reforma-1229-parte-1"
  }
 ]

@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Luna",
+ "escenas": [
+  {
+   "texto": "La Luna *se está yendo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48025/48025-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se aleja unos *3,8 centímetros* al año: lo que crecen tus uñas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo medimos con *láseres* y espejos que dejaron las misiones Apolo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45585/45585-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es por las mareas: *frenan* la Tierra y empujan la Luna.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tranquilo: faltan *miles de millones* de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30316/30316-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Mirarás hoy *la Luna*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9603/9603-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

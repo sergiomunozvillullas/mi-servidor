@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Abejas",
+ "escenas": [
+  {
+   "texto": "¿Sabías que las abejas *bailan* para hablar?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8597/8597-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una exploradora vuelve a la colmena y hace *un baile en forma de ocho*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4777/4777-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El ángulo del baile dice *hacia dónde* están las flores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y su duración dice *a qué distancia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14769/14769-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo descubrió Karl von Frisch y ganó el *Nobel*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8595/8595-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te imaginas el baile? *Cuéntame*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6984/6984-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

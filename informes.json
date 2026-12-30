@@ -372,5 +372,31 @@
    "MÍO: historias en estilo juguete (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "01:23",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿Qué harías? ¿Dejas subir la bici al ascensor? ·» (107 vistas/h).",
+  "funciona": [
+   "«¿Qué harías? ¿Dejas subir la bici al ascensor? ·»: 107 vistas/h",
+   "«¿Qué harías? ¿Devolverías la ropa usada? · Parte»: 30 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (6.4 M)",
+   "«¿Qué pasa si te arrancas una costra? Lo que hay debajo» (5.4 M)"
+  ],
+  "mejorar": [
+   "«¿Qué harías? Encuentras una cartera con 200 € · » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¿Qué harías? Tu vecino ensaya música a diario · » (37.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: historias en estilo juguete (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

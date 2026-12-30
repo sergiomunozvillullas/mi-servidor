@@ -634,7 +634,8 @@
   "publicar_local": "2026-12-31T12:30:00+01:00",
   "subido": "2026-12-29T23:23:39+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-30T00:23:39+00:00"
  },
  {
   "ruta": "shorts/que-harias-la-bici-plegable-1226-parte-3",
@@ -644,7 +645,8 @@
   "publicar_local": "2026-12-31T15:30:00+01:00",
   "subido": "2026-12-29T23:23:39+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-30T00:23:39+00:00"
  },
  {
   "ruta": "shorts/que-harias-la-cuenta-compartida-1228-parte-1",
@@ -654,7 +656,8 @@
   "publicar_local": "2026-12-31T19:30:00+01:00",
   "subido": "2026-12-29T23:23:39+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-30T00:23:39+00:00"
  },
  {
   "ruta": "shorts/que-harias-coche-nuevo-hermano-1226-parte-3",
@@ -664,6 +667,7 @@
   "publicar_local": "2026-12-31T21:30:00+01:00",
   "subido": "2026-12-29T23:23:39+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-30T00:23:39+00:00"
  }
 ]

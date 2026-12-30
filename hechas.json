@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-24T08:25+00:00",
-  "titulo": "Hacienda roza los 160.000 millones de IRPF 🇪🇸",
-  "slug": "1224-09-hacienda-record-recaudacion-irpf-espana"
- },
- {
-  "t": "2026-12-24T08:39+00:00",
-  "titulo": "Noticias de última hora: Navidad en Gaza y trágico rescate 🌍",
-  "slug": "1224-09-largo-el-mundo-en-4-horas-24-diciembre-2026"
- },
- {
-  "t": "2026-12-24T08:39+00:00",
-  "titulo": "Tregua comercial: EE. UU. y China pactan 6 meses más 🤝",
-  "slug": "1224-09-largo-tregua-comercial-eeuu-china-navidad"
- },
- {
-  "t": "2026-12-24T12:12+00:00",
-  "titulo": "Caos en Singapur: conductor embiste 45 vehículos 🚌",
-  "slug": "1224-13-tiroteo-singapur-autobus"
- },
- {
-  "t": "2026-12-24T12:14+00:00",
-  "titulo": "Atentado suicida en un funeral en Pakistán 🇵🇰",
-  "slug": "1224-13-atentado-pakistan-funeral"
- },
- {
-  "t": "2026-12-24T12:15+00:00",
-  "titulo": "El Supremo avala la «perspectiva del trauma» ⚖️",
-  "slug": "1224-13-supremo-perspectiva-trauma"
- },
- {
-  "t": "2026-12-24T12:16+00:00",
-  "titulo": "El combustible baja en plena Navidad ⛽",
-  "slug": "1224-13-bajada-precio-combustible"
- },
- {
   "t": "2026-12-24T12:24+00:00",
   "titulo": "El Mundo en 4 Horas: Últimas Noticias 🎄",
   "slug": "1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026"
@@ -998,5 +963,40 @@
   "t": "2026-12-30T00:29+00:00",
   "titulo": "Tensión Washington-Cuba y canje Rusia-Ucrania 🌍",
   "slug": "1230-01-largo-noticias-internacionales-30-diciembre-2026"
+ },
+ {
+  "t": "2026-12-30T04:15+00:00",
+  "titulo": "EE. UU. ataca base de drones en Cuba 🇨🇺",
+  "slug": "1230-05-ataque-eeuu-cuba-drones"
+ },
+ {
+  "t": "2026-12-30T04:17+00:00",
+  "titulo": "El impacto del ataque en Cuba 🌍",
+  "slug": "1230-05-contexto-ataque-cuba"
+ },
+ {
+  "t": "2026-12-30T04:19+00:00",
+  "titulo": "Rusia intensifica ataques en Ucrania 🇷🇺",
+  "slug": "1230-05-ataques-rusia-ucrania-ano-nuevo"
+ },
+ {
+  "t": "2026-12-30T04:20+00:00",
+  "titulo": "Hackean el código de Gemini AI 💻",
+  "slug": "1230-05-hackeo-google-gemini"
+ },
+ {
+  "t": "2026-12-30T04:22+00:00",
+  "titulo": "Líderes de IA ante el Congreso 🤖",
+  "slug": "1230-05-ceo-ia-congreso-eeuu"
+ },
+ {
+  "t": "2026-12-30T04:41+00:00",
+  "titulo": "Crisis en Cuba y tensión en Ucrania 🌍",
+  "slug": "1230-05-largo-noticias-30-diciembre-2026"
+ },
+ {
+  "t": "2026-12-30T04:41+00:00",
+  "titulo": "Ataque en Cuba: ¿Amenaza real a Florida? 🇨🇺",
+  "slug": "1230-05-largo-tension-cuba-trump-drones"
  }
 ]

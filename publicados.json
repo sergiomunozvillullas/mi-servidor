@@ -6764,7 +6764,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "shorts/1229-17-cifra-muertos-gaza-supera-setenta-y-cinco-mil",
@@ -6811,7 +6812,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "largos/1229-21-largo-ataque-eeuu-cuba-tension-onu",
@@ -6822,7 +6824,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "shorts/1229-21-ola-de-represion-en-cuba-detenciones",
@@ -6833,7 +6836,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "shorts/1229-21-segundo-ciberataque-agencia-tributaria",
@@ -6844,7 +6848,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "shorts/1229-21-la-eei-culmina-reparacion-de-emergencia",
@@ -6855,7 +6860,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "shorts/1229-21-origen-alucinaciones-parkinson-ondas-sueno",
@@ -6866,7 +6872,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "largos/1230-01-largo-noticias-internacionales-30-diciembre-2026",
@@ -6877,7 +6884,8 @@
   "subido": "2026-12-30T00:29:51+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
  },
  {
   "ruta": "shorts/1230-01-rubio-contacta-nieto-castro-cuba",
@@ -6886,6 +6894,96 @@
   "url": "https://youtu.be/FOdfNzCLZ40",
   "publicar_local": "2026-12-30T01:44:00+01:00",
   "subido": "2026-12-30T00:29:51+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
+ },
+ {
+  "ruta": "shorts/1230-01-euro-cae-minimos-frente-dolar-2026",
+  "franja": "fijo",
+  "youtube": "RhB7mu3LILQ",
+  "url": "https://youtu.be/RhB7mu3LILQ",
+  "publicar_local": "2026-12-30T05:53:50.563102+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1230-01-polemica-sistema-biometrico-fronteras-europa",
+  "franja": "fijo",
+  "youtube": "sAMpjWKsFBw",
+  "url": "https://youtu.be/sAMpjWKsFBw",
+  "publicar_local": "2026-12-30T05:53:50.563102+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-30T04:41:50+00:00"
+ },
+ {
+  "ruta": "shorts/1230-01-guatemala-nuevo-juicio-periodista-jose-ruben-zamora",
+  "franja": "fijo",
+  "youtube": "p_L1zQiSL_M",
+  "url": "https://youtu.be/p_L1zQiSL_M",
+  "publicar_local": "2026-12-30T05:53:50.563102+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1230-05-largo-noticias-30-diciembre-2026",
+  "franja": "fijo",
+  "youtube": "ArKDQehOrT4",
+  "url": "https://youtu.be/ArKDQehOrT4",
+  "publicar_local": "2026-12-30T06:06:00+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1230-05-largo-tension-cuba-trump-drones",
+  "franja": "fijo",
+  "youtube": "ZzRkBKkRUs8",
+  "url": "https://youtu.be/ZzRkBKkRUs8",
+  "publicar_local": "2026-12-30T06:26:00+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1230-05-ataque-eeuu-cuba-drones",
+  "franja": "fijo",
+  "youtube": "3dFCrdvKy_8",
+  "url": "https://youtu.be/3dFCrdvKy_8",
+  "publicar_local": "2026-12-30T05:56:00+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1230-05-contexto-ataque-cuba",
+  "franja": "fijo",
+  "youtube": "FCFeTcSeTlA",
+  "url": "https://youtu.be/FCFeTcSeTlA",
+  "publicar_local": "2026-12-30T06:16:00+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1230-05-ataques-rusia-ucrania-ano-nuevo",
+  "franja": "fijo",
+  "youtube": "UYYjFSw5nx0",
+  "url": "https://youtu.be/UYYjFSw5nx0",
+  "publicar_local": "2026-12-30T06:36:00+01:00",
+  "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

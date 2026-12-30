@@ -3496,6 +3496,48 @@
    "fecha": "2026-12-30",
    "hora": "02:44",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1230-05-largo-noticias-30-diciembre-2026",
+   "fecha": "2026-12-30",
+   "hora": "06:06",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1230-05-largo-tension-cuba-trump-drones",
+   "fecha": "2026-12-30",
+   "hora": "06:26",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-05-ataque-eeuu-cuba-drones",
+   "fecha": "2026-12-30",
+   "hora": "05:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-05-contexto-ataque-cuba",
+   "fecha": "2026-12-30",
+   "hora": "06:16",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-05-ataques-rusia-ucrania-ano-nuevo",
+   "fecha": "2026-12-30",
+   "hora": "06:36",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-05-hackeo-google-gemini",
+   "fecha": "2026-12-30",
+   "hora": "06:56",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1230-05-ceo-ia-congreso-eeuu",
+   "fecha": "2026-12-30",
+   "hora": "07:16",
+   "ahora": true
   }
  ]
 }

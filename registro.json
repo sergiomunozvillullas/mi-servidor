@@ -1,280 +1,5 @@
 [
  {
-  "t": "2026-12-24T12:24:10+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Caos en Singapur: conductor embiste 45 v, Atentado suicida en un funeral en Pakist, El Supremo avala la «perspectiva del tra, El combustible baja en plena Navidad ⛽)"
- },
- {
-  "t": "2026-12-24T12:24:14+00:00",
-  "tipo": "programado",
-  "texto": "«El Mundo en 4 Horas: Últimas Noticias 🎄» subido y programado para el 24/12/2026 a las 13:49",
-  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026",
-  "cuando": "2026-12-24T13:49:00+01:00",
-  "url": "https://youtu.be/WWf9tzbn-os"
- },
- {
-  "t": "2026-12-24T12:24:17+00:00",
-  "tipo": "programado",
-  "texto": "«Caos en Singapur: conductor embiste 45 vehículos 🚌 #Shorts» subido y programado para el 24/12/2026 a las 13:39",
-  "ruta": "shorts/1224-13-tiroteo-singapur-autobus",
-  "cuando": "2026-12-24T13:39:00+01:00",
-  "url": "https://youtu.be/Iv0M8rA-YSU"
- },
- {
-  "t": "2026-12-24T12:24:19+00:00",
-  "tipo": "programado",
-  "texto": "«Atentado suicida en un funeral en Pakistán 🇵🇰 #Shorts» subido y programado para el 24/12/2026 a las 13:59",
-  "ruta": "shorts/1224-13-atentado-pakistan-funeral",
-  "cuando": "2026-12-24T13:59:00+01:00",
-  "url": "https://youtu.be/2b1yNsm_CYo"
- },
- {
-  "t": "2026-12-24T12:24:22+00:00",
-  "tipo": "programado",
-  "texto": "«El Supremo avala la «perspectiva del trauma» ⚖️ #Shorts» subido y programado para el 24/12/2026 a las 14:19",
-  "ruta": "shorts/1224-13-supremo-perspectiva-trauma",
-  "cuando": "2026-12-24T14:19:00+01:00",
-  "url": "https://youtu.be/si6GhLzrMzc"
- },
- {
-  "t": "2026-12-24T12:24:25+00:00",
-  "tipo": "programado",
-  "texto": "«El combustible baja en plena Navidad ⛽ #Shorts» subido y programado para el 24/12/2026 a las 14:39",
-  "ruta": "shorts/1224-13-bajada-precio-combustible",
-  "cuando": "2026-12-24T14:39:00+01:00",
-  "url": "https://youtu.be/EiboBaFpuno"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1224-09-largo-el-mundo-en-4-horas-24-diciembre-2026",
-  "url": "https://youtu.be/e4rP2oLNwKE"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1224-09-largo-tregua-comercial-eeuu-china-navidad",
-  "url": "https://youtu.be/lTpXG0ppf0Y"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-09-rescate-mineros-bolivia-inundacion",
-  "url": "https://youtu.be/vngHtaAkLzc"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-09-navidad-sin-esperanza-gaza-pizzaballa",
-  "url": "https://youtu.be/dOhcDK3ACNI"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial",
-  "url": "https://youtu.be/SotKjT5KoQg"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-09-claves-tregua-comercial-eeuu-china",
-  "url": "https://youtu.be/SGqNLMY0zss"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
-  "url": "https://youtu.be/bwtyJsZi3S0"
- },
- {
-  "t": "2026-12-24T12:24:31+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026"
- },
- {
-  "t": "2026-12-24T12:24:32+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-13-tiroteo-singapur-autobus"
- },
- {
-  "t": "2026-12-24T12:24:33+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-13-atentado-pakistan-funeral"
- },
- {
-  "t": "2026-12-24T12:24:34+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-13-supremo-perspectiva-trauma"
- },
- {
-  "t": "2026-12-24T12:24:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-13-bajada-precio-combustible"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "alerta",
-  "texto": "«Dramático rescate de mineros en Bolivia ⛏️» está despegando: +28 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1224-09-rescate-mineros-bolivia-inundacion",
-  "url": "https://youtu.be/vngHtaAkLzc"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-largo-el-mundo-en-4-horas-24-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1224-09-largo-el-mundo-en-4-horas-24-diciembre-2026"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-largo-tregua-comercial-eeuu-china-navidad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1224-09-largo-tregua-comercial-eeuu-china-navidad"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-rescate-mineros-bolivia-inundacion» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-09-rescate-mineros-bolivia-inundacion"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-navidad-sin-esperanza-gaza-pizzaballa» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-09-navidad-sin-esperanza-gaza-pizzaballa"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-eeuu-china-prorroga-tregua-comercial» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-09-eeuu-china-prorroga-tregua-comercial"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-claves-tregua-comercial-eeuu-china» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-09-claves-tregua-comercial-eeuu-china"
- },
- {
-  "t": "2026-12-24T12:24:36+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1224-09-hacienda-record-recaudacion-irpf-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana"
- },
- {
-  "t": "2026-12-24T16:35:40+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Histórico: La ONU nombra a su primera lí, El reto de la nueva líder de la ONU 🏛️, Atentado suicida en un funeral en Pakist, Retiran más de 80 productos de pimienta )"
- },
- {
-  "t": "2026-12-24T16:35:44+00:00",
-  "tipo": "programado",
-  "texto": "«El Mundo en 4 Horas: Últimas Noticias 🎄» subido y programado para el 24/12/2026 a las 18:00",
-  "ruta": "largos/1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026",
-  "cuando": "2026-12-24T18:00:00+01:00",
-  "url": "https://youtu.be/d2IssgT5gFA"
- },
- {
-  "t": "2026-12-24T16:35:46+00:00",
-  "tipo": "programado",
-  "texto": "«La ONU nombra a su primera líder interina en plena crisis 🌐» subido y programado para el 24/12/2026 a las 18:20",
-  "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard",
-  "cuando": "2026-12-24T18:20:00+01:00",
-  "url": "https://youtu.be/KrUw9GOZlbs"
- },
- {
-  "t": "2026-12-24T16:35:49+00:00",
-  "tipo": "programado",
-  "texto": "«Histórico: La ONU nombra a su primera líder 🌍 #Shorts» subido y programado para el 24/12/2026 a las 17:50",
-  "ruta": "shorts/1224-17-onu-nombra-lider-temporal",
-  "cuando": "2026-12-24T17:50:00+01:00",
-  "url": "https://youtu.be/f-wdp3XsFfI"
- },
- {
-  "t": "2026-12-24T16:35:51+00:00",
-  "tipo": "programado",
-  "texto": "«El reto de la nueva líder de la ONU 🏛️ #Shorts» subido y programado para el 24/12/2026 a las 18:10",
-  "ruta": "shorts/1224-17-contexto-liderazgo-onu",
-  "cuando": "2026-12-24T18:10:00+01:00",
-  "url": "https://youtu.be/iiID5smm_mQ"
- },
- {
-  "t": "2026-12-24T16:35:54+00:00",
-  "tipo": "programado",
-  "texto": "«Atentado suicida en un funeral en Pakistán 🇵🇰 #Shorts» subido y programado para el 24/12/2026 a las 18:30",
-  "ruta": "shorts/1224-17-atentado-funeral-pakistan",
-  "cuando": "2026-12-24T18:30:00+01:00",
-  "url": "https://youtu.be/23UsH7jPjcE"
- },
- {
-  "t": "2026-12-24T16:35:57+00:00",
-  "tipo": "programado",
-  "texto": "«Retiran más de 80 productos de pimienta 🌶️ #Shorts» subido y programado para el 24/12/2026 a las 18:50",
-  "ruta": "shorts/1224-17-alerta-pimienta-toxica",
-  "cuando": "2026-12-24T18:50:00+01:00",
-  "url": "https://youtu.be/3K6ByKx-WZ0"
- },
- {
-  "t": "2026-12-24T16:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1224-13-largo-el-mundo-en-4-horas-24-diciembre-2026",
-  "url": "https://youtu.be/WWf9tzbn-os"
- },
- {
-  "t": "2026-12-24T16:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-13-tiroteo-singapur-autobus",
-  "url": "https://youtu.be/Iv0M8rA-YSU"
- },
- {
-  "t": "2026-12-24T16:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-13-atentado-pakistan-funeral",
-  "url": "https://youtu.be/2b1yNsm_CYo"
- },
- {
-  "t": "2026-12-24T16:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-13-supremo-perspectiva-trauma",
-  "url": "https://youtu.be/si6GhLzrMzc"
- },
- {
-  "t": "2026-12-24T16:36:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1224-13-bajada-precio-combustible",
-  "url": "https://youtu.be/EiboBaFpuno"
- },
- {
-  "t": "2026-12-24T16:36:02+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026"
- },
- {
-  "t": "2026-12-24T16:36:03+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1224-17-largo-onu-lider-interina-catherine-pollard"
- },
- {
   "t": "2026-12-24T16:36:04+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3619,5 +3344,123 @@
   "tipo": "borrado",
   "texto": "MP4 de «1230-01-polemica-sistema-biometrico-fronteras-europa» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1230-01-polemica-sistema-biometrico-fronteras-europa"
+ },
+ {
+  "t": "2026-12-30T08:32:27+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 3 vídeos nuevos (Netanyahu se niega a abandonar su reside, El impacto de la negativa de Netanyahu 🇮, China expande su presencia en el Mar de )"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1230-01-euro-cae-minimos-frente-dolar-2026",
+  "url": "https://youtu.be/RhB7mu3LILQ"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1230-01-polemica-sistema-biometrico-fronteras-europa",
+  "url": "https://youtu.be/sAMpjWKsFBw"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1230-01-guatemala-nuevo-juicio-periodista-jose-ruben-zamora",
+  "url": "https://youtu.be/p_L1zQiSL_M"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1230-05-largo-noticias-30-diciembre-2026",
+  "url": "https://youtu.be/ArKDQehOrT4"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1230-05-largo-tension-cuba-trump-drones",
+  "url": "https://youtu.be/ZzRkBKkRUs8"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1230-05-ataque-eeuu-cuba-drones",
+  "url": "https://youtu.be/3dFCrdvKy_8"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1230-05-contexto-ataque-cuba",
+  "url": "https://youtu.be/FCFeTcSeTlA"
+ },
+ {
+  "t": "2026-12-30T08:32:34+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1230-05-ataques-rusia-ucrania-ano-nuevo",
+  "url": "https://youtu.be/UYYjFSw5nx0"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "alerta",
+  "texto": "«La NASA inicia las pruebas del cohete de Artemis III 🚀» está despegando: +24 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1229-17-nasa-ensayos-cohete-artemis-tres",
+  "url": "https://youtu.be/n13suoqrIDg"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "alerta",
+  "texto": "«El rey encarga la investidura a Feijóo 🏛️» está despegando: +98 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/1229-17-rey-encarga-investidura-a-feijoo",
+  "url": "https://youtu.be/yGAXhyxYZqs"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-01-euro-cae-minimos-frente-dolar-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-01-euro-cae-minimos-frente-dolar-2026"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-01-guatemala-nuevo-juicio-periodista-jose-ruben-zamora» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-01-guatemala-nuevo-juicio-periodista-jose-ruben-zamora"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-05-largo-noticias-30-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1230-05-largo-noticias-30-diciembre-2026"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-05-largo-tension-cuba-trump-drones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1230-05-largo-tension-cuba-trump-drones"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-05-ataque-eeuu-cuba-drones» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-05-ataque-eeuu-cuba-drones"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-05-contexto-ataque-cuba» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-05-contexto-ataque-cuba"
+ },
+ {
+  "t": "2026-12-30T08:32:35+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-05-ataques-rusia-ucrania-ano-nuevo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-05-ataques-rusia-ucrania-ano-nuevo"
  }
 ]

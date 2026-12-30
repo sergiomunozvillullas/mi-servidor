@@ -6908,7 +6908,8 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  },
  {
   "ruta": "shorts/1230-01-polemica-sistema-biometrico-fronteras-europa",
@@ -6931,7 +6932,8 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  },
  {
   "ruta": "largos/1230-05-largo-noticias-30-diciembre-2026",
@@ -6942,7 +6944,8 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  },
  {
   "ruta": "largos/1230-05-largo-tension-cuba-trump-drones",
@@ -6953,7 +6956,8 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  },
  {
   "ruta": "shorts/1230-05-ataque-eeuu-cuba-drones",
@@ -6964,7 +6968,8 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  },
  {
   "ruta": "shorts/1230-05-contexto-ataque-cuba",
@@ -6975,7 +6980,8 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  },
  {
   "ruta": "shorts/1230-05-ataques-rusia-ucrania-ano-nuevo",
@@ -6986,6 +6992,7 @@
   "subido": "2026-12-30T04:41:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-30T08:32:27+00:00"
  }
 ]

@@ -19,6 +19,9 @@ bp = Blueprint("terminal", __name__)
 sock = Sock()
 
 
+ABIERTAS = 0  # terminales abiertas ahora (la limpieza de memoria no reinicia si hay alguna)
+
+
 def init_app(app):
     app.register_blueprint(bp)
     sock.init_app(app)
@@ -92,6 +95,8 @@ def terminal_ws(ws):
                 pass
 
     threading.Thread(target=leer_bash, daemon=True).start()
+    global ABIERTAS
+    ABIERTAS += 1
     try:
         while vivo.is_set():
             msg = ws.receive(timeout=5)
@@ -106,6 +111,7 @@ def terminal_ws(ws):
     except Exception:
         pass
     finally:
+        ABIERTAS -= 1
         vivo.clear()
         try:
             os.kill(pid, signal.SIGHUP)

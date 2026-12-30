@@ -1107,5 +1107,31 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "01:29",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El impacto del ataque a Cuba 📉» (44 vistas/h).",
+  "funciona": [
+   "«El impacto del ataque a Cuba 📉»: 44 vistas/h",
+   "«El historial de tensión EE. UU.-Cuba 🚢»: 41 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (6.4 M)",
+   "«¿Qué pasa si te arrancas una costra? Lo que hay debajo» (5.4 M)"
+  ],
+  "mejorar": [
+   "«Ataque de EE.UU. a Cuba: claves y reacciones int» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

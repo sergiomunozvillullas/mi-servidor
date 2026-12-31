@@ -2120,7 +2120,8 @@
   "subido": "2026-12-31T07:42:01+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T14:40:23+00:00"
  },
  {
   "ruta": "shorts/cn-el-secreto-del-su-57",
@@ -2131,7 +2132,8 @@
   "subido": "2026-12-31T07:42:01+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T14:40:23+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-296-air-france",
@@ -2142,7 +2144,8 @@
   "subido": "2026-12-31T07:42:01+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T14:40:23+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-965-american-airlines",
@@ -2151,6 +2154,51 @@
   "url": "https://youtu.be/2_sbaRZAc8U",
   "publicar_local": "2026-12-31T14:00:00+01:00",
   "subido": "2026-12-31T07:42:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-31T14:40:23+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-1285-arrow-air",
+  "franja": "fijo",
+  "youtube": "3WV7ulx1peI",
+  "url": "https://youtu.be/3WV7ulx1peI",
+  "publicar_local": "2026-12-31T19:30:00+01:00",
+  "subido": "2026-12-31T14:40:23+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-aeropuerto-charles-de-gaulle",
+  "franja": "fijo",
+  "youtube": "tZUJQnc1ehY",
+  "url": "https://youtu.be/tZUJQnc1ehY",
+  "publicar_local": "2026-12-31T21:00:00+01:00",
+  "subido": "2026-12-31T14:40:23+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-214-pan-am",
+  "franja": "fijo",
+  "youtube": "pMuCJsUj1ZM",
+  "url": "https://youtu.be/pMuCJsUj1ZM",
+  "publicar_local": "2026-12-31T22:30:00+01:00",
+  "subido": "2026-12-31T14:40:23+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-603-aeroperu-tragedia-pacifico",
+  "franja": "fijo",
+  "youtube": "GIcorB4Kt-M",
+  "url": "https://youtu.be/GIcorB4Kt-M",
+  "publicar_local": "2026-12-31T20:30:00+01:00",
+  "subido": "2026-12-31T14:40:23+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

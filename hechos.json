@@ -1440,5 +1440,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-965-american-airlines",
   "titulo": "La tragedia del vuelo 965: errores fatales en Cali"
+ },
+ {
+  "t": "2026-12-31T14:25+00:00",
+  "tema": "Vuelo 1285 de Arrow Air",
+  "formato": "vertical",
+  "slug": "cn-vuelo-1285-arrow-air",
+  "titulo": "La tragedia oculta del vuelo 1285 de Arrow Air ✈️"
+ },
+ {
+  "t": "2026-12-31T14:28+00:00",
+  "tema": "Aeropuerto de París-Charles de Gaulle",
+  "formato": "vertical",
+  "slug": "cn-aeropuerto-charles-de-gaulle",
+  "titulo": "El gigante de París: Charles de Gaulle ✈️"
+ },
+ {
+  "t": "2026-12-31T14:32+00:00",
+  "tema": "Vuelo 214 de Pan Am",
+  "formato": "vertical",
+  "slug": "cn-vuelo-214-pan-am",
+  "titulo": "El rayo que derribó al vuelo 214 ⚡"
+ },
+ {
+  "t": "2026-12-31T14:40+00:00",
+  "tema": "Vuelo 603 de Aeroperú",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-603-aeroperu-tragedia-pacifico",
+  "titulo": "La cinta adhesiva que condenó al vuelo 603 de Aeroperú ⚠️"
  }
 ]

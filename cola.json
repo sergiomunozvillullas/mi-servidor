@@ -1032,6 +1032,26 @@
    "ruta": "largos/cn-vuelo-965-american-airlines",
    "fecha": "2026-12-31",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-1285-arrow-air",
+   "fecha": "2026-12-31",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-charles-de-gaulle",
+   "fecha": "2026-12-31",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-214-pan-am",
+   "fecha": "2026-12-31",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-603-aeroperu-tragedia-pacifico",
+   "fecha": "2026-12-31",
+   "hora": "20:30"
   }
  ]
 }

@@ -678,7 +678,8 @@
   "publicar_local": "2027-01-01T12:30:00+01:00",
   "subido": "2026-12-30T23:23:18+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-31T00:23:19+00:00"
  },
  {
   "ruta": "shorts/que-harias-la-mascota-perdida-1229-parte-1",
@@ -688,7 +689,8 @@
   "publicar_local": "2027-01-01T15:30:00+01:00",
   "subido": "2026-12-30T23:23:18+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-31T00:23:19+00:00"
  },
  {
   "ruta": "shorts/que-harias-la-cuenta-compartida-1228-parte-2",
@@ -698,7 +700,8 @@
   "publicar_local": "2027-01-01T19:30:00+01:00",
   "subido": "2026-12-30T23:23:18+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-31T00:23:19+00:00"
  },
  {
   "ruta": "shorts/que-harias-vecino-ruidoso-reforma-1229-parte-1",
@@ -708,6 +711,7 @@
   "publicar_local": "2027-01-01T21:30:00+01:00",
   "subido": "2026-12-30T23:23:18+00:00",
   "estado": "private",
-  "listas_ok": true
+  "listas_ok": true,
+  "borrado": "2026-12-31T00:23:19+00:00"
  }
 ]

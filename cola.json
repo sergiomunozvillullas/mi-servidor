@@ -3648,24 +3648,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1231-05-contexto-ataque-huties",
-   "fecha": "2026-12-31",
-   "hora": "06:00",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-05-hackeo-google-gemini",
-   "fecha": "2026-12-31",
-   "hora": "06:20",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-05-suspension-kucherov-nhl",
-   "fecha": "2026-12-31",
-   "hora": "06:40",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1231-09-largo-mundo-en-4-horas-31-dic-2026",
    "fecha": "2026-12-31",
    "hora": "10:21",
@@ -3747,6 +3729,36 @@
    "ruta": "shorts/1231-13-eventos-astronomicos-espaciales-ano-2027",
    "fecha": "2026-12-31",
    "hora": "15:23",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-17-largo-noticias-31-diciembre-2026-tarde",
+   "fecha": "2026-12-31",
+   "hora": "17:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-17-xi-jinping-pide-reunificacion-taiwan-ano-nuevo",
+   "fecha": "2026-12-31",
+   "hora": "17:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-17-israel-ciudades-abren-refugios-tension-iran",
+   "fecha": "2026-12-31",
+   "hora": "18:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-17-hungria-conmocion-asesinato-nina-romani",
+   "fecha": "2026-12-31",
+   "hora": "18:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-17-navegadores-boton-privacidad-2027",
+   "fecha": "2026-12-31",
+   "hora": "18:43",
    "ahora": true
   }
  ]

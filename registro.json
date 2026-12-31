@@ -1,123 +1,5 @@
 [
  {
-  "t": "2026-12-25T20:29:50+00:00",
-  "tipo": "programado",
-  "texto": "«Irán amenaza con paralizar el petróleo si EE. UU. ataca 🛢️ #Shorts» subido y programado para el 25/12/2026 a las 21:41",
-  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio",
-  "cuando": "2026-12-25T21:41:43.914010+01:00",
-  "url": "https://youtu.be/GPE2Rc0sCt0"
- },
- {
-  "t": "2026-12-25T20:29:52+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia frustra un atentado contra un alto militar en Moscú 🚨 #Shorts» subido y programado para el 25/12/2026 a las 21:41",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
-  "cuando": "2026-12-25T21:41:43.914010+01:00",
-  "url": "https://youtu.be/EaFNkYeBUQA"
- },
- {
-  "t": "2026-12-25T20:29:54+00:00",
-  "tipo": "programado",
-  "texto": "«Huelga nacional de repartidores de comida en plena Navidad 📦 #Shorts» subido y programado para el 25/12/2026 a las 21:41",
-  "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana",
-  "cuando": "2026-12-25T21:41:43.914010+01:00",
-  "url": "https://youtu.be/nSTAqSGbmJY"
- },
- {
-  "t": "2026-12-25T20:29:57+00:00",
-  "tipo": "programado",
-  "texto": "«Sánchez se despide de las tropas y destaca abordaje a barco ruso 🇪🇸 #Shorts» subido y programado para el 25/12/2026 a las 21:41",
-  "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso",
-  "cuando": "2026-12-25T21:41:43.914010+01:00",
-  "url": "https://youtu.be/R8WDQyE2mg4"
- },
- {
-  "t": "2026-12-25T20:30:00+00:00",
-  "tipo": "programado",
-  "texto": "«Crisis en Finlandia y mensajes de Navidad 🎄» subido y programado para el 25/12/2026 a las 21:41",
-  "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026",
-  "cuando": "2026-12-25T21:41:43.914010+01:00",
-  "url": "https://youtu.be/dB3xhLDOkUA"
- },
- {
-  "t": "2026-12-25T20:30:07+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-13-largo-mundo-en-4-horas-25-diciembre-2026"
- },
- {
-  "t": "2026-12-25T20:30:08+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio"
- },
- {
-  "t": "2026-12-25T20:30:08+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu"
- },
- {
-  "t": "2026-12-25T20:30:10+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana"
- },
- {
-  "t": "2026-12-25T20:30:10+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso"
- },
- {
-  "t": "2026-12-25T20:30:11+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026"
- },
- {
-  "t": "2026-12-25T20:30:11+00:00",
-  "tipo": "alerta",
-  "texto": "«Veinte muertos en una fábrica militar en Serbia 💥» está despegando: +29 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia",
-  "url": "https://youtu.be/VZtBjrwv6PI"
- },
- {
-  "t": "2026-12-25T20:30:11+00:00",
-  "tipo": "alerta",
-  "texto": "«León XIV pide paz y dignidad en su segunda Navidad 🇻🇦» está despegando: +25 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz",
-  "url": "https://youtu.be/BKSzt-hb_Xk"
- },
- {
-  "t": "2026-12-25T20:30:11+00:00",
-  "tipo": "alerta",
-  "texto": "«El impacto del nuevo misil ucraniano 🎯» está despegando: +23 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1225-09-contexto-misil-ucrania",
-  "url": "https://youtu.be/7Wdd2T-Axo0"
- },
- {
-  "t": "2026-12-25T20:30:11+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump frenará la exportación de chips IA 💻» está despegando: +20 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
-  "url": "https://youtu.be/p4_Lkcpzj-U"
- },
- {
-  "t": "2026-12-26T00:30:09+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Tragedia en Francia: un hombre lanza a d, El impacto de la violencia machista en F, Tensión en Europa: Finlandia confirma mi, Caos en EE. UU.: tormenta invernal arrui, China alerta de caos por las nuevas rest)"
- },
- {
-  "t": "2026-12-26T00:30:13+00:00",
-  "tipo": "programado",
-  "texto": "«Finlandia confirma que derribó un misil ruso 🚨» subido y programado para el 26/12/2026 a las 01:42",
-  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso",
-  "cuando": "2026-12-26T01:42:09.698262+01:00",
-  "url": "https://youtu.be/AsX4_mIIWsg"
- },
- {
   "t": "2026-12-26T00:30:15+00:00",
   "tipo": "programado",
   "texto": "«¡Crisis en Finlandia por un misil ruso! 🚨 #Shorts» subido y programado para el 26/12/2026 a las 01:42",
@@ -3463,5 +3345,11 @@
   "tipo": "borrado",
   "texto": "MP4 de «1231-05-largo-ataques-huties-arabia-saudi-iran» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran"
+ },
+ {
+  "t": "2026-12-31T16:28:19+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Xi pide la reunificación con Taiwán en s, Ciudades en Israel abren refugios ante e, Conmoción en Hungría por el asesinato a , Los navegadores deberán incluir un botón)"
  }
 ]

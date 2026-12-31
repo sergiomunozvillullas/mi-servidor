@@ -1133,5 +1133,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "01:45",
+  "auto": true,
+  "resumen": "Lo que mejor va: «Marco Rubio contacta al nieto de Raúl Castro tra» (38 vistas/h).",
+  "funciona": [
+   "«Marco Rubio contacta al nieto de Raúl Castro tra»: 38 vistas/h",
+   "«El historial de tensión EE. UU.-Cuba 🚢»: 22 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (6.9 M)",
+   "«¿Por qué DOCTOR DOOM se llama MUERTE en España? 💀» (3.7 M)"
+  ],
+  "mejorar": [
+   "«El impacto del ataque en Cuba 🌍» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Al menos 62 muertos en disturbios en Papúa, Indo» (35.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: navidad curiosidades, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

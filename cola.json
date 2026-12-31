@@ -3528,42 +3528,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1230-13-largo-mundo-en-4-horas-30-diciembre-2026",
-   "fecha": "2026-12-30",
-   "hora": "14:11",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1230-13-largo-trump-cuba-ataque-aereo",
-   "fecha": "2026-12-30",
-   "hora": "14:31",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1230-13-trump-promete-cuba-libre",
-   "fecha": "2026-12-30",
-   "hora": "14:01",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1230-13-contexto-ataque-cuba",
-   "fecha": "2026-12-30",
-   "hora": "14:21",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1230-13-rusia-ataca-ucrania-tregua",
-   "fecha": "2026-12-30",
-   "hora": "14:41",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1230-13-ataque-petrolero-arabia",
-   "fecha": "2026-12-30",
-   "hora": "15:01",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1230-17-largo-mundo-en-4-horas-30-diciembre-2026",
    "fecha": "2026-12-30",
    "hora": "18:03",
@@ -3627,6 +3591,48 @@
    "ruta": "shorts/1230-21-escandalo-gucci-video-filtrado-clientes-vacas",
    "fecha": "2026-12-30",
    "hora": "22:47",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-01-largo-el-mundo-en-4-horas-31-dic-2026",
+   "fecha": "2026-12-31",
+   "hora": "02:10",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-01-largo-alto-el-fuego-ucrania-rusia",
+   "fecha": "2026-12-31",
+   "hora": "02:30",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo",
+   "fecha": "2026-12-31",
+   "hora": "02:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania",
+   "fecha": "2026-12-31",
+   "hora": "02:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+   "fecha": "2026-12-31",
+   "hora": "02:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-01-ataque-huti-arabia-saudi-riad",
+   "fecha": "2026-12-31",
+   "hora": "03:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia",
+   "fecha": "2026-12-31",
+   "hora": "03:20",
    "ahora": true
   }
  ]

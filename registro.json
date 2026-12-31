@@ -1,24 +1,5 @@
 [
  {
-  "t": "2026-12-24T20:29:59+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1224-21-largo-el-mundo-en-4-horas-24-dic-2026"
- },
- {
-  "t": "2026-12-24T20:30:00+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1224-21-emergencia-navidena-en-la-estacion-espacial"
- },
- {
-  "t": "2026-12-24T20:30:01+00:00",
-  "tipo": "alerta",
-  "texto": "«El combustible baja en plena Navidad ⛽» está despegando: +129 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1224-13-bajada-precio-combustible",
-  "url": "https://youtu.be/EiboBaFpuno"
- },
- {
   "t": "2026-12-24T20:30:01+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1224-17-largo-el-mundo-en-4-horas-24-diciembre-2026» borrado de GitHub (ya está en YouTube)",
@@ -3362,5 +3343,209 @@
   "texto": "«Marco Rubio contacta al nieto de Raúl Castro tras el ataque 🇨🇺» está despegando: +231 vistas en la última hora (×7 su media)",
   "ruta": "shorts/1230-01-rubio-contacta-nieto-castro-cuba",
   "url": "https://youtu.be/FOdfNzCLZ40"
+ },
+ {
+  "t": "2026-12-31T00:45:50+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Entra en vigor el alto el fuego de Año N, Las claves del alto el fuego de Año Nuev, Tensión en la ONU tras el ataque de EE. , Ataques de los hutíes dejan dos muertos , Putin pide disculpas por un misil que cr)"
+ },
+ {
+  "t": "2026-12-31T00:45:54+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques de EE. UU. a Cuba y tormentas en California 🇨🇺» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "largos/1230-17-largo-mundo-en-4-horas-30-diciembre-2026",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/cv6pK2ulmxw"
+ },
+ {
+  "t": "2026-12-31T00:45:56+00:00",
+  "tipo": "programado",
+  "texto": "«California bajo amenaza: tormenta extrema ⛈️» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "largos/1230-17-largo-tormenta-historica-california",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/Ie9xnNgA53c"
+ },
+ {
+  "t": "2026-12-31T00:45:59+00:00",
+  "tipo": "programado",
+  "texto": "«California bajo amenaza de inundaciones 🌊 #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-17-tormenta-historica-california",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/DYeRl3PjfB8"
+ },
+ {
+  "t": "2026-12-31T00:46:01+00:00",
+  "tipo": "programado",
+  "texto": "«El peligro tras la tormenta ⛈️ #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-17-impacto-tormenta-california",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/a3-govYE188"
+ },
+ {
+  "t": "2026-12-31T00:46:03+00:00",
+  "tipo": "programado",
+  "texto": "«Masacre de cristianos en Mozambique 🕊️ #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-17-terror-en-mozambique",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/8fMygHfA7d8"
+ },
+ {
+  "t": "2026-12-31T00:46:06+00:00",
+  "tipo": "programado",
+  "texto": "«Roban código de inteligencia artificial 🤖 #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-17-hackeo-google-gemini",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/sPfc-jfCfAI"
+ },
+ {
+  "t": "2026-12-31T00:46:08+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: 30 de diciembre 🌪️» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "largos/1230-21-largo-el-mundo-en-4-horas-30-dic-2026",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/UpFYagfYIhA"
+ },
+ {
+  "t": "2026-12-31T00:46:11+00:00",
+  "tipo": "programado",
+  "texto": "«La Fed prevé más subidas de tipos y Wall Street cae 📉 #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-21-fed-preve-nuevas-subidas-tipos-wall-street-cae",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/-DKwtqciECI"
+ },
+ {
+  "t": "2026-12-31T00:46:14+00:00",
+  "tipo": "programado",
+  "texto": "«Escándalo con el jefe de IA de Meta tras graves insultos 🤖 #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-21-jefe-ia-meta-polemica-insultos-humanos-disculpa",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/oAEWzofugZY"
+ },
+ {
+  "t": "2026-12-31T00:46:16+00:00",
+  "tipo": "programado",
+  "texto": "«PlayStation entrenará su IA con datos de usuarios 🎮 #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-21-playstation-usara-datos-personales-entrenar-ia",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/UXTA3JtNTQo"
+ },
+ {
+  "t": "2026-12-31T00:46:19+00:00",
+  "tipo": "programado",
+  "texto": "«Escándalo en Gucci: vídeo filtrado insulta a clientes 👜 #Shorts» subido y programado para el 31/12/2026 a las 01:57",
+  "ruta": "shorts/1230-21-escandalo-gucci-video-filtrado-clientes-vacas",
+  "cuando": "2026-12-31T01:57:50.885547+01:00",
+  "url": "https://youtu.be/JIjhjVFcDqE"
+ },
+ {
+  "t": "2026-12-31T00:46:21+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques en Ucrania y tensión con Cuba 🌍» subido y programado para el 31/12/2026 a las 02:10",
+  "ruta": "largos/1231-01-largo-el-mundo-en-4-horas-31-dic-2026",
+  "cuando": "2026-12-31T02:10:00+01:00",
+  "url": "https://youtu.be/60rXMjUxNvY"
+ },
+ {
+  "t": "2026-12-31T00:46:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1230-17-largo-mundo-en-4-horas-30-diciembre-2026"
+ },
+ {
+  "t": "2026-12-31T00:46:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1230-17-largo-tormenta-historica-california"
+ },
+ {
+  "t": "2026-12-31T00:46:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-17-tormenta-historica-california"
+ },
+ {
+  "t": "2026-12-31T00:46:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-17-impacto-tormenta-california"
+ },
+ {
+  "t": "2026-12-31T00:46:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-17-terror-en-mozambique"
+ },
+ {
+  "t": "2026-12-31T00:46:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-17-hackeo-google-gemini"
+ },
+ {
+  "t": "2026-12-31T00:46:36+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1230-21-largo-el-mundo-en-4-horas-30-dic-2026"
+ },
+ {
+  "t": "2026-12-31T00:46:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-21-fed-preve-nuevas-subidas-tipos-wall-street-cae"
+ },
+ {
+  "t": "2026-12-31T00:46:37+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-21-jefe-ia-meta-polemica-insultos-humanos-disculpa"
+ },
+ {
+  "t": "2026-12-31T00:46:38+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-21-playstation-usara-datos-personales-entrenar-ia"
+ },
+ {
+  "t": "2026-12-31T00:46:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1230-21-escandalo-gucci-video-filtrado-clientes-vacas"
+ },
+ {
+  "t": "2026-12-31T00:46:39+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1231-01-largo-el-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2026-12-31T00:46:48+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2026-12-31T00:46:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-17-largo-mundo-en-4-horas-30-diciembre-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1230-17-largo-mundo-en-4-horas-30-diciembre-2026"
+ },
+ {
+  "t": "2026-12-31T00:46:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-17-tormenta-historica-california» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-17-tormenta-historica-california"
+ },
+ {
+  "t": "2026-12-31T00:46:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-17-impacto-tormenta-california» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-17-impacto-tormenta-california"
+ },
+ {
+  "t": "2026-12-31T00:46:48+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1230-17-terror-en-mozambique» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1230-17-terror-en-mozambique"
  }
 ]

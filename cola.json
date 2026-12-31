@@ -3634,6 +3634,42 @@
    "fecha": "2026-12-31",
    "hora": "03:20",
    "ahora": true
+  },
+  {
+   "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026",
+   "fecha": "2026-12-31",
+   "hora": "05:50",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran",
+   "fecha": "2026-12-31",
+   "hora": "06:10",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-05-ataque-huties-arabia-saudi",
+   "fecha": "2026-12-31",
+   "hora": "05:40",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-05-contexto-ataque-huties",
+   "fecha": "2026-12-31",
+   "hora": "06:00",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-05-hackeo-google-gemini",
+   "fecha": "2026-12-31",
+   "hora": "06:20",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-05-suspension-kucherov-nhl",
+   "fecha": "2026-12-31",
+   "hora": "06:40",
+   "ahora": true
   }
  ]
 }

@@ -7016,7 +7016,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "shorts/1230-17-tormenta-historica-california",
@@ -7063,7 +7064,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "largos/1230-21-largo-el-mundo-en-4-horas-30-dic-2026",
@@ -7074,7 +7076,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "shorts/1230-21-fed-preve-nuevas-subidas-tipos-wall-street-cae",
@@ -7085,7 +7088,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "shorts/1230-21-jefe-ia-meta-polemica-insultos-humanos-disculpa",
@@ -7096,7 +7100,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "shorts/1230-21-playstation-usara-datos-personales-entrenar-ia",
@@ -7107,7 +7112,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "shorts/1230-21-escandalo-gucci-video-filtrado-clientes-vacas",
@@ -7118,7 +7124,8 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  },
  {
   "ruta": "largos/1231-01-largo-el-mundo-en-4-horas-31-dic-2026",
@@ -7129,6 +7136,7 @@
   "subido": "2026-12-31T00:45:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T04:25:20+00:00"
  }
 ]

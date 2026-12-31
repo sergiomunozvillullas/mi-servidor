@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-25T12:20+00:00",
-  "titulo": "Sánchez se despide de las tropas y destaca abordaje a barco ruso 🇪🇸",
-  "slug": "1225-13-sanchez-despedida-tropas-buque-ruso"
- },
- {
-  "t": "2026-12-25T12:34+00:00",
-  "titulo": "El mundo en 4 horas: Navidad 2026 🎄",
-  "slug": "1225-13-largo-mundo-en-4-horas-25-diciembre-2026"
- },
- {
-  "t": "2026-12-25T16:12+00:00",
-  "titulo": "¡Crisis en Finlandia por un misil ruso! 🚨",
-  "slug": "1225-17-finlandia-misil-ruso"
- },
- {
-  "t": "2026-12-25T16:14+00:00",
-  "titulo": "¿Qué significa el misil derribado? 🎯",
-  "slug": "1225-17-contexto-misil-finlandia"
- },
- {
-  "t": "2026-12-25T16:16+00:00",
-  "titulo": "La advertencia del rey Carlos III sobre la IA 🤖",
-  "slug": "1225-17-rey-carlos-ia-navidad"
- },
- {
-  "t": "2026-12-25T16:18+00:00",
-  "titulo": "China amenaza a Trump por los chips 💻",
-  "slug": "1225-17-china-avisa-trump-chips"
- },
- {
-  "t": "2026-12-25T16:33+00:00",
-  "titulo": "Crisis en Finlandia y mensajes de Navidad 🎄",
-  "slug": "1225-17-largo-noticias-25-diciembre-2026"
- },
- {
   "t": "2026-12-25T16:33+00:00",
   "titulo": "Finlandia confirma que derribó un misil ruso 🚨",
   "slug": "1225-17-largo-finlandia-confirma-misil-ruso"
@@ -998,5 +963,40 @@
   "t": "2026-12-31T04:25+00:00",
   "titulo": "Ataques hutíes sacuden Arabia Saudí 🚨",
   "slug": "1231-05-largo-ataques-huties-arabia-saudi-iran"
+ },
+ {
+  "t": "2026-12-31T08:17+00:00",
+  "titulo": "Tensión máxima en la ONU por el ataque a Cuba 🇨🇺",
+  "slug": "1231-09-ataque-eeuu-cuba-onu"
+ },
+ {
+  "t": "2026-12-31T08:20+00:00",
+  "titulo": "Las dudas tras el ataque de EE.UU. a Cuba 🔍",
+  "slug": "1231-09-contexto-ataque-cuba-trump"
+ },
+ {
+  "t": "2026-12-31T08:22+00:00",
+  "titulo": "Ataque con drones deja víctimas en un hotel en Sudán 🇸🇩",
+  "slug": "1231-09-ataque-hotel-sudan"
+ },
+ {
+  "t": "2026-12-31T08:24+00:00",
+  "titulo": "Trump impone aranceles al cobre y sacude los mercados 📉",
+  "slug": "1231-09-aranceles-cobre-eeuu"
+ },
+ {
+  "t": "2026-12-31T08:27+00:00",
+  "titulo": "Histórica suspensión del Desfile de las Rosas por tormentas 🌧️",
+  "slug": "1231-09-tormentas-california-desfile"
+ },
+ {
+  "t": "2026-12-31T08:56+00:00",
+  "titulo": "Tensión mundial: EEUU ataca Cuba y purga en Irán 🌍",
+  "slug": "1231-09-largo-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2026-12-31T08:56+00:00",
+  "titulo": "Ataque de EE. UU. a Cuba: choque total en la ONU 🌐",
+  "slug": "1231-09-largo-ataque-eeuu-cuba-tension-onu"
  }
 ]

@@ -7138,5 +7138,94 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2026-12-31T04:25:20+00:00"
+ },
+ {
+  "ruta": "largos/1231-01-largo-alto-el-fuego-ucrania-rusia",
+  "franja": "fijo",
+  "youtube": "_7I8z_ng2Uo",
+  "url": "https://youtu.be/_7I8z_ng2Uo",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo",
+  "franja": "fijo",
+  "youtube": "G6qg392iyck",
+  "url": "https://youtu.be/G6qg392iyck",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania",
+  "franja": "fijo",
+  "youtube": "ijleAySwKyA",
+  "url": "https://youtu.be/ijleAySwKyA",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+  "franja": "fijo",
+  "youtube": "gXX6OF53XTI",
+  "url": "https://youtu.be/gXX6OF53XTI",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-31T08:56:26+00:00"
+ },
+ {
+  "ruta": "shorts/1231-01-ataque-huti-arabia-saudi-riad",
+  "franja": "fijo",
+  "youtube": "YFcplCPyDdc",
+  "url": "https://youtu.be/YFcplCPyDdc",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia",
+  "franja": "fijo",
+  "youtube": "iKA9wNDyAys",
+  "url": "https://youtu.be/iKA9wNDyAys",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026",
+  "franja": "fijo",
+  "youtube": "ELHDtxUmFfQ",
+  "url": "https://youtu.be/ELHDtxUmFfQ",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran",
+  "franja": "fijo",
+  "youtube": "AvAdXzIdq0s",
+  "url": "https://youtu.be/AvAdXzIdq0s",
+  "publicar_local": "2026-12-31T10:08:26.511060+01:00",
+  "subido": "2026-12-31T08:56:26+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

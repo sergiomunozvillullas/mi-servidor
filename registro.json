@@ -1,153 +1,5 @@
 [
  {
-  "t": "2026-12-25T12:35:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026"
- },
- {
-  "t": "2026-12-25T12:35:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia"
- },
- {
-  "t": "2026-12-25T12:35:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones"
- },
- {
-  "t": "2026-12-25T12:35:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu"
- },
- {
-  "t": "2026-12-25T12:35:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia"
- },
- {
-  "t": "2026-12-25T12:35:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia"
- },
- {
-  "t": "2026-12-25T12:35:23+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz"
- },
- {
-  "t": "2026-12-25T12:35:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-09-largo-navidad-2026-actualidad"
- },
- {
-  "t": "2026-12-25T12:35:24+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad"
- },
- {
-  "t": "2026-12-25T12:35:25+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico"
- },
- {
-  "t": "2026-12-25T12:35:26+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-09-contexto-misil-ucrania"
- },
- {
-  "t": "2026-12-25T12:35:27+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-09-trump-restriccion-chips-ia"
- },
- {
-  "t": "2026-12-25T16:33:09+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (¡Crisis en Finlandia por un misil ruso! , ¿Qué significa el misil derribado? 🎯, La advertencia del rey Carlos III sobre , China amenaza a Trump por los chips 💻)"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026",
-  "url": "https://youtu.be/H0cnUuOIaMY"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia",
-  "url": "https://youtu.be/2F1H5oXwS_w"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones",
-  "url": "https://youtu.be/CZZaU9zHqEo"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu",
-  "url": "https://youtu.be/ZYGdp_WbQG0"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia",
-  "url": "https://youtu.be/VZtBjrwv6PI"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia",
-  "url": "https://youtu.be/-Ja5OR9OUN4"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz",
-  "url": "https://youtu.be/BKSzt-hb_Xk"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1225-09-largo-navidad-2026-actualidad",
-  "url": "https://youtu.be/pjOwCz7e_II"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad",
-  "url": "https://youtu.be/eDjQV5j4CR0"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
-  "url": "https://youtu.be/Jxzq-NEZm7Q"
- },
- {
   "t": "2026-12-25T16:33:16+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3490,5 +3342,129 @@
   "tipo": "borrado",
   "texto": "MP4 de «1231-01-largo-el-mundo-en-4-horas-31-dic-2026» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/1231-01-largo-el-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2026-12-31T08:56:26+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Tensión máxima en la ONU por el ataque a, Las dudas tras el ataque de EE.UU. a Cub, Ataque con drones deja víctimas en un ho, Trump impone aranceles al cobre y sacude, Histórica suspensión del Desfile de las )"
+ },
+ {
+  "t": "2026-12-31T08:56:29+00:00",
+  "tipo": "programado",
+  "texto": "«Alto el fuego en Ucrania entre bombardeos» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "largos/1231-01-largo-alto-el-fuego-ucrania-rusia",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/_7I8z_ng2Uo"
+ },
+ {
+  "t": "2026-12-31T08:56:33+00:00",
+  "tipo": "programado",
+  "texto": "«Entra en vigor el alto el fuego de Año Nuevo en Ucrania 🕊️ #Shorts» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/G6qg392iyck"
+ },
+ {
+  "t": "2026-12-31T08:56:36+00:00",
+  "tipo": "programado",
+  "texto": "«Las claves del alto el fuego de Año Nuevo en Ucrania 🔍 #Shorts» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/ijleAySwKyA"
+ },
+ {
+  "t": "2026-12-31T08:56:39+00:00",
+  "tipo": "programado",
+  "texto": "«Tensión en la ONU tras el ataque de EE. UU. a Cuba 🇺🇳 #Shorts» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/gXX6OF53XTI"
+ },
+ {
+  "t": "2026-12-31T08:56:42+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques de los hutíes dejan dos muertos en Riad 💥 #Shorts» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "shorts/1231-01-ataque-huti-arabia-saudi-riad",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/YFcplCPyDdc"
+ },
+ {
+  "t": "2026-12-31T08:56:45+00:00",
+  "tipo": "programado",
+  "texto": "«Putin pide disculpas por un misil que cruzó Finlandia 🇷🇺 #Shorts» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/iKA9wNDyAys"
+ },
+ {
+  "t": "2026-12-31T08:56:48+00:00",
+  "tipo": "programado",
+  "texto": "«Crisis global: Trump ataca Cuba e Irán en el punto de mira 🌍» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/ELHDtxUmFfQ"
+ },
+ {
+  "t": "2026-12-31T08:56:52+00:00",
+  "tipo": "programado",
+  "texto": "«Ataques hutíes sacuden Arabia Saudí 🚨» subido y programado para el 31/12/2026 a las 10:08",
+  "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran",
+  "cuando": "2026-12-31T10:08:26.511060+01:00",
+  "url": "https://youtu.be/AvAdXzIdq0s"
+ },
+ {
+  "t": "2026-12-31T08:56:59+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1231-01-largo-alto-el-fuego-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-31T08:57:00+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo"
+ },
+ {
+  "t": "2026-12-31T08:57:01+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania"
+ },
+ {
+  "t": "2026-12-31T08:57:02+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba"
+ },
+ {
+  "t": "2026-12-31T08:57:03+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-01-ataque-huti-arabia-saudi-riad"
+ },
+ {
+  "t": "2026-12-31T08:57:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia"
+ },
+ {
+  "t": "2026-12-31T08:57:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2026-12-31T08:57:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran"
+ },
+ {
+  "t": "2026-12-31T08:57:06+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-01-onu-criticas-ataque-eeuu-cuba» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba"
  }
 ]

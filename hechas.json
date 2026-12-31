@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-25T16:33+00:00",
-  "titulo": "Finlandia confirma que derribó un misil ruso 🚨",
-  "slug": "1225-17-largo-finlandia-confirma-misil-ruso"
- },
- {
-  "t": "2026-12-25T20:11+00:00",
-  "titulo": "Tragedia en Nigeria: 19 muertos en reparto navideño 🇳🇬",
-  "slug": "1225-21-estampida-tragedia-nigeria"
- },
- {
-  "t": "2026-12-25T20:12+00:00",
-  "titulo": "El peligro de las aglomeraciones en Nigeria ⚠️",
-  "slug": "1225-21-contexto-tragedia-nigeria"
- },
- {
-  "t": "2026-12-25T20:13+00:00",
-  "titulo": "Perú: 73 muertos tras avalancha de lodo 🇵🇪",
-  "slug": "1225-21-alud-peru-victimas"
- },
- {
-  "t": "2026-12-25T20:14+00:00",
-  "titulo": "Ciberataque a Iberia: datos expuestos ✈️",
-  "slug": "1225-21-ciberataque-iberia"
- },
- {
-  "t": "2026-12-25T20:29+00:00",
-  "titulo": "El Mundo en 4 Horas: 19 muertos en Nigeria",
-  "slug": "1225-21-largo-el-mundo-en-4-horas-25-diciembre-2026"
- },
- {
-  "t": "2026-12-25T20:29+00:00",
-  "titulo": "Tragedia en Nigeria: 19 muertos en una estampida navideña 🕯️",
-  "slug": "1225-21-largo-tragedia-navidad-nigeria-estampida"
- },
- {
   "t": "2026-12-26T00:13+00:00",
   "titulo": "Tragedia en Francia: un hombre lanza a dos bebés por un balcón 💔",
   "slug": "1226-01-tragedia-bebes-francia"
@@ -998,5 +963,40 @@
   "t": "2026-12-31T08:56+00:00",
   "titulo": "Ataque de EE. UU. a Cuba: choque total en la ONU 🌐",
   "slug": "1231-09-largo-ataque-eeuu-cuba-tension-onu"
+ },
+ {
+  "t": "2026-12-31T12:20+00:00",
+  "titulo": "Alud sepulta un pueblo en Cachemira: 65 muertos ❄️",
+  "slug": "1231-13-avalancha-cachemira-india-pueblo-sepultado"
+ },
+ {
+  "t": "2026-12-31T12:22+00:00",
+  "titulo": "Las claves del trágico alud en Cachemira 🏔️",
+  "slug": "1231-13-claves-peor-nevada-decadas-cachemira"
+ },
+ {
+  "t": "2026-12-31T12:24+00:00",
+  "titulo": "El mundo comienza a recibir el 2027 con fuegos 🎆",
+  "slug": "1231-13-el-mundo-recibe-el-ano-nuevo-2027"
+ },
+ {
+  "t": "2026-12-31T12:27+00:00",
+  "titulo": "23 muertos tras caer un autobús por un barranco 🚨",
+  "slug": "1231-13-autobus-turistico-cae-acantilado-turquia"
+ },
+ {
+  "t": "2026-12-31T12:29+00:00",
+  "titulo": "Eclipses y misiones a Marte: lo que llega en 2027 🌌",
+  "slug": "1231-13-eventos-astronomicos-espaciales-ano-2027"
+ },
+ {
+  "t": "2026-12-31T12:48+00:00",
+  "titulo": "Avalancha mortal en India y tensión global a horas de 2027",
+  "slug": "1231-13-largo-mundo-cuatro-horas-31-diciembre-2026"
+ },
+ {
+  "t": "2026-12-31T12:48+00:00",
+  "titulo": "Devastador alud en Cachemira, tragedia en Turquía y secretos de Irán ❄️",
+  "slug": "1231-13-largo-devastador-alud-cachemira-turquia-iran"
  }
 ]

@@ -1,119 +1,5 @@
 [
  {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-09-contexto-misil-ucrania",
-  "url": "https://youtu.be/7Wdd2T-Axo0"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
-  "url": "https://youtu.be/p4_Lkcpzj-U"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "alerta",
-  "texto": "«Tregua de Navidad en Ucrania bajo acusaciones mutuas 🕊️» está despegando: +23 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones",
-  "url": "https://youtu.be/CZZaU9zHqEo"
- },
- {
-  "t": "2026-12-25T16:33:16+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +38 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
-  "url": "https://youtu.be/Jxzq-NEZm7Q"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-largo-mundo-4-horas-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-05-largo-mundo-4-horas-25-diciembre-2026"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-largo-tregua-navidad-ucrania-rusia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-05-largo-tregua-navidad-ucrania-rusia"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-tregua-navidad-ucrania-rusia-acusaciones» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-05-tregua-navidad-ucrania-rusia-acusaciones"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-claves-tregua-navidad-ucrania-eeuu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-serbia-explosion-fabrica-armas-rusia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-05-serbia-explosion-fabrica-armas-rusia"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-precios-dinamicos-supermercados-espana-ia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-05-precios-dinamicos-supermercados-espana-ia"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-05-papa-leon-xiv-mensaje-navidad-paz» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-05-papa-leon-xiv-mensaje-navidad-paz"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-09-largo-navidad-2026-actualidad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-09-largo-navidad-2026-actualidad"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-09-largo-ucrania-misil-balistico-navidad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-09-largo-ucrania-misil-balistico-navidad"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-09-ucrania-lanza-misil-balistico» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-09-contexto-misil-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-09-contexto-misil-ucrania"
- },
- {
-  "t": "2026-12-25T16:33:17+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-09-trump-restriccion-chips-ia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-09-trump-restriccion-chips-ia"
- },
- {
-  "t": "2026-12-25T20:29:43+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Tragedia en Nigeria: 19 muertos en repar, El peligro de las aglomeraciones en Nige, Perú: 73 muertos tras avalancha de lodo , Ciberataque a Iberia: datos expuestos ✈️)"
- },
- {
-  "t": "2026-12-25T20:29:47+00:00",
-  "tipo": "programado",
-  "texto": "«El mundo en 4 horas: Navidad 2026 🎄» subido y programado para el 25/12/2026 a las 21:41",
-  "ruta": "largos/1225-13-largo-mundo-en-4-horas-25-diciembre-2026",
-  "cuando": "2026-12-25T21:41:43.914010+01:00",
-  "url": "https://youtu.be/k98D2Y7mlYo"
- },
- {
   "t": "2026-12-25T20:29:50+00:00",
   "tipo": "programado",
   "texto": "«Irán amenaza con paralizar el petróleo si EE. UU. ataca 🛢️ #Shorts» subido y programado para el 25/12/2026 a las 21:41",
@@ -3466,5 +3352,116 @@
   "tipo": "borrado",
   "texto": "MP4 de «1231-01-onu-criticas-ataque-eeuu-cuba» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba"
+ },
+ {
+  "t": "2026-12-31T12:48:18+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Alud sepulta un pueblo en Cachemira: 65 , Las claves del trágico alud en Cachemira, El mundo comienza a recibir el 2027 con , 23 muertos tras caer un autobús por un b, Eclipses y misiones a Marte: lo que lleg)"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1231-01-largo-alto-el-fuego-ucrania-rusia",
+  "url": "https://youtu.be/_7I8z_ng2Uo"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo",
+  "url": "https://youtu.be/G6qg392iyck"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania",
+  "url": "https://youtu.be/ijleAySwKyA"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+  "url": "https://youtu.be/gXX6OF53XTI"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-01-ataque-huti-arabia-saudi-riad",
+  "url": "https://youtu.be/YFcplCPyDdc"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia",
+  "url": "https://youtu.be/iKA9wNDyAys"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026",
+  "url": "https://youtu.be/ELHDtxUmFfQ"
+ },
+ {
+  "t": "2026-12-31T12:48:26+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran",
+  "url": "https://youtu.be/AvAdXzIdq0s"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en la ONU tras el ataque de EE. UU. a Cuba 🇺🇳» está despegando: +156 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+  "url": "https://youtu.be/gXX6OF53XTI"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-01-largo-alto-el-fuego-ucrania-rusia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1231-01-largo-alto-el-fuego-ucrania-rusia"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-01-contexto-tregua-ano-nuevo-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-01-ataque-huti-arabia-saudi-riad» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-01-ataque-huti-arabia-saudi-riad"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-01-putin-disculpas-misil-finlandia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-05-largo-mundo-en-4-horas-31-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2026-12-31T12:48:27+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-05-largo-ataques-huties-arabia-saudi-iran» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran"
  }
 ]

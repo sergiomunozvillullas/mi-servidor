@@ -7148,7 +7148,8 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  },
  {
   "ruta": "shorts/1231-01-ucrania-rusia-alto-el-fuego-ano-nuevo",
@@ -7159,7 +7160,8 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  },
  {
   "ruta": "shorts/1231-01-contexto-tregua-ano-nuevo-ucrania",
@@ -7170,7 +7172,8 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  },
  {
   "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
@@ -7193,7 +7196,8 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  },
  {
   "ruta": "shorts/1231-01-putin-disculpas-misil-finlandia",
@@ -7204,7 +7208,8 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  },
  {
   "ruta": "largos/1231-05-largo-mundo-en-4-horas-31-dic-2026",
@@ -7215,7 +7220,8 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  },
  {
   "ruta": "largos/1231-05-largo-ataques-huties-arabia-saudi-iran",
@@ -7226,6 +7232,7 @@
   "subido": "2026-12-31T08:56:26+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T12:48:18+00:00"
  }
 ]

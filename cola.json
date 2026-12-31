@@ -3648,12 +3648,6 @@
    "ahora": true
   },
   {
-   "ruta": "shorts/1231-05-ataque-huties-arabia-saudi",
-   "fecha": "2026-12-31",
-   "hora": "05:40",
-   "ahora": true
-  },
-  {
    "ruta": "shorts/1231-05-contexto-ataque-huties",
    "fecha": "2026-12-31",
    "hora": "06:00",
@@ -3711,6 +3705,48 @@
    "ruta": "shorts/1231-09-tormentas-california-desfile",
    "fecha": "2026-12-31",
    "hora": "11:31",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-13-largo-mundo-cuatro-horas-31-diciembre-2026",
+   "fecha": "2026-12-31",
+   "hora": "14:13",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-13-largo-devastador-alud-cachemira-turquia-iran",
+   "fecha": "2026-12-31",
+   "hora": "14:33",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-13-avalancha-cachemira-india-pueblo-sepultado",
+   "fecha": "2026-12-31",
+   "hora": "14:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-13-claves-peor-nevada-decadas-cachemira",
+   "fecha": "2026-12-31",
+   "hora": "14:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-13-el-mundo-recibe-el-ano-nuevo-2027",
+   "fecha": "2026-12-31",
+   "hora": "14:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-13-autobus-turistico-cae-acantilado-turquia",
+   "fecha": "2026-12-31",
+   "hora": "15:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-13-eventos-astronomicos-espaciales-ano-2027",
+   "fecha": "2026-12-31",
+   "hora": "15:23",
    "ahora": true
   }
  ]

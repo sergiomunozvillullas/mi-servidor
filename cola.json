@@ -3648,48 +3648,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1231-09-largo-mundo-en-4-horas-31-dic-2026",
-   "fecha": "2026-12-31",
-   "hora": "10:21",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/1231-09-largo-ataque-eeuu-cuba-tension-onu",
-   "fecha": "2026-12-31",
-   "hora": "10:41",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-09-ataque-eeuu-cuba-onu",
-   "fecha": "2026-12-31",
-   "hora": "10:11",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-09-contexto-ataque-cuba-trump",
-   "fecha": "2026-12-31",
-   "hora": "10:31",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-09-ataque-hotel-sudan",
-   "fecha": "2026-12-31",
-   "hora": "10:51",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-09-aranceles-cobre-eeuu",
-   "fecha": "2026-12-31",
-   "hora": "11:11",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-09-tormentas-california-desfile",
-   "fecha": "2026-12-31",
-   "hora": "11:31",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1231-13-largo-mundo-cuatro-horas-31-diciembre-2026",
    "fecha": "2026-12-31",
    "hora": "14:13",
@@ -3759,6 +3717,36 @@
    "ruta": "shorts/1231-17-navegadores-boton-privacidad-2027",
    "fecha": "2026-12-31",
    "hora": "18:43",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/1231-21-largo-el-mundo-en-4-horas-31-dic-2026",
+   "fecha": "2026-12-31",
+   "hora": "21:53",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump",
+   "fecha": "2026-12-31",
+   "hora": "21:43",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro",
+   "fecha": "2026-12-31",
+   "hora": "22:03",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos",
+   "fecha": "2026-12-31",
+   "hora": "22:23",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/1231-21-francia-ciberataques-inteligencia-artificial-servici",
+   "fecha": "2026-12-31",
+   "hora": "22:43",
    "ahora": true
   }
  ]

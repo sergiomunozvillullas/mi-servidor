@@ -1,13 +1,5 @@
 [
  {
-  "t": "2026-12-26T00:30:15+00:00",
-  "tipo": "programado",
-  "texto": "«¡Crisis en Finlandia por un misil ruso! 🚨 #Shorts» subido y programado para el 26/12/2026 a las 01:42",
-  "ruta": "shorts/1225-17-finlandia-misil-ruso",
-  "cuando": "2026-12-26T01:42:09.698262+01:00",
-  "url": "https://youtu.be/XtDORV3vGyM"
- },
- {
   "t": "2026-12-26T00:30:21+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3351,5 +3343,18 @@
   "tipo": "cola",
   "ruta": null,
   "texto": "Noticias: 4 vídeos nuevos (Xi pide la reunificación con Taiwán en s, Ciudades en Israel abren refugios ante e, Conmoción en Hungría por el asesinato a , Los navegadores deberán incluir un botón)"
+ },
+ {
+  "t": "2026-12-31T20:28:10+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Irán advierte que está listo para la gue, Netanyahu se niega a dejar la residencia, Combates en Pakistán dejan decenas de mu, Francia apaga webs públicas por ciberata)"
+ },
+ {
+  "t": "2026-12-31T20:28:17+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en la ONU tras el ataque de EE. UU. a Cuba 🇺🇳» está despegando: +67 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+  "url": "https://youtu.be/gXX6OF53XTI"
  }
 ]

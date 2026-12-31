@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Venus",
+ "escenas": [
+  {
+   "texto": "En Venus, un día dura más que un año. Y es verdad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Venus gira sobre sí misma una vez cada 243 días terrestres.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34352/34352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero da la vuelta al Sol en solo 225 días.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Además gira al revés que casi todos los planetas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45033/45033-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Allí, el Sol saldría por el oeste.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14540/14540-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te imaginas vivir ahí? Cuéntamelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45032/45032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

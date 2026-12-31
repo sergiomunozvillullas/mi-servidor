@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Volvió a casa",
+ "escenas": [
+  {
+   "texto": "Ejemplo inventado: Luna se asustó con los petardos y salió corriendo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La familia la buscó toda la noche, calle por calle.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pasó el Año Nuevo sin ella. Fue el día más largo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25225/25225-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por la mañana, un vecino la encontró y leyó su chip.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Llamaron a la familia. Luna volvía a casa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Revisa hoy que el teléfono de su chip esté al día. ¿Se ha escapado alguna vez la tuya?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42736/42736-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

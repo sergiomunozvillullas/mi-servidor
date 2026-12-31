@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "37 billones",
+ "escenas": [
+  {
+   "texto": "Dentro de ti hay unos treinta y siete billones de células.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3968/3968-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un billón son un millón de millones.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3957/3957-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada una es un mundo diminuto que trabaja sin parar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3967/3967-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y se renuevan: unas mueren, otras nacen cada día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47783/47783-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es una estimación científica, no un número exacto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46747/46747-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Eres una ciudad entera. ¿Te lo imaginabas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4773/4773-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

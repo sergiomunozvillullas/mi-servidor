@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "frio",
+ "titulo": "D. B. Cooper",
+ "escenas": [
+  {
+   "texto": "24 de noviembre de 1971. Un hombre sube a un avión con un maletín.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34352/34352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dice llamarse Dan Cooper y amenaza con una bomba.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33396/33396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pide 200.000 dólares y cuatro paracaídas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6222/6222-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los consigue. Despega, y en pleno vuelo abre la puerta trasera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45037/45037-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Salta de noche y bajo lluvia. Nunca vuelve a verse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El FBI cerró el caso en 2016. ¿Sobrevivió? Dime tu teoría.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47491/47491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

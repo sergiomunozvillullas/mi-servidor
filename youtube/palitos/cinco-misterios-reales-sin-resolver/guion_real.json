@@ -1,0 +1,207 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "frio",
+ "titulo": "5 misterios",
+ "escenas": [
+  {
+   "texto": "Esta noche, cinco misterios reales que siguen sin resolverse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Primero: el Mary Celeste. Diciembre de 1872, en pleno Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El barco Dei Gratia encuentra otro navío a la deriva, y a bordo no hay nadie.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Faltan diez personas: el capitán Briggs, su mujer, su hija y siete tripulantes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La carga seguía intacta. Faltaba el bote salvavidas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Nadie ha podido explicarlo con certeza.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44370/44370-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Segundo: el manuscrito Voynich.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32098/32098-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un libro de unas doscientas cuarenta páginas, con un idioma que nadie entiende.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/52299/52299-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La datación por carbono lo sitúa a comienzos del siglo quince.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2075/2075-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se guarda en la Universidad de Yale y nadie ha logrado descifrarlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33866/33866-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tercero: Tunguska. Siberia, 30 de junio de 1908.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47698/47698-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una explosión enorme derriba unos ochenta millones de árboles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35078/35078-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cubrió unos dos mil kilómetros cuadrados de bosque.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No se halló cráter. Se cree que un asteroide estalló en el aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cuarto: el incidente del paso Diátlov, en 1959.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Nueve excursionistas mueren en los Urales, y sus tiendas aparecen rajadas desde dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30416/30416-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una investigación rusa de 2019 habló de un alud, pero el debate sigue.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Quinto: D. B. Cooper. Noviembre de 1971.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34352/34352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un hombre secuestra un avión, cobra doscientos mil dólares y salta en paracaídas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33396/33396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Nunca se le encontró. El FBI cerró el caso en 2016.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47491/47491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cinco misterios, cinco preguntas sin respuesta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19239/19239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Cuál te intriga más? Cuéntamelo en los comentarios y buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31613/31613-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

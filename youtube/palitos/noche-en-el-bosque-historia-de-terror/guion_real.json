@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "frio",
+ "titulo": "No mires atrás",
+ "escenas": [
+  {
+   "texto": "Historia de ficción. Es de noche y caminas por el bosque.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Oyes pasos detrás de ti. Se paran cuando tú te paras.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30910/30910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Aceleras. Los pasos aceleran.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ves una luz entre los árboles. Una cabaña.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47358/47358-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Golpeas la puerta. Alguien te abre despacio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41512/41512-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Eres tú, y te dice: no mires atrás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

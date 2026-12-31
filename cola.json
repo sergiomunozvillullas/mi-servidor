@@ -1012,6 +1012,26 @@
    "ruta": "largos/cn-vuelo-38-british-airways",
    "fecha": "2026-12-30",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-175-united-airlines",
+   "fecha": "2026-12-31",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-el-secreto-del-su-57",
+   "fecha": "2026-12-31",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-296-air-france",
+   "fecha": "2026-12-31",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-965-american-airlines",
+   "fecha": "2026-12-31",
+   "hora": "14:00"
   }
  ]
 }

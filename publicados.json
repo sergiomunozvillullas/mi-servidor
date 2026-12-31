@@ -2096,7 +2096,8 @@
   "subido": "2026-12-30T14:55:07+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2026-12-31T07:42:01+00:00"
  },
  {
   "ruta": "shorts/cn-chuck-yeager-barrera-sonido",
@@ -2105,6 +2106,51 @@
   "url": "https://youtu.be/YtmPWbaLV_g",
   "publicar_local": "2026-12-30T21:00:00+01:00",
   "subido": "2026-12-30T14:55:07+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2026-12-31T07:42:01+00:00"
+ },
+ {
+  "ruta": "shorts/cn-vuelo-175-united-airlines",
+  "franja": "fijo",
+  "youtube": "5Ep3gwWGZuo",
+  "url": "https://youtu.be/5Ep3gwWGZuo",
+  "publicar_local": "2026-12-31T12:30:00+01:00",
+  "subido": "2026-12-31T07:42:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-el-secreto-del-su-57",
+  "franja": "fijo",
+  "youtube": "rAYWE8t8jFo",
+  "url": "https://youtu.be/rAYWE8t8jFo",
+  "publicar_local": "2026-12-31T15:00:00+01:00",
+  "subido": "2026-12-31T07:42:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-vuelo-296-air-france",
+  "franja": "fijo",
+  "youtube": "Eyvne7QU1Vo",
+  "url": "https://youtu.be/Eyvne7QU1Vo",
+  "publicar_local": "2026-12-31T17:30:00+01:00",
+  "subido": "2026-12-31T07:42:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-vuelo-965-american-airlines",
+  "franja": "fijo",
+  "youtube": "2_sbaRZAc8U",
+  "url": "https://youtu.be/2_sbaRZAc8U",
+  "publicar_local": "2026-12-31T14:00:00+01:00",
+  "subido": "2026-12-31T07:42:01+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

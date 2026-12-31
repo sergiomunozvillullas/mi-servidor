@@ -1412,5 +1412,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-38-british-airways",
   "titulo": "El día que un Boeing 777 planeó sobre Londres ✈️"
+ },
+ {
+  "t": "2026-12-31T07:25+00:00",
+  "tema": "Vuelo 175 de United Airlines",
+  "formato": "vertical",
+  "slug": "cn-vuelo-175-united-airlines",
+  "titulo": "El vuelo que cambió la historia ✈️"
+ },
+ {
+  "t": "2026-12-31T07:28+00:00",
+  "tema": "Sukhoi Su-57",
+  "formato": "vertical",
+  "slug": "cn-el-secreto-del-su-57",
+  "titulo": "¿El mayor secreto del Su-57 ruso? ✈️"
+ },
+ {
+  "t": "2026-12-31T07:32+00:00",
+  "tema": "Vuelo 296 de Air France",
+  "formato": "vertical",
+  "slug": "cn-vuelo-296-air-france",
+  "titulo": "El accidente del primer Airbus A320 ✈️"
+ },
+ {
+  "t": "2026-12-31T07:42+00:00",
+  "tema": "Vuelo 965 de American Airlines",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-965-american-airlines",
+  "titulo": "La tragedia del vuelo 965: errores fatales en Cali"
  }
 ]

@@ -672,5 +672,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "08:42",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El misterio del vuelo fantasma de Payne Stewart » (32 vistas/h).",
+  "funciona": [
+   "«El misterio del vuelo fantasma de Payne Stewart »: 32 vistas/h",
+   "«El secuestro del Vuelo 77 y el impacto en El Pen»: 16 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasaría si una ballena azul viviera en el desierto?» (7.0 M)",
+   "«¿Qué pasa si te arrancas una costra? Lo que hay debajo» (6.2 M)"
+  ],
+  "mejorar": [
+   "«El atentado olvidado del vuelo 182 de Air India » va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¡Se apagaron los motores a 16.500 pies! ✈️» (39.4 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: navidad curiosidades, qué pasaría si"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: accidentes en estilo cine (lo que mejor va)",
+   "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

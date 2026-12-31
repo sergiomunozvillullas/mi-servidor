@@ -117,5 +117,11 @@
   "titulo": "El vecino hace obras en fin de semana",
   "base": "vecino-ruidoso-reforma-1229",
   "franja": "que_harias_4"
+ },
+ {
+  "t": "2026-12-31T05:44+00:00",
+  "titulo": "¿Le pides que pague los gastos del piso?",
+  "base": "pareja-en-piso-1231",
+  "franja": "que_harias"
  }
 ]

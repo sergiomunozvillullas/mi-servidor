@@ -1,119 +1,5 @@
 [
  {
-  "t": "2026-12-26T20:35:19+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-21-ataques-masivos-kiev"
- },
- {
-  "t": "2026-12-26T20:35:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-21-contexto-guerra-ucrania"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +42 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
-  "url": "https://youtu.be/Jxzq-NEZm7Q"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump frenará la exportación de chips IA 💻» está despegando: +21 vistas en la última hora (×5 su media)",
-  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
-  "url": "https://youtu.be/p4_Lkcpzj-U"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia frustra un atentado contra un alto militar en Moscú 🚨» está despegando: +56 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
-  "url": "https://youtu.be/EaFNkYeBUQA"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Rumanía alerta por drones rusos ⚠️» está despegando: +62 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1226-09-rumania-amenaza-drones-rusos",
-  "url": "https://youtu.be/shl6oa9Kvcw"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia ataca Kyiv tras la tregua 🚀» está despegando: +26 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
-  "url": "https://youtu.be/Lf4k51q94aQ"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "alerta",
-  "texto": "«Ébola en el Congo: 7.000 muertos 🦠» está despegando: +31 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1226-17-ebola-congo-7000-muertos",
-  "url": "https://youtu.be/Gq08TPiMRdo"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-largo-misil-ruso-finlandia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1226-09-largo-misil-ruso-finlandia"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-finlandia-derriba-misil-ruso» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-por-que-importa-misil-finlandia» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-09-por-que-importa-misil-finlandia"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-china-guerra-comercial-chips» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-09-china-guerra-comercial-chips"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-ataques-rusos-kiev-tregua» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-09-ataques-rusos-kiev-tregua"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-largo-mundo-en-4-horas-26-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1226-17-largo-mundo-en-4-horas-26-diciembre-2026"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-rusia-ataca-kyiv-tras-tregua» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-impacto-fin-tregua-ucrania» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-17-impacto-fin-tregua-ucrania"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-ebola-congo-7000-muertos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-17-ebola-congo-7000-muertos"
- },
- {
   "t": "2026-12-26T20:35:21+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «1226-17-ataque-boko-haram-chad» borrado de GitHub (ya está en YouTube)",
@@ -3457,5 +3343,18 @@
   "tipo": "borrado",
   "texto": "MP4 de «0101-09-trump-nombra-lee-zeldin-embajador-onu» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu"
+ },
+ {
+  "t": "2027-01-01T20:29:48+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Avalancha mortal en Cachemira: rescate c, Explosión de un camión en Manhattan deja, Contacto clave entre EE. UU. e Israel po, Subida masiva de precios en los nuevos m)"
+ },
+ {
+  "t": "2027-01-01T20:29:56+00:00",
+  "tipo": "alerta",
+  "texto": "«El impacto de la guerra en 2027 🌍» está despegando: +121 vistas en la última hora (×7 su media)",
+  "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania",
+  "url": "https://youtu.be/ObRSzUJqIj8"
  }
 ]

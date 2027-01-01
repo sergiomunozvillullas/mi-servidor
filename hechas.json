@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:36+00:00",
-  "titulo": "Tensión global: ataques y protestas 🚨",
-  "slug": "1227-01-largo-el-mundo-en-4-horas-27-dic-2026"
- },
- {
-  "t": "2026-12-27T00:36+00:00",
-  "titulo": "Israel ataca a Hizbulá y EE. UU. cerca militarmente a Cuba 🔴",
-  "slug": "1227-01-largo-israel-hezbola-eeuu-cuba-tension"
- },
- {
-  "t": "2026-12-27T04:18+00:00",
-  "titulo": "Israel golpea a la cúpula de Hezbolá 🚨",
-  "slug": "1227-05-israel-ataca-jefe-hezbollah"
- },
- {
-  "t": "2026-12-27T04:20+00:00",
-  "titulo": "El impacto del ataque en Beirut 📉",
-  "slug": "1227-05-contexto-israel-hezbollah"
- },
- {
-  "t": "2026-12-27T04:21+00:00",
-  "titulo": "Serbia vota bajo el shock de Baric 🗳️",
-  "slug": "1227-05-elecciones-serbia-baric"
- },
- {
   "t": "2026-12-27T04:23+00:00",
   "titulo": "Brasil bajo alerta por calor extremo 🌡️",
   "slug": "1227-05-calor-extremo-brasil"
@@ -998,5 +973,30 @@
   "t": "2027-01-01T16:32+00:00",
   "titulo": "El Mundo en 4 Horas: 1 de enero de 2027",
   "slug": "0101-17-largo-mundo-en-4-horas-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T20:15+00:00",
+  "titulo": "Avalancha mortal en Cachemira: rescate contrarreloj ❄️",
+  "slug": "0101-21-avalancha-mortal-cachemira-rescate"
+ },
+ {
+  "t": "2027-01-01T20:17+00:00",
+  "titulo": "Explosión de un camión en Manhattan deja varios heridos 🚨",
+  "slug": "0101-21-explosion-camion-nueva-york-heridos"
+ },
+ {
+  "t": "2027-01-01T20:19+00:00",
+  "titulo": "Contacto clave entre EE. UU. e Israel por Irán 💥",
+  "slug": "0101-21-trump-eisenkot-llamada-ataques-iran"
+ },
+ {
+  "t": "2027-01-01T20:21+00:00",
+  "titulo": "Subida masiva de precios en los nuevos móviles 📱",
+  "slug": "0101-21-google-pixel-11-subida-precios"
+ },
+ {
+  "t": "2027-01-01T20:29+00:00",
+  "titulo": "Las noticias de las últimas 4 horas 🌍",
+  "slug": "0101-21-largo-mundo-en-4-horas-01-01-2027"
  }
 ]

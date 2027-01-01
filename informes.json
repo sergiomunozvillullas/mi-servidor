@@ -1160,5 +1160,32 @@
    "MÍO: noticias en estilo noticias (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "01:31",
+  "auto": true,
+  "resumen": "Lo que mejor va: «California bajo amenaza de inundaciones 🌊» (42 vistas/h).",
+  "funciona": [
+   "«California bajo amenaza de inundaciones 🌊»: 42 vistas/h",
+   "«Marco Rubio contacta al nieto de Raúl Castro tra»: 21 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasa si le pones gafas rojas a un toro?» (3.8 M)",
+   "«¿Por qué DOCTOR DOOM se llama MUERTE en España? 💀» (3.7 M)"
+  ],
+  "mejorar": [
+   "«Crisis global: Trump ataca Cuba e Irán en el pun» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «Las curiosas reglas del cara a cara entre Sánche» (33.5 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: por qué, curiosidades"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: noticias en estilo noticias (lo que mejor va)",
+   "OTROS: Short de por qué, lo que más sube esta semana"
+  ]
  }
 ]

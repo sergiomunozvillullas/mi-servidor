@@ -7304,7 +7304,8 @@
   "subido": "2027-01-01T04:32:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T08:30:05+00:00"
  },
  {
   "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada",
@@ -7327,7 +7328,8 @@
   "subido": "2027-01-01T04:32:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T08:30:05+00:00"
  },
  {
   "ruta": "shorts/0101-01-supremo-eeuu-alerta-presiones-politicas",
@@ -7338,7 +7340,8 @@
   "subido": "2027-01-01T04:32:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T08:30:05+00:00"
  },
  {
   "ruta": "shorts/0101-01-faa-adquiere-participacion-empresa-ia",
@@ -7349,7 +7352,8 @@
   "subido": "2027-01-01T04:32:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T08:30:05+00:00"
  },
  {
   "ruta": "largos/0101-05-largo-el-mundo-en-4-horas-1-enero-2027",
@@ -7360,7 +7364,8 @@
   "subido": "2027-01-01T04:32:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T08:30:05+00:00"
  },
  {
   "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027",
@@ -7371,6 +7376,7 @@
   "subido": "2027-01-01T04:32:50+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T08:30:05+00:00"
  }
 ]

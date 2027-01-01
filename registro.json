@@ -1,232 +1,5 @@
 [
  {
-  "t": "2026-12-26T00:30:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1225-17-finlandia-misil-ruso"
- },
- {
-  "t": "2026-12-26T00:30:29+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +71 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
-  "url": "https://youtu.be/Jxzq-NEZm7Q"
- },
- {
-  "t": "2026-12-26T00:30:29+00:00",
-  "tipo": "alerta",
-  "texto": "«Irán amenaza con paralizar el petróleo si EE. UU. ataca 🛢️» está despegando: +97 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio",
-  "url": "https://youtu.be/GPE2Rc0sCt0"
- },
- {
-  "t": "2026-12-26T00:30:29+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia frustra un atentado contra un alto militar en Moscú 🚨» está despegando: +44 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
-  "url": "https://youtu.be/EaFNkYeBUQA"
- },
- {
-  "t": "2026-12-26T00:30:29+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
-  "t": "2026-12-26T00:30:30+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-13-largo-mundo-en-4-horas-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-13-largo-mundo-en-4-horas-25-diciembre-2026"
- },
- {
-  "t": "2026-12-26T00:30:30+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-13-iran-amenaza-paralizar-petroleo-oriente-medio» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-13-iran-amenaza-paralizar-petroleo-oriente-medio"
- },
- {
-  "t": "2026-12-26T00:30:30+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-13-rusia-frustra-atentado-alto-militar-moscu» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu"
- },
- {
-  "t": "2026-12-26T00:30:30+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-13-primera-huelga-nacional-repartidores-espana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana"
- },
- {
-  "t": "2026-12-26T00:30:30+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-13-sanchez-despedida-tropas-buque-ruso» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso"
- },
- {
-  "t": "2026-12-26T00:30:30+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-17-largo-noticias-25-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026"
- },
- {
-  "t": "2026-12-26T04:36:53+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Finlandia derriba un misil ruso 🚀, El peligro tras el misil ruso ⚠️, El mensaje del Papa por Navidad 🕊️, Tragedia por lluvias en Ecuador 🌧️, Avance contra el cáncer 🧬)"
- },
- {
-  "t": "2026-12-26T04:37:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso",
-  "url": "https://youtu.be/AsX4_mIIWsg"
- },
- {
-  "t": "2026-12-26T04:37:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-17-finlandia-misil-ruso",
-  "url": "https://youtu.be/XtDORV3vGyM"
- },
- {
-  "t": "2026-12-26T04:37:01+00:00",
-  "tipo": "alerta",
-  "texto": "«Las claves de la tregua navideña en Ucrania 🇺🇸» está despegando: +20 vistas en la última hora (×6 su media)",
-  "ruta": "shorts/1225-05-claves-tregua-navidad-ucrania-eeuu",
-  "url": "https://youtu.be/ZYGdp_WbQG0"
- },
- {
-  "t": "2026-12-26T04:37:01+00:00",
-  "tipo": "alerta",
-  "texto": "«Trump frenará la exportación de chips IA 💻» está despegando: +20 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-09-trump-restriccion-chips-ia",
-  "url": "https://youtu.be/p4_Lkcpzj-U"
- },
- {
-  "t": "2026-12-26T04:37:01+00:00",
-  "tipo": "alerta",
-  "texto": "«¡Crisis en Finlandia por un misil ruso! 🚨» está despegando: +306 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-17-finlandia-misil-ruso",
-  "url": "https://youtu.be/XtDORV3vGyM"
- },
- {
-  "t": "2026-12-26T04:37:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-17-largo-finlandia-confirma-misil-ruso» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso"
- },
- {
-  "t": "2026-12-26T04:37:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1225-17-finlandia-misil-ruso» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1225-17-finlandia-misil-ruso"
- },
- {
-  "t": "2026-12-26T08:41:11+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Finlandia derriba un misil ruso 🚀, Claves del misil ruso abatido 🎯, Rumanía alerta por drones rusos ⚠️, China advierte a EE. UU. por chips 💻, Nuevos ataques rusos contra Kiev ❄️)"
- },
- {
-  "t": "2026-12-26T08:41:18+00:00",
-  "tipo": "alerta",
-  "texto": "«Ucrania estrena misil propio contra Rusia 🚀» está despegando: +101 vistas en la última hora (×7 su media)",
-  "ruta": "shorts/1225-09-ucrania-lanza-misil-balistico",
-  "url": "https://youtu.be/Jxzq-NEZm7Q"
- },
- {
-  "t": "2026-12-26T12:12:47+00:00",
-  "tipo": "alerta",
-  "texto": "«Hacienda roza los 160.000 millones de IRPF 🇪🇸» está despegando: +21 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/1224-09-hacienda-record-recaudacion-irpf-espana",
-  "url": "https://youtu.be/bwtyJsZi3S0"
- },
- {
-  "t": "2026-12-26T12:12:47+00:00",
-  "tipo": "alerta",
-  "texto": "«Rusia frustra un atentado contra un alto militar en Moscú 🚨» está despegando: +47 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
-  "url": "https://youtu.be/EaFNkYeBUQA"
- },
- {
-  "t": "2026-12-26T16:38:42+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Rusia ataca Kyiv tras la tregua 🚀, El futuro tras los ataques ⚠️, Ébola en el Congo: 7.000 muertos 🦠, 56 soldados muertos en Chad ⚔️, Ataque con cuchillo en Bilbao 🔪)"
- },
- {
-  "t": "2026-12-26T16:38:45+00:00",
-  "tipo": "programado",
-  "texto": "«El Mundo en 4 Horas: Últimas noticias de la mañana» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "largos/1226-09-largo-el-mundo-en-4-horas-26-diciembre-2026",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/jnE8zI3yYpk"
- },
- {
-  "t": "2026-12-26T16:38:48+00:00",
-  "tipo": "programado",
-  "texto": "«Misil ruso derribado en Finlandia 🚨» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "largos/1226-09-largo-misil-ruso-finlandia",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/xNvJiPb8dZw"
- },
- {
-  "t": "2026-12-26T16:38:51+00:00",
-  "tipo": "programado",
-  "texto": "«Finlandia derriba un misil ruso 🚀 #Shorts» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/Wa53m0PvuqU"
- },
- {
-  "t": "2026-12-26T16:38:53+00:00",
-  "tipo": "programado",
-  "texto": "«Claves del misil ruso abatido 🎯 #Shorts» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "shorts/1226-09-por-que-importa-misil-finlandia",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/DCDSt1SEWnc"
- },
- {
-  "t": "2026-12-26T16:38:55+00:00",
-  "tipo": "programado",
-  "texto": "«Rumanía alerta por drones rusos ⚠️ #Shorts» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "shorts/1226-09-rumania-amenaza-drones-rusos",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/shl6oa9Kvcw"
- },
- {
-  "t": "2026-12-26T16:38:57+00:00",
-  "tipo": "programado",
-  "texto": "«China advierte a EE. UU. por chips 💻 #Shorts» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "shorts/1226-09-china-guerra-comercial-chips",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/NRS3yumobBA"
- },
- {
-  "t": "2026-12-26T16:38:59+00:00",
-  "tipo": "programado",
-  "texto": "«Nuevos ataques rusos contra Kiev ❄️ #Shorts» subido y programado para el 26/12/2026 a las 17:50",
-  "ruta": "shorts/1226-09-ataques-rusos-kiev-tregua",
-  "cuando": "2026-12-26T17:50:42.829444+01:00",
-  "url": "https://youtu.be/4NIDlkRo7LU"
- },
- {
-  "t": "2026-12-26T16:39:02+00:00",
-  "tipo": "programado",
-  "texto": "«El mundo en 4 horas: 26 de diciembre de 2026 🌍» subido y programado para el 26/12/2026 a las 18:03",
-  "ruta": "largos/1226-17-largo-mundo-en-4-horas-26-diciembre-2026",
-  "cuando": "2026-12-26T18:03:00+01:00",
-  "url": "https://youtu.be/_nY5_VCOF0U"
- },
- {
-  "t": "2026-12-26T16:39:04+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia bombardea Ucrania tras expirar la tregua navideña 💥» subido y programado para el 26/12/2026 a las 18:23",
-  "ruta": "largos/1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad",
-  "cuando": "2026-12-26T18:23:00+01:00",
-  "url": "https://youtu.be/s2aZ3nK7dy0"
- },
- {
   "t": "2026-12-26T16:39:07+00:00",
   "tipo": "programado",
   "texto": "«Rusia ataca Kyiv tras la tregua 🚀 #Shorts» subido y programado para el 26/12/2026 a las 17:53",
@@ -3565,5 +3338,152 @@
   "tipo": "borrado",
   "texto": "MP4 de «0101-01-eeuu-aranceles-coches-canada» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada"
+ },
+ {
+  "t": "2027-01-01T08:30:04+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Irán fortifica la base subterránea de Pi, Trump nombra a Lee Zeldin embajador de E, Muere Louie Pérez, cofundador de Los Lob, Andalucía destina millones al cine, el f)"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/1231-21-largo-el-mundo-en-4-horas-31-dic-2026",
+  "url": "https://youtu.be/kbDERK0EH5A"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump",
+  "url": "https://youtu.be/sUMdb_uMgPk"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro",
+  "url": "https://youtu.be/TPTcMwu7sV0"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos",
+  "url": "https://youtu.be/gYL_yANE-Yg"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/1231-21-francia-ciberataques-inteligencia-artificial-servici",
+  "url": "https://youtu.be/yKzF4w3lT24"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/0101-01-largo-ultimas-noticias-1-enero-2027",
+  "url": "https://youtu.be/dzBc7CNGTY8"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada",
+  "url": "https://youtu.be/-416rBXjvdA"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-01-virginia-emergencia-guardia-nacional-ciberataques",
+  "url": "https://youtu.be/iQ4-J_0FtIs"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-01-supremo-eeuu-alerta-presiones-politicas",
+  "url": "https://youtu.be/5_1g7wAkETA"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-01-faa-adquiere-participacion-empresa-ia",
+  "url": "https://youtu.be/wDrSnCnMjwY"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/0101-05-largo-el-mundo-en-4-horas-1-enero-2027",
+  "url": "https://youtu.be/cjEdOZ8R1N4"
+ },
+ {
+  "t": "2027-01-01T08:30:12+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027",
+  "url": "https://youtu.be/M_ifRd0kPm4"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán advierte que está listo para la guerra con EE. UU. ⚠️» está despegando: +78 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump",
+  "url": "https://youtu.be/sUMdb_uMgPk"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "alerta",
+  "texto": "«Netanyahu se niega a dejar la residencia oficial 🇮🇱» está despegando: +24 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro",
+  "url": "https://youtu.be/TPTcMwu7sV0"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "alerta",
+  "texto": "«EE. UU. fija un arancel del 35% a los coches de Canadá 🚗» está despegando: +102 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada",
+  "url": "https://youtu.be/-416rBXjvdA"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-01-largo-ultimas-noticias-1-enero-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/0101-01-largo-ultimas-noticias-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-01-virginia-emergencia-guardia-nacional-ciberataques» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-01-virginia-emergencia-guardia-nacional-ciberataques"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-01-supremo-eeuu-alerta-presiones-politicas» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-01-supremo-eeuu-alerta-presiones-politicas"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-01-faa-adquiere-participacion-empresa-ia» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-01-faa-adquiere-participacion-empresa-ia"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-largo-el-mundo-en-4-horas-1-enero-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/0101-05-largo-el-mundo-en-4-horas-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T08:30:13+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027"
  }
 ]

@@ -1,151 +1,5 @@
 [
  {
-  "t": "2026-12-26T16:39:07+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia ataca Kyiv tras la tregua 🚀 #Shorts» subido y programado para el 26/12/2026 a las 17:53",
-  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
-  "cuando": "2026-12-26T17:53:00+01:00",
-  "url": "https://youtu.be/Lf4k51q94aQ"
- },
- {
-  "t": "2026-12-26T16:39:09+00:00",
-  "tipo": "programado",
-  "texto": "«El futuro tras los ataques ⚠️ #Shorts» subido y programado para el 26/12/2026 a las 18:13",
-  "ruta": "shorts/1226-17-impacto-fin-tregua-ucrania",
-  "cuando": "2026-12-26T18:13:00+01:00",
-  "url": "https://youtu.be/yp4A1MJfIlg"
- },
- {
-  "t": "2026-12-26T16:39:10+00:00",
-  "tipo": "programado",
-  "texto": "«Ébola en el Congo: 7.000 muertos 🦠 #Shorts» subido y programado para el 26/12/2026 a las 18:33",
-  "ruta": "shorts/1226-17-ebola-congo-7000-muertos",
-  "cuando": "2026-12-26T18:33:00+01:00",
-  "url": "https://youtu.be/Gq08TPiMRdo"
- },
- {
-  "t": "2026-12-26T16:39:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1226-09-largo-el-mundo-en-4-horas-26-diciembre-2026"
- },
- {
-  "t": "2026-12-26T16:39:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1226-09-largo-misil-ruso-finlandia"
- },
- {
-  "t": "2026-12-26T16:39:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso"
- },
- {
-  "t": "2026-12-26T16:39:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-09-por-que-importa-misil-finlandia"
- },
- {
-  "t": "2026-12-26T16:39:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-09-rumania-amenaza-drones-rusos"
- },
- {
-  "t": "2026-12-26T16:39:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-09-china-guerra-comercial-chips"
- },
- {
-  "t": "2026-12-26T16:39:19+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-09-ataques-rusos-kiev-tregua"
- },
- {
-  "t": "2026-12-26T16:39:19+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1226-17-largo-mundo-en-4-horas-26-diciembre-2026"
- },
- {
-  "t": "2026-12-26T16:39:20+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad"
- },
- {
-  "t": "2026-12-26T16:39:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua"
- },
- {
-  "t": "2026-12-26T16:39:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-17-impacto-fin-tregua-ucrania"
- },
- {
-  "t": "2026-12-26T16:39:22+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-17-ebola-congo-7000-muertos"
- },
- {
-  "t": "2026-12-26T16:39:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-largo-el-mundo-en-4-horas-26-diciembre-2026» borrado de GitHub (ya está en YouTube)",
-  "ruta": "largos/1226-09-largo-el-mundo-en-4-horas-26-diciembre-2026"
- },
- {
-  "t": "2026-12-26T16:39:23+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-09-rumania-amenaza-drones-rusos» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-09-rumania-amenaza-drones-rusos"
- },
- {
-  "t": "2026-12-26T20:34:52+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 4 vídeos nuevos (Rusia ataca Kiev tras la tregua 🚀, El futuro de la guerra en Ucrania ⚠️, Tensión máxima en Irak 🇮🇶, Tu bolsillo en 2027 💶)"
- },
- {
-  "t": "2026-12-26T20:34:55+00:00",
-  "tipo": "programado",
-  "texto": "«56 soldados muertos en Chad ⚔️ #Shorts» subido y programado para el 26/12/2026 a las 21:46",
-  "ruta": "shorts/1226-17-ataque-boko-haram-chad",
-  "cuando": "2026-12-26T21:46:52.707157+01:00",
-  "url": "https://youtu.be/J6uf_FyQR2Y"
- },
- {
-  "t": "2026-12-26T20:34:57+00:00",
-  "tipo": "programado",
-  "texto": "«Ataque con cuchillo en Bilbao 🔪 #Shorts» subido y programado para el 26/12/2026 a las 21:46",
-  "ruta": "shorts/1226-17-apu-alamiento-bilbao",
-  "cuando": "2026-12-26T21:46:52.707157+01:00",
-  "url": "https://youtu.be/DrtPeYEb-ro"
- },
- {
-  "t": "2026-12-26T20:35:00+00:00",
-  "tipo": "programado",
-  "texto": "«Ataques en Kiev tras la tregua y tensión internacional 🌍» subido y programado para el 26/12/2026 a las 21:59",
-  "ruta": "largos/1226-21-largo-mundo-4-horas-ataque-kiev-tregua-tension-globa",
-  "cuando": "2026-12-26T21:59:00+01:00",
-  "url": "https://youtu.be/9t3Mnc8A1h8"
- },
- {
-  "t": "2026-12-26T20:35:03+00:00",
-  "tipo": "programado",
-  "texto": "«Ataques en Kiev tras el fin de la tregua 🔴» subido y programado para el 26/12/2026 a las 22:19",
-  "ruta": "largos/1226-21-largo-ataques-kiev-tregua-zelenski-rusia",
-  "cuando": "2026-12-26T22:19:00+01:00",
-  "url": "https://youtu.be/IFg9lMGv_PU"
- },
- {
   "t": "2026-12-26T20:35:06+00:00",
   "tipo": "programado",
   "texto": "«Rusia ataca Kiev tras la tregua 🚀 #Shorts» subido y programado para el 26/12/2026 a las 21:49",
@@ -3485,5 +3339,129 @@
   "tipo": "borrado",
   "texto": "MP4 de «0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027» borrado de GitHub (ya está en YouTube)",
   "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027"
+ },
+ {
+  "t": "2027-01-01T12:39:38+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Adiós al tabaco en Reino Unido 🚭, El fin del tabaco: ¿qué cambia?, El balance de la guerra en 2026 🇺🇦, Tensión entre EE. UU. y Cuba 🇨🇺, Impulso a la cultura en Andalucía 🎭)"
+ },
+ {
+  "t": "2027-01-01T12:39:41+00:00",
+  "tipo": "programado",
+  "texto": "«Rusia y Ucrania: tregua rota en Año Nuevo 🎆 #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-05-guerra-rusia-ucrania-tregua-rota",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/7GYSw_Hykvk"
+ },
+ {
+  "t": "2027-01-01T12:39:43+00:00",
+  "tipo": "programado",
+  "texto": "«El impacto de la guerra en 2027 🌍 #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/ObRSzUJqIj8"
+ },
+ {
+  "t": "2027-01-01T12:39:44+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. eleva aranceles a Canadá 🚗 #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-05-guerra-comercial-eeuu-canada",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/S0IZSPRR2mU"
+ },
+ {
+  "t": "2027-01-01T12:39:47+00:00",
+  "tipo": "programado",
+  "texto": "«Tornado golpea Los Ángeles 🌪️ #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-05-tornado-los-angeles-tormenta",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/16_y839snyk"
+ },
+ {
+  "t": "2027-01-01T12:39:49+00:00",
+  "tipo": "programado",
+  "texto": "«Freno a conmutación de penas ⚖️ #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-05-supremo-california-pena-muerte",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/QkQ-Qs7X8QI"
+ },
+ {
+  "t": "2027-01-01T12:39:52+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: 1 de enero de 2027 🌍» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "largos/0101-09-largo-el-mundo-en-4-horas-1-enero-2027",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/PGGoH9vcls0"
+ },
+ {
+  "t": "2027-01-01T12:39:54+00:00",
+  "tipo": "programado",
+  "texto": "«Irán fortifica la base subterránea de Pickaxe Mountain 🛡️ #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-09-iran-fortifica-base-pickaxe-mountain",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/CvYvzIJd074"
+ },
+ {
+  "t": "2027-01-01T12:39:56+00:00",
+  "tipo": "programado",
+  "texto": "«Trump nombra a Lee Zeldin embajador de EE. UU. ante la ONU 🏛️ #Shorts» subido y programado para el 01/01/2027 a las 13:51",
+  "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu",
+  "cuando": "2027-01-01T13:51:38.377370+01:00",
+  "url": "https://youtu.be/3H6zsA30tyU"
+ },
+ {
+  "t": "2027-01-01T12:40:04+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-05-guerra-rusia-ucrania-tregua-rota"
+ },
+ {
+  "t": "2027-01-01T12:40:05+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania"
+ },
+ {
+  "t": "2027-01-01T12:40:06+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-05-guerra-comercial-eeuu-canada"
+ },
+ {
+  "t": "2027-01-01T12:40:08+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-05-tornado-los-angeles-tormenta"
+ },
+ {
+  "t": "2027-01-01T12:40:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-05-supremo-california-pena-muerte"
+ },
+ {
+  "t": "2027-01-01T12:40:09+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0101-09-largo-el-mundo-en-4-horas-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T12:40:10+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-09-iran-fortifica-base-pickaxe-mountain"
+ },
+ {
+  "t": "2027-01-01T12:40:11+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu"
+ },
+ {
+  "t": "2027-01-01T12:40:12+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-guerra-rusia-ucrania-tregua-rota» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-05-guerra-rusia-ucrania-tregua-rota"
  }
 ]

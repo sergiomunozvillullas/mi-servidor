@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-26T16:38+00:00",
-  "titulo": "Rusia bombardea Ucrania tras expirar la tregua navideña 💥",
-  "slug": "1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad"
- },
- {
-  "t": "2026-12-26T20:15+00:00",
-  "titulo": "Rusia ataca Kiev tras la tregua 🚀",
-  "slug": "1226-21-ataques-masivos-kiev"
- },
- {
-  "t": "2026-12-26T20:16+00:00",
-  "titulo": "El futuro de la guerra en Ucrania ⚠️",
-  "slug": "1226-21-contexto-guerra-ucrania"
- },
- {
-  "t": "2026-12-26T20:17+00:00",
-  "titulo": "Tensión máxima en Irak 🇮🇶",
-  "slug": "1226-21-tension-irak-eeuu"
- },
- {
-  "t": "2026-12-26T20:18+00:00",
-  "titulo": "Tu bolsillo en 2027 💶",
-  "slug": "1226-21-economia-espana-2027"
- },
- {
-  "t": "2026-12-26T20:34+00:00",
-  "titulo": "Ataques en Kiev tras la tregua y tensión internacional 🌍",
-  "slug": "1226-21-largo-mundo-4-horas-ataque-kiev-tregua-tension-globa"
- },
- {
-  "t": "2026-12-26T20:34+00:00",
-  "titulo": "Ataques en Kiev tras el fin de la tregua 🔴",
-  "slug": "1226-21-largo-ataques-kiev-tregua-zelenski-rusia"
- },
- {
   "t": "2026-12-27T00:12+00:00",
   "titulo": "Israel elimina al jefe militar de Hizbulá 🚨",
   "slug": "1227-01-israel-elimina-jefe-hezbola"
@@ -998,5 +963,40 @@
   "t": "2027-01-01T08:30+00:00",
   "titulo": "El Mundo en 4 Horas: 1 de enero de 2027 🌍",
   "slug": "0101-09-largo-el-mundo-en-4-horas-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T12:13+00:00",
+  "titulo": "Adiós al tabaco en Reino Unido 🚭",
+  "slug": "0101-13-reino-unido-prohibe-tabaco"
+ },
+ {
+  "t": "2027-01-01T12:14+00:00",
+  "titulo": "El fin del tabaco: ¿qué cambia?",
+  "slug": "0101-13-impacto-ley-tabaco"
+ },
+ {
+  "t": "2027-01-01T12:15+00:00",
+  "titulo": "El balance de la guerra en 2026 🇺🇦",
+  "slug": "0101-13-guerra-ucrania-2026"
+ },
+ {
+  "t": "2027-01-01T12:17+00:00",
+  "titulo": "Tensión entre EE. UU. y Cuba 🇨🇺",
+  "slug": "0101-13-trump-cuba-inteligencia"
+ },
+ {
+  "t": "2027-01-01T12:18+00:00",
+  "titulo": "Impulso a la cultura en Andalucía 🎭",
+  "slug": "0101-13-ayudas-cultura-andalucia"
+ },
+ {
+  "t": "2027-01-01T12:39+00:00",
+  "titulo": "El Mundo en 4 Horas: Noticias de hoy 🌍",
+  "slug": "0101-13-largo-mundo-en-4-horas-01-01-2027"
+ },
+ {
+  "t": "2027-01-01T12:39+00:00",
+  "titulo": "Reino Unido prohíbe el tabaco para menores 🚭",
+  "slug": "0101-13-largo-reino-unido-ley-antitabaco"
  }
 ]

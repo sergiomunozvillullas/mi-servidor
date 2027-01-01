@@ -7400,7 +7400,8 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  },
  {
   "ruta": "shorts/0101-05-guerra-comercial-eeuu-canada",
@@ -7411,7 +7412,8 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  },
  {
   "ruta": "shorts/0101-05-tornado-los-angeles-tormenta",
@@ -7422,7 +7424,8 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  },
  {
   "ruta": "shorts/0101-05-supremo-california-pena-muerte",
@@ -7433,7 +7436,8 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  },
  {
   "ruta": "largos/0101-09-largo-el-mundo-en-4-horas-1-enero-2027",
@@ -7444,7 +7448,8 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  },
  {
   "ruta": "shorts/0101-09-iran-fortifica-base-pickaxe-mountain",
@@ -7455,7 +7460,8 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  },
  {
   "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu",
@@ -7466,6 +7472,7 @@
   "subido": "2027-01-01T12:39:38+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T16:32:50+00:00"
  }
 ]

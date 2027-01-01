@@ -1,129 +1,5 @@
 [
  {
-  "t": "2026-12-26T20:35:06+00:00",
-  "tipo": "programado",
-  "texto": "«Rusia ataca Kiev tras la tregua 🚀 #Shorts» subido y programado para el 26/12/2026 a las 21:49",
-  "ruta": "shorts/1226-21-ataques-masivos-kiev",
-  "cuando": "2026-12-26T21:49:00+01:00",
-  "url": "https://youtu.be/L14rUbGYs0o"
- },
- {
-  "t": "2026-12-26T20:35:09+00:00",
-  "tipo": "programado",
-  "texto": "«El futuro de la guerra en Ucrania ⚠️ #Shorts» subido y programado para el 26/12/2026 a las 22:09",
-  "ruta": "shorts/1226-21-contexto-guerra-ucrania",
-  "cuando": "2026-12-26T22:09:00+01:00",
-  "url": "https://youtu.be/3hLjYGQ-vb8"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1226-09-largo-el-mundo-en-4-horas-26-diciembre-2026",
-  "url": "https://youtu.be/jnE8zI3yYpk"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1226-09-largo-misil-ruso-finlandia",
-  "url": "https://youtu.be/xNvJiPb8dZw"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-09-finlandia-derriba-misil-ruso",
-  "url": "https://youtu.be/Wa53m0PvuqU"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-09-por-que-importa-misil-finlandia",
-  "url": "https://youtu.be/DCDSt1SEWnc"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-09-rumania-amenaza-drones-rusos",
-  "url": "https://youtu.be/shl6oa9Kvcw"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-09-china-guerra-comercial-chips",
-  "url": "https://youtu.be/NRS3yumobBA"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-09-ataques-rusos-kiev-tregua",
-  "url": "https://youtu.be/4NIDlkRo7LU"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1226-17-largo-mundo-en-4-horas-26-diciembre-2026",
-  "url": "https://youtu.be/_nY5_VCOF0U"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1226-17-largo-rusia-ataca-ucrania-fin-tregua-navidad",
-  "url": "https://youtu.be/s2aZ3nK7dy0"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-17-rusia-ataca-kyiv-tras-tregua",
-  "url": "https://youtu.be/Lf4k51q94aQ"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-17-impacto-fin-tregua-ucrania",
-  "url": "https://youtu.be/yp4A1MJfIlg"
- },
- {
-  "t": "2026-12-26T20:35:15+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-17-ebola-congo-7000-muertos",
-  "url": "https://youtu.be/Gq08TPiMRdo"
- },
- {
-  "t": "2026-12-26T20:35:16+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-17-ataque-boko-haram-chad"
- },
- {
-  "t": "2026-12-26T20:35:17+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
-  "ruta": "shorts/1226-17-apu-alamiento-bilbao"
- },
- {
-  "t": "2026-12-26T20:35:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1226-21-largo-mundo-4-horas-ataque-kiev-tregua-tension-globa"
- },
- {
-  "t": "2026-12-26T20:35:18+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1226-21-largo-ataques-kiev-tregua-zelenski-rusia"
- },
- {
   "t": "2026-12-26T20:35:19+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3463,5 +3339,123 @@
   "tipo": "borrado",
   "texto": "MP4 de «0101-05-guerra-rusia-ucrania-tregua-rota» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/0101-05-guerra-rusia-ucrania-tregua-rota"
+ },
+ {
+  "t": "2027-01-01T16:32:50+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Ataques en Gaza dejan al menos 18 muerto, El papa León XIV pide la paz y condena e, La tormenta Éric azota Francia con vient, Los demócratas toman el control del Cong)"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-05-guerra-rusia-ucrania-tregua-rota",
+  "url": "https://youtu.be/7GYSw_Hykvk"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania",
+  "url": "https://youtu.be/ObRSzUJqIj8"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-05-guerra-comercial-eeuu-canada",
+  "url": "https://youtu.be/S0IZSPRR2mU"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-05-tornado-los-angeles-tormenta",
+  "url": "https://youtu.be/16_y839snyk"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-05-supremo-california-pena-muerte",
+  "url": "https://youtu.be/QkQ-Qs7X8QI"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/0101-09-largo-el-mundo-en-4-horas-1-enero-2027",
+  "url": "https://youtu.be/PGGoH9vcls0"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-09-iran-fortifica-base-pickaxe-mountain",
+  "url": "https://youtu.be/CvYvzIJd074"
+ },
+ {
+  "t": "2027-01-01T16:32:56+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu",
+  "url": "https://youtu.be/3H6zsA30tyU"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán advierte que está listo para la guerra con EE. UU. ⚠️» está despegando: +41 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump",
+  "url": "https://youtu.be/sUMdb_uMgPk"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "alerta",
+  "texto": "«Trump nombra a Lee Zeldin embajador de EE. UU. ante la ONU 🏛️» está despegando: +102 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu",
+  "url": "https://youtu.be/3H6zsA30tyU"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-contexto-conflicto-rusia-ucrania» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-guerra-comercial-eeuu-canada» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-05-guerra-comercial-eeuu-canada"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-tornado-los-angeles-tormenta» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-05-tornado-los-angeles-tormenta"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-05-supremo-california-pena-muerte» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-05-supremo-california-pena-muerte"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-09-largo-el-mundo-en-4-horas-1-enero-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/0101-09-largo-el-mundo-en-4-horas-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-09-iran-fortifica-base-pickaxe-mountain» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-09-iran-fortifica-base-pickaxe-mountain"
+ },
+ {
+  "t": "2027-01-01T16:32:57+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-09-trump-nombra-lee-zeldin-embajador-onu» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-09-trump-nombra-lee-zeldin-embajador-onu"
  }
 ]

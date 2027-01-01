@@ -1,30 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:12+00:00",
-  "titulo": "Israel elimina al jefe militar de Hizbulá 🚨",
-  "slug": "1227-01-israel-elimina-jefe-hezbola"
- },
- {
-  "t": "2026-12-27T00:14+00:00",
-  "titulo": "Consecuencias de la caída del jefe de Hizbulá",
-  "slug": "1227-01-contexto-conflicto-israel-hezbola"
- },
- {
-  "t": "2026-12-27T00:15+00:00",
-  "titulo": "Cuba responde a las amenazas de EE. UU. 🇨🇺",
-  "slug": "1227-01-tension-cuba-eeuu"
- },
- {
-  "t": "2026-12-27T00:17+00:00",
-  "titulo": "Masacre familiar en Florida 🏠",
-  "slug": "1227-01-tragedia-familiar-florida"
- },
- {
-  "t": "2026-12-27T00:18+00:00",
-  "titulo": "Ataque con misiles en Arabia Saudí 🇸🇦",
-  "slug": "1227-01-ataque-houthi-riyadh"
- },
- {
   "t": "2026-12-27T00:36+00:00",
   "titulo": "Tensión global: ataques y protestas 🚨",
   "slug": "1227-01-largo-el-mundo-en-4-horas-27-dic-2026"
@@ -998,5 +973,30 @@
   "t": "2027-01-01T12:39+00:00",
   "titulo": "Reino Unido prohíbe el tabaco para menores 🚭",
   "slug": "0101-13-largo-reino-unido-ley-antitabaco"
+ },
+ {
+  "t": "2027-01-01T16:14+00:00",
+  "titulo": "Ataques en Gaza dejan al menos 18 muertos en Año Nuevo 🚨",
+  "slug": "0101-17-ataques-israelies-en-gaza-dejan-dieciocho-muertos"
+ },
+ {
+  "t": "2027-01-01T16:16+00:00",
+  "titulo": "El papa León XIV pide la paz y condena el culto al poder 🕊️",
+  "slug": "0101-17-papa-leon-xiv-alerta-contra-el-culto-al-poder"
+ },
+ {
+  "t": "2027-01-01T16:19+00:00",
+  "titulo": "La tormenta Éric azota Francia con vientos de 140 km/h ❄️",
+  "slug": "0101-17-tormenta-eric-paraliza-el-transporte-en-francia"
+ },
+ {
+  "t": "2027-01-01T16:21+00:00",
+  "titulo": "Los demócratas toman el control del Congreso en EE. UU. 🏛️",
+  "slug": "0101-17-democratas-asumen-el-control-del-congreso-en-eeuu"
+ },
+ {
+  "t": "2027-01-01T16:32+00:00",
+  "titulo": "El Mundo en 4 Horas: 1 de enero de 2027",
+  "slug": "0101-17-largo-mundo-en-4-horas-1-enero-2027"
  }
 ]

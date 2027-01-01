@@ -1,39 +1,5 @@
 [
  {
-  "t": "2026-12-26T00:30:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-13-rusia-frustra-atentado-alto-militar-moscu",
-  "url": "https://youtu.be/EaFNkYeBUQA"
- },
- {
-  "t": "2026-12-26T00:30:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-13-primera-huelga-nacional-repartidores-espana",
-  "url": "https://youtu.be/nSTAqSGbmJY"
- },
- {
-  "t": "2026-12-26T00:30:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1225-13-sanchez-despedida-tropas-buque-ruso",
-  "url": "https://youtu.be/R8WDQyE2mg4"
- },
- {
-  "t": "2026-12-26T00:30:21+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1225-17-largo-noticias-25-diciembre-2026",
-  "url": "https://youtu.be/dB3xhLDOkUA"
- },
- {
-  "t": "2026-12-26T00:30:21+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Noticias 🌍",
-  "ruta": "largos/1225-17-largo-finlandia-confirma-misil-ruso"
- },
- {
   "t": "2026-12-26T00:30:22+00:00",
   "tipo": "lista",
   "texto": "Añadido a Noticias 🌍, Shorts ⚡",
@@ -3375,5 +3341,229 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2027-01-01T04:32:50+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Rusia y Ucrania: tregua rota en Año Nuev, El impacto de la guerra en 2027 🌍, EE. UU. eleva aranceles a Canadá 🚗, Tornado golpea Los Ángeles 🌪️, Freno a conmutación de penas ⚖️)"
+ },
+ {
+  "t": "2027-01-01T04:32:54+00:00",
+  "tipo": "programado",
+  "texto": "«El mundo recibe 2027 y crisis internacional 🌍» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "largos/1231-21-largo-el-mundo-en-4-horas-31-dic-2026",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/kbDERK0EH5A"
+ },
+ {
+  "t": "2027-01-01T04:32:57+00:00",
+  "tipo": "programado",
+  "texto": "«Irán advierte que está listo para la guerra con EE. UU. ⚠️ #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/sUMdb_uMgPk"
+ },
+ {
+  "t": "2027-01-01T04:32:59+00:00",
+  "tipo": "programado",
+  "texto": "«Netanyahu se niega a dejar la residencia oficial 🇮🇱 #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/TPTcMwu7sV0"
+ },
+ {
+  "t": "2027-01-01T04:33:01+00:00",
+  "tipo": "programado",
+  "texto": "«Combates en Pakistán dejan decenas de muertos 🚨 #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/gYL_yANE-Yg"
+ },
+ {
+  "t": "2027-01-01T04:33:03+00:00",
+  "tipo": "programado",
+  "texto": "«Francia apaga webs públicas por ciberataques con IA 💻 #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/1231-21-francia-ciberataques-inteligencia-artificial-servici",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/yKzF4w3lT24"
+ },
+ {
+  "t": "2027-01-01T04:33:05+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: 1 de enero de 2027 🌍» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "largos/0101-01-largo-ultimas-noticias-1-enero-2027",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/dzBc7CNGTY8"
+ },
+ {
+  "t": "2027-01-01T04:33:07+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. fija un arancel del 35% a los coches de Canadá 🚗 #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/-416rBXjvdA"
+ },
+ {
+  "t": "2027-01-01T04:33:09+00:00",
+  "tipo": "programado",
+  "texto": "«Virginia declara la emergencia por ciberataques masivos 💻 #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/0101-01-virginia-emergencia-guardia-nacional-ciberataques",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/iQ4-J_0FtIs"
+ },
+ {
+  "t": "2027-01-01T04:33:12+00:00",
+  "tipo": "programado",
+  "texto": "«El Tribunal Supremo de EE. UU. alerta de presiones políticas ⚖️ #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/0101-01-supremo-eeuu-alerta-presiones-politicas",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/5_1g7wAkETA"
+ },
+ {
+  "t": "2027-01-01T04:33:14+00:00",
+  "tipo": "programado",
+  "texto": "«La FAA adquiere participación en una empresa de IA ✈️ #Shorts» subido y programado para el 01/01/2027 a las 05:44",
+  "ruta": "shorts/0101-01-faa-adquiere-participacion-empresa-ia",
+  "cuando": "2027-01-01T05:44:50.280838+01:00",
+  "url": "https://youtu.be/wDrSnCnMjwY"
+ },
+ {
+  "t": "2027-01-01T04:33:17+00:00",
+  "tipo": "programado",
+  "texto": "«El Mundo en 4 Horas: 1 de enero de 2027 🌍» subido y programado para el 01/01/2027 a las 05:57",
+  "ruta": "largos/0101-05-largo-el-mundo-en-4-horas-1-enero-2027",
+  "cuando": "2027-01-01T05:57:00+01:00",
+  "url": "https://youtu.be/cjEdOZ8R1N4"
+ },
+ {
+  "t": "2027-01-01T04:33:20+00:00",
+  "tipo": "programado",
+  "texto": "«Año Nuevo marcado por la guerra y el clima extremo 🌍» subido y programado para el 01/01/2027 a las 06:17",
+  "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027",
+  "cuando": "2027-01-01T06:17:00+01:00",
+  "url": "https://youtu.be/M_ifRd0kPm4"
+ },
+ {
+  "t": "2027-01-01T04:33:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/1231-21-largo-el-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2027-01-01T04:33:28+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump"
+ },
+ {
+  "t": "2027-01-01T04:33:29+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro"
+ },
+ {
+  "t": "2027-01-01T04:33:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos"
+ },
+ {
+  "t": "2027-01-01T04:33:30+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/1231-21-francia-ciberataques-inteligencia-artificial-servici"
+ },
+ {
+  "t": "2027-01-01T04:33:31+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0101-01-largo-ultimas-noticias-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T04:33:32+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada"
+ },
+ {
+  "t": "2027-01-01T04:33:33+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-01-virginia-emergencia-guardia-nacional-ciberataques"
+ },
+ {
+  "t": "2027-01-01T04:33:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-01-supremo-eeuu-alerta-presiones-politicas"
+ },
+ {
+  "t": "2027-01-01T04:33:34+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0101-01-faa-adquiere-participacion-empresa-ia"
+ },
+ {
+  "t": "2027-01-01T04:33:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0101-05-largo-el-mundo-en-4-horas-1-enero-2027"
+ },
+ {
+  "t": "2027-01-01T04:33:35+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Escándalo en Gucci: vídeo filtrado insulta a clientes 👜» está despegando: +20 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/1230-21-escandalo-gucci-video-filtrado-clientes-vacas",
+  "url": "https://youtu.be/JIjhjVFcDqE"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "alerta",
+  "texto": "«Tensión en la ONU tras el ataque de EE. UU. a Cuba 🇺🇳» está despegando: +142 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1231-01-onu-criticas-ataque-eeuu-cuba",
+  "url": "https://youtu.be/gXX6OF53XTI"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-21-largo-el-mundo-en-4-horas-31-dic-2026» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/1231-21-largo-el-mundo-en-4-horas-31-dic-2026"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-21-iran-advierte-guerra-eeuu-trump» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «1231-21-francia-ciberataques-inteligencia-artificial-servici» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/1231-21-francia-ciberataques-inteligencia-artificial-servici"
+ },
+ {
+  "t": "2027-01-01T04:33:36+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0101-01-eeuu-aranceles-coches-canada» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/0101-01-eeuu-aranceles-coches-canada"
  }
 ]

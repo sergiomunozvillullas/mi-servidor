@@ -3648,36 +3648,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/1231-17-largo-noticias-31-diciembre-2026-tarde",
-   "fecha": "2026-12-31",
-   "hora": "17:53",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-17-xi-jinping-pide-reunificacion-taiwan-ano-nuevo",
-   "fecha": "2026-12-31",
-   "hora": "17:43",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-17-israel-ciudades-abren-refugios-tension-iran",
-   "fecha": "2026-12-31",
-   "hora": "18:03",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-17-hungria-conmocion-asesinato-nina-romani",
-   "fecha": "2026-12-31",
-   "hora": "18:23",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/1231-17-navegadores-boton-privacidad-2027",
-   "fecha": "2026-12-31",
-   "hora": "18:43",
-   "ahora": true
-  },
-  {
    "ruta": "largos/1231-21-largo-el-mundo-en-4-horas-31-dic-2026",
    "fecha": "2026-12-31",
    "hora": "21:53",
@@ -3735,6 +3705,48 @@
    "ruta": "shorts/0101-01-faa-adquiere-participacion-empresa-ia",
    "fecha": "2027-01-01",
    "hora": "02:46",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/0101-05-largo-el-mundo-en-4-horas-1-enero-2027",
+   "fecha": "2027-01-01",
+   "hora": "05:57",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/0101-05-largo-guerra-ucrania-y-clima-extremo-inicio-2027",
+   "fecha": "2027-01-01",
+   "hora": "06:17",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0101-05-guerra-rusia-ucrania-tregua-rota",
+   "fecha": "2027-01-01",
+   "hora": "05:47",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania",
+   "fecha": "2027-01-01",
+   "hora": "06:07",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0101-05-guerra-comercial-eeuu-canada",
+   "fecha": "2027-01-01",
+   "hora": "06:27",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0101-05-tornado-los-angeles-tormenta",
+   "fecha": "2027-01-01",
+   "hora": "06:47",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0101-05-supremo-california-pena-muerte",
+   "fecha": "2027-01-01",
+   "hora": "07:07",
    "ahora": true
   }
  ]

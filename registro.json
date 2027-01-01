@@ -2072,5 +2072,35 @@
   "tipo": "lista",
   "texto": "Añadido a ¿Qué harías? · Serie completa, Shorts ⚡",
   "ruta": "shorts/que-harias-vecino-ruidoso-reforma-1229-parte-2"
+ },
+ {
+  "t": "2027-01-01T00:23:40+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2027-01-01T00:23:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-la-entrada-doble-1229-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-la-entrada-doble-1229-parte-2"
+ },
+ {
+  "t": "2027-01-01T00:23:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-la-mascota-perdida-1229-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-la-mascota-perdida-1229-parte-2"
+ },
+ {
+  "t": "2027-01-01T00:23:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-la-cuenta-compartida-1228-parte-3» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-la-cuenta-compartida-1228-parte-3"
+ },
+ {
+  "t": "2027-01-01T00:23:40+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «que-harias-vecino-ruidoso-reforma-1229-parte-2» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/que-harias-vecino-ruidoso-reforma-1229-parte-2"
  }
 ]

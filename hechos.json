@@ -1468,5 +1468,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-603-aeroperu-tragedia-pacifico",
   "titulo": "La cinta adhesiva que condenó al vuelo 603 de Aeroperú ⚠️"
+ },
+ {
+  "t": "2027-01-01T07:23+00:00",
+  "tema": "Vuelo 548 de BEA",
+  "formato": "vertical",
+  "slug": "cn-hawker-siddeley-trident",
+  "titulo": "✈️ El avión que despegaba pegado al suelo"
+ },
+ {
+  "t": "2027-01-01T07:27+00:00",
+  "tema": "Bessie Coleman",
+  "formato": "vertical",
+  "slug": "cn-bessie-coleman",
+  "titulo": "La primera aviadora afroamericana ✈️"
+ },
+ {
+  "t": "2027-01-01T07:31+00:00",
+  "tema": "Vuelo 822 de Varig",
+  "formato": "vertical",
+  "slug": "cn-aeropuerto-ministro-pistarini",
+  "titulo": "El gigante de Ezeiza ✈️"
+ },
+ {
+  "t": "2027-01-01T07:40+00:00",
+  "tema": "Vuelo 8501 de Indonesia AirAsia",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-8501-indonesia-airasia",
+  "titulo": "La tragedia del vuelo 8501 de AirAsia ✈️"
  }
 ]

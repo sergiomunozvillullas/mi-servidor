@@ -699,5 +699,32 @@
    "MÍO: accidentes en estilo cine (lo que mejor va)",
    "OTROS: Short de navidad curiosidades, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "08:40",
+  "auto": true,
+  "resumen": "Lo que mejor va: «¿El mayor secreto del Su-57 ruso? ✈️» (49 vistas/h).",
+  "funciona": [
+   "«¿El mayor secreto del Su-57 ruso? ✈️»: 49 vistas/h",
+   "«El misterio del vuelo fantasma de Payne Stewart »: 19 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasa si le pones gafas rojas a un toro?» (4.0 M)",
+   "«¿Por qué DOCTOR DOOM se llama MUERTE en España? 💀» (3.7 M)"
+  ],
+  "mejorar": [
+   "«La cinta adhesiva que condenó al vuelo 603 de Ae» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¡Se apagaron los motores a 16.500 pies! ✈️» (38.8 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 2 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: por qué, supervivencia"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de por qué, lo que más sube esta semana"
+  ]
  }
 ]

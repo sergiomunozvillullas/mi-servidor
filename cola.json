@@ -1052,6 +1052,26 @@
    "ruta": "largos/cn-vuelo-603-aeroperu-tragedia-pacifico",
    "fecha": "2026-12-31",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-hawker-siddeley-trident",
+   "fecha": "2027-01-01",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-bessie-coleman",
+   "fecha": "2027-01-01",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-ministro-pistarini",
+   "fecha": "2027-01-01",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-8501-indonesia-airasia",
+   "fecha": "2027-01-01",
+   "hora": "14:00"
   }
  ]
 }

@@ -2168,7 +2168,8 @@
   "subido": "2026-12-31T14:40:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T07:40:19+00:00"
  },
  {
   "ruta": "shorts/cn-aeropuerto-charles-de-gaulle",
@@ -2179,7 +2180,8 @@
   "subido": "2026-12-31T14:40:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T07:40:19+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-214-pan-am",
@@ -2190,7 +2192,8 @@
   "subido": "2026-12-31T14:40:23+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-01T07:40:19+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-603-aeroperu-tragedia-pacifico",
@@ -2199,6 +2202,29 @@
   "url": "https://youtu.be/GIcorB4Kt-M",
   "publicar_local": "2026-12-31T20:30:00+01:00",
   "subido": "2026-12-31T14:40:23+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2027-01-01T07:40:19+00:00"
+ },
+ {
+  "ruta": "shorts/cn-hawker-siddeley-trident",
+  "franja": "fijo",
+  "youtube": "r2IsEDlabE8",
+  "url": "https://youtu.be/r2IsEDlabE8",
+  "publicar_local": "2027-01-01T12:30:00+01:00",
+  "subido": "2027-01-01T07:40:19+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-bessie-coleman",
+  "franja": "fijo",
+  "youtube": "AXi1KxR6urc",
+  "url": "https://youtu.be/AXi1KxR6urc",
+  "publicar_local": "2027-01-01T15:00:00+01:00",
+  "subido": "2027-01-01T07:40:19+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

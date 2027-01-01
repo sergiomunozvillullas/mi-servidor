@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Miel",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Hay un alimento que *casi nunca* se estropea.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2801/2801-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La miel tiene *muy poca agua* y muchísimo azúcar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46375/46375-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las bacterias *no pueden vivir* ahí.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2690/2690-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Además, las abejas le añaden una enzima que produce *agua oxigenada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4777/4777-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se han hallado tarros en *tumbas egipcias*, y aún eran comestibles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4149/4149-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Eso sí: guárdala *cerrada*. ¿La habrías probado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2690/2690-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

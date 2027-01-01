@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Mar",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Estás en medio del mar. *Sed enorme*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tienes agua *por todas partes*. Pero no la bebas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El mar lleva unos *treinta y cinco gramos de sal* por litro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tus riñones necesitan *más agua* para eliminarla de la que te da.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Terminas *más deshidratado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17969/17969-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Guarda agua dulce. ¿Lo sabías? *Compártelo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

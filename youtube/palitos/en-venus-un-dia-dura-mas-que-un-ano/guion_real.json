@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Venus",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "En Venus pasa algo *imposible* en la Tierra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14540/14540-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tarda *doscientos cuarenta y tres días* en girar sobre sí misma.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero da la vuelta al Sol en solo *doscientos veinticinco*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45033/45033-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Su día es *más largo que su año*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14185/14185-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y además gira *al revés*: el Sol sale por el oeste.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31793/31793-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Vivirías allí? *Bonito, pero a cuatrocientos sesenta grados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39770/39770-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

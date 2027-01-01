@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Feliz 2027",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Cinco. Cuatro. *Tres*…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18045/18045-720.mp4",
+    "desde": 1,
+    "velocidad": 1.0
+   }
+  },
+  {
+   "texto": "Dos. Uno. *Feliz 2027*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4155/4155-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Este año, gracias por *cada paseo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Por *cada ronroneo* de madrugada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Por quedarte *siempre* a tu lado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Feliz año nuevo a ti… y a *tu mascota*. Compártelo con quien la quiera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Medusas",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Hay un animal *sin cerebro* que ha sobrevivido a cinco extinciones.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las medusas no tienen *corazón* ni huesos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25354/25354-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Solo una *red de nervios* que les dice qué hacer.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Llevan en el océano más de *quinientos millones de años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46105/46105-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Antes que *los dinosaurios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25356/25356-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "A veces, *menos es más*. ¿Lo habías oído?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26689/26689-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

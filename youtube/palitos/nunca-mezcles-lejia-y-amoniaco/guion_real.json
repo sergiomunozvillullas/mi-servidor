@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Lejía",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Vas a limpiar el baño a fondo. Coges *dos productos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5319/5319-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "*Lejía y amoníaco.* Jamás juntos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21380/21380-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Juntos producen *cloraminas*, un gas tóxico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29385/29385-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Irrita ojos, garganta y *pulmones* en segundos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si pasa: sal, *ventila* y llama al ciento doce.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21812/21812-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Limpia con *un solo producto* cada vez. Compártelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21380/21380-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

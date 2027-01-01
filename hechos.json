@@ -1496,5 +1496,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-8501-indonesia-airasia",
   "titulo": "La tragedia del vuelo 8501 de AirAsia ✈️"
+ },
+ {
+  "t": "2027-01-01T14:29+00:00",
+  "tema": "Vuelo 394 de Partnair",
+  "formato": "vertical",
+  "slug": "cn-vuelo-394-partnair",
+  "titulo": "El accidente aéreo causado por una pieza falsa ✈️"
+ },
+ {
+  "t": "2027-01-01T14:33+00:00",
+  "tema": "Saab 340",
+  "formato": "vertical",
+  "slug": "cn-saab-340-vuelo-5428-sol",
+  "titulo": "La trampa de hielo del Saab 340 ✈️"
+ },
+ {
+  "t": "2027-01-01T14:37+00:00",
+  "tema": "Aeropuerto Internacional de Los Ángeles",
+  "formato": "vertical",
+  "slug": "cn-el-destino-del-11-de-septiembre",
+  "titulo": "El destino que nunca alcanzaron el 11-S ✈️"
+ },
+ {
+  "t": "2027-01-01T14:48+00:00",
+  "tema": "Vuelo 592 de ValuJet",
+  "formato": "horizontal",
+  "slug": "cn-vuelo-592-valujet",
+  "titulo": "El fuego invisible: La tragedia del vuelo 592 de ValuJet"
  }
 ]

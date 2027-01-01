@@ -1072,6 +1072,26 @@
    "ruta": "largos/cn-vuelo-8501-indonesia-airasia",
    "fecha": "2027-01-01",
    "hora": "14:00"
+  },
+  {
+   "ruta": "shorts/cn-vuelo-394-partnair",
+   "fecha": "2027-01-01",
+   "hora": "19:30"
+  },
+  {
+   "ruta": "shorts/cn-saab-340-vuelo-5428-sol",
+   "fecha": "2027-01-01",
+   "hora": "21:00"
+  },
+  {
+   "ruta": "shorts/cn-el-destino-del-11-de-septiembre",
+   "fecha": "2027-01-01",
+   "hora": "22:30"
+  },
+  {
+   "ruta": "largos/cn-vuelo-592-valujet",
+   "fecha": "2027-01-01",
+   "hora": "20:30"
   }
  ]
 }

@@ -2240,7 +2240,8 @@
   "subido": "2027-01-01T14:48:22+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-02T07:48:01+00:00"
  },
  {
   "ruta": "shorts/cn-vuelo-394-partnair",
@@ -2251,7 +2252,8 @@
   "subido": "2027-01-01T14:48:22+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-02T07:48:01+00:00"
  },
  {
   "ruta": "shorts/cn-saab-340-vuelo-5428-sol",
@@ -2262,7 +2264,8 @@
   "subido": "2027-01-01T14:48:22+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-02T07:48:01+00:00"
  },
  {
   "ruta": "shorts/cn-el-destino-del-11-de-septiembre",
@@ -2273,7 +2276,8 @@
   "subido": "2027-01-01T14:48:22+00:00",
   "estado": "private",
   "listas_ok": true,
-  "mini_ok": true
+  "mini_ok": true,
+  "borrado": "2027-01-02T07:48:01+00:00"
  },
  {
   "ruta": "largos/cn-vuelo-592-valujet",
@@ -2282,6 +2286,51 @@
   "url": "https://youtu.be/asiuWvzaevE",
   "publicar_local": "2027-01-01T20:30:00+01:00",
   "subido": "2027-01-01T14:48:22+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2027-01-02T07:48:01+00:00"
+ },
+ {
+  "ruta": "shorts/cn-el-padre-del-helicoptero-igor-sikorski",
+  "franja": "fijo",
+  "youtube": "zHWURd94pBI",
+  "url": "https://youtu.be/zHWURd94pBI",
+  "publicar_local": "2027-01-02T12:30:00+01:00",
+  "subido": "2027-01-02T07:48:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-dassault-rafale-la-apuesta-francesa",
+  "franja": "fijo",
+  "youtube": "OQSafF9nENc",
+  "url": "https://youtu.be/OQSafF9nENc",
+  "publicar_local": "2027-01-02T15:00:00+01:00",
+  "subido": "2027-01-02T07:48:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/cn-aeropuerto-kansai-historia",
+  "franja": "fijo",
+  "youtube": "ghKUu8Ij1Ho",
+  "url": "https://youtu.be/ghKUu8Ij1Ho",
+  "publicar_local": "2027-01-02T17:30:00+01:00",
+  "subido": "2027-01-02T07:48:01+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/cn-iran-air-655-tragedia-en-el-golfo",
+  "franja": "fijo",
+  "youtube": "6Yl11JZCPno",
+  "url": "https://youtu.be/6Yl11JZCPno",
+  "publicar_local": "2027-01-02T14:00:00+01:00",
+  "subido": "2027-01-02T07:48:01+00:00",
   "estado": "private",
   "listas_ok": true,
   "mini_ok": true

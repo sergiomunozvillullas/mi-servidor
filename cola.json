@@ -1092,6 +1092,26 @@
    "ruta": "largos/cn-vuelo-592-valujet",
    "fecha": "2027-01-01",
    "hora": "20:30"
+  },
+  {
+   "ruta": "shorts/cn-el-padre-del-helicoptero-igor-sikorski",
+   "fecha": "2027-01-02",
+   "hora": "12:30"
+  },
+  {
+   "ruta": "shorts/cn-dassault-rafale-la-apuesta-francesa",
+   "fecha": "2027-01-02",
+   "hora": "15:00"
+  },
+  {
+   "ruta": "shorts/cn-aeropuerto-kansai-historia",
+   "fecha": "2027-01-02",
+   "hora": "17:30"
+  },
+  {
+   "ruta": "largos/cn-iran-air-655-tragedia-en-el-golfo",
+   "fecha": "2027-01-02",
+   "hora": "14:00"
   }
  ]
 }

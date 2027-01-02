@@ -1524,5 +1524,33 @@
   "formato": "horizontal",
   "slug": "cn-vuelo-592-valujet",
   "titulo": "El fuego invisible: La tragedia del vuelo 592 de ValuJet"
+ },
+ {
+  "t": "2027-01-02T07:30+00:00",
+  "tema": "Igor Sikorsky",
+  "formato": "vertical",
+  "slug": "cn-el-padre-del-helicoptero-igor-sikorski",
+  "titulo": "¿El fracaso que cambió la aviación para siempre? 🚁"
+ },
+ {
+  "t": "2027-01-02T07:35+00:00",
+  "tema": "Dassault Rafale",
+  "formato": "vertical",
+  "slug": "cn-dassault-rafale-la-apuesta-francesa",
+  "titulo": "La solitaria apuesta del Rafale ✈️"
+ },
+ {
+  "t": "2027-01-02T07:38+00:00",
+  "tema": "Aeropuerto de Kansai",
+  "formato": "vertical",
+  "slug": "cn-aeropuerto-kansai-historia",
+  "titulo": "El aeropuerto que flota sobre el mar ✈️"
+ },
+ {
+  "t": "2027-01-02T07:48+00:00",
+  "tema": "Vuelo 655 de Iran Air",
+  "formato": "horizontal",
+  "slug": "cn-iran-air-655-tragedia-en-el-golfo",
+  "titulo": "El DERRIBO del Vuelo 655 de Iran Air: Tragedia en el Golfo 💥"
  }
 ]

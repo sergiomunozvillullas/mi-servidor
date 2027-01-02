@@ -726,5 +726,32 @@
    "MÍO: aviones en estilo cine (lo que mejor va)",
    "OTROS: Short de por qué, lo que más sube esta semana"
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "08:48",
+  "auto": true,
+  "resumen": "Lo que mejor va: «El destino que nunca alcanzaron el 11-S ✈️» (57 vistas/h).",
+  "funciona": [
+   "«El destino que nunca alcanzaron el 11-S ✈️»: 57 vistas/h",
+   "«✈️ El avión que despegaba pegado al suelo»: 47 vistas/h"
+  ],
+  "ganchos": [
+   "«¿Qué pasa si le pones gafas rojas a un toro?» (4.2 M)",
+   "«¿Por qué DOCTOR DOOM se llama MUERTE en España? 💀» (3.8 M)"
+  ],
+  "mejorar": [
+   "«El fuego invisible: La tragedia del vuelo 592 de» va flojo (0.0 vistas/h): gancho más directo",
+   "Retención baja en «¡Se apagaron los motores a 16.500 pies! ✈️» (39.3 %): acortar el inicio"
+  ],
+  "otros_canales": [
+   "GTA 6: 1 de los 12 vídeos más vistos hoy en España",
+   "Shorts que más suben esta semana: curiosidades, por qué"
+  ],
+  "probar": [
+   "NUEVO: 1 vídeo en un estilo que el canal nunca ha probado",
+   "MÍO: aviones en estilo cine (lo que mejor va)",
+   "OTROS: Short de curiosidades, lo que más sube esta semana"
+  ]
  }
 ]

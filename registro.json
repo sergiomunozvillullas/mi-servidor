@@ -1,205 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:04:25+00:00",
-  "tipo": "programado",
-  "texto": "«El vuelo imposible de Charles Lindbergh ✈️ #Shorts» subido y programado para el 15/12/2026 a las 19:30",
-  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
-  "cuando": "2026-12-15T19:30:00+01:00",
-  "url": "https://youtu.be/kL0nhw3m8N0"
- },
- {
-  "t": "2026-12-15T15:04:28+00:00",
-  "tipo": "programado",
-  "texto": "«¿Existía un muro invisible en el cielo? ✈️ #Shorts» subido y programado para el 15/12/2026 a las 21:00",
-  "ruta": "shorts/cn-la-barrera-del-sonido",
-  "cuando": "2026-12-15T21:00:00+01:00",
-  "url": "https://youtu.be/oPWwg-3ausM"
- },
- {
-  "t": "2026-12-15T15:04:31+00:00",
-  "tipo": "programado",
-  "texto": "«El secreto oculto tras las estelas de avión ✈️ #Shorts» subido y programado para el 15/12/2026 a las 22:30",
-  "ruta": "shorts/cn-el-secreto-de-las-estelas",
-  "cuando": "2026-12-15T22:30:00+01:00",
-  "url": "https://youtu.be/23-dkL0CQD0"
- },
- {
-  "t": "2026-12-15T15:04:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
-  "url": "https://youtu.be/8eyyl4W8Yi4"
- },
- {
-  "t": "2026-12-15T15:04:32+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
-  "url": "https://youtu.be/rLZv27Q5CNU"
- },
- {
-  "t": "2026-12-15T15:04:33+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico"
- },
- {
-  "t": "2026-12-15T15:04:34+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-la-barrera-del-sonido"
- },
- {
-  "t": "2026-12-15T15:04:35+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-el-secreto-de-las-estelas"
- },
- {
-  "t": "2026-12-15T15:04:35+00:00",
-  "tipo": "alerta",
-  "texto": "«El avión que giró al revés: Vuelo 585 ✈️» está despegando: +52 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
-  "url": "https://youtu.be/U0E9eKCJN48"
- },
- {
-  "t": "2026-12-15T15:04:35+00:00",
-  "tipo": "alerta",
-  "texto": "«El fatídico secreto de la playa de los aviones ✈️» está despegando: +152 vistas en la última hora (×4 su media)",
-  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
-  "url": "https://youtu.be/8eyyl4W8Yi4"
- },
- {
-  "t": "2026-12-15T15:04:35+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-tragedia-vuelo-980-princesa-juliana» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana"
- },
- {
-  "t": "2026-12-15T15:04:35+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-hermanos-wright-primer-vuelo» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-hermanos-wright-primer-vuelo"
- },
- {
-  "t": "2026-12-15T15:04:35+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «cn-amelia-earhart-la-leyenda-desaparecida» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida"
- },
- {
-  "t": "2026-12-16T09:05:39+00:00",
-  "tipo": "programado",
-  "texto": "«El inicio de los aviones comerciales ✈️ #Shorts» subido y programado para el 16/12/2026 a las 12:30",
-  "ruta": "shorts/cn-avion-comercial-historia",
-  "cuando": "2026-12-16T12:30:00+01:00",
-  "url": "https://youtu.be/HjgkDYEAxgo"
- },
- {
-  "t": "2026-12-16T09:05:42+00:00",
-  "tipo": "programado",
-  "texto": "«¿Quién manda realmente en el avión? ✈️ #Shorts» subido y programado para el 16/12/2026 a las 15:00",
-  "ruta": "shorts/cn-quien-manda-en-el-aire",
-  "cuando": "2026-12-16T15:00:00+01:00",
-  "url": "https://youtu.be/q9I8n51ulnM"
- },
- {
-  "t": "2026-12-16T09:05:45+00:00",
-  "tipo": "programado",
-  "texto": "«El accidente que cambió la aviación brasileña ✈️» subido y programado para el 16/12/2026 a las 14:00",
-  "ruta": "largos/cn-vuelo-3054-tam-caja-negra",
-  "cuando": "2026-12-16T14:00:00+01:00",
-  "url": "https://youtu.be/XW51oESp14E"
- },
- {
-  "t": "2026-12-16T09:05:46+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-amelia-earhart-la-leyenda-desaparecida",
-  "url": "https://youtu.be/9rL4GULC8m0"
- },
- {
-  "t": "2026-12-16T09:05:46+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
-  "url": "https://youtu.be/kL0nhw3m8N0"
- },
- {
-  "t": "2026-12-16T09:05:46+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-la-barrera-del-sonido",
-  "url": "https://youtu.be/oPWwg-3ausM"
- },
- {
-  "t": "2026-12-16T09:05:46+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cn-el-secreto-de-las-estelas",
-  "url": "https://youtu.be/23-dkL0CQD0"
- },
- {
-  "t": "2026-12-16T09:05:47+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-avion-comercial-historia"
- },
- {
-  "t": "2026-12-16T09:05:48+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡",
-  "ruta": "shorts/cn-quien-manda-en-el-aire"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "alerta",
-  "texto": "«El avión que giró al revés: Vuelo 585 ✈️» está despegando: +32 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-vuelo-585-united-airlines-timon-invertido",
-  "url": "https://youtu.be/U0E9eKCJN48"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "alerta",
-  "texto": "«¿El aeropuerto MÁS peligroso del mundo? ✈️» está despegando: +72 vistas en la última hora (×3 su media)",
-  "ruta": "shorts/cn-aeropuerto-lukla-yeti-airlines-103",
-  "url": "https://youtu.be/o57yRxyFECI"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "alerta",
-  "texto": "«El fatídico secreto de la playa de los aviones ✈️» está despegando: +83 vistas en la última hora (×8 su media)",
-  "ruta": "shorts/cn-tragedia-vuelo-980-princesa-juliana",
-  "url": "https://youtu.be/8eyyl4W8Yi4"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "alerta",
-  "texto": "«¡El SECRETO de los hermanos Wright! ✈️» está despegando: +23 vistas en la última hora (×19 su media)",
-  "ruta": "shorts/cn-hermanos-wright-primer-vuelo",
-  "url": "https://youtu.be/rLZv27Q5CNU"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "alerta",
-  "texto": "«El vuelo imposible de Charles Lindbergh ✈️» está despegando: +57 vistas en la última hora (×15 su media)",
-  "ruta": "shorts/cn-charles-lindbergh-cruce-atlantico",
-  "url": "https://youtu.be/kL0nhw3m8N0"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "alerta",
-  "texto": "«¿Existía un muro invisible en el cielo? ✈️» está despegando: +459 vistas en la última hora (×13 su media)",
-  "ruta": "shorts/cn-la-barrera-del-sonido",
-  "url": "https://youtu.be/oPWwg-3ausM"
- },
- {
-  "t": "2026-12-16T09:05:54+00:00",
-  "tipo": "lista",
-  "texto": "Informe diario automático escrito (gratis, sin Claude)",
-  "ruta": null
- },
- {
   "t": "2026-12-16T09:06:56+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «cn-charles-lindbergh-cruce-atlantico» borrado de GitHub (ya está en YouTube)",
@@ -4096,5 +3896,203 @@
   "tipo": "borrado",
   "texto": "MP4 de «cn-bessie-coleman» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/cn-bessie-coleman"
+ },
+ {
+  "t": "2027-01-02T07:48:04+00:00",
+  "tipo": "programado",
+  "texto": "«¿El fracaso que cambió la aviación para siempre? 🚁 #Shorts» subido y programado para el 02/01/2027 a las 12:30",
+  "ruta": "shorts/cn-el-padre-del-helicoptero-igor-sikorski",
+  "cuando": "2027-01-02T12:30:00+01:00",
+  "url": "https://youtu.be/zHWURd94pBI"
+ },
+ {
+  "t": "2027-01-02T07:48:07+00:00",
+  "tipo": "programado",
+  "texto": "«La solitaria apuesta del Rafale ✈️ #Shorts» subido y programado para el 02/01/2027 a las 15:00",
+  "ruta": "shorts/cn-dassault-rafale-la-apuesta-francesa",
+  "cuando": "2027-01-02T15:00:00+01:00",
+  "url": "https://youtu.be/OQSafF9nENc"
+ },
+ {
+  "t": "2027-01-02T07:48:09+00:00",
+  "tipo": "programado",
+  "texto": "«El aeropuerto que flota sobre el mar ✈️ #Shorts» subido y programado para el 02/01/2027 a las 17:30",
+  "ruta": "shorts/cn-aeropuerto-kansai-historia",
+  "cuando": "2027-01-02T17:30:00+01:00",
+  "url": "https://youtu.be/ghKUu8Ij1Ho"
+ },
+ {
+  "t": "2027-01-02T07:48:12+00:00",
+  "tipo": "programado",
+  "texto": "«El DERRIBO del Vuelo 655 de Iran Air: Tragedia en el Golfo 💥» subido y programado para el 02/01/2027 a las 14:00",
+  "ruta": "largos/cn-iran-air-655-tragedia-en-el-golfo",
+  "cuando": "2027-01-02T14:00:00+01:00",
+  "url": "https://youtu.be/6Yl11JZCPno"
+ },
+ {
+  "t": "2027-01-02T07:48:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-aeropuerto-ministro-pistarini",
+  "url": "https://youtu.be/Ll1Zf91GhwQ"
+ },
+ {
+  "t": "2027-01-02T07:48:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-vuelo-394-partnair",
+  "url": "https://youtu.be/ErwQC84rKrA"
+ },
+ {
+  "t": "2027-01-02T07:48:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-saab-340-vuelo-5428-sol",
+  "url": "https://youtu.be/9b2esnM1Qwk"
+ },
+ {
+  "t": "2027-01-02T07:48:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/cn-el-destino-del-11-de-septiembre",
+  "url": "https://youtu.be/b64ABy4FvJc"
+ },
+ {
+  "t": "2027-01-02T07:48:14+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "largos/cn-vuelo-592-valujet",
+  "url": "https://youtu.be/asiuWvzaevE"
+ },
+ {
+  "t": "2027-01-02T07:48:14+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-el-padre-del-helicoptero-igor-sikorski"
+ },
+ {
+  "t": "2027-01-02T07:48:15+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-dassault-rafale-la-apuesta-francesa"
+ },
+ {
+  "t": "2027-01-02T07:48:16+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Shorts ⚡",
+  "ruta": "shorts/cn-aeropuerto-kansai-historia"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El único avión del 11S que no alcanzó su objetivo ✈️» está despegando: +24 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-vuelo-93-united-airlines",
+  "url": "https://youtu.be/xNCSM1USl4M"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«¿El mayor secreto del Su-57 ruso? ✈️» está despegando: +89 vistas en la última hora (×4 su media)",
+  "ruta": "shorts/cn-el-secreto-del-su-57",
+  "url": "https://youtu.be/rAYWE8t8jFo"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El accidente del primer Airbus A320 ✈️» está despegando: +132 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-vuelo-296-air-france",
+  "url": "https://youtu.be/Eyvne7QU1Vo"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«La tragedia oculta del vuelo 1285 de Arrow Air ✈️» está despegando: +183 vistas en la última hora (×17 su media)",
+  "ruta": "shorts/cn-vuelo-1285-arrow-air",
+  "url": "https://youtu.be/3WV7ulx1peI"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El rayo que derribó al vuelo 214 ⚡» está despegando: +43 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/cn-vuelo-214-pan-am",
+  "url": "https://youtu.be/pMuCJsUj1ZM"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«✈️ El avión que despegaba pegado al suelo» está despegando: +912 vistas en la última hora (×19 su media)",
+  "ruta": "shorts/cn-hawker-siddeley-trident",
+  "url": "https://youtu.be/r2IsEDlabE8"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«La primera aviadora afroamericana ✈️» está despegando: +103 vistas en la última hora (×18 su media)",
+  "ruta": "shorts/cn-bessie-coleman",
+  "url": "https://youtu.be/AXi1KxR6urc"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El gigante de Ezeiza ✈️» está despegando: +130 vistas en la última hora (×15 su media)",
+  "ruta": "shorts/cn-aeropuerto-ministro-pistarini",
+  "url": "https://youtu.be/Ll1Zf91GhwQ"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El accidente aéreo causado por una pieza falsa ✈️» está despegando: +153 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/cn-vuelo-394-partnair",
+  "url": "https://youtu.be/ErwQC84rKrA"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«La trampa de hielo del Saab 340 ✈️» está despegando: +227 vistas en la última hora (×12 su media)",
+  "ruta": "shorts/cn-saab-340-vuelo-5428-sol",
+  "url": "https://youtu.be/9b2esnM1Qwk"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "alerta",
+  "texto": "«El destino que nunca alcanzaron el 11-S ✈️» está despegando: +588 vistas en la última hora (×10 su media)",
+  "ruta": "shorts/cn-el-destino-del-11-de-septiembre",
+  "url": "https://youtu.be/b64ABy4FvJc"
+ },
+ {
+  "t": "2027-01-02T07:48:22+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
+ },
+ {
+  "t": "2027-01-02T07:48:23+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-aeropuerto-ministro-pistarini» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-aeropuerto-ministro-pistarini"
+ },
+ {
+  "t": "2027-01-02T07:48:23+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-394-partnair» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-vuelo-394-partnair"
+ },
+ {
+  "t": "2027-01-02T07:48:23+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-saab-340-vuelo-5428-sol» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-saab-340-vuelo-5428-sol"
+ },
+ {
+  "t": "2027-01-02T07:48:23+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-el-destino-del-11-de-septiembre» borrado de GitHub (ya está en YouTube)",
+  "ruta": "shorts/cn-el-destino-del-11-de-septiembre"
+ },
+ {
+  "t": "2027-01-02T07:48:23+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «cn-vuelo-592-valujet» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/cn-vuelo-592-valujet"
  }
 ]

@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-12-28T08:44:34+00:00",
-  "de": "noticias",
-  "para": "dueño",
-  "texto": "5 Shorts + 2 largos: EE. UU. ataca objetivos militares en C · Las claves del ataque a Cuba 🚢 · Vuelco histórico en Serbia 🇷🇸 · Japón ejecuta a dos reos 🇯🇵 · Tiroteo en templo de California 🇺🇸"
- },
- {
   "t": "2026-12-28T12:37:45+00:00",
   "de": "noticias",
   "para": "dueño",
@@ -238,5 +232,11 @@
   "de": "aviacion",
   "para": "dueño",
   "texto": "Caja Negra: 4 vídeos: ¿El fracaso que cambió la aviación  · La solitaria apuesta del Rafale ✈️ · El aeropuerto que flota sobre el ma · El DERRIBO del Vuelo 655 de Iran Ai"
+ },
+ {
+  "t": "2027-01-02T08:38:14+00:00",
+  "de": "noticias",
+  "para": "dueño",
+  "texto": "4 Shorts + 2 largos: Ataques masivos contra Irán 💥 · Las claves del conflicto 🌍 · Tormenta histórica en California ⛈️ · Pánico en vuelo de JetBlue ✈️"
  }
 ]

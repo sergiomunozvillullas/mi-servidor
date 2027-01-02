@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "ADN",
+ "escenas": [
+  {
+   "texto": "El ADN de *una sola célula* mide unos dos metros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5580/5580-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y cabe dentro de un *núcleo diminuto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5579/5579-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Se enrolla en *paquetes ultra compactos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5664/5664-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tienes billones de células. *Haz cuentas.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5491/5491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Increíble, ¿no? *Cuéntame qué más quieres saber.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46749/46749-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

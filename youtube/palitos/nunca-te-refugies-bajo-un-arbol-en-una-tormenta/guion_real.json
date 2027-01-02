@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tormenta",
+ "escenas": [
+  {
+   "texto": "NUNCA te refugies *bajo un árbol* en una tormenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4423/4423-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El rayo busca lo más alto… y *pasa por el tronco*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "La corriente se reparte también *por el suelo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Busca un *edificio cerrado* o un coche con techo metálico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4331/4331-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Guárdalo: *puede salvarte la vida*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45575/45575-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

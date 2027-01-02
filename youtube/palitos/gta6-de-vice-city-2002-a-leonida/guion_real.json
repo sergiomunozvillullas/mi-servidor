@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales de Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "titulo": "Vice City",
+ "tono": "neon",
+ "escenas": [
+  {
+   "texto": "En 2002, *Vice City* nos llevó a un Miami de ficción.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41160/41160-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Año *1986*: neones, palmeras y coches deportivos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44555/44555-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Veinticuatro años después, la saga vuelve… a *Leonida*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40746/40746-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Un estado inventado, *inspirado en Florida*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41161/41161-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y Vice City sigue ahí, de noche y *en llamas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49328/49328-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué Vice City te gustó *más*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

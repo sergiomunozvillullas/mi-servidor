@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Resaca",
+ "escenas": [
+  {
+   "texto": "NUNCA nades *contra la corriente* en la playa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51500/51500-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La resaca te arrastra *hacia dentro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Nada *en paralelo a la orilla* hasta salir de ella.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51496/51496-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y *pide ayuda* con el brazo en alto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6891/6891-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Guárdalo para *este verano*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13000/13000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -123,5 +123,23 @@
   "titulo": "¿Le pides que pague los gastos del piso?",
   "base": "pareja-en-piso-1231",
   "franja": "que_harias"
+ },
+ {
+  "t": "2027-01-02T05:39+00:00",
+  "titulo": "¿Recomiendas a tu amigo para el trabajo?",
+  "base": "recomendar-amigo-trabajo-0102",
+  "franja": "que_harias_2"
+ },
+ {
+  "t": "2027-01-02T05:50+00:00",
+  "titulo": "¿Prestas el coche a tus padres para viajar?",
+  "base": "coche-compartido-padres-0102",
+  "franja": "que_harias_3"
+ },
+ {
+  "t": "2027-01-02T06:01+00:00",
+  "titulo": "Tu amigo trae a un desconocido a tu cena",
+  "base": "invitado-inesperado-0102",
+  "franja": "que_harias_4"
  }
 ]

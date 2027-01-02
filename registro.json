@@ -1,13 +1,6 @@
 [
  {
   "t": "2026-12-25T10:24:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/el-faro-episodio-2",
-  "url": "https://youtu.be/92ME0xAbBIE"
- },
- {
-  "t": "2026-12-25T10:24:02+00:00",
   "tipo": "borrado",
   "texto": "MP4 de «las-medusas-son-mas-viejas-que-los-dinosaurios» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/las-medusas-son-mas-viejas-que-los-dinosaurios"
@@ -3977,5 +3970,12 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/nunca-nades-contra-la-corriente-de-resaca",
   "url": "https://youtu.be/JuP3fEJYmQw"
+ },
+ {
+  "t": "2027-01-02T10:23:25+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-agua-puede-hervir-y-congelarse-a-la-vez",
+  "url": "https://youtu.be/tYUn3VjD3y4"
  }
 ]

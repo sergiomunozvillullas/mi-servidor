@@ -3,20 +3,6 @@
   "t": "2026-12-27T00:36:28+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
-  "ruta": "largos/1226-21-largo-mundo-4-horas-ataque-kiev-tregua-tension-globa",
-  "url": "https://youtu.be/9t3Mnc8A1h8"
- },
- {
-  "t": "2026-12-27T00:36:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "largos/1226-21-largo-ataques-kiev-tregua-zelenski-rusia",
-  "url": "https://youtu.be/IFg9lMGv_PU"
- },
- {
-  "t": "2026-12-27T00:36:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
   "ruta": "shorts/1226-21-ataques-masivos-kiev",
   "url": "https://youtu.be/L14rUbGYs0o"
  },
@@ -3354,5 +3340,199 @@
   "texto": "«Tornado golpea Los Ángeles 🌪️» está despegando: +67 vistas en la última hora (×13 su media)",
   "ruta": "shorts/0101-05-tornado-los-angeles-tormenta",
   "url": "https://youtu.be/16_y839snyk"
+ },
+ {
+  "t": "2027-01-02T08:38:14+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 4 vídeos nuevos (Ataques masivos contra Irán 💥, Las claves del conflicto 🌍, Tormenta histórica en California ⛈️, Pánico en vuelo de JetBlue ✈️)"
+ },
+ {
+  "t": "2027-01-02T08:38:16+00:00",
+  "tipo": "programado",
+  "texto": "«Nuevos ataques en Irán y tensión internacional 🌍» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "largos/0102-01-largo-mundo-en-4-horas-02-enero-2027",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/msQ6LmCKeqQ"
+ },
+ {
+  "t": "2027-01-02T08:38:18+00:00",
+  "tipo": "programado",
+  "texto": "«Nuevos ataques de EE.UU. e Israel contra Irán 🚨» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "largos/0102-01-largo-nuevos-ataques-iran-2027",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/gI7EoGk4Bo0"
+ },
+ {
+  "t": "2027-01-02T08:38:20+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. e Israel lanzan una nueva oleada de ataques en Irán 💥 #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-01-eeuu-e-israel-lanzan-ataques-iran",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/wEpG4f2I02k"
+ },
+ {
+  "t": "2027-01-02T08:38:22+00:00",
+  "tipo": "programado",
+  "texto": "«¿Hacia una guerra prolongada entre EE. UU. e Irán? 🌍 #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-01-claves-nueva-escalada-iran-eeuu",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/s3ubrHGtmjU"
+ },
+ {
+  "t": "2027-01-02T08:38:24+00:00",
+  "tipo": "programado",
+  "texto": "«EE. UU. veta los coches chinos durante 15 años 🚗 #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-01-eeuu-veta-coches-chinos-15-anos",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/K3IFTqst77s"
+ },
+ {
+  "t": "2027-01-02T08:38:26+00:00",
+  "tipo": "programado",
+  "texto": "«Hallan un enorme mosaico en la escuela de Aristóteles 🏛️ #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-01-hallan-mosaico-escuela-aristoteles",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/8gaAP6cWQGI"
+ },
+ {
+  "t": "2027-01-02T08:38:28+00:00",
+  "tipo": "programado",
+  "texto": "«Aterrizaje de emergencia en Florida por fallo del tren ✈️ #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-01-avion-aterriza-fallo-tren-florida",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/Ch00X90OOjo"
+ },
+ {
+  "t": "2027-01-02T08:38:30+00:00",
+  "tipo": "programado",
+  "texto": "«Bombardeos en Irán, represalias con misiles y caos climático 🌍» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "largos/0102-05-largo-resumen-noticias-mundo-4-horas-02-enero-2027",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/dec2HIfhaW4"
+ },
+ {
+  "t": "2027-01-02T08:38:32+00:00",
+  "tipo": "programado",
+  "texto": "«Oriente Medio en llamas tras ataques 💥» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "largos/0102-05-largo-iran-ataques-oriente-medio",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/oWA39JyIMew"
+ },
+ {
+  "t": "2027-01-02T08:38:34+00:00",
+  "tipo": "programado",
+  "texto": "«Alerta máxima: Irán lanza misiles contra Dubái y Kuwait 🚨 #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-05-iran-ataca-emiratos-kuwait-cierra-aeropuerto-dubai",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/Mw3xrCN3blQ"
+ },
+ {
+  "t": "2027-01-02T08:38:36+00:00",
+  "tipo": "programado",
+  "texto": "«La represalia de Irán amenaza con incendiar el Golfo 🌍 #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-05-contexto-escalada-iran-emiratos-kuwait",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/ZkJeqa20fYM"
+ },
+ {
+  "t": "2027-01-02T08:38:37+00:00",
+  "tipo": "programado",
+  "texto": "«Temporal histórico en California: presas desbordadas 🌧️ #Shorts» subido y programado para el 02/01/2027 a las 09:50",
+  "ruta": "shorts/0102-05-tormenta-historica-california-presas-desbordadas",
+  "cuando": "2027-01-02T09:50:14.256327+01:00",
+  "url": "https://youtu.be/meQhAJnlyn4"
+ },
+ {
+  "t": "2027-01-02T08:38:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0102-01-largo-mundo-en-4-horas-02-enero-2027"
+ },
+ {
+  "t": "2027-01-02T08:38:44+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0102-01-largo-nuevos-ataques-iran-2027"
+ },
+ {
+  "t": "2027-01-02T08:38:45+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-01-eeuu-e-israel-lanzan-ataques-iran"
+ },
+ {
+  "t": "2027-01-02T08:38:46+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-01-claves-nueva-escalada-iran-eeuu"
+ },
+ {
+  "t": "2027-01-02T08:38:47+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-01-eeuu-veta-coches-chinos-15-anos"
+ },
+ {
+  "t": "2027-01-02T08:38:48+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-01-hallan-mosaico-escuela-aristoteles"
+ },
+ {
+  "t": "2027-01-02T08:38:49+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-01-avion-aterriza-fallo-tren-florida"
+ },
+ {
+  "t": "2027-01-02T08:38:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0102-05-largo-resumen-noticias-mundo-4-horas-02-enero-2027"
+ },
+ {
+  "t": "2027-01-02T08:38:50+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍",
+  "ruta": "largos/0102-05-largo-iran-ataques-oriente-medio"
+ },
+ {
+  "t": "2027-01-02T08:38:51+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-05-iran-ataca-emiratos-kuwait-cierra-aeropuerto-dubai"
+ },
+ {
+  "t": "2027-01-02T08:38:52+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-05-contexto-escalada-iran-emiratos-kuwait"
+ },
+ {
+  "t": "2027-01-02T08:38:53+00:00",
+  "tipo": "lista",
+  "texto": "Añadido a Noticias 🌍, Shorts ⚡",
+  "ruta": "shorts/0102-05-tormenta-historica-california-presas-desbordadas"
+ },
+ {
+  "t": "2027-01-02T08:38:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Irán advierte que está listo para la guerra con EE. UU. ⚠️» está despegando: +23 vistas en la última hora (×3 su media)",
+  "ruta": "shorts/1231-21-iran-advierte-guerra-eeuu-trump",
+  "url": "https://youtu.be/sUMdb_uMgPk"
+ },
+ {
+  "t": "2027-01-02T08:38:54+00:00",
+  "tipo": "alerta",
+  "texto": "«Netanyahu se niega a dejar la residencia oficial 🇮🇱» está despegando: +37 vistas en la última hora (×6 su media)",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro",
+  "url": "https://youtu.be/TPTcMwu7sV0"
+ },
+ {
+  "t": "2027-01-02T08:38:54+00:00",
+  "tipo": "borrado",
+  "texto": "MP4 de «0102-01-largo-mundo-en-4-horas-02-enero-2027» borrado de GitHub (ya está en YouTube)",
+  "ruta": "largos/0102-01-largo-mundo-en-4-horas-02-enero-2027"
  }
 ]

@@ -7474,5 +7474,138 @@
   "listas_ok": true,
   "mini_ok": true,
   "borrado": "2027-01-01T16:32:50+00:00"
+ },
+ {
+  "ruta": "largos/0102-01-largo-mundo-en-4-horas-02-enero-2027",
+  "franja": "fijo",
+  "youtube": "msQ6LmCKeqQ",
+  "url": "https://youtu.be/msQ6LmCKeqQ",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true,
+  "borrado": "2027-01-02T08:38:14+00:00"
+ },
+ {
+  "ruta": "largos/0102-01-largo-nuevos-ataques-iran-2027",
+  "franja": "fijo",
+  "youtube": "gI7EoGk4Bo0",
+  "url": "https://youtu.be/gI7EoGk4Bo0",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-01-eeuu-e-israel-lanzan-ataques-iran",
+  "franja": "fijo",
+  "youtube": "wEpG4f2I02k",
+  "url": "https://youtu.be/wEpG4f2I02k",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-01-claves-nueva-escalada-iran-eeuu",
+  "franja": "fijo",
+  "youtube": "s3ubrHGtmjU",
+  "url": "https://youtu.be/s3ubrHGtmjU",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-01-eeuu-veta-coches-chinos-15-anos",
+  "franja": "fijo",
+  "youtube": "K3IFTqst77s",
+  "url": "https://youtu.be/K3IFTqst77s",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-01-hallan-mosaico-escuela-aristoteles",
+  "franja": "fijo",
+  "youtube": "8gaAP6cWQGI",
+  "url": "https://youtu.be/8gaAP6cWQGI",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-01-avion-aterriza-fallo-tren-florida",
+  "franja": "fijo",
+  "youtube": "Ch00X90OOjo",
+  "url": "https://youtu.be/Ch00X90OOjo",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/0102-05-largo-resumen-noticias-mundo-4-horas-02-enero-2027",
+  "franja": "fijo",
+  "youtube": "dec2HIfhaW4",
+  "url": "https://youtu.be/dec2HIfhaW4",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "largos/0102-05-largo-iran-ataques-oriente-medio",
+  "franja": "fijo",
+  "youtube": "oWA39JyIMew",
+  "url": "https://youtu.be/oWA39JyIMew",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-05-iran-ataca-emiratos-kuwait-cierra-aeropuerto-dubai",
+  "franja": "fijo",
+  "youtube": "Mw3xrCN3blQ",
+  "url": "https://youtu.be/Mw3xrCN3blQ",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-05-contexto-escalada-iran-emiratos-kuwait",
+  "franja": "fijo",
+  "youtube": "ZkJeqa20fYM",
+  "url": "https://youtu.be/ZkJeqa20fYM",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
+ },
+ {
+  "ruta": "shorts/0102-05-tormenta-historica-california-presas-desbordadas",
+  "franja": "fijo",
+  "youtube": "meQhAJnlyn4",
+  "url": "https://youtu.be/meQhAJnlyn4",
+  "publicar_local": "2027-01-02T09:50:14.256327+01:00",
+  "subido": "2027-01-02T08:38:14+00:00",
+  "estado": "private",
+  "listas_ok": true,
+  "mini_ok": true
  }
 ]

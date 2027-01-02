@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-27T16:16+00:00",
-  "titulo": "Tragedia en Camerún: al menos nueve muertos en una estampida 🚨",
-  "slug": "1227-17-tragedia-concierto-camerun"
- },
- {
-  "t": "2026-12-27T16:17+00:00",
-  "titulo": "El peligro de las aglomeraciones masivas",
-  "slug": "1227-17-contexto-estampida-camerun"
- },
- {
-  "t": "2026-12-27T16:18+00:00",
-  "titulo": "Serbia vota: los estudiantes buscan el poder 🗳️",
-  "slug": "1227-17-elecciones-serbia-estudiantes"
- },
- {
-  "t": "2026-12-27T16:20+00:00",
-  "titulo": "El piloto Diogo Moreira, denunciado por conducir ebrio 🏍️",
-  "slug": "1227-17-diogo-moreira-accidente"
- },
- {
-  "t": "2026-12-27T16:42+00:00",
-  "titulo": "Tragedia en Camerún y tensión en Ucrania 🌍",
-  "slug": "1227-17-largo-mundo-en-4-horas-27-dic-2026"
- },
- {
-  "t": "2026-12-27T16:42+00:00",
-  "titulo": "Tragedia en Camerún: mueren varias personas en un concierto 🚨",
-  "slug": "1227-17-largo-estampida-concierto-camerun"
- },
- {
   "t": "2026-12-27T16:56+00:00",
   "titulo": "Resumen de la semana: Tensión internacional y crisis global 🌍",
   "slug": "1227-17-resumen-resumen-semana-27-diciembre-2026"
@@ -998,5 +968,35 @@
   "t": "2027-01-02T04:32+00:00",
   "titulo": "Oriente Medio en llamas tras ataques 💥",
   "slug": "0102-05-largo-iran-ataques-oriente-medio"
+ },
+ {
+  "t": "2027-01-02T08:12+00:00",
+  "titulo": "Ataques masivos contra Irán 💥",
+  "slug": "0102-09-escalada-ataques-iran"
+ },
+ {
+  "t": "2027-01-02T08:14+00:00",
+  "titulo": "Las claves del conflicto 🌍",
+  "slug": "0102-09-contexto-conflicto-iran"
+ },
+ {
+  "t": "2027-01-02T08:15+00:00",
+  "titulo": "Tormenta histórica en California ⛈️",
+  "slug": "0102-09-tormenta-california-rose-bowl"
+ },
+ {
+  "t": "2027-01-02T08:16+00:00",
+  "titulo": "Pánico en vuelo de JetBlue ✈️",
+  "slug": "0102-09-aterrizaje-emergencia-florida"
+ },
+ {
+  "t": "2027-01-02T08:38+00:00",
+  "titulo": "Ataques en Irán, misiles sobre Riad y caos aéreo ⚠️",
+  "slug": "0102-09-largo-ataques-iran-misiles-dubai-nueva-york"
+ },
+ {
+  "t": "2027-01-02T08:38+00:00",
+  "titulo": "Nueva ofensiva de EE.UU. e Israel contra Irán 🚨",
+  "slug": "0102-09-largo-ataques-eeuu-israel-iran"
  }
 ]

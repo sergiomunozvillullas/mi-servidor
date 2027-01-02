@@ -1,18 +1,5 @@
 [
  {
-  "t": "2026-12-25T10:24:02+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «las-medusas-son-mas-viejas-que-los-dinosaurios» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/las-medusas-son-mas-viejas-que-los-dinosaurios"
- },
- {
-  "t": "2026-12-25T11:23:50+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/bobbie-el-perro-que-volvio-a-casa-4000-km",
-  "url": "https://youtu.be/bba3EJLWBfI"
- },
- {
   "t": "2026-12-25T12:23:46+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3977,5 +3964,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/el-agua-puede-hervir-y-congelarse-a-la-vez",
   "url": "https://youtu.be/tYUn3VjD3y4"
+ },
+ {
+  "t": "2027-01-02T11:23:30+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/los-astronautas-crecen-en-el-espacio",
+  "url": "https://youtu.be/uJg5LMdOo2I"
+ },
+ {
+  "t": "2027-01-02T11:23:30+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-hace-tu-perro-mientras-duermes-2",
+  "url": "https://youtu.be/54i7AAbl49w"
  }
 ]

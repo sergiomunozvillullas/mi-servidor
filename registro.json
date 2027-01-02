@@ -1,18 +1,5 @@
 [
  {
-  "t": "2026-12-25T09:24:03+00:00",
-  "tipo": "lista",
-  "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
-  "ruta": "shorts/las-medusas-son-mas-viejas-que-los-dinosaurios"
- },
- {
-  "t": "2026-12-25T10:24:01+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/nunca-dejes-a-tu-mascota-en-el-coche",
-  "url": "https://youtu.be/lg-0lrnAwRw"
- },
- {
   "t": "2026-12-25T10:24:02+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3976,5 +3963,19 @@
   "texto": "Ya es público en YouTube",
   "ruta": "shorts/el-olor-de-la-lluvia-tiene-nombre",
   "url": "https://youtu.be/HpZrZSuQKi0"
+ },
+ {
+  "t": "2027-01-02T08:23:22+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/que-hace-tu-mascota-el-1-de-enero",
+  "url": "https://youtu.be/CHFYRUZPLDg"
+ },
+ {
+  "t": "2027-01-02T08:23:22+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/nunca-nades-contra-la-corriente-de-resaca",
+  "url": "https://youtu.be/JuP3fEJYmQw"
  }
 ]

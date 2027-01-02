@@ -1,12 +1,5 @@
 [
  {
-  "t": "2026-12-25T09:24:02+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/cada-ano-caen-mil-cuatrocientos-millones-de-rayos",
-  "url": "https://youtu.be/ywvwiFLmxxY"
- },
- {
   "t": "2026-12-25T09:24:03+00:00",
   "tipo": "lista",
   "texto": "Añadido a Shorts ⚡, Ciencia 🔬",
@@ -3976,5 +3969,12 @@
   "tipo": "borrado",
   "texto": "MP4 de «datos-raros-de-tu-gato» borrado de GitHub (ya está en YouTube)",
   "ruta": "shorts/datos-raros-de-tu-gato"
+ },
+ {
+  "t": "2027-01-02T07:23:41+00:00",
+  "tipo": "publicado",
+  "texto": "Ya es público en YouTube",
+  "ruta": "shorts/el-olor-de-la-lluvia-tiene-nombre",
+  "url": "https://youtu.be/HpZrZSuQKi0"
  }
 ]

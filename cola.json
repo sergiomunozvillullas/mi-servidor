@@ -3768,48 +3768,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/0101-13-largo-mundo-en-4-horas-01-01-2027",
-   "fecha": "2027-01-01",
-   "hora": "14:04",
-   "ahora": true
-  },
-  {
-   "ruta": "largos/0101-13-largo-reino-unido-ley-antitabaco",
-   "fecha": "2027-01-01",
-   "hora": "14:24",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-13-reino-unido-prohibe-tabaco",
-   "fecha": "2027-01-01",
-   "hora": "13:54",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-13-impacto-ley-tabaco",
-   "fecha": "2027-01-01",
-   "hora": "14:14",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-13-guerra-ucrania-2026",
-   "fecha": "2027-01-01",
-   "hora": "14:34",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-13-trump-cuba-inteligencia",
-   "fecha": "2027-01-01",
-   "hora": "14:54",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-13-ayudas-cultura-andalucia",
-   "fecha": "2027-01-01",
-   "hora": "15:14",
-   "ahora": true
-  },
-  {
    "ruta": "largos/0101-17-largo-mundo-en-4-horas-1-enero-2027",
    "fecha": "2027-01-01",
    "hora": "17:57",
@@ -3867,6 +3825,48 @@
    "ruta": "shorts/0101-21-google-pixel-11-subida-precios",
    "fecha": "2027-01-01",
    "hora": "22:44",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/0102-01-largo-mundo-en-4-horas-02-enero-2027",
+   "fecha": "2027-01-02",
+   "hora": "02:02",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/0102-01-largo-nuevos-ataques-iran-2027",
+   "fecha": "2027-01-02",
+   "hora": "02:22",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-01-eeuu-e-israel-lanzan-ataques-iran",
+   "fecha": "2027-01-02",
+   "hora": "01:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-01-claves-nueva-escalada-iran-eeuu",
+   "fecha": "2027-01-02",
+   "hora": "02:12",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-01-eeuu-veta-coches-chinos-15-anos",
+   "fecha": "2027-01-02",
+   "hora": "02:32",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-01-hallan-mosaico-escuela-aristoteles",
+   "fecha": "2027-01-02",
+   "hora": "02:52",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-01-avion-aterriza-fallo-tren-florida",
+   "fecha": "2027-01-02",
+   "hora": "03:12",
    "ahora": true
   }
  ]

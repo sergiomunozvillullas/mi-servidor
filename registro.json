@@ -1,17 +1,5 @@
 [
  {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-ataque-boko-haram-chad» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-17-ataque-boko-haram-chad"
- },
- {
-  "t": "2026-12-26T20:35:21+00:00",
-  "tipo": "borrado",
-  "texto": "MP4 de «1226-17-apu-alamiento-bilbao» borrado de GitHub (ya está en YouTube)",
-  "ruta": "shorts/1226-17-apu-alamiento-bilbao"
- },
- {
   "t": "2026-12-27T00:36:16+00:00",
   "tipo": "cola",
   "ruta": null,
@@ -3356,5 +3344,38 @@
   "texto": "«El impacto de la guerra en 2027 🌍» está despegando: +121 vistas en la última hora (×7 su media)",
   "ruta": "shorts/0101-05-contexto-conflicto-rusia-ucrania",
   "url": "https://youtu.be/ObRSzUJqIj8"
+ },
+ {
+  "t": "2027-01-02T00:37:11+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (EE. UU. e Israel lanzan una nueva oleada, ¿Hacia una guerra prolongada entre EE. U, EE. UU. veta los coches chinos durante 1, Hallan un enorme mosaico en la escuela d, Aterrizaje de emergencia en Florida por )"
+ },
+ {
+  "t": "2027-01-02T00:37:25+00:00",
+  "tipo": "alerta",
+  "texto": "«Netanyahu se niega a dejar la residencia oficial 🇮🇱» está despegando: +26 vistas en la última hora (×5 su media)",
+  "ruta": "shorts/1231-21-netanyahu-rechaza-dejar-residencia-primer-ministro",
+  "url": "https://youtu.be/TPTcMwu7sV0"
+ },
+ {
+  "t": "2027-01-02T00:37:25+00:00",
+  "tipo": "alerta",
+  "texto": "«Combates en Pakistán dejan decenas de muertos 🚨» está despegando: +75 vistas en la última hora (×16 su media)",
+  "ruta": "shorts/1231-21-pakistan-enfrentamientos-soldados-milicianos-muertos",
+  "url": "https://youtu.be/gYL_yANE-Yg"
+ },
+ {
+  "t": "2027-01-02T00:37:25+00:00",
+  "tipo": "alerta",
+  "texto": "«El Tribunal Supremo de EE. UU. alerta de presiones políticas ⚖️» está despegando: +30 vistas en la última hora (×9 su media)",
+  "ruta": "shorts/0101-01-supremo-eeuu-alerta-presiones-politicas",
+  "url": "https://youtu.be/5_1g7wAkETA"
+ },
+ {
+  "t": "2027-01-02T00:37:25+00:00",
+  "tipo": "lista",
+  "texto": "Informe diario automático escrito (gratis, sin Claude)",
+  "ruta": null
  }
 ]

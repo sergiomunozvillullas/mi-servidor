@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-27T04:23+00:00",
-  "titulo": "Brasil bajo alerta por calor extremo 🌡️",
-  "slug": "1227-05-calor-extremo-brasil"
- },
- {
-  "t": "2026-12-27T04:49+00:00",
-  "titulo": "Tensión en Beirut y protestas en Tel Aviv 🌍",
-  "slug": "1227-05-largo-mundo-en-4-horas-27-dic-2026"
- },
- {
-  "t": "2026-12-27T04:49+00:00",
-  "titulo": "Israel ataca a jefe militar de Hezbolá en Beirut 🚨",
-  "slug": "1227-05-largo-ataque-israel-beirut-hezbola"
- },
- {
-  "t": "2026-12-27T08:16+00:00",
-  "titulo": "Serbia vota en medio del caos 🗳️",
-  "slug": "1227-09-elecciones-serbia-tras-tragedia"
- },
- {
-  "t": "2026-12-27T08:18+00:00",
-  "titulo": "El peso de las elecciones serbias 🇷🇸",
-  "slug": "1227-09-contexto-elecciones-serbia"
- },
- {
-  "t": "2026-12-27T08:19+00:00",
-  "titulo": "Caos en las calles de Israel 🇮🇱",
-  "slug": "1227-09-protestas-tel-aviv"
- },
- {
-  "t": "2026-12-27T08:21+00:00",
-  "titulo": "Salva su vida con un gesto ✋",
-  "slug": "1227-09-senial-secreta-salva-vida"
- },
- {
   "t": "2026-12-27T08:54+00:00",
   "titulo": "Israel mata a jefe militar de Hizbulá 🚨",
   "slug": "1227-09-largo-mundo-en-4-horas-27-dic-2026"
@@ -998,5 +963,40 @@
   "t": "2027-01-01T20:29+00:00",
   "titulo": "Las noticias de las últimas 4 horas 🌍",
   "slug": "0101-21-largo-mundo-en-4-horas-01-01-2027"
+ },
+ {
+  "t": "2027-01-02T00:14+00:00",
+  "titulo": "EE. UU. e Israel lanzan una nueva oleada de ataques en Irán 💥",
+  "slug": "0102-01-eeuu-e-israel-lanzan-ataques-iran"
+ },
+ {
+  "t": "2027-01-02T00:16+00:00",
+  "titulo": "¿Hacia una guerra prolongada entre EE. UU. e Irán? 🌍",
+  "slug": "0102-01-claves-nueva-escalada-iran-eeuu"
+ },
+ {
+  "t": "2027-01-02T00:19+00:00",
+  "titulo": "EE. UU. veta los coches chinos durante 15 años 🚗",
+  "slug": "0102-01-eeuu-veta-coches-chinos-15-anos"
+ },
+ {
+  "t": "2027-01-02T00:21+00:00",
+  "titulo": "Hallan un enorme mosaico en la escuela de Aristóteles 🏛️",
+  "slug": "0102-01-hallan-mosaico-escuela-aristoteles"
+ },
+ {
+  "t": "2027-01-02T00:23+00:00",
+  "titulo": "Aterrizaje de emergencia en Florida por fallo del tren ✈️",
+  "slug": "0102-01-avion-aterriza-fallo-tren-florida"
+ },
+ {
+  "t": "2027-01-02T00:37+00:00",
+  "titulo": "Nuevos ataques en Irán y tensión internacional 🌍",
+  "slug": "0102-01-largo-mundo-en-4-horas-02-enero-2027"
+ },
+ {
+  "t": "2027-01-02T00:37+00:00",
+  "titulo": "Nuevos ataques de EE.UU. e Israel contra Irán 🚨",
+  "slug": "0102-01-largo-nuevos-ataques-iran-2027"
  }
 ]

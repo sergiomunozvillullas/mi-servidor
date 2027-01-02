@@ -3768,36 +3768,6 @@
    "ahora": true
   },
   {
-   "ruta": "largos/0101-17-largo-mundo-en-4-horas-1-enero-2027",
-   "fecha": "2027-01-01",
-   "hora": "17:57",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-17-ataques-israelies-en-gaza-dejan-dieciocho-muertos",
-   "fecha": "2027-01-01",
-   "hora": "17:47",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-17-papa-leon-xiv-alerta-contra-el-culto-al-poder",
-   "fecha": "2027-01-01",
-   "hora": "18:07",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-17-tormenta-eric-paraliza-el-transporte-en-francia",
-   "fecha": "2027-01-01",
-   "hora": "18:27",
-   "ahora": true
-  },
-  {
-   "ruta": "shorts/0101-17-democratas-asumen-el-control-del-congreso-en-eeuu",
-   "fecha": "2027-01-01",
-   "hora": "18:47",
-   "ahora": true
-  },
-  {
    "ruta": "largos/0101-21-largo-mundo-en-4-horas-01-01-2027",
    "fecha": "2027-01-01",
    "hora": "21:54",
@@ -3867,6 +3837,48 @@
    "ruta": "shorts/0102-01-avion-aterriza-fallo-tren-florida",
    "fecha": "2027-01-02",
    "hora": "03:12",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/0102-05-largo-resumen-noticias-mundo-4-horas-02-enero-2027",
+   "fecha": "2027-01-02",
+   "hora": "05:57",
+   "ahora": true
+  },
+  {
+   "ruta": "largos/0102-05-largo-iran-ataques-oriente-medio",
+   "fecha": "2027-01-02",
+   "hora": "06:17",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-05-iran-ataca-emiratos-kuwait-cierra-aeropuerto-dubai",
+   "fecha": "2027-01-02",
+   "hora": "05:47",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-05-contexto-escalada-iran-emiratos-kuwait",
+   "fecha": "2027-01-02",
+   "hora": "06:07",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-05-tormenta-historica-california-presas-desbordadas",
+   "fecha": "2027-01-02",
+   "hora": "06:27",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-05-conmutan-pena-brendan-dassey-making-a-murderer",
+   "fecha": "2027-01-02",
+   "hora": "06:47",
+   "ahora": true
+  },
+  {
+   "ruta": "shorts/0102-05-supremo-california-frena-indulto-corredor-muerte",
+   "fecha": "2027-01-02",
+   "hora": "07:07",
    "ahora": true
   }
  ]

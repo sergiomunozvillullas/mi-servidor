@@ -1,41 +1,5 @@
 [
  {
-  "t": "2026-12-27T00:36:16+00:00",
-  "tipo": "cola",
-  "ruta": null,
-  "texto": "Noticias: 5 vídeos nuevos (Israel elimina al jefe militar de Hizbul, Consecuencias de la caída del jefe de Hi, Cuba responde a las amenazas de EE. UU. , Masacre familiar en Florida 🏠, Ataque con misiles en Arabia Saudí 🇸🇦)"
- },
- {
-  "t": "2026-12-27T00:36:19+00:00",
-  "tipo": "programado",
-  "texto": "«Tensión máxima en Irak 🇮🇶 #Shorts» subido y programado para el 27/12/2026 a las 01:48",
-  "ruta": "shorts/1226-21-tension-irak-eeuu",
-  "cuando": "2026-12-27T01:48:16.702506+01:00",
-  "url": "https://youtu.be/ILZhbaxYAoo"
- },
- {
-  "t": "2026-12-27T00:36:21+00:00",
-  "tipo": "programado",
-  "texto": "«Tu bolsillo en 2027 💶 #Shorts» subido y programado para el 27/12/2026 a las 01:48",
-  "ruta": "shorts/1226-21-economia-espana-2027",
-  "cuando": "2026-12-27T01:48:16.702506+01:00",
-  "url": "https://youtu.be/BJTanSt4T-8"
- },
- {
-  "t": "2026-12-27T00:36:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-17-ataque-boko-haram-chad",
-  "url": "https://youtu.be/J6uf_FyQR2Y"
- },
- {
-  "t": "2026-12-27T00:36:28+00:00",
-  "tipo": "publicado",
-  "texto": "Ya es público en YouTube",
-  "ruta": "shorts/1226-17-apu-alamiento-bilbao",
-  "url": "https://youtu.be/DrtPeYEb-ro"
- },
- {
   "t": "2026-12-27T00:36:28+00:00",
   "tipo": "publicado",
   "texto": "Ya es público en YouTube",
@@ -3377,5 +3341,18 @@
   "tipo": "lista",
   "texto": "Informe diario automático escrito (gratis, sin Claude)",
   "ruta": null
+ },
+ {
+  "t": "2027-01-02T04:32:22+00:00",
+  "tipo": "cola",
+  "ruta": null,
+  "texto": "Noticias: 5 vídeos nuevos (Alerta máxima: Irán lanza misiles contra, La represalia de Irán amenaza con incend, Temporal histórico en California: presas, Conmutan la pena a Brendan Dassey de 'Ma, El Supremo frena el indulto masivo a 167)"
+ },
+ {
+  "t": "2027-01-02T04:32:32+00:00",
+  "tipo": "alerta",
+  "texto": "«Tornado golpea Los Ángeles 🌪️» está despegando: +67 vistas en la última hora (×13 su media)",
+  "ruta": "shorts/0101-05-tornado-los-angeles-tormenta",
+  "url": "https://youtu.be/16_y839snyk"
  }
 ]

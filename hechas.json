@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-27T08:54+00:00",
-  "titulo": "Israel mata a jefe militar de Hizbulá 🚨",
-  "slug": "1227-09-largo-mundo-en-4-horas-27-dic-2026"
- },
- {
-  "t": "2026-12-27T08:54+00:00",
-  "titulo": "Serbia vota tras explosiones letales y crece la pugna por chips 🗳️",
-  "slug": "1227-09-largo-serbia-elecciones-rusia-chips-eeuu"
- },
- {
-  "t": "2026-12-27T12:16+00:00",
-  "titulo": "¿Vivir en habitaciones? La vivienda encara un 2027 al límite 🏠",
-  "slug": "1227-13-crisis-vivienda-2027-precios-alquiler"
- },
- {
-  "t": "2026-12-27T12:18+00:00",
-  "titulo": "Alerta por ciberataques: cómo proteger tu dinero 💻",
-  "slug": "1227-13-alerta-oleada-ciberataques-bancos-fraude"
- },
- {
-  "t": "2026-12-27T12:20+00:00",
-  "titulo": "ERC, Bildu y BNG se unen en el Senado y superan a Vox 🏛️",
-  "slug": "1227-13-erc-bildu-bng-grupo-conjunto-senado"
- },
- {
-  "t": "2026-12-27T12:22+00:00",
-  "titulo": "Tragedia en Sierra Nevada: muere un montañero y salvan a su hijo 🏔️",
-  "slug": "1227-13-tragedia-sierra-nevada-pico-veleta"
- },
- {
-  "t": "2026-12-27T12:30+00:00",
-  "titulo": "Ataques en Líbano, protestas en Israel y crisis de vivienda 🔴",
-  "slug": "1227-13-largo-resumen-noticias-27-diciembre-2026"
- },
- {
   "t": "2026-12-27T16:16+00:00",
   "titulo": "Tragedia en Camerún: al menos nueve muertos en una estampida 🚨",
   "slug": "1227-17-tragedia-concierto-camerun"
@@ -998,5 +963,40 @@
   "t": "2027-01-02T00:37+00:00",
   "titulo": "Nuevos ataques de EE.UU. e Israel contra Irán 🚨",
   "slug": "0102-01-largo-nuevos-ataques-iran-2027"
+ },
+ {
+  "t": "2027-01-02T04:13+00:00",
+  "titulo": "Alerta máxima: Irán lanza misiles contra Dubái y Kuwait 🚨",
+  "slug": "0102-05-iran-ataca-emiratos-kuwait-cierra-aeropuerto-dubai"
+ },
+ {
+  "t": "2027-01-02T04:15+00:00",
+  "titulo": "La represalia de Irán amenaza con incendiar el Golfo 🌍",
+  "slug": "0102-05-contexto-escalada-iran-emiratos-kuwait"
+ },
+ {
+  "t": "2027-01-02T04:17+00:00",
+  "titulo": "Temporal histórico en California: presas desbordadas 🌧️",
+  "slug": "0102-05-tormenta-historica-california-presas-desbordadas"
+ },
+ {
+  "t": "2027-01-02T04:19+00:00",
+  "titulo": "Conmutan la pena a Brendan Dassey de 'Making a Murderer' ⚖️",
+  "slug": "0102-05-conmutan-pena-brendan-dassey-making-a-murderer"
+ },
+ {
+  "t": "2027-01-02T04:21+00:00",
+  "titulo": "El Supremo frena el indulto masivo a 167 condenados a muerte ⚖️",
+  "slug": "0102-05-supremo-california-frena-indulto-corredor-muerte"
+ },
+ {
+  "t": "2027-01-02T04:32+00:00",
+  "titulo": "Bombardeos en Irán, represalias con misiles y caos climático 🌍",
+  "slug": "0102-05-largo-resumen-noticias-mundo-4-horas-02-enero-2027"
+ },
+ {
+  "t": "2027-01-02T04:32+00:00",
+  "titulo": "Oriente Medio en llamas tras ataques 💥",
+  "slug": "0102-05-largo-iran-ataques-oriente-medio"
  }
 ]

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un *elefante* intentara saltar?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Pues… *nada*. No puede.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3668/3668-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Pesa varias toneladas y sus patas son largas y casi rectas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Es de los pocos mamíferos grandes que no saltan.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11059/11059-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Aun así corre a unos 25 kilómetros por hora, siempre con una pata en el suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11077/11077-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué animal crees que *tampoco* puede saltar?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3683/3683-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

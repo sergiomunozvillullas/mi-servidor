@@ -1,0 +1,1073 @@
+{
+ "estilo": "explicativo",
+ "formato": "vertical",
+ "marca": "GTA 6 · CUENTA ATRÁS",
+ "escenas": [
+  {
+   "texto": "Diciembre de dos mil veintitrés. Rockstar publica el primer tráiler de GTA seis... y pasa algo *nunca visto*.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -8,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      6,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      20,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.2,
+      0.4
+     ],
+     "mira": [
+      12,
+      4.5,
+      0
+     ],
+     "fov": 62
+    },
+    {
+     "t": 1,
+     "pos": [
+      -18,
+      2.6,
+      -0.4
+     ],
+     "mira": [
+      12,
+      4.5,
+      0
+     ],
+     "fov": 62
+    }
+   ],
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e0"
+  },
+  {
+   "texto": "En solo veinticuatro horas: *noventa millones* de visualizaciones en YouTube.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "90 M",
+    "pequeno": "visualizaciones en 24 h (YouTube)",
+    "icono": "▶️",
+    "encima": true
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Guinness le dio *tres récords*: la revelación de un videojuego más vista en un día, el tráiler con más me gusta, casi nueve millones, y le quitó el récord de un día a *MrBeast*.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "3 RÉCORDS GUINNESS",
+    "color": "rojo",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Revelación de videojuego más vista en 24 h",
+      "en": "revelación"
+     },
+     {
+      "texto": "Tráiler con más «me gusta»: 8,9 M",
+      "en": "gusta"
+     },
+     {
+      "texto": "Superó el récord de MrBeast",
+      "en": "MrBeast"
+     }
+    ]
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Y del segundo tráiler, en mayo de dos mil veinticinco, Rockstar dijo que sumó *cuatrocientos setenta y cinco millones* de visitas en un día, contando todas las plataformas.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "475 M",
+    "pequeno": "en 24 h, todas las plataformas (Rockstar)",
+    "icono": "🔥",
+    "encima": true
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Ahora que el juego ya está a la venta, ¿batirá también el récord de *ventas*? Te leo.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "GTA 6",
+    "pregunta": "¿BATIRÁ EL RÉCORD DE VENTAS?",
+    "aviso": "TE LEO EN LOS COMENTARIOS"
+   },
+   "id": "e4"
+  }
+ ]
+}

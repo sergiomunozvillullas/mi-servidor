@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El ronroneo",
+ "escenas": [
+  {
+   "texto": "¿Por qué *ronronean* los gatos?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El ronroneo vibra entre veinticinco y ciento cincuenta *hercios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Suelen ronronear cuando están *a gusto*…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1535/1535-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "…pero también con *miedo, dolor o estrés*. Es una forma de calmarse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26370/26370-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si ronronea y se esconde, *obsérvalo*. ¿Cuándo ronronea el tuyo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33152/33152-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

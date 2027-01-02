@@ -1,0 +1,158 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Cuatro misterios reales",
+ "escenas": [
+  {
+   "texto": "Son las doce y la casa está en silencio. Esta noche, *cuatro misterios reales* que nadie ha podido explicar del todo. Ponte cómodo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Primero, *febrero de mil novecientos cincuenta y nueve*. Nueve excursionistas rusos, estudiantes y antiguos estudiantes, caminan por los montes Urales, liderados por Igor Dyatlov.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3410/3410-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una noche acampan en la ladera de una montaña. Y algo les hace *salir corriendo*, hacia el frío, cortando la tienda desde dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45559/45559-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los encontraron semanas después, a varios metros del campamento, con poca ropa y algunos con heridas graves. La investigación soviética habló de una «fuerza natural desconocida».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2475/2475-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Durante décadas hubo teorías de todo tipo. En dos mil diecinueve Rusia reabrió el caso y concluyó que fue un *alud*. Un estudio de dos mil veintiuno, publicado en *Communications Earth & Environment*, también respalda esa idea. Aun así, mucha gente sigue sin verlo claro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Segundo misterio: *la colonia perdida de Roanoke*. En mil quinientos ochenta y siete, unos ciento quince colonos ingleses se instalan en una isla de la actual Carolina del Norte.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su líder, John White, vuelve a Inglaterra a por provisiones. Por culpa de una guerra, no regresa hasta *mil quinientos noventa*. Tres años después.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12032/12032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las casas estaban desmontadas. No había rastro de lucha. Solo una palabra tallada en un poste: *CROATOAN*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2636/2636-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Se fueron con una tribu vecina? ¿Murieron de hambre? Nadie lo sabe con certeza. Es uno de los *grandes enigmas* de la historia de América.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3299/3299-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tercero: el *manuscrito Voynich*. Un libro de unas doscientas cuarenta páginas, escrito con letras que no pertenecen a ningún idioma conocido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45772/45772-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tiene dibujos de plantas que no existen, de estrellas y de mujeres en piscinas. La datación por carbono sitúa el pergamino en el *siglo quince*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21593/21593-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Criptógrafos de todo el mundo lo han intentado, incluso en la Segunda Guerra Mundial. Nadie ha conseguido leerlo. *Hoy sigue sin descifrarse*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34838/34838-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y el último: *Tunguska*. El treinta de junio de mil novecientos ocho, una explosión enorme sacude Siberia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46119/46119-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Derribó unos ochenta millones de árboles en más de dos mil kilómetros cuadrados. Pero *no dejó cráter*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11028/11028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La explicación más aceptada hoy: un asteroide o cometa que *estalló en el aire*, a varios kilómetros de altura. Este es el misterio que está *más cerca* de resolverse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10418/10418-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuatro historias, cuatro preguntas. Algunas tendrán respuesta algún día; otras, quizá nunca. Cuéntame en los *comentarios* cuál te ha inquietado más. Buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4124/4124-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

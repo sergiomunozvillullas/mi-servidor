@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Gatos",
+ "escenas": [
+  {
+   "texto": "Los gatos *no maúllan entre ellos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Los gatitos sí, para llamar a su madre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Pero de adultos, entre gatos casi no lo hacen: usan *olores, posturas y bufidos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "El maullido lo han desarrollado sobre todo *para hablar contigo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Cada gato tiene su propio repertorio, y aprende cuáles te hacen reaccionar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33152/33152-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   },
+   "destello": true
+  },
+  {
+   "texto": "Así que si tu gato te habla, es porque ha descubierto que *funcionas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32469/32469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "¿Qué te dice el tuyo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  }
+ ]
+}

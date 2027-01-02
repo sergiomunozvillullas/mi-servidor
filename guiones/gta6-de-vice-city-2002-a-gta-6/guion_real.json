@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "titulo": "Vice City",
+ "escenas": [
+  {
+   "texto": "¿Cuántos años pasan entre *Vice City* y GTA 6?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El clásico salió en *2002* y se ambienta en *1986*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "GTA 6 salió el *19 de noviembre de 2026*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44544/44544-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Son *24 años* desde aquel Vice City.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y ahora la historia pasa en la *actualidad*, en el estado de Leonida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34559/34559-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Misma ciudad inspirada en *Miami*, otra época.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Prefieres el Vice City de los *80* o el de ahora? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ],
+ "tono": "neon"
+}

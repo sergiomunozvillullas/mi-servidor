@@ -1,0 +1,417 @@
+{
+ "estilo": "plano",
+ "insignia": "NAUFRAGIO · EPISODIO 3",
+ "escenas": [
+  {
+   "texto": "Sigues las huellas hasta las rocas. Allí hay un chico tiritando. Se llama *Leo*, y también iba en el barco.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.5,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "sorpresa",
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1.2,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "miedo",
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "tipo": "roca",
+     "tam": 0.9,
+     "pos": [
+      2.2,
+      0.2,
+      -0.8
+     ]
+    },
+    {
+     "tipo": "roca",
+     "tam": 0.6,
+     "pos": [
+      0.4,
+      0.2,
+      -1.2
+     ]
+    }
+   ],
+   "dia": "DÍA 3",
+   "hora": "9:15 a. m.",
+   "id": "e0"
+  },
+  {
+   "texto": "Leo está helado, y aquí las noches son largas. Necesitáis _fuego_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "problema",
+    "n": 3,
+    "titulo": "EL FUEGO",
+    "icono": "🔥"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Todo fuego necesita tres cosas: *calor*, *combustible* y *oxígeno*. Si falta una, se _apaga_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EL TRIÁNGULO DEL FUEGO",
+    "color": "rojo",
+    "items": [
+     {
+      "texto": "Calor",
+      "en": "calor"
+     },
+     {
+      "texto": "Combustible",
+      "en": "combustible"
+     },
+     {
+      "texto": "Oxígeno",
+      "en": "oxígeno"
+     }
+    ]
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Y se enciende de menos a más: primero la *yesca*, fibra de coco bien seca. Luego *astillas*. Y solo al final, *leña* gruesa.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "DE MENOS A MÁS",
+    "color": "azul",
+    "items": [
+     {
+      "texto": "Yesca: fibra de coco seca",
+      "en": "yesca"
+     },
+     {
+      "texto": "Astillas",
+      "en": "astillas"
+     },
+     {
+      "texto": "Leña gruesa",
+      "en": "leña"
+     }
+    ]
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Frotas un palo contra una tabla seca. Minutos. Te arden las manos. Y por fin, _humo_.",
+   "mundo": "playa",
+   "cielo": "#f2b68a",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.3,
+      0.7,
+      20
+     ],
+     "mira": [
+      0.3,
+      0.7,
+      0
+     ],
+     "zoom": 6.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.5,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "frotar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1.3,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "agachado",
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "tipo": "particulas",
+     "cuantas": 40,
+     "radio": 0.25,
+     "alto": 1.2,
+     "tam": 0.09,
+     "color": "#d9d9d9",
+     "pos": [
+      0.25,
+      0.4,
+      0.3
+     ],
+     "aparece": "@humo"
+    }
+   ],
+   "hora": "6:40 p. m.",
+   "id": "e4"
+  },
+  {
+   "texto": "Al anochecer, una *llama*. Leo sonríe por primera vez desde el naufragio.",
+   "mundo": "playa",
+   "cielo": "#24305a",
+   "colorMar": "#2f6fa8",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.7,
+      20
+     ],
+     "mira": [
+      0,
+      0.7,
+      0
+     ],
+     "zoom": 7
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.3,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "sentado",
+     "rot": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1.4,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "sentado",
+     "rot": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "tipo": "fogata",
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ],
+     "aparece": "@llama"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.6,
+     "color": "#f2f2e0",
+     "pos": [
+      -2.2,
+      7.6,
+      -30
+     ]
+    }
+   ],
+   "tinte": "rgba(70,90,170,0.55)",
+   "hora": "8:30 p. m.",
+   "id": "e5"
+  },
+  {
+   "texto": "Regla número *tres*: no dejes que el fuego se apague. Encenderlo cuesta mucho más que _mantenerlo_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "regla",
+    "n": 3,
+    "texto": "No dejes que el fuego se apague: encenderlo cuesta mucho más que mantenerlo."
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Pero esa noche, Leo dice algo raro: _vi al capitán subirse a un bote_ antes del hundimiento.",
+   "mundo": "playa",
+   "cielo": "#24305a",
+   "colorMar": "#2f6fa8",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.6,
+      0.9,
+      20
+     ],
+     "mira": [
+      0.6,
+      0.9,
+      0
+     ],
+     "zoom": 7
+    },
+    {
+     "t": 1,
+     "pos": [
+      1.2,
+      0.9,
+      20
+     ],
+     "mira": [
+      1.2,
+      0.9,
+      0
+     ],
+     "zoom": 5.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.3,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "sorpresa",
+     "rot": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      1.4,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "explicar",
+     "rot": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "tipo": "fogata",
+     "pos": [
+      0,
+      0.2,
+      0.4
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.6,
+     "color": "#f2f2e0",
+     "pos": [
+      -2.2,
+      7.6,
+      -30
+     ]
+    }
+   ],
+   "tinte": "rgba(70,90,170,0.55)",
+   "id": "e7"
+  },
+  {
+   "texto": "En el episodio *cuatro*: ¿dónde está el _bote_?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "EPISODIO 4",
+    "pregunta": "¿DÓNDE ESTÁ EL BOTE?"
+   },
+   "id": "e8"
+  }
+ ]
+}

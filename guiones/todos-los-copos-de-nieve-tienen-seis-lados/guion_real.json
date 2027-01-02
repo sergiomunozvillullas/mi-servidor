@@ -1,0 +1,57 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "6 LADOS",
+ "escenas": [
+  {
+   "texto": "Mira un copo de nieve: siempre tiene *seis lados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El hielo se organiza en una estructura hexagonal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso, cada copo crece con seis puntas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25106/25106-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y aun así, casi nunca hay dos iguales.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Has visto nevar alguna vez? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3311/3311-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

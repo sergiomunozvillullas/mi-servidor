@@ -1,0 +1,175 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Misterios",
+ "escenas": [
+  {
+   "texto": "Esta noche, cuatro misterios reales que *nadie ha resuelto del todo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9623/9623-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Primero, el *Mary Celeste*. En diciembre de 1872, el barco Dei Gratia ve un bergantín a la deriva en el Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15974/15974-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Suben a bordo y no hay nadie. Diez personas habían desaparecido: el *capitán Briggs*, su esposa, su hija de dos años y siete marineros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4328/4328-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La carga seguía allí: mil setecientos barriles de alcohol, *casi intactos*. Faltaba el bote salvavidas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2167/2167-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Nadie sabe qué pasó. Se habla de miedo a una explosión, de tormentas… pero *no hay prueba*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50179/50179-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Segundo misterio. Islas Flannan, Escocia, *diciembre de 1900*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7903/7903-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tres fareros vivían en el faro de la isla: *Marshall, Ducat y MacArthur*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11957/11957-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuando llegó el barco de relevo, el 26 de diciembre, *no había nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22326/22326-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los tres hombres nunca aparecieron. Una ola gigante parece lo más probable, pero *quedan dudas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tercero: el *Paso Dyatlov*, en los Urales, febrero de 1959. Nueve excursionistas rusos acampan en la nieve.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los encuentran semanas después: la tienda *rajada desde dentro* y varios, sin zapatos ni abrigo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45559/45559-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Algunos tenían lesiones graves. Durante décadas se habló de *todo*, hasta de extraterrestres.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3406/3406-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En 2020 la fiscalía rusa concluyó que fue *un alud de nieve*. Aún hay quien lo discute.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y cuarto: *Tunguska*, Siberia, 30 de junio de 1908.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una explosión aplastó unos *ochenta millones de árboles* en más de dos mil kilómetros cuadrados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34795/34795-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No se halló ningún cráter. La explicación más aceptada: *un asteroide o cometa* estalló en el aire.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuatro misterios, *cuatro finales abiertos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48025/48025-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Cuál te parece *el más inquietante*? Cuéntamelo en los comentarios y buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45584/45584-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "oscuro"
+}

@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "LA CABAÑA EP. 2",
+ "escenas": [
+  {
+   "texto": "Entras. La puerta *se cierra* sola.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22729/22729-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Oyes algo *debajo* del suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50957/50957-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hay una puerta *pequeña* tras la alfombra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La abres. *Escalones* hacia la oscuridad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Abajo, alguien *respira*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30605/30605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una voz susurra tu *nombre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50861/50861-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Continuará… ¿*bajas*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28343/28343-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

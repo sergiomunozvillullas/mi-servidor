@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tension",
+ "escenas": [
+  {
+   "texto": "¿Qué es la *tensión superficial*? El agua tiene una piel invisible.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/110/110-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Las moléculas de agua *se atraen* entre sí con fuerza.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/106/106-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En el interior, tiran en todas direcciones. En la superficie, solo *hacia los lados y abajo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44766/44766-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Esa tirantez forma una *película elástica*. Por eso las gotas son redondas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/110/110-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y por eso algunos insectos *caminan sobre el agua*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/182/182-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El jabón *rompe esa piel* y por eso puedes hacer pompas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44799/44799-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

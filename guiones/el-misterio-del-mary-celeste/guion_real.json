@@ -1,0 +1,75 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El",
+ "escenas": [
+  {
+   "texto": "1872. Un barco navega solo en el Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20885/20885-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es el Mary Celeste, y no hay nadie a bordo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9678/9678-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La carga seguía intacta. Faltaba el bote salvavidas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7903/7903-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Diez personas habían desaparecido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50943/50943-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Se habló de piratas, de un monstruo marino…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20885/20885-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Quizá temieron una explosión y huyeron al bote.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Nunca se supo con certeza. ¿Tú qué crees?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9678/9678-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "oscuro"
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "Lágrimas",
+ "escenas": [
+  {
+   "texto": "¿Por qué *lloramos* cuando estamos tristes?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33208/33208-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tienes *tres tipos* de lágrimas. Y no son iguales.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unas *lubrican*, otras limpian el ojo, y otras son *emocionales*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4257/4257-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Llorar activa tu sistema que *calma* el cuerpo. Por eso, después, respiras mejor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45983/45983-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Llorar no es *debilidad*. Es biología.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25577/25577-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu comida sale fría por dentro y hirviendo por fuera?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24899/24899-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El microondas lanza ondas que rebotan dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18367/18367-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se forman zonas con *mucha energía* y otras con *casi nada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4672/4672-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Por eso gira el plato: para *repartir* el calor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18367/18367-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Truco: remueve a mitad. ¿Lo hacías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47555/47555-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

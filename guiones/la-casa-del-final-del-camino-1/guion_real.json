@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Episodio 1",
+ "escenas": [
+  {
+   "texto": "Tu coche se avería. Solo hay *una casa* cerca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3317/3317-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Llamas a la puerta. *Está abierta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44291/44291-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Dentro, todo *parece abandonado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero en la mesa, una taza *aún humea*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44293/44293-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Arriba, alguien *te llama por tu nombre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44294/44294-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Subes? Mañana, *el episodio dos*. (Ficción)",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44296/44296-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "oscuro"
+}

@@ -1,0 +1,174 @@
+{
+ "formato": "horizontal",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Mary Celeste",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "El cuatro de diciembre de mil ochocientos setenta y dos, un barco navega a la deriva cerca de las Azores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es el *Mary Celeste*. Y no hay nadie a bordo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50943/50943-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo encuentra la tripulación del *Dei Gratia*, un barco que iba en su misma ruta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Suben a bordo. Las velas están *a medio colocar*. El bote salvavidas, *desaparecido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4477/4477-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero dentro todo está en orden: la carga de *alcohol industrial* casi intacta, comida y agua para *meses*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2690/2690-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Había salido de Nueva York hacia Génova. La *última anotación* del diario era de *nueve días antes*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo mandaba el capitán *Benjamin Briggs*, con su mujer, su hija de dos años y ocho tripulantes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Nadie volvió a verlos. *Jamás* apareció un solo cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Hubo teorías para todos los gustos: *piratas*, un monstruo marino, un motín.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48854/48854-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero los piratas habrían robado la carga, y *no faltaba nada valioso*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9704/9704-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La explicación más aceptada hoy es mucho *más fría*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28342/28342-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se cree que los vapores del alcohol hicieron *temer una explosión*. Abrieron las escotillas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Creyendo que el barco iba a estallar, habrían subido todos al *bote*, atado con una cuerda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4477/4477-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y si la cuerda se rompió con el mal tiempo… *el Mary Celeste siguió solo* y ellos se quedaron atrás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No es una prueba. *Es una hipótesis*, porque nadie lo sabe a ciencia cierta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34841/34841-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Lo que sí es real: el barco siguió navegando *trece años más*, hasta mil ochocientos ochenta y cinco.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y sigue siendo uno de los *mayores misterios del mar*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50943/50943-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tú qué crees que pasó? Te leo en los *comentarios*. Y gracias por ver hasta aquí.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39770/39770-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

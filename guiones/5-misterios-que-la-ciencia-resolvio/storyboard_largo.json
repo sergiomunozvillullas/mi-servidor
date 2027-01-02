@@ -1,0 +1,1229 @@
+{
+ "title": "5 misterios que la ciencia resolvió",
+ "style": "neon",
+ "scenes": [
+  {
+   "id": "e1",
+   "duration": 8,
+   "caption": "Piedras que se mueven solas por el desierto. Un sonido gigante bajo el mar. Lluvia de color sangre. Durante años nadie supo explicarlos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 560,
+     "y": 300,
+     "size": 140,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 780,
+     "y": 300,
+     "size": 140,
+     "appear": 2.2
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 1000,
+     "y": 300,
+     "size": 160,
+     "appear": 4.5
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "duration": 8,
+   "caption": "Hoy te cuento cinco misterios reales que la ciencia por fin ha resuelto. Y el último es el más inquietante, así que quédate hasta el final.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 700,
+     "y": 280,
+     "text": "5",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 430,
+     "text": "MISTERIOS RESUELTOS",
+     "size": "l",
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "duration": 8,
+   "caption": "Número cinco: las piedras viajeras del Valle de la Muerte, en California.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 250,
+     "text": "5",
+     "size": "xl",
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 260,
+     "text": "Piedras viajeras",
+     "size": "l",
+     "appear": 0.8
+    },
+    {
+     "type": "icon",
+     "name": "sun",
+     "x": 1050,
+     "y": 160,
+     "size": 100,
+     "appear": 1.5
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "duration": 8,
+   "caption": "En un lago seco llamado Racetrack hay rocas de hasta cientos de kilos con un rastro detrás, como si se hubieran arrastrado solas.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 650,
+     "y": 470,
+     "r": 45,
+     "appear": 0.3,
+     "fill": true
+    },
+    {
+     "type": "line",
+     "x": 300,
+     "y": 480,
+     "x2": 600,
+     "y2": 470,
+     "appear": 0.6,
+     "dashed": true,
+     "bend": 30
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 220,
+     "text": "Racetrack Playa",
+     "size": "m",
+     "appear": 1.2
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "duration": 8,
+   "caption": "Nadie las había visto moverse. Se habló de vientos huracanados, de remolinos, de algas resbaladizas… y hasta de bromistas.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 520,
+     "y": 260,
+     "size": 120,
+     "appear": 1.0
+    },
+    {
+     "type": "icon",
+     "name": "leaf",
+     "x": 760,
+     "y": 260,
+     "size": 120,
+     "appear": 2.6
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 1000,
+     "y": 260,
+     "size": 140,
+     "appear": 4.4
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "duration": 8,
+   "caption": "Hasta que, en el invierno de dos mil trece, un equipo de científicos con cámaras y GPS las pilló en plena marcha.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 620,
+     "y": 260,
+     "text": "2013",
+     "size": "xl",
+     "appear": 0.5
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 900,
+     "y": 280,
+     "size": 150,
+     "appear": 1.8
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "duration": 8,
+   "caption": "La explicación: en invierno se forma un charco que se congela. Al salir el sol, el hielo se rompe en placas finas como un cristal de ventana.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 700,
+     "y": 420,
+     "w": 520,
+     "h": 30,
+     "appear": 0.3,
+     "label": "hielo fino"
+    },
+    {
+     "type": "icon",
+     "name": "sun",
+     "x": 1020,
+     "y": 180,
+     "size": 110,
+     "appear": 1.8
+    },
+    {
+     "type": "line",
+     "x": 700,
+     "y": 400,
+     "x2": 720,
+     "y2": 440,
+     "appear": 3.5
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "duration": 10,
+   "caption": "Y una brisa suave empuja esas placas, que arrastran las piedras unos pocos metros por minuto. Misterio resuelto… en parte, porque las más grandes todavía nadie las ha visto moverse.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "push",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 560,
+     "y": 470,
+     "w": 260,
+     "h": 26,
+     "appear": 0.2,
+     "keys": [
+      {
+       "at": 1.0,
+       "x": 760,
+       "dur": 4
+      }
+     ]
+    },
+    {
+     "type": "circle",
+     "x": 720,
+     "y": 455,
+     "r": 40,
+     "appear": 0.2,
+     "fill": true,
+     "keys": [
+      {
+       "at": 1.0,
+       "x": 920,
+       "dur": 4
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 400,
+     "y": 300,
+     "x2": 600,
+     "y2": 300,
+     "appear": 0.6,
+     "label": "brisa"
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "duration": 8,
+   "caption": "Número cuatro: el Ojo del Sáhara, en Mauritania.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 250,
+     "text": "4",
+     "size": "xl",
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 840,
+     "y": 260,
+     "text": "El Ojo del Sáhara",
+     "size": "l",
+     "appear": 0.8
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "duration": 8,
+   "caption": "Visto desde el espacio parece una diana gigante de unos cuarenta kilómetros. Muchos pensaron que era el cráter de un meteorito.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 160,
+     "appear": 0.3
+    },
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 110,
+     "appear": 0.6
+    },
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 60,
+     "appear": 0.9
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 560,
+     "text": "40 km",
+     "size": "m",
+     "appear": 2.0
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 1080,
+     "y": 160,
+     "size": 90,
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "duration": 8,
+   "caption": "Pero en las rocas no hay rastro del impacto. Ni minerales fundidos, ni roca machacada por un choque.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "shrug",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 760,
+     "y": 320,
+     "size": 180,
+     "appear": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "duration": 9,
+   "caption": "Los geólogos creen que, hace más de cien millones de años, el magma empujó las capas de roca desde abajo y formó una cúpula.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 520,
+     "y": 480,
+     "x2": 1000,
+     "y2": 480,
+     "bend": -120,
+     "appear": 0.4
+    },
+    {
+     "type": "line",
+     "x": 560,
+     "y": 500,
+     "x2": 960,
+     "y2": 500,
+     "bend": -90,
+     "appear": 0.7
+    },
+    {
+     "type": "arrow",
+     "x": 760,
+     "y": 620,
+     "x2": 760,
+     "y2": 470,
+     "appear": 1.8,
+     "label": "magma"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "duration": 8,
+   "caption": "Después, la erosión fue limando la cúpula durante millones de años, y las capas duras y blandas dejaron esos anillos perfectos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 150,
+     "appear": 0.3
+    },
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 100,
+     "appear": 1.0
+    },
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 50,
+     "appear": 1.7
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 1040,
+     "y": 200,
+     "size": 90,
+     "appear": 2.4
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "duration": 8,
+   "caption": "Número tres: la lluvia de sangre de Kerala, en la India.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 250,
+     "text": "3",
+     "size": "xl",
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 260,
+     "text": "Lluvia roja",
+     "size": "l",
+     "appear": 0.8
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "duration": 8,
+   "caption": "En el verano de dos mil uno, durante semanas, cayó lluvia roja sobre esta región. Manchaba la ropa como si fuera sangre.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 720,
+     "y": 220,
+     "size": 170,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 640,
+     "y": 420,
+     "size": 70,
+     "appear": 1.0,
+     "color": "accent2"
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 760,
+     "y": 440,
+     "size": 70,
+     "appear": 1.4,
+     "color": "accent2"
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 880,
+     "y": 410,
+     "size": 70,
+     "appear": 1.8,
+     "color": "accent2"
+    },
+    {
+     "type": "text",
+     "x": 1080,
+     "y": 160,
+     "text": "2001",
+     "size": "l",
+     "appear": 2.5
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "duration": 8,
+   "caption": "Primero se pensó en un meteorito que había explotado. Luego, dos físicos llegaron a decir que eran células llegadas de un cometa.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 620,
+     "y": 280,
+     "size": 140,
+     "appear": 0.6
+    },
+    {
+     "type": "arrow",
+     "x": 700,
+     "y": 300,
+     "x2": 900,
+     "y2": 300,
+     "appear": 2.5
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 1000,
+     "y": 290,
+     "size": 140,
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "duration": 10,
+   "caption": "Pero al cultivar esas partículas rojas en el laboratorio crecieron algas. Eran esporas de un alga llamada Trentepohlia, que vive en los troncos de los árboles de la zona.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 600,
+     "y": 300,
+     "size": 140,
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "tree",
+     "x": 900,
+     "y": 290,
+     "size": 170,
+     "appear": 3.0
+    },
+    {
+     "type": "text",
+     "x": 900,
+     "y": 500,
+     "text": "Trentepohlia",
+     "size": "m",
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "e18",
+   "duration": 8,
+   "caption": "Lo que todavía se discute es cómo se juntaron tantísimas esporas en las nubes. Pero lo de los extraterrestres, nadie lo ha podido demostrar.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "shrug",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 700,
+     "y": 260,
+     "size": 150,
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 980,
+     "y": 270,
+     "size": 130,
+     "appear": 3.5
+    }
+   ]
+  },
+  {
+   "id": "e19",
+   "duration": 8,
+   "caption": "Número dos: el Bloop, el sonido misterioso del océano.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 250,
+     "text": "2",
+     "size": "xl",
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 260,
+     "text": "El Bloop",
+     "size": "l",
+     "appear": 0.8
+    }
+   ]
+  },
+  {
+   "id": "e20",
+   "duration": 8,
+   "caption": "En mil novecientos noventa y siete, unos micrófonos submarinos de Estados Unidos captaron un sonido enorme en el Pacífico Sur.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "globe",
+     "x": 720,
+     "y": 290,
+     "size": 170,
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 1020,
+     "y": 200,
+     "text": "1997",
+     "size": "l",
+     "appear": 1.6
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "duration": 8,
+   "caption": "Lo oyeron sensores separados por unos cinco mil kilómetros. Era tan fuerte que mucha gente pensó en un animal gigante desconocido.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 480,
+     "y": 330,
+     "r": 20,
+     "appear": 0.3,
+     "fill": true
+    },
+    {
+     "type": "circle",
+     "x": 1080,
+     "y": 330,
+     "r": 20,
+     "appear": 0.3,
+     "fill": true
+    },
+    {
+     "type": "line",
+     "x": 500,
+     "y": 330,
+     "x2": 1060,
+     "y2": 330,
+     "dashed": true,
+     "label": "5.000 km",
+     "appear": 1.0
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 780,
+     "y": 480,
+     "size": 110,
+     "appear": 3.6
+    }
+   ]
+  },
+  {
+   "id": "e22",
+   "duration": 8,
+   "caption": "La respuesta llegó años después, al grabar el ruido que hace el hielo de la Antártida al romperse.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 720,
+     "y": 300,
+     "size": 180,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "x": 900,
+     "y": 300,
+     "size": 100,
+     "appear": 2.2
+    }
+   ]
+  },
+  {
+   "id": "e23",
+   "duration": 10,
+   "caption": "El Bloop era un terremoto de hielo: un iceberg enorme resquebrajándose y separándose de un glaciar. Ese crujido viaja miles de kilómetros bajo el agua.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 640,
+     "y": 300,
+     "size": 160,
+     "appear": 0.2
+    },
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 860,
+     "y": 330,
+     "size": 120,
+     "appear": 1.0
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 520,
+     "text": "¡CRAC!",
+     "size": "l",
+     "appear": 1.6
+    }
+   ]
+  },
+  {
+   "id": "e24",
+   "duration": 8,
+   "caption": "Y número uno, el más inquietante: el paso Dyatlov.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 250,
+     "text": "1",
+     "size": "xl",
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 260,
+     "text": "Paso Dyatlov",
+     "size": "l",
+     "appear": 0.8
+    }
+   ]
+  },
+  {
+   "id": "e25",
+   "duration": 8,
+   "caption": "Febrero de mil novecientos cincuenta y nueve, montes Urales. Nueve montañistas acampan en una ladera nevada.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 700,
+     "y": 280,
+     "size": 200,
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 1040,
+     "y": 180,
+     "text": "1959",
+     "size": "l",
+     "appear": 1.2
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 520,
+     "text": "9",
+     "size": "xl",
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e26",
+   "duration": 10,
+   "caption": "Esa noche, todos salen corriendo de la tienda, que estaba rajada desde dentro, casi sin ropa y a muchos grados bajo cero. Ninguno sobrevivió.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "sad",
+     "expression": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 720,
+     "y": 470,
+     "w": 200,
+     "h": 90,
+     "appear": 0.3,
+     "label": "tienda"
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "x": 1000,
+     "y": 300,
+     "size": 120,
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 260,
+     "text": "BAJO CERO",
+     "size": "l",
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "e27",
+   "duration": 8,
+   "caption": "Durante décadas se habló de todo: militares, armas secretas, incluso ovnis.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 600,
+     "y": 300,
+     "size": 120,
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 800,
+     "y": 300,
+     "size": 120,
+     "appear": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 1000,
+     "y": 300,
+     "size": 120,
+     "appear": 2.8
+    }
+   ]
+  },
+  {
+   "id": "e28",
+   "duration": 8,
+   "caption": "En dos mil veintiuno, dos científicos suizos publicaron la explicación más aceptada hoy: una avalancha pequeña de placas de nieve.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 640,
+     "y": 250,
+     "text": "2021",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 980,
+     "y": 300,
+     "size": 160,
+     "appear": 1.6
+    }
+   ]
+  },
+  {
+   "id": "e29",
+   "duration": 10,
+   "caption": "Para montar la tienda cortaron la ladera. El viento fue acumulando nieve encima durante horas, hasta que una placa se soltó y cayó sobre la tienda.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 500,
+     "y": 200,
+     "x2": 1060,
+     "y2": 560,
+     "appear": 0.2
+    },
+    {
+     "type": "box",
+     "x": 820,
+     "y": 420,
+     "w": 120,
+     "h": 30,
+     "appear": 1.6,
+     "label": "placa"
+    },
+    {
+     "type": "arrow",
+     "x": 1000,
+     "y": 180,
+     "x2": 860,
+     "y2": 360,
+     "appear": 3.0,
+     "label": "viento"
+    },
+    {
+     "type": "box",
+     "x": 900,
+     "y": 520,
+     "w": 90,
+     "h": 50,
+     "appear": 0.5,
+     "label": "tienda"
+    }
+   ]
+  },
+  {
+   "id": "e30",
+   "duration": 10,
+   "caption": "Eso explicaría por qué huyeron sin ropa y algunas de sus heridas. Aun así, sus propios autores admiten que nadie sabe con total seguridad qué pasó aquella noche.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "shrug",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 740,
+     "y": 300,
+     "size": 170,
+     "appear": 0.4
+    }
+   ]
+  },
+  {
+   "id": "e31",
+   "duration": 10,
+   "caption": "Resumen: hielo que empuja piedras, un volcán que nunca entró en erupción, algas, icebergs y una avalancha. La realidad suele ser más curiosa que la leyenda.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "confident",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 470,
+     "y": 300,
+     "size": 90,
+     "appear": 0.3
+    },
+    {
+     "type": "circle",
+     "x": 620,
+     "y": 300,
+     "r": 40,
+     "appear": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "leaf",
+     "x": 760,
+     "y": 300,
+     "size": 90,
+     "appear": 3.0
+    },
+    {
+     "type": "icon",
+     "name": "globe",
+     "x": 900,
+     "y": 300,
+     "size": 90,
+     "appear": 4.0
+    },
+    {
+     "type": "icon",
+     "name": "mountain",
+     "x": 1050,
+     "y": 300,
+     "size": 90,
+     "appear": 5.0
+    }
+   ]
+  },
+  {
+   "id": "e32",
+   "duration": 8,
+   "caption": "¿Cuál te ha sorprendido más? ¿Y qué misterio quieres que investiguemos en el próximo vídeo? Déjamelo en comentarios.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "wave",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 760,
+     "y": 300,
+     "size": 170,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "envelope",
+     "x": 1000,
+     "y": 300,
+     "size": 120,
+     "appear": 2.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Duerme",
+ "escenas": [
+  {
+   "texto": "Mientras duermes, tu perro *también sueña*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4130/4130-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En fase REM mueve las patas y *ladra bajito*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48739/48739-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Duerme unas *12 a 14 horas* al día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15193/15193-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si pasa, déjalo: está en su *mejor momento*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Con qué crees que sueña el tuyo?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

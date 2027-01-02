@@ -1,0 +1,194 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "escenas": [
+  {
+   "texto": "¿Verdad o mentira? El pavo de Navidad te da *sueño*.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "¿VERDAD O",
+    "MENTIRA?"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "El pavo tiene triptófano, sí. Pero otros alimentos tienen igual o más.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "EL PAVO Y EL",
+    "TRIPTÓFANO"
+   ],
+   "colorTitular": "#4aa3ff",
+   "objetos": [
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "El sueño viene de comer *mucho*, del alcohol y de la sobremesa.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "LA CULPA ES",
+    "DEL ATRACÓN"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Así que es *mentira*. ¿Tú también duermes la siesta en Navidad?",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "MENTIRA",
+    "😴"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "mesa",
+     "pos": [
+      0,
+      0,
+      0.25
+     ],
+     "radio": 0.62
+    },
+    {
+     "tipo": "taza",
+     "pos": [
+      -0.25,
+      0.82,
+      0.3
+     ],
+     "color": "#ff6b8a"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  }
+ ]
+}

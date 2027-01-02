@@ -1,0 +1,57 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "OLOR A LLUVIA",
+ "escenas": [
+  {
+   "texto": "¿Por qué la lluvia *huele* a lluvia?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se llama petricor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Mezcla aceites de plantas y un compuesto llamado geosmina.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47947/47947-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Las gotas lo lanzan al aire y lo hueles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Tú lo notas antes de que llueva? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

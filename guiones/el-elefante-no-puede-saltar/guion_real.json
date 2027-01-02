@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Elefante",
+ "escenas": [
+  {
+   "texto": "Un animal enorme que *nunca* salta: el elefante.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pesa hasta *seis toneladas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3668/3668-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Puede correr a unos *25 kilómetros por hora*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero siempre tiene *una pata* apoyada en el suelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3683/3683-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Sus patas son columnas hechas para *aguantar peso*, no para impulsarse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11077/11077-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y aun así, es de los *mejores nadadores* de tierra firme.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11088/11088-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "estilo": "plano",
+ "insignia": "NAUFRAGIO · EPISODIO 4",
+ "escenas": [
+  {
+   "texto": "Al amanecer, Leo cree ver el bote del capitán al otro lado de la bahía. Y se lanza al _agua_.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.5,
+      0.9,
+      20
+     ],
+     "mira": [
+      0.5,
+      0.9,
+      0
+     ],
+     "zoom": 9
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.5,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.45,
+       "pos": [
+        3.5,
+        0.2,
+        0
+       ],
+       "dur": 0.5,
+       "correr": true
+      }
+     ]
+    },
+    {
+     "tipo": "balsa",
+     "pos": [
+      2.5,
+      1.5,
+      -5
+     ],
+     "esc": 0.35
+    }
+   ],
+   "dia": "DÍA 4",
+   "hora": "7:30 a. m.",
+   "id": "e0"
+  },
+  {
+   "texto": "Pero a mitad de camino, el mar le arrastra hacia _dentro_. Es una corriente de resaca.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.5,
+      -0.6,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "miedo",
+     "anim": [
+      {
+       "t": 0.2,
+       "pos": [
+        1.8,
+        -0.6,
+        0
+       ],
+       "dur": 0.8,
+       "lineal": true
+      }
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -2.5,
+       0.3,
+       2.5
+      ],
+      [
+       0,
+       0.3,
+       2.5
+      ],
+      [
+       2.5,
+       0.3,
+       2.5
+      ]
+     ],
+     "color": "#ffffff",
+     "cuantas": 12,
+     "tam": 0.08,
+     "velocidad": 0.6
+    }
+   ],
+   "enAgua": 0.4,
+   "id": "e1"
+  },
+  {
+   "texto": "Cuarto problema: la _corriente_.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "problema",
+    "n": 4,
+    "titulo": "LA RESACA",
+    "icono": "🌊"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "Una corriente de resaca no te hunde: te _aleja_ de la orilla. Y puede ir más rápido que un *nadador olímpico*.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "dato",
+    "icono": "🏊",
+    "grande": "TE ALEJA",
+    "pequeno": "no te hunde",
+    "en": "aleja"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Si te atrapa una: *no* nades contra ella. Nada en *paralelo* a la orilla. Y si te cansas, *flota* y pide ayuda.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "SI TE ATRAPA UNA RESACA",
+    "color": "rojo",
+    "items": [
+     {
+      "texto": "No nades contra ella",
+      "en": "contra"
+     },
+     {
+      "texto": "Nada en paralelo a la orilla",
+      "en": "paralelo"
+     },
+     {
+      "texto": "Si te cansas: flota y pide ayuda",
+      "en": "flota"
+     }
+    ]
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "Le gritas: ¡en *paralelo* a la orilla! Leo obedece y, unos metros más allá, la corriente le _suelta_.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.9,
+      20
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "zoom": 8
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.2,
+      -0.6,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "remar",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.35,
+       "pos": [
+        1.6,
+        -0.6,
+        0
+       ],
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "enAgua": 0.4,
+   "id": "e5"
+  },
+  {
+   "texto": "Llega agotado, pero vivo. Y trae algo en la mano: una *bengala* del bote.",
+   "mundo": "playa",
+   "cielo": "#9fd8f2",
+   "colorMar": "#3aa4d9",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      0.8,
+      20
+     ],
+     "mira": [
+      0,
+      0.8,
+      0
+     ],
+     "zoom": 6.5
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.2,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "confiado",
+     "rot": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.9,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "cargar",
+     "rot": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.07,
+     "alto": 0.5,
+     "color": "#e23b2e",
+     "pos": [
+      0.65,
+      1.05,
+      0.35
+     ],
+     "rot": [
+      70,
+      0,
+      0
+     ],
+     "aparece": "@bengala"
+    }
+   ],
+   "hora": "11:00 a. m.",
+   "id": "e6"
+  },
+  {
+   "texto": "Esa noche, en el horizonte, aparecen las luces de un _barco_.",
+   "mundo": "playa",
+   "cielo": "#24305a",
+   "colorMar": "#2f6fa8",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.2,
+      20
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "zoom": 9
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0.2,
+      0
+     ],
+     "camisa": "#e8833a",
+     "pantalon": "#2d4a6b",
+     "pelo": "#3a2516",
+     "piel": "#e8b48a",
+     "pose": "senalar",
+     "rot": [
+      0,
+      160,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.6,
+      0.2,
+      0
+     ],
+     "camisa": "#3fa35a",
+     "pantalon": "#5a4a3a",
+     "pelo": "#1d1d1f",
+     "piel": "#b9825c",
+     "peloLargo": false,
+     "pose": "sorpresa",
+     "rot": [
+      0,
+      180,
+      0
+     ]
+    },
+    {
+     "tipo": "fogata",
+     "pos": [
+      -2.2,
+      0.2,
+      0.5
+     ]
+    },
+    {
+     "tipo": "barco",
+     "pos": [
+      2.2,
+      1.25,
+      -5
+     ],
+     "esc": 0.28,
+     "aparece": "@luces"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.6,
+     "color": "#f2f2e0",
+     "pos": [
+      -2.2,
+      7.6,
+      -30
+     ]
+    }
+   ],
+   "tinte": "rgba(70,90,170,0.55)",
+   "hora": "10:50 p. m.",
+   "id": "e7"
+  },
+  {
+   "texto": "En el último episodio: ¿os _verán_?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "EPISODIO 5",
+    "pregunta": "¿OS VERÁN?"
+   },
+   "id": "e8"
+  }
+ ]
+}

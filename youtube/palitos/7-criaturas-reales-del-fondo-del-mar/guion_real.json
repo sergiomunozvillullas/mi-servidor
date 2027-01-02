@@ -1,0 +1,221 @@
+{
+ "formato": "horizontal",
+ "creditos": "Vídeos: NOAA Ocean Exploration (dominio público)",
+ "escenas": [
+  {
+   "texto": "Lo que vas a ver no es animación ni inteligencia artificial: son *grabaciones reales* del fondo del mar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/0501-hydrothermal-vents-1920x1080-1.mp4",
+    "desde": 12
+   }
+  },
+  {
+   "texto": "Robots submarinos han bajado a miles de metros, donde nunca llega la luz del sol. Y esto es lo que han encontrado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/0501-hydrothermal-vents-1920x1080-1.mp4",
+    "desde": 24
+   }
+  },
+  {
+   "texto": "Para que te hagas una idea: a cuatro mil metros, el agua aprieta unas *cuatrocientas veces* más que en la superficie.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/0501-hydrothermal-vents-1920x1080-1.mp4",
+    "desde": 40
+   }
+  },
+  {
+   "texto": "Número uno: el *calamar gigante*. En dos mil diecinueve se grabó por primera vez en aguas de Estados Unidos, en el golfo de México.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/giant-squid-720x480-1.mp4",
+    "desde": 10,
+    "encuadre": "completo",
+    "rotulo": "#1 · CALAMAR GIGANTE"
+   }
+  },
+  {
+   "texto": "Contando sus tentáculos, puede superar los *diez metros*. Durante siglos fue el origen de las leyendas del kraken.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/giant-squid-720x480-1.mp4",
+    "desde": 15,
+    "encuadre": "completo",
+    "rotulo": "#1 · CALAMAR GIGANTE"
+   }
+  },
+  {
+   "texto": "Y sus ojos están entre los más grandes del reino animal: del tamaño de *un plato*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/giant-squid-720x480-1.mp4",
+    "desde": 19,
+    "encuadre": "completo",
+    "rotulo": "#1 · CALAMAR GIGANTE"
+   }
+  },
+  {
+   "texto": "Número dos: el *pulpo dumbo*. Nada con dos aletas que parecen orejas, y se ha grabado a casi siete mil metros de profundidad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1903-dumbo.mp4",
+    "desde": 5,
+    "rotulo": "#2 · PULPO DUMBO"
+   }
+  },
+  {
+   "texto": "Es el pulpo más profundo jamás visto. Y se traga a sus presas *enteras*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-dumbo1.mp4",
+    "desde": 24,
+    "rotulo": "#2 · PULPO DUMBO"
+   }
+  },
+  {
+   "texto": "Número tres: un *rape* de las profundidades. En vez de nadar todo el rato, se apoya en sus aletas y *camina* por el fondo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/11/dive12-anglerfish-1280x720-1.mp4",
+    "desde": 11,
+    "rotulo": "#3 · RAPE ABISAL"
+   }
+  },
+  {
+   "texto": "Espera quieto, camuflado, a que algo pase cerca. Y entonces abre la boca de golpe.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/11/dive12-anglerfish-1280x720-1.mp4",
+    "desde": 24,
+    "rotulo": "#3 · RAPE ABISAL"
+   }
+  },
+  {
+   "texto": "Muchos rapes de las profundidades llevan una especie de *caña de pescar* en la cabeza, con una luz en la punta para atraer a sus presas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/11/dive12-anglerfish-1280x720-1.mp4",
+    "desde": 34,
+    "rotulo": "#3 · RAPE ABISAL"
+   }
+  },
+  {
+   "texto": "Número cuatro: el *sifonóforo*. Parece un solo animal... pero en realidad son muchos, trabajando juntos como una colonia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1708-siphonophore.mp4",
+    "desde": 9,
+    "rotulo": "#4 · SIFONÓFORO"
+   }
+  },
+  {
+   "texto": "Cada parte tiene un trabajo: unas nadan, otras cazan y otras digieren la comida. Por separado, no sobrevivirían.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1708-siphonophore.mp4",
+    "desde": 14,
+    "rotulo": "#4 · SIFONÓFORO"
+   }
+  },
+  {
+   "texto": "Número cinco: la *quimera*, o tiburón fantasma. Es pariente de los tiburones, pero sus caminos se separaron hace unos cuatrocientos millones de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-chimaera1.mp4",
+    "desde": 7,
+    "rotulo": "#5 · QUIMERA"
+   }
+  },
+  {
+   "texto": "Esos ojos enormes le sirven para cazar en la penumbra, donde casi no hay luz.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-chimaera1.mp4",
+    "desde": 18,
+    "rotulo": "#5 · QUIMERA"
+   }
+  },
+  {
+   "texto": "Número seis: el *calamar látigo*. Este se grabó a más de mil metros, frente a la costa de Estados Unidos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/05/ex1905-whiplash-squid.mp4",
+    "desde": 10,
+    "rotulo": "#6 · CALAMAR LÁTIGO"
+   }
+  },
+  {
+   "texto": "Flota casi vertical, con dos brazos larguísimos y finos como látigos colgando hacia abajo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/05/ex1905-whiplash-squid.mp4",
+    "desde": 30,
+    "rotulo": "#6 · CALAMAR LÁTIGO"
+   }
+  },
+  {
+   "texto": "Número siete: el *ctenóforo*. Parece una medusa, pero no lo es. Nada batiendo filas de diminutas pestañas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/07/ctenophore-1080p.mp4",
+    "desde": 6,
+    "rotulo": "#7 · CTENÓFORO"
+   }
+  },
+  {
+   "texto": "Al moverse, esas pestañas desvían la luz y crean destellos de colores, como un *arcoíris* en movimiento.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/07/ctenophore-1080p.mp4",
+    "desde": 12,
+    "rotulo": "#7 · CTENÓFORO"
+   }
+  },
+  {
+   "texto": "Y como extra: las *fumarolas hidrotermales*. Chimeneas en el fondo que escupen agua a cientos de grados... y aun así, a su alrededor hay vida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/0501-hydrothermal-vents-1920x1080-1.mp4",
+    "desde": 30,
+    "rotulo": "EXTRA · FUMAROLAS"
+   }
+  },
+  {
+   "texto": "Allí viven gusanos, cangrejos y bacterias que no necesitan el sol: se alimentan de la *química* que sale de esas chimeneas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/06/0501-hydrothermal-vents-1920x1080-1.mp4",
+    "desde": 44,
+    "rotulo": "EXTRA · FUMAROLAS"
+   }
+  },
+  {
+   "texto": "Y número ocho, de regalo: el *calamar de cristal*. Su cuerpo es casi transparente, para que los cazadores no lo vean en la oscuridad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/04/ex1708-glass-squid.mp4",
+    "desde": 5,
+    "velocidad": 0.8,
+    "rotulo": "#8 · CALAMAR DE CRISTAL"
+   }
+  },
+  {
+   "texto": "La mayor parte del fondo del mar sigue sin explorar. Así que seguramente quedan criaturas aún más raras por descubrir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/04/ex1502-seapig.mp4",
+    "desde": 18
+   }
+  },
+  {
+   "texto": "¿Cuál te ha parecido la más rara? Dímelo en los comentarios, y suscríbete para ver más *misterios reales* del planeta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/05/ex1404-octopus1.mp4",
+    "desde": 10
+   }
+  }
+ ]
+}

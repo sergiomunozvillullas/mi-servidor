@@ -1,0 +1,57 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "400.000 MILLONES",
+ "escenas": [
+  {
+   "texto": "Mira el cielo: ¿cuántas estrellas crees que hay en *nuestra galaxia*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se calcula que entre cien mil y cuatrocientos mil *millones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46119/46119-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No se pueden contar una a una, se estiman por su masa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14428/14428-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y nuestra galaxia es solo una entre *miles de millones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30889/30889-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Cuál te parece la más bonita? Cuéntalo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

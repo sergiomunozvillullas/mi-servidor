@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "LA LUZ DEL PASILLO",
+ "escenas": [
+  {
+   "texto": "Son las tres de la mañana y tu pasillo está a oscuras.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Te levantas a por agua y, al fondo, hay una luz encendida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44291/44291-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tú vives *solo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2636/2636-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Te acercas despacio. La luz parpadea con un ritmo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5301/5301-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es un ritmo conocido: el mismo de tus pasos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1987/1987-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Te giras, y alguien apaga la luz. ¿Habrías mirado? Cuéntalo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1986/1986-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

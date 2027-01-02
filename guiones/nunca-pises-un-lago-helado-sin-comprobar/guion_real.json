@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Hielo",
+ "escenas": [
+  {
+   "texto": "*NUNCA* pises un lago helado sin comprobar esto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3404/3404-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Menos de *10 centímetros* de hielo claro no aguanta a una persona.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3409/3409-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si se rompe y caes: *no trepes con los brazos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2574/2574-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Túmbate en horizontal, *patalea* y sal arrastrándote.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2478/2478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Regla *1-10-1*: un minuto para respirar, diez para moverte.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8131/8131-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y mejor… *no lo pises*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3404/3404-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

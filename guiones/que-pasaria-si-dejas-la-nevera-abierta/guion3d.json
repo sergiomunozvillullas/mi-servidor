@@ -1,0 +1,464 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si dejas la *nevera abierta* toda la noche?",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "¿QUÉ PASARÍA SI…",
+    "NEVERA ABIERTA?"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sorpresa",
+     "cara": "sorpresa"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.0,
+      2.0,
+      0.9
+     ],
+     "color": "#e8eef5",
+     "pos": [
+      1.3,
+      1.0,
+      -0.3
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      1.3,
+      2.6,
+      0
+     ],
+     "etiqueta": "🧊",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 99
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  },
+  {
+   "texto": "Al principio, notarías *aire frío* saliendo.",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "AIRE FRÍO"
+   ],
+   "colorTitular": "#4aa3ff",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "de_pie",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.0,
+      2.0,
+      0.9
+     ],
+     "color": "#e8eef5",
+     "pos": [
+      1.3,
+      1.0,
+      -0.3
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.2,
+      1.8,
+      0
+     ],
+     "etiqueta": "❄️",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 99
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  },
+  {
+   "texto": "El motor trabajaría sin parar para *volver a enfriar*.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "MOTOR A TOPE"
+   ],
+   "colorTitular": "#ff7eb6",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "de_pie",
+     "cara": "serio"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.0,
+      2.0,
+      0.9
+     ],
+     "color": "#e8eef5",
+     "pos": [
+      1.3,
+      1.0,
+      -0.3
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      1.3,
+      2.6,
+      0
+     ],
+     "etiqueta": "⚙️",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 99
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  },
+  {
+   "texto": "Pero la cocina se calienta y *la nevera no consigue enfriar*.",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "NO ENFRÍA"
+   ],
+   "colorTitular": "#ff6b4a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "de_pie",
+     "cara": "triste"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.0,
+      2.0,
+      0.9
+     ],
+     "color": "#e8eef5",
+     "pos": [
+      1.3,
+      1.0,
+      -0.3
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.2,
+      1.8,
+      0
+     ],
+     "etiqueta": "🌡️",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 99
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  },
+  {
+   "texto": "Y por la mañana: *comida que se echa a perder* y mucha luz de más.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "¡A TIRAR COMIDA!"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sorpresa",
+     "cara": "triste"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.0,
+      2.0,
+      0.9
+     ],
+     "color": "#e8eef5",
+     "pos": [
+      1.3,
+      1.0,
+      -0.3
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      1.3,
+      2.6,
+      0
+     ],
+     "etiqueta": "🥛",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 99
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  },
+  {
+   "texto": "Lo mejor: *cierra la puerta*. ¿Qué otra cosa de casa quieres que probemos?",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "¿QUÉ OBJETO",
+    "PROBAMOS?"
+   ],
+   "colorTitular": "#4cd48a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "celebrar",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.0,
+      2.0,
+      0.9
+     ],
+     "color": "#e8eef5",
+     "pos": [
+      1.3,
+      1.0,
+      -0.3
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      1.3,
+      2.6,
+      0
+     ],
+     "etiqueta": "💬",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 99
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  }
+ ]
+}

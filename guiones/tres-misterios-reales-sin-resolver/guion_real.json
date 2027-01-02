@@ -1,0 +1,138 @@
+{
+ "formato": "horizontal",
+ "cine": true,
+ "creditos": "Imágenes ilustrativas: Mixkit (licencia gratuita). No son de los casos reales.",
+ "titulo": "Misterios",
+ "escenas": [
+  {
+   "texto": "Tres casos reales. Sin explicación *definitiva*. Si vas a dormir, ponte cómodo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4357/4357-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "*Primero*. Febrero de 1959. Montañas Urales, Rusia. Nueve excursionistas, liderados por Igor Dyatlov.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Montan su tienda en la ladera de una montaña, en pleno invierno.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51689/51689-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Semanas después, los equipos de rescate encuentran la tienda *rajada desde dentro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Los cuerpos estaban *lejos*, con poca ropa, en la nieve. Algunos con heridas graves.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4132/4132-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se han propuesto avalanchas, vientos y otras teorías. Aún se *debate*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "*Segundo*. Diciembre de 1872, océano Atlántico. Un barco, el *Mary Celeste*, navega sin rumbo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1200/1200-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La tripulación de otro barco, el Dei Gratia, sube a bordo y no encuentra a *nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17976/17976-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La carga está intacta. Las provisiones, de sobra. Falta el *bote salvavidas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11321/11321-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Diez personas, entre ellas una niña de dos años, *desaparecieron*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9294/9294-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "*Tercero*. Diciembre de 1900. Islas Flannan, Escocia. Tres fareros desaparecen de su faro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22326/22326-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuando llega el relevo, la puerta está cerrada y *nadie responde*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7903/7903-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Faltaban sus abrigos. El reloj, parado. *Nunca* volvieron.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25973/25973-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Tres historias reales. Preguntas *sin respuesta*. ¿Cuál te inquieta más? Te leo abajo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31613/31613-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

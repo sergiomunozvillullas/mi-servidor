@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "escenas": [
+  {
+   "texto": "Nunca te refugies *bajo un árbol* en una tormenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un árbol alto *atrae el rayo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47949/47949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "Y la corriente se *propaga por el suelo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6806/6806-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo seguro: un *edificio* o un *coche cerrado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4331/4331-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Guárdalo por si un día lo necesitas. Compártelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47698/47698-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

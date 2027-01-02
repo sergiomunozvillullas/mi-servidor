@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "En el espacio",
+ "escenas": [
+  {
+   "texto": "En el espacio, los astronautas *crecen*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19636/19636-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Sin gravedad, la columna vertebral deja de estar comprimida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45020/45020-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Los discos entre las vértebras se *expanden* y la columna se estira.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14151/14151-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "La NASA ha medido aumentos de hasta unos tres por ciento de la estatura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10418/10418-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En una persona de uno ochenta, serían *unos cinco centímetros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14540/14540-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   },
+   "destello": true
+  },
+  {
+   "texto": "Al volver a la Tierra, la gravedad vuelve a comprimirlo todo y se recupera la altura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19218/19218-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Y ojo: las dolencias de espalda son *muy comunes* en órbita.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18791/18791-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  }
+ ]
+}

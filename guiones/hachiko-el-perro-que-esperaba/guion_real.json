@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Hachikō",
+ "escenas": [
+  {
+   "texto": "Tokio, 1925. Un profesor muere de repente en su trabajo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39470/39470-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Su perro, *Hachikō*, lo esperaba cada tarde en la estación.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4390/4390-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Esa tarde el profesor *no volvió*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12671/12671-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y Hachikō siguió yendo a la estación… *durante nueve años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Murió en 1935. Hoy tiene una *estatua* en Shibuya.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40663/40663-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Tu mascota te esperaría así? *Cuéntame*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ],
+ "tono": "calido"
+}

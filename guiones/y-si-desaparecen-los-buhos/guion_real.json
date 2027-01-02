@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Búhos",
+ "escenas": [
+  {
+   "texto": "¿Y si desaparecen los *búhos*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11176/11176-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cazan de noche *ratones y ratas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11393/11393-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un solo búho se come *muchísimos* al año.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11228/11228-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Sin búhos, los *roedores* se multiplican.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11172/11172-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y los *cultivos* sufren.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16155/16155-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Los echarías de menos? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7323/7323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

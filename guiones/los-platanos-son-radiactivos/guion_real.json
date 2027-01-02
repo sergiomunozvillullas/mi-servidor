@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Plátano",
+ "escenas": [
+  {
+   "texto": "Tu plátano del desayuno es *radiactivo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1519/1519-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tiene potasio, y una parte es *potasio cuarenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24466/24466-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Es un isótopo *natural*, como el de casi todo lo que comes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3695/3695-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La dosis es *ridícula*: puedes comértelo tranquilo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/36232/36232-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Curioso, ¿verdad? *Cuéntame qué más quieres saber.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10419/10419-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

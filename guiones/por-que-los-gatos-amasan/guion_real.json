@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "titulo": "Gatos que amasan",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu gato te *amasa* con las patas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es un recuerdo de *cuando era bebé*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Los gatitos pisan la tripa de su madre para que *salga la leche*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31978/31978-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "De adulto lo conserva cuando se siente *a gusto*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7054/7054-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Además sus patas tienen *glándulas* que dejan su olor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si te amasa, te dice: *aquí estoy bien*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

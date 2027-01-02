@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Oxford es más antigua ",
+ "escenas": [
+  {
+   "texto": "Esto parece mentira, pero *es verdad*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2017/2017-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "En Oxford ya se enseñaba en *1096*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2017/2017-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Tenochtitlan, la capital azteca, se fundó en *1325*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3456/3456-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Oxford ya llevaba *más de 200 años* dando clase.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41160/41160-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Cuál es tu dato de historia favorito? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40736/40736-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

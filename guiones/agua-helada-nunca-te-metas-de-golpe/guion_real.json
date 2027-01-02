@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "NUNCA AGUA HELADA",
+ "escenas": [
+  {
+   "texto": "Si caes de golpe en *agua helada*, no es el frío lo que te mata primero.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5002/5002-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es el *jadeo*. En los primeros segundos tu cuerpo respira sin control.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1164/1164-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si tienes la cabeza bajo el agua… *tragas agua*. Y el corazón se dispara.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1280/1280-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La regla de supervivencia se llama *uno, diez, uno*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28844/28844-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "*Un minuto* para calmar la respiración. *Diez* para moverte. *Una hora* hasta la hipotermia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28897/28897-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo primero: *flotar* de espaldas y respirar. No nades. No entres en pánico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3173/3173-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Guarda este vídeo, un día puede *salvarte*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5030/5030-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

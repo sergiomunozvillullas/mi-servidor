@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Medusas ilustrativas.",
+ "cine": true,
+ "titulo": "Medusa",
+ "escenas": [
+  {
+   "texto": "¿Te *acercarías* a esto?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45404/45404-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es casi *transparente*: apenas se ve en el agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25354/25354-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hablo de la medusa cubo, en aguas del *norte de Australia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25353/25353-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Tiene *24 ojos* y sus tentáculos miden hasta tres metros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25356/25356-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su picadura es de las más *peligrosas* del mar y puede ser mortal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26688/26688-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso hay *redes* y carteles en las playas donde vive.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25352/25352-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te bañarías igual? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46105/46105-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

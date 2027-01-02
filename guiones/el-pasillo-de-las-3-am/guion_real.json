@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "3 a.m.",
+ "escenas": [
+  {
+   "texto": "Son las *tres de la madrugada*. Te despiertas sin saber por qué.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51393/51393-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Al fondo del pasillo, *una luz parpadea*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34349/34349-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Caminas despacio. Oyes *pasos que no son los tuyos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33396/33396-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Te giras… y en el espejo *ya no estás solo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41806/41806-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuéntame si *te atreverías a seguir*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51403/51403-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

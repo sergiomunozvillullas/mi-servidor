@@ -1,0 +1,92 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Refugio · 1",
+ "escenas": [
+  {
+   "texto": "Llevas dos horas caminando y el sol ya *no se ve*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Te dijeron que había una cabaña al final del sendero. Solo que *no hay sendero*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47818/47818-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Entre los árboles, algo se mueve. Contienes la respiración.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No es un animal. Los animales *no se quedan quietos así*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Aceleras. Las ramas te arañan la cara. A lo lejos, por fin, una luz.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La cabaña está ahí. La puerta, entreabierta. Dentro, *un fuego encendido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19239/19239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero tú no lo encendiste. Y no hay nadie.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51713/51713-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Fuera, algo golpea la pared. Una vez. Dos. *Tres*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30605/30605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Continuará en el episodio dos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

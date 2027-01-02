@@ -1,0 +1,83 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "3:00 AM",
+ "escenas": [
+  {
+   "texto": "Son las *tres de la madrugada* y tu móvil vibra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Número oculto. Normalmente no contestas. Esta vez lo haces.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Al otro lado, alguien respira despacio. Y entonces *susurra tu nombre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26798/26798-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuelgas. Te dices que es una broma. Que alguien se aburre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19239/19239-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El móvil vuelve a sonar. Misma hora. Mismo número oculto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51713/51713-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Esta vez no hay respiración. Solo una frase: «*Mira detrás de ti*».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30605/30605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Y justo ahí, notas que la puerta de tu cuarto *está abierta*. Y tú la dejaste cerrada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es una historia de ficción. Pero esta noche… *cierra bien la puerta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47818/47818-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

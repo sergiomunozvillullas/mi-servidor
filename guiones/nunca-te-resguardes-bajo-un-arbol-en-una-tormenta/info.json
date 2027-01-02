@@ -1,0 +1,20 @@
+{
+ "carpeta": "consejos",
+ "tema": "nunca te resguardes bajo un arbol en una tormenta",
+ "titulo": "NUNCA te refugies bajo un árbol en una tormenta 🌳",
+ "descripcion": "Un árbol aislado atrae el rayo y la corriente puede pasar al suelo y a ti. Si no hay edificio, lo más seguro es un coche cerrado; en abierto, agáchate lejos de árboles. Imágenes reales de Mixkit.",
+ "fuentes": [
+  "NOAA National Weather Service – Lightning safety https://www.weather.gov/safety/lightning",
+  "Servicio Nacional de Meteorología – Seguridad ante rayos https://www.weather.gov/safety/lightning-safety"
+ ],
+ "hashtags": [
+  "#tormenta",
+  "#supervivencia",
+  "#consejos",
+  "#seguridad"
+ ],
+ "miniatura": "NUNCA BAJO UN *ÁRBOL*",
+ "prueba": "MÍO: «NUNCA hagas…» peligro con mascota o tormenta, cine, 20 s",
+ "ambiente_forzado": "terror",
+ "estilo": "cine"
+}

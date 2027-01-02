@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Los tardígrados sobrev",
+ "escenas": [
+  {
+   "texto": "Existe un animal que *sobrevive al espacio*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3968/3968-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Se llama *tardígrado* y mide menos de un milímetro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47783/47783-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "En 2007 lo mandaron fuera, *sin aire* ni protección.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45204/45204-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Algunos *volvieron vivos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4773/4773-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué más será capaz de aguantar? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44888/44888-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

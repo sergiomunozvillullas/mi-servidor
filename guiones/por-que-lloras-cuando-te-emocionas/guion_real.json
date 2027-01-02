@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Las lágrimas",
+ "escenas": [
+  {
+   "texto": "¿Por qué *lloras* cuando te emocionas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "No es agua con sal. Es *química*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46741/46741-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las lágrimas de emoción llevan más *proteínas y hormonas* que las de la cebolla.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22979/22979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Así lo midió el bioquímico William Frey en los años ochenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20962/20962-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Quizá sea una forma de *pedir ayuda* sin decir nada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33472/33472-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Cuándo fue la última vez que lloraste de emoción?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48017/48017-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

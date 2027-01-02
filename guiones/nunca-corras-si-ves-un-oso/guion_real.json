@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "NUNCA CORRAS ANTE UN OSO",
+ "escenas": [
+  {
+   "texto": "Si ves un oso en el bosque, *no corras*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9783/9783-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un oso pardo puede llegar a *50 kilómetros por hora*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9587/9587-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Usain Bolt, el hombre más rápido, llegó a *44*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/86/86-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Además, huir *activa su instinto* de perseguir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48989/48989-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo que recomiendan los guardas: *mantén la calma*, habla con voz tranquila.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50847/50847-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y retrocede *despacio*, sin darle la espalda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41574/41574-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te lo habrías imaginado? Cuéntame en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51600/51600-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

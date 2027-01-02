@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "oscuro",
+ "titulo": "Sótano",
+ "escenas": [
+  {
+   "texto": "Llevas cinco años en esta casa. Y esta noche *hay una puerta nueva* en el sótano.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2499/2499-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Nadie la ha *instalado*. La pintura está seca desde hace años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2636/2636-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Abres. Una escalera baja, *más abajo que la casa*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2488/2488-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Abajo, alguien *respira*. Y repite tu nombre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7977/7977-720.mp4",
+    "desde": 1,
+    "velocidad": 0.5
+   }
+  },
+  {
+   "texto": "Subes corriendo. Cierras. Al día siguiente la puerta ya no está… pero *tú sí oyes la voz*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46217/46217-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

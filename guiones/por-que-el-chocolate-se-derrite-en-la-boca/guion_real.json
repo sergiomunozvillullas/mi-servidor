@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "¿Por qué el chocolate se *derrite* en tu boca y no en tu mano?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41126/41126-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "El secreto es la *manteca de cacao*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40797/40797-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Se funde entre 34 y 36 grados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41117/41117-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Tu boca está a unos 37.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41110/41110-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Por eso se deshace justo al llegar a tu lengua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41120/41120-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Por eso un buen chocolate sabe tan *suave*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41112/41112-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

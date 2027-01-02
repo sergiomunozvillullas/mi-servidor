@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Viento",
+ "escenas": [
+  {
+   "texto": "¿Por qué con viento *hace más frío*… con la misma temperatura?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tu cuerpo calienta una *capa de aire* pegada a la piel.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El viento *se la lleva* y la reemplaza por aire frío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4396/4396-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Así pierdes *calor más rápido*. Es la *sensación térmica*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Pero un termómetro *marca lo mismo*: el aire no está más frío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

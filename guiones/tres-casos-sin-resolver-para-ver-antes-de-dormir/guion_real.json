@@ -1,0 +1,233 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes de los sucesos.",
+ "cine": true,
+ "titulo": "Sin resolver",
+ "escenas": [
+  {
+   "texto": "Hay historias que no tienen final. Casos reales, cerrados sin respuesta. Hoy, tres, para ver antes de dormir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48919/48919-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Primer caso. Cuatro de diciembre de mil ochocientos setenta y dos, en pleno Atlántico.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8123/8123-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La tripulación del Dei Gratia ve un barco que avanza sin rumbo: el Mary Celeste.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Suben a bordo. No hay nadie. Ni una sola persona.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Habían salido de Nueva York semanas antes, rumbo a Génova, con mil setecientos barriles de alcohol industrial.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3456/3456-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "A bordo viajaban diez personas: el capitán Briggs, su esposa, su hija de dos años y siete marineros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17426/17426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El barco estaba en buen estado. La carga, casi intacta. Pero el bote salvavidas había desaparecido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Una tormenta? ¿Miedo a una explosión por los vapores del alcohol? Nunca se supo. Nadie volvió a verlos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Segundo caso. Diciembre de mil novecientos, islas Flannan, al noroeste de Escocia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En una roca batida por el mar se alza un faro. Lo atendían tres hombres: Marshall, Ducat y MacArthur.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8123/8123-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El veintiséis de diciembre llega el barco de relevo. Nadie sale a recibirlo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un marinero sube solo hasta el faro. Las camas están vacías. Los tres fareros han desaparecido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4451/4451-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "La investigación oficial concluyó que una ola gigante pudo arrastrarlos al mar mientras aseguraban el material.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero en aquella roca, nunca encontraron ni un solo cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tercer caso. Isla de Roanoke, en la costa de lo que hoy es Estados Unidos. Mil quinientos ochenta y siete.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Unos ciento quince colonos ingleses fundan allí un asentamiento. Entre ellos nace Virginia Dare, la primera niña inglesa nacida en América.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su gobernador, John White, vuelve a Inglaterra para pedir provisiones. Piensa estar de vuelta en pocos meses.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero la guerra con España retrasa su regreso… tres años enteros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9704/9704-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cuando llega, en mil quinientos noventa, el poblado está vacío. Las casas, desmontadas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2362/2362-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En un poste, una sola palabra tallada: CROATOAN.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3461/3461-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Era el nombre de una isla vecina y de un pueblo indígena. No había ninguna cruz, la señal de peligro que habían acordado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Una tormenta impidió a White buscarlos. Los colonos nunca aparecieron.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47948/47948-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tres lugares. Tres desapariciones. Ninguna respuesta definitiva.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17426/17426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Cuál te parece más inquietante? Cuéntamelo en los comentarios, y suscríbete para más misterios. Buenas noches.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2707/2707-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Cerebro",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Pesa un *dos por ciento* de tu cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5665/5665-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero gasta *el veinte por ciento* de tu energía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5839/5839-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Incluso mientras *descansas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5642/5642-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Pensar *cansa*, aunque no te muevas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9339/9339-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Cuándo piensas más, de día o de noche? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33550/33550-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

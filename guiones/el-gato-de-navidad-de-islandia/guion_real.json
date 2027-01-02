@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Gato de Navidad",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "En Islandia, en Navidad, hay un *gato* del que nadie quiere ser presa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9949/9949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se llama *Jólakötturinn*: el gato de Navidad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Según la leyenda, devoraba a quien *no estrenaba ropa* antes de Nochebuena.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27776/27776-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Así los campesinos se daban prisa en *terminar la lana*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8353/8353-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es folclore, no un hecho. ¿Tú qué *estrenas* esta Navidad?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7293/7293-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

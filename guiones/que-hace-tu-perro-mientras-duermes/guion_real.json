@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "TU PERRO DUERME ASÍ",
+ "escenas": [
+  {
+   "texto": "Son las tres de la madrugada y tu perro *no duerme* como crees.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46898/46898-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un perro adulto duerme entre *doce y catorce* horas al día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4130/4130-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y como tú, pasa por una fase *REM*: la de los sueños.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4130/4130-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Por eso mueve las *patas* como si corriera…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "…gime, o ladra *muy bajito*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Está soñando contigo, con *paseos* y con comida.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1479/1479-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si lo ves así, no lo despiertes. ¿Qué sueña *el tuyo*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4130/4130-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

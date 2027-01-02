@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Quien Es La Befana",
+ "escenas": [
+  {
+   "texto": "¿Quién es la *Befana*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30605/30605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En Italia, los regalos de Navidad los trae… ¡una bruja!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2607/2607-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una anciana que vuela en una escoba.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45584/45584-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la noche del 5 al 6 de enero visita las casas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15521/15521-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "A los niños buenos les deja *dulces*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46407/46407-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "A los traviesos, un trozo de *carbón*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13979/13979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Quién te trae a ti los regalos? ¡Cuéntalo!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12550/12550-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

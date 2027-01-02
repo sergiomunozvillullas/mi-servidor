@@ -1,0 +1,20 @@
+{
+ "carpeta": "aventura",
+ "tema": "nunca bebas agua del mar si estas perdido",
+ "titulo": "NUNCA bebas esto si te pierdes en el mar 🌊",
+ "miniatura": "*NUNCA* BEBAS ESTO",
+ "hashtags": [
+  "#supervivencia",
+  "#curiosidades",
+  "#mar",
+  "#consejos"
+ ],
+ "estilo": "cine",
+ "prueba": "OTROS: Short de supervivencia extrema, gancho en 2 segundos",
+ "descripcion": "El agua de mar tiene unos 35 g de sal por litro: el cuerpo necesita más agua para eliminarla de la que aporta, así que beberla empeora la deshidratación. Imágenes reales de Mixkit (licencia gratuita). Consejo general, no sustituye a un curso de supervivencia.",
+ "fuentes": [
+  "NOAA – Why can't we drink seawater? https://oceanservice.noaa.gov/facts/drinksw.html",
+  "NOAA – Salinity ≈ 35 g/kg https://oceanservice.noaa.gov/education/tutorial_currents/02upper1.html"
+ ],
+ "ambiente_forzado": "misterio"
+}

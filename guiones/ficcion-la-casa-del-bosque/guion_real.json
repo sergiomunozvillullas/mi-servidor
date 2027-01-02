@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Bosque",
+ "escenas": [
+  {
+   "texto": "Acampas solo. Es *medianoche*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/50861/50861-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Entre los árboles ves *una luz* que se mueve.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Se acerca. *Sin hacer ruido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15453/15453-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   },
+   "destello": true
+  },
+  {
+   "texto": "Apagas tu linterna... y la luz *también se apaga*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2221/2221-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Entonces oyes *tu nombre*. ¿Te quedarías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34795/34795-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "fundido": true
+  }
+ ]
+}

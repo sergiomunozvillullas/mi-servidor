@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "",
+ "escenas": [
+  {
+   "texto": "¿Por qué el pan se pone duro?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43903/43903-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Creemos que es porque *se seca*. Pero no es solo eso.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43039/43039-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El almidón del pan *vuelve a cristalizar* con los días.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42467/42467-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Por eso un pan en la nevera se endurece *aún más rápido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42464/42464-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El truco: calentarlo. Los cristales se *deshacen* un rato. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19165/19165-720.mp4",
+    "desde": 1,
+    "velocidad": 0.9,
+    "fundido": true
+   }
+  }
+ ]
+}

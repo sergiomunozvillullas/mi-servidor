@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Fareros",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Diciembre de *mil novecientos*. Un faro de Escocia queda vacío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4078/4078-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Eran *tres fareros*. Ninguno volvió a verse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48527/48527-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El relevo llegó… y *no había nadie*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47558/47558-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Nunca se resolvió. Se habló de *olas gigantes*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25469/25469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Qué *crees* que pasó?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

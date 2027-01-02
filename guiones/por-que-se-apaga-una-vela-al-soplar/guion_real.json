@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Vela",
+ "escenas": [
+  {
+   "texto": "¿Por qué soplar *apaga una vela*… y aviva una hoguera?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48919/48919-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La llama no quema la cera: quema su *vapor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17426/17426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al soplar, el aire *aleja ese vapor* y *enfría* la llama.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3458/3458-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Sin vapor y sin calor, *se apaga*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41740/41740-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En una hoguera, hay muchas brasas: el soplido *les da oxígeno*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25027/25027-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

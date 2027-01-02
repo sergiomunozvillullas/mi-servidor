@@ -1,0 +1,22 @@
+{
+  "carpeta": "ciencia",
+  "serie": "Tecnología por dentro",
+  "episodio": 11,
+  "tema": "Tecnologia por dentro 11",
+  "titulo": "¿Cómo enfría una nevera? | Tecnología por dentro #11",
+  "descripcion": "Cómo funciona una nevera: el refrigerante que hierve a temperaturas bajo cero, el evaporador, el compresor, el condensador de la parte de atrás y el tubo capilar. Por qué la parte trasera está caliente, a qué temperatura ponerla (4 °C y -18 °C en el congelador) y qué pasó con los CFC y la capa de ozono. Animación 3D explicativa.",
+  "fuentes": [
+    "U.S. FDA – Refrigerator Thermometers: Cold Facts about Food Safety (4 °C y -18 °C) https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+    "Penn State EGEE 102 – Refrigerators (ciclo de compresión de vapor) https://courses.ems.psu.edu/egee102/book/export/html/2402",
+    "iFixit – How a Refrigerator Works https://www.ifixit.com/Wiki/How_a_Refrigerator_Works",
+    "UNEP Ozone Secretariat – The Montreal Protocol https://ozone.unep.org/treaties/montreal-protocol",
+    "PubChem – Isobutane (punto de ebullición -11,7 °C) https://pubchem.ncbi.nlm.nih.gov/compound/Isobutane"
+  ],
+  "miniatura": "¿POR QUÉ *CALIENTA* DETRÁS?",
+  "hashtags": [
+    "#nevera",
+    "#tecnologia",
+    "#ciencia",
+    "#comofunciona"
+  ]
+}

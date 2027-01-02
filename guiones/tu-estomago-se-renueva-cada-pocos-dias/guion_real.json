@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "TU ESTÓMAGO SE RENUEVA",
+ "escenas": [
+  {
+   "texto": "Tu estómago podría *digerirse a sí mismo*… pero no lo hace.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17469/17469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Produce un ácido muy fuerte. Tan fuerte que disuelve el *zinc*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4719/4719-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo protege una capa de *moco* que lo cubre por dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47783/47783-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y las células del revestimiento *se renuevan* en pocos días.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3968/3968-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cuando ese escudo falla, pueden aparecer *úlceras*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2856/2856-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tu cuerpo se arregla solo, cada día, sin que lo notes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35426/35426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué otro dato de tu cuerpo te dejó sin palabras? ¡Dime en *comentarios*!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1012/1012-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

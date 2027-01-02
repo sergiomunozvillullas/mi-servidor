@@ -1,0 +1,20 @@
+{
+ "carpeta": "animales",
+ "tema": "que ve tu gato de noche",
+ "titulo": "¿Qué ve tu gato de noche? 🐱",
+ "descripcion": "Los gatos necesitan mucha menos luz que las personas para ver: una capa reflectante en el ojo llamada tapetum lucidum devuelve la luz a la retina. Imágenes reales de Mixkit.",
+ "fuentes": [
+  "VCA Animal Hospitals – Vision in cats https://vcahospitals.com/know-your-pet/vision-in-cats",
+  "Cornell Feline Health Center https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+ ],
+ "hashtags": [
+  "#gatos",
+  "#mascotas",
+  "#curiosidades",
+  "#animales"
+ ],
+ "miniatura": "¿QUÉ VE TU *GATO*?",
+ "prueba": "NUEVO: «¿Qué ve tu perro/gato…?» visión animal, realista, 20 s",
+ "ambiente_forzado": "lofi",
+ "estilo": "cine"
+}

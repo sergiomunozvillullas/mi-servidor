@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "LLAMADA A LAS 3:07",
+ "escenas": [
+  {
+   "texto": "Todas las noches, a las *3:07*, suena el teléfono.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14669/14669-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lucas vive solo. El número *no aparece* en la pantalla.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35426/35426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La primera vez, no contesta. La segunda, escucha… *respiración*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La tercera noche, una voz susurra: «*No mires por la ventana*».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3978/3978-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lucas se queda quieto. Y entonces ve, en el cristal, *un reflejo detrás de él*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42733/42733-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "A la mañana siguiente, el teléfono estaba *desenchufado*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41638/41638-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Esto es ficción… pero ¿tú habrías *contestado*? Te leo en comentarios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40654/40654-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

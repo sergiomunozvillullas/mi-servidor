@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Escorpión",
+ "escenas": [
+  {
+   "texto": "¿Te *acercarías* a un escorpión?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1467/1467-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Parece sacado de otro *planeta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1467/1467-1080.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Bajo luz ultravioleta, *brilla*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1467/1467-1080.mp4",
+    "desde": 6,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se ve verde azulado, por su *cutícula*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1467/1467-1080.mp4",
+    "desde": 5,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y su picadura puede ser *peligrosa*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1467/1467-1080.mp4",
+    "desde": 8,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Lo mirarías de cerca? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1467/1467-1080.mp4",
+    "desde": 10,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

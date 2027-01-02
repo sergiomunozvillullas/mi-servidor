@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Sol",
+ "escenas": [
+  {
+   "texto": "Lo que ves del Sol *ya pasó*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45204/45204-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su luz recorre *150 millones de kilómetros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y tarda *ocho minutos y veinte segundos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34314/34314-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si el Sol se apagara ahora, lo *seguirías viendo* ocho minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45037/45037-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Miras el pasado cada vez que sale el sol. *Nunca lo mires directo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45032/45032-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

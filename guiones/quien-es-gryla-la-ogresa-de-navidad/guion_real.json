@@ -1,0 +1,54 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Grýla",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "¿Quién es *Grýla*, la ogresa que baja en Navidad?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En Islandia dicen que vive en las *montañas*, en una cueva.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19470/19470-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y que baja cada Navidad a por los niños que se portan *mal*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27439/27439-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Es la madre de los *trece Yule Lads*, los duendes navideños.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8451/8451-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es folclore, claro. ¿Te portaste *bien* este año?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30416/30416-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

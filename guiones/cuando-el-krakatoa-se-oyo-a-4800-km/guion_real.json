@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Krakatoa",
+ "escenas": [
+  {
+   "texto": "1883. Un volcán *explota*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49567/49567-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Es el *Krakatoa*, en Indonesia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49568/49568-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Su estruendo se oyó a unos *4.800 kilómetros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49571/49571-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Su onda de presión dio *varias vueltas* al planeta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49572/49572-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los tsunamis causaron decenas de *miles de muertes*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4427/4427-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un recuerdo del poder de la *naturaleza*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4429/4429-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

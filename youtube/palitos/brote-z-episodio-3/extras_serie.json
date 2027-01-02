@@ -1,0 +1,19 @@
+{
+  "insignia": "BROTE Z · EPISODIO 3",
+  "escenas": {
+    "herida":    {"dia": "DÍA 2", "hora": "7:52 p. m."},
+    "helicoptero": {"dia": "DÍA 3", "hora": "10:20 p. m."},
+    "problema":  {"tarjeta": {"tipo": "problema", "n": 3, "titulo": "PEDIR AYUDA", "icono": "🆘"}},
+    "edificio":  {"tarjeta": {"tipo": "edificio", "pisos": 10, "titulo": "SUBES A LA AZOTEA", "marcas": [
+                   {"piso": 10, "texto": "TÚ Y MARCOS", "color": "verde", "en": "azotea"},
+                   {"piso": 3, "texto": "ZOMBIS", "color": "rojo", "en": "tercero"},
+                   {"piso": 1, "texto": "ZOMBIS", "color": "rojo", "en": "tercero"}]}},
+    "tres":      {"tarjeta": {"tipo": "dato", "icono": "🔦", "grande": "3 VECES", "pequeno": "la señal de socorro", "en": "tres"}},
+    "lista":     {"tarjeta": {"tipo": "lista", "titulo": "SEÑAL DE SOCORRO", "color": "rojo", "items": [
+                   {"texto": "3 destellos de linterna", "en": "destellos"},
+                   {"texto": "3 pitidos de silbato", "en": "pitidos"},
+                   {"texto": "3 hogueras en triángulo", "en": "hogueras"}]}},
+    "regla":     {"tarjeta": {"tipo": "regla", "n": 3, "texto": "Un silbato se oye más lejos que tu voz, y no te cansa."}},
+    "final":     {"tarjeta": {"tipo": "final", "titulo": "EPISODIO 4", "pregunta": "¿QUIÉN TE ESTÁ RESPONDIENDO?"}}
+  }
+}

@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "El 20 %",
+ "escenas": [
+  {
+   "texto": "Tu cerebro es pequeño, pero muy glotón.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5665/5665-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pesa solo el 2 por ciento de tu cuerpo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5642/5642-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y gasta cerca del 20 por ciento de tu energía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5630/5630-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Incluso cuando duermes, no se apaga.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9339/9339-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Por eso pensar mucho da hambre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6127/6127-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Te pasa a ti? Cuéntalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5839/5839-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

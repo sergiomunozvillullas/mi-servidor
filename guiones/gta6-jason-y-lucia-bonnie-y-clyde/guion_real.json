@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "cine": true,
+ "titulo": "Jason y Lucía",
+ "escenas": [
+  {
+   "texto": "Dos protagonistas, un *plan* y mucho que perder.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Jason y Lucía forman *pareja* en GTA 6.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44553/44553-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Desde el primer tráiler, muchos los comparan con *Bonnie y Clyde*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44550/44550-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Dos atracadores, un golpe fácil… y la ley *pisándoles los talones*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47491/47491-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Todo pasa en *Vice City*, de noche y a toda velocidad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27142/27142-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Crees que saldrán *bien parados*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44545/44545-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ],
+ "tono": "neon"
+}

@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Ojos",
+ "escenas": [
+  {
+   "texto": "Ahora mismo ves el mundo *al revés*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20962/20962-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "La imagen se forma *boca abajo* en el fondo de tu ojo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32325/32325-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tu cerebro la *da la vuelta* sin que lo notes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22979/22979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En 1890 un psicólogo se puso *gafas que invertían* la imagen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al principio todo era un lío… pero tras *unos días* su cerebro se adaptó.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32291/32291-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tu cerebro no solo ve: *interpreta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32325/32325-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6,
+    "fundido": true
+   }
+  }
+ ]
+}

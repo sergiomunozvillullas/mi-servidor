@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Ves una casa abandonada. *No entres*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Los suelos están podridos. Un paso en falso y caes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2499/2499-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Techos que se vienen abajo. Clavos oxidados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5300/5300-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Moho y asbesto en el aire que respiras.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2489/2489-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Y casi siempre es *propiedad privada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2632/2632-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Hazte una foto *desde fuera*. Y sigue tu camino.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2488/2488-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  }
+ ]
+}

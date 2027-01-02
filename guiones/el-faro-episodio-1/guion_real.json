@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "frio",
+ "titulo": "El faro 1",
+ "escenas": [
+  {
+   "texto": "Ficción. Llegas al faro para cubrir el turno de noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15169/15169-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El anterior guardián se ha ido sin decir adiós.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Subes. La lámpara ya está encendida. Tú no la encendiste.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En el libro de guardia, la última línea dice: «No apagues la luz».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/52299/52299-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Abajo suena la puerta. Alguien sube.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41512/41512-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Mañana, el episodio dos. ¿Qué harías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30910/30910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

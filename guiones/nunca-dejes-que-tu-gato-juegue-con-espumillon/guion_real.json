@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Nunca: espumillón",
+ "escenas": [
+  {
+   "texto": "*NUNCA* dejes que tu gato juegue con el espumillón.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "A los gatos les encanta: brilla, se mueve y *cuelga* del árbol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2710/2710-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "El problema es que, si se lo traga, el hilo puede *enredarse en el intestino*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los veterinarios lo llaman *cuerpo extraño lineal*, y suele acabar en quirófano.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9949/9949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Señales de alarma: vómitos, no quiere comer y está *muy decaído*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Si ves un trozo colgando de su boca, *no tires*: ve al veterinario.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Mejor decora con adornos *sin hilos* y a altura alta. Compártelo con quien tenga gato.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2720/2720-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

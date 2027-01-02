@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Un día",
+ "escenas": [
+  {
+   "texto": "Son las siete. *Tu humano* se levanta y tú ya llevas una hora esperando.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1550/1550-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Para ti el mundo huele: tu olfato es *miles de veces* más fino que el nuestro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48988/48988-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En el paseo, cada árbol es *un periódico* lleno de noticias.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1476/1476-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Corres, saltas y buscas la pelota. *Lo demás* no importa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45868/45868-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y cuando se va, cuentas las horas… hasta oír *la puerta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué es lo mejor de tu día con tu perro? *Cuéntamelo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ],
+ "tono": "calido"
+}

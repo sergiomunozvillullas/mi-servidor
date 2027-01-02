@@ -1,0 +1,84 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "ECO · EP. 1",
+ "escenas": [
+  {
+   "texto": "Llegas a la cabaña de tu abuelo, de noche, sin cobertura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Fuera, la niebla se come los árboles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Gritas «¿hola?» hacia el bosque, solo por probar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30416/30416-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y, desde la niebla, alguien te contesta: «¿hola?»",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Con tu misma voz. *Con tu misma voz.*",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cierras la puerta con llave. Y entonces suena el pomo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2362/2362-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Del otro lado, tu voz susurra: «Ábreme, soy yo».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35078/35078-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Mañana, episodio dos. ¿Abrirías? Cuéntamelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

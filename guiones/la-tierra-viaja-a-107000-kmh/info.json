@@ -1,0 +1,19 @@
+{
+ "carpeta": "espacio",
+ "titulo": "Estás viajando a 107.000 km/h ahora mismo 🌍",
+ "descripcion": "La Tierra orbita alrededor del Sol a unos 30 km/s, unos 107.000 km/h, y además gira sobre sí misma: en el ecuador, a unos 1.670 km/h. No lo notamos porque todo se mueve a la vez, con velocidad casi constante. Vídeo creado con IA a partir de imágenes reales de Mixkit (licencia gratuita).",
+ "fuentes": [
+  "NASA – Earth fact sheet https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "NASA Science – Earth facts https://science.nasa.gov/earth/facts/"
+ ],
+ "hashtags": [
+  "#espacio",
+  "#tierra",
+  "#curiosidades",
+  "#nasa"
+ ],
+ "miniatura": "*107.000* KM/H",
+ "ambiente_forzado": "espacio",
+ "tema": "la tierra viaja a 107000 kmh",
+ "prueba": ""
+}

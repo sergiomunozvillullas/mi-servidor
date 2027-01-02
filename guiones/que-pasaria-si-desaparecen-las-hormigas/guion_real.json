@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Hormigas",
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si *desaparecen* las hormigas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44911/44911-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hay unos veinte mil billones repartidas por el planeta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26286/26286-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Airean el suelo y lo *abonan* sin parar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45304/45304-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Llevan semillas de plantas a *nuevos sitios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20693/20693-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Sin ellas, muchos suelos y plantas *sufrirían*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44911/44911-720.mp4",
+    "desde": 4,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué crees que pasaría? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26286/26286-720.mp4",
+    "desde": 4,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

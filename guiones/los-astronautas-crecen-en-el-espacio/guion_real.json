@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Espacio",
+ "escenas": [
+  {
+   "texto": "Los astronautas *crecen* en el espacio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45204/45204-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sin gravedad, su *columna se estira*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44889/44889-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Pueden ganar *varios centímetros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44888/44888-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Al volver a la Tierra, *recuperan* su altura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12740/12740-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Te apuntarías *a crecer* un poco?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45229/45229-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

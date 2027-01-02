@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "titulo": "Vice City",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). No son imágenes del juego.",
+ "escenas": [
+  {
+   "texto": "Vice City tiene *nombre falso* y ciudad real: Miami.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se inspiró en el *Miami de los ochenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12028/12028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y en obras como *Scarface* y Miami Vice.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Neones, palmeras… *todo de noche*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44541/44541-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Qué *ciudad real* te gustaría ver en un GTA? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "neon"
+}

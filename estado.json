@@ -1,0 +1,24 @@
+{
+ "productor": {
+  "trabajando": false,
+  "desde": "2027-01-02T02:17:15+00:00",
+  "texto": "20 vídeos en cola",
+  "paso": null,
+  "t": "2027-01-02T02:28:40+00:00",
+  "hasta": "2027-01-02T02:28:40+00:00"
+ },
+ "analista": {
+  "trabajando": false,
+  "desde": "2027-01-02T01:59:22+00:00",
+  "texto": "Informe listo",
+  "paso": null,
+  "t": "2027-01-02T02:00:00+00:00",
+  "hasta": "2027-01-02T02:00:00+00:00"
+ },
+ "guionista": {
+  "trabajando": true,
+  "paso": "pase",
+  "texto": "",
+  "t": "2026-12-21T02:18:03+00:00"
+ }
+}

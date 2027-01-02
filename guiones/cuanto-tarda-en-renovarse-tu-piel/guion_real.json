@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Vídeo creado con IA.",
+ "cine": true,
+ "titulo": "",
+ "escenas": [
+  {
+   "texto": "¿Cuánto tarda en renovarse tu piel? Cuenta atrás.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3679/3679-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.9
+   }
+  },
+  {
+   "texto": "Tu capa externa se *renueva* sin que te des cuenta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10460/10460-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Más o menos *cada cuatro semanas*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33333/33333-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Con la edad, el proceso se hace más *lento*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/36394/36394-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "O sea: la piel que tienes hoy no es la de hace un mes. ¿Lo imaginabas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51178/51178-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

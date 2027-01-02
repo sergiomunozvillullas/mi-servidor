@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Los",
+ "escenas": [
+  {
+   "texto": "Un elefante no puede saltar. Nunca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pesa varias toneladas y sus patas son columnas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Aun así, camina casi sin hacer ruido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   },
+   "destello": true
+  },
+  {
+   "texto": "Sus huesos y almohadilla amortiguan cada paso.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se mueven casi sin hacer ruido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10998/10998-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Lo sabías? Cuéntamelo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11062/11062-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

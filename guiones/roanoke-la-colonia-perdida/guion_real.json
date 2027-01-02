@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes ilustrativas: Mixkit (licencia gratuita).",
+ "titulo": "Roanoke",
+ "escenas": [
+  {
+   "texto": "1590. Un hombre vuelve a una *isla* y no encuentra a nadie.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1577/1577-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llamaba *John White*. Había dejado allí a su familia, tres años antes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1572/1572-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Casas desmontadas. Ni un cuerpo. Solo una palabra *tallada* en un poste…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "«*CROATOAN*». Ninguna señal de lucha.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48000/48000-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Más de cuatrocientos años después, sigue *sin resolverse*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22728/22728-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

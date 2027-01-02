@@ -1,0 +1,345 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 1/3",
+ "escenas": [
+  {
+   "texto": "Llevas una semana con una idea para tu empresa. Se la cuentas a Dani, tu compañero.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "oficina",
+   "titular": [
+    "TU GRAN",
+    "IDEA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "pensar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      -0.8,
+      2.45,
+      0
+     ],
+     "etiqueta": "💡",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "En la reunión, Dani se levanta… y presenta tu idea como suya. Y al jefe le encanta.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "oficina",
+   "titular": [
+    "¡TE HA ROBADO",
+    "LA IDEA!"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      20,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "senalar_arriba",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -20,
+      0
+     ],
+     "camisa": "#6fa8ff",
+     "pantalon": "#2b2b33",
+     "pelo": "#8a8a8a",
+     "gafas": true,
+     "pose": "celebrar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sorpresa"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.2,
+      -1.2
+     ],
+     "etiqueta": "😱",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "¿Qué haces? A: lo dices delante de todos. B: hablas con él a solas.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "oficina",
+   "titular": [
+    "¿QUÉ HARÍAS",
+    "TÚ?"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "enfadado"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.4,
+      0.3
+     ],
+     "etiqueta": "😤",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Lo dices delante de todos",
+     "t": "@delante",
+     "visto": false
+    },
+    {
+     "letra": "B",
+     "texto": "Hablas con él a solas",
+     "t": "@B",
+     "visto": false
+    }
+   ],
+   "cuenta": 3,
+   "id": "e2"
+  },
+  {
+   "texto": "Comenta A o B. En la parte dos verás qué pasa con la A… y en la tres, con la B.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "COMENTA",
+    "A O B 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "enfadado"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "confiado"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Lo dices delante de todos",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Hablas con él a solas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "id": "e3"
+  }
+ ]
+}

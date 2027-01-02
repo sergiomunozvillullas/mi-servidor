@@ -1,0 +1,295 @@
+{
+ "title": "Nunca eches agua al aceite ardiendo",
+ "style": "poster",
+ "scenes": [
+  {
+   "id": "gancho",
+   "duration": 5,
+   "caption": "NUNCA eches agua a una sartén con aceite ardiendo. Mira por qué.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "push",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 720,
+     "y": 320,
+     "size": 210,
+     "appear": 0.1
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 900,
+     "y": 200,
+     "size": 110,
+     "appear": 0.8
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 720,
+     "y": 320,
+     "size": 260,
+     "appear": 2.2
+    }
+   ]
+  },
+  {
+   "id": "hunde",
+   "duration": 7,
+   "caption": "El agua pesa más que el aceite, así que se hunde hasta el fondo, donde todo está a más de doscientos grados.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 720,
+     "y": 420,
+     "w": 360,
+     "h": 90,
+     "appear": 0.1,
+     "label": "aceite"
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 720,
+     "y": 200,
+     "size": 100,
+     "appear": 0.6,
+     "keys": [
+      {
+       "at": 1.2,
+       "y": 450,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 560,
+     "text": "+200 °C",
+     "size": "l",
+     "appear": 2.6
+    }
+   ]
+  },
+  {
+   "id": "vapor",
+   "duration": 8,
+   "caption": "Allí hierve al instante y se convierte en vapor, que ocupa unas mil seiscientas veces más. Esa explosión lanza gotas de aceite en llamas por toda la cocina.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 220,
+     "text": "x1.600",
+     "size": "xl",
+     "appear": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 600,
+     "y": 380,
+     "size": 150,
+     "appear": 3.2
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 720,
+     "y": 330,
+     "size": 200,
+     "appear": 3.4
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 860,
+     "y": 390,
+     "size": 150,
+     "appear": 3.6
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "x": 720,
+     "y": 540,
+     "size": 110,
+     "appear": 4.5
+    }
+   ]
+  },
+  {
+   "id": "paso1",
+   "duration": 6,
+   "caption": "Qué hacer. Uno: apaga el fuego de la placa, sin mover la sartén.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 620,
+     "y": 330,
+     "text": "1",
+     "size": "xl",
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 820,
+     "y": 330,
+     "size": 150,
+     "appear": 1.4
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 520,
+     "text": "APAGA",
+     "size": "l",
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "paso2",
+   "duration": 7,
+   "caption": "Dos: tápala con una tapa de metal o un paño húmedo bien escurrido, para que se quede sin oxígeno.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "hold_up",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 620,
+     "y": 330,
+     "text": "2",
+     "size": "xl",
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "x": 820,
+     "y": 330,
+     "size": 150,
+     "appear": 1.2
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 520,
+     "text": "TAPA",
+     "size": "l",
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "paso3",
+   "duration": 7,
+   "caption": "Tres: no la destapes hasta que se enfríe, y si el fuego sigue creciendo, sal de la cocina y llama al uno uno dos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 620,
+     "y": 330,
+     "text": "3",
+     "size": "xl",
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 820,
+     "y": 330,
+     "size": 150,
+     "appear": 1.0
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 520,
+     "text": "112",
+     "size": "xl",
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "duration": 5,
+   "caption": "¿Lo sabías? Compártelo con quien cocina en tu casa.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "wave",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "house",
+     "x": 720,
+     "y": 330,
+     "size": 180,
+     "appear": 0.2
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 720,
+     "y": 520,
+     "size": 100,
+     "appear": 1.2
+    }
+   ]
+  }
+ ]
+}

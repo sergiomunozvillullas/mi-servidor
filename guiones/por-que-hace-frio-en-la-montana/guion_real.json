@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Una montaña está más cerca del Sol… y hace *más frío*. ¿Por qué?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44610/44610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Porque la distancia al Sol casi no cambia: son 150 millones de km.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10056/10056-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Lo que cambia es el aire: arriba es *menos denso*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31383/31383-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Retiene menos calor y se enfría al expandirse.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9699/9699-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Bajas unos 6,5 grados por cada mil metros de altura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10088/10088-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Por eso hay nieve arriba aunque abajo haga calor.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31431/31431-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

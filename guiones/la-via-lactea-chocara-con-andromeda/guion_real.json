@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "CHOQUE DE GALAXIAS",
+ "escenas": [
+  {
+   "texto": "Nuestra galaxia *va a chocar*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19636/19636-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Con *Andrómeda*, que se acerca a unos cien kilómetros por segundo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4148/4148-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pasará dentro de unos *cuatro mil quinientos* millones de años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Pero tranquilo: entre estrellas hay *tanto vacío*…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46101/46101-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "…que casi ninguna chocará *con otra*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10417/10417-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Las dos se mezclarán en *una sola* galaxia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19636/19636-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Cómo la llamarías *tú*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4148/4148-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

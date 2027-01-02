@@ -1,0 +1,263 @@
+{
+ "title": "Los flamencos no nacen rosas",
+ "style": "whiteboard",
+ "style_overrides": {
+  "accent": "#ec4f93"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "duration": 5,
+   "caption": "Los flamencos no nacen rosas. Las crías salen del huevo grises o casi blancas.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "shrug",
+     "expression": "surprised",
+     "keys": [
+      {
+       "at": 2.5,
+       "pose": "point",
+       "expression": "happy",
+       "say": "¡Gris!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 700,
+     "r": 70,
+     "appear": 0.3,
+     "disappear": 2.0,
+     "label": "huevo"
+    },
+    {
+     "type": "path",
+     "x": 700,
+     "y": 430,
+     "size": 290,
+     "color": "muted",
+     "appear": 2.0,
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    }
+   ]
+  },
+  {
+   "id": "come",
+   "duration": 6,
+   "caption": "El rosa viene de lo que comen: algas y pequeños crustáceos, como la artemia.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "explain",
+     "expression": "happy",
+     "keys": [
+      {
+       "at": 3.0,
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "leaf",
+     "x": 560,
+     "y": 300,
+     "size": 90,
+     "color": "accent2",
+     "appear": 0.6,
+     "label": "algas"
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 560,
+     "y": 470,
+     "size": 80,
+     "color": "accent",
+     "appear": 1.6,
+     "label": "artemia"
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 390,
+     "x2": 790,
+     "y2": 390,
+     "appear": 2.6
+    },
+    {
+     "type": "path",
+     "x": 880,
+     "y": 400,
+     "size": 290,
+     "color": "muted",
+     "appear": 0.2,
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    }
+   ]
+  },
+  {
+   "id": "carotenoides",
+   "duration": 6,
+   "caption": "Esa comida está llena de carotenoides, los mismos pigmentos que hacen naranja a la zanahoria.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "point_up",
+     "expression": "happy",
+     "keys": [
+      {
+       "at": 3.2,
+       "pose": "explain"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 260,
+     "text": "CAROTENOIDES",
+     "size": "l",
+     "color": "accent",
+     "appear": 0.6
+    },
+    {
+     "type": "path",
+     "x": 720,
+     "y": 440,
+     "size": 150,
+     "color": "accent",
+     "fill": true,
+     "appear": 2.6,
+     "d": "M50 95 L32 30 C40 24 60 24 68 30 Z M44 24 L38 8 M50 24 L50 6 M56 24 L62 8"
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "duration": 6,
+   "caption": "Los pigmentos pasan a sus plumas y, poco a poco, a lo largo de varios años, se vuelven rosas.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "confident",
+     "expression": "happy",
+     "keys": [
+      {
+       "at": 3.6,
+       "pose": "cheer"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "path",
+     "x": 680,
+     "y": 400,
+     "size": 319,
+     "color": "muted",
+     "appear": 0.2,
+     "disappear": 2.6,
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    },
+    {
+     "type": "path",
+     "x": 680,
+     "y": 400,
+     "size": 319,
+     "color": "accent",
+     "fill": true,
+     "appear": 2.6,
+     "enter": "fade",
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 940,
+     "y": 230,
+     "size": 80,
+     "color": "muted",
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "pierde",
+   "duration": 7,
+   "caption": "Y si dejan de comerlos, el rosa se apaga. Por eso en los zoos les añaden pigmento a la comida.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "think",
+     "expression": "thinking",
+     "keys": [
+      {
+       "at": 3.4,
+       "pose": "point",
+       "expression": "happy",
+       "say": "¡Comida rosa!"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "path",
+     "x": 680,
+     "y": 400,
+     "size": 319,
+     "color": "accent",
+     "fill": true,
+     "appear": 0.2,
+     "disappear": 2.4,
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    },
+    {
+     "type": "path",
+     "x": 680,
+     "y": 400,
+     "size": 319,
+     "color": "muted",
+     "appear": 2.4,
+     "disappear": 4.2,
+     "enter": "fade",
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    },
+    {
+     "type": "path",
+     "x": 680,
+     "y": 400,
+     "size": 319,
+     "color": "accent",
+     "fill": true,
+     "appear": 4.2,
+     "enter": "fade",
+     "d": "M38 50 C38 40 52 36 64 42 C72 46 70 56 58 57 L46 57 C38 57 34 54 38 50 M64 42 C68 30 66 18 58 12 C52 8 46 12 48 18 M48 18 L40 22 L44 16 M50 57 L50 96 M56 57 L62 76 L54 96"
+    },
+    {
+     "type": "box",
+     "x": 930,
+     "w": 130,
+     "h": 60,
+     "label": "pienso",
+     "fill": "accent",
+     "appear": 3.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "La Tierra",
+ "escenas": [
+  {
+   "texto": "¿Cuánto pesa la *Tierra*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unos *seis cuatrillones* de toneladas. Un seis con veinticuatro ceros… en kilos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Parece muchísimo. Pero el *Sol* pesa unas 333.000 veces más.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10418/10418-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Todo lo que ves… cabe en un *rincón* del universo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14185/14185-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "carpeta": "animales", "tema": "elefantes huérfanos rescatados",
+ "titulo": "El elefante que perdió a su madre 🐘",
+ "descripcion": "En Kenia, el Sheldrick Wildlife Trust rescata crías de elefante huérfanas. Los cuidadores duermen junto a ellas y se turnan para que no se apeguen a una sola persona; años después, muchas se reintegran a manadas salvajes. Imágenes reales de Mixkit (licencia gratuita): no son de este proyecto. Vídeo hecho con IA.",
+ "fuentes": ["Sheldrick Wildlife Trust – Elephant Orphanage Project https://www.sheldrickwildlifetrust.org/projects/elephant-orphans-project",
+             "National Geographic – Orphaned elephants rescued in Kenya https://www.nationalgeographic.com"],
+ "hashtags": ["#elefantes", "#animales", "#rescate", "#naturaleza"],
+ "miniatura": "*HUÉRFANO* A LOS 2 MESES",
+ "prueba": "NUEVO: animal con historia emocional (rescate), gancho en 1 s, 25 s"
+}

@@ -1,0 +1,18 @@
+{
+ "carpeta": "animales",
+ "tema": "los gatos no pueden saborear lo dulce",
+ "titulo": "Tu gato no puede saborear lo dulce 🐱",
+ "descripcion": "Los gatos tienen inactivo el gen que detecta el sabor dulce, así que no lo perciben. Es una de las razones por las que son carnívoros estrictos. Imágenes reales de Mixkit.",
+ "fuentes": [
+  "Monell Chemical Senses Center – Cats lack the sweet taste receptor (Li et al., 2005) https://www.monell.org/",
+  "PLoS Genetics 2005 – Pseudogenization of Tas1r2 in cats https://journals.plos.org/plosgenetics/"
+ ],
+ "hashtags": [
+  "#gatos",
+  "#curiosidades",
+  "#animales",
+  "#ciencia"
+ ],
+ "miniatura": "GATOS: SIN *DULCE*",
+ "estilo": "cine"
+}

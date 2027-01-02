@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Loro",
+ "escenas": [
+  {
+   "texto": "¿Y si tu loro *repite lo que dices*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14363/14363-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No es un truco. Es una *señal de cariño*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44983/44983-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "En la naturaleza viven en *bandadas* y se reconocen por sus llamadas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11007/11007-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En casa, *tú eres su bandada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4649/4649-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si te imita, quiere *formar parte* de ti.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14363/14363-720.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

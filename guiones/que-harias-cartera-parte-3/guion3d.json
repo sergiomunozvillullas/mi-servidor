@@ -1,0 +1,335 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 3/3",
+ "escenas": [
+  {
+   "texto": "Elegiste la B: buscas al dueño.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ELEGISTE",
+    "LA B"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "saludar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Te la quedas: nadie te ha visto",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "La devuelves",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "B",
+   "elegidaT": 0.2,
+   "id": "e0"
+  },
+  {
+   "texto": "Llevas la cartera a la policía local. Al rato, te llama Manuel: un señor mayor, emocionado.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": [
+    "MANUEL",
+    "TE LLAMA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "telefono",
+     "movil": true,
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#55406b",
+     "pelo": "#d9d9d9",
+     "gafas": true,
+     "pose": "sorpresa"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "¡Era el regalo de mi nieta! Muchísimas gracias, de verdad.",
+   "voz": "es-MX-JorgeNeural",
+   "mundo": "calle",
+   "titular": [
+    "«¡ERA EL REGALO",
+    "DE MI NIETA!»"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "de_pie",
+     "cara": "feliz"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#55406b",
+     "pelo": "#d9d9d9",
+     "gafas": true,
+     "pose": "brazos_arriba",
+     "habla": true
+    },
+    {
+     "tipo": "corazon",
+     "pos": [
+      0,
+      2.4,
+      0.3
+     ],
+     "esc": 0.35,
+     "aparece": 0.3,
+     "flota": 0.05
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      0.0,
+      1.05,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Dato: según el Código Civil, si nadie reclama lo que entregas en dos años, pasa a ser tuyo. Y si aparece el dueño, puedes recibir una recompensa.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "DATO:",
+    "2 AÑOS"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  },
+  {
+   "texto": "¿Y tú? ¿A o B? Comenta y sigue la serie para el próximo dilema.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿A O B?",
+    "COMENTA 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "saludar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "etiqueta": "👇",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Te la quedas: nadie te ha visto",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "La devuelves",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "id": "e4"
+  }
+ ]
+}

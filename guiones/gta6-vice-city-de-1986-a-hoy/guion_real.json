@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "neon",
+ "titulo": "Vice City",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Vice City nació en *dos mil dos*… pero en el año *mil novecientos ochenta y seis*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5391/5391-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se inspira en *Miami*: neones, playas y noches eternas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11816/11816-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Veinticuatro años después, la ciudad *vuelve* en GTA seis.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44556/44556-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Salió el *diecinueve de noviembre* de dos mil veintiséis.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44555/44555-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y desde entonces, *todo el mundo* recorre sus calles de noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41161/41161-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Cuál era *tu* Vice City? Dímelo en los comentarios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44560/44560-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

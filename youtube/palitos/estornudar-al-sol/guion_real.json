@@ -1,0 +1,109 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita). Marta es un ejemplo inventado.",
+ "escenas": [
+  {
+   "texto": "¿Sabías que mirar al sol te puede hacer *estornudar*? Y no es casualidad.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9387/9387-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Esta es Marta. Lleva toda la mañana encerrada en la oficina.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4822/4822-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Por fin sale a la calle, levanta la vista hacia el sol…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1709/1709-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "y de repente… ¡*Achís*! ¡Achís!",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24599/24599-720.mp4",
+    "desde": 1,
+    "velocidad": 1
+   }
+  },
+  {
+   "texto": "Sus amigos se ríen. Creen que se ha resfriado.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/133/133-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Pero Marta no está enferma. Le pasa *cada vez* que sale al sol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4871/4871-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Tiene nombre: reflejo fótico del estornudo. Y lo tiene entre un *18 y un 35 %* de la gente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/31793/31793-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "La teoría más aceptada: la luz fuerte activa el nervio de los ojos, y la señal se cruza con la del nervio que dispara el estornudo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17702/17702-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "En inglés lo llaman síndrome *ACHOO*… que suena justo como un estornudo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33721/33721-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Y se hereda: si a tu padre o a tu madre les pasa, es fácil que a ti también.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25076/25076-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Así que Marta ya lo sabe: no es un resfriado, es su cerebro. ¿A ti también te *pasa*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

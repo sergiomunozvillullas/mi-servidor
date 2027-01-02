@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: Mixkit (licencia gratuita)",
+ "cine": true,
+ "titulo": "¿Y si…?",
+ "escenas": [
+  {
+   "texto": "¿Y si se derritiera *todo* el hielo de la Antártida?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48403/48403-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Allí hay hielo suficiente para subir el mar unos *58 metros*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48402/48402-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Eso borraría de la costa a *Miami*, Shanghái o Bangladés.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12026/12026-720.mp4",
+    "desde": 1,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y las olas ya no pararían en las *playas* de hoy.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48525/48525-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero tranquilo: fundirlo todo tardaría *siglos o milenios*, no años.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8035/8035-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Qué ciudad se salvaría? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8020/8020-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

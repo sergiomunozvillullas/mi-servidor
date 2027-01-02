@@ -1,0 +1,66 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "DYATLOV",
+ "escenas": [
+  {
+   "texto": "Febrero de mil novecientos cincuenta y nueve. Nueve excursionistas en los Urales.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35040/35040-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Aparecen sus cuerpos lejos de la tienda, algunos sin zapatos, en plena nieve.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La tienda estaba rajada desde dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25106/25106-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Durante décadas hubo teorías de todo tipo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3323/3323-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En dos mil veintiuno, un estudio propuso un *alud de nieve*, aunque no todos están de acuerdo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3311/3311-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Un caso real que aún divide a los expertos. ¿Tú qué crees? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3317/3317-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

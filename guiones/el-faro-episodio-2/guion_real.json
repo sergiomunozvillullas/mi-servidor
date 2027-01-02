@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ficción original.",
+ "cine": true,
+ "titulo": "El Faro",
+ "escenas": [
+  {
+   "texto": "Pasas la noche en vela, mirando la luz del mar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8123/8123-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al amanecer, la linterna *se apaga*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2187/2187-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la arena hay huellas de botas. Van del agua… a la puerta del faro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35013/35013-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Revisas el libro de registro. Hay una entrada nueva, con *tu letra*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17426/17426-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "«Hoy ha vuelto a subir.»",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3456/3456-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Escuchas pasos en la escalera. ¿Subes o bajas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5300/5300-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

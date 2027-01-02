@@ -1,0 +1,75 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "12 UVAS ¿POR QUÉ?",
+ "escenas": [
+  {
+   "texto": "Doce uvas, doce campanadas… ¿de dónde salió esta *locura*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4155/4155-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se popularizó en España a principios del siglo veinte.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4157/4157-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Una versión dice que en mil novecientos nueve hubo *mucha* uva en Alicante.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4152/4152-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los agricultores la vendieron como un ritual de buena suerte.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4244/4244-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El origen exacto se discute, pero la costumbre se quedó para siempre.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4064/4064-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada uva, un mes del año nuevo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4151/4151-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "¿Tú llegas a las doce, o te atragantas? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48291/48291-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

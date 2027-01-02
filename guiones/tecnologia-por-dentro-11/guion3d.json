@@ -1,0 +1,1738 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Abre la nevera: dentro hace frío. Ahora toca la parte de atrás: está _caliente_. Una nevera no fabrica frío. Hace algo mucho más curioso.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 11",
+    "titulo": "¿Cómo enfría una nevera?",
+    "subtitulo": "No fabrica frío: saca el calor y lo tira por detrás"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "La regla de oro: el frío no existe como tal. Solo hay más o menos *calor*. Enfriar algo es sacarle calor y llevarlo a otra parte.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      1.8,
+      -1.4
+     ],
+     "color": "#e23b2e",
+     "radio": 2.5,
+     "aparece": "@calor",
+     "op": 0.6
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      4.5,
+      2.6,
+      6.5
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      5.5,
+      2.8,
+      4
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El truco"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Para eso usa un líquido especial, el *refrigerante*, que viaja sin parar por un circuito de tubos cerrado: dentro, fuera, y otra vez dentro.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.32,
+     "alto": 0.55,
+     "color": "#2b2f36",
+     "metal": 0.5,
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "etiqueta": "Compresor",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.55,
+       0.5,
+       -1.3
+      ],
+      [
+       -0.8,
+       0.9,
+       -1.2
+      ],
+      [
+       0.8,
+       1.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       1.9,
+       -1.2
+      ],
+      [
+       0.8,
+       2.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       2.9,
+       -1.2
+      ],
+      [
+       0.6,
+       3.3,
+       -1.2
+      ]
+     ],
+     "color": "#e23b2e",
+     "cuantas": 14,
+     "velocidad": 0.18,
+     "carril": "#e23b2e"
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.6,
+       3.3,
+       -1.2
+      ],
+      [
+       0.75,
+       3.45,
+       -0.95
+      ],
+      [
+       0.75,
+       3.3,
+       -0.7
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 4,
+     "velocidad": 0.5,
+     "carril": "#ffc81f",
+     "tam": 0.06
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.75,
+       3.3,
+       -0.7
+      ],
+      [
+       -0.75,
+       3.15,
+       -0.7
+      ],
+      [
+       0.75,
+       3.0,
+       -0.7
+      ],
+      [
+       -0.75,
+       2.85,
+       -0.7
+      ],
+      [
+       -0.85,
+       1.5,
+       -0.75
+      ],
+      [
+       -0.6,
+       0.4,
+       -1.1
+      ],
+      [
+       0.55,
+       0.3,
+       -1.3
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 12,
+     "velocidad": 0.18,
+     "carril": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      5.5,
+      2.4,
+      3.5
+     ],
+     "mira": [
+      0,
+      1.6,
+      -0.6
+     ],
+     "fov": 42,
+     "orbita": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      5.5,
+      2.4,
+      3.5
+     ],
+     "mira": [
+      0,
+      1.6,
+      -0.6
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El truco"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "En muchas neveras modernas es isobutano, un gas que hierve a unos *doce grados bajo cero*. Es decir: dentro de tu nevera, hierve.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Hervir para enfriar"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "-12 °C",
+    "pequeno": "temperatura a la que hierve el isobutano",
+    "encima": true,
+    "en": "bajo"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Ese es el corazón del invento. Para *hervir*, un líquido necesita calor, y se lo roba a lo que tiene alrededor: la leche, la fruta, el aire. Igual que el sudor te refresca al evaporarse.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.75,
+       3.3,
+       -0.7
+      ],
+      [
+       -0.75,
+       3.15,
+       -0.7
+      ],
+      [
+       0.75,
+       3.0,
+       -0.7
+      ],
+      [
+       -0.75,
+       2.85,
+       -0.7
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 10,
+     "velocidad": 0.25,
+     "carril": "#2f7fe0",
+     "etiqueta": "Evaporador",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      3.6,
+      -0.7
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -0.6,
+       1.6,
+       0.6
+      ],
+      [
+       -0.2,
+       2.4,
+       0
+      ],
+      [
+       0.2,
+       3.0,
+       -0.6
+      ]
+     ],
+     "color": "#e23b2e",
+     "cuantas": 6,
+     "velocidad": 0.4,
+     "aparece": "@roba"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.6,
+      2.6,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -0.6
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Hervir para enfriar"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "El refrigerante, ya convertido en gas y cargado de calor, baja hasta el *compresor*: el motor que oyes zumbar. Lo aprieta, y al comprimirlo se calienta todavía más.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.32,
+     "alto": 0.55,
+     "color": "#2b2f36",
+     "metal": 0.5,
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "etiqueta": "Compresor",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -0.75,
+       2.85,
+       -0.7
+      ],
+      [
+       -0.85,
+       1.5,
+       -0.75
+      ],
+      [
+       -0.6,
+       0.4,
+       -1.1
+      ],
+      [
+       0.55,
+       0.3,
+       -1.3
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 8,
+     "velocidad": 0.3,
+     "carril": "#2f7fe0"
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.42,
+     "color": "#e23b2e",
+     "op": 0.45,
+     "pos": [
+      0.55,
+      0.3,
+      -1.3
+     ],
+     "late": [
+      0.15,
+      4
+     ],
+     "aparece": "@aprieta"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      3.2,
+      1.4,
+      -3.5
+     ],
+     "mira": [
+      0.4,
+      0.5,
+      -1.2
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "El compresor"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Ese gas caliente sube por la rejilla de tubos negros de la parte de atrás, el *condensador*. Ahí suelta el calor al aire de tu cocina y vuelve a ser líquido.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.32,
+     "alto": 0.55,
+     "color": "#2b2f36",
+     "metal": 0.5,
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "etiqueta": "Compresor",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.55,
+       0.5,
+       -1.3
+      ],
+      [
+       -0.8,
+       0.9,
+       -1.2
+      ],
+      [
+       0.8,
+       1.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       1.9,
+       -1.2
+      ],
+      [
+       0.8,
+       2.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       2.9,
+       -1.2
+      ],
+      [
+       0.6,
+       3.3,
+       -1.2
+      ]
+     ],
+     "color": "#e23b2e",
+     "cuantas": 14,
+     "velocidad": 0.18,
+     "carril": "#e23b2e"
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      1.9,
+      -1.5
+     ],
+     "color": "#e23b2e",
+     "radio": 2,
+     "op": 0.6,
+     "aparece": "@suelta"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      -1.1,
+      3.2,
+      -1.3
+     ],
+     "etiqueta": "Condensador",
+     "etiquetaClase": "rojo",
+     "etiquetaT": "@condensador"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.5,
+      2.2,
+      -6.5
+     ],
+     "mira": [
+      0,
+      1.8,
+      -1.2
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "La parte de atrás"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Por eso la parte trasera está *caliente*, y por eso hay que dejarle unos centímetros de hueco a la pared: si el calor no puede escapar, la nevera trabaja más y gasta más.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.32,
+     "alto": 0.55,
+     "color": "#2b2f36",
+     "metal": 0.5,
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "etiqueta": "Compresor",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.55,
+       0.5,
+       -1.3
+      ],
+      [
+       -0.8,
+       0.9,
+       -1.2
+      ],
+      [
+       0.8,
+       1.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       1.9,
+       -1.2
+      ],
+      [
+       0.8,
+       2.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       2.9,
+       -1.2
+      ],
+      [
+       0.6,
+       3.3,
+       -1.2
+      ]
+     ],
+     "color": "#e23b2e",
+     "cuantas": 14,
+     "velocidad": 0.18,
+     "carril": "#e23b2e"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      4.2,
+      0.15
+     ],
+     "color": "#c8ccd2",
+     "pos": [
+      0,
+      0,
+      -1.9
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "hueco",
+     "color": "#15171c",
+     "ancho": 1.5,
+     "alto": 0.6,
+     "pos": [
+      1.3,
+      2.6,
+      -1.55
+     ],
+     "aparece": "@hueco"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      6,
+      4.6,
+      3.5
+     ],
+     "mira": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "La parte de atrás"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "Queda un paso: el líquido pasa por un tubo finísimo, el *tubo capilar*. Al salir de golpe a un espacio más ancho, su presión cae, se enfría muchísimo y entra otra vez en la nevera, listo para hervir.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.6,
+       3.3,
+       -1.2
+      ],
+      [
+       0.75,
+       3.45,
+       -0.95
+      ],
+      [
+       0.75,
+       3.3,
+       -0.7
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 4,
+     "velocidad": 0.5,
+     "carril": "#ffc81f",
+     "tam": 0.06,
+     "etiqueta": "Tubo capilar",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0.75,
+      3.75,
+      -0.9
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.75,
+       3.3,
+       -0.7
+      ],
+      [
+       -0.75,
+       3.15,
+       -0.7
+      ],
+      [
+       0.75,
+       3.0,
+       -0.7
+      ],
+      [
+       -0.75,
+       2.85,
+       -0.7
+      ],
+      [
+       -0.85,
+       1.5,
+       -0.75
+      ],
+      [
+       -0.6,
+       0.4,
+       -1.1
+      ],
+      [
+       0.55,
+       0.3,
+       -1.3
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 12,
+     "velocidad": 0.18,
+     "carril": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      3.2,
+      4.4,
+      3.2
+     ],
+     "mira": [
+      0.3,
+      3.0,
+      -0.8
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "El tubo capilar"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "El ciclo completo: el refrigerante hierve dentro y roba calor, el compresor lo aprieta, el condensador lo tira fuera y el capilar lo enfría para volver a empezar.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.32,
+     "alto": 0.55,
+     "color": "#2b2f36",
+     "metal": 0.5,
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "etiqueta": "Compresor",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.55,
+       0.5,
+       -1.3
+      ],
+      [
+       -0.8,
+       0.9,
+       -1.2
+      ],
+      [
+       0.8,
+       1.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       1.9,
+       -1.2
+      ],
+      [
+       0.8,
+       2.4,
+       -1.2
+      ],
+      [
+       -0.8,
+       2.9,
+       -1.2
+      ],
+      [
+       0.6,
+       3.3,
+       -1.2
+      ]
+     ],
+     "color": "#e23b2e",
+     "cuantas": 14,
+     "velocidad": 0.18,
+     "carril": "#e23b2e"
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.6,
+       3.3,
+       -1.2
+      ],
+      [
+       0.75,
+       3.45,
+       -0.95
+      ],
+      [
+       0.75,
+       3.3,
+       -0.7
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 4,
+     "velocidad": 0.5,
+     "carril": "#ffc81f",
+     "tam": 0.06
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       0.75,
+       3.3,
+       -0.7
+      ],
+      [
+       -0.75,
+       3.15,
+       -0.7
+      ],
+      [
+       0.75,
+       3.0,
+       -0.7
+      ],
+      [
+       -0.75,
+       2.85,
+       -0.7
+      ],
+      [
+       -0.85,
+       1.5,
+       -0.75
+      ],
+      [
+       -0.6,
+       0.4,
+       -1.1
+      ],
+      [
+       0.55,
+       0.3,
+       -1.3
+      ]
+     ],
+     "color": "#2f7fe0",
+     "cuantas": 12,
+     "velocidad": 0.18,
+     "carril": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      4,
+      2.6,
+      7
+     ],
+     "mira": [
+      1.6,
+      1.6,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Resumen"
+   },
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EL CICLO",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Hierve dentro y roba calor",
+      "en": "hierve"
+     },
+     {
+      "texto": "El compresor lo aprieta",
+      "en": "compresor"
+     },
+     {
+      "texto": "Atrás suelta el calor",
+      "en": "condensador"
+     },
+     {
+      "texto": "El capilar lo enfría",
+      "en": "capilar"
+     }
+    ]
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "El compresor no está siempre en marcha. Un *termostato* mide la temperatura de dentro: cuando sube, lo enciende; cuando baja lo suficiente, lo apaga. Por eso a ratos oyes el zumbido y a ratos no.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.32,
+     "alto": 0.55,
+     "color": "#2b2f36",
+     "metal": 0.5,
+     "pos": [
+      0.55,
+      0,
+      -1.3
+     ],
+     "etiqueta": "Compresor",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.42,
+     "color": "#2fb85a",
+     "op": 0.45,
+     "pos": [
+      0.55,
+      0.3,
+      -1.3
+     ],
+     "late": [
+      0.15,
+      2
+     ],
+     "aparece": "@enciende"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      4,
+      2,
+      -4.5
+     ],
+     "mira": [
+      0.3,
+      1,
+      -1
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Usarla bien"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "Y cada vez que dejas la puerta abierta entra aire *caliente* y húmedo de la cocina. Todo ese calor extra lo tiene que sacar el compresor, así que trabaja más y gasta más luz.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       3,
+       1.8,
+       2.5
+      ],
+      [
+       1.2,
+       1.8,
+       1.2
+      ],
+      [
+       0,
+       1.8,
+       0.2
+      ]
+     ],
+     "color": "#e23b2e",
+     "cuantas": 10,
+     "velocidad": 0.4,
+     "aparece": "@caliente"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      4.5,
+      2.6,
+      6.5
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Usarla bien"
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "¿Y a qué temperatura ponerla? La agencia de alimentos de Estados Unidos recomienda la nevera a *cuatro grados* o menos, y el congelador a dieciocho bajo cero.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      3.6,
+      1.8
+     ],
+     "color": "#dfe5ec",
+     "op": 0.5,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      1.2,
+      0.05
+     ],
+     "apoyado": false
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.0,
+      0.06,
+      1.6
+     ],
+     "color": "#cfd6df",
+     "op": 0.5,
+     "pos": [
+      0,
+      2.3,
+      0.05
+     ],
+     "apoyado": false
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Usarla bien"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "4 °C",
+    "pequeno": "nevera · y -18 °C el congelador",
+    "encima": true,
+    "en": "cuatro"
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "Un detalle de historia: las neveras antiguas usaban gases llamados CFC, que destruían la *capa de ozono*. En mil novecientos ochenta y siete, casi todos los países firmaron el Protocolo de Montreal para eliminarlos. Por eso hoy se usan gases como el isobutano, que no dañan el ozono.",
+   "mundo": "espacio",
+   "objetos": [
+    {
+     "tipo": "planeta",
+     "tierra": true,
+     "radio": 2.4,
+     "gira": 8
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.75,
+     "color": "#2f7fe0",
+     "op": 0.18,
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1,
+      9
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "8",
+    "t": "El ozono"
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "Así que tu nevera no fabrica frío: es una bomba que saca el calor de dentro y lo tira por detrás. ¿Qué otro aparato de casa quieres ver por dentro? Dímelo en comentarios.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Qué aparato quieres ver por dentro?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e14"
+  }
+ ]
+}

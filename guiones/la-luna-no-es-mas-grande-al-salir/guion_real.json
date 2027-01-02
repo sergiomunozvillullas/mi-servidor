@@ -1,0 +1,7 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita).","cine":true,"titulo":"La Luna",
+"escenas":[
+{"texto":"¿Por qué la Luna parece *enorme* cuando sale?","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/4433/4433-1080.mp4","desde":1,"velocidad":0.7}},
+{"texto":"Es un truco: *no* es más grande.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/4305/4305-1080.mp4","desde":1,"velocidad":0.7,"destello":true}},
+{"texto":"Se llama *ilusión lunar*. Tu cerebro la compara con árboles y casas.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/30316/30316-720.mp4","desde":1,"velocidad":0.8}},
+{"texto":"Mide con un dedo: arriba o abajo, *mide igual*. ¿Lo pruebas esta noche?","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/4124/4124-1080.mp4","desde":1,"velocidad":0.8,"fundido":true}}
+]}

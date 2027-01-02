@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "Gato",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "escenas": [
+  {
+   "texto": "Hace *una semana* que no aparece.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33152/33152-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sales a buscarlo. Lo llamas por su *nombre*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1535/1535-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los gatos reconocen *la voz* de su dueño.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/49058/49058-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y de pronto… *maúlla*. Vuelve a casa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Ponle *microchip* y un collar con tu teléfono. Puede salvarle.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "¿Tu gato *se ha perdido alguna vez*? Cuéntalo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22732/22732-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

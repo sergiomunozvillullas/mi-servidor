@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Nunca mezcles",
+ "escenas": [
+  {
+   "texto": "NUNCA mezcles estos dos productos de limpieza.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5319/5319-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lejía y *amoniaco*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5319/5319-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Al juntarse producen *cloraminas*, gases tóxicos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10345/10345-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Irritan los ojos, la garganta y los pulmones. En un baño cerrado, *peor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3894/3894-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y tampoco mezcles lejía con *vinagre* ni con otros limpiadores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34649/34649-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Si pasa, sal, ventila y llama a emergencias.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48767/48767-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

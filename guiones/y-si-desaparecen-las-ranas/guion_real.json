@@ -1,0 +1,20 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Sin ranas",
+ "escenas": [
+  {"texto": "¿Y si desaparecen las *ranas*?",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11162/11162-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Hoy, *cuatro de cada diez* especies de anfibios están en peligro.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/1487/1487-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Cada rana se come *miles de insectos*, mosquitos incluidos.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/32023/32023-720.mp4", "desde": 1, "velocidad": 0.8, "fundido": true}},
+  {"texto": "Sin ellas, los mosquitos *se disparan*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/7191/7191-720.mp4", "desde": 1}},
+  {"texto": "En Centroamérica, tras morir las ranas, *subió la malaria*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/47960/47960-720.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}},
+  {"texto": "Una rana pequeña, un *problema enorme*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/31424/31424-720.mp4", "desde": 1, "velocidad": 0.8}}
+ ]
+}

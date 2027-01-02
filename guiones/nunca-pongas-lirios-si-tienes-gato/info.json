@@ -1,0 +1,19 @@
+{
+ "carpeta": "animales",
+ "titulo": "NUNCA pongas lirios si tienes gato 🌸🐱",
+ "descripcion": "Los lirios (Lilium) y los hemerocallis son muy tóxicos para los gatos: basta con lamer el polen o beber el agua del jarrón para causar un fallo renal. Si crees que tu gato ha tocado uno, ve al veterinario de inmediato. Vídeo creado con IA a partir de imágenes reales de Mixkit (licencia gratuita).",
+ "fuentes": [
+  "ASPCA – Lilies https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/easter-lily",
+  "Cornell Feline Health Center – Lily toxicity https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+ ],
+ "hashtags": [
+  "#gatos",
+  "#mascotas",
+  "#plantas",
+  "#nuncahagasesto"
+ ],
+ "miniatura": "*NUNCA* LIRIOS",
+ "ambiente_forzado": "terror",
+ "tema": "nunca pongas lirios si tienes gato",
+ "prueba": "MÍO: «NUNCA hagas…» peligro con mascota, cine, gancho 1 s"
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "¿Por qué los perros sacan la lengua cuando hace calor?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Porque *casi no sudan* por la piel.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Al jadear, el aire pasa sobre la lengua húmeda y evapora agua.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45868/45868-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Eso enfría su sangre, como un ventilador pequeño.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1494/1494-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Por eso, en verano, dale siempre agua fresca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45843/45843-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "fundido": true
+   }
+  }
+ ]
+}

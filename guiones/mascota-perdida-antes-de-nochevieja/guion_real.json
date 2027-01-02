@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Microchip",
+ "escenas": [
+  {
+   "texto": "En Nochevieja se pierden *muchas mascotas*: los petardos las asustan.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4244/4244-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si el tuyo se escapa, *no esperes*: sal a buscarlo ya.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40746/40746-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Un estudio de refugios: perros con microchip volvieron *el 52 %*. Sin él, el 22.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En gatos, la diferencia fue *enorme*: 38 % con chip, un 2 % sin él.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32469/32469-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Revisa que *tus datos* del chip estén al día antes de esta noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Ya tiene chip tu mascota? *Dímelo* abajo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1210/1210-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ],
+ "tono": "calido"
+}

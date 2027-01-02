@@ -1,0 +1,71 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "UNA LUZ EN LA NIEVE",
+ "escenas": [
+  {
+   "texto": "Te has *perdido* en la montaña. Y empieza a nevar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51689/51689-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "No ves a más de *tres pasos*. El móvil, sin cobertura.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9624/9624-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "De pronto, entre los árboles… *una luz*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3352/3352-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es una cabaña. Hay *humo* en la chimenea.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25106/25106-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Llamas a la puerta. Nadie contesta. Pero la puerta… *se abre sola*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21812/21812-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Dentro hay una mesa con *dos platos servidos*. Aún están calientes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/10419/10419-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Entras, o sigues caminando? Elige en *comentarios*. Mañana, capítulo dos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1242/1242-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

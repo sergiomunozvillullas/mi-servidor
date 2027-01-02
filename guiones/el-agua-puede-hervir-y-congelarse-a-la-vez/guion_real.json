@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Punto triple",
+ "escenas": [
+  {
+   "texto": "El agua puede *hervir y congelarse* a la vez.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48058/48058-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llama *punto triple*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32608/32608-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Ocurre a unos *0,01 grados* y a muy poca presión.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22696/22696-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Coexisten *hielo, agua y vapor*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48058/48058-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Ciencia *de locos*. ¿Lo conocías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3795/3795-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

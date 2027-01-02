@@ -1,0 +1,928 @@
+{
+ "title": "La señal Wow!",
+ "style": "chalkboard",
+ "scenes": [
+  {
+   "id": "e1",
+   "duration": 10,
+   "caption": "Durante setenta y dos segundos, en mil novecientos setenta y siete, la Tierra recibió la señal de radio más famosa de la historia. Nunca se ha vuelto a oír.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 700,
+     "y": 260,
+     "text": "72 s",
+     "size": "xl",
+     "appear": 0.5
+    },
+    {
+     "type": "text",
+     "x": 1000,
+     "y": 260,
+     "text": "1977",
+     "size": "l",
+     "appear": 2.0
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 850,
+     "y": 470,
+     "size": 110,
+     "appear": 6.0
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "duration": 8,
+   "caption": "La llamaron la señal «Wow!». Hoy te cuento qué era, por qué emocionó tanto, y la explicación que se propuso en dos mil veinticuatro.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 760,
+     "y": 300,
+     "text": "Wow!",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 470,
+     "text": "¿qué era?",
+     "size": "m",
+     "appear": 2.5
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "duration": 10,
+   "caption": "Ohio, Estados Unidos. La Universidad Estatal de Ohio tenía un radiotelescopio enorme, con forma de campo de fútbol, al que llamaban Big Ear: la Gran Oreja.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 480,
+     "y": 520,
+     "x2": 1100,
+     "y2": 520,
+     "appear": 0.3
+    },
+    {
+     "type": "line",
+     "x": 480,
+     "y": 520,
+     "x2": 560,
+     "y2": 360,
+     "appear": 0.6
+    },
+    {
+     "type": "line",
+     "x": 1100,
+     "y": 520,
+     "x2": 1020,
+     "y2": 360,
+     "appear": 0.6
+    },
+    {
+     "type": "text",
+     "x": 790,
+     "y": 440,
+     "text": "BIG EAR",
+     "size": "l",
+     "appear": 2.2
+    },
+    {
+     "type": "icon",
+     "name": "flag",
+     "x": 1120,
+     "y": 250,
+     "size": 90,
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "duration": 8,
+   "caption": "No tenía partes que giraran. Se quedaba quieto y era la propia Tierra, al rotar, la que movía el cielo por delante de su antena.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "globe",
+     "x": 700,
+     "y": 300,
+     "size": 170,
+     "appear": 0.3,
+     "spin": 10
+    },
+    {
+     "type": "arrow",
+     "x": 820,
+     "y": 220,
+     "x2": 980,
+     "y2": 300,
+     "appear": 1.8,
+     "bend": 40,
+     "label": "rotación"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "duration": 6,
+   "caption": "Por eso cada punto del cielo pasaba por delante durante unos setenta y dos segundos. Ni uno más.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 720,
+     "y": 300,
+     "size": 160,
+     "appear": 0.3,
+     "spin": 6
+    },
+    {
+     "type": "text",
+     "x": 960,
+     "y": 300,
+     "text": "72 s",
+     "size": "xl",
+     "appear": 1.2
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "duration": 8,
+   "caption": "En aquella época buscaba algo muy concreto: señales de radio de otras civilizaciones. Lo que hoy llamamos SETI.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 640,
+     "y": 260,
+     "size": 110,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 820,
+     "y": 220,
+     "size": 80,
+     "appear": 0.8
+    },
+    {
+     "type": "icon",
+     "name": "computer",
+     "x": 1000,
+     "y": 320,
+     "size": 140,
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 480,
+     "text": "SETI",
+     "size": "l",
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "duration": 10,
+   "caption": "El quince de agosto de mil novecientos setenta y siete llegó algo. Días después, el voluntario Jerry Ehman repasaba a mano los papeles impresos por el ordenador.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 230,
+     "text": "15-08-1977",
+     "size": "l",
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "book",
+     "x": 980,
+     "y": 330,
+     "size": 130,
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "duration": 9,
+   "caption": "Las columnas estaban llenas de unos y doses: ruido. Y de repente, una fila: seis, E, Q, U, J, cinco.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 760,
+     "y": 220,
+     "text": "1 1 2 1 1",
+     "size": "m",
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 280,
+     "text": "2 1 1 1 2",
+     "size": "m",
+     "appear": 0.6
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 400,
+     "text": "6EQUJ5",
+     "size": "xl",
+     "appear": 3.5
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "duration": 8,
+   "caption": "Ehman la rodeó con un círculo y escribió al lado: «Wow!». Ese nombre se quedó para siempre.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "write",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 320,
+     "text": "6EQUJ5",
+     "size": "l",
+     "appear": 0.2
+    },
+    {
+     "type": "circle",
+     "x": 720,
+     "y": 320,
+     "r": 120,
+     "appear": 1.2
+    },
+    {
+     "type": "text",
+     "x": 970,
+     "y": 220,
+     "text": "Wow!",
+     "size": "xl",
+     "appear": 2.6
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "duration": 10,
+   "caption": "No es un mensaje en clave. Cada carácter es lo fuerte que llegaba la señal: del uno al nueve, y luego letras para valores todavía más altos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "bar",
+     "x": 560,
+     "y": 560,
+     "w": 80,
+     "h": 70,
+     "appear": 0.4,
+     "label": "6"
+    },
+    {
+     "type": "bar",
+     "x": 660,
+     "y": 560,
+     "w": 80,
+     "h": 160,
+     "appear": 0.8,
+     "label": "E"
+    },
+    {
+     "type": "bar",
+     "x": 760,
+     "y": 560,
+     "w": 80,
+     "h": 280,
+     "appear": 1.2,
+     "label": "Q"
+    },
+    {
+     "type": "bar",
+     "x": 860,
+     "y": 560,
+     "w": 80,
+     "h": 330,
+     "appear": 1.6,
+     "label": "U"
+    },
+    {
+     "type": "bar",
+     "x": 960,
+     "y": 560,
+     "w": 80,
+     "h": 200,
+     "appear": 2.0,
+     "label": "J"
+    },
+    {
+     "type": "bar",
+     "x": 1060,
+     "y": 560,
+     "w": 80,
+     "h": 60,
+     "appear": 2.4,
+     "label": "5"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "duration": 11,
+   "caption": "¿Y la forma? Subía y bajaba justo como lo haría una fuente fija del cielo pasando por delante de la antena. Lo que se esperaría de algo lejano, no de una interferencia cercana.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 520,
+     "y": 560,
+     "x2": 1100,
+     "y2": 560,
+     "appear": 0.2,
+     "bend": -260
+    },
+    {
+     "type": "text",
+     "x": 810,
+     "y": 250,
+     "text": "pasa por el haz",
+     "size": "m",
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "duration": 7,
+   "caption": "Lo que de verdad lo hizo famoso es la frecuencia: unos mil cuatrocientos veinte megahercios.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "surprised",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 760,
+     "y": 300,
+     "text": "1.420 MHz",
+     "size": "xl",
+     "appear": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "duration": 11,
+   "caption": "Es la frecuencia natural del hidrógeno, el elemento más abundante del universo. Muchos científicos pensaban que una civilización que quisiera ser oída usaría justo esa.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "circle",
+     "x": 700,
+     "y": 300,
+     "r": 30,
+     "fill": true,
+     "appear": 0.4
+    },
+    {
+     "type": "circle",
+     "x": 700,
+     "y": 300,
+     "r": 90,
+     "appear": 0.7
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 300,
+     "text": "H",
+     "size": "m",
+     "appear": 0.6
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 1000,
+     "y": 260,
+     "size": 100,
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "duration": 8,
+   "caption": "Además era estrechísima, como una sola emisora de radio, y venía de la constelación de Sagitario.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "line",
+     "x": 560,
+     "y": 300,
+     "x2": 1000,
+     "y2": 300,
+     "appear": 0.3
+    },
+    {
+     "type": "line",
+     "x": 780,
+     "y": 220,
+     "x2": 780,
+     "y2": 300,
+     "appear": 1.0
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 1060,
+     "y": 250,
+     "size": 90,
+     "appear": 3.2
+    },
+    {
+     "type": "text",
+     "x": 1060,
+     "y": 380,
+     "text": "Sagitario",
+     "size": "m",
+     "appear": 3.6
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "duration": 10,
+   "caption": "Así que la buscaron otra vez. El propio Big Ear volvió a mirar esa zona muchas veces. Otros radiotelescopios, también, durante años.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 640,
+     "y": 300,
+     "size": 140,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 840,
+     "y": 300,
+     "size": 110,
+     "appear": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 1000,
+     "y": 300,
+     "size": 90,
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "duration": 8,
+   "caption": "Nada. La señal Wow! no se ha repetido nunca. Y sin repetición, la ciencia no puede confirmar de dónde vino.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "sad",
+     "expression": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 760,
+     "y": 300,
+     "size": 180,
+     "appear": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "duration": 8,
+   "caption": "Por cierto, el Big Ear ya no existe: en mil novecientos noventa y ocho lo derribaron para ampliar un campo de golf.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "shrug",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "tree",
+     "x": 640,
+     "y": 320,
+     "size": 130,
+     "appear": 0.5
+    },
+    {
+     "type": "icon",
+     "name": "flag",
+     "x": 900,
+     "y": 320,
+     "size": 130,
+     "appear": 1.5
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 520,
+     "text": "1998",
+     "size": "l",
+     "appear": 2.4
+    }
+   ]
+  },
+  {
+   "id": "e18",
+   "duration": 7,
+   "caption": "Se propusieron muchas explicaciones: satélites, aviones, un cometa… ninguna encajaba del todo.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "think",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "server",
+     "x": 600,
+     "y": 300,
+     "size": 110,
+     "appear": 0.4
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 800,
+     "y": 300,
+     "size": 110,
+     "appear": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 1000,
+     "y": 300,
+     "size": 120,
+     "appear": 2.6
+    }
+   ]
+  },
+  {
+   "id": "e19",
+   "duration": 10,
+   "caption": "En dos mil veinticuatro, un equipo dirigido por el astrobiólogo Abel Méndez revisó datos antiguos del radiotelescopio de Arecibo, en Puerto Rico.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 640,
+     "y": 260,
+     "text": "2024",
+     "size": "xl",
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "computer",
+     "x": 960,
+     "y": 300,
+     "size": 140,
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 960,
+     "y": 470,
+     "text": "Arecibo",
+     "size": "m",
+     "appear": 3.0
+    }
+   ]
+  },
+  {
+   "id": "e20",
+   "duration": 8,
+   "caption": "Encontraron señales parecidas a la Wow!, mucho más débiles, saliendo de nubes frías de hidrógeno.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 640,
+     "y": 280,
+     "size": 140,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 860,
+     "y": 320,
+     "size": 110,
+     "appear": 0.8
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 480,
+     "text": "débiles",
+     "size": "m",
+     "appear": 2.5
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "duration": 12,
+   "caption": "Su idea: algo muy energético, como el estallido de una estrella de neutrones llamada magnetar, iluminó de golpe una nube de hidrógeno y la hizo brillar justo a esa frecuencia durante un instante.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "explain",
+     "expression": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 560,
+     "y": 300,
+     "size": 120,
+     "appear": 0.3
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 300,
+     "x2": 820,
+     "y2": 300,
+     "appear": 1.4,
+     "label": "destello"
+    },
+    {
+     "type": "icon",
+     "name": "cloud",
+     "x": 920,
+     "y": 300,
+     "size": 160,
+     "appear": 0.5
+    },
+    {
+     "type": "text",
+     "x": 920,
+     "y": 460,
+     "text": "¡Wow!",
+     "size": "l",
+     "appear": 5.0
+    }
+   ]
+  },
+  {
+   "id": "e22",
+   "duration": 10,
+   "caption": "Es una hipótesis seria, pero todavía no está confirmada: nadie ha encontrado la fuente de ese destello. Y su autor reconoce que hay que mantener cierta duda.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "shrug",
+     "expression": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 760,
+     "y": 300,
+     "size": 170,
+     "appear": 0.3
+    }
+   ]
+  },
+  {
+   "id": "e23",
+   "duration": 10,
+   "caption": "Resumen: setenta y dos segundos, la frecuencia del hidrógeno, desde Sagitario, y nunca más. Casi cincuenta años después, sigue siendo un misterio a medias.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "confident",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 560,
+     "y": 300,
+     "text": "72 s",
+     "size": "l",
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 790,
+     "y": 300,
+     "text": "1.420 MHz",
+     "size": "l",
+     "appear": 2.0
+    },
+    {
+     "type": "text",
+     "x": 1040,
+     "y": 300,
+     "text": "Sagitario",
+     "size": "m",
+     "appear": 3.5
+    }
+   ]
+  },
+  {
+   "id": "e24",
+   "duration": 8,
+   "caption": "Y tú, ¿qué crees que fue: una nube de hidrógeno o algo más? Te leo en comentarios.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 220,
+     "pose": "wave",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 760,
+     "y": 300,
+     "size": 170,
+     "appear": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "star",
+     "x": 1000,
+     "y": 240,
+     "size": 90,
+     "appear": 1.5
+    }
+   ]
+  }
+ ]
+}

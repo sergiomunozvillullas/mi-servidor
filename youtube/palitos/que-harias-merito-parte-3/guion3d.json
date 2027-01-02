@@ -1,0 +1,395 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 3/3",
+ "escenas": [
+  {
+   "texto": "Elegiste la B: esperas a que acabe la reunión.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ELEGISTE",
+    "LA B"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "brazos_cruzados"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Lo dices delante de todos",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Hablas con él a solas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "B",
+   "elegidaT": 0.2,
+   "id": "e0"
+  },
+  {
+   "texto": "Oye, Dani: la idea era mía. ¿Por qué no dijiste que era de los dos?",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "oficina",
+   "titular": [
+    "CARA",
+    "A CARA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true,
+     "cara": "serio"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "triste"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Dani se pone rojo. Te pide perdón: se puso nervioso y se le fue de las manos.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "oficina",
+   "titular": [
+    "DANI PIDE",
+    "PERDÓN"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "brazos_cruzados"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "triste",
+     "habla": true
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      2.45,
+      0
+     ],
+     "etiqueta": "😳",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Al día siguiente, Dani le cuenta al jefe que la idea es tuya. Sin gritos, y sin perder a un compañero.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "oficina",
+   "titular": [
+    "EL MÉRITO",
+    "VUELVE A TI"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      20,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "senalar",
+     "habla": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      -20,
+      0
+     ],
+     "camisa": "#6fa8ff",
+     "pantalon": "#2b2b33",
+     "pelo": "#8a8a8a",
+     "gafas": true,
+     "pose": "saludar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "celebrar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  },
+  {
+   "texto": "¿Y tú? ¿A o B? Comenta y sigue la serie para el próximo dilema.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿A O B?",
+    "COMENTA 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "saludar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ffb547",
+     "pantalon": "#4a3a8c",
+     "pelo": "#1d1d1f",
+     "gafas": true,
+     "pose": "saludar"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "etiqueta": "👇",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "Lo dices delante de todos",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Hablas con él a solas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "id": "e4"
+  }
+ ]
+}

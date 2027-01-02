@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "El búho gira la cabeza",
+ "escenas": [
+  {
+   "texto": "¿Por qué el búho gira tanto *la cabeza*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11176/11176-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Sus ojos no se mueven: son tubos *fijos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11183/11183-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Por eso gira el cuello hasta unos *270 grados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11171/11171-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Tiene 14 vértebras del cuello. Tú tienes *siete*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16155/16155-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y encima casi no hace *ruido* al volar.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11393/11393-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "¿Qué animal te parece más raro? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7323/7323-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

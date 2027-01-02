@@ -1,0 +1,9 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita)","cine":true,"titulo":"3 reglas",
+ "escenas":[
+ {"texto":"Es de noche, estás perdido en el bosque y *nadie sabe dónde estás*.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/26798/26798-720.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Solo tienes tres reglas para *llegar vivo* al amanecer.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/47296/47296-720.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Primera: *no te muevas*. Caminar a oscuras te desorienta y te lesiona.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/48000/48000-720.mp4","desde":1,"velocidad":0.7,"fundido":true}},
+ {"texto":"Quedarte quieto hace que *te encuentren* antes.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/47358/47358-720.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Segunda: *el frío* es lo que mata. Aíslate del suelo con hojas y ramas.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/47818/47818-720.mp4","desde":1,"velocidad":0.8,"fundido":true}},
+ {"texto":"Tercera: hazte oír. *Tres pitidos* seguidos son la señal de socorro.","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/31613/31613-720.mp4","desde":1,"velocidad":0.7}},
+ {"texto":"Si hay cobertura, llama al *112*. ¿Te quedarías quieto o caminarías?","clip":{"tipo":"video","url":"https://assets.mixkit.co/videos/19239/19239-720.mp4","desde":1,"velocidad":0.7,"fundido":true}}]}

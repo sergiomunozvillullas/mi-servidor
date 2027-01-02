@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Prípiat",
+ "escenas": [
+  {
+   "texto": "*Prípiat*, abril de 1986.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2632/2632-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Hay un accidente en *Chernóbil*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Unas *49.000 personas* viven allí.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2490/2490-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Al día siguiente, la ciudad se *evacua*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2636/2636-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Casi todos *no volvieron* nunca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8330/8330-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Hoy sigue *vacía*. ¿La visitarías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2632/2632-1080.mp4",
+    "desde": 4,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

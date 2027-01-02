@@ -1,0 +1,147 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "escenas": [
+  {
+   "texto": "¿Verdad o mentira? Un bebé tiene más huesos que un adulto.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿VERDAD O",
+    "MENTIRA?"
+   ],
+   "colorTitular": "#ffd84a",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    }
+   ],
+   "id": "e0"
+  },
+  {
+   "texto": "¡Verdad! Un recién nacido tiene unos trescientos huesos. Muchos se van fusionando al crecer.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¡VERDAD!",
+    "300 HUESOS"
+   ],
+   "colorTitular": "#4cd48a",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Un adulto se queda con doscientos seis. ¿Lo sabías? Cuéntamelo en los comentarios.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ADULTO:",
+    "206"
+   ],
+   "colorTitular": "#ff6fa8",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.2
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "habla": true
+    }
+   ],
+   "id": "e2"
+  }
+ ]
+}

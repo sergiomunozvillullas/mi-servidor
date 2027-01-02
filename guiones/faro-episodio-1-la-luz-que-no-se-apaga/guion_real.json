@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "tono": "oscuro",
+ "titulo": "Faro",
+ "escenas": [
+  {
+   "texto": "Llegas al faro en plena *tormenta*. El guardián ha desaparecido.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4422/4422-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "La luz del faro *sigue encendida*. Y gira más despacio de lo normal.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la mesa, un diario abierto: «*No mires al mar de noche*».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44292/44292-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Miras por la ventana. Hay luces *debajo del agua*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7271/7271-720.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Se mueven hacia el faro. Y hacia *ti*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Subes a la lámpara o *sales corriendo*? Mañana, episodio dos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48918/48918-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

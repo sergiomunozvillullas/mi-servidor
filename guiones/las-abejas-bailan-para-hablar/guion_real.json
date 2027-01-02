@@ -1,0 +1,65 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Las",
+ "escenas": [
+  {
+   "texto": "Una abeja baila para decirte dónde hay flores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se llama danza del meneo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9837/9837-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   },
+   "destello": true
+  },
+  {
+   "texto": "El ángulo del baile marca la dirección respecto al Sol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y cuanto más dura, más lejos están las flores.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9837/9837-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un científico lo descubrió y ganó un Nobel.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Bailar como lenguaje. ¿Increíble, verdad?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9837/9837-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

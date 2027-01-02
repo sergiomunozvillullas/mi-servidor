@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Por qué sube al árbol?",
+ "escenas": [
+  {
+   "texto": "¿Por qué tu gato se sube al *árbol de Navidad*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Primero, porque le gustan los *sitios altos*: desde arriba se siente seguro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2710/2710-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Segundo, las bolas brillantes y las luces que se mueven activan su *instinto de caza*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13979/13979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y tercero: es algo *nuevo* en casa, y los gatos tienen que investigarlo todo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1539/1539-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Truco: pon el árbol en un rincón estable y los adornos irrompibles *abajo*. ¿Tu gato ya lo ha tirado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2720/2720-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

@@ -1,0 +1,2987 @@
+{
+ "estilo": "explicativo",
+ "formato": "horizontal",
+ "marca": "GTA 6 · CUENTA ATRÁS",
+ "escenas": [
+  {
+   "texto": "En GTA seis no vas a recorrer solo una ciudad, sino todo un *estado*. Se llama Leonida, y hoy te lo explico zona por zona.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "GTA 6 · CUENTA ATRÁS",
+    "titulo": "Así es Leonida",
+    "subtitulo": "El mapa de GTA 6, zona por zona"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Leonida es la versión de Rockstar de *Florida*: playas, pantanos, ciudades costeras y mucho calor. Ojo: este mapa es un *esquema* hecho por nosotros, no el del juego.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.35,
+      2.2
+     ],
+     "color": "#4f8a4a",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0.05,
+     "etiqueta": "Mount Kalaga",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.35,
+      1.6
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0.11,
+     "etiqueta": "Port Gellhorn",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.35,
+      1.8
+     ],
+     "color": "#c9a24a",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0.17,
+     "etiqueta": "Ambrosia",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.35,
+      2.0
+     ],
+     "color": "#5fa36a",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0.23,
+     "etiqueta": "Grassrivers",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.35,
+      2.0
+     ],
+     "color": "#ff4f8b",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0.29,
+     "etiqueta": "Vice City",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.35,
+      0.6
+     ],
+     "color": "#1fc7c1",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0.35,
+     "etiqueta": "Leonida Keys",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Leonida"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e1"
+  },
+  {
+   "texto": "Rockstar ha enseñado *seis zonas*. Vamos con ellas, empezando por la más famosa.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.35,
+      2.2
+     ],
+     "color": "#4f8a4a",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0.05,
+     "etiqueta": "Mount Kalaga",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.35,
+      1.6
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0.11,
+     "etiqueta": "Port Gellhorn",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.35,
+      1.8
+     ],
+     "color": "#c9a24a",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0.17,
+     "etiqueta": "Ambrosia",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.35,
+      2.0
+     ],
+     "color": "#5fa36a",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0.23,
+     "etiqueta": "Grassrivers",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.35,
+      2.0
+     ],
+     "color": "#ff4f8b",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0.29,
+     "etiqueta": "Vice City",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.35,
+      0.6
+     ],
+     "color": "#1fc7c1",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0.35,
+     "etiqueta": "Leonida Keys",
+     "etiquetaClase": "",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Leonida"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e2"
+  },
+  {
+   "texto": "*Vice City*. La gran ciudad, con rascacielos, neones, playas y fiesta. Es la versión de *Miami* y vuelve a la saga por primera vez desde dos mil seis.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -8,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      6,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      20,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.4,
+      0.5
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.6,
+      -0.3
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Vice City"
+   },
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e3"
+  },
+  {
+   "texto": "Vice City ya fue el escenario de GTA Vice City, en dos mil dos, ambientado en los años ochenta. Ahora vuelve en la época actual, y mucho más grande.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.4,
+      0.5
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.6,
+      -0.3
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Vice City"
+   },
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "id": "e4"
+  },
+  {
+   "texto": "En los tráilers ya se ven su paseo marítimo lleno de gente, sus clubes, los coches deportivos y las luces de *neón* por la noche.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": true,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      -8,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      6,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    },
+    {
+     "tipo": "farola",
+     "pos": [
+      20,
+      0,
+      3.2
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "encendida": true,
+     "intensidad": 25
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.4,
+      0.5
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.6,
+      -0.3
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Vice City"
+   },
+   "cielo": "#2a2350",
+   "luz": "noche",
+   "estrellas": true,
+   "id": "e5"
+  },
+  {
+   "texto": "Al sur, *Leonida Keys*: una cadena de islas con barcos, aguas turquesa y pequeños pueblos. Recuerda a los *Cayos de Florida*.",
+   "mundo": "playa",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -3,
+      0.2,
+      -2
+     ],
+     "alto": 4.6
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      3.5,
+      0.2,
+      -4
+     ],
+     "alto": 5.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.2,
+     "color": "#ffcf6b",
+     "brillo": 1.2,
+     "pos": [
+      0,
+      4,
+      -40
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      1,
+      2.1,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Leonida Keys"
+   },
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "colorMar": "#2aa6c9",
+   "id": "e6"
+  },
+  {
+   "texto": "Islas unidas por puentes larguísimos sobre el mar, como la famosa *carretera de los cayos* de Florida. Ideal para lanchas y motos de agua.",
+   "mundo": "playa",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -3,
+      0.2,
+      -2
+     ],
+     "alto": 4.6
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      3.5,
+      0.2,
+      -4
+     ],
+     "alto": 5.2
+    },
+    {
+     "tipo": "esfera",
+     "radio": 2.2,
+     "color": "#ffcf6b",
+     "brillo": 1.2,
+     "pos": [
+      0,
+      4,
+      -40
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      1,
+      2.1,
+      8.4
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Leonida Keys"
+   },
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "colorMar": "#2aa6c9",
+   "id": "e7"
+  },
+  {
+   "texto": "Justo encima, *Grassrivers*: humedales y pantanos. La versión de los *Everglades*, y sí, con caimanes.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.2,
+      2.2
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.2,
+      1.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.2,
+      1.8
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.35,
+      2.0
+     ],
+     "color": "#5fa36a",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0,
+     "etiqueta": "Grassrivers",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.2,
+      0.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Grassrivers"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e8"
+  },
+  {
+   "texto": "En la Florida real, los Everglades son uno de los humedales más grandes de Estados Unidos, y allí viven *caimanes* de verdad. Rockstar lo ha llevado al juego.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.2,
+      2.2
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.2,
+      1.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.2,
+      1.8
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.35,
+      2.0
+     ],
+     "color": "#5fa36a",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0,
+     "etiqueta": "Grassrivers",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.2,
+      0.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "Grassrivers"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e9"
+  },
+  {
+   "texto": "En el norte, *Port Gellhorn*: una ciudad portuaria de costa, con su mejor época ya pasada. Moteles, carreteras y gente que se busca la vida.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.2,
+      2.2
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.35,
+      1.6
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0,
+     "etiqueta": "Port Gellhorn",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.2,
+      1.8
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.2,
+      0.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "Port Gellhorn"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e10"
+  },
+  {
+   "texto": "En el interior, *Ambrosia*: una zona más industrial, con refinería y ambiente de pueblo, donde se han visto bandas de moteros.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.2,
+      2.2
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.2,
+      1.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.35,
+      1.8
+     ],
+     "color": "#c9a24a",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0,
+     "etiqueta": "Ambrosia",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.2,
+      0.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Ambrosia"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e11"
+  },
+  {
+   "texto": "Y *Mount Kalaga*: montaña, bosques y naturaleza, un parque perfecto para salir de la ciudad.",
+   "mundo": "vacio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      60,
+      0.05,
+      60
+     ],
+     "color": "#2a86c9",
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.2,
+      0.35,
+      2.2
+     ],
+     "color": "#4f8a4a",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      -4.2
+     ],
+     "aparece": 0,
+     "etiqueta": "Mount Kalaga",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      0.2,
+      1.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0,
+      -4.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.8,
+      0.2,
+      1.8
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      0.2,
+      0,
+      -1.9
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.0,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.6,
+      0,
+      0.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.2,
+      0.2,
+      2.0
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      1.9,
+      0,
+      2.6
+     ],
+     "aparece": 0
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      3.4,
+      0.2,
+      0.6
+     ],
+     "color": "#c9c3b5",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0,
+      4.6
+     ],
+     "aparece": 0
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      11.5,
+      10.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.5,
+      10.5,
+      9.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "fov": 42
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Mount Kalaga"
+   },
+   "cielo": "#1b4f7a",
+   "suelo": false,
+   "id": "e12"
+  },
+  {
+   "texto": "¿Y por qué Florida? Porque en internet es famosa por sus noticias más locas, el llamado *Florida Man*. Y GTA siempre ha sido una *sátira* de Estados Unidos: el primer tráiler está lleno de vídeos virales que se burlan de eso.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -22,
+      2.4,
+      0.5
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "t": 1,
+     "pos": [
+      -17,
+      2.6,
+      -0.3
+     ],
+     "mira": [
+      14,
+      3.2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "seccion": {
+    "n": "8",
+    "t": "¿Por qué Florida?"
+   },
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "id": "e13"
+  },
+  {
+   "texto": "¿Y cuánto mide todo esto? Aquí cuidado: Rockstar *no ha dado cifras*. Lo que leas sobre que es dos o tres veces Los Santos son estimaciones de fans.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "¿CUÁNTO MIDE?",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Rockstar no ha dado cifras",
+      "en": "cifras"
+     },
+     {
+      "texto": "Lo demás son estimaciones",
+      "en": "estimaciones"
+     }
+    ]
+   },
+   "seccion": {
+    "n": "8",
+    "t": "El tamaño"
+   },
+   "id": "e14"
+  },
+  {
+   "texto": "En resumen, seis zonas: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga.",
+   "mundo": "ciudad",
+   "objetos": [
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -14,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      -7,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      7,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      -3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      14,
+      0,
+      3.6
+     ],
+     "alto": 5.1000000000000005
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      -3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      21,
+      0,
+      3.6
+     ],
+     "alto": 5.800000000000001
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      -3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "palmera",
+     "pos": [
+      28,
+      0,
+      3.6
+     ],
+     "alto": 4.4
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      34,
+      0,
+      -1.4
+     ],
+     "color": "#ff4f8b",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      -6,
+      0,
+      1.4
+     ],
+     "color": "#1fc7c1",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        40,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    },
+    {
+     "tipo": "coche",
+     "pos": [
+      16,
+      0,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "faros": false,
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        50,
+        0,
+        1.4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -20,
+      2.0,
+      -1.6
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      -16,
+      2.3,
+      -1.2
+     ],
+     "mira": [
+      14,
+      4.2,
+      1.2
+     ],
+     "fov": 50
+    }
+   ],
+   "cielo": "#f6a77f",
+   "luz": "atardecer",
+   "estrellas": false,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "LAS 6 ZONAS",
+    "color": "rojo",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Vice City",
+      "en": "Vice"
+     },
+     {
+      "texto": "Leonida Keys",
+      "en": "Keys"
+     },
+     {
+      "texto": "Grassrivers",
+      "en": "Grassrivers"
+     },
+     {
+      "texto": "Port Gellhorn",
+      "en": "Gellhorn"
+     },
+     {
+      "texto": "Ambrosia",
+      "en": "Ambrosia"
+     },
+     {
+      "texto": "Mount Kalaga",
+      "en": "Kalaga"
+     }
+    ]
+   },
+   "id": "e15"
+  },
+  {
+   "texto": "¿Qué zona vas a explorar primero? Te leo en los *comentarios*, y suscríbete para el resto de vídeos de GTA seis.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "GTA 6",
+    "pregunta": "¿QUÉ ZONA EXPLORARÁS PRIMERO?",
+    "aviso": "SUSCRÍBETE: TODO SOBRE GTA 6"
+   },
+   "id": "e16"
+  }
+ ]
+}

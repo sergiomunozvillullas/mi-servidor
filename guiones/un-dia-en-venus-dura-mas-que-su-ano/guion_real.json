@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Venus",
+ "escenas": [
+  {
+   "texto": "En Venus, ¿un día dura *más que un año*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30018/30018-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Gira sobre sí mismo *muy despacio*: 243 días terrestres.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30063/30063-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero da la vuelta al Sol en solo *225*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4148/4148-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Además gira al *revés* que casi todos los planetas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45669/45669-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y su superficie supera los *460 grados*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4124/4124-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué planeta te gusta más? *Cuéntame*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39768/39768-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

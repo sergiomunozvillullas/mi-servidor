@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Bacterias",
+ "escenas": [
+  {
+   "texto": "¿Sabías que eres *medio bacteria*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3968/3968-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Se creía que tenías diez veces más bacterias que células.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4733/4733-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En 2016 se recalculó: *casi una por cada célula*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3951/3951-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Unos treinta y ocho billones, *sobre todo en el intestino*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4773/4773-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y la mayoría *te ayuda*: digiere y protege.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4767/4767-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te lo imaginabas? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5665/5665-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

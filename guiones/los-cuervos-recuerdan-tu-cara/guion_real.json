@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "Cuervos",
+ "escenas": [
+  {
+   "texto": "¿Sabías que los cuervos *recuerdan tu cara*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6879/6879-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "En un estudio, unos investigadores se pusieron *una máscara* y los atraparon.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34633/34633-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Años después, los cuervos *gritaban* al ver esa máscara.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20237/20237-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y hasta cuervos que *no estuvieron* allí hicieron lo mismo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33439/33439-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se lo cuentan entre ellos. *Son muy listos*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8671/8671-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Trátalos bien, ¿vale? *Comenta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48781/48781-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

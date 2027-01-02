@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: NASA (dominio público)",
+ "cine": true,
+ "titulo": "Júpiter",
+ "escenas": [
+  {
+   "texto": "Júpiter tiene una tormenta *más grande que la Tierra*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~large.mp4",
+    "desde": 2
+   }
+  },
+  {
+   "texto": "La llaman la *Gran Mancha Roja*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~large.mp4",
+    "desde": 8
+   }
+  },
+  {
+   "texto": "Se observa desde hace más de *150 años*, y probablemente muchos más.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~large.mp4",
+    "desde": 14
+   }
+  },
+  {
+   "texto": "Sus vientos superan los *400 kilómetros por hora*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~large.mp4",
+    "desde": 32
+   }
+  },
+  {
+   "texto": "Pero se está *encogiendo*: hace un siglo cabían tres Tierras dentro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~large.mp4",
+    "desde": 20
+   }
+  },
+  {
+   "texto": "¿Cuánto durará todavía? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~large.mp4",
+    "desde": 26
+   }
+  }
+ ]
+}

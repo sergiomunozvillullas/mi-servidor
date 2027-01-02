@@ -1,0 +1,59 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "escenas": [
+  {
+   "id": "e0",
+   "texto": "¿Verdad o mentira? Los toros se enfurecen al ver el color rojo.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": ["¿VERDAD O", "MENTIRA?"],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {"tipo": "persona", "pos": [-0.5, 0, 0.6], "camisa": "#ffd84a", "pantalon": "#2f3e8f", "pelo": "#3a2416", "pose": "sorpresa"},
+    {"tipo": "vacio", "pos": [0.9, 1.1, 0.8], "etiqueta": "🐂", "etiquetaClase": "emoji", "etiquetaPos": [0, 0, 0], "etiquetaHasta": 6}
+   ],
+   "camara": [{"t": 0, "pos": [0, 1.9, 8], "mira": [0, 1.05, 0], "fov": 40}]
+  },
+  {
+   "id": "e1",
+   "texto": "Mentira. Los toros no distinguen bien el rojo: ven pocos colores.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": ["MENTIRA", "NO VEN EL ROJO"],
+   "colorTitular": "#ff6b6b",
+   "objetos": [
+    {"tipo": "plano", "tam": [1.4, 1.0], "color": "#d62828", "pos": [-0.4, 1.0, 0.8]},
+    {"tipo": "vacio", "pos": [0.9, 1.1, 0.8], "etiqueta": "🐂", "etiquetaClase": "emoji", "etiquetaPos": [0, 0, 0], "etiquetaHasta": 6}
+   ],
+   "camara": [{"t": 0, "pos": [0, 1.9, 8], "mira": [0, 1.05, 0], "fov": 40}]
+  },
+  {
+   "id": "e2",
+   "texto": "Lo que le molesta es el movimiento de la capa, no su color.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": ["LO QUE IMPORTA:", "EL MOVIMIENTO"],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {"tipo": "plano", "tam": [1.4, 1.0], "color": "#d62828", "pos": [-0.4, 1.0, 0.8],
+     "anim": [{"t": 0.2, "pos": [-0.9, 1.0, 0.8]}, {"t": 0.6, "pos": [0.1, 1.0, 0.8]}, {"t": 1, "pos": [-0.4, 1.0, 0.8]}]},
+    {"tipo": "vacio", "pos": [0.9, 1.1, 0.8], "etiqueta": "🐂", "etiquetaClase": "emoji", "etiquetaPos": [0, 0, 0], "etiquetaHasta": 6}
+   ],
+   "camara": [{"t": 0, "pos": [0, 1.9, 8], "mira": [0, 1.05, 0], "fov": 40}]
+  },
+  {
+   "id": "e3",
+   "texto": "Y lo mismo pasaría con una capa azul. ¿Qué otro mito creías? Cuéntamelo.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "calle",
+   "titular": ["¿QUÉ OTRO", "MITO CREÍAS?"],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {"tipo": "plano", "tam": [1.4, 1.0], "color": "#2f6bd6", "pos": [-0.4, 1.0, 0.8]},
+    {"tipo": "vacio", "pos": [0.9, 1.1, 0.8], "etiqueta": "🐂", "etiquetaClase": "emoji", "etiquetaPos": [0, 0, 0], "etiquetaHasta": 6}
+   ],
+   "camara": [{"t": 0, "pos": [0, 1.9, 8], "mira": [0, 1.05, 0], "fov": 40}]
+  }
+ ]
+}

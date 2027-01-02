@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Ficción original; imágenes de Mixkit.",
+ "cine": false,
+ "titulo": "La Casa Del Final Del Camino",
+ "escenas": [
+  {
+   "texto": "Llevas semanas viendo una luz en la *casa abandonada*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2632/2632-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Esta noche, la curiosidad te puede.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Empujas la puerta. Se abre sola.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46217/46217-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Dentro, el polvo está *sin tocar*… menos un camino de huellas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2489/2489-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Siguen hasta la ventana. Y se acaban allí.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2499/2499-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Entonces oyes pasos. Detrás de ti.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Te giras? Cuéntame qué harías.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45584/45584-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

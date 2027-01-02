@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Tyndall",
+ "escenas": [
+  {
+   "texto": "¿Por qué ves los *rayos de luz* entre los árboles?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4113/4113-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Se llama efecto *Tyndall*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/28342/28342-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En el aire hay gotas y *polvo* muy pequeños.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/515/515-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La luz choca con ellos y se *dispersa* hacia tus ojos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40657/40657-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sin polvo ni niebla, el rayo sería *invisible*. ¿Dónde lo has visto?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/40657/40657-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

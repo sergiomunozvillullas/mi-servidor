@@ -1,0 +1,72 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": false,
+ "titulo": "Quien Es El Krampus",
+ "escenas": [
+  {
+   "texto": "¿Quién es el *Krampus*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En los Alpes, San Nicolás no viaja solo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9887/9887-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Con él va una criatura con cuernos, patas de cabra y cadenas.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47296/47296-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Premia San Nicolás a los niños buenos… y el Krampus *asusta* a los traviesos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2618/2618-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Cada 5 de diciembre, en la *Krampusnacht*, la gente se disfraza y recorre las calles.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25092/25092-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Es folclore antiguo de Austria, Baviera y el norte de Italia.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48398/48398-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Tú has sido bueno este año? Dímelo en comentarios.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15521/15521-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

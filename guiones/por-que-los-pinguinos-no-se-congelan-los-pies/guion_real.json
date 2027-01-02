@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Imágenes: Mixkit (licencia gratuita).",
+ "escenas": [
+  {
+   "texto": "Un pingüino camina sobre hielo todo el día. ¿Por qué no se *congela*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11048/11048-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "Sus patas tienen un truco de ingeniería natural.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6917/6917-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85,
+    "destello": true
+   }
+  },
+  {
+   "texto": "La sangre caliente que baja calienta a la sangre fría que sube.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48904/48904-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Así pierden *muy poco calor* por los pies.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7282/7282-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Y las plumas y la grasa hacen el resto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12715/12715-720.mp4",
+    "desde": 1,
+    "velocidad": 0.85
+   }
+  },
+  {
+   "texto": "Natura ya inventó la calefacción mucho antes que nosotros.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11048/11048-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

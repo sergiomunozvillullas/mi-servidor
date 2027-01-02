@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Hielo",
+ "escenas": [
+  {
+   "texto": "¿Por qué *cruje* el hielo al echar la bebida?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47221/47221-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "El hielo está a *cero grados o menos*. La bebida, mucho más caliente.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47222/47222-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "La superficie se *calienta de golpe* y se dilata. El interior sigue frío.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45616/45616-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Esa *tensión* abre grietas diminutas. Cada grieta es un *chasquido*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47221/47221-720.mp4",
+    "desde": 3,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Se llama *choque térmico*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48334/48334-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

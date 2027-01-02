@@ -1,0 +1,83 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Verdad o mentira?",
+ "escenas": [
+  {
+   "texto": "¿Verdad o mentira? La miel nunca caduca.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/42910/42910-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Abres el bote del fondo de la despensa. Lleva años ahí.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/39535/39535-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Pues casi *verdad*: bien cerrada, la miel puede durar durante siglos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/43033/43033-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Tiene muy poca agua y mucho azúcar, así que los microbios *no pueden vivir* en ella.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/12171/12171-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Además, las abejas le añaden una enzima que produce un poco de peróxido de hidrógeno.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4678/4678-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "En tumbas del antiguo Egipto se han encontrado vasijas con miel *de hace miles de años*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24677/24677-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   },
+   "destello": true
+  },
+  {
+   "texto": "Eso sí: si le entra humedad, sí puede fermentar. Y se cristaliza, pero no se estropea.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13263/13263-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Veredicto: *verdad*, siempre que esté bien cerrada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29965/29965-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75,
+    "fundido": true
+   }
+  }
+ ]
+}

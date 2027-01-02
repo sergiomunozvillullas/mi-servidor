@@ -1,0 +1,9 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita).","cine":true,"titulo":"Arenas movedizas",
+ "escenas":[
+ {"texto":"Atrapado en *arenas movedizas*. Tienes segundos. Haz esto.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/47840/47840-720.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Primero: *no te muevas* de golpe. Forcejear te hunde más.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/4149/4149-1080.mp4", "desde": 1, "velocidad": 0.7}},
+ {"texto":"No puedes hundirte del todo: flotas porque eres *menos denso* que ellas.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/30706/30706-720.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Échate *hacia atrás* y abre los brazos, como si flotaras.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/47724/47724-720.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Mueve las piernas *despacio*, para dejar entrar agua alrededor.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/4123/4123-1080.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Y avanza a *rastras* hasta suelo firme. Guárdalo, por si acaso.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/52009/52009-1080.mp4", "desde": 1, "velocidad": 0.8}}
+ ]}

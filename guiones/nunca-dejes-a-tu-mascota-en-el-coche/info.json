@@ -1,0 +1,20 @@
+{
+ "carpeta": "consejos",
+ "tema": "nunca dejes a tu mascota en el coche",
+ "titulo": "NUNCA dejes a tu mascota en el coche 🚗",
+ "descripcion": "Con 22 grados en la calle, el interior de un coche puede acercarse a los 47 grados en una hora, y entreabrir la ventanilla casi no ayuda. Nunca dejes a tu mascota sola dentro. Imágenes reales de Mixkit.",
+ "fuentes": [
+  "AVMA – Pets in vehicles https://www.avma.org/resources-tools/pet-owners/petcare/pets-vehicles",
+  "McLaren et al., Pediatrics 2005 (calor en coches cerrados) https://pubmed.ncbi.nlm.nih.gov/15805336/"
+ ],
+ "hashtags": [
+  "#mascotas",
+  "#perros",
+  "#verano",
+  "#consejos"
+ ],
+ "miniatura": "NUNCA EN EL *COCHE*",
+ "prueba": "MÍO: «NUNCA hagas…» peligro con mascota o tormenta, cine, 20 s",
+ "ambiente_forzado": "terror",
+ "estilo": "cine"
+}

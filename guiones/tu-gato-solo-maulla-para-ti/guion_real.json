@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Maullidos",
+ "escenas": [
+  {
+   "texto": "Tu gato *no maúlla* a otros gatos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33154/33154-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Entre gatos adultos, casi no se maúllan.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9949/9949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El maullido lo inventó para *hablar contigo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1778/1778-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Y *tú* lo has entrenado: cada maullido logra algo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33951/33951-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Comida, caricias, que *abras la puerta*…",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6965/6965-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Qué te pide el tuyo a las *seis de la mañana*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47243/47243-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

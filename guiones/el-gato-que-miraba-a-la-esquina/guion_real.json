@@ -1,0 +1,56 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "El",
+ "escenas": [
+  {
+   "texto": "Mi gato miraba siempre a la misma esquina.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1779/1779-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cada noche, fija, sin parpadear.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33152/33152-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Yo no veía nada. Hasta anoche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51403/51403-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Se levantó y movió la cola… como saludando.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26381/26381-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "En la esquina, algo le *devolvió* el saludo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44293/44293-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  }
+ ],
+ "tono": "oscuro"
+}

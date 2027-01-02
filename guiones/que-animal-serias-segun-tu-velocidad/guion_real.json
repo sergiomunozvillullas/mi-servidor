@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "¿Qué animal eres?",
+ "escenas": [
+  {
+   "texto": "¿Qué animal serías según *tu velocidad*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11061/11061-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un humano normal corre a unos *quince* kilómetros por hora.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11335/11335-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Usain Bolt llegó a *cuarenta y cuatro*. Más rápido que casi todos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7298/7298-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Un oso pardo alcanza *cincuenta y cinco*. Bolt perdería.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/48989/48989-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El guepardo supera los *cien* kilómetros por hora.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11174/11174-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Y el perezoso? Menos de *un* kilómetro por hora.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16965/16965-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "¿Eres guepardo o perezoso? Dímelo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11052/11052-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  }
+ ]
+}

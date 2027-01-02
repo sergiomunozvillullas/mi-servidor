@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Gato",
+ "escenas": [
+  {
+   "texto": "Son las seis. *Tú* eres el gato.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33154/33154-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Ya llevas diez horas de siesta. Y falta *otra*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6965/6965-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Tu misión: vigilar la ventana. *Nadie* entra.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33949/33949-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Sale el sol. Hora de *cazar*… un calcetín.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/26370/26370-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Los gatos duermen entre *doce y dieciséis horas* al día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/32471/32471-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y a ti te llaman *vago*. ¿Con qué gato te identificas?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/7293/7293-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

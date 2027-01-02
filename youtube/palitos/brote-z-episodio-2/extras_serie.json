@@ -1,0 +1,19 @@
+{
+  "insignia": "BROTE Z · EPISODIO 2",
+  "escenas": {
+    "mirilla":   {"dia": "DÍA 1", "hora": "6:16 p. m."},
+    "luz":       {"dia": "DÍA 2", "hora": "8:30 a. m."},
+    "problema":  {"tarjeta": {"tipo": "problema", "n": 2, "titulo": "SIN LUZ", "icono": "🔌"}},
+    "nevera":    {"tarjeta": {"tipo": "dato", "icono": "🧊", "grande": "4 HORAS", "pequeno": "nevera cerrada", "en": "cuatro"}},
+    "congelador":{"tarjeta": {"tipo": "lista", "titulo": "CONGELADOR CERRADO", "color": "azul", "items": [
+                   {"texto": "Lleno", "valor": "48 h", "en": "lleno"},
+                   {"texto": "A medias", "valor": "24 h", "en": "medias"}]}},
+    "regla":     {"tarjeta": {"tipo": "regla", "n": 2, "texto": "Cada vez que abres la nevera, le robas horas."}},
+    "orden":     {"tarjeta": {"tipo": "lista", "titulo": "QUÉ COMER PRIMERO", "color": "rojo", "items": [
+                   {"texto": "Lo de la nevera", "en": "nevera"},
+                   {"texto": "Lo del congelador", "en": "congelador"},
+                   {"texto": "Latas y secos", "en": "latas"}]}},
+    "brazo":     {"hora": "7:50 p. m."},
+    "final":     {"tarjeta": {"tipo": "final", "titulo": "EPISODIO 3", "pregunta": "¿QUÉ ESCONDE MARCOS?"}}
+  }
+}

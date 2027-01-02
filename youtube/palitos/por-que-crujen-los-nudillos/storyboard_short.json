@@ -1,0 +1,310 @@
+{
+ "title": "¿Por qué crujen los nudillos?",
+ "style": "notebook",
+ "scenes": [
+  {
+   "id": "gancho",
+   "duration": 5,
+   "caption": "¿Por qué te crujen los nudillos? No es un hueso rompiéndose. Es una burbuja.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "surprised",
+     "expression": "surprised",
+     "keys": [
+      {
+       "at": 2.8,
+       "pose": "point",
+       "expression": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 700,
+     "y": 300,
+     "size": 190,
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 520,
+     "text": "¡CRAC!",
+     "size": "xl",
+     "appear": 1.0
+    }
+   ]
+  },
+  {
+   "id": "liquido",
+   "duration": 7,
+   "caption": "Entre los huesos de cada dedo hay una cápsula llena de líquido sinovial, un lubricante con gases disueltos.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "explain",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 640,
+     "y": 330,
+     "w": 120,
+     "h": 70,
+     "appear": 0.2,
+     "label": "hueso"
+    },
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 45,
+     "appear": 0.9,
+     "fill": true,
+     "color": "accent"
+    },
+    {
+     "type": "box",
+     "x": 880,
+     "y": 330,
+     "w": 120,
+     "h": 70,
+     "appear": 0.2,
+     "label": "hueso"
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 470,
+     "text": "líquido + gas",
+     "size": "m",
+     "appear": 1.6
+    }
+   ]
+  },
+  {
+   "id": "tirar",
+   "duration": 7,
+   "caption": "Cuando estiras el dedo, los huesos se separan, baja la presión y de golpe se forma una burbuja de gas. Ese es el crac.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "push",
+     "expression": "thinking",
+     "keys": [
+      {
+       "at": 3.5,
+       "pose": "surprised",
+       "expression": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 600,
+     "y": 330,
+     "w": 120,
+     "h": 70,
+     "appear": 0.1,
+     "keys": [
+      {
+       "at": 1.0,
+       "x": 560,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "x": 920,
+     "y": 330,
+     "w": 120,
+     "h": 70,
+     "appear": 0.1,
+     "keys": [
+      {
+       "at": 1.0,
+       "x": 960,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "type": "circle",
+     "x": 760,
+     "y": 330,
+     "r": 55,
+     "appear": 3.0,
+     "color": "accent2"
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 200,
+     "text": "¡POP!",
+     "size": "l",
+     "appear": 3.2
+    }
+   ]
+  },
+  {
+   "id": "resonancia",
+   "duration": 7,
+   "caption": "En 2015, unos científicos de Canadá lo grabaron dentro de una resonancia magnética: el crujido llega cuando aparece la burbuja, en menos de un tercio de segundo.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "point",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 700,
+     "y": 300,
+     "size": 180,
+     "appear": 0.3
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 500,
+     "text": "2015",
+     "size": "xl",
+     "appear": 1.0
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 600,
+     "text": "< 0,31 s",
+     "size": "m",
+     "appear": 4.0
+    }
+   ]
+  },
+  {
+   "id": "espera",
+   "duration": 6,
+   "caption": "Por eso no puedes volver a crujir el mismo dedo enseguida: la burbuja tarda un rato en disolverse.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "shrug",
+     "expression": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 700,
+     "y": 320,
+     "size": 180,
+     "appear": 0.4,
+     "spin": 8
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 520,
+     "text": "hay que esperar",
+     "size": "m",
+     "appear": 1.5
+    }
+   ]
+  },
+  {
+   "id": "artritis",
+   "duration": 7,
+   "caption": "¿Y la artritis? Un médico se crujió solo una mano durante sesenta años. Ninguna de las dos acabó con artritis.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 290,
+     "pose": "think",
+     "expression": "thinking",
+     "keys": [
+      {
+       "at": 3.0,
+       "pose": "confident",
+       "expression": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "text",
+     "x": 720,
+     "y": 260,
+     "text": "60 AÑOS",
+     "size": "xl",
+     "appear": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 620,
+     "y": 450,
+     "size": 120,
+     "appear": 4.2
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 820,
+     "y": 450,
+     "size": 120,
+     "appear": 4.5
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "duration": 5,
+   "caption": "Y tú, ¿te crujes los nudillos? Te leo en comentarios.",
+   "actors": [
+    {
+     "id": "yo",
+     "x": 300,
+     "pose": "wave",
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "icon",
+     "name": "question",
+     "x": 720,
+     "y": 330,
+     "size": 170,
+     "appear": 0.2
+    },
+    {
+     "type": "text",
+     "x": 720,
+     "y": 530,
+     "text": "¿Y tú?",
+     "size": "l",
+     "appear": 0.8
+    }
+   ]
+  }
+ ]
+}

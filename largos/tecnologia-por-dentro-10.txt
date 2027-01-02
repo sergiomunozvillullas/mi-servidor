@@ -1,0 +1,16 @@
+TÍTULO:
+¿Cómo se carga el móvil sin cables? | Tecnología por dentro #10
+
+DESCRIPCIÓN:
+Cómo funciona la carga inalámbrica: la inducción electromagnética que descubrió Faraday en 1831, dos bobinas, el campo magnético que cambia, por qué hay que alinearlas, el calor y el estándar Qi. Animación 3D explicativa.
+
+Fuentes:
+- Britannica – Michael Faraday (inducción, 1831) https://www.britannica.com/biography/Michael-Faraday
+- MacTutor (St Andrews) – Biografía de Faraday https://mathshistory.st-andrews.ac.uk/Biographies/Faraday/
+- Wireless Power Consortium – Qi https://www.wirelesspowerconsortium.com/qi/
+
+Voz y animación generadas con IA.
+
+---
+Duración: 94.1 s · formato largo
+RECORDATORIO al subir a YouTube: marcar «Contenido alterado o sintético» (contenido generado con IA) = Sí.

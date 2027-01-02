@@ -1,0 +1,22 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Mientras duermes",
+ "escenas": [
+  {"texto": "Esta noche, mientras duermas, tu cerebro va a hacer *limpieza*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/4330/4330-1080.mp4", "desde": 1, "velocidad": 0.7}},
+  {"texto": "Lo descubrieron en dos mil trece científicos de la Universidad de *Rochester*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33550/33550-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "En ratones dormidos, el espacio entre las neuronas se abría *un sesenta por ciento*…",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/11850/11850-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "…y un líquido lo recorría llevándose los *desechos* del día.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/48732/48732-720.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}},
+  {"texto": "Entre ellos, una proteína relacionada con el *alzhéimer*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/5642/5642-720.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Por eso dormir poco no solo cansa: tu cerebro *no termina de limpiarse*.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/42974/42974-1080.mp4", "desde": 1, "velocidad": 0.8}},
+  {"texto": "Así que ya sabes: hoy, *a dormir pronto*. Buenas noches.",
+   "clip": {"tipo": "video", "url": "https://assets.mixkit.co/videos/33554/33554-720.mp4", "desde": 1, "velocidad": 0.7, "fundido": true}}
+ ]
+}

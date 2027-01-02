@@ -1,0 +1,2209 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Calienta la sopa en dos minutos, sin fuego. Y el plato, casi frío. ¿Qué hace exactamente un *microondas*?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 3",
+    "titulo": "¿Cómo calienta un microondas?",
+    "subtitulo": "Ondas, moléculas de agua y un dulce derretido"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Dentro hay una pieza llamada *magnetrón*, que fabrica ondas de radio muy potentes: las microondas.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "microondas",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "op": 1
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "color": "#c97a3a",
+     "metal": 0.6,
+     "pos": [
+      1.05,
+      1.5,
+      1.2
+     ],
+     "apoyado": false,
+     "etiqueta": "Magnetrón",
+     "etiquetaT": "@magnetrón",
+     "etiquetaClase": "acento",
+     "etiquetaPos": [
+      0,
+      0.7,
+      0
+     ],
+     "aparece": "@magnetrón"
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      1.05,
+      1.5,
+      1.4
+     ],
+     "color": "#ffc81f",
+     "radio": 2,
+     "aparece": "@ondas",
+     "arco": 120
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.5,
+      3,
+      7
+     ],
+     "mira": [
+      0.3,
+      1,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      1.5,
+      2.6,
+      5.5
+     ],
+     "mira": [
+      0.3,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El magnetrón"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Estas ondas oscilan unos *dos mil cuatrocientos cincuenta millones* de veces por segundo: dos coma cuatro cinco gigahercios.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "microondas",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El magnetrón"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "2,45 GHz",
+    "pequeno": "2.450 millones de oscilaciones por segundo",
+    "encima": true,
+    "en": "millones"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "El magnetrón se inventó para los *radares* de la Segunda Guerra Mundial. Luego alguien pensó en usarlo para cocinar.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "antena",
+     "alto": 4,
+     "pos": [
+      -2,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      -2,
+      4,
+      0
+     ],
+     "color": "#ffc81f",
+     "radio": 3
+    },
+    {
+     "tipo": "microondas",
+     "pos": [
+      2,
+      0,
+      0
+     ],
+     "esc": 0.6,
+     "aparece": "@cocinar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.6,
+      9
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "El magnetrón"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Las moléculas de *agua* de la comida son como pequeños imanes eléctricos: un lado positivo y otro negativo.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "molecula",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "esc": 1.6,
+     "etiqueta": "−",
+     "etiquetaT": 0.4,
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      -0.8,
+      0.5,
+      0
+     ],
+     "etiqueta": "+",
+     "etiquetaT": "@positivo",
+     "etiquetaClase": "rojo"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      0.5,
+      0
+     ],
+     "etiqueta": "+",
+     "etiquetaT": "@positivo",
+     "etiquetaClase": "rojo"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.6,
+      1.7,
+      4.5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Moléculas que bailan"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "La onda las obliga a girar adelante y atrás miles de millones de veces por segundo. Ese meneo, al rozar unas con otras, es *calor*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "molecula",
+     "pos": [
+      -2,
+      0.8,
+      0
+     ],
+     "esc": 0.7,
+     "gira": 900
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      -0.6,
+      1.6,
+      -0.5
+     ],
+     "esc": 0.7,
+     "gira": 937
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      0.8,
+      0.7,
+      0.3
+     ],
+     "esc": 0.7,
+     "gira": 974
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      2.1,
+      1.5,
+      -0.2
+     ],
+     "esc": 0.7,
+     "gira": 1011
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      -1.4,
+      2.4,
+      0.2
+     ],
+     "esc": 0.7,
+     "gira": 1048
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      0.6,
+      2.6,
+      -0.4
+     ],
+     "esc": 0.7,
+     "gira": 1085
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      2.2,
+      2.6,
+      0.4
+     ],
+     "esc": 0.7,
+     "gira": 1122
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "color": "#e23b2e",
+     "radio": 4,
+     "aparece": "@calor",
+     "op": 0.5
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.8,
+      7
+     ],
+     "mira": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Moléculas que bailan"
+   },
+   "id": "e5"
+  },
+  {
+   "texto": "Se descubrió por accidente: en mil novecientos cuarenta y cinco, el ingeniero *Percy Spencer* trabajaba con radares y notó que el dulce que llevaba en el bolsillo se había _derretido_.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "camisa": "#e9ebee",
+     "pantalon": "#2d3446",
+     "pose": "sorpresa"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2,
+      1.6,
+      1.6
+     ],
+     "color": "#7a8290",
+     "metal": 0.4,
+     "pos": [
+      2.2,
+      0,
+      -0.5
+     ],
+     "etiqueta": "Radar",
+     "etiquetaClase": "azul",
+     "etiquetaPos": [
+      0,
+      2.2,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.5,
+      0.15,
+      0.25
+     ],
+     "color": "#5a3b26",
+     "pos": [
+      -0.55,
+      1.15,
+      0.3
+     ],
+     "apoyado": false,
+     "aparece": "@dulce",
+     "etiqueta": "¡Derretido!",
+     "etiquetaClase": "rojo",
+     "etiquetaT": "@derretido"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.5,
+      1.8,
+      6.5
+     ],
+     "mira": [
+      0.4,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "Un accidente"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Por eso calienta tan rápido lo que tiene agua y tan poco un plato seco: el plato se calienta, sobre todo, al tocar la comida.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.4,
+     "alto": 0.12,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.9,
+     "alto": 0.4,
+     "color": "#e2533a",
+     "pos": [
+      0,
+      0.12,
+      0
+     ],
+     "late": [
+      0.04,
+      4
+     ]
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      -0.3,
+      1.0,
+      0
+     ],
+     "esc": 0.7,
+     "gira": 800
+    },
+    {
+     "tipo": "molecula",
+     "pos": [
+      0.4,
+      1.2,
+      0.2
+     ],
+     "esc": 0.7,
+     "gira": 950
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.6,
+      5
+     ],
+     "mira": [
+      0,
+      0.6,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Moléculas que bailan"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "Dentro, las ondas rebotan en las paredes de metal y forman zonas que calientan mucho y zonas que casi no. Por eso el plato *gira*: para que la comida pase por todas.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.6,
+     "alto": 0.1,
+     "color": "#e9ebee",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "gira": 40
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.6,
+     "alto": 0.5,
+     "color": "#e2533a",
+     "pos": [
+      0.6,
+      0.1,
+      0
+     ],
+     "gira": 40
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.35,
+     "color": "#e23b2e",
+     "op": 0.6,
+     "pos": [
+      -0.9,
+      0.8,
+      0.6
+     ],
+     "late": [
+      0.2,
+      5
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.35,
+     "color": "#2f7fe0",
+     "op": 0.5,
+     "pos": [
+      0.9,
+      0.8,
+      -0.6
+     ],
+     "late": [
+      0.2,
+      5
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      4,
+      5
+     ],
+     "mira": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 40,
+     "orbita": 30
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      4,
+      5
+     ],
+     "mira": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El plato giratorio"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "¿Y por qué no se escapan? La puerta lleva una rejilla de metal con agujeros mucho más pequeños que la onda, que mide unos *doce centímetros*. La luz pasa; las microondas, no.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      3,
+      2,
+      0.1
+     ],
+     "color": "#20252c",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.3,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -1.1,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.9,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.7,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.5,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.3,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      -0.1,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.1,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.3,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.5,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.7,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      0.9,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.1,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      0.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      0.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      0.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      0.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      1.0,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      1.2,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      1.4,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.05,
+     "color": "#5a6270",
+     "pos": [
+      1.3,
+      1.8,
+      0.06
+     ]
+    },
+    {
+     "tipo": "ondas",
+     "pos": [
+      0,
+      1,
+      -0.5
+     ],
+     "color": "#ffc81f",
+     "radio": 1.4,
+     "aparece": "@onda",
+     "plano": null
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "onda ≈ 12 cm",
+     "color": "#15171c",
+     "ancho": 3,
+     "alto": 0.6,
+     "pos": [
+      0,
+      2.5,
+      0
+     ],
+     "aparece": "@centímetros"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.2,
+      4.5
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "La puerta"
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "Los metales con puntas, como un tenedor, concentran la carga eléctrica y pueden hacer _chispas_. Por eso no se meten.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.25,
+      0.08,
+      2.2
+     ],
+     "color": "#c9ced6",
+     "metal": 0.9,
+     "rugoso": 0.2,
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.12,
+     "color": "#ffc81f",
+     "brillo": 2,
+     "pos": [
+      0.55,
+      0.4,
+      -0.95
+     ],
+     "aparece": "@chispas",
+     "late": [
+      0.8,
+      25
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.08,
+     "color": "#ffffff",
+     "brillo": 2,
+     "pos": [
+      0.45,
+      0.45,
+      -0.85
+     ],
+     "aparece": "@chispas",
+     "late": [
+      0.8,
+      31
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      1.5,
+      1.8,
+      3.5
+     ],
+     "mira": [
+      0.2,
+      0.4,
+      -0.3
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Ojo con el metal"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "Y a veces el centro queda frío porque las microondas solo penetran unos centímetros: el resto se calienta de fuera hacia dentro. Truco: deja reposar la comida un minuto.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "cilindro",
+     "radio": 1.2,
+     "alto": 1,
+     "color": "#e2533a",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.6,
+     "alto": 1.02,
+     "color": "#2f7fe0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "aparece": "@frío"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3.4,
+      4
+     ],
+     "mira": [
+      0,
+      0.5,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El plato giratorio"
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "Y no: no hace la comida _radiactiva_. Las microondas solo la calientan, y al apagarse no queda nada dentro.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "microondas",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "☢ ✕",
+     "color": "#e23b2e",
+     "ancho": 3,
+     "tamLetra": 200,
+     "pos": [
+      0,
+      2.6,
+      1
+     ],
+     "aparece": "@radiactiva"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2.4,
+      7.5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Un mito"
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "En resumen: el magnetrón crea las ondas, el agua de la comida gira y se calienta, el plato reparte el calor y la rejilla de la puerta las mantiene dentro.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "microondas",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      2.4,
+      9
+     ],
+     "mira": [
+      2.6,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "El magnetrón crea las ondas",
+      "en": "magnetrón"
+     },
+     {
+      "texto": "El agua gira y se calienta",
+      "en": "gira"
+     },
+     {
+      "texto": "El plato reparte el calor",
+      "en": "plato"
+     },
+     {
+      "texto": "La rejilla las encierra",
+      "en": "rejilla"
+     }
+    ]
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "Ahora ya sabes qué pasa en esos dos minutos. En el próximo vídeo: por dónde viaja internet de verdad. Spoiler: por el fondo del mar.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Por dónde viaja internet?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e14"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "carpeta": "supervivencia",
+ "tema": "cable caído",
+ "titulo": "NUNCA te acerques a un cable caído ⚡",
+ "descripcion": "Un cable caído puede seguir con tensión y electrificar el suelo a su alrededor. Se recomienda alejarse, avisar a emergencias y, si se está cerca, moverse con pasos muy cortos y los pies juntos. Consejo informativo. Imágenes reales: Mixkit (licencia gratuita).",
+ "fuentes": [
+  "Wikipedia: Tensión de paso https://es.wikipedia.org/wiki/Tensi%C3%B3n_de_paso",
+  "OSHA/utilities: Downed power lines safety https://www.osha.gov"
+ ],
+ "hashtags": [
+  "#supervivencia",
+  "#seguridad",
+  "#tormenta",
+  "#nuncahagasesto"
+ ],
+ "miniatura": "NUNCA *TOQUES*",
+ "prueba": "",
+ "estilo": "cine",
+ "ambiente_forzado": "lofi"
+}

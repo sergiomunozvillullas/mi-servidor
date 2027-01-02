@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "tono": "pelicula",
+ "titulo": "El 99,86 %",
+ "escenas": [
+  {
+   "texto": "Todo el Sistema Solar pesa casi lo mismo que el Sol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14185/14185-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "El Sol tiene el 99,86 por ciento de toda la masa.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Todo lo demás cabe en el 0,14 restante.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18791/18791-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Planetas, lunas, asteroides… y tú.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29351/29351-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Júpiter solo es una milésima parte del Sol.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14540/14540-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Somos muy pequeños. ¿Lo habías pensado?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/45020/45020-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

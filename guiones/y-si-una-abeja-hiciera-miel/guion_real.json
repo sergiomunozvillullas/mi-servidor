@@ -1,0 +1,9 @@
+{"formato":"vertical","creditos":"Imágenes reales: Mixkit (licencia gratuita).","cine":true,"titulo":"¿Y si…?",
+ "escenas":[
+ {"texto":"¿Y si te dijera que una abeja hace *casi nada* de miel en toda su vida?","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/4777/4777-1080.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Una obrera produce solo *una doceava parte* de una cucharadita.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/8560/8560-720.mp4", "desde": 1, "velocidad": 0.7}},
+ {"texto":"Para llenar una cucharada hacen falta unas *doce abejas*.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/25173/25173-720.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Y viven apenas unas *seis semanas* en verano.","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/9307/9307-720.mp4", "desde": 1, "velocidad": 0.8}},
+ {"texto":"Así que cada vez que untas una tostada…","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/7057/7057-720.mp4", "desde": 1, "velocidad": 0.7}},
+ {"texto":"¿cuántas *vidas enteras* hay en ese frasco?","clip":{"tipo": "video", "url": "https://assets.mixkit.co/videos/4768/4768-1080.mp4", "desde": 1, "velocidad": 0.8}}
+ ]}

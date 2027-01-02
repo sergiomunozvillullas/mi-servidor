@@ -1,0 +1,492 @@
+{
+ "estilo": "juguete",
+ "formato": "vertical",
+ "parte": "PARTE 2/3",
+ "escenas": [
+  {
+   "texto": "Elegiste la A: le dices que el móvil es tu privacidad.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "ELEGISTE",
+    "LA A"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "confiado",
+     "movil": true
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sorpresa"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "«Es mi privacidad» y no se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "A",
+   "elegidaT": 0.2,
+   "id": "e0"
+  },
+  {
+   "texto": "Si no tienes nada que esconder, ¿por qué no me lo enseñas?",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "«SI NO ESCONDES NADA…",
+    "ENSÉÑAMELO»"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "movil",
+     "movil": true,
+     "cara": "serio"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "enfadado",
+     "habla": true
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      2.45,
+      0
+     ],
+     "etiqueta": "😠",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e1"
+  },
+  {
+   "texto": "Tú le explicas que no escondes nada: que confiar también es no tener que revisar el móvil del otro.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "cocina",
+   "titular": [
+    "TU PUNTO:",
+    "LA PRIVACIDAD"
+   ],
+   "colorTitular": "#4cff8a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "explicar",
+     "movil": true,
+     "habla": true,
+     "cara": "serio"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "brazos_cruzados"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e2"
+  },
+  {
+   "texto": "Pues a mí me hace sentir que me ocultas algo.",
+   "voz": "es-ES-ElviraNeural",
+   "mundo": "cocina",
+   "titular": [
+    "ELLA SE SIENTE",
+    "APARTADA"
+   ],
+   "colorTitular": "#ff6fa8",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.8,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "manos_arriba",
+     "cara": "triste"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.8,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -30,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "triste",
+     "habla": true
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      0.8,
+      2.45,
+      0
+     ],
+     "etiqueta": "💔",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      8.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e3"
+  },
+  {
+   "texto": "Los dos tenéis parte de razón: la privacidad importa… pero la confianza se cuida hablando, no escondiendo.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "salon",
+   "titular": [
+    "NADIE GANA",
+    "SI NADIE ESCUCHA"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "sofa",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.45,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "sentado",
+     "cara": "serio"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.45,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "sentado",
+     "cara": "serio"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.4
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "id": "e4"
+  },
+  {
+   "texto": "¿Tú habrías defendido tu privacidad? Comenta, y mira la parte tres: qué pasa si se lo enseñas.",
+   "voz": "es-ES-AlvaroNeural",
+   "mundo": "teatro",
+   "titular": [
+    "¿HICISTE BIEN?",
+    "COMENTA 👇"
+   ],
+   "colorTitular": "#ffd84a",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ],
+     "camisa": "#4cd48a",
+     "pantalon": "#2f3e8f",
+     "pelo": "#3a2416",
+     "pose": "pensar"
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.7,
+      0,
+      0.0
+     ],
+     "rot": [
+      0,
+      -10,
+      0
+     ],
+     "camisa": "#ff7eb6",
+     "pantalon": "#3b4a8c",
+     "pelo": "#7a4423",
+     "peloLargo": true,
+     "pose": "brazos_cruzados"
+    },
+    {
+     "tipo": "vacio",
+     "pos": [
+      -0.7,
+      2.45,
+      0
+     ],
+     "etiqueta": "🤔",
+     "etiquetaClase": "emoji",
+     "etiquetaPos": [
+      0,
+      0,
+      0
+     ],
+     "etiquetaT": 0.0,
+     "etiquetaHasta": 2
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "mira": [
+      0.0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "opciones": [
+    {
+     "letra": "A",
+     "texto": "«Es mi privacidad» y no se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    },
+    {
+     "letra": "B",
+     "texto": "Se lo enseñas",
+     "t": 0.0,
+     "visto": true
+    }
+   ],
+   "elegida": "A",
+   "id": "e5"
+  }
+ ]
+}

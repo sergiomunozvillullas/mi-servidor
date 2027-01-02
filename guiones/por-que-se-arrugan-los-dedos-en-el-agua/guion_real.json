@@ -1,0 +1,63 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Dedos arrugados",
+ "escenas": [
+  {
+   "texto": "¿Por qué se te *arrugan los dedos* en el agua?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33705/33705-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Durante años se pensó que era la piel *hinchándose*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22092/22092-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Pero no: lo ordena tu *sistema nervioso*, que estrecha los vasos de la yema.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15735/15735-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Si cortas el nervio de un dedo, *no se arruga*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5321/5321-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Una hipótesis: esas arrugas dan *más agarre* sobre objetos mojados.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/11551/11551-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Aún se debate, pero es una *adaptación* posible.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/22043/22043-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

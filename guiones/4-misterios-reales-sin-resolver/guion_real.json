@@ -1,0 +1,134 @@
+{
+ "formato": "horizontal",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita). Ilustrativas.",
+ "cine": true,
+ "titulo": "4 misterios REALES sin",
+ "escenas": [
+  {
+   "texto": "Hay casos reales que *nadie ha resuelto*. Hoy repasamos cuatro, para ver antes de dormir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4331/4331-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Primero, diciembre de 1872. Un barco, el Mary Celeste, aparece *navegando solo*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4328/4328-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "No hay nadie a bordo. La carga está casi intacta, las provisiones siguen en su sitio.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15974/15974-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Desaparecieron diez personas y el bote salvavidas. *Nunca se supo por qué*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2167/2167-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Segundo, 1908, Siberia. Algo explota en el aire sobre el bosque de Tunguska.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/47655/47655-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Derriba unos ochenta millones de árboles en más de dos mil kilómetros cuadrados, y no hay cráter.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34893/34893-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Se cree que fue un asteroide que se rompió en el aire. Pero *nadie lo vio*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/25004/25004-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Tercero, el Manuscrito Voynich. Un libro del siglo quince con plantas que no existen.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2075/2075-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Está escrito en un idioma que *nadie ha logrado leer*. La datación por carbono lo sitúa entre 1404 y 1438.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17407/17407-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Y cuarto, 1971. Un hombre que se hace llamar D. B. Cooper secuestra un avión en Estados Unidos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/27142/27142-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Pide dinero y paracaídas, y *salta en pleno vuelo*. Jamás lo encontraron.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/46005/46005-720.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "El FBI cerró el caso en 2016 sin saber *quién era*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3456/3456-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "Cuatro historias reales. Cuatro finales *sin respuesta*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4148/4148-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  },
+  {
+   "texto": "¿Cuál te inquieta más? Te leo en los comentarios. Y duerme tranquilo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1704/1704-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.75
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "NUNCA",
+ "escenas": [
+  {
+   "texto": "NUNCA dejes a tu perro en el coche. Ni cinco minutos.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Un coche cerrado se calienta muchísimo más rápido que el aire de fuera.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/34559/34559-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Con solo 25 grados fuera, dentro puede pasar de *50*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6850/6850-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   },
+   "destello": true
+  },
+  {
+   "texto": "Los perros no sudan como tú: solo jadean.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1548/1548-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.6
+   }
+  },
+  {
+   "texto": "Entreabrir la ventana apenas ayuda.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1552/1552-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si ves uno encerrado y sufriendo, avisa a la policía.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/17376/17376-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Llévalo contigo o déjalo en casa. ¿Lo sabías?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1478/1478-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}

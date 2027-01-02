@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Nunca: luces",
+ "escenas": [
+  {
+   "texto": "*NUNCA* conectes muchas luces de Navidad al mismo enchufe.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29431/29431-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Cada regleta y cable tiene un *límite de potencia*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18834/18834-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Si lo superas, se calientan y pueden provocar un *incendio*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/52304/52304-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Revisa que los cables no estén *pelados* y apaga las luces al irte a dormir.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/13979/13979-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Y las luces de exterior, que sean *aptas* para exterior.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29431/29431-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ]
+}

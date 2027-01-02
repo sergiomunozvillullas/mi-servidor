@@ -1,0 +1,55 @@
+{
+ "formato": "vertical",
+ "cine": true,
+ "creditos": "Ficción original. Imágenes: Mixkit (licencia gratuita).",
+ "titulo": "La casa",
+ "escenas": [
+  {
+   "texto": "Cada noche, a las tres, oigo *pasos* en el pasillo.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41512/41512-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Vivo solo. La casa es *vieja*. Pensé que eran las tuberías.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5300/5300-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Anoche puse el *móvil grabando*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/2634/2634-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "destello": true
+   }
+  },
+  {
+   "texto": "En la grabación, los pasos *se detienen* frente a mi puerta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1986/1986-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Y una voz susurra: «*¿Por qué te has mudado a mi casa?*»",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1991/1991-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

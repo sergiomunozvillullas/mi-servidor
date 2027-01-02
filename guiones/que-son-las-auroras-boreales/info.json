@@ -1,0 +1,18 @@
+{
+ "carpeta": "espacio",
+ "tema": "que son las auroras boreales",
+ "titulo": "Qué son de verdad las auroras 🌌",
+ "descripcion": "Las auroras se producen cuando partículas cargadas del viento solar chocan con gases de la atmósfera. El oxígeno da el verde y el rojo, y el nitrógeno el azul y el rosa. Vídeo con imágenes reales de Mixkit (licencia gratuita); guion y voz hechos con IA.",
+ "fuentes": [
+  "NASA – What Is an Aurora? https://www.nasa.gov/aurora",
+  "NOAA Space Weather Prediction Center – Aurora https://www.swpc.noaa.gov/phenomena/aurora-borealis-and-aurora-australis"
+ ],
+ "hashtags": [
+  "#aurora",
+  "#espacio",
+  "#ciencia"
+ ],
+ "miniatura": "LA *AURORA* EXPLICADA",
+ "prueba": "",
+ "estilo": "cine"
+}

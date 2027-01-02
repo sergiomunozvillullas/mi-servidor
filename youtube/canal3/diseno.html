@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+  /* «Caja Negra»: la grabadora de vuelo (que en realidad es naranja) sobre un cielo nocturno */
+  @font-face { font-family: Anton; src: url("../fuentes/Anton-Regular.ttf"); }
+  @font-face { font-family: InterX; src: url("../fuentes/Inter-ExtraBold.otf"); }
+  body { margin: 0; background: #000; }
+  .lienzo { position: relative; overflow: hidden; }
+  .fondo { position: absolute; inset: 0; background: radial-gradient(circle at 70% 30%, #23324a 0%, #111a28 45%, #05080d 100%); }
+  .lineas { position: absolute; inset: 0; opacity: .1; background: repeating-linear-gradient(90deg, #fff 0 2px, transparent 2px 120px); }
+  .caja { position: absolute; background: linear-gradient(160deg, #ff8a1f, #e5600a); border-radius: 22px; box-shadow: 0 20px 60px rgba(255,120,20,.35);
+    display: grid; place-items: center; color: #111; font-family: Anton, sans-serif; text-align: center; }
+  .caja::before, .caja::after { content: ""; position: absolute; left: 8%; right: 8%; height: 9%; background: repeating-linear-gradient(90deg, #111 0 9%, #ffd23a 9% 18%); }
+  .caja::before { top: 7%; } .caja::after { bottom: 7%; }
+  .avion { position: absolute; font-size: 0; }
+  #logo { width: 800px; height: 800px; }
+  #logo .caja { width: 520px; height: 420px; left: 140px; top: 190px; font-size: 92px; line-height: .95; padding-top: 10px; }
+  #banner { width: 2560px; height: 1440px; }
+  #banner .seguro { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 60px; }
+  #banner .caja { position: relative; width: 300px; height: 240px; flex: none; font-size: 54px; line-height: .95; }
+  #banner h1 { margin: 0; font-family: Anton, sans-serif; font-weight: 400; color: #fff; font-size: 170px; line-height: .95; letter-spacing: 3px; white-space: nowrap; }
+  #banner h1 b { color: #ff8a1f; font-weight: 400; }
+  #banner p { margin: 18px 0 0; font-family: InterX, sans-serif; color: rgba(255,255,255,.92); font-size: 46px; }
+  #banner .chips { display: flex; gap: 16px; margin-top: 26px; }
+  #banner .chips span { font-family: InterX, sans-serif; font-size: 30px; color: #111; background: #ff8a1f; padding: 8px 22px; border-radius: 999px; }
+  #banner .chips span.c { background: rgba(255,255,255,.14); color: #fff; }
+</style></head>
+<body>
+<div class="lienzo" id="logo"><div class="fondo"></div><div class="lineas"></div><div class="caja">CAJA<br>NEGRA</div></div>
+<div class="lienzo" id="banner"><div class="fondo"></div><div class="lineas"></div>
+  <div class="seguro"><div class="caja">CAJA<br>NEGRA</div>
+    <div><h1>CAJA <b>NEGRA</b></h1><p>Accidentes aéreos explicados e historias de aviación</p>
+      <div class="chips"><span>Aviación</span><span class="c">Qué pasó</span><span class="c">Aviones legendarios</span></div></div>
+  </div></div>
+</body></html>

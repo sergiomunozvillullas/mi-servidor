@@ -1,0 +1,1921 @@
+{
+ "estilo": "explicativo",
+ "marca": "TECNOLOGÍA POR DENTRO",
+ "escenas": [
+  {
+   "texto": "Cada semana, cientos de millones de personas hablan con *ChatGPT*. Pero ¿qué pasa de verdad cuando le escribes algo?",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "TECNOLOGÍA POR DENTRO · 1",
+    "titulo": "¿Cómo funciona ChatGPT?",
+    "subtitulo": "La IA que escribe, explicada en 2 minutos"
+   },
+   "id": "e0"
+  },
+  {
+   "texto": "Lo primero: no lee palabras como tú. Trocea tu frase en *tokens*, que son trozos de palabra.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.46,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -3.2,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@trocea"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "¿Qué",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.314,
+     "pos": [
+      -3.2,
+      1.2,
+      0.27
+     ],
+     "aparece": "@trocea"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -1.5,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@trocea"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "es",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -1.5,
+      1.2,
+      0.27
+     ],
+     "aparece": "@trocea"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.94,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0.4,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@tokens"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "increí",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.746,
+     "pos": [
+      0.4,
+      1.2,
+      0.27
+     ],
+     "aparece": "@tokens"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.22,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      2.3,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@tokens"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "ble",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.098,
+     "pos": [
+      2.3,
+      1.2,
+      0.27
+     ],
+     "aparece": "@tokens"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      3.6,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@tokens"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "?",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.765,
+     "pos": [
+      3.6,
+      1.2,
+      0.27
+     ],
+     "aparece": "@tokens"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      8
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.4,
+      7
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los tokens"
+   },
+   "id": "e1"
+  },
+  {
+   "texto": "Y cada token se convierte en una lista de *números*, porque un ordenador solo sabe hacer cuentas con números.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.94,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      -2.5,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "increí",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.746,
+     "pos": [
+      -2.5,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "flecha",
+     "desde": [
+      -1.2,
+      0.8,
+      0
+     ],
+     "hasta": [
+      0.3,
+      0.8,
+      0
+     ],
+     "color": "#9aa1ab",
+     "aparece": "@lista"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "[0.12, -0.83, 0.47, …]",
+     "color": "#2f7fe0",
+     "ancho": 4.6,
+     "alto": 0.6,
+     "pos": [
+      2.6,
+      0.8,
+      0
+     ],
+     "aparece": "@números"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.4,
+      7.5
+     ],
+     "mira": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los tokens"
+   },
+   "id": "e2"
+  },
+  {
+   "texto": "En inglés, un token es de media unas tres cuartas partes de una palabra. En español suelen hacer falta algunos más.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.22,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      -1.2,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "tok",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.098,
+     "pos": [
+      -1.2,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.22,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0.6,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "ens",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.098,
+     "pos": [
+      0.6,
+      1.2,
+      0.27
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.4,
+      6
+     ],
+     "mira": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "1",
+    "t": "Los tokens"
+   },
+   "id": "e3"
+  },
+  {
+   "texto": "Y aquí está el truco. El modelo, en el fondo, solo hace una cosa: _adivinar_ cuál es el *siguiente token*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -3.6,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "El",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -3.6,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.7,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -2.0,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "cielo",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.53,
+     "pos": [
+      -2.0,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -0.4,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "es",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -0.4,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.6,
+      0.8,
+      0.5
+     ],
+     "color": "#ffffff",
+     "redondo": true,
+     "pos": [
+      1.4,
+      0.8,
+      0
+     ],
+     "late": [
+      0.06,
+      5
+     ],
+     "aparece": "@adivinar"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "?",
+     "color": "#2f7fe0",
+     "ancho": 1.2,
+     "alto": 0.6,
+     "pos": [
+      1.4,
+      1.2,
+      0.27
+     ],
+     "aparece": "@adivinar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      8.5
+     ],
+     "mira": [
+      -0.6,
+      0.9,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Adivinar"
+   },
+   "id": "e4"
+  },
+  {
+   "texto": "Calcula una probabilidad para cada opción. Por ejemplo: azul, muy probable. Gris, menos. Y elige una de las más probables.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1,
+      2.6,
+      0.6
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0,
+      0
+     ],
+     "aparece": "@azul"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "azul",
+     "color": "#ffffff",
+     "ancho": 1.0,
+     "alto": 0.6,
+     "pos": [
+      -2.4,
+      0.3,
+      0.45
+     ],
+     "aparece": "@azul"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1,
+      0.9,
+      0.6
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "aparece": "@gris"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "gris",
+     "color": "#15171c",
+     "ancho": 1.0,
+     "alto": 0.6,
+     "pos": [
+      0,
+      1.3,
+      0.1
+     ],
+     "aparece": "@gris"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1,
+      0.5,
+      0.6
+     ],
+     "color": "#9aa1ab",
+     "redondo": true,
+     "pos": [
+      2.4,
+      0,
+      0
+     ],
+     "aparece": "@menos"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "bonito",
+     "color": "#15171c",
+     "ancho": 1.3,
+     "alto": 0.6,
+     "pos": [
+      2.4,
+      0.9,
+      0.1
+     ],
+     "aparece": "@menos"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.8,
+      9
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Adivinar"
+   },
+   "rotulos": [
+    {
+     "texto": "ejemplo",
+     "x": 0.5,
+     "y": 0.14,
+     "tam": 40,
+     "fuente": "inter",
+     "color": "#15171c",
+     "fondo": "#ffffff",
+     "t": 0.05
+    }
+   ],
+   "id": "e5"
+  },
+  {
+   "texto": "Añade esa palabra a la frase y vuelve a empezar. Token a token, así escribe toda la respuesta.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -4.2,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "El",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -4.2,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.7,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -2.6,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "cielo",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.53,
+     "pos": [
+      -2.6,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -1.0,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "es",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -1.0,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.46,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0.6,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": 0.1
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "azul",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.314,
+     "pos": [
+      0.6,
+      1.2,
+      0.27
+     ],
+     "aparece": 0.1
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.85,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      2.1,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@vuelve"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "y",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.765,
+     "pos": [
+      2.1,
+      1.2,
+      0.27
+     ],
+     "aparece": "@vuelve"
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.22,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      3.5,
+      0.7999999999999999,
+      0
+     ],
+     "aparece": "@token"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "hoy",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.098,
+     "pos": [
+      3.5,
+      1.2,
+      0.27
+     ],
+     "aparece": "@token"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      9
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.6,
+      1.6,
+      8.5
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "2",
+    "t": "Adivinar"
+   },
+   "id": "e6"
+  },
+  {
+   "texto": "Para adivinar usa una *red neuronal*: capas y capas de números conectados entre sí.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "red",
+     "capas": [
+      4,
+      6,
+      6,
+      6,
+      3
+     ],
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "color": "#2f7fe0",
+     "lineas": "#9aa6bd"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      11
+     ],
+     "mira": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      2.5,
+      1.8,
+      9.5
+     ],
+     "mira": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "La red neuronal"
+   },
+   "id": "e7"
+  },
+  {
+   "texto": "GPT tres, de dos mil veinte, ya tenía *ciento setenta y cinco mil millones* de parámetros: los botones que se ajustan al aprender.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "red",
+     "capas": [
+      3,
+      5,
+      5,
+      3
+     ],
+     "pos": [
+      -0.5,
+      1.4,
+      0
+     ],
+     "color": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      1.6,
+      10
+     ],
+     "mira": [
+      2.4,
+      1.3,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "La red neuronal"
+   },
+   "tarjeta": {
+    "tipo": "dato",
+    "grande": "175.000 M",
+    "pequeno": "parámetros de GPT-3 (2020)",
+    "encima": true,
+    "en": "parámetros"
+   },
+   "id": "e8"
+  },
+  {
+   "texto": "Cada conexión tiene un *peso*: un número que dice cuánto importa. Aprender consiste en ir afinando esos pesos, poquito a poco.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "red",
+     "capas": [
+      3,
+      4,
+      3
+     ],
+     "sep": 2.6,
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "color": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      7
+     ],
+     "mira": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 40,
+     "orbita": 30
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.6,
+      7
+     ],
+     "mira": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "3",
+    "t": "La red neuronal"
+   },
+   "id": "e9"
+  },
+  {
+   "texto": "¿Cómo aprendió? Leyendo una cantidad gigantesca de texto: webs, libros, código. Cada vez que fallaba al adivinar, se ajustaba un poquito.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.9,
+      1.2,
+      0.25
+     ],
+     "color": "#e23b2e",
+     "redondo": true,
+     "pos": [
+      -4.2,
+      0,
+      -0.4
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.9,
+      1.2,
+      0.25
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -3.85,
+      0,
+      -0.10000000000000003
+     ],
+     "rot": [
+      0,
+      10,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.9,
+      1.2,
+      0.25
+     ],
+     "color": "#2fb85a",
+     "redondo": true,
+     "pos": [
+      -3.5,
+      0,
+      -0.4
+     ],
+     "rot": [
+      0,
+      20,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.9,
+      1.2,
+      0.25
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      -3.1500000000000004,
+      0,
+      -0.10000000000000003
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ]
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -3,
+       0.8,
+       0
+      ],
+      [
+       -1.2,
+       1.3,
+       0
+      ],
+      [
+       0.8,
+       1.3,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 12,
+     "velocidad": 0.5,
+     "aparece": "@leyendo"
+    },
+    {
+     "tipo": "red",
+     "capas": [
+      3,
+      4,
+      4,
+      2
+     ],
+     "sep": 1.2,
+     "pos": [
+      2.6,
+      1.3,
+      0
+     ],
+     "color": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9.5
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El entrenamiento"
+   },
+   "id": "e10"
+  },
+  {
+   "texto": "Después, muchas personas puntuaron sus respuestas para enseñarle a ser útil. A eso se le llama aprendizaje con *opiniones humanas*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      -2.8,
+      0,
+      0
+     ],
+     "camisa": "#2fb85a",
+     "pantalon": "#2d3446",
+     "pose": "explicar",
+     "rot": [
+      0,
+      30,
+      0
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      -1.2,
+      0,
+      0
+     ],
+     "camisa": "#e23b2e",
+     "pantalon": "#2d3446",
+     "pose": "senalar",
+     "rot": [
+      0,
+      20,
+      0
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.6,
+      1.6,
+      0.2
+     ],
+     "color": "#ffffff",
+     "redondo": true,
+     "pos": [
+      2.2,
+      1.0,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "👍  👎",
+     "color": "#15171c",
+     "ancho": 2.4,
+     "alto": 0.6,
+     "pos": [
+      2.2,
+      1.85,
+      0.12
+     ],
+     "aparece": "@puntuaron"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "mira": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "4",
+    "t": "El entrenamiento"
+   },
+   "id": "e11"
+  },
+  {
+   "texto": "La pieza clave se inventó en dos mil diecisiete y se llama *atención*: cada palabra mira a las demás para entender el contexto.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -4.0,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "me",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -4.0,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.94,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -2.4,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "siento",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.746,
+     "pos": [
+      -2.4,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      -0.8,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "en",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      -0.8,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      0.98,
+      0.8,
+      0.5
+     ],
+     "color": "#2f7fe0",
+     "redondo": true,
+     "pos": [
+      0.5,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "el",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 0.882,
+     "pos": [
+      0.5,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      1.7,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      2.2,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "banco",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.53,
+     "pos": [
+      2.2,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "cable",
+     "puntos": [
+      [
+       2.2,
+       1.6,
+       0
+      ],
+      [
+       0,
+       3.0,
+       0
+      ],
+      [
+       -2.4,
+       1.6,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "grosor": 0.05,
+     "aparece": "@mira"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9.5
+     ],
+     "mira": [
+      -0.6,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "La atención"
+   },
+   "id": "e12"
+  },
+  {
+   "texto": "Así sabe que este *banco* es para sentarse y no para guardar dinero: por las palabras de alrededor.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      1.7,
+      0.8,
+      0.5
+     ],
+     "color": "#ffc81f",
+     "redondo": true,
+     "pos": [
+      0,
+      0.7999999999999999,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "banco",
+     "color": "#ffffff",
+     "alto": 0.5,
+     "ancho": 1.53,
+     "pos": [
+      0,
+      1.2,
+      0.27
+     ]
+    },
+    {
+     "tipo": "caja",
+     "tam": [
+      2.4,
+      0.15,
+      0.7
+     ],
+     "color": "#8a6a45",
+     "pos": [
+      -3,
+      0.5,
+      0
+     ],
+     "aparece": "@sentarse"
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.08,
+     "alto": 0.5,
+     "color": "#5a4632",
+     "pos": [
+      -3.9,
+      0,
+      0
+     ],
+     "aparece": "@sentarse"
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.08,
+     "alto": 0.5,
+     "color": "#5a4632",
+     "pos": [
+      -2.1,
+      0,
+      0
+     ],
+     "aparece": "@sentarse"
+    },
+    {
+     "tipo": "edificio",
+     "ancho": 1.6,
+     "alto": 2.2,
+     "fondo": 1.2,
+     "color": "#c9ced6",
+     "pos": [
+      3,
+      0,
+      -0.5
+     ],
+     "aparece": "@dinero",
+     "desaparece": 0.85
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "✕",
+     "color": "#e23b2e",
+     "ancho": 2.5,
+     "tamLetra": 220,
+     "pos": [
+      3,
+      1.2,
+      0.4
+     ],
+     "aparece": 0.8
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      9.5
+     ],
+     "mira": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "5",
+    "t": "La atención"
+   },
+   "id": "e13"
+  },
+  {
+   "texto": "Por eso a veces se inventa cosas con total seguridad: no busca la verdad, busca la frase más _probable_. Se llama *alucinación*.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "caja",
+     "tam": [
+      4.2,
+      2.2,
+      0.2
+     ],
+     "color": "#ffffff",
+     "redondo": true,
+     "pos": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "“La Luna es de queso”",
+     "color": "#15171c",
+     "ancho": 3.9,
+     "alto": 0.6,
+     "pos": [
+      0,
+      1.9,
+      0.12
+     ],
+     "aparece": 0.1
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "⚠",
+     "color": "#e23b2e",
+     "ancho": 2,
+     "tamLetra": 220,
+     "pos": [
+      2.6,
+      3.1,
+      0.2
+     ],
+     "aparece": "@alucinación",
+     "late": [
+      0.08,
+      6
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      2,
+      8
+     ],
+     "mira": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Alucinaciones"
+   },
+   "id": "e14"
+  },
+  {
+   "texto": "Y todo esto funciona en *centros de datos* gigantes, llenos de chips especiales llamados GPU.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "servidor",
+     "pos": [
+      -3,
+      0,
+      -1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      -3,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      -1.5,
+      0,
+      -1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      -1.5,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      0,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      1.5,
+      0,
+      -1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      1.5,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      3,
+      0,
+      -1.5
+     ]
+    },
+    {
+     "tipo": "servidor",
+     "pos": [
+      3,
+      0,
+      1.5
+     ]
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      7,
+      4,
+      9
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      5,
+      3,
+      6
+     ],
+     "mira": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Dónde vive"
+   },
+   "id": "e15"
+  },
+  {
+   "texto": "Por eso conviene comprobar los datos importantes: es un gran redactor, pero no una enciclopedia que nunca se equivoca.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "camisa": "#2fb85a",
+     "pantalon": "#2d3446",
+     "pose": "pensar"
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "✔?",
+     "color": "#2fb85a",
+     "ancho": 2,
+     "tamLetra": 200,
+     "pos": [
+      1.6,
+      2.4,
+      0
+     ],
+     "aparece": "@comprobar"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      5
+     ],
+     "mira": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "6",
+    "t": "Alucinaciones"
+   },
+   "id": "e16"
+  },
+  {
+   "texto": "En resumen: trocea tu frase en tokens, adivina el siguiente una y otra vez, lo aprendió leyendo muchísimo, y por eso a veces se inventa cosas.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "red",
+     "capas": [
+      3,
+      5,
+      5,
+      3
+     ],
+     "pos": [
+      -0.5,
+      1.4,
+      0
+     ],
+     "color": "#2f7fe0"
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      1.6,
+      10
+     ],
+     "mira": [
+      2.4,
+      1.3,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "EN RESUMEN",
+    "color": "azul",
+    "encima": true,
+    "items": [
+     {
+      "texto": "Trocea en tokens",
+      "en": "tokens"
+     },
+     {
+      "texto": "Adivina el siguiente",
+      "en": "adivina"
+     },
+     {
+      "texto": "Aprendió leyendo",
+      "en": "leyendo"
+     },
+     {
+      "texto": "A veces se inventa cosas",
+      "en": "inventa"
+     }
+    ]
+   },
+   "id": "e17"
+  },
+  {
+   "texto": "Contestar una sola pregunta supone miles de millones de operaciones, que esos chips hacen en paralelo, todas a la vez.",
+   "mundo": "estudio",
+   "objetos": [
+    {
+     "tipo": "chip",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "gira": 25
+    },
+    {
+     "tipo": "flujo",
+     "puntos": [
+      [
+       -3,
+       0.6,
+       0
+      ],
+      [
+       0,
+       0.6,
+       0
+      ],
+      [
+       3,
+       0.6,
+       0
+      ]
+     ],
+     "color": "#ffc81f",
+     "cuantas": 16,
+     "velocidad": 0.9
+    }
+   ],
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      0.4,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "seccion": {
+    "n": "7",
+    "t": "Dónde vive"
+   },
+   "id": "e18"
+  },
+  {
+   "texto": "Así que, cuando te conteste, recuerda: está adivinando palabra a palabra, muy, muy bien. En el próximo vídeo: cómo sabe tu móvil dónde estás.",
+   "mundo": "vacio",
+   "tarjeta": {
+    "tipo": "portada",
+    "antetitulo": "PRÓXIMO VÍDEO",
+    "titulo": "¿Cómo sabe tu móvil dónde estás?",
+    "subtitulo": "Suscríbete para no perdértelo"
+   },
+   "id": "e19"
+  }
+ ]
+}

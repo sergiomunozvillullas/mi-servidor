@@ -1,0 +1,573 @@
+{
+ "estilo": "ps2",
+ "hud": "CAP. 1 · LA CARRETERA",
+ "escenas": [
+  {
+   "id": "titulo",
+   "texto": "Niebla. Capítulo uno: la carretera.",
+   "tarjeta": {
+    "tipo": "capitulo",
+    "antetitulo": "CAPÍTULO 1",
+    "titulo": "LA CARRETERA"
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "conduces",
+   "texto": "Son las *tres de la madrugada*. Vuelves a casa por una carretera de montaña.",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#151a24",
+   "niebla": [
+    8,
+    60
+   ],
+   "colorNiebla": "#1d232e",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      6,
+      3,
+      14
+     ],
+     "mira": [
+      0,
+      -1.5,
+      0
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      5,
+      2.6,
+      4
+     ],
+     "mira": [
+      0,
+      -1.2,
+      -10
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coche",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "faros": true,
+     "color": "#5a6b7d",
+     "pos": [
+      1.6,
+      0,
+      6
+     ],
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        1.6,
+        0,
+        -18
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "niebla",
+   "texto": "De repente, la _niebla_ lo cubre todo. No ves ni a *diez metros*.",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#2a3038",
+   "niebla": [
+    1,
+    13
+   ],
+   "colorNiebla": "#3a414b",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      1.6,
+      2.6,
+      13
+     ],
+     "mira": [
+      1.6,
+      0.2,
+      -6
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      1.6,
+      2.6,
+      3
+     ],
+     "mira": [
+      1.6,
+      0.2,
+      -14
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coche",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "faros": true,
+     "color": "#5a6b7d",
+     "pos": [
+      1.6,
+      0,
+      6
+     ],
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        1.6,
+        0,
+        -4
+       ],
+       "dur": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "largas",
+   "texto": "Tu primer impulso es poner las _largas_. Mala idea.",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#3a414b",
+   "niebla": [
+    0.5,
+    7
+   ],
+   "colorNiebla": "#8a929c",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.8,
+      1.7,
+      2
+     ],
+     "mira": [
+      1.2,
+      0.4,
+      -10
+     ],
+     "fov": 55
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coche",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "faros": true,
+     "color": "#5a6b7d",
+     "pos": [
+      1.6,
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consejo",
+   "texto": "Con niebla, la luz de las largas rebota en las gotitas y te _deslumbra_. Usa las de *cruce* y las *antiniebla*.",
+   "tarjeta": {
+    "tipo": "consejo",
+    "texto": "Con niebla, nunca uses las largas: la luz rebota en las gotitas y te deslumbra. Usa las de cruce y las antiniebla."
+   },
+   "mundo": "vacio"
+  },
+  {
+   "id": "parada",
+   "texto": "El coche tose, da dos tirones... y se _apaga_. Silencio total.",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#1d232e",
+   "niebla": [
+    2,
+    18
+   ],
+   "colorNiebla": "#2c333d",
+   "temblor": 0.02,
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      7,
+      2.5,
+      6
+     ],
+     "mira": [
+      1.6,
+      -0.8,
+      0
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      6,
+      2.2,
+      4.5
+     ],
+     "mira": [
+      1.6,
+      -0.8,
+      0
+     ],
+     "fov": 45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coche",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "faros": true,
+     "color": "#5a6b7d",
+     "pos": [
+      1.6,
+      0,
+      0.5
+     ],
+     "anim": [
+      {
+       "t": 0,
+       "pos": [
+        1.6,
+        0,
+        0
+       ],
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartel",
+   "texto": "Sales con la linterna. Un cartel oxidado: *Valdeniebla, dos kilómetros*.",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#1d232e",
+   "niebla": [
+    2,
+    16
+   ],
+   "colorNiebla": "#2c333d",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0.5,
+      1.7,
+      7
+     ],
+     "mira": [
+      3,
+      0.2,
+      -2
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      1.5,
+      1.7,
+      4.5
+     ],
+     "mira": [
+      4.6,
+      0.6,
+      -3
+     ],
+     "fov": 45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coche",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "color": "#5a6b7d",
+     "pos": [
+      1.6,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      3.4,
+      0,
+      2.5
+     ],
+     "pose": "linterna",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "anim": [
+      {
+       "t": 0.1,
+       "pos": [
+        4.0,
+        0,
+        -0.5
+       ],
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "tipo": "cilindro",
+     "radio": 0.06,
+     "alto": 2.2,
+     "color": "#4a4f57",
+     "pos": [
+      4.8,
+      0,
+      -3
+     ]
+    },
+    {
+     "tipo": "texto3d",
+     "texto": "VALDENIEBLA 2 km",
+     "fondo": "#2f5a3a",
+     "color": "#e8e2c8",
+     "ancho": 2.4,
+     "pos": [
+      4.8,
+      2.3,
+      -2.95
+     ],
+     "rot": [
+      0,
+      -15,
+      0
+     ],
+     "tamLetra": 130
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "texto": "Desde la radio del coche, entre interferencias, una voz repite: _no entres en el pueblo._",
+   "hablante": "RADIO",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#1d232e",
+   "niebla": [
+    2,
+    16
+   ],
+   "colorNiebla": "#2c333d",
+   "temblor": 0.01,
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      -3.5,
+      2.2,
+      7
+     ],
+     "mira": [
+      1.0,
+      -0.6,
+      1
+     ],
+     "fov": 45
+    },
+    {
+     "t": 1,
+     "pos": [
+      -2.6,
+      2.0,
+      5.5
+     ],
+     "mira": [
+      1.0,
+      -0.5,
+      1
+     ],
+     "fov": 42
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coche",
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "color": "#5a6b7d",
+     "pos": [
+      1.6,
+      0,
+      1.5
+     ]
+    },
+    {
+     "tipo": "persona",
+     "pos": [
+      0.2,
+      0,
+      1.6
+     ],
+     "pose": "sorpresa",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "luces",
+   "texto": "Pero allí delante hay *luces*. Y tú tienes frío.",
+   "mundo": "carretera",
+   "luz": "noche",
+   "cielo": "#1d232e",
+   "niebla": [
+    2,
+    22
+   ],
+   "colorNiebla": "#2c333d",
+   "camara": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.8,
+      6
+     ],
+     "mira": [
+      0,
+      -0.3,
+      -8
+     ],
+     "fov": 50
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.8,
+      3
+     ],
+     "mira": [
+      0,
+      -0.3,
+      -8
+     ],
+     "fov": 50
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "persona",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "pose": "linterna",
+     "linterna": true,
+     "camisa": "#6b4a3a",
+     "pantalon": "#2b2f3a",
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "anim": [
+      {
+       "t": 0.15,
+       "pos": [
+        0.3,
+        0,
+        -5
+       ],
+       "dur": 0.85,
+       "lineal": true
+      }
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.25,
+     "color": "#ffd77a",
+     "brillo": 2,
+     "pos": [
+      -1.5,
+      2.2,
+      -16
+     ]
+    },
+    {
+     "tipo": "esfera",
+     "radio": 0.25,
+     "color": "#ffd77a",
+     "brillo": 2,
+     "pos": [
+      1.8,
+      2.6,
+      -18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "texto": "En el capítulo *dos*: ¿quién hablaba por la _radio_?",
+   "tarjeta": {
+    "tipo": "final",
+    "titulo": "CAPÍTULO 2",
+    "pregunta": "¿QUIÉN HABLABA POR LA RADIO?"
+   },
+   "mundo": "vacio"
+  }
+ ]
+}

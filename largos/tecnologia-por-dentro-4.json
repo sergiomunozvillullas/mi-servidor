@@ -1,0 +1,24 @@
+{
+ "titulo": "¿Por dónde viaja internet? | Tecnología por dentro #4",
+ "tema": "Tecnologia por dentro 4",
+ "slug": "tecnologia-por-dentro-4",
+ "formato": "largo",
+ "serie": "Tecnología por dentro",
+ "episodio": 4,
+ "estilo": "explicativo",
+ "hashtags": [],
+ "miniatura": "INTERNET VIAJA *BAJO EL MAR*",
+ "carpeta": "ciencia",
+ "duracion": 105.3,
+ "gancho": "",
+ "descripcion": "Cómo viaja internet entre continentes: cables submarinos de fibra óptica (más del 99 % del tráfico internacional), datos como pulsos de luz, paquetes, routers y centros de datos. Animación 3D explicativa.",
+ "fuentes": [
+  "TeleGeography – Do submarine cables account for over 99% of intercontinental data traffic? https://blog.telegeography.com/2023-mythbusting-part-3",
+  "Internet Society (2025) – Enhancing the resilience of submarine internet infrastructure https://www.internetsociety.org/resources/policybriefs/2025/enhancing-the-resilience-of-submarine-internet-infrastructure/",
+  "TeleGeography – Submarine Cable Map https://www.submarinecablemap.com/"
+ ],
+ "creado": "2026-11-17T01:19:08",
+ "youtube": "7wnwmNT6P1M",
+ "youtube_url": "https://youtu.be/7wnwmNT6P1M",
+ "publicar": "2026-11-17T12:00:00+01:00"
+}

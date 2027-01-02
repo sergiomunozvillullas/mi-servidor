@@ -1,0 +1,73 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Sin murciélagos",
+ "escenas": [
+  {
+   "texto": "¿Y si desaparecen los *murciélagos*?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/9605/9605-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Existen más de mil cuatrocientas *especies*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/6994/6994-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Muchas se alimentan de *insectos*, y se comen miles cada noche.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18029/18029-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Solo en la agricultura de Estados Unidos, su control de plagas vale *miles de millones* de dólares al año.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19009/19009-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Otras polinizan plantas y dispersan *semillas*, como el agave del tequila.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18030/18030-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Sin ellos, más plagas, más *pesticidas*, menos bosques.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/30588/30588-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Los murciélagos trabajan de *noche* para que tú vivas de día.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/18028/18028-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  }
+ ]
+}

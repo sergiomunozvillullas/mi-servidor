@@ -1,0 +1,76 @@
+{
+ "formato": "vertical",
+ "creditos": "Imágenes reales: Mixkit (licencia gratuita).",
+ "cine": true,
+ "titulo": "Estás",
+ "escenas": [
+  {
+   "texto": "Estás solo en casa. Son las tres de la madrugada.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51403/51403-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Oyes un golpe suave en la puerta.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/21812/21812-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Miras por la mirilla. No hay nadie.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/16293/16293-720.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Vuelves a la cama, pero el golpe se repite.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51404/51404-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   },
+   "destello": true
+  },
+  {
+   "texto": "Esta vez viene… desde *dentro*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/41748/41748-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7,
+    "fundido": true
+   },
+   "destello": true
+  },
+  {
+   "texto": "Tu móvil se enciende: «No abras».",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3923/3923-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  },
+  {
+   "texto": "Continuará. ¿Abres o no abres?",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/3458/3458-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.7
+   }
+  }
+ ],
+ "tono": "oscuro"
+}

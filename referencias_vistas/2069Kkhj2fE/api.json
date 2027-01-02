@@ -1,0 +1,70 @@
+[
+ {
+  "kind": "youtube#video",
+  "etag": "G3KXI2ypeyw8c8e8neVvJhMFllI",
+  "id": "2069Kkhj2fE",
+  "snippet": {
+   "publishedAt": "2020-09-09T04:20:29Z",
+   "channelId": "UCwE1B_MuP7NoEEofLSKSdJA",
+   "title": "La Naturaleza - Estilo CINEMATOGRAFICO | Cinematic video",
+   "description": "••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\nIf you like my video, please Subscribe my channel :)\n\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n\nMusic: A Quiet Thought - Wayne Jones\n\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★★Dale Like Si Te Gusto El Vídeo\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★★Comparte El Vídeo Para Que Siga Creciendo Está Bonita Comunidad\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★★Comenta Cualquier Duda Que Tengas\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n\n Edit by:  Gustavo Taco\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★Mi Facebook:https://https://www.facebook.com/gust...\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★Mi Instagram: https: https://www.instagram.com/gustav_taco/\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••",
+   "thumbnails": {
+    "default": {
+     "url": "https://i.ytimg.com/vi/2069Kkhj2fE/default.jpg",
+     "width": 120,
+     "height": 90
+    },
+    "medium": {
+     "url": "https://i.ytimg.com/vi/2069Kkhj2fE/mqdefault.jpg",
+     "width": 320,
+     "height": 180
+    },
+    "high": {
+     "url": "https://i.ytimg.com/vi/2069Kkhj2fE/hqdefault.jpg",
+     "width": 480,
+     "height": 360
+    }
+   },
+   "channelTitle": "Gustav Taco Films",
+   "tags": [
+    "naturaleza",
+    "Cinematografico",
+    "estilo",
+    "video",
+    "efecto",
+    "lumetri",
+    "Premiere",
+    "natural",
+    "landscape",
+    "corto",
+    "cortometraje",
+    "arboles",
+    "dia",
+    "timelapse"
+   ],
+   "categoryId": "22",
+   "liveBroadcastContent": "none",
+   "defaultLanguage": "es",
+   "localized": {
+    "title": "La Naturaleza - Estilo CINEMATOGRAFICO | Cinematic video",
+    "description": "••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\nIf you like my video, please Subscribe my channel :)\n\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n\nMusic: A Quiet Thought - Wayne Jones\n\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★★Dale Like Si Te Gusto El Vídeo\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★★Comparte El Vídeo Para Que Siga Creciendo Está Bonita Comunidad\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★★Comenta Cualquier Duda Que Tengas\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n\n Edit by:  Gustavo Taco\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★Mi Facebook:https://https://www.facebook.com/gust...\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••\n★Mi Instagram: https: https://www.instagram.com/gustav_taco/\n••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••"
+   },
+   "defaultAudioLanguage": "es-419"
+  },
+  "contentDetails": {
+   "duration": "PT2M1S",
+   "dimension": "2d",
+   "definition": "hd",
+   "caption": "false",
+   "licensedContent": false,
+   "contentRating": {},
+   "projection": "rectangular"
+  },
+  "statistics": {
+   "viewCount": "104491",
+   "likeCount": "1211",
+   "favoriteCount": "0",
+   "commentCount": "12"
+  }
+ }
+]

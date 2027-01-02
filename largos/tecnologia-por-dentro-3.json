@@ -1,0 +1,24 @@
+{
+ "titulo": "¿Cómo calienta un microondas? | Tecnología por dentro #3",
+ "tema": "Tecnologia por dentro 3",
+ "slug": "tecnologia-por-dentro-3",
+ "formato": "largo",
+ "serie": "Tecnología por dentro",
+ "episodio": 3,
+ "estilo": "explicativo",
+ "hashtags": [],
+ "miniatura": "LO QUE HACE TU *MICROONDAS*",
+ "carpeta": "ciencia",
+ "duracion": 104.9,
+ "gancho": "",
+ "descripcion": "Cómo funciona un microondas: el magnetrón, ondas de 2,45 GHz que hacen girar las moléculas de agua, el plato giratorio, la rejilla de la puerta y por qué no hace la comida radiactiva. Animación 3D explicativa.",
+ "fuentes": [
+  "FDA – Microwave Oven Radiation https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation",
+  "IEEE Spectrum – A History of the Microwave Oven https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+ ],
+ "creado": "2026-11-17T01:03:58",
+ "ambiente": "lofi",
+ "youtube": "3YsBPm1LrMY",
+ "youtube_url": "https://youtu.be/3YsBPm1LrMY",
+ "publicar": "2026-11-29T15:30:00+01:00"
+}

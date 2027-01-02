@@ -1,0 +1,64 @@
+{
+ "formato": "vertical",
+ "creditos": "Vídeos: Mixkit (licencia gratuita)",
+ "cine": true,
+ "titulo": "Supervivencia",
+ "escenas": [
+  {
+   "texto": "Si te pierdes en el mar, *NUNCA* bebas esto.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/1164/1164-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Parece agua, pero tiene unos *35 gramos de sal* por litro.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/44392/44392-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Tus riñones no pueden sacar tanta sal sin usar *más agua* de la que bebes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/5016/5016-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "Resultado: te *deshidratas* más rápido, aunque sientas que bebes.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/4149/4149-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  },
+  {
+   "texto": "Lo que sí ayuda: *sombra*, moverte poco y racionar el agua dulce.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/33934/33934-720.mp4",
+    "desde": 1,
+    "velocidad": 0.8,
+    "fundido": true
+   }
+  },
+  {
+   "texto": "¿Sabías esto? Te leo en los *comentarios*.",
+   "clip": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/51506/51506-1080.mp4",
+    "desde": 1,
+    "velocidad": 0.8
+   }
+  }
+ ]
+}
